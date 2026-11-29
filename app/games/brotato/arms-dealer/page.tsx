@@ -8,10 +8,10 @@ const title = 'Brotato Arms Dealer Build: Shop Strategy, Economy and How to Play
 const description = "Arms Dealer's weapon destruction makes material economy and temporary loadouts central; this Danger 0 partial test failed around Wave 12.";
 const publishedAt = '2026-09-17T00:00:00.000Z';
 const images = {
-  'BRT-ARMS-01.png': { width: 3514, height: 1714, alt: 'Brotato Arms Dealer selected with Pistol on Danger 0' },
-  'BRT-ARMS-02.png': { width: 1920, height: 1080, alt: 'Arms Dealer Wave 1 shop showing 0 of 6 weapons after the starting Pistol was destroyed' },
-  'BRT-ARMS-03.png': { width: 2041, height: 1147, alt: 'Arms Dealer Wave 5 shop with a full six weapon temporary loadout' },
-  'BRT-ARMS-04.png': { width: 2016, height: 1126, alt: 'Arms Dealer Wave 8 shop showing economy stats and temporary weapon choices' },
+  'BRT-ARMS-01.webp': { width: 3514, height: 1714, alt: 'Brotato Arms Dealer selected with Pistol on Danger 0' },
+  'BRT-ARMS-02.webp': { width: 1920, height: 1080, alt: 'Arms Dealer Wave 1 shop showing 0 of 6 weapons after the starting Pistol was destroyed' },
+  'BRT-ARMS-03.webp': { width: 2041, height: 1147, alt: 'Arms Dealer Wave 5 shop with a full six weapon temporary loadout' },
+  'BRT-ARMS-04.webp': { width: 2016, height: 1126, alt: 'Arms Dealer Wave 8 shop showing economy stats and temporary weapon choices' },
 } as const;
 
 export const metadata: Metadata = {

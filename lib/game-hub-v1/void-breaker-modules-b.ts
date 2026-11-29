@@ -9,7 +9,7 @@ export const importedModules = [
     summary:
       'Next projectile damage greatly increased after performing an aerial 360',
     icon: {
-      src: '/images/games/void-breaker/modules/T_UI_Icon_360NoScope.png',
+      src: '/images/games/void-breaker/modules/T_UI_Icon_360NoScope.webp',
       alt: '',
     },
     moduleEffects: [
@@ -25,7 +25,7 @@ export const importedModules = [
     type: 'Weapon Mod',
     summary: 'Slight chance to corrode enemies',
     icon: {
-      src: '/images/games/void-breaker/modules/T_UI_Icon_AcidBurst.png',
+      src: '/images/games/void-breaker/modules/T_UI_Icon_AcidBurst.webp',
       alt: '',
     },
   },
@@ -35,7 +35,7 @@ export const importedModules = [
     type: 'Body Mod',
     summary: 'Destroying an enemy provides a small increase in movement speed',
     icon: {
-      src: '/images/games/void-breaker/modules/T_UI_Icon_AdreenoBooster.png',
+      src: '/images/games/void-breaker/modules/T_UI_Icon_AdreenoBooster.webp',
       alt: '',
     },
   },
@@ -45,7 +45,7 @@ export const importedModules = [
     type: 'Weapon Mod',
     summary: 'Increases ADS Speed',
     icon: {
-      src: '/images/games/void-breaker/modules/T_UI_Icon_ADS_Accelerator.png',
+      src: '/images/games/void-breaker/modules/T_UI_Icon_ADS_Accelerator.webp',
       alt: '',
     },
     moduleEffects: [
@@ -61,7 +61,7 @@ export const importedModules = [
     type: 'Body Mod',
     summary: 'Increases air control',
     icon: {
-      src: '/images/games/void-breaker/modules/T_UI_Icon_AirFlow.png',
+      src: '/images/games/void-breaker/modules/T_UI_Icon_AirFlow.webp',
       alt: '',
     },
   },
@@ -71,7 +71,7 @@ export const importedModules = [
     type: 'Weapon Mod',
     summary: 'Increases damage when airbourne',
     icon: {
-      src: '/images/games/void-breaker/modules/T_UI_Icon_Airbourne.png',
+      src: '/images/games/void-breaker/modules/T_UI_Icon_Airbourne.webp',
       alt: '',
     },
     moduleEffects: [
@@ -91,7 +91,7 @@ export const importedModules = [
     type: 'Weapon Mod',
     summary: 'First shot in a magazine will deal additional damage',
     icon: {
-      src: '/images/games/void-breaker/modules/T_UI_Icon_AmpedUp.png',
+      src: '/images/games/void-breaker/modules/T_UI_Icon_AmpedUp.webp',
       alt: '',
     },
     moduleEffects: [
@@ -111,7 +111,7 @@ export const importedModules = [
     type: 'Weapon Mod',
     summary: 'Produces a number of homing projectiles when weapon fires',
     icon: {
-      src: '/images/games/void-breaker/modules/T_UI_Icon_ArcStorm.png',
+      src: '/images/games/void-breaker/modules/T_UI_Icon_ArcStorm.webp',
       alt: '',
     },
     moduleEffects: [
@@ -127,7 +127,7 @@ export const importedModules = [
     type: 'Body Mod',
     summary: 'Protects against 1 hit. Deletes on use.',
     icon: {
-      src: '/images/games/void-breaker/modules/T_UI_Icon_ArmourPlate.png',
+      src: '/images/games/void-breaker/modules/T_UI_Icon_ArmourPlate.webp',
       alt: '',
     },
     moduleEffects: [
@@ -144,7 +144,7 @@ export const importedModules = [
     summary:
       'Adds four round burst fire mode to weapon\nIncreases damage when this fire mode is selected',
     icon: {
-      src: '/images/games/void-breaker/modules/T_UI_Icon_BurstFireQuad.png',
+      src: '/images/games/void-breaker/modules/T_UI_Icon_BurstFireQuad.webp',
       alt: '',
     },
     moduleEffects: [
@@ -161,7 +161,7 @@ export const importedModules = [
     summary:
       'Adds three round burst fire mode to weapon\nIncreases damage when this fire mode is selected',
     icon: {
-      src: '/images/games/void-breaker/modules/T_UI_Icon_BurstFireTriple.png',
+      src: '/images/games/void-breaker/modules/T_UI_Icon_BurstFireTriple.webp',
       alt: '',
     },
     moduleEffects: [
@@ -177,7 +177,7 @@ export const importedModules = [
     type: 'Body Mod',
     summary: 'Staggered enemies explode on death',
     icon: {
-      src: '/images/games/void-breaker/modules/T_UI_Icon_Explosion.png',
+      src: '/images/games/void-breaker/modules/T_UI_Icon_Explosion.webp',
       alt: '',
     },
     moduleEffects: [
@@ -193,7 +193,7 @@ export const importedModules = [
     type: 'Digisword Mod',
     summary: 'Melee will now destroy structures',
     icon: {
-      src: '/images/games/void-breaker/modules/T_UI_Icon_BlastCutter.png',
+      src: '/images/games/void-breaker/modules/T_UI_Icon_BlastCutter.webp',
       alt: '',
     },
   },
@@ -203,7 +203,7 @@ export const importedModules = [
     type: 'Projectile Mod',
     summary: 'Physics projectile that detonates with a moderate explosion.',
     icon: {
-      src: '/images/games/void-breaker/modules/T_UI_Icon_Demolition.png',
+      src: '/images/games/void-breaker/modules/T_UI_Icon_Demolition.webp',
       alt: '',
     },
   },
@@ -213,7 +213,7 @@ export const importedModules = [
     type: 'Body Mod',
     summary: 'Jumping out of a slide will drop a destructive mine',
     icon: {
-      src: '/images/games/void-breaker/modules/T_UI_Icon_BunnyHop.png',
+      src: '/images/games/void-breaker/modules/T_UI_Icon_BunnyHop.webp',
       alt: '',
     },
   },
@@ -223,7 +223,7 @@ export const importedModules = [
     type: 'Body Mod',
     summary: 'Destruction will drop burning bombs',
     icon: {
-      src: '/images/games/void-breaker/modules/T_UI_Icon_FireCascade.png',
+      src: '/images/games/void-breaker/modules/T_UI_Icon_FireCascade.webp',
       alt: '',
     },
   },
@@ -233,7 +233,7 @@ export const importedModules = [
     type: 'Fire Mode',
     summary: 'Adds four round burst fire mode to weapon',
     icon: {
-      src: '/images/games/void-breaker/modules/T_UI_Icon_BurstFireQuad.png',
+      src: '/images/games/void-breaker/modules/T_UI_Icon_BurstFireQuad.webp',
       alt: '',
     },
   },
@@ -243,7 +243,7 @@ export const importedModules = [
     type: 'Fire Mode',
     summary: 'Adds three round burst fire mode to weapon',
     icon: {
-      src: '/images/games/void-breaker/modules/T_UI_Icon_BurstFireTriple.png',
+      src: '/images/games/void-breaker/modules/T_UI_Icon_BurstFireTriple.webp',
       alt: '',
     },
   },
@@ -253,7 +253,7 @@ export const importedModules = [
     type: 'Optic Mod',
     summary: 'Adds a canted angle sight to weapon',
     icon: {
-      src: '/images/games/void-breaker/modules/T_Icon_Opticx1_Type2.png',
+      src: '/images/games/void-breaker/modules/T_Icon_Opticx1_Type2.webp',
       alt: '',
     },
   },
@@ -264,7 +264,7 @@ export const importedModules = [
     summary:
       'For a brief duration, any attack that could apply an elemental stack will have a 100% chance',
     icon: {
-      src: '/images/games/void-breaker/modules/T_UI_Icon_Catalyst.png',
+      src: '/images/games/void-breaker/modules/T_UI_Icon_Catalyst.webp',
       alt: '',
     },
     moduleEffects: [
@@ -280,7 +280,7 @@ export const importedModules = [
     type: 'Weapon Mod',
     summary: 'Randomly increases or decreases weapon damage',
     icon: {
-      src: '/images/games/void-breaker/modules/T_UI_Icon_Unknown.png',
+      src: '/images/games/void-breaker/modules/T_UI_Icon_Unknown.webp',
       alt: '',
     },
   },
@@ -290,7 +290,7 @@ export const importedModules = [
     type: 'Weapon Mod',
     summary: 'Projectiles will ricochet to the closest target',
     icon: {
-      src: '/images/games/void-breaker/modules/T_UI_Icon_Chain.png',
+      src: '/images/games/void-breaker/modules/T_UI_Icon_Chain.webp',
       alt: '',
     },
   },
@@ -300,7 +300,7 @@ export const importedModules = [
     type: 'Fire Mode',
     summary: 'Adds charged fire mode to weapon',
     icon: {
-      src: '/images/games/void-breaker/modules/T_UI_Icon_Charge.png',
+      src: '/images/games/void-breaker/modules/T_UI_Icon_Charge.webp',
       alt: '',
     },
   },
@@ -310,7 +310,7 @@ export const importedModules = [
     type: 'Fire Mode',
     summary: 'Adds charged shot fire mode to weapon',
     icon: {
-      src: '/images/games/void-breaker/modules/T_UI_Icon_Charge.png',
+      src: '/images/games/void-breaker/modules/T_UI_Icon_Charge.webp',
       alt: '',
     },
   },
@@ -320,7 +320,7 @@ export const importedModules = [
     type: 'Fire Mode',
     summary: 'Adds charged shot fire mode to weapon',
     icon: {
-      src: '/images/games/void-breaker/modules/T_UI_Icon_Charge.png',
+      src: '/images/games/void-breaker/modules/T_UI_Icon_Charge.webp',
       alt: '',
     },
   },
@@ -330,7 +330,7 @@ export const importedModules = [
     type: 'Fire Mode',
     summary: 'Adds charged shot fire mode to weapon',
     icon: {
-      src: '/images/games/void-breaker/modules/T_UI_Icon_Charge.png',
+      src: '/images/games/void-breaker/modules/T_UI_Icon_Charge.webp',
       alt: '',
     },
   },
@@ -340,7 +340,7 @@ export const importedModules = [
     type: 'Fire Mode',
     summary: 'Adds charged shot fire mode to weapon',
     icon: {
-      src: '/images/games/void-breaker/modules/T_UI_Icon_Charge.png',
+      src: '/images/games/void-breaker/modules/T_UI_Icon_Charge.webp',
       alt: '',
     },
   },
@@ -350,7 +350,7 @@ export const importedModules = [
     type: 'Fire Mode',
     summary: 'Adds charged shot fire mode to weapon',
     icon: {
-      src: '/images/games/void-breaker/modules/T_UI_Icon_Charge.png',
+      src: '/images/games/void-breaker/modules/T_UI_Icon_Charge.webp',
       alt: '',
     },
   },
@@ -360,7 +360,7 @@ export const importedModules = [
     type: 'Fire Mode',
     summary: 'Adds charged shot fire mode to weapon',
     icon: {
-      src: '/images/games/void-breaker/modules/T_UI_Icon_Charge.png',
+      src: '/images/games/void-breaker/modules/T_UI_Icon_Charge.webp',
       alt: '',
     },
   },
@@ -370,7 +370,7 @@ export const importedModules = [
     type: 'Ability Mod',
     summary: 'Freeze time for a short duration',
     icon: {
-      src: '/images/games/void-breaker/modules/T_UI_ChronoHold.png',
+      src: '/images/games/void-breaker/modules/T_UI_ChronoHold.webp',
       alt: '',
     },
   },
@@ -380,7 +380,7 @@ export const importedModules = [
     type: 'Body Mod',
     summary: 'Upon detonation, grenade will release several smaller grenades',
     icon: {
-      src: '/images/games/void-breaker/modules/T_UI_ClusterScatter.png',
+      src: '/images/games/void-breaker/modules/T_UI_ClusterScatter.webp',
       alt: '',
     },
   },
@@ -390,7 +390,7 @@ export const importedModules = [
     type: 'Body Mod',
     summary: 'Taking damage freezes all enemies',
     icon: {
-      src: '/images/games/void-breaker/modules/T_UI_Icon_ColdSnap.png',
+      src: '/images/games/void-breaker/modules/T_UI_Icon_ColdSnap.webp',
       alt: '',
     },
   },
@@ -401,7 +401,7 @@ export const importedModules = [
     summary:
       'Projectile will create a burst of copies when it collides with a surface',
     icon: {
-      src: '/images/games/void-breaker/modules/T_UI_Icon_CollisionBurst.png',
+      src: '/images/games/void-breaker/modules/T_UI_Icon_CollisionBurst.webp',
       alt: '',
     },
     moduleEffects: [
@@ -417,7 +417,7 @@ export const importedModules = [
     type: 'Utility Mod',
     summary: 'Enables all slots in the current column',
     icon: {
-      src: '/images/games/void-breaker/modules/T_UI_Icon_ColumnSlotInvoker.png',
+      src: '/images/games/void-breaker/modules/T_UI_Icon_ColumnSlotInvoker.webp',
       alt: '',
     },
   },
@@ -427,7 +427,7 @@ export const importedModules = [
     type: 'Utility Mod',
     summary: 'All slots in the current column execute twice',
     icon: {
-      src: '/images/games/void-breaker/modules/T_UI_Icon_ColumnRepeater.png',
+      src: '/images/games/void-breaker/modules/T_UI_Icon_ColumnRepeater.webp',
       alt: '',
     },
     moduleEffects: [
@@ -444,7 +444,7 @@ export const importedModules = [
     summary:
       'Enables all corner slots and also adds additional executions to them.',
     icon: {
-      src: '/images/games/void-breaker/modules/T_UI_Icon_CornerResonator.png',
+      src: '/images/games/void-breaker/modules/T_UI_Icon_CornerResonator.webp',
       alt: '',
     },
   },
@@ -454,7 +454,7 @@ export const importedModules = [
     type: 'Projectile Mod',
     summary: 'A powerful projectile imbued with corrosion',
     icon: {
-      src: '/images/games/void-breaker/modules/T_UI_Icon_Corrosive.png',
+      src: '/images/games/void-breaker/modules/T_UI_Icon_Corrosive.webp',
       alt: '',
     },
   },
@@ -465,7 +465,7 @@ export const importedModules = [
     summary:
       'Creates a burst of corrisive fluid. Damaging targets and inflicting corrosion',
     icon: {
-      src: '/images/games/void-breaker/modules/T_UI_Icon_CorrosiveStrike.png',
+      src: '/images/games/void-breaker/modules/T_UI_Icon_CorrosiveStrike.webp',
       alt: '',
     },
   },
@@ -475,7 +475,7 @@ export const importedModules = [
     type: 'Body Mod',
     summary: 'Objects thrown with gravity tether will inflict corrosion.',
     icon: {
-      src: '/images/games/void-breaker/modules/T_UI_Icon_CorrosiveTether.png',
+      src: '/images/games/void-breaker/modules/T_UI_Icon_CorrosiveTether.webp',
       alt: '',
     },
   },
@@ -485,7 +485,7 @@ export const importedModules = [
     type: 'Body Mod',
     summary: 'Heal slightly after cleansing a corruption',
     icon: {
-      src: '/images/games/void-breaker/modules/T_UI_Icon_Corruptor.png',
+      src: '/images/games/void-breaker/modules/T_UI_Icon_Corruptor.webp',
       alt: '',
     },
     moduleEffects: [
@@ -501,7 +501,7 @@ export const importedModules = [
     type: 'Body Mod',
     summary: 'Reduces price of items in shops',
     icon: {
-      src: '/images/games/void-breaker/modules/T_UI_Icon_Shop.png',
+      src: '/images/games/void-breaker/modules/T_UI_Icon_Shop.webp',
       alt: '',
     },
   },
@@ -511,7 +511,7 @@ export const importedModules = [
     type: 'Body Mod',
     summary: 'Reloading creates a static shield',
     icon: {
-      src: '/images/games/void-breaker/modules/T_UI_Icon_HexShield.png',
+      src: '/images/games/void-breaker/modules/T_UI_Icon_HexShield.webp',
       alt: '',
     },
   },
@@ -521,7 +521,7 @@ export const importedModules = [
     type: 'Body Mod',
     summary: 'Deal more damage the more credits that are held',
     icon: {
-      src: '/images/games/void-breaker/modules/T_UI_VoidCoin.png',
+      src: '/images/games/void-breaker/modules/T_UI_VoidCoin.webp',
       alt: '',
     },
   },
@@ -532,7 +532,7 @@ export const importedModules = [
     summary:
       'Weapon damage is always critical for a short duration after using an ability',
     icon: {
-      src: '/images/games/void-breaker/modules/T_UI_Icon_CriticalAbility.png',
+      src: '/images/games/void-breaker/modules/T_UI_Icon_CriticalAbility.webp',
       alt: '',
     },
     moduleEffects: [
@@ -549,7 +549,7 @@ export const importedModules = [
     summary:
       'Destroying an enemy gives a slight chance to instantly regenerate ability',
     icon: {
-      src: '/images/games/void-breaker/modules/T_UI_Icon_CriticalAbility.png',
+      src: '/images/games/void-breaker/modules/T_UI_Icon_CriticalAbility.webp',
       alt: '',
     },
   },
@@ -559,7 +559,7 @@ export const importedModules = [
     type: 'Body Mod',
     summary: 'Enemies inflicted with fire will always receive a critical hit',
     icon: {
-      src: '/images/games/void-breaker/modules/T_UI_Icon_CriticalFire.png',
+      src: '/images/games/void-breaker/modules/T_UI_Icon_CriticalFire.webp',
       alt: '',
     },
   },
@@ -569,7 +569,7 @@ export const importedModules = [
     type: 'Ability Mod',
     summary: 'All damage critical for a short duration',
     icon: {
-      src: '/images/games/void-breaker/modules/T_UI_Icon_CriticalOverdrive.png',
+      src: '/images/games/void-breaker/modules/T_UI_Icon_CriticalOverdrive.webp',
       alt: '',
     },
   },
@@ -579,7 +579,7 @@ export const importedModules = [
     type: 'Weapon Mod',
     summary: 'Critical hits have a chance to apply laceration',
     icon: {
-      src: '/images/games/void-breaker/modules/T_UI_Icon_CriticalWounds.png',
+      src: '/images/games/void-breaker/modules/T_UI_Icon_CriticalWounds.webp',
       alt: '',
     },
   },
@@ -589,7 +589,7 @@ export const importedModules = [
     type: 'Utility Mod',
     summary: 'Opens any slots in a two slot diagonal direction from this slot',
     icon: {
-      src: '/images/games/void-breaker/modules/T_UI_Icon_CrossInvoker.png',
+      src: '/images/games/void-breaker/modules/T_UI_Icon_CrossInvoker.webp',
       alt: '',
     },
   },
@@ -599,7 +599,7 @@ export const importedModules = [
     type: 'Weapon Mod',
     summary: 'Chance for enemies to explode on death',
     icon: {
-      src: '/images/games/void-breaker/modules/T_UI_Icon_DeathNova.png',
+      src: '/images/games/void-breaker/modules/T_UI_Icon_DeathNova.webp',
       alt: '',
     },
     moduleEffects: [
@@ -616,7 +616,7 @@ export const importedModules = [
     summary:
       'A slow moving orb that has a large amount of air resistance. Deals radial damage when projectile expires.',
     icon: {
-      src: '/images/games/void-breaker/modules/T_UI_Icon_Gravity.png',
+      src: '/images/games/void-breaker/modules/T_UI_Icon_Gravity.webp',
       alt: '',
     },
     moduleEffects: [
@@ -632,7 +632,7 @@ export const importedModules = [
     type: 'Body Mod',
     summary: 'Increased damage from destruction debris',
     icon: {
-      src: '/images/games/void-breaker/modules/T_UI_Icon_Destruction_Building.png',
+      src: '/images/games/void-breaker/modules/T_UI_Icon_Destruction_Building.webp',
       alt: '',
     },
   },
@@ -643,7 +643,7 @@ export const importedModules = [
     summary:
       'A digital projectile that is greatly effective against structures',
     icon: {
-      src: '/images/games/void-breaker/modules/T_UI_Icon_DigiStruct.png',
+      src: '/images/games/void-breaker/modules/T_UI_Icon_DigiStruct.webp',
       alt: '',
     },
   },
@@ -653,7 +653,7 @@ export const importedModules = [
     type: 'Digisword Mod',
     summary: 'Holding melee will produce a high damage destructive bolt',
     icon: {
-      src: '/images/games/void-breaker/modules/T_UI_Icon_DigistructBolt.png',
+      src: '/images/games/void-breaker/modules/T_UI_Icon_DigistructBolt.webp',
       alt: '',
     },
   },
@@ -664,7 +664,7 @@ export const importedModules = [
     summary:
       'Opens any slots in a three slot vicinity downwards from this slot',
     icon: {
-      src: '/images/games/void-breaker/modules/T_UI_Icon_DownInvoker.png',
+      src: '/images/games/void-breaker/modules/T_UI_Icon_DownInvoker.webp',
       alt: '',
     },
   },
@@ -675,7 +675,7 @@ export const importedModules = [
     summary:
       'Adds additional execution to the modification in the adjacent down slot.',
     icon: {
-      src: '/images/games/void-breaker/modules/T_UI_Icon_DownSlotRepeater.png',
+      src: '/images/games/void-breaker/modules/T_UI_Icon_DownSlotRepeater.webp',
       alt: '',
     },
   },
@@ -686,7 +686,7 @@ export const importedModules = [
     summary:
       'Adds additional execution to the modification in the adjacent down slot. Disables two adjacent slots',
     icon: {
-      src: '/images/games/void-breaker/modules/T_UI_Icon_DownSlotRepeaterMin.png',
+      src: '/images/games/void-breaker/modules/T_UI_Icon_DownSlotRepeaterMin.webp',
       alt: '',
     },
   },
@@ -696,7 +696,7 @@ export const importedModules = [
     type: 'Weapon Mod',
     summary: 'Fires an additional projectile',
     icon: {
-      src: '/images/games/void-breaker/modules/T_UI_Icon_Additional.png',
+      src: '/images/games/void-breaker/modules/T_UI_Icon_Additional.webp',
       alt: '',
     },
   },
@@ -707,7 +707,7 @@ export const importedModules = [
     summary:
       'Creates a static energy burst. Damaging targets and inflicting electricity',
     icon: {
-      src: '/images/games/void-breaker/modules/T_UI_Icon_ElectricStrike.png',
+      src: '/images/games/void-breaker/modules/T_UI_Icon_ElectricStrike.webp',
       alt: '',
     },
   },
@@ -717,7 +717,7 @@ export const importedModules = [
     type: 'Body Mod',
     summary: 'Increases all elemental damage',
     icon: {
-      src: '/images/games/void-breaker/modules/T_UI_Icon_Element.png',
+      src: '/images/games/void-breaker/modules/T_UI_Icon_Element.webp',
       alt: '',
     },
   },
@@ -728,7 +728,7 @@ export const importedModules = [
     summary:
       'Increases duration that an elemental infliction will be applied to an enemy',
     icon: {
-      src: '/images/games/void-breaker/modules/T_UI_Icon_Element.png',
+      src: '/images/games/void-breaker/modules/T_UI_Icon_Element.webp',
       alt: '',
     },
   },
@@ -738,7 +738,7 @@ export const importedModules = [
     type: 'Utility Mod',
     summary: 'Adds 20 energy to weapon',
     icon: {
-      src: '/images/games/void-breaker/modules/T_UI_Icon_Energy.png',
+      src: '/images/games/void-breaker/modules/T_UI_Icon_Energy.webp',
       alt: '',
     },
     moduleEffects: [
@@ -754,7 +754,7 @@ export const importedModules = [
     type: 'Utility Mod',
     summary: 'Adds 40 energy to weapon',
     icon: {
-      src: '/images/games/void-breaker/modules/T_UI_Icon_Energy.png',
+      src: '/images/games/void-breaker/modules/T_UI_Icon_Energy.webp',
       alt: '',
     },
     moduleEffects: [
@@ -770,7 +770,7 @@ export const importedModules = [
     type: 'Utility Mod',
     summary: 'Adds 60 energy to weapon',
     icon: {
-      src: '/images/games/void-breaker/modules/T_UI_Icon_Energy.png',
+      src: '/images/games/void-breaker/modules/T_UI_Icon_Energy.webp',
       alt: '',
     },
     moduleEffects: [
@@ -786,7 +786,7 @@ export const importedModules = [
     type: 'Body Mod',
     summary: 'A strange robot assists you, attacking nearby enemies',
     icon: {
-      src: '/images/games/void-breaker/modules/T_UI_Icon_EntropyHelper.png',
+      src: '/images/games/void-breaker/modules/T_UI_Icon_EntropyHelper.webp',
       alt: '',
     },
   },
@@ -797,7 +797,7 @@ export const importedModules = [
     summary:
       'Calls upon The Entropy Centre to revive the holder on death. One time use.',
     icon: {
-      src: '/images/games/void-breaker/modules/T_UI_EntropyToken.png',
+      src: '/images/games/void-breaker/modules/T_UI_EntropyToken.webp',
       alt: '',
     },
     moduleEffects: [
@@ -813,7 +813,7 @@ export const importedModules = [
     type: 'Weapon Mod',
     summary: 'Projectiles will create a small explosion on collision',
     icon: {
-      src: '/images/games/void-breaker/modules/T_UI_Icon_Demolition.png',
+      src: '/images/games/void-breaker/modules/T_UI_Icon_Demolition.webp',
       alt: '',
     },
   },
@@ -823,7 +823,7 @@ export const importedModules = [
     type: 'Weapon Mod',
     summary: 'Deal increased damage with consecutive hits',
     icon: {
-      src: '/images/games/void-breaker/modules/T_UI_Icon_FeedbackSync.png',
+      src: '/images/games/void-breaker/modules/T_UI_Icon_FeedbackSync.webp',
       alt: '',
     },
   },
@@ -833,7 +833,7 @@ export const importedModules = [
     type: 'Weapon Mod',
     summary: 'Last shot in magazine does additional damage',
     icon: {
-      src: '/images/games/void-breaker/modules/T_UI_Icon_FinalImpactCore.png',
+      src: '/images/games/void-breaker/modules/T_UI_Icon_FinalImpactCore.webp',
       alt: '',
     },
     moduleEffects: [
@@ -853,7 +853,7 @@ export const importedModules = [
     type: 'Weapon Mod',
     summary: 'Creates arcs of fire between two projectiles',
     icon: {
-      src: '/images/games/void-breaker/modules/T_UI_Icon_FireArc.png',
+      src: '/images/games/void-breaker/modules/T_UI_Icon_FireArc.webp',
       alt: '',
     },
   },
@@ -863,7 +863,7 @@ export const importedModules = [
     type: 'Projectile Mod',
     summary: 'A powerful projectile imbued with fire',
     icon: {
-      src: '/images/games/void-breaker/modules/T_UI_Icon_Fire.png',
+      src: '/images/games/void-breaker/modules/T_UI_Icon_Fire.webp',
       alt: '',
     },
   },
@@ -873,7 +873,7 @@ export const importedModules = [
     type: 'Ability Mod',
     summary: 'Fires a burst of fire. Damaging targets and Inflicting fire',
     icon: {
-      src: '/images/games/void-breaker/modules/T_UI_Icon_FireStrike.png',
+      src: '/images/games/void-breaker/modules/T_UI_Icon_FireStrike.webp',
       alt: '',
     },
   },
@@ -883,7 +883,7 @@ export const importedModules = [
     type: 'Body Mod',
     summary: 'Objects thrown with gravity tether will inflict fire',
     icon: {
-      src: '/images/games/void-breaker/modules/T_UI_Icon_FireTether.png',
+      src: '/images/games/void-breaker/modules/T_UI_Icon_FireTether.webp',
       alt: '',
     },
   },
@@ -893,7 +893,7 @@ export const importedModules = [
     type: 'Projectile Mod',
     summary: 'A projectile module that fires highly damaging flames',
     icon: {
-      src: '/images/games/void-breaker/modules/T_UI_Icon_Flamethrower.png',
+      src: '/images/games/void-breaker/modules/T_UI_Icon_Flamethrower.webp',
       alt: '',
     },
   },
@@ -903,7 +903,7 @@ export const importedModules = [
     type: 'Weapon Mod',
     summary: 'Slightly increases weapon damage',
     icon: {
-      src: '/images/games/void-breaker/modules/T_UI_Icon_Velocity.png',
+      src: '/images/games/void-breaker/modules/T_UI_Icon_Velocity.webp',
       alt: '',
     },
     moduleEffects: [
@@ -919,7 +919,7 @@ export const importedModules = [
     type: 'Weapon Mod',
     summary: 'Slighty increases damage when in ADS',
     icon: {
-      src: '/images/games/void-breaker/modules/T_UI_Icon_FocusFire.png',
+      src: '/images/games/void-breaker/modules/T_UI_Icon_FocusFire.webp',
       alt: '',
     },
     moduleEffects: [
@@ -939,7 +939,7 @@ export const importedModules = [
     type: 'Ability Mod',
     summary: 'Instantly explode all staggered enemies with a freezing blast',
     icon: {
-      src: '/images/games/void-breaker/modules/T_UI_Icon_FreezeMarkUnit.png',
+      src: '/images/games/void-breaker/modules/T_UI_Icon_FreezeMarkUnit.webp',
       alt: '',
     },
   },
@@ -949,7 +949,7 @@ export const importedModules = [
     type: 'Weapon Mod',
     summary: 'Slight chance to freeze enemies',
     icon: {
-      src: '/images/games/void-breaker/modules/T_UI_Icon_Ice.png',
+      src: '/images/games/void-breaker/modules/T_UI_Icon_Ice.webp',
       alt: '',
     },
   },
@@ -959,7 +959,7 @@ export const importedModules = [
     type: 'Body Mod',
     summary: 'Destruction will drop freezing bombs',
     icon: {
-      src: '/images/games/void-breaker/modules/T_UI_Icon_FreezingCascade.png',
+      src: '/images/games/void-breaker/modules/T_UI_Icon_FreezingCascade.webp',
       alt: '',
     },
   },
@@ -969,7 +969,7 @@ export const importedModules = [
     type: 'Body Mod',
     summary: 'Objects thrown with gravity tether will freeze enemies',
     icon: {
-      src: '/images/games/void-breaker/modules/T_UI_Icon_FreezingTether.png',
+      src: '/images/games/void-breaker/modules/T_UI_Icon_FreezingTether.webp',
       alt: '',
     },
   },
@@ -979,7 +979,7 @@ export const importedModules = [
     type: 'Fire Mode',
     summary: 'Adds full auto fire mode to weapon',
     icon: {
-      src: '/images/games/void-breaker/modules/T_UI_Icon_FullyAutomatic.png',
+      src: '/images/games/void-breaker/modules/T_UI_Icon_FullyAutomatic.webp',
       alt: '',
     },
   },
@@ -989,7 +989,7 @@ export const importedModules = [
     type: 'Fire Mode',
     summary: 'Adds full auto fire mode to weapon',
     icon: {
-      src: '/images/games/void-breaker/modules/T_UI_Icon_FullyAutomatic.png',
+      src: '/images/games/void-breaker/modules/T_UI_Icon_FullyAutomatic.webp',
       alt: '',
     },
   },
@@ -999,7 +999,7 @@ export const importedModules = [
     type: 'Fire Mode',
     summary: 'Adds full auto fire mode to weapon',
     icon: {
-      src: '/images/games/void-breaker/modules/T_UI_Icon_FullyAutomatic.png',
+      src: '/images/games/void-breaker/modules/T_UI_Icon_FullyAutomatic.webp',
       alt: '',
     },
   },
@@ -1009,7 +1009,7 @@ export const importedModules = [
     type: 'Fire Mode',
     summary: 'Adds full auto fire mode to weapon',
     icon: {
-      src: '/images/games/void-breaker/modules/T_UI_Icon_FullyAutomatic.png',
+      src: '/images/games/void-breaker/modules/T_UI_Icon_FullyAutomatic.webp',
       alt: '',
     },
   },
@@ -1019,7 +1019,7 @@ export const importedModules = [
     type: 'Fire Mode',
     summary: 'Adds full auto fire mode to weapon',
     icon: {
-      src: '/images/games/void-breaker/modules/T_UI_Icon_FullyAutomatic.png',
+      src: '/images/games/void-breaker/modules/T_UI_Icon_FullyAutomatic.webp',
       alt: '',
     },
   },
@@ -1029,7 +1029,7 @@ export const importedModules = [
     type: 'Ability Mod',
     summary: 'Creates a burst of ice. Damaging targets and inflicting freezing',
     icon: {
-      src: '/images/games/void-breaker/modules/T_UI_Icon_IceStrike.png',
+      src: '/images/games/void-breaker/modules/T_UI_Icon_IceStrike.webp',
       alt: '',
     },
   },
@@ -1039,7 +1039,7 @@ export const importedModules = [
     type: 'Body Mod',
     summary: 'Increased strafe speed when in in ADS',
     icon: {
-      src: '/images/games/void-breaker/modules/T_UI_Icon_Movement.png',
+      src: '/images/games/void-breaker/modules/T_UI_Icon_Movement.webp',
       alt: '',
     },
     moduleEffects: [
@@ -1056,7 +1056,7 @@ export const importedModules = [
     summary:
       'Hold crouch in mid-air to increase gravity. Landing will create a shockwave',
     icon: {
-      src: '/images/games/void-breaker/modules/T_UI_Icon_GravBoots.png',
+      src: '/images/games/void-breaker/modules/T_UI_Icon_GravBoots.webp',
       alt: '',
     },
   },
@@ -1066,7 +1066,7 @@ export const importedModules = [
     type: 'Weapon Mod',
     summary: 'Inverts projectile gravity',
     icon: {
-      src: '/images/games/void-breaker/modules/T_UI_Icon_InvertGrav.png',
+      src: '/images/games/void-breaker/modules/T_UI_Icon_InvertGrav.webp',
       alt: '',
     },
   },
@@ -1076,7 +1076,7 @@ export const importedModules = [
     type: 'Weapon Mod',
     summary: 'Removes projectile gravity',
     icon: {
-      src: '/images/games/void-breaker/modules/T_UI_Icon_RemoveGrav.png',
+      src: '/images/games/void-breaker/modules/T_UI_Icon_RemoveGrav.webp',
       alt: '',
     },
   },
@@ -1087,7 +1087,7 @@ export const importedModules = [
     summary:
       'All gravity tethered objects will destroy the environment when thrown',
     icon: {
-      src: '/images/games/void-breaker/modules/T_UI_Icon_GravityTether.png',
+      src: '/images/games/void-breaker/modules/T_UI_Icon_GravityTether.webp',
       alt: '',
     },
   },
@@ -1097,7 +1097,7 @@ export const importedModules = [
     type: 'Weapon Mod',
     summary: 'Slight chance to ignite enemies',
     icon: {
-      src: '/images/games/void-breaker/modules/T_UI_Icon_Heatburst.png',
+      src: '/images/games/void-breaker/modules/T_UI_Icon_Heatburst.webp',
       alt: '',
     },
   },
@@ -1107,7 +1107,7 @@ export const importedModules = [
     type: 'Weapon Mod',
     summary: 'Projectiles home towards enemies',
     icon: {
-      src: '/images/games/void-breaker/modules/T_UI_Icon_Homing.png',
+      src: '/images/games/void-breaker/modules/T_UI_Icon_Homing.webp',
       alt: '',
     },
   },
@@ -1117,7 +1117,7 @@ export const importedModules = [
     type: 'Weapon Mod',
     summary: 'Critical hit kills cause enemies to explode',
     icon: {
-      src: '/images/games/void-breaker/modules/T_UI_Icon_Hotshot.png',
+      src: '/images/games/void-breaker/modules/T_UI_Icon_Hotshot.webp',
       alt: '',
     },
   },
@@ -1127,7 +1127,7 @@ export const importedModules = [
     type: 'Body Mod',
     summary: 'Enemies inflicted with ice will always receive a critical hit',
     icon: {
-      src: '/images/games/void-breaker/modules/T_UI_Icon_IceBreaker.png',
+      src: '/images/games/void-breaker/modules/T_UI_Icon_IceBreaker.webp',
       alt: '',
     },
   },
@@ -1137,7 +1137,7 @@ export const importedModules = [
     type: 'Projectile Mod',
     summary: 'A powerful projectile imbued with ice',
     icon: {
-      src: '/images/games/void-breaker/modules/T_UI_Icon_Ice.png',
+      src: '/images/games/void-breaker/modules/T_UI_Icon_Ice.webp',
       alt: '',
     },
   },
@@ -1147,7 +1147,7 @@ export const importedModules = [
     type: 'Projectile Mod',
     summary: 'Physics projectile that detonates with a freezing explosion',
     icon: {
-      src: '/images/games/void-breaker/modules/T_UI_Icon_Ice.png',
+      src: '/images/games/void-breaker/modules/T_UI_Icon_Ice.webp',
       alt: '',
     },
   },
@@ -1157,7 +1157,7 @@ export const importedModules = [
     type: 'Body Mod',
     summary: 'Adds ability to pick up ignits with the gravity tether',
     icon: {
-      src: '/images/games/void-breaker/modules/T_UI_Icon_IgnitLauncher.png',
+      src: '/images/games/void-breaker/modules/T_UI_Icon_IgnitLauncher.webp',
       alt: '',
     },
   },
@@ -1168,7 +1168,7 @@ export const importedModules = [
     summary:
       'Hitting an enemy with a thrown object will add ammo back into magazine',
     icon: {
-      src: '/images/games/void-breaker/modules/T_UI_Icon_ImpactLoader.png',
+      src: '/images/games/void-breaker/modules/T_UI_Icon_ImpactLoader.webp',
       alt: '',
     },
   },
@@ -1178,7 +1178,7 @@ export const importedModules = [
     type: 'Body Mod',
     summary: 'Increases grenade destruction radius',
     icon: {
-      src: '/images/games/void-breaker/modules/T_UI_Icon_ImpactProtocol.png',
+      src: '/images/games/void-breaker/modules/T_UI_Icon_ImpactProtocol.webp',
       alt: '',
     },
   },
@@ -1188,7 +1188,7 @@ export const importedModules = [
     type: 'Ability Mod',
     summary: 'Provides infinite ammo for a short duration',
     icon: {
-      src: '/images/games/void-breaker/modules/T_UI_Icon_FullyAutomatic.png',
+      src: '/images/games/void-breaker/modules/T_UI_Icon_FullyAutomatic.webp',
       alt: '',
     },
   },
@@ -1198,7 +1198,7 @@ export const importedModules = [
     type: 'Weapon Mod',
     summary: 'Increases damage relative to input sensitivity setting',
     icon: {
-      src: '/images/games/void-breaker/modules/T_UI_Icon_InputOverdrive.png',
+      src: '/images/games/void-breaker/modules/T_UI_Icon_InputOverdrive.webp',
       alt: '',
     },
     moduleEffects: [
@@ -1214,7 +1214,7 @@ export const importedModules = [
     type: 'Utility Mod',
     summary: 'Both opens and disables slots in a large area from this slot',
     icon: {
-      src: '/images/games/void-breaker/modules/T_UI_Icon_InvokerBomb.png',
+      src: '/images/games/void-breaker/modules/T_UI_Icon_InvokerBomb.webp',
       alt: '',
     },
   },
@@ -1224,7 +1224,7 @@ export const importedModules = [
     type: 'Body Mod',
     summary: 'Adds additional mid-air jump',
     icon: {
-      src: '/images/games/void-breaker/modules/T_UI_Icon_AddJump.png',
+      src: '/images/games/void-breaker/modules/T_UI_Icon_AddJump.webp',
       alt: '',
     },
   },
@@ -1235,7 +1235,7 @@ export const importedModules = [
     summary:
       'Partially refill current weapon magazine after killing a staggered enemy',
     icon: {
-      src: '/images/games/void-breaker/modules/T_UI_Icon_DamageSurge.png',
+      src: '/images/games/void-breaker/modules/T_UI_Icon_DamageSurge.webp',
       alt: '',
     },
     moduleEffects: [
@@ -1252,7 +1252,7 @@ export const importedModules = [
     summary:
       'Allows ability to dash through enemies. Dashing through them deals damage.',
     icon: {
-      src: '/images/games/void-breaker/modules/T_UI_Icon_KineticBreach.png',
+      src: '/images/games/void-breaker/modules/T_UI_Icon_KineticBreach.webp',
       alt: '',
     },
   },
@@ -1262,7 +1262,7 @@ export const importedModules = [
     type: 'Weapon Mod',
     summary: 'Increases projectile damage the faster you are moving',
     icon: {
-      src: '/images/games/void-breaker/modules/T_UI_Icon_Kinetic.png',
+      src: '/images/games/void-breaker/modules/T_UI_Icon_Kinetic.webp',
       alt: '',
     },
   },
@@ -1272,7 +1272,7 @@ export const importedModules = [
     type: 'Weapon Mod',
     summary: 'Greatly increases projectile damage when sliding',
     icon: {
-      src: '/images/games/void-breaker/modules/T_UI_Icon_Slide.png',
+      src: '/images/games/void-breaker/modules/T_UI_Icon_Slide.webp',
       alt: '',
     },
     moduleEffects: [
@@ -1289,7 +1289,7 @@ export const importedModules = [
     summary:
       'Increases reload speed relative to how many friends are present in friends list',
     icon: {
-      src: '/images/games/void-breaker/modules/T_UI_Icon_Kinship.png',
+      src: '/images/games/void-breaker/modules/T_UI_Icon_Kinship.webp',
       alt: '',
     },
   },
@@ -1299,7 +1299,7 @@ export const importedModules = [
     type: 'Weapon Mod',
     summary: 'Deal damage relative to current ammo in magazine',
     icon: {
-      src: '/images/games/void-breaker/modules/T_UI_Icon_Magazine.png',
+      src: '/images/games/void-breaker/modules/T_UI_Icon_Magazine.webp',
       alt: '',
     },
   },
@@ -1310,7 +1310,7 @@ export const importedModules = [
     summary:
       'Opens any slots in a three slot vicinity to the left of this slot',
     icon: {
-      src: '/images/games/void-breaker/modules/T_UI_Icon_LeftInvoker.png',
+      src: '/images/games/void-breaker/modules/T_UI_Icon_LeftInvoker.webp',
       alt: '',
     },
   },
@@ -1321,7 +1321,7 @@ export const importedModules = [
     summary:
       'Adds additional execution to the modification in the adjacent left slot.',
     icon: {
-      src: '/images/games/void-breaker/modules/T_UI_Icon_LeftSlotRepeater.png',
+      src: '/images/games/void-breaker/modules/T_UI_Icon_LeftSlotRepeater.webp',
       alt: '',
     },
   },
@@ -1332,7 +1332,7 @@ export const importedModules = [
     summary:
       'Adds additional execution to the modification in the adjacent left slot. Disables two adjacent slots',
     icon: {
-      src: '/images/games/void-breaker/modules/T_UI_Icon_LeftSlotRepeaterMin.png',
+      src: '/images/games/void-breaker/modules/T_UI_Icon_LeftSlotRepeaterMin.webp',
       alt: '',
     },
   },
@@ -1342,7 +1342,7 @@ export const importedModules = [
     type: 'Body Mod',
     summary: 'Sprint speed increases relative to field of view setting',
     icon: {
-      src: '/images/games/void-breaker/modules/T_UI_Icon_LensBreaker.png',
+      src: '/images/games/void-breaker/modules/T_UI_Icon_LensBreaker.webp',
       alt: '',
     },
   },
@@ -1352,7 +1352,7 @@ export const importedModules = [
     type: 'Ability Mod',
     summary: 'Designates an area that launches enemies upwards',
     icon: {
-      src: '/images/games/void-breaker/modules/T_UI_Icon_LiftRip.png',
+      src: '/images/games/void-breaker/modules/T_UI_Icon_LiftRip.webp',
       alt: '',
     },
   },
@@ -1363,7 +1363,7 @@ export const importedModules = [
     summary:
       'Enables any disabled slots in the adjacent horizontal and vertical slots',
     icon: {
-      src: '/images/games/void-breaker/modules/T_UI_Icon_LinearInvoker.png',
+      src: '/images/games/void-breaker/modules/T_UI_Icon_LinearInvoker.webp',
       alt: '',
     },
   },
@@ -1373,7 +1373,7 @@ export const importedModules = [
     type: 'Weapon Mod',
     summary: 'Projectile will create copies of itself as it travels',
     icon: {
-      src: '/images/games/void-breaker/modules/T_UI_Icon_Duplicator.png',
+      src: '/images/games/void-breaker/modules/T_UI_Icon_Duplicator.webp',
       alt: '',
     },
   },
@@ -1384,7 +1384,7 @@ export const importedModules = [
     summary:
       'Adds four round burst fire mode to weapon\nIncreases damage when this fire mode is selected',
     icon: {
-      src: '/images/games/void-breaker/modules/T_UI_Icon_BurstFireQuad.png',
+      src: '/images/games/void-breaker/modules/T_UI_Icon_BurstFireQuad.webp',
       alt: '',
     },
     moduleEffects: [
@@ -1401,7 +1401,7 @@ export const importedModules = [
     summary:
       'Adds three round burst fire mode to weapon\nIncreases damage when this fire mode is selected',
     icon: {
-      src: '/images/games/void-breaker/modules/T_UI_Icon_BurstFireTriple.png',
+      src: '/images/games/void-breaker/modules/T_UI_Icon_BurstFireTriple.webp',
       alt: '',
     },
     moduleEffects: [
@@ -1417,7 +1417,7 @@ export const importedModules = [
     type: 'Body Mod',
     summary: 'Increases luck (chance to receive higher tier items)',
     icon: {
-      src: '/images/games/void-breaker/modules/T_UI_Icon_Lucky.png',
+      src: '/images/games/void-breaker/modules/T_UI_Icon_Lucky.webp',
       alt: '',
     },
   },
@@ -1427,7 +1427,7 @@ export const importedModules = [
     type: 'Weapon Mod',
     summary: 'Increases weapon damage, but projectiles move in random patterns',
     icon: {
-      src: '/images/games/void-breaker/modules/T_UI_Icon_MagneticInterference.png',
+      src: '/images/games/void-breaker/modules/T_UI_Icon_MagneticInterference.webp',
       alt: '',
     },
     moduleEffects: [
@@ -1444,7 +1444,7 @@ export const importedModules = [
     summary:
       'Adds three round burst fire mode to weapon\nIncreases damage when this fire mode is selected',
     icon: {
-      src: '/images/games/void-breaker/modules/T_UI_Icon_BurstFireTriple.png',
+      src: '/images/games/void-breaker/modules/T_UI_Icon_BurstFireTriple.webp',
       alt: '',
     },
     moduleEffects: [
@@ -1460,7 +1460,7 @@ export const importedModules = [
     type: 'Digisword Mod',
     summary: 'Meleeing an enemy will reset dash cooldown',
     icon: {
-      src: '/images/games/void-breaker/modules/T_UI_Icon_MeleeReclaim.png',
+      src: '/images/games/void-breaker/modules/T_UI_Icon_MeleeReclaim.webp',
       alt: '',
     },
   },
@@ -1470,7 +1470,7 @@ export const importedModules = [
     type: 'Ability Mod',
     summary: 'Generates a proximity mine',
     icon: {
-      src: '/images/games/void-breaker/modules/T_UI_Icon_MineFabricator.png',
+      src: '/images/games/void-breaker/modules/T_UI_Icon_MineFabricator.webp',
       alt: '',
     },
   },
@@ -1480,7 +1480,7 @@ export const importedModules = [
     type: 'Projectile Mod',
     summary: 'Fires several highly inaccurate projectiles',
     icon: {
-      src: '/images/games/void-breaker/modules/T_UI_Icon_MiniRocket.png',
+      src: '/images/games/void-breaker/modules/T_UI_Icon_MiniRocket.webp',
       alt: '',
     },
   },
@@ -1490,7 +1490,7 @@ export const importedModules = [
     type: 'Ability Mod',
     summary: 'Designate a target area to receive a missile strike',
     icon: {
-      src: '/images/games/void-breaker/modules/T_UI_Icon_Bullet.png',
+      src: '/images/games/void-breaker/modules/T_UI_Icon_Bullet.webp',
       alt: '',
     },
   },
@@ -1501,7 +1501,7 @@ export const importedModules = [
     summary:
       'Provides unlimited grenades with no cooldown for a short duration',
     icon: {
-      src: '/images/games/void-breaker/modules/T_UI_Icon_NadeRage.png',
+      src: '/images/games/void-breaker/modules/T_UI_Icon_NadeRage.webp',
       alt: '',
     },
   },
@@ -1511,7 +1511,7 @@ export const importedModules = [
     type: 'Weapon Mod',
     summary: 'Sets magazine size to 1. Greatly increases damage.',
     icon: {
-      src: '/images/games/void-breaker/modules/T_UI_Icon_OneHit.png',
+      src: '/images/games/void-breaker/modules/T_UI_Icon_OneHit.webp',
       alt: '',
     },
     moduleEffects: [
@@ -1527,7 +1527,7 @@ export const importedModules = [
     type: 'Optic Mod',
     summary: 'Adds a x1 optic to weapon',
     icon: {
-      src: '/images/games/void-breaker/modules/T_Icon_Opticx1_Type2.png',
+      src: '/images/games/void-breaker/modules/T_Icon_Opticx1_Type2.webp',
       alt: '',
     },
     moduleEffects: [
@@ -1543,7 +1543,7 @@ export const importedModules = [
     type: 'Optic Mod',
     summary: 'Adds a x1 optic to weapon',
     icon: {
-      src: '/images/games/void-breaker/modules/T_Icon_Opticx1_Type2.png',
+      src: '/images/games/void-breaker/modules/T_Icon_Opticx1_Type2.webp',
       alt: '',
     },
     moduleEffects: [
@@ -1559,7 +1559,7 @@ export const importedModules = [
     type: 'Optic Mod',
     summary: 'Adds a x2 optic to weapon',
     icon: {
-      src: '/images/games/void-breaker/modules/T_Icon_Opticx1_Type2.png',
+      src: '/images/games/void-breaker/modules/T_Icon_Opticx1_Type2.webp',
       alt: '',
     },
     moduleEffects: [
@@ -1575,7 +1575,7 @@ export const importedModules = [
     type: 'Optic Mod',
     summary: 'Adds a x2 optic to weapon',
     icon: {
-      src: '/images/games/void-breaker/modules/T_Icon_Opticx1_Type2.png',
+      src: '/images/games/void-breaker/modules/T_Icon_Opticx1_Type2.webp',
       alt: '',
     },
     moduleEffects: [
@@ -1591,7 +1591,7 @@ export const importedModules = [
     type: 'Body Mod',
     summary: 'Enemies have a chance to drop extra credits',
     icon: {
-      src: '/images/games/void-breaker/modules/T_UI_Icon_Payday.png',
+      src: '/images/games/void-breaker/modules/T_UI_Icon_Payday.webp',
       alt: '',
     },
   },
@@ -1602,7 +1602,7 @@ export const importedModules = [
     summary:
       'Adds four round burst fire mode to weapon\nIncreases damage when this fire mode is selected',
     icon: {
-      src: '/images/games/void-breaker/modules/T_UI_Icon_BurstFireQuad.png',
+      src: '/images/games/void-breaker/modules/T_UI_Icon_BurstFireQuad.webp',
       alt: '',
     },
     moduleEffects: [
@@ -1619,7 +1619,7 @@ export const importedModules = [
     summary:
       'Adds three round burst fire mode to weapon\nIncreases damage when this fire mode is selected',
     icon: {
-      src: '/images/games/void-breaker/modules/T_UI_Icon_BurstFireTriple.png',
+      src: '/images/games/void-breaker/modules/T_UI_Icon_BurstFireTriple.webp',
       alt: '',
     },
     moduleEffects: [
@@ -1636,7 +1636,7 @@ export const importedModules = [
     summary:
       'An energy projectile with low gravity and a slight damage increase',
     icon: {
-      src: '/images/games/void-breaker/modules/T_UI_Icon_Plasma.png',
+      src: '/images/games/void-breaker/modules/T_UI_Icon_Plasma.webp',
       alt: '',
     },
   },
@@ -1647,7 +1647,7 @@ export const importedModules = [
     summary:
       'Magazine size increases relative to a decreasing resolution setting',
     icon: {
-      src: '/images/games/void-breaker/modules/T_UI_Icon_Potato.png',
+      src: '/images/games/void-breaker/modules/T_UI_Icon_Potato.webp',
       alt: '',
     },
   },
@@ -1657,7 +1657,7 @@ export const importedModules = [
     type: 'Weapon Mod',
     summary: 'Do not consume ammo when stationary',
     icon: {
-      src: '/images/games/void-breaker/modules/T_UI_Icon_Predator.png',
+      src: '/images/games/void-breaker/modules/T_UI_Icon_Predator.webp',
       alt: '',
     },
     moduleEffects: [
@@ -1673,7 +1673,7 @@ export const importedModules = [
     type: 'Weapon Mod',
     summary: 'Damage increased the closer you are to the target',
     icon: {
-      src: '/images/games/void-breaker/modules/T_UI_Icon_Proximity.png',
+      src: '/images/games/void-breaker/modules/T_UI_Icon_Proximity.webp',
       alt: '',
     },
   },
@@ -1683,7 +1683,7 @@ export const importedModules = [
     type: 'Ability Mod',
     summary: 'Destroys objects around you',
     icon: {
-      src: '/images/games/void-breaker/modules/T_UI_Icon_Destruction.png',
+      src: '/images/games/void-breaker/modules/T_UI_Icon_Destruction.webp',
       alt: '',
     },
   },
@@ -1693,7 +1693,7 @@ export const importedModules = [
     type: 'Fire Mode',
     summary: 'Adds pump-action fire mode to weapon',
     icon: {
-      src: '/images/games/void-breaker/modules/T_UI_FireMode_PumpShot.png',
+      src: '/images/games/void-breaker/modules/T_UI_FireMode_PumpShot.webp',
       alt: '',
     },
   },
@@ -1703,7 +1703,7 @@ export const importedModules = [
     type: 'Weapon Mod',
     summary: 'Projectiles are surrounded by a damaging sphere',
     icon: {
-      src: '/images/games/void-breaker/modules/T_UI_Icon_RadiantSphere.png',
+      src: '/images/games/void-breaker/modules/T_UI_Icon_RadiantSphere.webp',
       alt: '',
     },
   },
@@ -1713,7 +1713,7 @@ export const importedModules = [
     type: 'Weapon Mod',
     summary: 'Fire rate increases the longer the trigger is held',
     icon: {
-      src: '/images/games/void-breaker/modules/T_UI_Icon_RevvedUp.png',
+      src: '/images/games/void-breaker/modules/T_UI_Icon_RevvedUp.webp',
       alt: '',
     },
     moduleEffects: [
@@ -1733,7 +1733,7 @@ export const importedModules = [
     type: 'Projectile Mod',
     summary: 'Spinning projectile that will ricochet to additional enemies',
     icon: {
-      src: '/images/games/void-breaker/modules/T_UI_Icon_Blade.png',
+      src: '/images/games/void-breaker/modules/T_UI_Icon_Blade.webp',
       alt: '',
     },
   },
@@ -1744,7 +1744,7 @@ export const importedModules = [
     summary:
       'Opens any slots in a three slot vicinity to the right of this slot',
     icon: {
-      src: '/images/games/void-breaker/modules/T_UI_Icon_RightInvoker.png',
+      src: '/images/games/void-breaker/modules/T_UI_Icon_RightInvoker.webp',
       alt: '',
     },
   },
@@ -1755,7 +1755,7 @@ export const importedModules = [
     summary:
       'Adds additional execution to the modification in the adjacent right slot.',
     icon: {
-      src: '/images/games/void-breaker/modules/T_UI_Icon_RightSlotRepeater.png',
+      src: '/images/games/void-breaker/modules/T_UI_Icon_RightSlotRepeater.webp',
       alt: '',
     },
   },
@@ -1766,7 +1766,7 @@ export const importedModules = [
     summary:
       'Adds additional execution to the modification in the adjacent right slot. Disables two adjacent slots',
     icon: {
-      src: '/images/games/void-breaker/modules/T_UI_Icon_RightSlotRepeaterMin.png',
+      src: '/images/games/void-breaker/modules/T_UI_Icon_RightSlotRepeaterMin.webp',
       alt: '',
     },
   },
@@ -1776,7 +1776,7 @@ export const importedModules = [
     type: 'Utility Mod',
     summary: 'Enables all slots in the current row',
     icon: {
-      src: '/images/games/void-breaker/modules/T_UI_Icon_RowSlotInvoker.png',
+      src: '/images/games/void-breaker/modules/T_UI_Icon_RowSlotInvoker.webp',
       alt: '',
     },
   },
@@ -1786,7 +1786,7 @@ export const importedModules = [
     type: 'Utility Mod',
     summary: 'Adds additional executions to all slots in the current row',
     icon: {
-      src: '/images/games/void-breaker/modules/T_UI_Icon_RowRepeater.png',
+      src: '/images/games/void-breaker/modules/T_UI_Icon_RowRepeater.webp',
       alt: '',
     },
   },
@@ -1796,7 +1796,7 @@ export const importedModules = [
     type: 'Weapon Mod',
     summary: 'Slighty increases weapon damage, but increases reload time',
     icon: {
-      src: '/images/games/void-breaker/modules/T_UI_Icon_RustedInterior.png',
+      src: '/images/games/void-breaker/modules/T_UI_Icon_RustedInterior.webp',
       alt: '',
     },
   },
@@ -1806,7 +1806,7 @@ export const importedModules = [
     type: 'Projectile Mod',
     summary: 'Fires a barrage projectiles in a grid pattern',
     icon: {
-      src: '/images/games/void-breaker/modules/T_UI_Icon_Scatternet.png',
+      src: '/images/games/void-breaker/modules/T_UI_Icon_Scatternet.webp',
       alt: '',
     },
   },
@@ -1817,7 +1817,7 @@ export const importedModules = [
     summary:
       'Destroying a staggered enemy that has elemental inflictions applied, will explode and spread the leading elemental effect to nearby enemies',
     icon: {
-      src: '/images/games/void-breaker/modules/T_UI_Icon_Atomic.png',
+      src: '/images/games/void-breaker/modules/T_UI_Icon_Atomic.webp',
       alt: '',
     },
   },
@@ -1827,7 +1827,7 @@ export const importedModules = [
     type: 'Ability Mod',
     summary: 'Instantly explode all staggered enemies with a scorch blast',
     icon: {
-      src: '/images/games/void-breaker/modules/T_UI_Icon_ScorchMarkUnit.png',
+      src: '/images/games/void-breaker/modules/T_UI_Icon_ScorchMarkUnit.webp',
       alt: '',
     },
   },
@@ -1837,7 +1837,7 @@ export const importedModules = [
     type: 'Fire Mode',
     summary: 'Weapon fires when you yell into microphone',
     icon: {
-      src: '/images/games/void-breaker/modules/T_UI_Icon_ScreamTrigger.png',
+      src: '/images/games/void-breaker/modules/T_UI_Icon_ScreamTrigger.webp',
       alt: '',
     },
     moduleEffects: [
@@ -1853,7 +1853,7 @@ export const importedModules = [
     type: 'Fire Mode',
     summary: 'Adds semi auto fire mode to weapon',
     icon: {
-      src: '/images/games/void-breaker/modules/T_UI_Icon_SemiAutomatic.png',
+      src: '/images/games/void-breaker/modules/T_UI_Icon_SemiAutomatic.webp',
       alt: '',
     },
   },
@@ -1864,7 +1864,7 @@ export const importedModules = [
     summary:
       'Adds semi-auto fire mode to weapon\nIncreases damage when this fire mode is selected',
     icon: {
-      src: '/images/games/void-breaker/modules/T_UI_Icon_SemiAutomatic.png',
+      src: '/images/games/void-breaker/modules/T_UI_Icon_SemiAutomatic.webp',
       alt: '',
     },
     moduleEffects: [
@@ -1881,7 +1881,7 @@ export const importedModules = [
     summary:
       'Adds semi-auto fire mode to weapon\nIncreases damage when this fire mode is selected',
     icon: {
-      src: '/images/games/void-breaker/modules/T_UI_Icon_SemiAutomatic.png',
+      src: '/images/games/void-breaker/modules/T_UI_Icon_SemiAutomatic.webp',
       alt: '',
     },
     moduleEffects: [
@@ -1897,7 +1897,7 @@ export const importedModules = [
     type: 'Fire Mode',
     summary: 'Adds semi-auto fire mode to weapon',
     icon: {
-      src: '/images/games/void-breaker/modules/T_UI_Icon_SemiAutomatic.png',
+      src: '/images/games/void-breaker/modules/T_UI_Icon_SemiAutomatic.webp',
       alt: '',
     },
   },
@@ -1907,7 +1907,7 @@ export const importedModules = [
     type: 'Fire Mode',
     summary: 'Adds semi-auto fire mode to weapon',
     icon: {
-      src: '/images/games/void-breaker/modules/T_UI_Icon_SemiAutomatic.png',
+      src: '/images/games/void-breaker/modules/T_UI_Icon_SemiAutomatic.webp',
       alt: '',
     },
   },
@@ -1917,7 +1917,7 @@ export const importedModules = [
     type: 'Digisword Mod',
     summary: 'Melee will have a chance to apply laceration to enemies',
     icon: {
-      src: '/images/games/void-breaker/modules/T_UI_Icon_SerratedEdge.png',
+      src: '/images/games/void-breaker/modules/T_UI_Icon_SerratedEdge.webp',
       alt: '',
     },
   },
@@ -1927,7 +1927,7 @@ export const importedModules = [
     type: 'Body Mod',
     summary: 'Destruction debris has a chance to apply laceration to enemies',
     icon: {
-      src: '/images/games/void-breaker/modules/T_UI_Icon_SharpDebris.png',
+      src: '/images/games/void-breaker/modules/T_UI_Icon_SharpDebris.webp',
       alt: '',
     },
   },
@@ -1938,7 +1938,7 @@ export const importedModules = [
     summary:
       'Produces a number of homing projectiles relative to motion blur intensity setting',
     icon: {
-      src: '/images/games/void-breaker/modules/T_UI_Icon_Sickness.png',
+      src: '/images/games/void-breaker/modules/T_UI_Icon_Sickness.webp',
       alt: '',
     },
   },
@@ -1948,7 +1948,7 @@ export const importedModules = [
     type: 'Optic Mod',
     summary: 'Adds a small floating red dot sight to weapon.',
     icon: {
-      src: '/images/games/void-breaker/modules/T_Icon_Opticx1_Type2.png',
+      src: '/images/games/void-breaker/modules/T_Icon_Opticx1_Type2.webp',
       alt: '',
     },
   },
@@ -1959,7 +1959,7 @@ export const importedModules = [
     summary:
       'Increases weapon damage during, and a short duration after wall running',
     icon: {
-      src: '/images/games/void-breaker/modules/T_UI_Skirmisher.png',
+      src: '/images/games/void-breaker/modules/T_UI_Skirmisher.webp',
       alt: '',
     },
     moduleEffects: [
@@ -1976,7 +1976,7 @@ export const importedModules = [
     summary:
       'Greatly increases weapon damage during, and a short duration after wall running',
     icon: {
-      src: '/images/games/void-breaker/modules/T_UI_SkirmisherPlus.png',
+      src: '/images/games/void-breaker/modules/T_UI_SkirmisherPlus.webp',
       alt: '',
     },
     moduleEffects: [
@@ -1992,7 +1992,7 @@ export const importedModules = [
     type: 'Weapon Mod',
     summary: 'Projectiles will fire from the sky instead of from weapon',
     icon: {
-      src: '/images/games/void-breaker/modules/T_UI_Icon_SkyFire.png',
+      src: '/images/games/void-breaker/modules/T_UI_Icon_SkyFire.webp',
       alt: '',
     },
   },
@@ -2003,7 +2003,7 @@ export const importedModules = [
     summary:
       'Adds four round burst fire mode to weapon\nIncreases damage when this fire mode is selected',
     icon: {
-      src: '/images/games/void-breaker/modules/T_UI_Icon_BurstFireQuad.png',
+      src: '/images/games/void-breaker/modules/T_UI_Icon_BurstFireQuad.webp',
       alt: '',
     },
     moduleEffects: [
@@ -2020,7 +2020,7 @@ export const importedModules = [
     summary:
       'Adds three round burst fire mode to weapon\nIncreases damage when this fire mode is selected',
     icon: {
-      src: '/images/games/void-breaker/modules/T_UI_Icon_BurstFireTriple.png',
+      src: '/images/games/void-breaker/modules/T_UI_Icon_BurstFireTriple.webp',
       alt: '',
     },
     moduleEffects: [
@@ -2037,7 +2037,7 @@ export const importedModules = [
     summary:
       'A projectile that has a short life, fizzling out into a burst of sparks',
     icon: {
-      src: '/images/games/void-breaker/modules/T_UI_Icon_Spark.png',
+      src: '/images/games/void-breaker/modules/T_UI_Icon_Spark.webp',
       alt: '',
     },
   },
@@ -2047,7 +2047,7 @@ export const importedModules = [
     type: 'Utility Mod',
     summary: 'Enable all disabled slots that surround this slot',
     icon: {
-      src: '/images/games/void-breaker/modules/T_UI_Icon_SphereInvoker.png',
+      src: '/images/games/void-breaker/modules/T_UI_Icon_SphereInvoker.webp',
       alt: '',
     },
   },
@@ -2058,7 +2058,7 @@ export const importedModules = [
     summary:
       'Enable all slots that surround this slot\nAdds additional excecution to all slots that surround this slot',
     icon: {
-      src: '/images/games/void-breaker/modules/T_UI_Icon_SphereInvoker.png',
+      src: '/images/games/void-breaker/modules/T_UI_Icon_SphereInvoker.webp',
       alt: '',
     },
   },
@@ -2068,7 +2068,7 @@ export const importedModules = [
     type: 'Ability Mod',
     summary: 'Strike nearby enemies with lightning',
     icon: {
-      src: '/images/games/void-breaker/modules/T_UI_Icon_Lightning.png',
+      src: '/images/games/void-breaker/modules/T_UI_Icon_Lightning.webp',
       alt: '',
     },
   },
@@ -2079,7 +2079,7 @@ export const importedModules = [
     summary:
       'Weapon trigger will always break, expelling all projectiles at an extremely fast fire rate',
     icon: {
-      src: '/images/games/void-breaker/modules/T_UI_Icon_Stuck.png',
+      src: '/images/games/void-breaker/modules/T_UI_Icon_Stuck.webp',
       alt: '',
     },
   },
@@ -2090,7 +2090,7 @@ export const importedModules = [
     summary:
       'Regular hits deal greatly reduced damage. Critical hits deal +400% damage.',
     icon: {
-      src: '/images/games/void-breaker/modules/T_UI_SWAT.png',
+      src: '/images/games/void-breaker/modules/T_UI_SWAT.webp',
       alt: '',
     },
     moduleEffects: [
@@ -2107,7 +2107,7 @@ export const importedModules = [
     summary:
       'Throwing knife that deals high damage and extremely high critical damage',
     icon: {
-      src: '/images/games/void-breaker/modules/T_UI_Icon_ThrowingKnife.png',
+      src: '/images/games/void-breaker/modules/T_UI_Icon_ThrowingKnife.webp',
       alt: '',
     },
   },
@@ -2117,7 +2117,7 @@ export const importedModules = [
     type: 'Body Mod',
     summary: 'Sldiing generates a trail of fire',
     icon: {
-      src: '/images/games/void-breaker/modules/T_UI_Icon_Trailblazer.png',
+      src: '/images/games/void-breaker/modules/T_UI_Icon_Trailblazer.webp',
       alt: '',
     },
   },
@@ -2127,7 +2127,7 @@ export const importedModules = [
     type: 'Weapon Mod',
     summary: 'Increased damage the longer you wait between shots',
     icon: {
-      src: '/images/games/void-breaker/modules/T_UI_TriggerDiscipline.png',
+      src: '/images/games/void-breaker/modules/T_UI_TriggerDiscipline.webp',
       alt: '',
     },
   },
@@ -2137,7 +2137,7 @@ export const importedModules = [
     type: 'Utility Mod',
     summary: 'Opens any slots in a three slot vicinity upwards from this slot',
     icon: {
-      src: '/images/games/void-breaker/modules/T_UI_Icon_UpInvoker.png',
+      src: '/images/games/void-breaker/modules/T_UI_Icon_UpInvoker.webp',
       alt: '',
     },
   },
@@ -2148,7 +2148,7 @@ export const importedModules = [
     summary:
       'Adds additional execution to the modification in the adjacent up slot.',
     icon: {
-      src: '/images/games/void-breaker/modules/T_UI_Icon_UpSlotRepeater.png',
+      src: '/images/games/void-breaker/modules/T_UI_Icon_UpSlotRepeater.webp',
       alt: '',
     },
   },
@@ -2159,7 +2159,7 @@ export const importedModules = [
     summary:
       'Adds additional execution to the modification in the adjacent up slot. Disables two adjacent slots',
     icon: {
-      src: '/images/games/void-breaker/modules/T_UI_Icon_UpSlotRepeaterMin.png',
+      src: '/images/games/void-breaker/modules/T_UI_Icon_UpSlotRepeaterMin.webp',
       alt: '',
     },
   },
@@ -2169,7 +2169,7 @@ export const importedModules = [
     type: 'Weapon Mod',
     summary: 'Clamps projectile velocity to a low value',
     icon: {
-      src: '/images/games/void-breaker/modules/T_UI_Icon_Clamp.png',
+      src: '/images/games/void-breaker/modules/T_UI_Icon_Clamp.webp',
       alt: '',
     },
   },
@@ -2179,7 +2179,7 @@ export const importedModules = [
     type: 'Weapon Mod',
     summary: 'Creates arcs of electricity between two projectiles',
     icon: {
-      src: '/images/games/void-breaker/modules/T_UI_Icon_VoltaicArc.png',
+      src: '/images/games/void-breaker/modules/T_UI_Icon_VoltaicArc.webp',
       alt: '',
     },
   },
@@ -2189,7 +2189,7 @@ export const importedModules = [
     type: 'Body Mod',
     summary: 'Destruction will drop voltaic bombs',
     icon: {
-      src: '/images/games/void-breaker/modules/T_UI_Icon_VoltaicCascade.png',
+      src: '/images/games/void-breaker/modules/T_UI_Icon_VoltaicCascade.webp',
       alt: '',
     },
   },
@@ -2199,7 +2199,7 @@ export const importedModules = [
     type: 'Body Mod',
     summary: 'Objects thrown with gravity tether will inflict electricity',
     icon: {
-      src: '/images/games/void-breaker/modules/T_UI_Icon_VoltaicTether.png',
+      src: '/images/games/void-breaker/modules/T_UI_Icon_VoltaicTether.webp',
       alt: '',
     },
   },
@@ -2209,7 +2209,7 @@ export const importedModules = [
     type: 'Body Mod',
     summary: 'Sliding generates a trail of electricity damage',
     icon: {
-      src: '/images/games/void-breaker/modules/T_UI_Icon_VoltaicTrail.png',
+      src: '/images/games/void-breaker/modules/T_UI_Icon_VoltaicTrail.webp',
       alt: '',
     },
   },
@@ -2219,7 +2219,7 @@ export const importedModules = [
     type: 'Weapon Mod',
     summary: 'Slight chance to inflict electricity damage',
     icon: {
-      src: '/images/games/void-breaker/modules/T_UI_Icon_Voltburst.png',
+      src: '/images/games/void-breaker/modules/T_UI_Icon_Voltburst.webp',
       alt: '',
     },
   },
@@ -2229,7 +2229,7 @@ export const importedModules = [
     type: 'Body Mod',
     summary: 'Initiating a wall run will reset dash cooldown',
     icon: {
-      src: '/images/games/void-breaker/modules/T_UI_Icon_WallChain.png',
+      src: '/images/games/void-breaker/modules/T_UI_Icon_WallChain.webp',
       alt: '',
     },
   },
@@ -2239,7 +2239,7 @@ export const importedModules = [
     type: 'Weapon Mod',
     summary: 'Projectile will ricochet off walls',
     icon: {
-      src: '/images/games/void-breaker/modules/T_Item_AddBounce.png',
+      src: '/images/games/void-breaker/modules/T_Item_AddBounce.webp',
       alt: '',
     },
   },
@@ -2250,7 +2250,7 @@ export const importedModules = [
     summary:
       'Enemies hit by gravity tethered objects will be struck by lightning',
     icon: {
-      src: '/images/games/void-breaker/modules/T_UI_ZeusStrike.png',
+      src: '/images/games/void-breaker/modules/T_UI_ZeusStrike.webp',
       alt: '',
     },
   },

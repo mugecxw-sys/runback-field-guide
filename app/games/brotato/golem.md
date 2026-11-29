@@ -17,7 +17,7 @@ The current tested character screen shows:
 
 That combination gives Golem a clear identity: build enough durability to survive each wave, but do not mistake durability for infinite safety.
 
-![Golem selected with Rock showing Max HP and Armor scaling and no-healing trait](GOL-01.png)
+![Golem selected with Rock showing Max HP and Armor scaling and no-healing trait](GOL-01.webp)
 
 *Golem selected with Rock for the tested Danger 0 run. The current character screen shows the Max HP and Armor scaling, below-50%-HP bonuses, and the no-healing rule.*
 
@@ -90,7 +90,7 @@ The recorded Wave 3 stats were:
 - Attack Speed: 5%
 - Speed: -4%
 
-![Golem Wave 3 shop with three Rocks in the tested Danger 0 run](GOL-02.png)
+![Golem Wave 3 shop with three Rocks in the tested Danger 0 run](GOL-02.webp)
 
 *Wave 3 shop in the tested run. The loadout had naturally reached three Rocks without requiring a perfect six-Rock setup.*
 
@@ -115,7 +115,7 @@ But the weapon bar had also changed.
 
 The run had six weapons, yet only two were Rocks.
 
-![Golem Wave 8 shop with a mixed six weapon loadout and two Rocks](GOL-03.png)
+![Golem Wave 8 shop with a mixed six weapon loadout and two Rocks](GOL-03.webp)
 
 *Wave 8 shop snapshot. The loadout had expanded to 6/6 weapons but only two were Rocks; the run had 85 Max HP, 7 Armor, 16 Melee Damage, 25% Attack Speed and -4% Speed.*
 

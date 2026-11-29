@@ -12,7 +12,7 @@ Snake and Scared Sausage also support burn-focused play. Snake helps burning spr
 
 Those Mage and Taser mechanics come from the cited references; this run did not isolate or measure them.
 
-![Mage selected with Taser on Danger 0](BRT-MAGE-01.png)
+![Mage selected with Taser on Danger 0](BRT-MAGE-01.webp)
 
 *Mage selected with Taser for the tested Danger 0 run. The character screen also shows Mage's Elemental focus and starting Snake and Scared Sausage.*
 
@@ -69,7 +69,7 @@ Do not waste large amounts of money trying to force six identical weapons as qui
 
 The goal is to establish a functioning weapon set, not reproduce one exact screenshot.
 
-![Mage beginning the tested Danger 0 Taser run](BRT-MAGE-02.png)
+![Mage beginning the tested Danger 0 Taser run](BRT-MAGE-02.webp)
 
 *Mage beginning the tested Danger 0 Taser run in Wave 1.*
 
@@ -104,7 +104,7 @@ Keep moving and avoid letting several groups close around Mage at once.
 
 Taser's ability to pressure several enemies and slow targets can help create room, but it does not make Mage durable.
 
-![Mage fighting with multiple Tasers in Wave 9](BRT-MAGE-04.png)
+![Mage fighting with multiple Tasers in Wave 9](BRT-MAGE-04.webp)
 
 *Wave 9 of the tested run. Enemy pressure had increased enough that movement and spacing were becoming important.*
 
@@ -146,7 +146,7 @@ By the final Wave 9 record, the setup had:
 
 That is a useful warning against continuing to invest only in damage.
 
-![Wave 8 stats showing strong Elemental investment but thin defenses](BRT-MAGE-03.png)
+![Wave 8 stats showing strong Elemental investment but thin defenses](BRT-MAGE-03.webp)
 
 *Wave 8, Level 10. Elemental Damage had reached 20, but the build still had only 22 Max HP and 0 Armor.*
 

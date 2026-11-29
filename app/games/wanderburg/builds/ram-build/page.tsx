@@ -80,7 +80,7 @@ function VideoFigure() {
         controls
         playsInline
         preload="none"
-        poster={imageBase + 'ram-boost-hit.png'}
+        poster={imageBase + 'ram-boost-hit.webp'}
         className="block h-auto w-full max-w-full rounded-xl border border-[var(--neutral-edge)]/15"
         aria-label="Boost in, land the RAM hit, and keep moving"
       >
@@ -117,7 +117,7 @@ export default function WanderburgRamBuild() {
         <Section title="Quick Setup">
           <p>Build around <strong className="text-[var(--heading)]">RAM + Boost speed + support damage</strong>. RAM creates the impact moments; other Modules keep contributing while you reposition.</p>
           <p>RAM by itself did not feel comfortable as the only early damage source. Plan for another damage source while RAM is cooling down, and treat the collision as one part of the setup rather than a move to repeat continuously.</p>
-          <BeginnerGuideFigure src={imageBase + 'ram-loadout.png'} alt="Wanderburg RAM build starting loadout with Spiderburg and Duelist" caption="Tested RAM setup with Spiderburg, Duelist, Carpenters, RAM and Bumper." width={2553} height={1321} />
+          <BeginnerGuideFigure src={imageBase + 'ram-loadout.webp'} alt="Wanderburg RAM build starting loadout with Spiderburg and Duelist" caption="Tested RAM setup with Spiderburg, Duelist, Carpenters, RAM and Bumper." width={2553} height={1321} />
         </Section>
 
         <Section title="Boost Before You Hit">
@@ -125,7 +125,7 @@ export default function WanderburgRamBuild() {
           <p>Create space, line Spiderburg up with the target, Boost into it, then leave immediately and reset your angle. Do not keep driving into the target at close range.</p>
           <p>Before committing, check that you have room to approach and a way to move clear afterward. If the vehicle is already boxed in, creating distance is more important than forcing a collision. A missed line can leave you surrounded, so take the next opening instead of lingering for another contact hit.</p>
           <VideoFigure />
-          <BeginnerGuideFigure src={imageBase + 'ram-boost-hit.png'} alt="Wanderburg Spiderburg RAM boost collision with an ordinary enemy" caption="A boosted RAM collision during the tested run." width={2428} height={1359} />
+          <BeginnerGuideFigure src={imageBase + 'ram-boost-hit.webp'} alt="Wanderburg Spiderburg RAM boost collision with an ordinary enemy" caption="A boosted RAM collision during the tested run." width={2428} height={1359} />
         </Section>
 
         <Section title="Do Not Stay in the Crowd">
@@ -142,7 +142,7 @@ export default function WanderburgRamBuild() {
         <Section title="Add Automatic Damage">
           <p>RAM alone was not comfortable as the only early damage source. A useful Top Module can keep dealing damage while you make space, turn, or wait for another collision. The specific Top Module is flexible: take a useful option instead of forcing a fixed pick.</p>
           <p>Dash worked very well in the tested Back slot because its speed supported the Boost collision pattern. It is useful, not mandatory.</p>
-          <BeginnerGuideFigure src={imageBase + 'ram-mid-run.png'} alt="Wanderburg RAM build mid-run Module setup" caption="Mid-run RAM setup with support Modules handling damage between collisions." width={2431} height={1365} />
+          <BeginnerGuideFigure src={imageBase + 'ram-mid-run.webp'} alt="Wanderburg RAM build mid-run Module setup" caption="Mid-run RAM setup with support Modules handling damage between collisions." width={2431} height={1365} />
         </Section>
 
         <Section title="RAM Works Better on Bigger Targets">
@@ -154,8 +154,8 @@ export default function WanderburgRamBuild() {
           <p>A direct Boost collision against a boss can be worthwhile when the angle is good and the boss has an attack opening. Wait for the opening, Boost in, land the hit, and leave. Do not stay beside the boss waiting for another attack.</p>
           <p>Boss attacks differ, so one timing rule does not fit every fight. The tested run used the same basic hit-and-run pattern against both early and later bosses.</p>
           <p>Read the current attack before choosing the approach: a clean angle is not enough if the boss is still attacking into your path. If no safe opening is available, keep moving and wait. After the collision, use the space you created to reset rather than turning back immediately.</p>
-          <BeginnerGuideFigure src={imageBase + 'ram-first-boss.png'} alt="Wanderburg RAM build first boss collision" caption="RAM collision against the first boss." width={2418} height={1368} />
-          <BeginnerGuideFigure src={imageBase + 'ram-second-boss.png'} alt="Wanderburg boosted RAM collision against a later boss" caption="A boosted collision against a later boss." width={2430} height={1345} />
+          <BeginnerGuideFigure src={imageBase + 'ram-first-boss.webp'} alt="Wanderburg RAM build first boss collision" caption="RAM collision against the first boss." width={2418} height={1368} />
+          <BeginnerGuideFigure src={imageBase + 'ram-second-boss.webp'} alt="Wanderburg boosted RAM collision against a later boss" caption="A boosted collision against a later boss." width={2430} height={1345} />
         </Section>
 
         <Section title="Carpenters Help With Chip Damage">
@@ -169,7 +169,7 @@ export default function WanderburgRamBuild() {
 
         <Section title="Tested Result">
           <p>The tested Spiderburg and Duelist run cleared successfully. The final screenshot showed Vehicle Tier 4, Upgrade Level 39, RAM Level 19, Max HP 470, Max Speed 32.0, Max Nitro 140 and Rotation Speed 16.0.</p>
-          <BeginnerGuideFigure src={imageBase + 'ram-final-stats.png'} alt="Wanderburg RAM build final stats and Modules" caption="Final tested RAM setup before the last boss." width={2437} height={1374} />
+          <BeginnerGuideFigure src={imageBase + 'ram-final-stats.webp'} alt="Wanderburg RAM build final stats and Modules" caption="Final tested RAM setup before the last boss." width={2437} height={1374} />
           <p>The main lesson: build speed, keep support damage running, land one strong hit, then get out.</p>
         </Section>
       </article>

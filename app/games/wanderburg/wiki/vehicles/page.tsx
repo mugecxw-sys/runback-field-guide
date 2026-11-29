@@ -65,7 +65,7 @@ if (vehicles.length !== 3 || new Set(vehicles.map((vehicle) => vehicle.name)).si
 
 function vehicleImage(vehicle: Vehicle) {
   return {
-    src: `/images/games/wanderburg/vehicles/${vehicle.file}.png`,
+    src: `/images/games/wanderburg/vehicles/${vehicle.file}.webp`,
     alt: `Wanderburg Early Access 0.9.14 ${vehicle.name} vehicle`,
   };
 }
@@ -87,7 +87,7 @@ function VehicleDatabase() {
         </div>
         <figure className="mt-6 max-w-[954px] border border-[var(--neutral-edge)]/10 bg-[var(--surface)] p-3">
           <Image
-            src="/images/games/wanderburg/vehicles/vehicles-list-0.9.14.png"
+            src="/images/games/wanderburg/vehicles/vehicles-list-0.9.14.webp"
             alt="Wanderburg 0.9.14 Vehicle selection showing Spiderburg, Tankenburg and Wanderturm"
             width={954}
             height={226}

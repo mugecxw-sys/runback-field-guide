@@ -38,7 +38,7 @@
         "name": "APEX SURGE",
         "description": "Increased chance for apex enemy variant to spawn",
         "thumbnail": "T_UI_Icon_Combat_Apex",
-        "thumbnail_image": "12_images/ui/Icons/T_UI_Icon_Combat_Apex.png",
+        "thumbnail_image": "12_images/ui/Icons/T_UI_Icon_Combat_Apex.webp",
         "Tag": "ApexSurge",
         "ChaosRating": 2
       }
@@ -222,7 +222,7 @@
         "name": "STACK THROTTLE",
         "description": "Max elemental stacks reduced by half",
         "thumbnail": "T_UI_Icon_Fire",
-        "thumbnail_image": "12_images/ui/Icons/T_UI_Icon_Fire.png",
+        "thumbnail_image": "12_images/ui/Icons/T_UI_Icon_Fire.webp",
         "Tag": "StackThrottle",
         "ChaosRating": 2
       }
@@ -517,8 +517,8 @@
       "width": 512,
       "height": 512
     },
-    "12_images/ui/Icons/T_UI_Icon_Combat_Apex.png": {
-      "src": "/games/void-breaker/chaos/T_UI_Icon_Combat_Apex.png",
+    "12_images/ui/Icons/T_UI_Icon_Combat_Apex.webp": {
+      "src": "/games/void-breaker/chaos/T_UI_Icon_Combat_Apex.webp",
       "width": 512,
       "height": 512
     },
@@ -582,8 +582,8 @@
       "width": 512,
       "height": 512
     },
-    "12_images/ui/Icons/T_UI_Icon_Fire.png": {
-      "src": "/games/void-breaker/chaos/T_UI_Icon_Fire.png",
+    "12_images/ui/Icons/T_UI_Icon_Fire.webp": {
+      "src": "/games/void-breaker/chaos/T_UI_Icon_Fire.webp",
       "width": 128,
       "height": 128
     },
@@ -820,9 +820,9 @@
       "asset": "DA_DIFF_ApexSurge",
       "source": "13_additional_data/difficulty_modifiers.json#/entries/2/thumbnail_image",
       "rawField": "thumbnail_image",
-      "rawValue": "12_images/ui/Icons/T_UI_Icon_Combat_Apex.png",
+      "rawValue": "12_images/ui/Icons/T_UI_Icon_Combat_Apex.webp",
       "displayValue": {
-        "src": "/games/void-breaker/chaos/T_UI_Icon_Combat_Apex.png",
+        "src": "/games/void-breaker/chaos/T_UI_Icon_Combat_Apex.webp",
         "width": 512,
         "height": 512
       },
@@ -1912,9 +1912,9 @@
       "asset": "DA_DIFF_StackThrottle",
       "source": "13_additional_data/difficulty_modifiers.json#/entries/15/thumbnail_image",
       "rawField": "thumbnail_image",
-      "rawValue": "12_images/ui/Icons/T_UI_Icon_Fire.png",
+      "rawValue": "12_images/ui/Icons/T_UI_Icon_Fire.webp",
       "displayValue": {
-        "src": "/games/void-breaker/chaos/T_UI_Icon_Fire.png",
+        "src": "/games/void-breaker/chaos/T_UI_Icon_Fire.webp",
         "width": 128,
         "height": 128
       },

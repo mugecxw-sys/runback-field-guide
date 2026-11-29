@@ -1,3 +1,4 @@
+import { warhammerReleasePaths } from '@/lib/game-hub-v1/warhammer-release';
 import { voidBreakerReleasePaths } from '@/lib/game-hub-v1/void-breaker-release';
 import type { MetadataRoute } from 'next';
 import {
@@ -229,6 +230,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
       url: `${siteUrl}/guides/${guide.slug}`,
       lastModified: guideSortDate(guide),
       changeFrequency: 'weekly' as const,
+      priority: 0.8,
+    })),
+    ...warhammerReleasePaths.map((pathname) => ({
+      url: siteUrl + pathname,
+      lastModified: '2026-11-21T00:00:00.000Z',
+      changeFrequency: 'monthly' as const,
       priority: 0.8,
     })),
   ];

@@ -75,7 +75,7 @@ function VideoFigure() {
         controls
         playsInline
         preload="none"
-        poster={imageBase + 'friendly-units-mid-run.png'}
+        poster={imageBase + 'friendly-units-mid-run.webp'}
         className="block h-auto w-full max-w-full rounded-xl border border-[var(--neutral-edge)]/15"
         aria-label="Running Shoes friendly units follow while boosting"
       >
@@ -122,7 +122,7 @@ export default function WanderburgFriendlyUnitsBuild() {
           <p><strong>Barracks upgrades → Side Barracks → support Modules</strong></p>
           <p>Empress gives <strong>100% more friendly units</strong> at the cost of <strong>30% speed</strong>.</p>
           <p>The extra units were worth the slower vehicle in this run.</p>
-          <BeginnerGuideFigure src={imageBase + 'friendly-units-loadout.png'} alt="Wanderburg friendly units build with Wanderturm and Empress" caption="Tested setup with Wanderturm, Empress, Front Barracks and Running Shoes." width={2550} height={1306} />
+          <BeginnerGuideFigure src={imageBase + 'friendly-units-loadout.webp'} alt="Wanderburg friendly units build with Wanderturm and Empress" caption="Tested setup with Wanderturm, Empress, Front Barracks and Running Shoes." width={2550} height={1306} />
         </Section>
 
         <Section title="Upgrade Front Barracks First">
@@ -137,7 +137,7 @@ export default function WanderburgFriendlyUnitsBuild() {
           <p>Once Side Barracks appeared, it was an easy pick.</p>
           <p>If you are already building around friendly units, Front Barracks and Side Barracks work well together and give the army enough damage to carry most fights.</p>
           <p>Do not waste several rerolls trying to force it, but take it when the opportunity makes sense.</p>
-          <BeginnerGuideFigure src={imageBase + 'friendly-units-side-barracks.png'} alt="Wanderburg Side Barracks Module choice" caption="Side Barracks adds a second major source of friendly units." width={2361} height={1329} />
+          <BeginnerGuideFigure src={imageBase + 'friendly-units-side-barracks.webp'} alt="Wanderburg Side Barracks Module choice" caption="Side Barracks adds a second major source of friendly units." width={2361} height={1329} />
         </Section>
 
         <Section title="Drive While the Army Fights">
@@ -147,7 +147,7 @@ export default function WanderburgFriendlyUnitsBuild() {
           <ul className="list-disc space-y-1 pl-6"><li>positioning</li><li>avoiding damage</li><li>keeping the vehicle moving</li></ul>
           <p>With several enemy groups nearby, units sometimes split between targets.</p>
           <p>That became less important later because upgraded Barracks units killed weaker enemies quickly.</p>
-          <BeginnerGuideFigure src={imageBase + 'friendly-units-mid-run.png'} alt="Wanderburg friendly units build during a mid-run fight" caption="Upgraded Barracks can put a large army on the field." width={2361} height={1327} />
+          <BeginnerGuideFigure src={imageBase + 'friendly-units-mid-run.webp'} alt="Wanderburg friendly units build during a mid-run fight" caption="Upgraded Barracks can put a large army on the field." width={2361} height={1327} />
         </Section>
 
         <Section title="Running Shoes Helps Units Keep Up">
@@ -178,7 +178,7 @@ export default function WanderburgFriendlyUnitsBuild() {
           <p>By the middle and late game, the army already had enough damage that active abilities were extra pressure rather than the thing keeping the build alive.</p>
           <p>The slower movement from Empress mattered more than unit targeting.</p>
           <p>Keep space around Wanderturm and let the army stay on the boss.</p>
-          <BeginnerGuideFigure src={imageBase + 'friendly-units-first-boss.png'} alt="Wanderburg friendly units build fighting the first boss" caption="Friendly units keep attacking while the player focuses on driving." width={2353} height={1320} />
+          <BeginnerGuideFigure src={imageBase + 'friendly-units-first-boss.webp'} alt="Wanderburg friendly units build fighting the first boss" caption="Friendly units keep attacking while the player focuses on driving." width={2353} height={1320} />
         </Section>
 
         <Section title="Tested Result">
@@ -186,7 +186,7 @@ export default function WanderburgFriendlyUnitsBuild() {
           <p>The final setup used <strong>Front Barracks, Side Barracks and Companion</strong> as the friendly-unit core.</p>
           <p>The useful rule for this build is straightforward:</p>
           <p><strong>upgrade the army first and spend your attention on driving.</strong></p>
-          <BeginnerGuideFigure src={imageBase + 'friendly-units-final-build.png'} alt="Wanderburg friendly units build final Module setup" caption="Late-run setup with Front Barracks, Side Barracks and Companion." width={2359} height={1320} />
+          <BeginnerGuideFigure src={imageBase + 'friendly-units-final-build.webp'} alt="Wanderburg friendly units build final Module setup" caption="Late-run setup with Front Barracks, Side Barracks and Companion." width={2359} height={1320} />
         </Section>
       </article>
     </GameWikiArticleLayout>

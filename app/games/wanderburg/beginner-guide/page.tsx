@@ -85,7 +85,7 @@ export default function WanderburgBeginnerGuide() {
           'Keep some Nitro for getting out of trouble.',
           'Do not fill every slot just because you can.',
         ]} />
-        <BeginnerGuideFigure src={imageBase + 'beginner-loadout.png'} alt="Wanderburg 0.9.14 beginner test loadout with Wanderturm and Archer Tower" caption="Beginner test loadout: Wanderturm, Norbert The Normal, Archer Crew, Archer Tower and Repair Wrench. This run used an unlocked profile." width={imageDimensions.width} height={imageDimensions.height} />
+        <BeginnerGuideFigure src={imageBase + 'beginner-loadout.webp'} alt="Wanderburg 0.9.14 beginner test loadout with Wanderturm and Archer Tower" caption="Beginner test loadout: Wanderturm, Norbert The Normal, Archer Crew, Archer Tower and Repair Wrench. This run used an unlocked profile." width={imageDimensions.width} height={imageDimensions.height} />
 
         <BeginnerGuideStep number="01" title="Build Around One Main Module">
           <p className="leading-8 text-[var(--body)]">For this run, Archer Tower was the main Module.</p>
@@ -94,7 +94,7 @@ export default function WanderburgBeginnerGuide() {
           <p className="mt-4 leading-8 text-[var(--body)]">Cooldown upgrades are especially easy to use early because they help both the automatic attack and the active ability come back faster.</p>
           <p className="mt-4 leading-8 text-[var(--body)]">Once the basic damage feels comfortable, mix in ability upgrades.</p>
           <p className="mt-4 leading-8 text-[var(--body)]">You do not need several equally upgraded weapons in the first few minutes.</p>
-          <BeginnerGuideFigure src={imageBase + 'beginner-first-upgrade.png'} alt="Wanderburg Archer Tower cooldown and ability upgrade choices" caption="An early Archer Tower upgrade choice from the test run." width={2073} height={1161} />
+          <BeginnerGuideFigure src={imageBase + 'beginner-first-upgrade.webp'} alt="Wanderburg Archer Tower cooldown and ability upgrade choices" caption="An early Archer Tower upgrade choice from the test run." width={2073} height={1161} />
           <BeginnerGuideRule>Upgrade what is already working before adding more weapons.</BeginnerGuideRule>
         </BeginnerGuideStep>
 
@@ -104,7 +104,7 @@ export default function WanderburgBeginnerGuide() {
           <ul className="mt-3 list-disc space-y-1 pl-6 leading-7 text-[var(--body)]"><li>1 Side</li><li>1 Top</li><li>1 Front</li><li>1 Back</li></ul>
           <p className="mt-4 leading-8 text-[var(--body)]">Archer Tower uses the Top slot.</p>
           <p className="mt-4 leading-8 text-[var(--body)]">Later, one new-Module choice in this run offered FrontCannon — Front, Force Mage — Front, and Catapult — Back.</p>
-          <BeginnerGuideFigure src={imageBase + 'beginner-module-slot-choice.png'} alt="Wanderburg Module choice showing FrontCannon Force Mage and Catapult slot types" caption="FrontCannon and Force Mage need a Front slot; Catapult uses a Back slot." width={2079} height={1162} />
+          <BeginnerGuideFigure src={imageBase + 'beginner-module-slot-choice.webp'} alt="Wanderburg Module choice showing FrontCannon Force Mage and Catapult slot types" caption="FrontCannon and Force Mage need a Front slot; Catapult uses a Back slot." width={2079} height={1162} />
           <p className="mt-4 leading-8 text-[var(--body)]">A Module has to match an open slot on your Vehicle.</p>
           <p className="mt-4 leading-8 text-[var(--body)]">When you are still learning the controls, a Back Module can be convenient because it can damage enemies following you without making you turn around just to attack them.</p>
           <p className="mt-4 leading-8 text-[var(--body)]">Do not force a specific Module if the run does not offer it.</p>
@@ -140,7 +140,7 @@ export default function WanderburgBeginnerGuide() {
         <BeginnerGuideStep number="07" title="You Do Not Need to Fill Every Slot">
           <p className="leading-8 text-[var(--body)]">A new Module is not automatically better than another upgrade for your main one.</p>
           <p className="mt-4 leading-8 text-[var(--body)]">By the middle of this run, Archer Tower was still doing most of the work. The other Modules only needed to support it.</p>
-          <BeginnerGuideFigure src={imageBase + 'beginner-mid-run.png'} alt="Wanderburg beginner run mid-game Module setup" caption="The mid-run setup still centered on the main Module instead of forcing every slot immediately." width={2071} height={1170} />
+          <BeginnerGuideFigure src={imageBase + 'beginner-mid-run.webp'} alt="Wanderburg beginner run mid-game Module setup" caption="The mid-run setup still centered on the main Module instead of forcing every slot immediately." width={2071} height={1170} />
           <p className="mt-4 leading-8 text-[var(--body)]">If your current damage works, keep improving it.</p>
           <p className="mt-4 leading-8 text-[var(--body)]">Add another Module when it gives you something useful — not just because an empty slot exists.</p>
         </BeginnerGuideStep>
@@ -148,7 +148,7 @@ export default function WanderburgBeginnerGuide() {
         <section aria-labelledby="first-boss" className="mt-9">
           <h2 id="first-boss" className="scroll-mt-24 font-serif text-2xl font-semibold text-[var(--heading)] sm:text-3xl">First Boss</h2>
           <p className="mt-4 leading-8 text-[var(--body)]">By the first boss, the same rules still worked:</p>
-          <BeginnerGuideFigure src={imageBase + 'beginner-first-boss.png'} alt="Wanderburg first boss fight during beginner test run" caption="The first boss fight from the beginner test run." width={2068} height={1170} />
+          <BeginnerGuideFigure src={imageBase + 'beginner-first-boss.webp'} alt="Wanderburg first boss fight during beginner test run" caption="The first boss fight from the beginner test run." width={2068} height={1170} />
           <ul className="mt-4 list-disc space-y-1 pl-6 leading-7 text-[var(--body)]"><li>keep moving</li><li>let automatic attacks keep dealing damage</li><li>use the active ability when there is a good target</li><li>keep Nitro available for repositioning</li></ul>
           <p className="mt-4 leading-8 text-[var(--body)]">You do not need a complicated boss build for your first run.</p>
         </section>

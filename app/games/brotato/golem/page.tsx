@@ -15,9 +15,9 @@ const sources = [
   'https://store.steampowered.com/news/app/1942280',
 ];
 const images = {
-  'GOL-01.png': { width: 1947, height: 1089, alt: 'Golem selected with Rock showing Max HP and Armor scaling and no-healing trait' },
-  'GOL-02.png': { width: 1938, height: 1081, alt: 'Golem Wave 3 shop with three Rocks in the tested Danger 0 run' },
-  'GOL-03.png': { width: 1950, height: 1092, alt: 'Golem Wave 8 shop with a mixed six weapon loadout and two Rocks' },
+  'GOL-01.webp': { width: 1947, height: 1089, alt: 'Golem selected with Rock showing Max HP and Armor scaling and no-healing trait' },
+  'GOL-02.webp': { width: 1938, height: 1081, alt: 'Golem Wave 3 shop with three Rocks in the tested Danger 0 run' },
+  'GOL-03.webp': { width: 1950, height: 1092, alt: 'Golem Wave 8 shop with a mixed six weapon loadout and two Rocks' },
 } as const;
 
 export const metadata: Metadata = {

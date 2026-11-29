@@ -3095,9 +3095,9 @@
         "important": null,
         "scenario_type": null,
         "thumbnail": "T_UI_Icon_Boss",
-        "thumbnail_image": "12_images/ui/Icons/T_UI_Icon_Boss.png",
+        "thumbnail_image": "12_images/ui/Icons/T_UI_Icon_Boss.webp",
         "anomaly_icon": "T_UI_Icon_Combat_Apex",
-        "anomaly_icon_image": "12_images/ui/Icons/T_UI_Icon_Combat_Apex.png"
+        "anomaly_icon_image": "12_images/ui/Icons/T_UI_Icon_Combat_Apex.webp"
       }
     },
     {
@@ -3118,7 +3118,7 @@
         "important": null,
         "scenario_type": "Enum_ScenarioType::NewEnumerator13",
         "thumbnail": "T_UI_Icon_Boss_02",
-        "thumbnail_image": "12_images/ui/Icons/T_UI_Icon_Boss_02.png",
+        "thumbnail_image": "12_images/ui/Icons/T_UI_Icon_Boss_02.webp",
         "anomaly_icon": null,
         "anomaly_icon_image": null
       }
@@ -3141,9 +3141,9 @@
         "important": null,
         "scenario_type": null,
         "thumbnail": "T_UI_Icon_Boss_02",
-        "thumbnail_image": "12_images/ui/Icons/T_UI_Icon_Boss_02.png",
+        "thumbnail_image": "12_images/ui/Icons/T_UI_Icon_Boss_02.webp",
         "anomaly_icon": "T_UI_Icon_Boss_02",
-        "anomaly_icon_image": "12_images/ui/Icons/T_UI_Icon_Boss_02.png"
+        "anomaly_icon_image": "12_images/ui/Icons/T_UI_Icon_Boss_02.webp"
       }
     },
     {
@@ -3164,9 +3164,9 @@
         "important": null,
         "scenario_type": null,
         "thumbnail": "T_UI_Icon_Boss",
-        "thumbnail_image": "12_images/ui/Icons/T_UI_Icon_Boss.png",
+        "thumbnail_image": "12_images/ui/Icons/T_UI_Icon_Boss.webp",
         "anomaly_icon": "T_UI_Icon_Combat_DarkMist",
-        "anomaly_icon_image": "12_images/ui/Icons/T_UI_Icon_Combat_DarkMist.png"
+        "anomaly_icon_image": "12_images/ui/Icons/T_UI_Icon_Combat_DarkMist.webp"
       }
     },
     {
@@ -3187,9 +3187,9 @@
         "important": null,
         "scenario_type": null,
         "thumbnail": "T_UI_Icon_Extraction",
-        "thumbnail_image": "12_images/ui/Icons/T_UI_Icon_Extraction.png",
+        "thumbnail_image": "12_images/ui/Icons/T_UI_Icon_Extraction.webp",
         "anomaly_icon": "T_UI_Icon_Extraction",
-        "anomaly_icon_image": "12_images/ui/Icons/T_UI_Icon_Extraction.png"
+        "anomaly_icon_image": "12_images/ui/Icons/T_UI_Icon_Extraction.webp"
       }
     },
     {
@@ -3210,9 +3210,9 @@
         "important": null,
         "scenario_type": null,
         "thumbnail": "T_UI_Icon_Boss",
-        "thumbnail_image": "12_images/ui/Icons/T_UI_Icon_Boss.png",
+        "thumbnail_image": "12_images/ui/Icons/T_UI_Icon_Boss.webp",
         "anomaly_icon": "T_UI_Icon_ArmourPlate",
-        "anomaly_icon_image": "12_images/ui/Icons/T_UI_Icon_ArmourPlate.png"
+        "anomaly_icon_image": "12_images/ui/Icons/T_UI_Icon_ArmourPlate.webp"
       }
     },
     {
@@ -3233,9 +3233,9 @@
         "important": null,
         "scenario_type": null,
         "thumbnail": "T_UI_Icon_Boss",
-        "thumbnail_image": "12_images/ui/Icons/T_UI_Icon_Boss.png",
+        "thumbnail_image": "12_images/ui/Icons/T_UI_Icon_Boss.webp",
         "anomaly_icon": "T_UI_Icon_Ice",
-        "anomaly_icon_image": "12_images/ui/Icons/T_UI_Icon_Ice.png"
+        "anomaly_icon_image": "12_images/ui/Icons/T_UI_Icon_Ice.webp"
       }
     },
     {
@@ -3256,9 +3256,9 @@
         "important": null,
         "scenario_type": null,
         "thumbnail": "T_UI_Icon_Boss",
-        "thumbnail_image": "12_images/ui/Icons/T_UI_Icon_Boss.png",
+        "thumbnail_image": "12_images/ui/Icons/T_UI_Icon_Boss.webp",
         "anomaly_icon": "T_UI_GravitationalAnomoly",
-        "anomaly_icon_image": "12_images/ui/Icons/T_UI_GravitationalAnomoly.png"
+        "anomaly_icon_image": "12_images/ui/Icons/T_UI_GravitationalAnomoly.webp"
       }
     },
     {
@@ -3279,9 +3279,9 @@
         "important": null,
         "scenario_type": null,
         "thumbnail": "T_UI_Icon_Boss",
-        "thumbnail_image": "12_images/ui/Icons/T_UI_Icon_Boss.png",
+        "thumbnail_image": "12_images/ui/Icons/T_UI_Icon_Boss.webp",
         "anomaly_icon": "T_UI_Icon_Frequency",
-        "anomaly_icon_image": "12_images/ui/Icons/T_UI_Icon_Frequency.png"
+        "anomaly_icon_image": "12_images/ui/Icons/T_UI_Icon_Frequency.webp"
       }
     },
     {
@@ -3302,7 +3302,7 @@
         "important": null,
         "scenario_type": null,
         "thumbnail": "T_UI_Icon_Boss",
-        "thumbnail_image": "12_images/ui/Icons/T_UI_Icon_Boss.png",
+        "thumbnail_image": "12_images/ui/Icons/T_UI_Icon_Boss.webp",
         "anomaly_icon": null,
         "anomaly_icon_image": null
       }
@@ -3325,7 +3325,7 @@
         "important": null,
         "scenario_type": null,
         "thumbnail": "T_UI_Icon_Boss",
-        "thumbnail_image": "12_images/ui/Icons/T_UI_Icon_Boss.png",
+        "thumbnail_image": "12_images/ui/Icons/T_UI_Icon_Boss.webp",
         "anomaly_icon": null,
         "anomaly_icon_image": null
       }
@@ -3348,9 +3348,9 @@
         "important": null,
         "scenario_type": null,
         "thumbnail": "T_UI_Icon_Boss",
-        "thumbnail_image": "12_images/ui/Icons/T_UI_Icon_Boss.png",
+        "thumbnail_image": "12_images/ui/Icons/T_UI_Icon_Boss.webp",
         "anomaly_icon": "T_UI_Icon_Velocity",
-        "anomaly_icon_image": "12_images/ui/Icons/T_UI_Icon_Velocity.png"
+        "anomaly_icon_image": "12_images/ui/Icons/T_UI_Icon_Velocity.webp"
       }
     },
     {
@@ -3371,7 +3371,7 @@
         "important": true,
         "scenario_type": "Enum_ScenarioType::NewEnumerator13",
         "thumbnail": "T_UI_Icon_Person",
-        "thumbnail_image": "12_images/ui/Icons/T_UI_Icon_Person.png",
+        "thumbnail_image": "12_images/ui/Icons/T_UI_Icon_Person.webp",
         "anomaly_icon": null,
         "anomaly_icon_image": null
       }
@@ -3394,9 +3394,9 @@
         "important": null,
         "scenario_type": null,
         "thumbnail": "T_UI_Icon_Boss",
-        "thumbnail_image": "12_images/ui/Icons/T_UI_Icon_Boss.png",
+        "thumbnail_image": "12_images/ui/Icons/T_UI_Icon_Boss.webp",
         "anomaly_icon": "T_UI_Icon_Combat_Scorched",
-        "anomaly_icon_image": "12_images/ui/Icons/T_UI_Icon_Combat_Scorched.png"
+        "anomaly_icon_image": "12_images/ui/Icons/T_UI_Icon_Combat_Scorched.webp"
       }
     },
     {
@@ -3417,9 +3417,9 @@
         "important": null,
         "scenario_type": null,
         "thumbnail": "T_UI_Icon_Boss",
-        "thumbnail_image": "12_images/ui/Icons/T_UI_Icon_Boss.png",
+        "thumbnail_image": "12_images/ui/Icons/T_UI_Icon_Boss.webp",
         "anomaly_icon": "T_UI_Icon_ElectricShot",
-        "anomaly_icon_image": "12_images/ui/Icons/T_UI_Icon_ElectricShot.png"
+        "anomaly_icon_image": "12_images/ui/Icons/T_UI_Icon_ElectricShot.webp"
       }
     },
     {
@@ -3440,9 +3440,9 @@
         "important": null,
         "scenario_type": null,
         "thumbnail": "T_UI_Icon_Boss",
-        "thumbnail_image": "12_images/ui/Icons/T_UI_Icon_Boss.png",
+        "thumbnail_image": "12_images/ui/Icons/T_UI_Icon_Boss.webp",
         "anomaly_icon": "T_UI_Icon_Combat_Virus",
-        "anomaly_icon_image": "12_images/ui/Icons/T_UI_Icon_Combat_Virus.png"
+        "anomaly_icon_image": "12_images/ui/Icons/T_UI_Icon_Combat_Virus.webp"
       }
     },
     {
@@ -3463,7 +3463,7 @@
         "important": null,
         "scenario_type": null,
         "thumbnail": "T_UI_Icon_Shortcut",
-        "thumbnail_image": "12_images/ui/Icons/T_UI_Icon_Shortcut.png",
+        "thumbnail_image": "12_images/ui/Icons/T_UI_Icon_Shortcut.webp",
         "anomaly_icon": null,
         "anomaly_icon_image": null
       }
@@ -3486,7 +3486,7 @@
         "important": null,
         "scenario_type": null,
         "thumbnail": "T_UI_Icon_Lock",
-        "thumbnail_image": "12_images/ui/Icons/T_UI_Icon_Lock.png",
+        "thumbnail_image": "12_images/ui/Icons/T_UI_Icon_Lock.webp",
         "anomaly_icon": null,
         "anomaly_icon_image": null
       }
@@ -3524,7 +3524,7 @@
         "name": "LOOT",
         "description": "An area containing possible loot",
         "thumbnail": "T_UI_Icon_Chest",
-        "thumbnail_image": "12_images/ui/Icons/T_UI_Icon_Chest.png",
+        "thumbnail_image": "12_images/ui/Icons/T_UI_Icon_Chest.webp",
         "ScenarioType": "Enum_ScenarioType::NewEnumerator17"
       }
     },
@@ -3538,7 +3538,7 @@
         "name": "CORRUPTOR",
         "description": "Applies a negative corruption in exchange for a future reward",
         "thumbnail": "T_UI_Icon_Corrupted",
-        "thumbnail_image": "12_images/ui/Icons/T_UI_Icon_Corrupted.png",
+        "thumbnail_image": "12_images/ui/Icons/T_UI_Icon_Corrupted.webp",
         "ScenarioType": "Enum_ScenarioType::NewEnumerator23"
       }
     },
@@ -3566,7 +3566,7 @@
         "name": "OBELISK",
         "description": "An unusual metallic shard that provides an offer",
         "thumbnail": "T_UI_Icon_Obelisk_02",
-        "thumbnail_image": "12_images/ui/Icons/T_UI_Icon_Obelisk_02.png",
+        "thumbnail_image": "12_images/ui/Icons/T_UI_Icon_Obelisk_02.webp",
         "ScenarioType": "Enum_ScenarioType::NewEnumerator14"
       }
     },
@@ -3580,7 +3580,7 @@
         "name": "SHOP",
         "description": "An area to purchase items",
         "thumbnail": "T_UI_Icon_Shop",
-        "thumbnail_image": "12_images/ui/Icons/T_UI_Icon_Shop.png",
+        "thumbnail_image": "12_images/ui/Icons/T_UI_Icon_Shop.webp",
         "ScenarioType": "Enum_ScenarioType::NewEnumerator12"
       }
     },
@@ -3609,114 +3609,114 @@
         "name": "FRAGMENTED ZONE",
         "description": "Takes you to a random, unexplored area",
         "thumbnail": "T_UI_Icon_UnchartedArea",
-        "thumbnail_image": "12_images/ui/Icons/T_UI_Icon_UnchartedArea.png",
+        "thumbnail_image": "12_images/ui/Icons/T_UI_Icon_UnchartedArea.webp",
         "ScenarioType": "Enum_ScenarioType::NewEnumerator5"
       }
     }
   ],
   "images": {
-    "ui/Icons/T_UI_GravitationalAnomoly.png": {
-      "src": "/images/games/void-breaker/world-markers/T_UI_GravitationalAnomoly.png",
+    "ui/Icons/T_UI_GravitationalAnomoly.webp": {
+      "src": "/images/games/void-breaker/world-markers/T_UI_GravitationalAnomoly.webp",
       "width": 256,
       "height": 256
     },
-    "ui/Icons/T_UI_Icon_ArmourPlate.png": {
-      "src": "/images/games/void-breaker/world-markers/T_UI_Icon_ArmourPlate.png",
+    "ui/Icons/T_UI_Icon_ArmourPlate.webp": {
+      "src": "/images/games/void-breaker/world-markers/T_UI_Icon_ArmourPlate.webp",
       "width": 256,
       "height": 256
     },
-    "ui/Icons/T_UI_Icon_Boss.png": {
-      "src": "/images/games/void-breaker/world-markers/T_UI_Icon_Boss.png",
+    "ui/Icons/T_UI_Icon_Boss.webp": {
+      "src": "/images/games/void-breaker/world-markers/T_UI_Icon_Boss.webp",
       "width": 128,
       "height": 128
     },
-    "ui/Icons/T_UI_Icon_Boss_02.png": {
-      "src": "/images/games/void-breaker/world-markers/T_UI_Icon_Boss_02.png",
+    "ui/Icons/T_UI_Icon_Boss_02.webp": {
+      "src": "/images/games/void-breaker/world-markers/T_UI_Icon_Boss_02.webp",
       "width": 256,
       "height": 256
     },
-    "ui/Icons/T_UI_Icon_Chest.png": {
-      "src": "/images/games/void-breaker/world-markers/T_UI_Icon_Chest.png",
+    "ui/Icons/T_UI_Icon_Chest.webp": {
+      "src": "/images/games/void-breaker/world-markers/T_UI_Icon_Chest.webp",
       "width": 128,
       "height": 128
     },
-    "ui/Icons/T_UI_Icon_Combat_Apex.png": {
-      "src": "/images/games/void-breaker/world-markers/T_UI_Icon_Combat_Apex.png",
+    "ui/Icons/T_UI_Icon_Combat_Apex.webp": {
+      "src": "/images/games/void-breaker/world-markers/T_UI_Icon_Combat_Apex.webp",
       "width": 512,
       "height": 512
     },
-    "ui/Icons/T_UI_Icon_Combat_DarkMist.png": {
-      "src": "/images/games/void-breaker/world-markers/T_UI_Icon_Combat_DarkMist.png",
+    "ui/Icons/T_UI_Icon_Combat_DarkMist.webp": {
+      "src": "/images/games/void-breaker/world-markers/T_UI_Icon_Combat_DarkMist.webp",
       "width": 512,
       "height": 512
     },
-    "ui/Icons/T_UI_Icon_Combat_Scorched.png": {
-      "src": "/images/games/void-breaker/world-markers/T_UI_Icon_Combat_Scorched.png",
+    "ui/Icons/T_UI_Icon_Combat_Scorched.webp": {
+      "src": "/images/games/void-breaker/world-markers/T_UI_Icon_Combat_Scorched.webp",
       "width": 512,
       "height": 512
     },
-    "ui/Icons/T_UI_Icon_Combat_Virus.png": {
-      "src": "/images/games/void-breaker/world-markers/T_UI_Icon_Combat_Virus.png",
+    "ui/Icons/T_UI_Icon_Combat_Virus.webp": {
+      "src": "/images/games/void-breaker/world-markers/T_UI_Icon_Combat_Virus.webp",
       "width": 512,
       "height": 512
     },
-    "ui/Icons/T_UI_Icon_Corrupted.png": {
-      "src": "/images/games/void-breaker/world-markers/T_UI_Icon_Corrupted.png",
+    "ui/Icons/T_UI_Icon_Corrupted.webp": {
+      "src": "/images/games/void-breaker/world-markers/T_UI_Icon_Corrupted.webp",
       "width": 512,
       "height": 512
     },
-    "ui/Icons/T_UI_Icon_ElectricShot.png": {
-      "src": "/images/games/void-breaker/world-markers/T_UI_Icon_ElectricShot.png",
+    "ui/Icons/T_UI_Icon_ElectricShot.webp": {
+      "src": "/images/games/void-breaker/world-markers/T_UI_Icon_ElectricShot.webp",
       "width": 128,
       "height": 128
     },
-    "ui/Icons/T_UI_Icon_Extraction.png": {
-      "src": "/images/games/void-breaker/world-markers/T_UI_Icon_Extraction.png",
+    "ui/Icons/T_UI_Icon_Extraction.webp": {
+      "src": "/images/games/void-breaker/world-markers/T_UI_Icon_Extraction.webp",
       "width": 128,
       "height": 128
     },
-    "ui/Icons/T_UI_Icon_Frequency.png": {
-      "src": "/images/games/void-breaker/world-markers/T_UI_Icon_Frequency.png",
+    "ui/Icons/T_UI_Icon_Frequency.webp": {
+      "src": "/images/games/void-breaker/world-markers/T_UI_Icon_Frequency.webp",
       "width": 256,
       "height": 256
     },
-    "ui/Icons/T_UI_Icon_Ice.png": {
-      "src": "/images/games/void-breaker/world-markers/T_UI_Icon_Ice.png",
+    "ui/Icons/T_UI_Icon_Ice.webp": {
+      "src": "/images/games/void-breaker/world-markers/T_UI_Icon_Ice.webp",
       "width": 128,
       "height": 128
     },
-    "ui/Icons/T_UI_Icon_Lock.png": {
-      "src": "/images/games/void-breaker/world-markers/T_UI_Icon_Lock.png",
+    "ui/Icons/T_UI_Icon_Lock.webp": {
+      "src": "/images/games/void-breaker/world-markers/T_UI_Icon_Lock.webp",
       "width": 128,
       "height": 128
     },
-    "ui/Icons/T_UI_Icon_Obelisk_02.png": {
-      "src": "/images/games/void-breaker/world-markers/T_UI_Icon_Obelisk_02.png",
+    "ui/Icons/T_UI_Icon_Obelisk_02.webp": {
+      "src": "/images/games/void-breaker/world-markers/T_UI_Icon_Obelisk_02.webp",
       "width": 256,
       "height": 256
     },
-    "ui/Icons/T_UI_Icon_Person.png": {
-      "src": "/images/games/void-breaker/world-markers/T_UI_Icon_Person.png",
+    "ui/Icons/T_UI_Icon_Person.webp": {
+      "src": "/images/games/void-breaker/world-markers/T_UI_Icon_Person.webp",
       "width": 256,
       "height": 256
     },
-    "ui/Icons/T_UI_Icon_Shop.png": {
-      "src": "/images/games/void-breaker/world-markers/T_UI_Icon_Shop.png",
+    "ui/Icons/T_UI_Icon_Shop.webp": {
+      "src": "/images/games/void-breaker/world-markers/T_UI_Icon_Shop.webp",
       "width": 128,
       "height": 128
     },
-    "ui/Icons/T_UI_Icon_Shortcut.png": {
-      "src": "/images/games/void-breaker/world-markers/T_UI_Icon_Shortcut.png",
+    "ui/Icons/T_UI_Icon_Shortcut.webp": {
+      "src": "/images/games/void-breaker/world-markers/T_UI_Icon_Shortcut.webp",
       "width": 512,
       "height": 512
     },
-    "ui/Icons/T_UI_Icon_UnchartedArea.png": {
-      "src": "/images/games/void-breaker/world-markers/T_UI_Icon_UnchartedArea.png",
+    "ui/Icons/T_UI_Icon_UnchartedArea.webp": {
+      "src": "/images/games/void-breaker/world-markers/T_UI_Icon_UnchartedArea.webp",
       "width": 128,
       "height": 128
     },
-    "ui/Icons/T_UI_Icon_Velocity.png": {
-      "src": "/images/games/void-breaker/world-markers/T_UI_Icon_Velocity.png",
+    "ui/Icons/T_UI_Icon_Velocity.webp": {
+      "src": "/images/games/void-breaker/world-markers/T_UI_Icon_Velocity.webp",
       "width": 128,
       "height": 128
     }
@@ -4657,7 +4657,7 @@
         },
         "icon": {
           "value": {
-            "src": "/images/games/void-breaker/world-markers/T_UI_Icon_Combat_Apex.png",
+            "src": "/images/games/void-breaker/world-markers/T_UI_Icon_Combat_Apex.webp",
             "width": 512,
             "height": 512,
             "kind": "Anomaly marker"
@@ -4679,7 +4679,7 @@
         },
         "icon": {
           "value": {
-            "src": "/images/games/void-breaker/world-markers/T_UI_Icon_Boss_02.png",
+            "src": "/images/games/void-breaker/world-markers/T_UI_Icon_Boss_02.webp",
             "width": 256,
             "height": 256,
             "kind": "Map marker"
@@ -4701,7 +4701,7 @@
         },
         "icon": {
           "value": {
-            "src": "/images/games/void-breaker/world-markers/T_UI_Icon_Boss_02.png",
+            "src": "/images/games/void-breaker/world-markers/T_UI_Icon_Boss_02.webp",
             "width": 256,
             "height": 256,
             "kind": "Anomaly marker"
@@ -4723,7 +4723,7 @@
         },
         "icon": {
           "value": {
-            "src": "/images/games/void-breaker/world-markers/T_UI_Icon_Combat_DarkMist.png",
+            "src": "/images/games/void-breaker/world-markers/T_UI_Icon_Combat_DarkMist.webp",
             "width": 512,
             "height": 512,
             "kind": "Anomaly marker"
@@ -4745,7 +4745,7 @@
         },
         "icon": {
           "value": {
-            "src": "/images/games/void-breaker/world-markers/T_UI_Icon_Extraction.png",
+            "src": "/images/games/void-breaker/world-markers/T_UI_Icon_Extraction.webp",
             "width": 128,
             "height": 128,
             "kind": "Anomaly marker"
@@ -4767,7 +4767,7 @@
         },
         "icon": {
           "value": {
-            "src": "/images/games/void-breaker/world-markers/T_UI_Icon_ArmourPlate.png",
+            "src": "/images/games/void-breaker/world-markers/T_UI_Icon_ArmourPlate.webp",
             "width": 256,
             "height": 256,
             "kind": "Anomaly marker"
@@ -4789,7 +4789,7 @@
         },
         "icon": {
           "value": {
-            "src": "/images/games/void-breaker/world-markers/T_UI_Icon_Ice.png",
+            "src": "/images/games/void-breaker/world-markers/T_UI_Icon_Ice.webp",
             "width": 128,
             "height": 128,
             "kind": "Anomaly marker"
@@ -4811,7 +4811,7 @@
         },
         "icon": {
           "value": {
-            "src": "/images/games/void-breaker/world-markers/T_UI_GravitationalAnomoly.png",
+            "src": "/images/games/void-breaker/world-markers/T_UI_GravitationalAnomoly.webp",
             "width": 256,
             "height": 256,
             "kind": "Anomaly marker"
@@ -4833,7 +4833,7 @@
         },
         "icon": {
           "value": {
-            "src": "/images/games/void-breaker/world-markers/T_UI_Icon_Frequency.png",
+            "src": "/images/games/void-breaker/world-markers/T_UI_Icon_Frequency.webp",
             "width": 256,
             "height": 256,
             "kind": "Anomaly marker"
@@ -4855,7 +4855,7 @@
         },
         "icon": {
           "value": {
-            "src": "/images/games/void-breaker/world-markers/T_UI_Icon_Boss.png",
+            "src": "/images/games/void-breaker/world-markers/T_UI_Icon_Boss.webp",
             "width": 128,
             "height": 128,
             "kind": "Map marker"
@@ -4877,7 +4877,7 @@
         },
         "icon": {
           "value": {
-            "src": "/images/games/void-breaker/world-markers/T_UI_Icon_Velocity.png",
+            "src": "/images/games/void-breaker/world-markers/T_UI_Icon_Velocity.webp",
             "width": 128,
             "height": 128,
             "kind": "Anomaly marker"
@@ -4899,7 +4899,7 @@
         },
         "icon": {
           "value": {
-            "src": "/images/games/void-breaker/world-markers/T_UI_Icon_Person.png",
+            "src": "/images/games/void-breaker/world-markers/T_UI_Icon_Person.webp",
             "width": 256,
             "height": 256,
             "kind": "Map marker"
@@ -4921,7 +4921,7 @@
         },
         "icon": {
           "value": {
-            "src": "/images/games/void-breaker/world-markers/T_UI_Icon_Combat_Scorched.png",
+            "src": "/images/games/void-breaker/world-markers/T_UI_Icon_Combat_Scorched.webp",
             "width": 512,
             "height": 512,
             "kind": "Anomaly marker"
@@ -4943,7 +4943,7 @@
         },
         "icon": {
           "value": {
-            "src": "/images/games/void-breaker/world-markers/T_UI_Icon_ElectricShot.png",
+            "src": "/images/games/void-breaker/world-markers/T_UI_Icon_ElectricShot.webp",
             "width": 128,
             "height": 128,
             "kind": "Anomaly marker"
@@ -4965,7 +4965,7 @@
         },
         "icon": {
           "value": {
-            "src": "/images/games/void-breaker/world-markers/T_UI_Icon_Combat_Virus.png",
+            "src": "/images/games/void-breaker/world-markers/T_UI_Icon_Combat_Virus.webp",
             "width": 512,
             "height": 512,
             "kind": "Anomaly marker"
@@ -4987,7 +4987,7 @@
         },
         "icon": {
           "value": {
-            "src": "/images/games/void-breaker/world-markers/T_UI_Icon_Shortcut.png",
+            "src": "/images/games/void-breaker/world-markers/T_UI_Icon_Shortcut.webp",
             "width": 512,
             "height": 512,
             "kind": "Map marker"
@@ -5009,7 +5009,7 @@
         },
         "icon": {
           "value": {
-            "src": "/images/games/void-breaker/world-markers/T_UI_Icon_Lock.png",
+            "src": "/images/games/void-breaker/world-markers/T_UI_Icon_Lock.webp",
             "width": 128,
             "height": 128,
             "kind": "Map marker"
@@ -5031,7 +5031,7 @@
         },
         "icon": {
           "value": {
-            "src": "/images/games/void-breaker/world-markers/T_UI_Icon_Chest.png",
+            "src": "/images/games/void-breaker/world-markers/T_UI_Icon_Chest.webp",
             "width": 128,
             "height": 128,
             "kind": "Map marker"
@@ -5053,7 +5053,7 @@
         },
         "icon": {
           "value": {
-            "src": "/images/games/void-breaker/world-markers/T_UI_Icon_Corrupted.png",
+            "src": "/images/games/void-breaker/world-markers/T_UI_Icon_Corrupted.webp",
             "width": 512,
             "height": 512,
             "kind": "Map marker"
@@ -5075,7 +5075,7 @@
         },
         "icon": {
           "value": {
-            "src": "/images/games/void-breaker/world-markers/T_UI_Icon_Obelisk_02.png",
+            "src": "/images/games/void-breaker/world-markers/T_UI_Icon_Obelisk_02.webp",
             "width": 256,
             "height": 256,
             "kind": "Map marker"
@@ -5097,7 +5097,7 @@
         },
         "icon": {
           "value": {
-            "src": "/images/games/void-breaker/world-markers/T_UI_Icon_Shop.png",
+            "src": "/images/games/void-breaker/world-markers/T_UI_Icon_Shop.webp",
             "width": 128,
             "height": 128,
             "kind": "Map marker"
@@ -5119,7 +5119,7 @@
         },
         "icon": {
           "value": {
-            "src": "/images/games/void-breaker/world-markers/T_UI_Icon_UnchartedArea.png",
+            "src": "/images/games/void-breaker/world-markers/T_UI_Icon_UnchartedArea.webp",
             "width": 128,
             "height": 128,
             "kind": "Map marker"
@@ -7351,7 +7351,7 @@
       "field": "icon",
       "displayLabel": "Primary marker",
       "value": {
-        "src": "/images/games/void-breaker/world-markers/T_UI_Icon_Combat_Apex.png",
+        "src": "/images/games/void-breaker/world-markers/T_UI_Icon_Combat_Apex.webp",
         "width": 512,
         "height": 512,
         "kind": "Anomaly marker"
@@ -7368,7 +7368,7 @@
       "field": "secondaryIcon",
       "displayLabel": "Base map marker",
       "value": {
-        "src": "/images/games/void-breaker/world-markers/T_UI_Icon_Boss.png",
+        "src": "/images/games/void-breaker/world-markers/T_UI_Icon_Boss.webp",
         "width": 128,
         "height": 128,
         "kind": "Base map marker"
@@ -7421,7 +7421,7 @@
       "field": "icon",
       "displayLabel": "Primary marker",
       "value": {
-        "src": "/images/games/void-breaker/world-markers/T_UI_Icon_Boss_02.png",
+        "src": "/images/games/void-breaker/world-markers/T_UI_Icon_Boss_02.webp",
         "width": 256,
         "height": 256,
         "kind": "Map marker"
@@ -7486,7 +7486,7 @@
       "field": "icon",
       "displayLabel": "Primary marker",
       "value": {
-        "src": "/images/games/void-breaker/world-markers/T_UI_Icon_Boss_02.png",
+        "src": "/images/games/void-breaker/world-markers/T_UI_Icon_Boss_02.webp",
         "width": 256,
         "height": 256,
         "kind": "Anomaly marker"
@@ -7551,7 +7551,7 @@
       "field": "icon",
       "displayLabel": "Primary marker",
       "value": {
-        "src": "/images/games/void-breaker/world-markers/T_UI_Icon_Combat_DarkMist.png",
+        "src": "/images/games/void-breaker/world-markers/T_UI_Icon_Combat_DarkMist.webp",
         "width": 512,
         "height": 512,
         "kind": "Anomaly marker"
@@ -7568,7 +7568,7 @@
       "field": "secondaryIcon",
       "displayLabel": "Base map marker",
       "value": {
-        "src": "/images/games/void-breaker/world-markers/T_UI_Icon_Boss.png",
+        "src": "/images/games/void-breaker/world-markers/T_UI_Icon_Boss.webp",
         "width": 128,
         "height": 128,
         "kind": "Base map marker"
@@ -7621,7 +7621,7 @@
       "field": "icon",
       "displayLabel": "Primary marker",
       "value": {
-        "src": "/images/games/void-breaker/world-markers/T_UI_Icon_Extraction.png",
+        "src": "/images/games/void-breaker/world-markers/T_UI_Icon_Extraction.webp",
         "width": 128,
         "height": 128,
         "kind": "Anomaly marker"
@@ -7686,7 +7686,7 @@
       "field": "icon",
       "displayLabel": "Primary marker",
       "value": {
-        "src": "/images/games/void-breaker/world-markers/T_UI_Icon_ArmourPlate.png",
+        "src": "/images/games/void-breaker/world-markers/T_UI_Icon_ArmourPlate.webp",
         "width": 256,
         "height": 256,
         "kind": "Anomaly marker"
@@ -7703,7 +7703,7 @@
       "field": "secondaryIcon",
       "displayLabel": "Base map marker",
       "value": {
-        "src": "/images/games/void-breaker/world-markers/T_UI_Icon_Boss.png",
+        "src": "/images/games/void-breaker/world-markers/T_UI_Icon_Boss.webp",
         "width": 128,
         "height": 128,
         "kind": "Base map marker"
@@ -7756,7 +7756,7 @@
       "field": "icon",
       "displayLabel": "Primary marker",
       "value": {
-        "src": "/images/games/void-breaker/world-markers/T_UI_Icon_Ice.png",
+        "src": "/images/games/void-breaker/world-markers/T_UI_Icon_Ice.webp",
         "width": 128,
         "height": 128,
         "kind": "Anomaly marker"
@@ -7773,7 +7773,7 @@
       "field": "secondaryIcon",
       "displayLabel": "Base map marker",
       "value": {
-        "src": "/images/games/void-breaker/world-markers/T_UI_Icon_Boss.png",
+        "src": "/images/games/void-breaker/world-markers/T_UI_Icon_Boss.webp",
         "width": 128,
         "height": 128,
         "kind": "Base map marker"
@@ -7826,7 +7826,7 @@
       "field": "icon",
       "displayLabel": "Primary marker",
       "value": {
-        "src": "/images/games/void-breaker/world-markers/T_UI_GravitationalAnomoly.png",
+        "src": "/images/games/void-breaker/world-markers/T_UI_GravitationalAnomoly.webp",
         "width": 256,
         "height": 256,
         "kind": "Anomaly marker"
@@ -7843,7 +7843,7 @@
       "field": "secondaryIcon",
       "displayLabel": "Base map marker",
       "value": {
-        "src": "/images/games/void-breaker/world-markers/T_UI_Icon_Boss.png",
+        "src": "/images/games/void-breaker/world-markers/T_UI_Icon_Boss.webp",
         "width": 128,
         "height": 128,
         "kind": "Base map marker"
@@ -7896,7 +7896,7 @@
       "field": "icon",
       "displayLabel": "Primary marker",
       "value": {
-        "src": "/images/games/void-breaker/world-markers/T_UI_Icon_Frequency.png",
+        "src": "/images/games/void-breaker/world-markers/T_UI_Icon_Frequency.webp",
         "width": 256,
         "height": 256,
         "kind": "Anomaly marker"
@@ -7913,7 +7913,7 @@
       "field": "secondaryIcon",
       "displayLabel": "Base map marker",
       "value": {
-        "src": "/images/games/void-breaker/world-markers/T_UI_Icon_Boss.png",
+        "src": "/images/games/void-breaker/world-markers/T_UI_Icon_Boss.webp",
         "width": 128,
         "height": 128,
         "kind": "Base map marker"
@@ -7966,7 +7966,7 @@
       "field": "icon",
       "displayLabel": "Primary marker",
       "value": {
-        "src": "/images/games/void-breaker/world-markers/T_UI_Icon_Boss.png",
+        "src": "/images/games/void-breaker/world-markers/T_UI_Icon_Boss.webp",
         "width": 128,
         "height": 128,
         "kind": "Map marker"
@@ -8031,7 +8031,7 @@
       "field": "icon",
       "displayLabel": "Primary marker",
       "value": {
-        "src": "/images/games/void-breaker/world-markers/T_UI_Icon_Velocity.png",
+        "src": "/images/games/void-breaker/world-markers/T_UI_Icon_Velocity.webp",
         "width": 128,
         "height": 128,
         "kind": "Anomaly marker"
@@ -8048,7 +8048,7 @@
       "field": "secondaryIcon",
       "displayLabel": "Base map marker",
       "value": {
-        "src": "/images/games/void-breaker/world-markers/T_UI_Icon_Boss.png",
+        "src": "/images/games/void-breaker/world-markers/T_UI_Icon_Boss.webp",
         "width": 128,
         "height": 128,
         "kind": "Base map marker"
@@ -8101,7 +8101,7 @@
       "field": "icon",
       "displayLabel": "Primary marker",
       "value": {
-        "src": "/images/games/void-breaker/world-markers/T_UI_Icon_Person.png",
+        "src": "/images/games/void-breaker/world-markers/T_UI_Icon_Person.webp",
         "width": 256,
         "height": 256,
         "kind": "Map marker"
@@ -8166,7 +8166,7 @@
       "field": "icon",
       "displayLabel": "Primary marker",
       "value": {
-        "src": "/images/games/void-breaker/world-markers/T_UI_Icon_Combat_Scorched.png",
+        "src": "/images/games/void-breaker/world-markers/T_UI_Icon_Combat_Scorched.webp",
         "width": 512,
         "height": 512,
         "kind": "Anomaly marker"
@@ -8183,7 +8183,7 @@
       "field": "secondaryIcon",
       "displayLabel": "Base map marker",
       "value": {
-        "src": "/images/games/void-breaker/world-markers/T_UI_Icon_Boss.png",
+        "src": "/images/games/void-breaker/world-markers/T_UI_Icon_Boss.webp",
         "width": 128,
         "height": 128,
         "kind": "Base map marker"
@@ -8236,7 +8236,7 @@
       "field": "icon",
       "displayLabel": "Primary marker",
       "value": {
-        "src": "/images/games/void-breaker/world-markers/T_UI_Icon_ElectricShot.png",
+        "src": "/images/games/void-breaker/world-markers/T_UI_Icon_ElectricShot.webp",
         "width": 128,
         "height": 128,
         "kind": "Anomaly marker"
@@ -8253,7 +8253,7 @@
       "field": "secondaryIcon",
       "displayLabel": "Base map marker",
       "value": {
-        "src": "/images/games/void-breaker/world-markers/T_UI_Icon_Boss.png",
+        "src": "/images/games/void-breaker/world-markers/T_UI_Icon_Boss.webp",
         "width": 128,
         "height": 128,
         "kind": "Base map marker"
@@ -8306,7 +8306,7 @@
       "field": "icon",
       "displayLabel": "Primary marker",
       "value": {
-        "src": "/images/games/void-breaker/world-markers/T_UI_Icon_Combat_Virus.png",
+        "src": "/images/games/void-breaker/world-markers/T_UI_Icon_Combat_Virus.webp",
         "width": 512,
         "height": 512,
         "kind": "Anomaly marker"
@@ -8323,7 +8323,7 @@
       "field": "secondaryIcon",
       "displayLabel": "Base map marker",
       "value": {
-        "src": "/images/games/void-breaker/world-markers/T_UI_Icon_Boss.png",
+        "src": "/images/games/void-breaker/world-markers/T_UI_Icon_Boss.webp",
         "width": 128,
         "height": 128,
         "kind": "Base map marker"
@@ -8376,7 +8376,7 @@
       "field": "icon",
       "displayLabel": "Primary marker",
       "value": {
-        "src": "/images/games/void-breaker/world-markers/T_UI_Icon_Shortcut.png",
+        "src": "/images/games/void-breaker/world-markers/T_UI_Icon_Shortcut.webp",
         "width": 512,
         "height": 512,
         "kind": "Map marker"
@@ -8441,7 +8441,7 @@
       "field": "icon",
       "displayLabel": "Primary marker",
       "value": {
-        "src": "/images/games/void-breaker/world-markers/T_UI_Icon_Lock.png",
+        "src": "/images/games/void-breaker/world-markers/T_UI_Icon_Lock.webp",
         "width": 128,
         "height": 128,
         "kind": "Map marker"
@@ -8506,7 +8506,7 @@
       "field": "icon",
       "displayLabel": "Primary marker",
       "value": {
-        "src": "/images/games/void-breaker/world-markers/T_UI_Icon_Chest.png",
+        "src": "/images/games/void-breaker/world-markers/T_UI_Icon_Chest.webp",
         "width": 128,
         "height": 128,
         "kind": "Map marker"
@@ -8571,7 +8571,7 @@
       "field": "icon",
       "displayLabel": "Primary marker",
       "value": {
-        "src": "/images/games/void-breaker/world-markers/T_UI_Icon_Corrupted.png",
+        "src": "/images/games/void-breaker/world-markers/T_UI_Icon_Corrupted.webp",
         "width": 512,
         "height": 512,
         "kind": "Map marker"
@@ -8636,7 +8636,7 @@
       "field": "icon",
       "displayLabel": "Primary marker",
       "value": {
-        "src": "/images/games/void-breaker/world-markers/T_UI_Icon_Obelisk_02.png",
+        "src": "/images/games/void-breaker/world-markers/T_UI_Icon_Obelisk_02.webp",
         "width": 256,
         "height": 256,
         "kind": "Map marker"
@@ -8701,7 +8701,7 @@
       "field": "icon",
       "displayLabel": "Primary marker",
       "value": {
-        "src": "/images/games/void-breaker/world-markers/T_UI_Icon_Shop.png",
+        "src": "/images/games/void-breaker/world-markers/T_UI_Icon_Shop.webp",
         "width": 128,
         "height": 128,
         "kind": "Map marker"
@@ -8766,7 +8766,7 @@
       "field": "icon",
       "displayLabel": "Primary marker",
       "value": {
-        "src": "/images/games/void-breaker/world-markers/T_UI_Icon_UnchartedArea.png",
+        "src": "/images/games/void-breaker/world-markers/T_UI_Icon_UnchartedArea.webp",
         "width": 128,
         "height": 128,
         "kind": "Map marker"

@@ -139,7 +139,7 @@ const supportingLines = markdownLines.slice(rerollsStart);
 
 function moduleImage(entry: ModuleEntry) {
   return {
-    src: '/images/games/wanderburg/modules/' + entry.imageFile + '.png',
+    src: '/images/games/wanderburg/modules/' + entry.imageFile + '.webp',
     alt: 'Wanderburg 0.9.14 ' + entry.name + ' module tooltip',
   };
 }
@@ -176,7 +176,7 @@ function MarkdownContent({ lines, showRosterScreenshot = false }: { lines: strin
       while (lines[index]?.startsWith('|')) { rows.push(cells(lines[index])); index += 1; }
       blocks.push(<div key={index} className="mt-5 max-w-full overflow-x-auto border border-[var(--neutral-edge)]/15"><table className="min-w-[850px] border-collapse text-left text-sm leading-6"><thead className="bg-[var(--surface-raised)]"><tr>{header.map((cell) => <th key={cell} scope="col" className="border-b border-[var(--neutral-edge)]/20 px-4 py-3 font-semibold"><Inline text={cell} /></th>)}</tr></thead><tbody>{rows.map((row, rowIndex) => <tr key={rowIndex} className="border-b border-[var(--neutral-edge)]/10 last:border-0">{row.map((cell, cellIndex) => cellIndex === 0 ? <th key={cellIndex} scope="row" className="whitespace-nowrap px-4 py-3 text-left font-medium"><Inline text={cell} /></th> : <td key={cellIndex} className="px-4 py-3 text-[var(--body)]"><Inline text={cell} /></td>)}</tr>)}</tbody></table></div>);
       if (showRosterScreenshot && header.includes('Effect')) {
-        blocks.push(<figure key="modules-list" className="my-6 max-w-[640px]"><Image src="/images/games/wanderburg/modules/modules-list-0.9.14.png" alt="Wanderburg 0.9.14 module selection showing 20 modules" width={640} height={1032} className="h-auto max-w-full border border-[var(--neutral-edge)]/15" /><figcaption className="mt-2 text-sm text-[var(--muted)]">All 20 Modules visible in the Wanderburg Early Access 0.9.14 client used for this reference.</figcaption></figure>);
+        blocks.push(<figure key="modules-list" className="my-6 max-w-[640px]"><Image src="/images/games/wanderburg/modules/modules-list-0.9.14.webp" alt="Wanderburg 0.9.14 module selection showing 20 modules" width={640} height={1032} className="h-auto max-w-full border border-[var(--neutral-edge)]/15" /><figcaption className="mt-2 text-sm text-[var(--muted)]">All 20 Modules visible in the Wanderburg Early Access 0.9.14 client used for this reference.</figcaption></figure>);
       }
       continue;
     }

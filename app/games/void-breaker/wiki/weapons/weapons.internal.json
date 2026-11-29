@@ -2,7 +2,7 @@
   "standard": [
     {
       "name": "Assault Rifle",
-      "image": "T_UI_WeaponThumbnail_AssaultRifle.png",
+      "image": "T_UI_WeaponThumbnail_AssaultRifle.webp",
       "sourceIndex": 0,
       "asset": {
         "asset": "DA_Weapon_AssaultRifle",
@@ -346,7 +346,7 @@
           "imageEvidence": [
             {
               "source": "L[0]",
-              "path": "ui/WeaponThumbnails/T_UI_WeaponThumbnail_AssaultRifle.png"
+              "path": "ui/WeaponThumbnails/T_UI_WeaponThumbnail_AssaultRifle.webp"
             }
           ],
           "legacyLabel": "TEARDOWN ASSAULT RIFLE",
@@ -490,7 +490,7 @@
     },
     {
       "name": "LMG",
-      "image": "T_UI_WeaponThumbnail_LMG.png",
+      "image": "T_UI_WeaponThumbnail_LMG.webp",
       "sourceIndex": 8,
       "asset": {
         "asset": "DA_Weapon_LMG",
@@ -578,11 +578,11 @@
           "imageEvidence": [
             {
               "source": "C[0]",
-              "path": "ui/WeaponThumbnails/T_UI_WeaponThumbnail_LMG.png"
+              "path": "ui/WeaponThumbnails/T_UI_WeaponThumbnail_LMG.webp"
             },
             {
               "source": "L[1]",
-              "path": "ui/WeaponThumbnails/T_UI_WeaponThumbnail_LMG.png"
+              "path": "ui/WeaponThumbnails/T_UI_WeaponThumbnail_LMG.webp"
             }
           ],
           "legacyLabel": null,
@@ -663,7 +663,7 @@
           "imageEvidence": [
             {
               "source": "L[2]",
-              "path": "ui/WeaponThumbnails/T_UI_WeaponThumbnail_LMG.png"
+              "path": "ui/WeaponThumbnails/T_UI_WeaponThumbnail_LMG.webp"
             }
           ],
           "legacyLabel": "OVERCHARGE LMG",
@@ -919,7 +919,7 @@
           "imageEvidence": [
             {
               "source": "L[3]",
-              "path": "ui/WeaponThumbnails/T_UI_WeaponThumbnail_LMG.png"
+              "path": "ui/WeaponThumbnails/T_UI_WeaponThumbnail_LMG.webp"
             }
           ],
           "legacyLabel": "SIEGE LMG",
@@ -988,7 +988,7 @@
     },
     {
       "name": "Marksman",
-      "image": "T_UI_WeaponThumbnail_Marksman.png",
+      "image": "T_UI_WeaponThumbnail_Marksman.webp",
       "sourceIndex": 14,
       "asset": {
         "asset": "DA_Weapon_Marksman",
@@ -1076,7 +1076,7 @@
           "imageEvidence": [
             {
               "source": "S[3]",
-              "path": "ui/WeaponThumbnails/T_UI_WeaponThumbnail_Marksman.png"
+              "path": "ui/WeaponThumbnails/T_UI_WeaponThumbnail_Marksman.webp"
             }
           ],
           "legacyLabel": null,
@@ -1240,7 +1240,7 @@
           "imageEvidence": [
             {
               "source": "S[5]",
-              "path": "ui/WeaponThumbnails/T_UI_WeaponThumbnail_Marksman.png"
+              "path": "ui/WeaponThumbnails/T_UI_WeaponThumbnail_Marksman.webp"
             }
           ],
           "legacyLabel": null,
@@ -1327,7 +1327,7 @@
           "imageEvidence": [
             {
               "source": "S[6]",
-              "path": "ui/WeaponThumbnails/T_UI_WeaponThumbnail_Marksman.png"
+              "path": "ui/WeaponThumbnails/T_UI_WeaponThumbnail_Marksman.webp"
             }
           ],
           "legacyLabel": null,
@@ -1483,7 +1483,7 @@
     },
     {
       "name": "Pistol",
-      "image": "T_UI_WeaponThumbnail_Pistol.png",
+      "image": "T_UI_WeaponThumbnail_Pistol.webp",
       "sourceIndex": 20,
       "asset": {
         "asset": "DA_Weapon_Pistol",
@@ -1647,11 +1647,11 @@
           "imageEvidence": [
             {
               "source": "C[3]",
-              "path": "ui/WeaponThumbnails/T_UI_WeaponThumbnail_Pistol.png"
+              "path": "ui/WeaponThumbnails/T_UI_WeaponThumbnail_Pistol.webp"
             },
             {
               "source": "L[5]",
-              "path": "ui/WeaponThumbnails/T_UI_WeaponThumbnail_Pistol.png"
+              "path": "ui/WeaponThumbnails/T_UI_WeaponThumbnail_Pistol.webp"
             }
           ],
           "legacyLabel": "EXECUTIONER PISTOL",
@@ -1889,11 +1889,11 @@
           "imageEvidence": [
             {
               "source": "C[4]",
-              "path": "ui/WeaponThumbnails/T_UI_WeaponThumbnail_Pistol.png"
+              "path": "ui/WeaponThumbnails/T_UI_WeaponThumbnail_Pistol.webp"
             },
             {
               "source": "L[7]",
-              "path": "ui/WeaponThumbnails/T_UI_WeaponThumbnail_Pistol.png"
+              "path": "ui/WeaponThumbnails/T_UI_WeaponThumbnail_Pistol.webp"
             }
           ],
           "legacyLabel": "SCORCHED PISTOL",
@@ -1963,7 +1963,7 @@
     },
     {
       "name": "SMG",
-      "image": "T_UI_WeaponThumbnail_SMG.png",
+      "image": "T_UI_WeaponThumbnail_SMG.webp",
       "sourceIndex": 27,
       "asset": {
         "asset": "DA_Weapon_SMG",
@@ -2045,7 +2045,7 @@
           "imageEvidence": [
             {
               "source": "L[9]",
-              "path": "ui/WeaponThumbnails/T_UI_WeaponThumbnail_SMG.png"
+              "path": "ui/WeaponThumbnails/T_UI_WeaponThumbnail_SMG.webp"
             }
           ],
           "legacyLabel": "BLOOSRUSH SMG",
@@ -2219,11 +2219,11 @@
           "imageEvidence": [
             {
               "source": "C[7]",
-              "path": "ui/WeaponThumbnails/T_UI_WeaponThumbnail_SMG.png"
+              "path": "ui/WeaponThumbnails/T_UI_WeaponThumbnail_SMG.webp"
             },
             {
               "source": "L[10]",
-              "path": "ui/WeaponThumbnails/T_UI_WeaponThumbnail_SMG.png"
+              "path": "ui/WeaponThumbnails/T_UI_WeaponThumbnail_SMG.webp"
             }
           ],
           "legacyLabel": null,
@@ -2310,7 +2310,7 @@
           "imageEvidence": [
             {
               "source": "C[8]",
-              "path": "ui/WeaponThumbnails/T_UI_WeaponThumbnail_SMG.png"
+              "path": "ui/WeaponThumbnails/T_UI_WeaponThumbnail_SMG.webp"
             }
           ],
           "legacyLabel": null,
@@ -2397,11 +2397,11 @@
           "imageEvidence": [
             {
               "source": "C[9]",
-              "path": "ui/WeaponThumbnails/T_UI_WeaponThumbnail_SMG.png"
+              "path": "ui/WeaponThumbnails/T_UI_WeaponThumbnail_SMG.webp"
             },
             {
               "source": "L[11]",
-              "path": "ui/WeaponThumbnails/T_UI_WeaponThumbnail_SMG.png"
+              "path": "ui/WeaponThumbnails/T_UI_WeaponThumbnail_SMG.webp"
             }
           ],
           "legacyLabel": "SCORCHED SMG",
@@ -2470,7 +2470,7 @@
     },
     {
       "name": "Shotgun",
-      "image": "T_UI_WeaponThumbnail_Shotgun.png",
+      "image": "T_UI_WeaponThumbnail_Shotgun.webp",
       "sourceIndex": 33,
       "asset": {
         "asset": "DA_Weapon_Shotgun",
@@ -2496,7 +2496,7 @@
           "fire_mode (未在该资产中覆写，继承父蓝本默认值)"
         ],
         "thumbnail": "T_UI_WeaponThumbnail_Shotgun",
-        "thumbnail_image": "12_images/ui/WeaponThumbnails/T_UI_WeaponThumbnail_Shotgun.png",
+        "thumbnail_image": "12_images/ui/WeaponThumbnails/T_UI_WeaponThumbnail_Shotgun.webp",
         "confidence": "verified"
       },
       "variants": [
@@ -2555,7 +2555,7 @@
             },
             {
               "source": "L[13]",
-              "path": "ui/WeaponThumbnails/T_UI_WeaponThumbnail_Shotgun.png"
+              "path": "ui/WeaponThumbnails/T_UI_WeaponThumbnail_Shotgun.webp"
             }
           ],
           "legacyLabel": "AUTO SHOTGUN",
@@ -2618,7 +2618,7 @@
               "fire_mode (未在该资产中覆写，继承父蓝本默认值)"
             ],
             "thumbnail": "T_UI_WeaponThumbnail_Shotgun",
-            "thumbnail_image": "12_images/ui/WeaponThumbnails/T_UI_WeaponThumbnail_Shotgun.png",
+            "thumbnail_image": "12_images/ui/WeaponThumbnails/T_UI_WeaponThumbnail_Shotgun.webp",
             "confidence": "verified"
           },
           "grade": "B",
@@ -2636,11 +2636,11 @@
           "imageEvidence": [
             {
               "source": "S[11]",
-              "path": "ui/WeaponThumbnails/T_UI_WeaponThumbnail_Shotgun.png"
+              "path": "ui/WeaponThumbnails/T_UI_WeaponThumbnail_Shotgun.webp"
             },
             {
               "source": "W[35]",
-              "path": "12_images/ui/WeaponThumbnails/T_UI_WeaponThumbnail_Shotgun.png"
+              "path": "12_images/ui/WeaponThumbnails/T_UI_WeaponThumbnail_Shotgun.webp"
             }
           ],
           "legacyLabel": null,
@@ -2702,7 +2702,7 @@
               "fire_mode (未在该资产中覆写，继承父蓝本默认值)"
             ],
             "thumbnail": "T_UI_WeaponThumbnail_Shotgun",
-            "thumbnail_image": "12_images/ui/WeaponThumbnails/T_UI_WeaponThumbnail_Shotgun.png",
+            "thumbnail_image": "12_images/ui/WeaponThumbnails/T_UI_WeaponThumbnail_Shotgun.webp",
             "confidence": "verified"
           },
           "grade": "B",
@@ -2724,11 +2724,11 @@
             },
             {
               "source": "L[14]",
-              "path": "ui/WeaponThumbnails/T_UI_WeaponThumbnail_Shotgun.png"
+              "path": "ui/WeaponThumbnails/T_UI_WeaponThumbnail_Shotgun.webp"
             },
             {
               "source": "W[36]",
-              "path": "12_images/ui/WeaponThumbnails/T_UI_WeaponThumbnail_Shotgun.png"
+              "path": "12_images/ui/WeaponThumbnails/T_UI_WeaponThumbnail_Shotgun.webp"
             }
           ],
           "legacyLabel": "PRECISION SHOTGUN",
@@ -2790,7 +2790,7 @@
               "fire_mode (未在该资产中覆写，继承父蓝本默认值)"
             ],
             "thumbnail": "T_UI_WeaponThumbnail_Shotgun",
-            "thumbnail_image": "12_images/ui/WeaponThumbnails/T_UI_WeaponThumbnail_Shotgun.png",
+            "thumbnail_image": "12_images/ui/WeaponThumbnails/T_UI_WeaponThumbnail_Shotgun.webp",
             "confidence": "verified"
           },
           "grade": "B",
@@ -2808,15 +2808,15 @@
           "imageEvidence": [
             {
               "source": "S[13]",
-              "path": "ui/WeaponThumbnails/T_UI_WeaponThumbnail_Shotgun.png"
+              "path": "ui/WeaponThumbnails/T_UI_WeaponThumbnail_Shotgun.webp"
             },
             {
               "source": "L[15]",
-              "path": "ui/WeaponThumbnails/T_UI_WeaponThumbnail_Shotgun.png"
+              "path": "ui/WeaponThumbnails/T_UI_WeaponThumbnail_Shotgun.webp"
             },
             {
               "source": "W[37]",
-              "path": "12_images/ui/WeaponThumbnails/T_UI_WeaponThumbnail_Shotgun.png"
+              "path": "12_images/ui/WeaponThumbnails/T_UI_WeaponThumbnail_Shotgun.webp"
             }
           ],
           "legacyLabel": "STUBBY SHOTGUN",
@@ -2878,7 +2878,7 @@
               "fire_mode (未在该资产中覆写，继承父蓝本默认值)"
             ],
             "thumbnail": "T_UI_WeaponThumbnail_Shotgun",
-            "thumbnail_image": "12_images/ui/WeaponThumbnails/T_UI_WeaponThumbnail_Shotgun.png",
+            "thumbnail_image": "12_images/ui/WeaponThumbnails/T_UI_WeaponThumbnail_Shotgun.webp",
             "confidence": "verified"
           },
           "grade": "B",
@@ -2896,11 +2896,11 @@
           "imageEvidence": [
             {
               "source": "S[14]",
-              "path": "ui/WeaponThumbnails/T_UI_WeaponThumbnail_Shotgun.png"
+              "path": "ui/WeaponThumbnails/T_UI_WeaponThumbnail_Shotgun.webp"
             },
             {
               "source": "W[38]",
-              "path": "12_images/ui/WeaponThumbnails/T_UI_WeaponThumbnail_Shotgun.png"
+              "path": "12_images/ui/WeaponThumbnails/T_UI_WeaponThumbnail_Shotgun.webp"
             }
           ],
           "legacyLabel": null,
@@ -2969,7 +2969,7 @@
     },
     {
       "name": "Sniper",
-      "image": "T_UI_WeaponThumbnail_Sniper.png",
+      "image": "T_UI_WeaponThumbnail_Sniper.webp",
       "sourceIndex": 39,
       "asset": {
         "asset": "DA_Weapon_Sniper",
@@ -3140,11 +3140,11 @@
           "imageEvidence": [
             {
               "source": "C[11]",
-              "path": "ui/WeaponThumbnails/T_UI_WeaponThumbnail_Sniper.png"
+              "path": "ui/WeaponThumbnails/T_UI_WeaponThumbnail_Sniper.webp"
             },
             {
               "source": "L[17]",
-              "path": "ui/WeaponThumbnails/T_UI_WeaponThumbnail_Sniper.png"
+              "path": "ui/WeaponThumbnails/T_UI_WeaponThumbnail_Sniper.webp"
             }
           ],
           "legacyLabel": "SNIPER",
@@ -3226,7 +3226,7 @@
           "imageEvidence": [
             {
               "source": "L[18]",
-              "path": "ui/WeaponThumbnails/T_UI_WeaponThumbnail_Sniper.png"
+              "path": "ui/WeaponThumbnails/T_UI_WeaponThumbnail_Sniper.webp"
             }
           ],
           "legacyLabel": "SNIPER",
@@ -3306,7 +3306,7 @@
           "imageEvidence": [
             {
               "source": "L[19]",
-              "path": "ui/WeaponThumbnails/T_UI_WeaponThumbnail_Sniper.png"
+              "path": "ui/WeaponThumbnails/T_UI_WeaponThumbnail_Sniper.webp"
             }
           ],
           "legacyLabel": "SNIPER",
@@ -3463,7 +3463,7 @@
   "endgame": [
     {
       "name": "Revolver",
-      "image": "T_UI_WeaponThumbnail_Revolver.png",
+      "image": "T_UI_WeaponThumbnail_Revolver.webp",
       "sourceIndex": 26,
       "asset": {
         "asset": "DA_Weapon_Revolver",
@@ -3522,7 +3522,7 @@
     },
     {
       "name": "Flamethrower",
-      "image": "T_UI_WeaponThumbnail_Flamethrower.png",
+      "image": "T_UI_WeaponThumbnail_Flamethrower.webp",
       "sourceIndex": 7,
       "asset": {
         "asset": "DA_Weapon_Flamethrower",
@@ -3590,7 +3590,7 @@
     },
     {
       "name": "Entity Rifle",
-      "image": "T_UI_WeaponThumbnail_EntityRifle.png",
+      "image": "T_UI_WeaponThumbnail_EntityRifle.webp",
       "sourceIndex": 6,
       "asset": {
         "asset": "DA_Weapon_EntityRifle",

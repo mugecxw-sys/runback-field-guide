@@ -72,7 +72,7 @@ if (crew.length !== 6 || new Set(crew.map((entry) => entry.name)).size !== 6) {
 
 function crewImage(entry: CrewEntry) {
   return {
-    src: `/images/games/wanderburg/crew/${entry.file}.png`,
+    src: `/images/games/wanderburg/crew/${entry.file}.webp`,
     alt: `Wanderburg Early Access 0.9.14 ${entry.name} image`,
   };
 }
@@ -89,7 +89,7 @@ function CrewDatabase() {
         </div>
         <figure className="mt-6 max-w-[955px] border border-[var(--neutral-edge)]/10 bg-[var(--surface)] p-3">
           <Image
-            src="/images/games/wanderburg/crew/crew-list-0.9.14.png"
+            src="/images/games/wanderburg/crew/crew-list-0.9.14.webp"
             alt="Wanderburg 0.9.14 Crew selection showing all six Crew"
             width={955}
             height={280}

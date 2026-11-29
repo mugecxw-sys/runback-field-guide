@@ -18,7 +18,7 @@ That means the weapons you use during one wave are temporary. Your lasting build
 
 For this RUNBACK test, Arms Dealer was played on Danger 0 with Pistol.
 
-![Arms Dealer selected for the tested Danger 0 run](BRT-ARMS-01.png)
+![Arms Dealer selected for the tested Danger 0 run](BRT-ARMS-01.webp)
 
 *Arms Dealer selected for the tested Danger 0 run. The character screen shows the weapon discount, Harvesting bonus, Dangerous Bunny, guaranteed weapon offer, and weapon-destruction rule.*
 
@@ -28,7 +28,7 @@ The first shop makes the mechanic obvious.
 
 RUNBACK started Wave 1 with a Pistol. After the wave ended and the first shop opened, the Pistol was gone and the weapon counter showed **0/6**. This directly confirmed the character's weapon-destruction mechanic in the tested run.
 
-![Wave 1 shop showing 0/6 weapons](BRT-ARMS-02.png)
+![Wave 1 shop showing 0/6 weapons](BRT-ARMS-02.webp)
 
 *The Wave 1 shop in the test. Weapons are at 0/6 because the starting Pistol was destroyed when the shop opened.*
 
@@ -137,7 +137,7 @@ By the Wave 5 shop, the recorded run had:
 - Luck: -2
 - Harvesting: 41
 
-![Wave 5 shop with a full temporary loadout](BRT-ARMS-03.png)
+![Wave 5 shop with a full temporary loadout](BRT-ARMS-03.webp)
 
 *By the Wave 5 shop, the tested run had built a full 6/6 temporary loadout. This was possible, not mandatory.*
 
@@ -283,7 +283,7 @@ A more accurate conclusion from this test is:
 
 **Poor material management made the tested run increasingly dependent on favorable shop rolls.**
 
-![Wave 8 shop snapshot](BRT-ARMS-04.png)
+![Wave 8 shop snapshot](BRT-ARMS-04.webp)
 
 *Wave 8 shop snapshot. The run had 131 materials, 54 Harvesting, 62% Damage, 19 Melee Damage, and 57% Attack Speed at this point. These are Wave 8 values, not Wave 12 final stats.*
 

@@ -38,7 +38,7 @@ function Screenshot({ name, alt, width, height }: {
 }) {
   return (
     <figure className="mt-5">
-      <img src={'/images/repo/extraction-guide/' + name + '.png'} alt={alt}
+      <img src={'/images/repo/extraction-guide/' + name + '.webp'} alt={alt}
         width={width} height={height} loading="lazy" decoding="async"
         className="h-auto w-full rounded-xl" />
     </figure>
@@ -60,7 +60,7 @@ export default function ExtractionGuide() {
         author: { '@type': 'Organization', name: 'RUNBACK', url: siteUrl + '/about' },
         publisher: { '@type': 'Organization', '@id': siteUrl + '/#organization', name: 'RUNBACK', url: siteUrl },
         citation: guide.sources.map((s) => s.href),
-        image: ['REPO-QUOTA-01', 'REPO-EXT-02', 'REPO-EXT-03'].map((name) => siteUrl + '/images/repo/extraction-guide/' + name + '.png'),
+        image: ['REPO-QUOTA-01', 'REPO-EXT-02', 'REPO-EXT-03'].map((name) => siteUrl + '/images/repo/extraction-guide/' + name + '.webp'),
       },
       {
         '@type': 'BreadcrumbList',

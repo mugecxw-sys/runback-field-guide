@@ -33,7 +33,7 @@
           "SaveCode": "HealthMod01"
         },
         "thumbnail": "T_UI_Icon_PrimeBoost",
-        "thumbnail_image": "12_images/ui/Icons/T_UI_Icon_PrimeBoost.png"
+        "thumbnail_image": "12_images/ui/Icons/T_UI_Icon_PrimeBoost.webp"
       },
       {
         "asset": "DA_UPG_HealthModulator02",
@@ -51,7 +51,7 @@
           "SaveCode": "HealthMod02"
         },
         "thumbnail": "T_UI_Icon_PrimeBoost",
-        "thumbnail_image": "12_images/ui/Icons/T_UI_Icon_PrimeBoost.png"
+        "thumbnail_image": "12_images/ui/Icons/T_UI_Icon_PrimeBoost.webp"
       },
       {
         "asset": "DA_UPG_HealthModulator03",
@@ -69,7 +69,7 @@
           "SaveCode": "HealthMod03"
         },
         "thumbnail": "T_UI_Icon_PrimeBoost",
-        "thumbnail_image": "12_images/ui/Icons/T_UI_Icon_PrimeBoost.png"
+        "thumbnail_image": "12_images/ui/Icons/T_UI_Icon_PrimeBoost.webp"
       },
       {
         "asset": "DA_UPG_LootRecalibrator",
@@ -87,7 +87,7 @@
           "SaveCode": "LootRecalibrator"
         },
         "thumbnail": "T_UI_Icon_Chest",
-        "thumbnail_image": "12_images/ui/Icons/T_UI_Icon_Chest.png"
+        "thumbnail_image": "12_images/ui/Icons/T_UI_Icon_Chest.webp"
       },
       {
         "asset": "DA_UPG_MedcoreAmp",
@@ -105,7 +105,7 @@
           "SaveCode": "MedcoreAmp"
         },
         "thumbnail": "T_UI_Icon_Plus_White",
-        "thumbnail_image": "12_images/ui/PlayerScreen/T_UI_Icon_Plus_White.png"
+        "thumbnail_image": "12_images/ui/PlayerScreen/T_UI_Icon_Plus_White.webp"
       },
       {
         "asset": "DA_UPG_MunitionsAugmentor",
@@ -123,7 +123,7 @@
           "SaveCode": "MunitionsAugmentor"
         },
         "thumbnail": "T_UI_Icon_FullyAutomatic",
-        "thumbnail_image": "12_images/ui/Icons/T_UI_Icon_FullyAutomatic.png"
+        "thumbnail_image": "12_images/ui/Icons/T_UI_Icon_FullyAutomatic.webp"
       },
       {
         "asset": "DA_UPG_NanoMed",
@@ -141,7 +141,7 @@
           "SaveCode": "NanoMed"
         },
         "thumbnail": "T_UI_Icon_PrimeBoost",
-        "thumbnail_image": "12_images/ui/Icons/T_UI_Icon_PrimeBoost.png"
+        "thumbnail_image": "12_images/ui/Icons/T_UI_Icon_PrimeBoost.webp"
       },
       {
         "asset": "DA_UPG_OpticCalibrator",
@@ -177,7 +177,7 @@
           "SaveCode": "PlunderPulse1"
         },
         "thumbnail": "T_UI_Icon_Gravity",
-        "thumbnail_image": "12_images/ui/Icons/T_UI_Icon_Gravity.png"
+        "thumbnail_image": "12_images/ui/Icons/T_UI_Icon_Gravity.webp"
       },
       {
         "asset": "DA_UPG_PlunderPulse02",
@@ -195,7 +195,7 @@
           "SaveCode": "PlunderPulse2"
         },
         "thumbnail": "T_UI_Icon_Gravity",
-        "thumbnail_image": "12_images/ui/Icons/T_UI_Icon_Gravity.png"
+        "thumbnail_image": "12_images/ui/Icons/T_UI_Icon_Gravity.webp"
       },
       {
         "asset": "DA_UPG_SupplyCrateModule01",
@@ -213,7 +213,7 @@
           "SaveCode": "SupplyCrateModule1"
         },
         "thumbnail": "T_UI_Icon_Chest",
-        "thumbnail_image": "12_images/ui/Icons/T_UI_Icon_Chest.png"
+        "thumbnail_image": "12_images/ui/Icons/T_UI_Icon_Chest.webp"
       },
       {
         "asset": "DA_UPG_SupplyCrateModule02",
@@ -231,7 +231,7 @@
           "SaveCode": "SupplyCrateModule2"
         },
         "thumbnail": "T_UI_Icon_Chest",
-        "thumbnail_image": "12_images/ui/Icons/T_UI_Icon_Chest.png"
+        "thumbnail_image": "12_images/ui/Icons/T_UI_Icon_Chest.webp"
       },
       {
         "asset": "DA_UPG_VelociBoostCore01",
@@ -249,7 +249,7 @@
           "SaveCode": "VelociBoost1"
         },
         "thumbnail": "T_UI_Icon_Kinetic",
-        "thumbnail_image": "12_images/ui/Icons/T_UI_Icon_Kinetic.png"
+        "thumbnail_image": "12_images/ui/Icons/T_UI_Icon_Kinetic.webp"
       },
       {
         "asset": "DA_UPG_VelociBoostCore02",
@@ -267,7 +267,7 @@
           "SaveCode": "VelociBoost2"
         },
         "thumbnail": "T_UI_Icon_Kinetic",
-        "thumbnail_image": "12_images/ui/Icons/T_UI_Icon_Kinetic.png"
+        "thumbnail_image": "12_images/ui/Icons/T_UI_Icon_Kinetic.webp"
       },
       {
         "asset": "DA_UPG_VelociBoostCore03",
@@ -285,7 +285,7 @@
           "SaveCode": "VelociBoost3"
         },
         "thumbnail": "T_UI_Icon_Kinetic",
-        "thumbnail_image": "12_images/ui/Icons/T_UI_Icon_Kinetic.png"
+        "thumbnail_image": "12_images/ui/Icons/T_UI_Icon_Kinetic.webp"
       },
       {
         "asset": "DA_UPG_VelociBoostCore04",
@@ -303,7 +303,7 @@
           "SaveCode": "VelociBoost4"
         },
         "thumbnail": "T_UI_Icon_Kinetic",
-        "thumbnail_image": "12_images/ui/Icons/T_UI_Icon_Kinetic.png"
+        "thumbnail_image": "12_images/ui/Icons/T_UI_Icon_Kinetic.webp"
       },
       {
         "asset": "DA_UPG_VitalityCore01",
@@ -321,7 +321,7 @@
           "SaveCode": "VitalityCore1"
         },
         "thumbnail": "T_UI_Icon_PrimeBoost",
-        "thumbnail_image": "12_images/ui/Icons/T_UI_Icon_PrimeBoost.png"
+        "thumbnail_image": "12_images/ui/Icons/T_UI_Icon_PrimeBoost.webp"
       },
       {
         "asset": "DA_UPG_VitalityCore02",
@@ -339,7 +339,7 @@
           "SaveCode": "VitalityCore2"
         },
         "thumbnail": "T_UI_Icon_PrimeBoost",
-        "thumbnail_image": "12_images/ui/Icons/T_UI_Icon_PrimeBoost.png"
+        "thumbnail_image": "12_images/ui/Icons/T_UI_Icon_PrimeBoost.webp"
       },
       {
         "asset": "DA_UPG_VitalityCore03",
@@ -357,7 +357,7 @@
           "SaveCode": "VitalityCore3"
         },
         "thumbnail": "T_UI_Icon_PrimeBoost",
-        "thumbnail_image": "12_images/ui/Icons/T_UI_Icon_PrimeBoost.png"
+        "thumbnail_image": "12_images/ui/Icons/T_UI_Icon_PrimeBoost.webp"
       },
       {
         "asset": "DA_UPG_VitalityCore04",
@@ -375,7 +375,7 @@
           "SaveCode": "VitalityCore4"
         },
         "thumbnail": "T_UI_Icon_PrimeBoost",
-        "thumbnail_image": "12_images/ui/Icons/T_UI_Icon_PrimeBoost.png"
+        "thumbnail_image": "12_images/ui/Icons/T_UI_Icon_PrimeBoost.webp"
       },
       {
         "asset": "DA_UPG_VitalityCore05",
@@ -393,7 +393,7 @@
           "SaveCode": "VitalityCore5"
         },
         "thumbnail": "T_UI_Icon_PrimeBoost",
-        "thumbnail_image": "12_images/ui/Icons/T_UI_Icon_PrimeBoost.png"
+        "thumbnail_image": "12_images/ui/Icons/T_UI_Icon_PrimeBoost.webp"
       },
       {
         "asset": "DA_UPG_VitalityCore06",
@@ -411,7 +411,7 @@
           "SaveCode": "VitalityCore6"
         },
         "thumbnail": "T_UI_Icon_PrimeBoost",
-        "thumbnail_image": "12_images/ui/Icons/T_UI_Icon_PrimeBoost.png"
+        "thumbnail_image": "12_images/ui/Icons/T_UI_Icon_PrimeBoost.webp"
       },
       {
         "asset": "DA_UPG_VoidMaxCore",
@@ -429,7 +429,7 @@
           "SaveCode": "VoidMax"
         },
         "thumbnail": "T_UI_Icon_Voidium",
-        "thumbnail_image": "12_images/ui/Icons/T_UI_Icon_Voidium.png"
+        "thumbnail_image": "12_images/ui/Icons/T_UI_Icon_Voidium.webp"
       },
       {
         "asset": "DA_Upgrade_BlastCache",
@@ -491,7 +491,7 @@
           "SaveCode": "BlastCache"
         },
         "thumbnail": "T_UI_InventoryButton_Grenade",
-        "thumbnail_image": "12_images/ui/Inventory/T_UI_InventoryButton_Grenade.png"
+        "thumbnail_image": "12_images/ui/Inventory/T_UI_InventoryButton_Grenade.webp"
       },
       {
         "asset": "DA_Upgrade_CombatMed",
@@ -553,7 +553,7 @@
           "SaveCode": "CombatMed"
         },
         "thumbnail": "T_UI_Icon_Plus_White",
-        "thumbnail_image": "12_images/ui/PlayerScreen/T_UI_Icon_Plus_White.png"
+        "thumbnail_image": "12_images/ui/PlayerScreen/T_UI_Icon_Plus_White.webp"
       },
       {
         "asset": "DA_Upgrade_CorruptionCleanse",
@@ -615,7 +615,7 @@
           "SaveCode": "CorruptionCleanse"
         },
         "thumbnail": "T_UI_Icon_Corruptor",
-        "thumbnail_image": "12_images/ui/Icons/T_UI_Icon_Corruptor.png"
+        "thumbnail_image": "12_images/ui/Icons/T_UI_Icon_Corruptor.webp"
       },
       {
         "asset": "DA_Upgrade_Credimax",
@@ -685,7 +685,7 @@
           "SaveCode": "Credimax"
         },
         "thumbnail": "T_UI_VoidCoin",
-        "thumbnail_image": "12_images/ui/Icons/T_UI_VoidCoin.png"
+        "thumbnail_image": "12_images/ui/Icons/T_UI_VoidCoin.webp"
       },
       {
         "asset": "DA_Upgrade_DynamicRefill",
@@ -739,7 +739,7 @@
           "SaveCode": "DynamicRefill"
         },
         "thumbnail": "T_UI_Icon_FullyAutomatic",
-        "thumbnail_image": "12_images/ui/Icons/T_UI_Icon_FullyAutomatic.png"
+        "thumbnail_image": "12_images/ui/Icons/T_UI_Icon_FullyAutomatic.webp"
       },
       {
         "asset": "DA_Upgrade_ExpandedHolster",
@@ -801,7 +801,7 @@
           "SaveCode": "ExpandedHolster"
         },
         "thumbnail": "T_UI_Icon_FullyAutomatic",
-        "thumbnail_image": "12_images/ui/Icons/T_UI_Icon_FullyAutomatic.png"
+        "thumbnail_image": "12_images/ui/Icons/T_UI_Icon_FullyAutomatic.webp"
       },
       {
         "asset": "DA_Upgrade_ExpandedMemory",
@@ -855,7 +855,7 @@
           "SaveCode": "ExpandedMemory"
         },
         "thumbnail": "T_UI_Memory",
-        "thumbnail_image": "12_images/ui/Icons/T_UI_Memory.png"
+        "thumbnail_image": "12_images/ui/Icons/T_UI_Memory.webp"
       },
       {
         "asset": "DA_Upgrade_HealthModulator",
@@ -917,7 +917,7 @@
           "SaveCode": "HealthModulator"
         },
         "thumbnail": "T_UI_Icon_PrimeBoost",
-        "thumbnail_image": "12_images/ui/Icons/T_UI_Icon_PrimeBoost.png"
+        "thumbnail_image": "12_images/ui/Icons/T_UI_Icon_PrimeBoost.webp"
       },
       {
         "asset": "DA_Upgrade_LootRecalibrator",
@@ -963,7 +963,7 @@
           "SaveCode": "LootRecalibrator"
         },
         "thumbnail": "T_UI_Icon_Chest",
-        "thumbnail_image": "12_images/ui/Icons/T_UI_Icon_Chest.png"
+        "thumbnail_image": "12_images/ui/Icons/T_UI_Icon_Chest.webp"
       },
       {
         "asset": "DA_Upgrade_Medcore",
@@ -1017,7 +1017,7 @@
           "SaveCode": "Medcore"
         },
         "thumbnail": "T_UI_Icon_Heart",
-        "thumbnail_image": "12_images/ui/PlayerScreen/T_UI_Icon_Heart.png"
+        "thumbnail_image": "12_images/ui/PlayerScreen/T_UI_Icon_Heart.webp"
       },
       {
         "asset": "DA_Upgrade_MunitionsAugmentor",
@@ -1087,7 +1087,7 @@
           "SaveCode": "MunitionsAugmentor"
         },
         "thumbnail": "T_UI_Icon_FullyAutomatic",
-        "thumbnail_image": "12_images/ui/Icons/T_UI_Icon_FullyAutomatic.png"
+        "thumbnail_image": "12_images/ui/Icons/T_UI_Icon_FullyAutomatic.webp"
       },
       {
         "asset": "DA_Upgrade_Pyromaniac",
@@ -1133,7 +1133,7 @@
           "SaveCode": "Pyromaniac"
         },
         "thumbnail": "T_UI_Icon_ExplosiveWarning",
-        "thumbnail_image": "12_images/ui/Icons/T_UI_Icon_ExplosiveWarning.png"
+        "thumbnail_image": "12_images/ui/Icons/T_UI_Icon_ExplosiveWarning.webp"
       },
       {
         "asset": "DA_Upgrade_Pyrotechnic",
@@ -1187,7 +1187,7 @@
           "SaveCode": "Pyrotechnic"
         },
         "thumbnail": "T_UI_Icon_ExplosiveWarning",
-        "thumbnail_image": "12_images/ui/Icons/T_UI_Icon_ExplosiveWarning.png"
+        "thumbnail_image": "12_images/ui/Icons/T_UI_Icon_ExplosiveWarning.webp"
       },
       {
         "asset": "DA_Upgrade_Recycler",
@@ -1241,7 +1241,7 @@
           "SaveCode": "Recycler"
         },
         "thumbnail": "T_UI_Icon_Recycler",
-        "thumbnail_image": "12_images/ui/Icons/T_UI_Icon_Recycler.png"
+        "thumbnail_image": "12_images/ui/Icons/T_UI_Icon_Recycler.webp"
       },
       {
         "asset": "DA_Upgrade_Scavenger",
@@ -1295,7 +1295,7 @@
           "SaveCode": "Scavenger"
         },
         "thumbnail": "T_UI_Icon_Scavenger",
-        "thumbnail_image": "12_images/ui/Icons/T_UI_Icon_Scavenger.png"
+        "thumbnail_image": "12_images/ui/Icons/T_UI_Icon_Scavenger.webp"
       },
       {
         "asset": "DA_Upgrade_SchematicHyperdrive",
@@ -1365,7 +1365,7 @@
           "SaveCode": "SchematicHyperdrive"
         },
         "thumbnail": "T_UI_SchematicDecryptor",
-        "thumbnail_image": "12_images/ui/Icons/T_UI_SchematicDecryptor.png"
+        "thumbnail_image": "12_images/ui/Icons/T_UI_SchematicDecryptor.webp"
       },
       {
         "asset": "DA_Upgrade_StackOverflow",
@@ -1427,7 +1427,7 @@
           "SaveCode": "StackOverflow"
         },
         "thumbnail": "T_UI_Icon_Plus_White",
-        "thumbnail_image": "12_images/ui/PlayerScreen/T_UI_Icon_Plus_White.png"
+        "thumbnail_image": "12_images/ui/PlayerScreen/T_UI_Icon_Plus_White.webp"
       },
       {
         "asset": "DA_Upgrade_SupplyCrate",
@@ -1473,7 +1473,7 @@
           "SaveCode": "SupplyCrate"
         },
         "thumbnail": "T_UI_Icon_Chest",
-        "thumbnail_image": "12_images/ui/Icons/T_UI_Icon_Chest.png"
+        "thumbnail_image": "12_images/ui/Icons/T_UI_Icon_Chest.webp"
       },
       {
         "asset": "DA_Upgrade_Velociboost",
@@ -1535,7 +1535,7 @@
           "SaveCode": "Velociboost"
         },
         "thumbnail": "T_Icon_Dash",
-        "thumbnail_image": "12_images/ui/PlayerScreen/T_Icon_Dash.png"
+        "thumbnail_image": "12_images/ui/PlayerScreen/T_Icon_Dash.webp"
       },
       {
         "asset": "DA_Upgrade_Voidmax",
@@ -1605,7 +1605,7 @@
           "SaveCode": "Voidmax"
         },
         "thumbnail": "T_UI_Icon_Voidium",
-        "thumbnail_image": "12_images/ui/Icons/T_UI_Icon_Voidium.png"
+        "thumbnail_image": "12_images/ui/Icons/T_UI_Icon_Voidium.webp"
       }
     ]
   },
@@ -1630,7 +1630,7 @@
         "source_block": 49316,
         "id": "10F2B6CE4EEC58F9F2CB5884AAFF11C3",
         "confidence": "verified",
-        "icon_image": "ui/Icons/T_UI_Icon_PrimeBoost.png"
+        "icon_image": "ui/Icons/T_UI_Icon_PrimeBoost.webp"
       },
       {
         "asset": "DA_UPG_LootRecalibrator",
@@ -1643,7 +1643,7 @@
         "source_block": 49323,
         "id": "C8AD59DB461701AEB25672B840C07A74",
         "confidence": "verified",
-        "icon_image": "ui/Icons/T_UI_Icon_Chest.png"
+        "icon_image": "ui/Icons/T_UI_Icon_Chest.webp"
       },
       {
         "asset": "DA_UPG_NanoMed",
@@ -1656,7 +1656,7 @@
         "source_block": 49274,
         "id": "C96BCB3448835702A6C23DB4693313F6",
         "confidence": "verified",
-        "icon_image": "ui/Icons/T_UI_Icon_PrimeBoost.png"
+        "icon_image": "ui/Icons/T_UI_Icon_PrimeBoost.webp"
       },
       {
         "asset": "DA_UPG_OpticCalibrator",
@@ -1682,7 +1682,7 @@
         "source_block": 49320,
         "id": "49A30D1B4AA20288EA36DEAD550E1D69",
         "confidence": "verified",
-        "icon_image": "ui/Icons/T_UI_Icon_Chest.png"
+        "icon_image": "ui/Icons/T_UI_Icon_Chest.webp"
       },
       {
         "asset": "DA_UPG_SupplyCrateModule02",
@@ -1695,7 +1695,7 @@
         "source_block": 49319,
         "id": "D6C130294789684DAFE49982A26D5205",
         "confidence": "verified",
-        "icon_image": "ui/Icons/T_UI_Icon_Chest.png"
+        "icon_image": "ui/Icons/T_UI_Icon_Chest.webp"
       },
       {
         "asset": "DA_UPG_VelociBoostCore01",
@@ -1708,7 +1708,7 @@
         "source_block": 49277,
         "id": "54E4924C4240DFD03ADB11A99E8C3950",
         "confidence": "verified",
-        "icon_image": "ui/Icons/T_UI_Icon_Kinetic.png"
+        "icon_image": "ui/Icons/T_UI_Icon_Kinetic.webp"
       },
       {
         "asset": "DA_UPG_VitalityCore01",
@@ -1721,7 +1721,7 @@
         "source_block": 49276,
         "id": "8E4FD4E742394C5FAFC4C68985EDBC02",
         "confidence": "verified",
-        "icon_image": "ui/Icons/T_UI_Icon_PrimeBoost.png"
+        "icon_image": "ui/Icons/T_UI_Icon_PrimeBoost.webp"
       },
       {
         "asset": "DA_UPG_VitalityCore02",
@@ -1734,7 +1734,7 @@
         "source_block": 49273,
         "id": "07E82C924FDDE45CE44673A8B29ACFDF",
         "confidence": "verified",
-        "icon_image": "ui/Icons/T_UI_Icon_PrimeBoost.png"
+        "icon_image": "ui/Icons/T_UI_Icon_PrimeBoost.webp"
       },
       {
         "asset": "DA_UPG_VitalityCore03",
@@ -1747,7 +1747,7 @@
         "source_block": 49275,
         "id": "BA73CC7840A4C47F43E8EFA67B0CD0E4",
         "confidence": "verified",
-        "icon_image": "ui/Icons/T_UI_Icon_PrimeBoost.png"
+        "icon_image": "ui/Icons/T_UI_Icon_PrimeBoost.webp"
       },
       {
         "asset": "DA_UPG_VitalityCore04",
@@ -1760,7 +1760,7 @@
         "source_block": 49295,
         "id": "E324D02E42360DF090027281D4AFE850",
         "confidence": "verified",
-        "icon_image": "ui/Icons/T_UI_Icon_PrimeBoost.png"
+        "icon_image": "ui/Icons/T_UI_Icon_PrimeBoost.webp"
       },
       {
         "asset": "DA_UPG_VitalityCore05",
@@ -1773,7 +1773,7 @@
         "source_block": 49272,
         "id": "EBDFBE804D615175D82484BB52E8563C",
         "confidence": "verified",
-        "icon_image": "ui/Icons/T_UI_Icon_PrimeBoost.png"
+        "icon_image": "ui/Icons/T_UI_Icon_PrimeBoost.webp"
       },
       {
         "asset": "DA_UPG_VitalityCore06",
@@ -1786,7 +1786,7 @@
         "source_block": 49269,
         "id": "468D5B8D47C65A1AA65C64AEA0851531",
         "confidence": "verified",
-        "icon_image": "ui/Icons/T_UI_Icon_PrimeBoost.png"
+        "icon_image": "ui/Icons/T_UI_Icon_PrimeBoost.webp"
       },
       {
         "asset": "DA_UPG_VoidMaxCore",
@@ -1799,7 +1799,7 @@
         "source_block": 49279,
         "id": "E880AE79445E3BEF31AE70B8AE0CC5FA",
         "confidence": "verified",
-        "icon_image": "ui/Icons/T_UI_Icon_Voidium.png"
+        "icon_image": "ui/Icons/T_UI_Icon_Voidium.webp"
       },
       {
         "asset": "DA_Upgrade_Credimax",
@@ -1812,7 +1812,7 @@
         "source_block": 29272,
         "id": "8170FD2C486F4767F4D150A0FB153B91",
         "confidence": "verified",
-        "icon_image": "ui/Icons/T_UI_VoidCoin.png"
+        "icon_image": "ui/Icons/T_UI_VoidCoin.webp"
       },
       {
         "asset": "DA_Upgrade_DynamicRefill",
@@ -1825,7 +1825,7 @@
         "source_block": 30713,
         "id": "BB129DE24B349A0E43631183853557EF",
         "confidence": "verified",
-        "icon_image": "ui/Icons/T_UI_Icon_FullyAutomatic.png"
+        "icon_image": "ui/Icons/T_UI_Icon_FullyAutomatic.webp"
       },
       {
         "asset": "DA_Upgrade_ExpandedMemory",
@@ -1838,7 +1838,7 @@
         "source_block": 29754,
         "id": "F8EA2CB1497985BDD31FEB86ED6D91A4",
         "confidence": "verified",
-        "icon_image": "ui/Icons/T_UI_Memory.png"
+        "icon_image": "ui/Icons/T_UI_Memory.webp"
       },
       {
         "asset": "DA_Upgrade_HealthModulator",
@@ -1857,7 +1857,7 @@
         "source_block": 29268,
         "id": "79DD329542F22C7874D02E8A45DEE70D",
         "confidence": "partial",
-        "icon_image": "ui/Icons/T_UI_Icon_PrimeBoost.png"
+        "icon_image": "ui/Icons/T_UI_Icon_PrimeBoost.webp"
       },
       {
         "asset": "DA_Upgrade_LootRecalibrator",
@@ -1870,7 +1870,7 @@
         "source_block": 30545,
         "id": "A99C762B48909C7D562658B0269EC365",
         "confidence": "verified",
-        "icon_image": "ui/Icons/T_UI_Icon_Chest.png"
+        "icon_image": "ui/Icons/T_UI_Icon_Chest.webp"
       },
       {
         "asset": "DA_Upgrade_Medcore",
@@ -1883,7 +1883,7 @@
         "source_block": 30588,
         "id": "B159B1DC43E0A3B83761499986D9A80B",
         "confidence": "verified",
-        "icon_image": "ui/PlayerScreen/T_UI_Icon_Heart.png"
+        "icon_image": "ui/PlayerScreen/T_UI_Icon_Heart.webp"
       },
       {
         "asset": "DA_Upgrade_MunitionsAugmentor",
@@ -1896,7 +1896,7 @@
         "source_block": 30711,
         "id": "E668232D4B165624B38FEB9921D4D26B",
         "confidence": "verified",
-        "icon_image": "ui/Icons/T_UI_Icon_FullyAutomatic.png"
+        "icon_image": "ui/Icons/T_UI_Icon_FullyAutomatic.webp"
       },
       {
         "asset": "DA_Upgrade_Pyromaniac",
@@ -1909,7 +1909,7 @@
         "source_block": 22085,
         "id": "A588477F47AFB0465ED82A8A6550C61A",
         "confidence": "verified",
-        "icon_image": "ui/Icons/T_UI_Icon_ExplosiveWarning.png"
+        "icon_image": "ui/Icons/T_UI_Icon_ExplosiveWarning.webp"
       },
       {
         "asset": "DA_Upgrade_Recycler",
@@ -1922,7 +1922,7 @@
         "source_block": 30707,
         "id": "6A54663C42BECC3DA08CB29200F04A2E",
         "confidence": "verified",
-        "icon_image": "ui/Icons/T_UI_Icon_Recycler.png"
+        "icon_image": "ui/Icons/T_UI_Icon_Recycler.webp"
       },
       {
         "asset": "DA_Upgrade_Velociboost",
@@ -1941,128 +1941,128 @@
         "source_block": 29271,
         "id": "78C4656648321EDAADC213BD17AF01C4",
         "confidence": "partial",
-        "icon_image": "ui/PlayerScreen/T_Icon_Dash.png"
+        "icon_image": "ui/PlayerScreen/T_Icon_Dash.webp"
       }
     ]
   },
   "images": {
-    "12_images/ui/Inventory/T_UI_InventoryButton_Grenade.png": {
-      "src": "/images/games/void-breaker/upgrades/T_UI_InventoryButton_Grenade.png",
+    "12_images/ui/Inventory/T_UI_InventoryButton_Grenade.webp": {
+      "src": "/images/games/void-breaker/upgrades/T_UI_InventoryButton_Grenade.webp",
       "width": 512,
       "height": 512,
-      "originalSource": "12_images/ui/Inventory/T_UI_InventoryButton_Grenade.png",
+      "originalSource": "12_images/ui/Inventory/T_UI_InventoryButton_Grenade.webp",
       "sha256": "27b19f901528158d65693d5037dc68c7c4299a48d4de644721bf52368fb7f9ef",
       "thumbnail": "T_UI_InventoryButton_Grenade"
     },
-    "12_images/ui/PlayerScreen/T_UI_Icon_Plus_White.png": {
-      "src": "/images/games/void-breaker/upgrades/T_UI_Icon_Plus_White.png",
+    "12_images/ui/PlayerScreen/T_UI_Icon_Plus_White.webp": {
+      "src": "/images/games/void-breaker/upgrades/T_UI_Icon_Plus_White.webp",
       "width": 512,
       "height": 512,
-      "originalSource": "12_images/ui/PlayerScreen/T_UI_Icon_Plus_White.png",
+      "originalSource": "12_images/ui/PlayerScreen/T_UI_Icon_Plus_White.webp",
       "sha256": "1fe1ca722be459cf10aef7fb4d90418222787453d2fd3c5cce2591ed639a4f0c",
       "thumbnail": "T_UI_Icon_Plus_White"
     },
-    "12_images/ui/Icons/T_UI_Icon_Corruptor.png": {
-      "src": "/images/games/void-breaker/upgrades/T_UI_Icon_Corruptor.png",
+    "12_images/ui/Icons/T_UI_Icon_Corruptor.webp": {
+      "src": "/images/games/void-breaker/upgrades/T_UI_Icon_Corruptor.webp",
       "width": 128,
       "height": 128,
-      "originalSource": "12_images/ui/Icons/T_UI_Icon_Corruptor.png",
+      "originalSource": "12_images/ui/Icons/T_UI_Icon_Corruptor.webp",
       "sha256": "89494a2c27c41e9dc8df32c22feb4c2cac52eaf0e050bfcd23325df4b62e77db",
       "thumbnail": "T_UI_Icon_Corruptor"
     },
-    "12_images/ui/Icons/T_UI_VoidCoin.png": {
-      "src": "/images/games/void-breaker/upgrades/T_UI_VoidCoin.png",
+    "12_images/ui/Icons/T_UI_VoidCoin.webp": {
+      "src": "/images/games/void-breaker/upgrades/T_UI_VoidCoin.webp",
       "width": 128,
       "height": 128,
-      "originalSource": "12_images/ui/Icons/T_UI_VoidCoin.png",
+      "originalSource": "12_images/ui/Icons/T_UI_VoidCoin.webp",
       "sha256": "93c2a7f3ca7b111d588639691592ef08b6b58e6a0a3258c97b6d5d292be52889",
       "thumbnail": "T_UI_VoidCoin"
     },
-    "12_images/ui/Icons/T_UI_Icon_FullyAutomatic.png": {
-      "src": "/images/games/void-breaker/upgrades/T_UI_Icon_FullyAutomatic.png",
+    "12_images/ui/Icons/T_UI_Icon_FullyAutomatic.webp": {
+      "src": "/images/games/void-breaker/upgrades/T_UI_Icon_FullyAutomatic.webp",
       "width": 128,
       "height": 128,
-      "originalSource": "12_images/ui/Icons/T_UI_Icon_FullyAutomatic.png",
+      "originalSource": "12_images/ui/Icons/T_UI_Icon_FullyAutomatic.webp",
       "sha256": "53a7a67dd0cc2b90ebea24194a625be962f78bd67b26af348f361cdacf1488e7",
       "thumbnail": "T_UI_Icon_FullyAutomatic"
     },
-    "12_images/ui/Icons/T_UI_Memory.png": {
-      "src": "/images/games/void-breaker/upgrades/T_UI_Memory.png",
+    "12_images/ui/Icons/T_UI_Memory.webp": {
+      "src": "/images/games/void-breaker/upgrades/T_UI_Memory.webp",
       "width": 256,
       "height": 256,
-      "originalSource": "12_images/ui/Icons/T_UI_Memory.png",
+      "originalSource": "12_images/ui/Icons/T_UI_Memory.webp",
       "sha256": "f4129eb982a371b15bc13dc7e550f463f803d04a0d304b17b56335089c01a11c",
       "thumbnail": "T_UI_Memory"
     },
-    "12_images/ui/Icons/T_UI_Icon_PrimeBoost.png": {
-      "src": "/images/games/void-breaker/upgrades/T_UI_Icon_PrimeBoost.png",
+    "12_images/ui/Icons/T_UI_Icon_PrimeBoost.webp": {
+      "src": "/images/games/void-breaker/upgrades/T_UI_Icon_PrimeBoost.webp",
       "width": 256,
       "height": 256,
-      "originalSource": "12_images/ui/Icons/T_UI_Icon_PrimeBoost.png",
+      "originalSource": "12_images/ui/Icons/T_UI_Icon_PrimeBoost.webp",
       "sha256": "f8c5a0b87b037a9abf405ae2bb078c0d73afc2b425b0882e317ba6bffd6b7149",
       "thumbnail": "T_UI_Icon_PrimeBoost"
     },
-    "12_images/ui/Icons/T_UI_Icon_Chest.png": {
-      "src": "/images/games/void-breaker/upgrades/T_UI_Icon_Chest.png",
+    "12_images/ui/Icons/T_UI_Icon_Chest.webp": {
+      "src": "/images/games/void-breaker/upgrades/T_UI_Icon_Chest.webp",
       "width": 128,
       "height": 128,
-      "originalSource": "12_images/ui/Icons/T_UI_Icon_Chest.png",
+      "originalSource": "12_images/ui/Icons/T_UI_Icon_Chest.webp",
       "sha256": "2289ffe9bd641c773a1d624f4659db926c30413da8049c74f1f4691a29ba7439",
       "thumbnail": "T_UI_Icon_Chest"
     },
-    "12_images/ui/PlayerScreen/T_UI_Icon_Heart.png": {
-      "src": "/images/games/void-breaker/upgrades/T_UI_Icon_Heart.png",
+    "12_images/ui/PlayerScreen/T_UI_Icon_Heart.webp": {
+      "src": "/images/games/void-breaker/upgrades/T_UI_Icon_Heart.webp",
       "width": 512,
       "height": 512,
-      "originalSource": "12_images/ui/PlayerScreen/T_UI_Icon_Heart.png",
+      "originalSource": "12_images/ui/PlayerScreen/T_UI_Icon_Heart.webp",
       "sha256": "24994e61e9e34e33deee2d22b8e36fd40a9ab40965d4989d4971fb938c48e1e9",
       "thumbnail": "T_UI_Icon_Heart"
     },
-    "12_images/ui/Icons/T_UI_Icon_ExplosiveWarning.png": {
-      "src": "/images/games/void-breaker/upgrades/T_UI_Icon_ExplosiveWarning.png",
+    "12_images/ui/Icons/T_UI_Icon_ExplosiveWarning.webp": {
+      "src": "/images/games/void-breaker/upgrades/T_UI_Icon_ExplosiveWarning.webp",
       "width": 256,
       "height": 256,
-      "originalSource": "12_images/ui/Icons/T_UI_Icon_ExplosiveWarning.png",
+      "originalSource": "12_images/ui/Icons/T_UI_Icon_ExplosiveWarning.webp",
       "sha256": "0d3ccee45db6f656827285066baea0ebba8d36787be0cce3a29f10a3ad726c68",
       "thumbnail": "T_UI_Icon_ExplosiveWarning"
     },
-    "12_images/ui/Icons/T_UI_Icon_Recycler.png": {
-      "src": "/images/games/void-breaker/upgrades/T_UI_Icon_Recycler.png",
+    "12_images/ui/Icons/T_UI_Icon_Recycler.webp": {
+      "src": "/images/games/void-breaker/upgrades/T_UI_Icon_Recycler.webp",
       "width": 512,
       "height": 512,
-      "originalSource": "12_images/ui/Icons/T_UI_Icon_Recycler.png",
+      "originalSource": "12_images/ui/Icons/T_UI_Icon_Recycler.webp",
       "sha256": "ce7d0b85edeb55dcc0cced2b04c936b5c73e3d94d55e9cf35e16f7003ce68e49",
       "thumbnail": "T_UI_Icon_Recycler"
     },
-    "12_images/ui/Icons/T_UI_Icon_Scavenger.png": {
-      "src": "/images/games/void-breaker/upgrades/T_UI_Icon_Scavenger.png",
+    "12_images/ui/Icons/T_UI_Icon_Scavenger.webp": {
+      "src": "/images/games/void-breaker/upgrades/T_UI_Icon_Scavenger.webp",
       "width": 256,
       "height": 256,
-      "originalSource": "12_images/ui/Icons/T_UI_Icon_Scavenger.png",
+      "originalSource": "12_images/ui/Icons/T_UI_Icon_Scavenger.webp",
       "sha256": "e7e0a06d8100d22e92da524087ac89ff888f0663d3faf97532b4621f08404c37",
       "thumbnail": "T_UI_Icon_Scavenger"
     },
-    "12_images/ui/Icons/T_UI_SchematicDecryptor.png": {
-      "src": "/images/games/void-breaker/upgrades/T_UI_SchematicDecryptor.png",
+    "12_images/ui/Icons/T_UI_SchematicDecryptor.webp": {
+      "src": "/images/games/void-breaker/upgrades/T_UI_SchematicDecryptor.webp",
       "width": 512,
       "height": 512,
-      "originalSource": "12_images/ui/Icons/T_UI_SchematicDecryptor.png",
+      "originalSource": "12_images/ui/Icons/T_UI_SchematicDecryptor.webp",
       "sha256": "29f4f2488e01c94603553ca9d75fb5a60b30a59077c1a9b2b2ccad2806b561db",
       "thumbnail": "T_UI_SchematicDecryptor"
     },
-    "12_images/ui/PlayerScreen/T_Icon_Dash.png": {
-      "src": "/images/games/void-breaker/upgrades/T_Icon_Dash.png",
+    "12_images/ui/PlayerScreen/T_Icon_Dash.webp": {
+      "src": "/images/games/void-breaker/upgrades/T_Icon_Dash.webp",
       "width": 512,
       "height": 512,
-      "originalSource": "12_images/ui/PlayerScreen/T_Icon_Dash.png",
+      "originalSource": "12_images/ui/PlayerScreen/T_Icon_Dash.webp",
       "sha256": "808774f98c64b93faf83f399cf9e2e5d0c580c181d398082671a10414289efbf",
       "thumbnail": "T_Icon_Dash"
     },
-    "12_images/ui/Icons/T_UI_Icon_Voidium.png": {
-      "src": "/images/games/void-breaker/upgrades/T_UI_Icon_Voidium.png",
+    "12_images/ui/Icons/T_UI_Icon_Voidium.webp": {
+      "src": "/images/games/void-breaker/upgrades/T_UI_Icon_Voidium.webp",
       "width": 128,
       "height": 128,
-      "originalSource": "12_images/ui/Icons/T_UI_Icon_Voidium.png",
+      "originalSource": "12_images/ui/Icons/T_UI_Icon_Voidium.webp",
       "sha256": "3ffa1fee5811502ee6e7de3f99d1e0f71e7206dc322badef3d5cff92d3b3c541",
       "thumbnail": "T_UI_Icon_Voidium"
     }
@@ -2214,10 +2214,10 @@
     {
       "Asset ID": "DA_UPG_HealthModulator01",
       "Field Name": "thumbnail_image",
-      "Raw Value": "12_images/ui/Icons/T_UI_Icon_PrimeBoost.png",
+      "Raw Value": "12_images/ui/Icons/T_UI_Icon_PrimeBoost.webp",
       "Source Path": "07_upgrades_chaos/upgrades_datatable.json#/upgrades/0/thumbnail_image",
       "Display Label": "Icon",
-      "Display Value": "12_images/ui/Icons/T_UI_Icon_PrimeBoost.png",
+      "Display Value": "12_images/ui/Icons/T_UI_Icon_PrimeBoost.webp",
       "Verification Level": "Source-confirmed",
       "Display Eligibility": true,
       "Known Conflict": "Explicit normalized source field; not gameplay verification."
@@ -2368,10 +2368,10 @@
     {
       "Asset ID": "DA_UPG_HealthModulator02",
       "Field Name": "thumbnail_image",
-      "Raw Value": "12_images/ui/Icons/T_UI_Icon_PrimeBoost.png",
+      "Raw Value": "12_images/ui/Icons/T_UI_Icon_PrimeBoost.webp",
       "Source Path": "07_upgrades_chaos/upgrades_datatable.json#/upgrades/1/thumbnail_image",
       "Display Label": "Icon",
-      "Display Value": "12_images/ui/Icons/T_UI_Icon_PrimeBoost.png",
+      "Display Value": "12_images/ui/Icons/T_UI_Icon_PrimeBoost.webp",
       "Verification Level": "Source-confirmed",
       "Display Eligibility": true,
       "Known Conflict": "Explicit normalized source field; not gameplay verification."
@@ -2522,10 +2522,10 @@
     {
       "Asset ID": "DA_UPG_HealthModulator03",
       "Field Name": "thumbnail_image",
-      "Raw Value": "12_images/ui/Icons/T_UI_Icon_PrimeBoost.png",
+      "Raw Value": "12_images/ui/Icons/T_UI_Icon_PrimeBoost.webp",
       "Source Path": "07_upgrades_chaos/upgrades_datatable.json#/upgrades/2/thumbnail_image",
       "Display Label": "Icon",
-      "Display Value": "12_images/ui/Icons/T_UI_Icon_PrimeBoost.png",
+      "Display Value": "12_images/ui/Icons/T_UI_Icon_PrimeBoost.webp",
       "Verification Level": "Source-confirmed",
       "Display Eligibility": true,
       "Known Conflict": "Explicit normalized source field; not gameplay verification."
@@ -2676,10 +2676,10 @@
     {
       "Asset ID": "DA_UPG_LootRecalibrator",
       "Field Name": "thumbnail_image",
-      "Raw Value": "12_images/ui/Icons/T_UI_Icon_Chest.png",
+      "Raw Value": "12_images/ui/Icons/T_UI_Icon_Chest.webp",
       "Source Path": "07_upgrades_chaos/upgrades_datatable.json#/upgrades/3/thumbnail_image",
       "Display Label": "Icon",
-      "Display Value": "12_images/ui/Icons/T_UI_Icon_Chest.png",
+      "Display Value": "12_images/ui/Icons/T_UI_Icon_Chest.webp",
       "Verification Level": "Source-confirmed",
       "Display Eligibility": true,
       "Known Conflict": "Explicit normalized source field; not gameplay verification."
@@ -2830,10 +2830,10 @@
     {
       "Asset ID": "DA_UPG_MedcoreAmp",
       "Field Name": "thumbnail_image",
-      "Raw Value": "12_images/ui/PlayerScreen/T_UI_Icon_Plus_White.png",
+      "Raw Value": "12_images/ui/PlayerScreen/T_UI_Icon_Plus_White.webp",
       "Source Path": "07_upgrades_chaos/upgrades_datatable.json#/upgrades/4/thumbnail_image",
       "Display Label": "Icon",
-      "Display Value": "12_images/ui/PlayerScreen/T_UI_Icon_Plus_White.png",
+      "Display Value": "12_images/ui/PlayerScreen/T_UI_Icon_Plus_White.webp",
       "Verification Level": "Source-confirmed",
       "Display Eligibility": true,
       "Known Conflict": "Explicit normalized source field; not gameplay verification."
@@ -2984,10 +2984,10 @@
     {
       "Asset ID": "DA_UPG_MunitionsAugmentor",
       "Field Name": "thumbnail_image",
-      "Raw Value": "12_images/ui/Icons/T_UI_Icon_FullyAutomatic.png",
+      "Raw Value": "12_images/ui/Icons/T_UI_Icon_FullyAutomatic.webp",
       "Source Path": "07_upgrades_chaos/upgrades_datatable.json#/upgrades/5/thumbnail_image",
       "Display Label": "Icon",
-      "Display Value": "12_images/ui/Icons/T_UI_Icon_FullyAutomatic.png",
+      "Display Value": "12_images/ui/Icons/T_UI_Icon_FullyAutomatic.webp",
       "Verification Level": "Source-confirmed",
       "Display Eligibility": true,
       "Known Conflict": "Explicit normalized source field; not gameplay verification."
@@ -3138,10 +3138,10 @@
     {
       "Asset ID": "DA_UPG_NanoMed",
       "Field Name": "thumbnail_image",
-      "Raw Value": "12_images/ui/Icons/T_UI_Icon_PrimeBoost.png",
+      "Raw Value": "12_images/ui/Icons/T_UI_Icon_PrimeBoost.webp",
       "Source Path": "07_upgrades_chaos/upgrades_datatable.json#/upgrades/6/thumbnail_image",
       "Display Label": "Icon",
-      "Display Value": "12_images/ui/Icons/T_UI_Icon_PrimeBoost.png",
+      "Display Value": "12_images/ui/Icons/T_UI_Icon_PrimeBoost.webp",
       "Verification Level": "Source-confirmed",
       "Display Eligibility": true,
       "Known Conflict": "Explicit normalized source field; not gameplay verification."
@@ -3446,10 +3446,10 @@
     {
       "Asset ID": "DA_UPG_PlunderPulse01",
       "Field Name": "thumbnail_image",
-      "Raw Value": "12_images/ui/Icons/T_UI_Icon_Gravity.png",
+      "Raw Value": "12_images/ui/Icons/T_UI_Icon_Gravity.webp",
       "Source Path": "07_upgrades_chaos/upgrades_datatable.json#/upgrades/8/thumbnail_image",
       "Display Label": "Icon",
-      "Display Value": "12_images/ui/Icons/T_UI_Icon_Gravity.png",
+      "Display Value": "12_images/ui/Icons/T_UI_Icon_Gravity.webp",
       "Verification Level": "Source-confirmed",
       "Display Eligibility": true,
       "Known Conflict": "Explicit normalized source field; not gameplay verification."
@@ -3600,10 +3600,10 @@
     {
       "Asset ID": "DA_UPG_PlunderPulse02",
       "Field Name": "thumbnail_image",
-      "Raw Value": "12_images/ui/Icons/T_UI_Icon_Gravity.png",
+      "Raw Value": "12_images/ui/Icons/T_UI_Icon_Gravity.webp",
       "Source Path": "07_upgrades_chaos/upgrades_datatable.json#/upgrades/9/thumbnail_image",
       "Display Label": "Icon",
-      "Display Value": "12_images/ui/Icons/T_UI_Icon_Gravity.png",
+      "Display Value": "12_images/ui/Icons/T_UI_Icon_Gravity.webp",
       "Verification Level": "Source-confirmed",
       "Display Eligibility": true,
       "Known Conflict": "Explicit normalized source field; not gameplay verification."
@@ -3754,10 +3754,10 @@
     {
       "Asset ID": "DA_UPG_SupplyCrateModule01",
       "Field Name": "thumbnail_image",
-      "Raw Value": "12_images/ui/Icons/T_UI_Icon_Chest.png",
+      "Raw Value": "12_images/ui/Icons/T_UI_Icon_Chest.webp",
       "Source Path": "07_upgrades_chaos/upgrades_datatable.json#/upgrades/10/thumbnail_image",
       "Display Label": "Icon",
-      "Display Value": "12_images/ui/Icons/T_UI_Icon_Chest.png",
+      "Display Value": "12_images/ui/Icons/T_UI_Icon_Chest.webp",
       "Verification Level": "Source-confirmed",
       "Display Eligibility": true,
       "Known Conflict": "Explicit normalized source field; not gameplay verification."
@@ -3908,10 +3908,10 @@
     {
       "Asset ID": "DA_UPG_SupplyCrateModule02",
       "Field Name": "thumbnail_image",
-      "Raw Value": "12_images/ui/Icons/T_UI_Icon_Chest.png",
+      "Raw Value": "12_images/ui/Icons/T_UI_Icon_Chest.webp",
       "Source Path": "07_upgrades_chaos/upgrades_datatable.json#/upgrades/11/thumbnail_image",
       "Display Label": "Icon",
-      "Display Value": "12_images/ui/Icons/T_UI_Icon_Chest.png",
+      "Display Value": "12_images/ui/Icons/T_UI_Icon_Chest.webp",
       "Verification Level": "Source-confirmed",
       "Display Eligibility": true,
       "Known Conflict": "Explicit normalized source field; not gameplay verification."
@@ -4062,10 +4062,10 @@
     {
       "Asset ID": "DA_UPG_VelociBoostCore01",
       "Field Name": "thumbnail_image",
-      "Raw Value": "12_images/ui/Icons/T_UI_Icon_Kinetic.png",
+      "Raw Value": "12_images/ui/Icons/T_UI_Icon_Kinetic.webp",
       "Source Path": "07_upgrades_chaos/upgrades_datatable.json#/upgrades/12/thumbnail_image",
       "Display Label": "Icon",
-      "Display Value": "12_images/ui/Icons/T_UI_Icon_Kinetic.png",
+      "Display Value": "12_images/ui/Icons/T_UI_Icon_Kinetic.webp",
       "Verification Level": "Source-confirmed",
       "Display Eligibility": true,
       "Known Conflict": "Explicit normalized source field; not gameplay verification."
@@ -4216,10 +4216,10 @@
     {
       "Asset ID": "DA_UPG_VelociBoostCore02",
       "Field Name": "thumbnail_image",
-      "Raw Value": "12_images/ui/Icons/T_UI_Icon_Kinetic.png",
+      "Raw Value": "12_images/ui/Icons/T_UI_Icon_Kinetic.webp",
       "Source Path": "07_upgrades_chaos/upgrades_datatable.json#/upgrades/13/thumbnail_image",
       "Display Label": "Icon",
-      "Display Value": "12_images/ui/Icons/T_UI_Icon_Kinetic.png",
+      "Display Value": "12_images/ui/Icons/T_UI_Icon_Kinetic.webp",
       "Verification Level": "Source-confirmed",
       "Display Eligibility": true,
       "Known Conflict": "Explicit normalized source field; not gameplay verification."
@@ -4370,10 +4370,10 @@
     {
       "Asset ID": "DA_UPG_VelociBoostCore03",
       "Field Name": "thumbnail_image",
-      "Raw Value": "12_images/ui/Icons/T_UI_Icon_Kinetic.png",
+      "Raw Value": "12_images/ui/Icons/T_UI_Icon_Kinetic.webp",
       "Source Path": "07_upgrades_chaos/upgrades_datatable.json#/upgrades/14/thumbnail_image",
       "Display Label": "Icon",
-      "Display Value": "12_images/ui/Icons/T_UI_Icon_Kinetic.png",
+      "Display Value": "12_images/ui/Icons/T_UI_Icon_Kinetic.webp",
       "Verification Level": "Source-confirmed",
       "Display Eligibility": true,
       "Known Conflict": "Explicit normalized source field; not gameplay verification."
@@ -4524,10 +4524,10 @@
     {
       "Asset ID": "DA_UPG_VelociBoostCore04",
       "Field Name": "thumbnail_image",
-      "Raw Value": "12_images/ui/Icons/T_UI_Icon_Kinetic.png",
+      "Raw Value": "12_images/ui/Icons/T_UI_Icon_Kinetic.webp",
       "Source Path": "07_upgrades_chaos/upgrades_datatable.json#/upgrades/15/thumbnail_image",
       "Display Label": "Icon",
-      "Display Value": "12_images/ui/Icons/T_UI_Icon_Kinetic.png",
+      "Display Value": "12_images/ui/Icons/T_UI_Icon_Kinetic.webp",
       "Verification Level": "Source-confirmed",
       "Display Eligibility": true,
       "Known Conflict": "Explicit normalized source field; not gameplay verification."
@@ -4678,10 +4678,10 @@
     {
       "Asset ID": "DA_UPG_VitalityCore01",
       "Field Name": "thumbnail_image",
-      "Raw Value": "12_images/ui/Icons/T_UI_Icon_PrimeBoost.png",
+      "Raw Value": "12_images/ui/Icons/T_UI_Icon_PrimeBoost.webp",
       "Source Path": "07_upgrades_chaos/upgrades_datatable.json#/upgrades/16/thumbnail_image",
       "Display Label": "Icon",
-      "Display Value": "12_images/ui/Icons/T_UI_Icon_PrimeBoost.png",
+      "Display Value": "12_images/ui/Icons/T_UI_Icon_PrimeBoost.webp",
       "Verification Level": "Source-confirmed",
       "Display Eligibility": true,
       "Known Conflict": "Explicit normalized source field; not gameplay verification."
@@ -4832,10 +4832,10 @@
     {
       "Asset ID": "DA_UPG_VitalityCore02",
       "Field Name": "thumbnail_image",
-      "Raw Value": "12_images/ui/Icons/T_UI_Icon_PrimeBoost.png",
+      "Raw Value": "12_images/ui/Icons/T_UI_Icon_PrimeBoost.webp",
       "Source Path": "07_upgrades_chaos/upgrades_datatable.json#/upgrades/17/thumbnail_image",
       "Display Label": "Icon",
-      "Display Value": "12_images/ui/Icons/T_UI_Icon_PrimeBoost.png",
+      "Display Value": "12_images/ui/Icons/T_UI_Icon_PrimeBoost.webp",
       "Verification Level": "Source-confirmed",
       "Display Eligibility": true,
       "Known Conflict": "Explicit normalized source field; not gameplay verification."
@@ -4986,10 +4986,10 @@
     {
       "Asset ID": "DA_UPG_VitalityCore03",
       "Field Name": "thumbnail_image",
-      "Raw Value": "12_images/ui/Icons/T_UI_Icon_PrimeBoost.png",
+      "Raw Value": "12_images/ui/Icons/T_UI_Icon_PrimeBoost.webp",
       "Source Path": "07_upgrades_chaos/upgrades_datatable.json#/upgrades/18/thumbnail_image",
       "Display Label": "Icon",
-      "Display Value": "12_images/ui/Icons/T_UI_Icon_PrimeBoost.png",
+      "Display Value": "12_images/ui/Icons/T_UI_Icon_PrimeBoost.webp",
       "Verification Level": "Source-confirmed",
       "Display Eligibility": true,
       "Known Conflict": "Explicit normalized source field; not gameplay verification."
@@ -5140,10 +5140,10 @@
     {
       "Asset ID": "DA_UPG_VitalityCore04",
       "Field Name": "thumbnail_image",
-      "Raw Value": "12_images/ui/Icons/T_UI_Icon_PrimeBoost.png",
+      "Raw Value": "12_images/ui/Icons/T_UI_Icon_PrimeBoost.webp",
       "Source Path": "07_upgrades_chaos/upgrades_datatable.json#/upgrades/19/thumbnail_image",
       "Display Label": "Icon",
-      "Display Value": "12_images/ui/Icons/T_UI_Icon_PrimeBoost.png",
+      "Display Value": "12_images/ui/Icons/T_UI_Icon_PrimeBoost.webp",
       "Verification Level": "Source-confirmed",
       "Display Eligibility": true,
       "Known Conflict": "Explicit normalized source field; not gameplay verification."
@@ -5294,10 +5294,10 @@
     {
       "Asset ID": "DA_UPG_VitalityCore05",
       "Field Name": "thumbnail_image",
-      "Raw Value": "12_images/ui/Icons/T_UI_Icon_PrimeBoost.png",
+      "Raw Value": "12_images/ui/Icons/T_UI_Icon_PrimeBoost.webp",
       "Source Path": "07_upgrades_chaos/upgrades_datatable.json#/upgrades/20/thumbnail_image",
       "Display Label": "Icon",
-      "Display Value": "12_images/ui/Icons/T_UI_Icon_PrimeBoost.png",
+      "Display Value": "12_images/ui/Icons/T_UI_Icon_PrimeBoost.webp",
       "Verification Level": "Source-confirmed",
       "Display Eligibility": true,
       "Known Conflict": "Explicit normalized source field; not gameplay verification."
@@ -5448,10 +5448,10 @@
     {
       "Asset ID": "DA_UPG_VitalityCore06",
       "Field Name": "thumbnail_image",
-      "Raw Value": "12_images/ui/Icons/T_UI_Icon_PrimeBoost.png",
+      "Raw Value": "12_images/ui/Icons/T_UI_Icon_PrimeBoost.webp",
       "Source Path": "07_upgrades_chaos/upgrades_datatable.json#/upgrades/21/thumbnail_image",
       "Display Label": "Icon",
-      "Display Value": "12_images/ui/Icons/T_UI_Icon_PrimeBoost.png",
+      "Display Value": "12_images/ui/Icons/T_UI_Icon_PrimeBoost.webp",
       "Verification Level": "Source-confirmed",
       "Display Eligibility": true,
       "Known Conflict": "Explicit normalized source field; not gameplay verification."
@@ -5602,10 +5602,10 @@
     {
       "Asset ID": "DA_UPG_VoidMaxCore",
       "Field Name": "thumbnail_image",
-      "Raw Value": "12_images/ui/Icons/T_UI_Icon_Voidium.png",
+      "Raw Value": "12_images/ui/Icons/T_UI_Icon_Voidium.webp",
       "Source Path": "07_upgrades_chaos/upgrades_datatable.json#/upgrades/22/thumbnail_image",
       "Display Label": "Icon",
-      "Display Value": "12_images/ui/Icons/T_UI_Icon_Voidium.png",
+      "Display Value": "12_images/ui/Icons/T_UI_Icon_Voidium.webp",
       "Verification Level": "Source-confirmed",
       "Display Eligibility": true,
       "Known Conflict": "Explicit normalized source field; not gameplay verification."
@@ -5954,10 +5954,10 @@
     {
       "Asset ID": "DA_Upgrade_BlastCache",
       "Field Name": "thumbnail_image",
-      "Raw Value": "12_images/ui/Inventory/T_UI_InventoryButton_Grenade.png",
+      "Raw Value": "12_images/ui/Inventory/T_UI_InventoryButton_Grenade.webp",
       "Source Path": "07_upgrades_chaos/upgrades_datatable.json#/upgrades/23/thumbnail_image",
       "Display Label": "Icon",
-      "Display Value": "12_images/ui/Inventory/T_UI_InventoryButton_Grenade.png",
+      "Display Value": "12_images/ui/Inventory/T_UI_InventoryButton_Grenade.webp",
       "Verification Level": "Source-confirmed",
       "Display Eligibility": true,
       "Known Conflict": "Explicit normalized source field; not gameplay verification."
@@ -6306,10 +6306,10 @@
     {
       "Asset ID": "DA_Upgrade_CombatMed",
       "Field Name": "thumbnail_image",
-      "Raw Value": "12_images/ui/PlayerScreen/T_UI_Icon_Plus_White.png",
+      "Raw Value": "12_images/ui/PlayerScreen/T_UI_Icon_Plus_White.webp",
       "Source Path": "07_upgrades_chaos/upgrades_datatable.json#/upgrades/24/thumbnail_image",
       "Display Label": "Icon",
-      "Display Value": "12_images/ui/PlayerScreen/T_UI_Icon_Plus_White.png",
+      "Display Value": "12_images/ui/PlayerScreen/T_UI_Icon_Plus_White.webp",
       "Verification Level": "Source-confirmed",
       "Display Eligibility": true,
       "Known Conflict": "Explicit normalized source field; not gameplay verification."
@@ -6658,10 +6658,10 @@
     {
       "Asset ID": "DA_Upgrade_CorruptionCleanse",
       "Field Name": "thumbnail_image",
-      "Raw Value": "12_images/ui/Icons/T_UI_Icon_Corruptor.png",
+      "Raw Value": "12_images/ui/Icons/T_UI_Icon_Corruptor.webp",
       "Source Path": "07_upgrades_chaos/upgrades_datatable.json#/upgrades/25/thumbnail_image",
       "Display Label": "Icon",
-      "Display Value": "12_images/ui/Icons/T_UI_Icon_Corruptor.png",
+      "Display Value": "12_images/ui/Icons/T_UI_Icon_Corruptor.webp",
       "Verification Level": "Source-confirmed",
       "Display Eligibility": true,
       "Known Conflict": "Explicit normalized source field; not gameplay verification."
@@ -7054,10 +7054,10 @@
     {
       "Asset ID": "DA_Upgrade_Credimax",
       "Field Name": "thumbnail_image",
-      "Raw Value": "12_images/ui/Icons/T_UI_VoidCoin.png",
+      "Raw Value": "12_images/ui/Icons/T_UI_VoidCoin.webp",
       "Source Path": "07_upgrades_chaos/upgrades_datatable.json#/upgrades/26/thumbnail_image",
       "Display Label": "Icon",
-      "Display Value": "12_images/ui/Icons/T_UI_VoidCoin.png",
+      "Display Value": "12_images/ui/Icons/T_UI_VoidCoin.webp",
       "Verification Level": "Source-confirmed",
       "Display Eligibility": true,
       "Known Conflict": "Explicit normalized source field; not gameplay verification."
@@ -7362,10 +7362,10 @@
     {
       "Asset ID": "DA_Upgrade_DynamicRefill",
       "Field Name": "thumbnail_image",
-      "Raw Value": "12_images/ui/Icons/T_UI_Icon_FullyAutomatic.png",
+      "Raw Value": "12_images/ui/Icons/T_UI_Icon_FullyAutomatic.webp",
       "Source Path": "07_upgrades_chaos/upgrades_datatable.json#/upgrades/27/thumbnail_image",
       "Display Label": "Icon",
-      "Display Value": "12_images/ui/Icons/T_UI_Icon_FullyAutomatic.png",
+      "Display Value": "12_images/ui/Icons/T_UI_Icon_FullyAutomatic.webp",
       "Verification Level": "Source-confirmed",
       "Display Eligibility": true,
       "Known Conflict": "Explicit normalized source field; not gameplay verification."
@@ -7714,10 +7714,10 @@
     {
       "Asset ID": "DA_Upgrade_ExpandedHolster",
       "Field Name": "thumbnail_image",
-      "Raw Value": "12_images/ui/Icons/T_UI_Icon_FullyAutomatic.png",
+      "Raw Value": "12_images/ui/Icons/T_UI_Icon_FullyAutomatic.webp",
       "Source Path": "07_upgrades_chaos/upgrades_datatable.json#/upgrades/28/thumbnail_image",
       "Display Label": "Icon",
-      "Display Value": "12_images/ui/Icons/T_UI_Icon_FullyAutomatic.png",
+      "Display Value": "12_images/ui/Icons/T_UI_Icon_FullyAutomatic.webp",
       "Verification Level": "Source-confirmed",
       "Display Eligibility": true,
       "Known Conflict": "Explicit normalized source field; not gameplay verification."
@@ -8022,10 +8022,10 @@
     {
       "Asset ID": "DA_Upgrade_ExpandedMemory",
       "Field Name": "thumbnail_image",
-      "Raw Value": "12_images/ui/Icons/T_UI_Memory.png",
+      "Raw Value": "12_images/ui/Icons/T_UI_Memory.webp",
       "Source Path": "07_upgrades_chaos/upgrades_datatable.json#/upgrades/29/thumbnail_image",
       "Display Label": "Icon",
-      "Display Value": "12_images/ui/Icons/T_UI_Memory.png",
+      "Display Value": "12_images/ui/Icons/T_UI_Memory.webp",
       "Verification Level": "Source-confirmed",
       "Display Eligibility": true,
       "Known Conflict": "Explicit normalized source field; not gameplay verification."
@@ -8374,10 +8374,10 @@
     {
       "Asset ID": "DA_Upgrade_HealthModulator",
       "Field Name": "thumbnail_image",
-      "Raw Value": "12_images/ui/Icons/T_UI_Icon_PrimeBoost.png",
+      "Raw Value": "12_images/ui/Icons/T_UI_Icon_PrimeBoost.webp",
       "Source Path": "07_upgrades_chaos/upgrades_datatable.json#/upgrades/30/thumbnail_image",
       "Display Label": "Icon",
-      "Display Value": "12_images/ui/Icons/T_UI_Icon_PrimeBoost.png",
+      "Display Value": "12_images/ui/Icons/T_UI_Icon_PrimeBoost.webp",
       "Verification Level": "Source-confirmed",
       "Display Eligibility": true,
       "Known Conflict": "Explicit normalized source field; not gameplay verification."
@@ -8638,10 +8638,10 @@
     {
       "Asset ID": "DA_Upgrade_LootRecalibrator",
       "Field Name": "thumbnail_image",
-      "Raw Value": "12_images/ui/Icons/T_UI_Icon_Chest.png",
+      "Raw Value": "12_images/ui/Icons/T_UI_Icon_Chest.webp",
       "Source Path": "07_upgrades_chaos/upgrades_datatable.json#/upgrades/31/thumbnail_image",
       "Display Label": "Icon",
-      "Display Value": "12_images/ui/Icons/T_UI_Icon_Chest.png",
+      "Display Value": "12_images/ui/Icons/T_UI_Icon_Chest.webp",
       "Verification Level": "Source-confirmed",
       "Display Eligibility": true,
       "Known Conflict": "Explicit normalized source field; not gameplay verification."
@@ -8946,10 +8946,10 @@
     {
       "Asset ID": "DA_Upgrade_Medcore",
       "Field Name": "thumbnail_image",
-      "Raw Value": "12_images/ui/PlayerScreen/T_UI_Icon_Heart.png",
+      "Raw Value": "12_images/ui/PlayerScreen/T_UI_Icon_Heart.webp",
       "Source Path": "07_upgrades_chaos/upgrades_datatable.json#/upgrades/32/thumbnail_image",
       "Display Label": "Icon",
-      "Display Value": "12_images/ui/PlayerScreen/T_UI_Icon_Heart.png",
+      "Display Value": "12_images/ui/PlayerScreen/T_UI_Icon_Heart.webp",
       "Verification Level": "Source-confirmed",
       "Display Eligibility": true,
       "Known Conflict": "Explicit normalized source field; not gameplay verification."
@@ -9342,10 +9342,10 @@
     {
       "Asset ID": "DA_Upgrade_MunitionsAugmentor",
       "Field Name": "thumbnail_image",
-      "Raw Value": "12_images/ui/Icons/T_UI_Icon_FullyAutomatic.png",
+      "Raw Value": "12_images/ui/Icons/T_UI_Icon_FullyAutomatic.webp",
       "Source Path": "07_upgrades_chaos/upgrades_datatable.json#/upgrades/33/thumbnail_image",
       "Display Label": "Icon",
-      "Display Value": "12_images/ui/Icons/T_UI_Icon_FullyAutomatic.png",
+      "Display Value": "12_images/ui/Icons/T_UI_Icon_FullyAutomatic.webp",
       "Verification Level": "Source-confirmed",
       "Display Eligibility": true,
       "Known Conflict": "Explicit normalized source field; not gameplay verification."
@@ -9606,10 +9606,10 @@
     {
       "Asset ID": "DA_Upgrade_Pyromaniac",
       "Field Name": "thumbnail_image",
-      "Raw Value": "12_images/ui/Icons/T_UI_Icon_ExplosiveWarning.png",
+      "Raw Value": "12_images/ui/Icons/T_UI_Icon_ExplosiveWarning.webp",
       "Source Path": "07_upgrades_chaos/upgrades_datatable.json#/upgrades/34/thumbnail_image",
       "Display Label": "Icon",
-      "Display Value": "12_images/ui/Icons/T_UI_Icon_ExplosiveWarning.png",
+      "Display Value": "12_images/ui/Icons/T_UI_Icon_ExplosiveWarning.webp",
       "Verification Level": "Source-confirmed",
       "Display Eligibility": true,
       "Known Conflict": "Explicit normalized source field; not gameplay verification."
@@ -9914,10 +9914,10 @@
     {
       "Asset ID": "DA_Upgrade_Pyrotechnic",
       "Field Name": "thumbnail_image",
-      "Raw Value": "12_images/ui/Icons/T_UI_Icon_ExplosiveWarning.png",
+      "Raw Value": "12_images/ui/Icons/T_UI_Icon_ExplosiveWarning.webp",
       "Source Path": "07_upgrades_chaos/upgrades_datatable.json#/upgrades/35/thumbnail_image",
       "Display Label": "Icon",
-      "Display Value": "12_images/ui/Icons/T_UI_Icon_ExplosiveWarning.png",
+      "Display Value": "12_images/ui/Icons/T_UI_Icon_ExplosiveWarning.webp",
       "Verification Level": "Source-confirmed",
       "Display Eligibility": true,
       "Known Conflict": "Explicit normalized source field; not gameplay verification."
@@ -10222,10 +10222,10 @@
     {
       "Asset ID": "DA_Upgrade_Recycler",
       "Field Name": "thumbnail_image",
-      "Raw Value": "12_images/ui/Icons/T_UI_Icon_Recycler.png",
+      "Raw Value": "12_images/ui/Icons/T_UI_Icon_Recycler.webp",
       "Source Path": "07_upgrades_chaos/upgrades_datatable.json#/upgrades/36/thumbnail_image",
       "Display Label": "Icon",
-      "Display Value": "12_images/ui/Icons/T_UI_Icon_Recycler.png",
+      "Display Value": "12_images/ui/Icons/T_UI_Icon_Recycler.webp",
       "Verification Level": "Source-confirmed",
       "Display Eligibility": true,
       "Known Conflict": "Explicit normalized source field; not gameplay verification."
@@ -10530,10 +10530,10 @@
     {
       "Asset ID": "DA_Upgrade_Scavenger",
       "Field Name": "thumbnail_image",
-      "Raw Value": "12_images/ui/Icons/T_UI_Icon_Scavenger.png",
+      "Raw Value": "12_images/ui/Icons/T_UI_Icon_Scavenger.webp",
       "Source Path": "07_upgrades_chaos/upgrades_datatable.json#/upgrades/37/thumbnail_image",
       "Display Label": "Icon",
-      "Display Value": "12_images/ui/Icons/T_UI_Icon_Scavenger.png",
+      "Display Value": "12_images/ui/Icons/T_UI_Icon_Scavenger.webp",
       "Verification Level": "Source-confirmed",
       "Display Eligibility": true,
       "Known Conflict": "Explicit normalized source field; not gameplay verification."
@@ -10926,10 +10926,10 @@
     {
       "Asset ID": "DA_Upgrade_SchematicHyperdrive",
       "Field Name": "thumbnail_image",
-      "Raw Value": "12_images/ui/Icons/T_UI_SchematicDecryptor.png",
+      "Raw Value": "12_images/ui/Icons/T_UI_SchematicDecryptor.webp",
       "Source Path": "07_upgrades_chaos/upgrades_datatable.json#/upgrades/38/thumbnail_image",
       "Display Label": "Icon",
-      "Display Value": "12_images/ui/Icons/T_UI_SchematicDecryptor.png",
+      "Display Value": "12_images/ui/Icons/T_UI_SchematicDecryptor.webp",
       "Verification Level": "Source-confirmed",
       "Display Eligibility": true,
       "Known Conflict": "Explicit normalized source field; not gameplay verification."
@@ -11278,10 +11278,10 @@
     {
       "Asset ID": "DA_Upgrade_StackOverflow",
       "Field Name": "thumbnail_image",
-      "Raw Value": "12_images/ui/PlayerScreen/T_UI_Icon_Plus_White.png",
+      "Raw Value": "12_images/ui/PlayerScreen/T_UI_Icon_Plus_White.webp",
       "Source Path": "07_upgrades_chaos/upgrades_datatable.json#/upgrades/39/thumbnail_image",
       "Display Label": "Icon",
-      "Display Value": "12_images/ui/PlayerScreen/T_UI_Icon_Plus_White.png",
+      "Display Value": "12_images/ui/PlayerScreen/T_UI_Icon_Plus_White.webp",
       "Verification Level": "Source-confirmed",
       "Display Eligibility": true,
       "Known Conflict": "Explicit normalized source field; not gameplay verification."
@@ -11542,10 +11542,10 @@
     {
       "Asset ID": "DA_Upgrade_SupplyCrate",
       "Field Name": "thumbnail_image",
-      "Raw Value": "12_images/ui/Icons/T_UI_Icon_Chest.png",
+      "Raw Value": "12_images/ui/Icons/T_UI_Icon_Chest.webp",
       "Source Path": "07_upgrades_chaos/upgrades_datatable.json#/upgrades/40/thumbnail_image",
       "Display Label": "Icon",
-      "Display Value": "12_images/ui/Icons/T_UI_Icon_Chest.png",
+      "Display Value": "12_images/ui/Icons/T_UI_Icon_Chest.webp",
       "Verification Level": "Source-confirmed",
       "Display Eligibility": true,
       "Known Conflict": "Explicit normalized source field; not gameplay verification."
@@ -11894,10 +11894,10 @@
     {
       "Asset ID": "DA_Upgrade_Velociboost",
       "Field Name": "thumbnail_image",
-      "Raw Value": "12_images/ui/PlayerScreen/T_Icon_Dash.png",
+      "Raw Value": "12_images/ui/PlayerScreen/T_Icon_Dash.webp",
       "Source Path": "07_upgrades_chaos/upgrades_datatable.json#/upgrades/41/thumbnail_image",
       "Display Label": "Icon",
-      "Display Value": "12_images/ui/PlayerScreen/T_Icon_Dash.png",
+      "Display Value": "12_images/ui/PlayerScreen/T_Icon_Dash.webp",
       "Verification Level": "Source-confirmed",
       "Display Eligibility": true,
       "Known Conflict": "Explicit normalized source field; not gameplay verification."
@@ -12290,10 +12290,10 @@
     {
       "Asset ID": "DA_Upgrade_Voidmax",
       "Field Name": "thumbnail_image",
-      "Raw Value": "12_images/ui/Icons/T_UI_Icon_Voidium.png",
+      "Raw Value": "12_images/ui/Icons/T_UI_Icon_Voidium.webp",
       "Source Path": "07_upgrades_chaos/upgrades_datatable.json#/upgrades/42/thumbnail_image",
       "Display Label": "Icon",
-      "Display Value": "12_images/ui/Icons/T_UI_Icon_Voidium.png",
+      "Display Value": "12_images/ui/Icons/T_UI_Icon_Voidium.webp",
       "Verification Level": "Source-confirmed",
       "Display Eligibility": true,
       "Known Conflict": "Explicit normalized source field; not gameplay verification."

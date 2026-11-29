@@ -117,7 +117,7 @@ const supportingLines = markdownLines.slice(systemsStart);
 
 function artifactImage(entry: (typeof artifacts)[number]) {
   return {
-    src: '/images/games/wanderburg/artifacts/' + entry.image.file + '.png',
+    src: '/images/games/wanderburg/artifacts/' + entry.image.file + '.webp',
     alt: 'Wanderburg 0.9.14 ' + entry.name + ' artifact tooltip',
   };
 }
@@ -158,7 +158,7 @@ function MarkdownContent({ lines, nested = false, idPrefix = '', showRosterScree
       while (lines[index]?.startsWith('|')) { rows.push(cells(lines[index])); index += 1; }
       blocks.push(<div key={index} className="mt-5 max-w-full overflow-x-auto rounded-xl border border-[var(--neutral-edge)]/15"><table className="min-w-[850px] border-collapse text-left text-sm leading-6"><thead className="bg-[var(--surface-raised)]"><tr>{header.map((cell) => <th key={cell} scope="col" className="border-b border-[var(--neutral-edge)]/20 px-4 py-3 font-semibold"><Inline text={cell} /></th>)}</tr></thead><tbody>{rows.map((row, rowIndex) => <tr key={rowIndex} className="border-b border-[var(--neutral-edge)]/10 last:border-0">{row.map((cell, cellIndex) => cellIndex === 0 ? <th key={cellIndex} scope="row" className="whitespace-nowrap px-4 py-3 text-left font-medium"><Inline text={cell} /></th> : <td key={cellIndex} className="px-4 py-3 text-[var(--body)]"><Inline text={cell} /></td>)}</tr>)}</tbody></table></div>);
       if (showRosterScreenshot && header[0] === 'Artifact' && header[1] === 'Effect') {
-        blocks.push(<figure key="artifacts-list" className="my-6 max-w-[924px]"><Image src="/images/games/wanderburg/artifacts/artifacts-list-0.9.14.png" alt="Wanderburg 0.9.14 Starter Artifact selection showing 21 artifacts" width={924} height={486} className="h-auto max-w-full rounded-xl border border-[var(--neutral-edge)]/15" /><figcaption className="mt-2 text-sm text-[var(--muted)]">All 21 Starter Artifacts visible in Wanderburg Early Access 0.9.14.</figcaption></figure>);
+        blocks.push(<figure key="artifacts-list" className="my-6 max-w-[924px]"><Image src="/images/games/wanderburg/artifacts/artifacts-list-0.9.14.webp" alt="Wanderburg 0.9.14 Starter Artifact selection showing 21 artifacts" width={924} height={486} className="h-auto max-w-full rounded-xl border border-[var(--neutral-edge)]/15" /><figcaption className="mt-2 text-sm text-[var(--muted)]">All 21 Starter Artifacts visible in Wanderburg Early Access 0.9.14.</figcaption></figure>);
       }
       continue;
     }

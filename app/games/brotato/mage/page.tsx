@@ -8,22 +8,22 @@ const description =
   "Mage naturally favors Elemental Damage, and Taser is one available starting weapon that fits that direction. In RUNBACK's partial Danger 0 test, a six-Taser Elemental setup reached Wave 9 but became noticeably fragile.";
 const publishedAt = '2026-09-16T00:00:00.000Z';
 const images = {
-  'BRT-MAGE-01.png': {
+  'BRT-MAGE-01.webp': {
     width: 1920,
     height: 1080,
     alt: 'Mage selected with Taser on Danger 0',
   },
-  'BRT-MAGE-02.png': {
+  'BRT-MAGE-02.webp': {
     width: 3658,
     height: 1795,
     alt: 'Mage beginning the tested Danger 0 Taser run',
   },
-  'BRT-MAGE-03.png': {
+  'BRT-MAGE-03.webp': {
     width: 3685,
     height: 1858,
     alt: 'Wave 8 stats showing strong Elemental investment but thin defenses',
   },
-  'BRT-MAGE-04.png': {
+  'BRT-MAGE-04.webp': {
     width: 1920,
     height: 1080,
     alt: 'Mage fighting with multiple Tasers in Wave 9',

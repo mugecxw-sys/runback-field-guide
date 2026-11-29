@@ -67,8 +67,8 @@ function VehicleImages({ vehicle, detailCaption, testCaption, detailSize, testSi
 }) {
   return (
     <div className="grid min-w-0 gap-4 lg:grid-cols-2">
-      <BeginnerGuideFigure src={imageBase + 'vehicles/' + vehicle + '.png'} alt={vehicle + ' current-client Vehicle details'} caption={detailCaption} width={detailSize[0]} height={detailSize[1]} />
-      <BeginnerGuideFigure src={imageBase + 'guides/vehicle-guide/' + vehicle + '-test.png'} alt={vehicle + ' during the short handling test'} caption={testCaption} width={testSize[0]} height={testSize[1]} />
+      <BeginnerGuideFigure src={imageBase + 'vehicles/' + vehicle + '.webp'} alt={vehicle + ' current-client Vehicle details'} caption={detailCaption} width={detailSize[0]} height={detailSize[1]} />
+      <BeginnerGuideFigure src={imageBase + 'guides/vehicle-guide/' + vehicle + '-test.webp'} alt={vehicle + ' during the short handling test'} caption={testCaption} width={testSize[0]} height={testSize[1]} />
     </div>
   );
 }
@@ -105,7 +105,7 @@ export default function WanderburgVehicleGuide() {
         </Section>
 
         <figure className="my-7 min-w-0 max-w-full">
-          <video controls playsInline preload="none" poster={imageBase + 'guides/vehicle-guide/wanderturm-test.png'} className="block h-auto w-full max-w-full rounded-xl border border-[var(--neutral-edge)]/15" aria-label="Wanderturm, Tankenburg and Spiderburg handling comparison">
+          <video controls playsInline preload="none" poster={imageBase + 'guides/vehicle-guide/wanderturm-test.webp'} className="block h-auto w-full max-w-full rounded-xl border border-[var(--neutral-edge)]/15" aria-label="Wanderturm, Tankenburg and Spiderburg handling comparison">
             <source src="/videos/games/wanderburg/vehicle-guide/vehicle-handling-comparison.mp4" type="video/mp4" />
             <track kind="captions" src="data:text/vtt,WEBVTT%0A%0A00:00:00.000%20--%3E%2000:00:03.480%0AWanderturm%2C%20Tankenburg%20and%20Spiderburg%20handling%20compared." srcLang="en" label="Gameplay captions" />
             Your browser does not support HTML video.

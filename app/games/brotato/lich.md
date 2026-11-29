@@ -15,7 +15,7 @@ The last line should not be read as "Lich deals 50% less total damage." It means
 
 The tested character screen also confirms Medical Gun as the starting weapon used for this run.
 
-![Lich selected with Medical Gun on Danger 0](LCH-01.png)
+![Lich selected with Medical Gun on Danger 0](LCH-01.webp)
 
 *Lich selected with Medical Gun for the tested Danger 0 run. The current character screen shows +10 HP Regeneration, +10% Life Steal, healing-trigger damage and reduced Damage modifications.*
 
@@ -85,7 +85,7 @@ At the Wave 3 shop, the run had:
 - 5% Attack Speed
 - 10 Range
 
-![Wave 3 Lich shop snapshot](LCH-02.png)
+![Wave 3 Lich shop snapshot](LCH-02.webp)
 
 *Wave 3 shop snapshot. The run had two weapons, including Medical Gun II, while the healing stats were still close to their starting values.*
 
@@ -111,7 +111,7 @@ At the Wave 6 shop, the build had:
 
 The shop also offered Circular Saw III, a Blade + Medical weapon.
 
-![Wave 6 Lich shop snapshot](LCH-03.png)
+![Wave 6 Lich shop snapshot](LCH-03.webp)
 
 *Wave 6 shop snapshot. HP Regeneration had reached 24 while the loadout still had only three weapons, showing that the healing engine was developing before the weapon bar was full.*
 
@@ -135,7 +135,7 @@ At the Wave 8 shop, the run had:
 - 100 Range
 - 2 Armor
 
-![Wave 8 Lich hybrid loadout](LCH-04.png)
+![Wave 8 Lich hybrid loadout](LCH-04.webp)
 
 *Wave 8 shop snapshot. The loadout had four weapons — two Medical Guns, Rail Gun II and Circular Saw III — with 36 HP Regeneration, 9% Life Steal and 25% Attack Speed.*
 

@@ -13,10 +13,10 @@ const sources = [
   'https://brotato.wiki.spellsandguns.com/Life_Steal',
 ];
 const images = {
-  'LCH-01.png': { width: 2067, height: 1155, alt: 'Brotato Lich selected with Medical Gun showing healing-trigger traits on Danger 0' },
-  'LCH-02.png': { width: 2070, height: 1156, alt: 'Lich Wave 3 shop with Medical Gun II and early healing stats' },
-  'LCH-03.png': { width: 2077, height: 1165, alt: 'Lich Wave 6 shop with two Medical Guns and 24 HP Regeneration' },
-  'LCH-04.png': { width: 2074, height: 1161, alt: 'Lich Wave 8 shop with mixed four weapon loadout and 36 HP Regeneration' },
+  'LCH-01.webp': { width: 2067, height: 1155, alt: 'Brotato Lich selected with Medical Gun showing healing-trigger traits on Danger 0' },
+  'LCH-02.webp': { width: 2070, height: 1156, alt: 'Lich Wave 3 shop with Medical Gun II and early healing stats' },
+  'LCH-03.webp': { width: 2077, height: 1165, alt: 'Lich Wave 6 shop with two Medical Guns and 24 HP Regeneration' },
+  'LCH-04.webp': { width: 2074, height: 1161, alt: 'Lich Wave 8 shop with mixed four weapon loadout and 36 HP Regeneration' },
 } as const;
 
 export const metadata: Metadata = {

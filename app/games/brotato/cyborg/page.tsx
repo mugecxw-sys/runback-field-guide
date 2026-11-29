@@ -12,11 +12,11 @@ const sources = [
   'https://brotato.wiki.spellsandguns.com/Engineering',
 ];
 const images = {
-  'CYB-01.png': { width: 2038, height: 1143, alt: 'Brotato Cyborg character traits showing the Ranged Damage to Engineering conversion' },
-  'CYB-02.png': { width: 2266, height: 1278, alt: 'Cyborg Wave 4 shop with Minigun and three Wrenches' },
-  'CYB-03-1.png': { width: 1920, height: 1080, alt: 'Cyborg Wave 5 before midpoint conversion with 12 Ranged Damage and 0 Engineering' },
-  'CYB-03-2.png': { width: 1920, height: 1080, alt: 'Cyborg Wave 5 after midpoint conversion with 0 Ranged Damage and 24 Engineering' },
-  'CYB-04.png': { width: 2277, height: 1273, alt: 'Cyborg Wave 8 shop showing 15 Ranged Damage and defensive stats' },
+  'CYB-01.webp': { width: 2038, height: 1143, alt: 'Brotato Cyborg character traits showing the Ranged Damage to Engineering conversion' },
+  'CYB-02.webp': { width: 2266, height: 1278, alt: 'Cyborg Wave 4 shop with Minigun and three Wrenches' },
+  'CYB-03-1.webp': { width: 1920, height: 1080, alt: 'Cyborg Wave 5 before midpoint conversion with 12 Ranged Damage and 0 Engineering' },
+  'CYB-03-2.webp': { width: 1920, height: 1080, alt: 'Cyborg Wave 5 after midpoint conversion with 0 Ranged Damage and 24 Engineering' },
+  'CYB-04.webp': { width: 2277, height: 1273, alt: 'Cyborg Wave 8 shop showing 15 Ranged Damage and defensive stats' },
 } as const;
 
 export const metadata: Metadata = {

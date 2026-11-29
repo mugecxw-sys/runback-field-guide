@@ -20,7 +20,7 @@ export type VoidBreakerModule = ModuleEntry & {
 };
 
 const icon = (name: string) => ({
-  src: '/images/games/void-breaker/modules/' + name + '.png',
+  src: '/images/games/void-breaker/modules/' + name + '.webp',
   alt: '',
 });
 

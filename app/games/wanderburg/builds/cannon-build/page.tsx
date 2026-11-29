@@ -82,7 +82,7 @@ function VideoFigure() {
         controls
         playsInline
         preload="none"
-        poster={imageBase + 'cannon-first-boss.png'}
+        poster={imageBase + 'cannon-first-boss.webp'}
         className="block h-auto w-full max-w-full rounded-xl border border-[var(--neutral-edge)]/15"
         aria-label="FrontCannon positioning during the tested run"
       >
@@ -119,7 +119,7 @@ export default function WanderburgCannonBuild() {
         <Section title="Quick Setup">
           <p>Prioritize <strong className="text-[var(--heading)]">Cannon → Canoneer Crew → FrontCannon → optional Cannon Tower</strong>.</p>
           <p>Do not spend rerolls trying to force a full Cannon loadout.</p>
-          <BeginnerGuideFigure src={imageBase + 'cannon-loadout.png'} alt="Wanderburg Cannon build starting loadout with Tankenburg and Patchy The Pirate" caption="Tested Cannon setup with Tankenburg, Patchy The Pirate, Canoneer Crew, Cannon and Repair Wrench." width={2563} height={1318} />
+          <BeginnerGuideFigure src={imageBase + 'cannon-loadout.webp'} alt="Wanderburg Cannon build starting loadout with Tankenburg and Patchy The Pirate" caption="Tested Cannon setup with Tankenburg, Patchy The Pirate, Canoneer Crew, Cannon and Repair Wrench." width={2563} height={1318} />
         </Section>
 
         <Section title="Upgrade the Cannon Core First">
@@ -127,20 +127,20 @@ export default function WanderburgCannonBuild() {
           <p>One early upgrade choice in the tested run offered:</p>
           <ul className="list-disc space-y-1 pl-6"><li>Cannon ability damage: <strong className="text-[var(--heading)]">30 → 40</strong></li><li>Canoneer Crew auto damage: <strong className="text-[var(--heading)]">10 → 18</strong></li><li>Cannon ability cooldown: <strong className="text-[var(--heading)]">15s → 13s</strong></li><li>Cannon auto cooldown: <strong className="text-[var(--heading)]">3.0s → 2.6s</strong></li></ul>
           <p>Canoneer Crew damage was taken. Its automatic damage kept contributing while attention stayed on driving and positioning. You do not need to spread upgrades evenly across every Module.</p>
-          <BeginnerGuideFigure src={imageBase + 'cannon-first-upgrade.png'} alt="Wanderburg Cannon and Canoneer Crew early upgrade choices" caption="An early upgrade choice from the tested Cannon run." width={2026} height={1129} />
+          <BeginnerGuideFigure src={imageBase + 'cannon-first-upgrade.webp'} alt="Wanderburg Cannon and Canoneer Crew early upgrade choices" caption="An early upgrade choice from the tested Cannon run." width={2026} height={1129} />
         </Section>
 
         <Section title="Add FrontCannon When It Appears">
           <p>FrontCannon appeared early in both tested runs. It fits Tankenburg naturally and adds another strong Cannon attack without changing the basic plan.</p>
           <p>FrontCannon fires forward, so face the target and stay within useful range. Aiming may feel awkward at first; Tankenburg&apos;s handling affected it slightly but did not seriously interfere with the build.</p>
-          <BeginnerGuideFigure src={imageBase + 'cannon-frontcannon-choice.png'} alt="Wanderburg FrontCannon new Module choice" caption="FrontCannon appeared as an early new-Module choice in the tested run." width={2014} height={1129} />
+          <BeginnerGuideFigure src={imageBase + 'cannon-frontcannon-choice.webp'} alt="Wanderburg FrontCannon new Module choice" caption="FrontCannon appeared as an early new-Module choice in the tested run." width={2014} height={1129} />
           <VideoFigure />
         </Section>
 
         <Section title="Cannon Tower Is Optional">
           <p>Cannon Tower adds damage but is not required. It appeared much later, around the 14th upgrade, after one dice reroll; most investment had already gone into Cannon and Canoneer Crew.</p>
           <p>If Cannon Tower appears naturally and the Top slot is open, it is a useful addition. If it does not appear, keep upgrading the setup you already have.</p>
-          <BeginnerGuideFigure src={imageBase + 'cannon-tower-choice.png'} alt="Wanderburg Cannon Tower Module choice" caption="Cannon Tower was added later in the run after a dice reroll." width={2017} height={1134} />
+          <BeginnerGuideFigure src={imageBase + 'cannon-tower-choice.webp'} alt="Wanderburg Cannon Tower Module choice" caption="Cannon Tower was added later in the run after a dice reroll." width={2017} height={1134} />
         </Section>
 
         <Section title="Use Cannon Abilities on Targets That Matter">
@@ -150,7 +150,7 @@ export default function WanderburgCannonBuild() {
         <Section title="Do Not Save Every Shot for the Boss">
           <p>The first boss was manageable, though damage felt a little low. Saving every Cannon ability for it was not useful: enemies keep chasing, and forcing a perfect angle can make positioning harder.</p>
           <p>Keep moving and fire at clean targets. Later, damage was enough for larger targets without forcing a full Cannon setup.</p>
-          <BeginnerGuideFigure src={imageBase + 'cannon-first-boss.png'} alt="Wanderburg Cannon build first boss fight" caption="The first boss fight from the tested Cannon run." width={2023} height={1134} />
+          <BeginnerGuideFigure src={imageBase + 'cannon-first-boss.webp'} alt="Wanderburg Cannon build first boss fight" caption="The first boss fight from the tested Cannon run." width={2023} height={1134} />
         </Section>
 
         <Section title="Do Not Force a Pure Cannon Build">
@@ -167,7 +167,7 @@ export default function WanderburgCannonBuild() {
 
         <Section title="Tested Result">
           <p>The run cleared with Tankenburg and Patchy The Pirate, with most upgrades invested in the starting Cannon and Canoneer Crew.</p>
-          <BeginnerGuideFigure src={imageBase + 'cannon-final-stats.png'} alt="Wanderburg Cannon build final run stats and Modules" caption="Final tested Cannon setup before the last boss." width={2014} height={1132} />
+          <BeginnerGuideFigure src={imageBase + 'cannon-final-stats.webp'} alt="Wanderburg Cannon build final run stats and Modules" caption="Final tested Cannon setup before the last boss." width={2014} height={1132} />
         </Section>
       </article>
     </GameWikiArticleLayout>

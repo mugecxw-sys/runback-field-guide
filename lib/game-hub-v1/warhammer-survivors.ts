@@ -21,7 +21,7 @@ export const warhammerSurvivorsHub: GameHubConfig = {
   useSectionCardDescriptions: true,
   version: '2.1.7',
   description: `Explore characters, weapons, items, enemies, and other Warhammer Survivors reference entries.`,
-  cover: image('warhammer-survivors-cover-ai.png', 'Warhammer Survivors heroes from both worlds'),
+  cover: image('warhammer-survivors-cover-ai.webp', 'Warhammer Survivors heroes from both worlds'),
   coverFit: 'cover',
   info: [],
   showInfoFacts: false,

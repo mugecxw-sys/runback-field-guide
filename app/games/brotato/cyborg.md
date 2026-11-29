@@ -16,7 +16,7 @@ The current character screen confirms:
 
 The key word is **temporarily**. Cyborg does not permanently lose Ranged Damage.
 
-![Cyborg traits and automatic Minigun](CYB-01.png)
+![Cyborg traits and automatic Minigun](CYB-01.webp)
 
 *Cyborg's character screen showing the Ranged Damage-to-Engineering conversion and the automatic Minigun. The weapon selector is highlighting Plank in this screenshot; the tested run itself used Wrench.*
 
@@ -56,7 +56,7 @@ At the Wave 4 shop, the main test had:
 - 1 Armor
 - 0 Engineering in the shop
 
-![Wave 4 Cyborg shop snapshot](CYB-02.png)
+![Wave 4 Cyborg shop snapshot](CYB-02.webp)
 
 *Wave 4 shop snapshot from the tested Danger 0 run, with the automatic Minigun and three Wrenches alongside 9 Ranged Damage.*
 
@@ -74,7 +74,7 @@ Before conversion:
 - Engineering: 0
 - Attack Speed: 15%
 
-![Before Cyborg conversion](CYB-03-1.png)
+![Before Cyborg conversion](CYB-03-1.webp)
 
 *Separate Wave 5 mechanic capture before the conversion, showing 12 Ranged Damage and 0 Engineering.*
 
@@ -84,7 +84,7 @@ After conversion:
 - Engineering: 24
 - Attack Speed: 15%
 
-![After Cyborg conversion](CYB-03-2.png)
+![After Cyborg conversion](CYB-03-2.webp)
 
 *The same Wave 5 mechanic capture after the conversion, showing 0 Ranged Damage and 24 Engineering.*
 
@@ -128,7 +128,7 @@ At the Wave 8 shop, the main test had:
 - 3% Dodge
 - 0 Engineering
 
-![Wave 8 Cyborg shop snapshot](CYB-04.png)
+![Wave 8 Cyborg shop snapshot](CYB-04.webp)
 
 *Wave 8 shop snapshot from the main test: 15 Ranged Damage, 25% Damage, 16% Attack Speed, 31 Max HP and 5 Armor.*
 
