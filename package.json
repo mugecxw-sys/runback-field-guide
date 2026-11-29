@@ -7,9 +7,13 @@
   },
   "scripts": {
     "dev": "vinext dev",
+    "dev:native": "vite --configLoader native --port 3100",
     "prebuild": "node --experimental-strip-types --import ./tests/sephiria-planner/node-loader-register.mjs tests/sephiria-planner/validate-build-presets.mjs",
     "build": "vinext build",
     "validate:sephiria-build-layouts": "node --experimental-strip-types --import ./tests/sephiria-planner/node-loader-register.mjs tests/sephiria-planner/validate-build-presets.mjs",
+    "validate:data": "node --experimental-strip-types --import ./tests/sephiria-planner/node-loader-register.mjs scripts/validate-data.mjs",
+    "media:upload": "node scripts/upload-media.mjs --execute",
+    "media:preview": "node scripts/upload-media.mjs",
     "start": "wrangler dev --config dist/server/wrangler.json",
     "lint": "oxlint",
     "format": "oxfmt"
