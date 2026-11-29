@@ -25,10 +25,10 @@ export const metadata: Metadata = {
 export default function Home() {
   const featured = [
     '/guides/first-run-guide',
-    ...['Hades II', 'Risk of Rain 2', 'Sephiria'].map(
-      (game) =>
-        searchIndex.find((x) => x.game === game && x.kind !== 'Game')!.href,
-    ),
+    ...['Hades II', 'Risk of Rain 2', 'Sephiria']
+      .map((game) => searchIndex.find((x) => x.game === game && x.kind !== 'Game'))
+      .filter((x): x is NonNullable<typeof x> => Boolean(x))
+      .map((x) => x.href),
   ];
   const picks = featured
     .map((h) => searchIndex.find((x) => x.href === h))
