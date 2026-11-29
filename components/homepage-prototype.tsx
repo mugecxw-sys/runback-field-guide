@@ -2,6 +2,7 @@ import Image from 'next/image';
 import { ArrowRight, ArrowUpRight, RotateCcw, Search } from 'lucide-react';
 import { gameLibraries } from '@/lib/game-catalog';
 import styles from './homepage-prototype.module.css';
+import { HomeGameCardLink, HomeGameLibrary, type HomeGameCard } from './home-game-library';
 import { ThemeSwitcher } from './theme-switcher';
 
 type HomeGuide = {
@@ -36,6 +37,16 @@ function coverFor(gameName: string) {
   return game ? (game.slug === 'warhammer-survivors' ? '/images/games/warhammer-survivors/warhammer-survivors-cover-ai.webp' : `/images/home-prototype/${game.slug}.webp`) : undefined;
 }
 
+// gameLibraries is kept in launch order, newest first.
+const gameCards: HomeGameCard[] = gameLibraries.map((game) => ({
+  slug: game.slug,
+  title: game.title,
+  subtitle: game.slug === 'wanderburg' ? 'Action roguelike' : game.type,
+  meta: (contentTypes[game.slug] ?? game.categories ?? []).slice(0, 3).join(' · '),
+  cover: game.slug === 'void-breaker' ? '/images/games/void-breaker/cover.jpg' : game.slug === 'warhammer-survivors' ? '/images/games/warhammer-survivors/warhammer-survivors-cover-ai.webp' : `/images/home-prototype/${game.slug}.webp`,
+}));
+const latestLaunches = gameCards.slice(0, 4);
+
 function RunbackLogo() {
   return <a href="/" className={styles.logo} aria-label="RUNBACK home"><RotateCcw size={27} strokeWidth={2.6} aria-hidden="true" /><span>RUNBACK</span></a>;
 }
@@ -66,17 +77,14 @@ export function HomepagePrototype({ featured, latest }: { featured: HomeGuide[];
           </div>
         </section>
 
-        <section id="game-library" className={styles.section} aria-labelledby="library-title">
-          <div className={styles.sectionHeading}><div><p className={styles.kicker}>FIND YOUR GAME</p><h2 id="library-title">Game Library</h2><p className={styles.libraryIntro}>Choose a game and find builds, mechanics, bosses, and reference guides.</p></div></div>
+        <section id="latest-launches" className={styles.section} aria-labelledby="launches-title">
+          <div className={styles.sectionHeading}><div><p className={styles.kicker}>JUST LAUNCHED</p><h2 id="launches-title">Latest Launches</h2></div><p>The newest games added to the library.</p></div>
           <div className={styles.gameGrid}>
-            {gameLibraries.map((game) => (
-              <a href={`/games/${game.slug}`} key={game.slug} className={styles.gameCard}>
-                <div className={styles.cover}><Image src={game.slug === 'void-breaker' ? '/images/games/void-breaker/cover.jpg' : game.slug === 'warhammer-survivors' ? '/images/games/warhammer-survivors/warhammer-survivors-cover-ai.webp' : `/images/home-prototype/${game.slug}.webp`} alt={`${game.title} cover`} width={460} height={215} loading="lazy" sizes="(max-width: 768px) 50vw, (max-width: 1024px) 33vw, 25vw" unoptimized /></div>
-                <div className={styles.gameInfo}><h3>{game.title}</h3><p>{game.slug === 'wanderburg' ? 'Action roguelike' : game.type}</p><div className={styles.gameMeta}>{(contentTypes[game.slug] ?? game.categories ?? []).slice(0, 3).join(' · ')}</div></div>
-              </a>
-            ))}
+            {latestLaunches.map((game) => <HomeGameCardLink game={game} key={game.slug} />)}
           </div>
         </section>
+
+        <HomeGameLibrary games={gameCards} />
 
         <section id="guides" className={styles.section} aria-labelledby="featured-title">
           <div className={styles.sectionHeading}><div><p className={styles.kicker}>A GOOD PLACE TO START</p><h2 id="featured-title">Featured Guides</h2></div><p>Selected guides for your next run.</p></div>
