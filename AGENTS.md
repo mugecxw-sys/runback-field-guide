@@ -100,7 +100,7 @@ npm run media:upload           # 上传媒体到 R2（增量）
 - 本工作区是 shallow 克隆。媒体不在仓库里，本地需要时从 R2 或备份目录获取。
 - **仓库体积约 520 MB，但当前文件只有 12.5 MB / 554 个**：差额是历史里的旧媒体（`.mp4` 约 390MB、`.png` 约 115MB，其中含 2026-11-21 历史重置造成的重复副本）。媒体已出库，**仓库不再增长**。
 - **不要为此重写历史**：Cloudflare Workers Builds 用 shallow clone，构建只取当前树，不受历史体积影响；只有新机器首次 clone 才需要拉全量，届时用 `git clone --depth 1`。真要减体积只有「迁移到新仓库」一条低风险路（见下方三步）；`git filter-repo` / orphan 强推需临时关闭 `main` 分支保护，不推荐。
-- **仓库涨到 1GB 以上时，迁移到新仓库的三步**：① 新建空仓库；② 在当前工作区 `git remote add new <新地址>` 后 `git push new main`（只带当前树，约 15MB）；③ Cloudflare → 项目 → Settings → Build → 改连新仓库并重新部署，旧仓库保留只读。**不需要 clone 旧历史**。
+- **仓库涨到 1GB 以上时，迁移到新仓库的三步**（只搬当前文件，不搬历史）：① 新建空仓库，`git remote add new <新地址>`；② 在当前工作区 `git checkout --orphan fresh` → `git add -A` → `git commit -m "import: current site state"` → `git push new fresh:main`（orphan 提交没有父提交，只推约 15MB；**直接 `git push new main` 会把 520MB 历史一起推过去，别这么做**）；③ `git checkout main` 回到原分支，Cloudflare → 项目 → Settings → Build 改连新仓库并重新部署，旧仓库保留只读。
 
 ## 8. 改动的验收标准（做完要能自证）
 
