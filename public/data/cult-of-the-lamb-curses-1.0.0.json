@@ -1,0 +1,729 @@
+{
+  "game": "cult-of-the-lamb",
+  "kind": "curses",
+  "label": "Curses",
+  "version": "1.0.0",
+  "gameVersion": "1.5.26.1059",
+  "verifiedAt": "2026-11-22",
+  "count": 31,
+  "statLabels": {
+    "damage": "Base damage",
+    "cooldown": "Delay between casts",
+    "cast_time": "Cast time"
+  },
+  "entities": [
+    {
+      "id": "cult-of-the-lamb:curses:touch-of-turua",
+      "game": "cult-of-the-lamb",
+      "kind": "curses",
+      "slug": "touch-of-turua",
+      "name": "Touch of Turua",
+      "description": "Convoke a violent eruption of powerful tentacles.",
+      "lore": "Sinker of ships, risen from the deep.",
+      "icon": "/images/games/cult-of-the-lamb/curses/touch-of-turua.webp",
+      "category": "Tentacles",
+      "family": {
+        "slug": "tentacles",
+        "label": "Tentacles"
+      },
+      "stats": {
+        "tier": 1,
+        "damage": 3,
+        "cooldown": 0.5,
+        "cast_time": 0.5
+      },
+      "gameVersion": "1.5.26.1059",
+      "verifiedAt": "2026-11-22"
+    },
+    {
+      "id": "cult-of-the-lamb:curses:maelstrom",
+      "game": "cult-of-the-lamb",
+      "kind": "curses",
+      "slug": "maelstrom",
+      "name": "Maelstrom",
+      "description": "Tentacles will strike out in four directions.",
+      "lore": "An Old God may still reside in the depths.",
+      "icon": "/images/games/cult-of-the-lamb/curses/maelstrom.webp",
+      "category": "Tentacles",
+      "family": {
+        "slug": "tentacles",
+        "label": "Tentacles"
+      },
+      "stats": {
+        "tier": 2,
+        "damage": 2,
+        "cooldown": 0.5,
+        "cast_time": 0.5
+      },
+      "gameVersion": "1.5.26.1059",
+      "verifiedAt": "2026-11-22"
+    },
+    {
+      "id": "cult-of-the-lamb:curses:touch-of-ithaqua",
+      "game": "cult-of-the-lamb",
+      "kind": "curses",
+      "slug": "touch-of-ithaqua",
+      "name": "Touch of Ithaqua",
+      "description": "An eruption of ice pillars that freezes enemies on hit.",
+      "lore": "A call from below that began the Winter Year.",
+      "icon": "/images/games/cult-of-the-lamb/curses/touch-of-ithaqua.webp",
+      "category": "Tentacles",
+      "family": {
+        "slug": "tentacles",
+        "label": "Tentacles"
+      },
+      "stats": {
+        "tier": 3,
+        "damage": 1.5,
+        "cooldown": 0.5,
+        "cast_time": 0.5
+      },
+      "gameVersion": "1.5.26.1059",
+      "verifiedAt": "2026-11-22"
+    },
+    {
+      "id": "cult-of-the-lamb:curses:touch-of-the-revenant",
+      "game": "cult-of-the-lamb",
+      "kind": "curses",
+      "slug": "touch-of-the-revenant",
+      "name": "Touch of the Revenant",
+      "description": "Tears open the earth to release a horde of ghosts that target nearby enemies.",
+      "lore": "Release those trapped souls that clamour for freedom.",
+      "icon": "/images/games/cult-of-the-lamb/curses/touch-of-the-revenant.webp",
+      "category": "Tentacles",
+      "family": {
+        "slug": "tentacles",
+        "label": "Tentacles"
+      },
+      "stats": {
+        "tier": 4,
+        "damage": 1,
+        "cooldown": 0.5,
+        "cast_time": 0.5
+      },
+      "gameVersion": "1.5.26.1059",
+      "verifiedAt": "2026-11-22"
+    },
+    {
+      "id": "cult-of-the-lamb:curses:touch-of-yig",
+      "game": "cult-of-the-lamb",
+      "kind": "curses",
+      "slug": "touch-of-yig",
+      "name": "Touch of Yig",
+      "description": "An eruption of flaming pillars that burns enemies on hit.",
+      "lore": "Predecessor to the Great Drought.",
+      "icon": "/images/games/cult-of-the-lamb/curses/touch-of-yig.webp",
+      "category": "Tentacles",
+      "family": {
+        "slug": "tentacles",
+        "label": "Tentacles"
+      },
+      "stats": {
+        "tier": 5,
+        "damage": 1.5,
+        "cooldown": 0.5,
+        "cast_time": 0.5
+      },
+      "gameVersion": "1.5.26.1059",
+      "verifiedAt": "2026-11-22"
+    },
+    {
+      "id": "cult-of-the-lamb:curses:divine-blast",
+      "game": "cult-of-the-lamb",
+      "kind": "curses",
+      "slug": "divine-blast",
+      "name": "Divine Blast",
+      "description": "Knocks back enemies within your range while also damaging them.",
+      "lore": "A curse against those unworthy of your presence.",
+      "icon": "/images/games/cult-of-the-lamb/curses/divine-blast.webp",
+      "category": "Enemy Blast",
+      "family": {
+        "slug": "enemy-blast",
+        "label": "Enemy Blast"
+      },
+      "stats": {
+        "tier": 1,
+        "damage": 1.5,
+        "cooldown": 0.5,
+        "cast_time": 0.5
+      },
+      "gameVersion": "1.5.26.1059",
+      "verifiedAt": "2026-11-22"
+    },
+    {
+      "id": "cult-of-the-lamb:curses:divine-guardian",
+      "game": "cult-of-the-lamb",
+      "kind": "curses",
+      "slug": "divine-guardian",
+      "name": "Divine Guardian",
+      "description": "2 seconds of invincibility. Deflects projectiles, causing damage.",
+      "lore": "Under the shadow of wings thou lie protected.",
+      "icon": "/images/games/cult-of-the-lamb/curses/divine-guardian.webp",
+      "category": "Enemy Blast",
+      "family": {
+        "slug": "enemy-blast",
+        "label": "Enemy Blast"
+      },
+      "stats": {
+        "tier": 2,
+        "damage": 1.5,
+        "cooldown": 0.5,
+        "cast_time": 0.5
+      },
+      "gameVersion": "1.5.26.1059",
+      "verifiedAt": "2026-11-22"
+    },
+    {
+      "id": "cult-of-the-lamb:curses:divine-blizzard",
+      "game": "cult-of-the-lamb",
+      "kind": "curses",
+      "slug": "divine-blizzard",
+      "name": "Divine Blizzard",
+      "description": "Knocks back and freezes enemies.",
+      "lore": "The breath of a forgotten God... once stronger than all.",
+      "icon": "/images/games/cult-of-the-lamb/curses/divine-blizzard.webp",
+      "category": "Enemy Blast",
+      "family": {
+        "slug": "enemy-blast",
+        "label": "Enemy Blast"
+      },
+      "stats": {
+        "tier": 3,
+        "damage": 1.5,
+        "cooldown": 0.5,
+        "cast_time": 0.5
+      },
+      "gameVersion": "1.5.26.1059",
+      "verifiedAt": "2026-11-22"
+    },
+    {
+      "id": "cult-of-the-lamb:curses:divine-blight",
+      "game": "cult-of-the-lamb",
+      "kind": "curses",
+      "slug": "divine-blight",
+      "name": "Divine Blight",
+      "description": "Knocks back and poisons enemies.",
+      "lore": "Omen of great ill fortune.",
+      "icon": "/images/games/cult-of-the-lamb/curses/divine-blight.webp",
+      "category": "Enemy Blast",
+      "family": {
+        "slug": "enemy-blast",
+        "label": "Enemy Blast"
+      },
+      "stats": {
+        "tier": 4,
+        "damage": 1.5,
+        "cooldown": 0.5,
+        "cast_time": 0.5
+      },
+      "gameVersion": "1.5.26.1059",
+      "verifiedAt": "2026-11-22"
+    },
+    {
+      "id": "cult-of-the-lamb:curses:divine-pyre",
+      "game": "cult-of-the-lamb",
+      "kind": "curses",
+      "slug": "divine-pyre",
+      "name": "Divine Pyre",
+      "description": "Knocks back and burns enemies.",
+      "lore": "Stagger back, for you cannot take my touch.",
+      "icon": "/images/games/cult-of-the-lamb/curses/divine-pyre.webp",
+      "category": "Enemy Blast",
+      "family": {
+        "slug": "enemy-blast",
+        "label": "Enemy Blast"
+      },
+      "stats": {
+        "tier": 5,
+        "damage": 1.5,
+        "cooldown": 0.5,
+        "cast_time": 0.5
+      },
+      "gameVersion": "1.5.26.1059",
+      "verifiedAt": "2026-11-22"
+    },
+    {
+      "id": "cult-of-the-lamb:curses:ichor-thrown",
+      "game": "cult-of-the-lamb",
+      "kind": "curses",
+      "slug": "ichor-thrown",
+      "name": "Ichor Thrown",
+      "description": "A projectile that spreads black Ichor on landing.",
+      "lore": "Part the oceans of blood.",
+      "icon": "/images/games/cult-of-the-lamb/curses/ichor-thrown.webp",
+      "category": "Projectile AOE",
+      "family": {
+        "slug": "projectile-aoe",
+        "label": "Projectile AOE"
+      },
+      "stats": {
+        "tier": 1,
+        "damage": 3,
+        "cooldown": 0.5,
+        "cast_time": 0.5
+      },
+      "gameVersion": "1.5.26.1059",
+      "verifiedAt": "2026-11-22"
+    },
+    {
+      "id": "cult-of-the-lamb:curses:point-of-corruption",
+      "game": "cult-of-the-lamb",
+      "kind": "curses",
+      "slug": "point-of-corruption",
+      "name": "Point of Corruption",
+      "description": "An explosive projectile.",
+      "lore": "For none are undeserving of punishment.",
+      "icon": "/images/games/cult-of-the-lamb/curses/point-of-corruption.webp",
+      "category": "Projectile AOE",
+      "family": {
+        "slug": "projectile-aoe",
+        "label": "Projectile AOE"
+      },
+      "stats": {
+        "tier": 2,
+        "damage": 1.5,
+        "cooldown": 0.5,
+        "cast_time": 0.5
+      },
+      "gameVersion": "1.5.26.1059",
+      "verifiedAt": "2026-11-22"
+    },
+    {
+      "id": "cult-of-the-lamb:curses:path-of-the-righteous",
+      "game": "cult-of-the-lamb",
+      "kind": "curses",
+      "slug": "path-of-the-righteous",
+      "name": "Path of the Righteous",
+      "description": "A projectile that creates a trail of black Ichor.",
+      "lore": "Walk, and be guided by faith.",
+      "icon": "/images/games/cult-of-the-lamb/curses/path-of-the-righteous.webp",
+      "category": "Projectile AOE",
+      "family": {
+        "slug": "projectile-aoe",
+        "label": "Projectile AOE"
+      },
+      "stats": {
+        "tier": 3,
+        "damage": 3,
+        "cooldown": 0.5,
+        "cast_time": 0.5
+      },
+      "gameVersion": "1.5.26.1059",
+      "verifiedAt": "2026-11-22"
+    },
+    {
+      "id": "cult-of-the-lamb:curses:call-of-the-crown",
+      "game": "cult-of-the-lamb",
+      "kind": "curses",
+      "slug": "call-of-the-crown",
+      "name": "Call of the Crown",
+      "description": "A sacred projectile that will possess directly hit enemies.",
+      "lore": "You need only issue thy word, and they will obey.",
+      "icon": "/images/games/cult-of-the-lamb/curses/call-of-the-crown.webp",
+      "category": "Projectile AOE",
+      "family": {
+        "slug": "projectile-aoe",
+        "label": "Projectile AOE"
+      },
+      "stats": {
+        "tier": 4,
+        "damage": 3,
+        "cooldown": 0.5,
+        "cast_time": 0.5
+      },
+      "gameVersion": "1.5.26.1059",
+      "verifiedAt": "2026-11-22"
+    },
+    {
+      "id": "cult-of-the-lamb:curses:flaming-shot",
+      "game": "cult-of-the-lamb",
+      "kind": "curses",
+      "slug": "flaming-shot",
+      "name": "Flaming Shot",
+      "description": "Shoot a piercing bolt of fire. Hold and release at the mark to make it explosive.",
+      "lore": "Send forth the flames of the Underworld.",
+      "icon": "/images/games/cult-of-the-lamb/curses/flaming-shot.webp",
+      "category": "Fireball",
+      "family": {
+        "slug": "fireball",
+        "label": "Fireball"
+      },
+      "stats": {
+        "tier": 1,
+        "damage": 2.5,
+        "cooldown": 0.5,
+        "cast_time": 0.5
+      },
+      "gameVersion": "1.5.26.1059",
+      "verifiedAt": "2026-11-22"
+    },
+    {
+      "id": "cult-of-the-lamb:curses:hounds-of-fate",
+      "game": "cult-of-the-lamb",
+      "kind": "curses",
+      "slug": "hounds-of-fate",
+      "name": "Hounds of Fate",
+      "description": "Shoots multiple projectiles that seek out enemies.",
+      "lore": "Seek and strike those who dare doubt.",
+      "icon": "/images/games/cult-of-the-lamb/curses/hounds-of-fate.webp",
+      "category": "Fireball",
+      "family": {
+        "slug": "fireball",
+        "label": "Fireball"
+      },
+      "stats": {
+        "tier": 2,
+        "damage": 1,
+        "cooldown": 0.5,
+        "cast_time": 0.5
+      },
+      "gameVersion": "1.5.26.1059",
+      "verifiedAt": "2026-11-22"
+    },
+    {
+      "id": "cult-of-the-lamb:curses:cleansing-fire",
+      "game": "cult-of-the-lamb",
+      "kind": "curses",
+      "slug": "cleansing-fire",
+      "name": "Cleansing Fire",
+      "description": "Shoots three projectiles at once.",
+      "lore": "Flames of cleansing burn thrice as bright.",
+      "icon": "/images/games/cult-of-the-lamb/curses/cleansing-fire.webp",
+      "category": "Fireball",
+      "family": {
+        "slug": "fireball",
+        "label": "Fireball"
+      },
+      "stats": {
+        "tier": 3,
+        "damage": 2,
+        "cooldown": 0.5,
+        "cast_time": 0.5
+      },
+      "gameVersion": "1.5.26.1059",
+      "verifiedAt": "2026-11-22"
+    },
+    {
+      "id": "cult-of-the-lamb:curses:strike-of-the-crown",
+      "game": "cult-of-the-lamb",
+      "kind": "curses",
+      "slug": "strike-of-the-crown",
+      "name": "Strike of the Crown",
+      "description": "Shoots a fierce projectile that has a chance to possess enemies on hit.",
+      "lore": "Embrace the crown and your sins shall be forgiven.",
+      "icon": "/images/games/cult-of-the-lamb/curses/strike-of-the-crown.webp",
+      "category": "Fireball",
+      "family": {
+        "slug": "fireball",
+        "label": "Fireball"
+      },
+      "stats": {
+        "tier": 4,
+        "damage": 2,
+        "cooldown": 0.5,
+        "cast_time": 0.5
+      },
+      "gameVersion": "1.5.26.1059",
+      "verifiedAt": "2026-11-22"
+    },
+    {
+      "id": "cult-of-the-lamb:curses:deaths-sweep",
+      "game": "cult-of-the-lamb",
+      "kind": "curses",
+      "slug": "deaths-sweep",
+      "name": "Death's Sweep",
+      "description": "A devastating melee attack that can be charged for increased power.",
+      "lore": "Raze miscreants to the ground.",
+      "icon": "/images/games/cult-of-the-lamb/curses/deaths-sweep.webp",
+      "category": "Mega Slash",
+      "family": {
+        "slug": "mega-slash",
+        "label": "Mega Slash"
+      },
+      "stats": {
+        "tier": 1,
+        "damage": 1.5,
+        "cooldown": 0.5,
+        "cast_time": 0.5
+      },
+      "gameVersion": "1.5.26.1059",
+      "verifiedAt": "2026-11-22"
+    },
+    {
+      "id": "cult-of-the-lamb:curses:deaths-attendant",
+      "game": "cult-of-the-lamb",
+      "kind": "curses",
+      "slug": "deaths-attendant",
+      "name": "Death's Attendant",
+      "description": "A devastating melee attack that will also summon ghosts from slain enemies.",
+      "lore": "Retainer of Death, attend your master.",
+      "icon": "/images/games/cult-of-the-lamb/curses/deaths-attendant.webp",
+      "category": "Mega Slash",
+      "family": {
+        "slug": "mega-slash",
+        "label": "Mega Slash"
+      },
+      "stats": {
+        "tier": 2,
+        "damage": 1,
+        "cooldown": 0.5,
+        "cast_time": 0.5
+      },
+      "gameVersion": "1.5.26.1059",
+      "verifiedAt": "2026-11-22"
+    },
+    {
+      "id": "cult-of-the-lamb:curses:deaths-squall",
+      "game": "cult-of-the-lamb",
+      "kind": "curses",
+      "slug": "deaths-squall",
+      "name": "Death's Squall",
+      "description": "A devastating melee attack that will also freeze hit enemies.",
+      "lore": "A kiss from death, so cold and inviting.",
+      "icon": "/images/games/cult-of-the-lamb/curses/deaths-squall.webp",
+      "category": "Mega Slash",
+      "family": {
+        "slug": "mega-slash",
+        "label": "Mega Slash"
+      },
+      "stats": {
+        "tier": 3,
+        "damage": 1,
+        "cooldown": 0.5,
+        "cast_time": 0.5
+      },
+      "gameVersion": "1.5.26.1059",
+      "verifiedAt": "2026-11-22"
+    },
+    {
+      "id": "cult-of-the-lamb:curses:oath-of-the-crown",
+      "game": "cult-of-the-lamb",
+      "kind": "curses",
+      "slug": "oath-of-the-crown",
+      "name": "Oath of the Crown",
+      "description": "A devastating melee attack that also has a chance to possess impacted enemies.",
+      "lore": "The curse with which the Great Ones severed our world from theirs.",
+      "icon": "/images/games/cult-of-the-lamb/curses/oath-of-the-crown.webp",
+      "category": "Mega Slash",
+      "family": {
+        "slug": "mega-slash",
+        "label": "Mega Slash"
+      },
+      "stats": {
+        "tier": 4,
+        "damage": 1.25,
+        "cooldown": 0.5,
+        "cast_time": 0.5
+      },
+      "gameVersion": "1.5.26.1059",
+      "verifiedAt": "2026-11-22"
+    },
+    {
+      "id": "cult-of-the-lamb:curses:deaths-blaze",
+      "game": "cult-of-the-lamb",
+      "kind": "curses",
+      "slug": "deaths-blaze",
+      "name": "Death's Blaze",
+      "description": "A devastating melee attack that will also burn hit enemies.",
+      "lore": "The smothering embrace of death.",
+      "icon": "/images/games/cult-of-the-lamb/curses/deaths-blaze.webp",
+      "category": "Mega Slash",
+      "family": {
+        "slug": "mega-slash",
+        "label": "Mega Slash"
+      },
+      "stats": {
+        "tier": 5,
+        "damage": 1,
+        "cooldown": 0.5,
+        "cast_time": 0.5
+      },
+      "gameVersion": "1.5.26.1059",
+      "verifiedAt": "2026-11-22"
+    },
+    {
+      "id": "cult-of-the-lamb:curses:godly-stride",
+      "game": "cult-of-the-lamb",
+      "kind": "curses",
+      "slug": "godly-stride",
+      "name": "Godly Stride",
+      "description": "Teleport to a safe location within the room.",
+      "lore": "Part the ether and walk through.",
+      "icon": "/images/games/cult-of-the-lamb/curses/godly-stride.webp",
+      "category": "Teleport",
+      "family": {
+        "slug": "teleport",
+        "label": "Teleport"
+      },
+      "stats": {
+        "tier": 1,
+        "damage": 1,
+        "cooldown": 0.5,
+        "cast_time": 0.5
+      },
+      "gameVersion": "1.5.26.1059",
+      "verifiedAt": "2026-11-22"
+    },
+    {
+      "id": "cult-of-the-lamb:curses:the-enfolding",
+      "game": "cult-of-the-lamb",
+      "kind": "curses",
+      "slug": "the-enfolding",
+      "name": "The Enfolding",
+      "description": "Teleport to a safe location with a room and become invincible for 3 seconds.",
+      "lore": "Retreat to safety, though safety may not last.",
+      "icon": "/images/games/cult-of-the-lamb/curses/the-enfolding.webp",
+      "category": "Teleport",
+      "family": {
+        "slug": "teleport",
+        "label": "Teleport"
+      },
+      "stats": {
+        "tier": 3,
+        "damage": 1,
+        "cooldown": 0.5,
+        "cast_time": 0.5
+      },
+      "gameVersion": "1.5.26.1059",
+      "verifiedAt": "2026-11-22"
+    },
+    {
+      "id": "cult-of-the-lamb:curses:shards-of-solitude",
+      "game": "cult-of-the-lamb",
+      "kind": "curses",
+      "slug": "shards-of-solitude",
+      "name": "Shards of Solitude",
+      "description": "Teleport to a safe location within a room and spawn a ring of projectiles.",
+      "lore": "Shun their touch so none may follow.",
+      "icon": "/images/games/cult-of-the-lamb/curses/shards-of-solitude.webp",
+      "category": "Teleport",
+      "family": {
+        "slug": "teleport",
+        "label": "Teleport"
+      },
+      "stats": {
+        "tier": 4,
+        "damage": 1,
+        "cooldown": 0.5,
+        "cast_time": 0.5
+      },
+      "gameVersion": "1.5.26.1059",
+      "verifiedAt": "2026-11-22"
+    },
+    {
+      "id": "cult-of-the-lamb:curses:ichor-forsaken",
+      "game": "cult-of-the-lamb",
+      "kind": "curses",
+      "slug": "ichor-forsaken",
+      "name": "Ichor Forsaken",
+      "description": "Teleport to a safe location, spreading black Ichor at your departure and arrival point.",
+      "lore": "Strike the fuse upon thy step.",
+      "icon": "/images/games/cult-of-the-lamb/curses/ichor-forsaken.webp",
+      "category": "Teleport",
+      "family": {
+        "slug": "teleport",
+        "label": "Teleport"
+      },
+      "stats": {
+        "tier": 5,
+        "damage": 0,
+        "cooldown": 0.5,
+        "cast_time": 0.5
+      },
+      "gameVersion": "1.5.26.1059",
+      "verifiedAt": "2026-11-22"
+    },
+    {
+      "id": "cult-of-the-lamb:curses:sanctuary-raised",
+      "game": "cult-of-the-lamb",
+      "kind": "curses",
+      "slug": "sanctuary-raised",
+      "name": "Sanctuary Raised",
+      "description": "Create a barrier that will take X hits before being destroyed.",
+      "lore": "May the Great Ones grant you sanctuary.",
+      "icon": "/images/games/cult-of-the-lamb/curses/sanctuary-raised.webp",
+      "category": "Barrier",
+      "family": {
+        "slug": "barrier",
+        "label": "Barrier"
+      },
+      "stats": {
+        "tier": 1,
+        "damage": 1,
+        "cooldown": 0.5,
+        "cast_time": 0.5
+      },
+      "gameVersion": "1.5.26.1059",
+      "verifiedAt": "2026-11-22"
+    },
+    {
+      "id": "cult-of-the-lamb:curses:divine-barricade",
+      "game": "cult-of-the-lamb",
+      "kind": "curses",
+      "slug": "divine-barricade",
+      "name": "Divine Barricade",
+      "description": "Create a barrier that deflects enemy projectiles.",
+      "lore": "None can pierce this Holy Wall.",
+      "icon": "/images/games/cult-of-the-lamb/curses/divine-barricade.webp",
+      "category": "Barrier",
+      "family": {
+        "slug": "barrier",
+        "label": "Barrier"
+      },
+      "stats": {
+        "tier": 2,
+        "damage": 1,
+        "cooldown": 0.5,
+        "cast_time": 0.5
+      },
+      "gameVersion": "1.5.26.1059",
+      "verifiedAt": "2026-11-22"
+    },
+    {
+      "id": "cult-of-the-lamb:curses:sanctuary-grown",
+      "game": "cult-of-the-lamb",
+      "kind": "curses",
+      "slug": "sanctuary-grown",
+      "name": "Sanctuary Grown",
+      "description": "Create an extra wide barrier.",
+      "lore": "Let the arms of safety reach wide.",
+      "icon": "/images/games/cult-of-the-lamb/curses/sanctuary-grown.webp",
+      "category": "Barrier",
+      "family": {
+        "slug": "barrier",
+        "label": "Barrier"
+      },
+      "stats": {
+        "tier": 3,
+        "damage": 1,
+        "cooldown": 0.5,
+        "cast_time": 0.5
+      },
+      "gameVersion": "1.5.26.1059",
+      "verifiedAt": "2026-11-22"
+    },
+    {
+      "id": "cult-of-the-lamb:curses:hungering-gate",
+      "game": "cult-of-the-lamb",
+      "kind": "curses",
+      "slug": "hungering-gate",
+      "name": "Hungering Gate",
+      "description": "Create a barrier that draws projectiles toward it and abosrbs them.",
+      "lore": "Draw them closer to their demise.",
+      "icon": "/images/games/cult-of-the-lamb/curses/hungering-gate.webp",
+      "category": "Barrier",
+      "family": {
+        "slug": "barrier",
+        "label": "Barrier"
+      },
+      "stats": {
+        "tier": 4,
+        "damage": 1,
+        "cooldown": 0.5,
+        "cast_time": 0.5
+      },
+      "gameVersion": "1.5.26.1059",
+      "verifiedAt": "2026-11-22"
+    }
+  ]
+}

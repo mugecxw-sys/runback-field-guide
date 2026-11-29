@@ -1,0 +1,15 @@
+{
+  "count": 1,
+  "rows": [
+    {
+      "kind": "structures",
+      "table": "structures",
+      "name": "Kitchen",
+      "enum_member": "KITCHEN_II",
+      "data_id": 265,
+      "reason": "与 KITCHEN(10) 英文名同为 \"Kitchen\"，属于原地升级形态；按要求不单独展示",
+      "legacySlug": "kitchen-2",
+      "redirectTo": "kitchen"
+    }
+  ]
+}

@@ -1,0 +1,310 @@
+{
+  "unimplementedKings": [
+    {
+      "sourceId": "Nomads",
+      "nameEn": "King of Nomads",
+      "loreEn": "Through blizzards fierce and winds that bite, the King of Nomads doth ride! His emerald hide scoffeth at the cold, his mustachio thick and bristling with the wisdom of a thousand conquered lands. Bow before the cold-blooded warlord—or bow not! Either way, he shall trample thee beneath his steed!",
+      "deckCardCount": 10,
+      "reason": "not_playable_unimplemented_stub"
+    },
+    {
+      "sourceId": "Time",
+      "nameEn": "King of Time",
+      "loreEn": "The arrow of time doth pause for none—none, save for the King of Time. He who ruleth past, present, future, and all that lieth betwixt! In a realm beyond space, foes may freeze upon the battlefield, yet too late it shall be! For once the first arrow is loosed, he alone may turn back time.",
+      "deckCardCount": 10,
+      "reason": "not_playable_unimplemented_stub"
+    }
+  ],
+  "legacyAndDuplicateCards": [
+    {
+      "sourceId": "Boar Enemy",
+      "cardCategory": "Troop",
+      "nameEn": "Boar",
+      "reason": "duplicate_unused_enemy_asset_of_Boar_Enemy"
+    },
+    {
+      "sourceId": "OLDMecha_Big",
+      "cardCategory": "Troop",
+      "nameEn": "Mecha",
+      "reason": "deprecated_old_card"
+    },
+    {
+      "sourceId": "OLDMecha_Mini",
+      "cardCategory": "Troop",
+      "nameEn": "Mecha",
+      "reason": "deprecated_old_card"
+    },
+    {
+      "sourceId": "OLDMecha_Normal",
+      "cardCategory": "Troop",
+      "nameEn": "Mecha",
+      "reason": "deprecated_old_card"
+    },
+    {
+      "sourceId": "OLDSplicer",
+      "cardCategory": "Troop",
+      "nameEn": null,
+      "reason": "deprecated_old_card"
+    },
+    {
+      "sourceId": "Shrine 1",
+      "cardCategory": "Building",
+      "nameEn": "Shrine",
+      "reason": "duplicate_card_asset"
+    }
+  ],
+  "unusedTokens": [
+    {
+      "sourceId": "Bear",
+      "cardCategory": "Troop",
+      "ownerKings": [
+        "King of Nothing",
+        "King of Spells",
+        "King of Blood"
+      ],
+      "reason": "unlocalized_non_deck_token"
+    },
+    {
+      "sourceId": "Garrison",
+      "cardCategory": "Troop",
+      "ownerKings": [
+        "King of Stone"
+      ],
+      "reason": "unlocalized_non_deck_token"
+    }
+  ],
+  "deprecatedPerks": [
+    {
+      "sourceId": "zOLDOfferer",
+      "nameEn": "Offerer",
+      "descEn": "Discard pit gives you 2x more gold.",
+      "maxLevel": 1,
+      "reason": "deprecated_zOLD_perk"
+    },
+    {
+      "sourceId": "zOLDOutlaw",
+      "nameEn": "Outlaw",
+      "descEn": "Start with +1 Thief card in hand per rank.",
+      "maxLevel": 2,
+      "reason": "deprecated_zOLD_perk"
+    },
+    {
+      "sourceId": "zOLDSettler",
+      "nameEn": "Settler",
+      "descEn": "Starts with +1 soldier troop in your hand.",
+      "maxLevel": 3,
+      "reason": "deprecated_zOLD_perk"
+    },
+    {
+      "sourceId": "zOLDVisionary",
+      "nameEn": "Visionary",
+      "descEn": "Duplicate all cards in your hand on year 27.",
+      "maxLevel": 1,
+      "reason": "deprecated_zOLD_perk"
+    }
+  ],
+  "unusedOrUnlocalizedDecrees": [
+    {
+      "sourceId": "DemolitionCrew",
+      "nameEn": null,
+      "descEn": null,
+      "inPolicyCollection": true,
+      "reason": "unlocalized_policy_stub"
+    },
+    {
+      "sourceId": "Farshot",
+      "nameEn": null,
+      "descEn": null,
+      "inPolicyCollection": true,
+      "reason": "unlocalized_policy_stub"
+    },
+    {
+      "sourceId": "zNOUSEDDiplomacy",
+      "nameEn": null,
+      "descEn": null,
+      "inPolicyCollection": true,
+      "reason": "unused_zNOUSE_policy"
+    },
+    {
+      "sourceId": "zNOUSEDInfinitykeep",
+      "nameEn": "Fortify",
+      "descEn": "The maximum level of the castle is now 9.",
+      "inPolicyCollection": true,
+      "reason": "unused_zNOUSE_policy"
+    },
+    {
+      "sourceId": "zNOUSEMarketplace",
+      "nameEn": null,
+      "descEn": null,
+      "inPolicyCollection": true,
+      "reason": "unused_zNOUSE_policy"
+    },
+    {
+      "sourceId": "zNOUSEProvidence",
+      "nameEn": null,
+      "descEn": null,
+      "inPolicyCollection": true,
+      "reason": "unused_zNOUSE_policy"
+    },
+    {
+      "sourceId": "zNOUSEQualification",
+      "nameEn": "Qualification",
+      "descEn": "Immediately receive 3 gold for each level of every active plot.",
+      "inPolicyCollection": true,
+      "reason": "unused_zNOUSE_policy"
+    },
+    {
+      "sourceId": "zNOUSEReinforce",
+      "nameEn": null,
+      "descEn": null,
+      "inPolicyCollection": true,
+      "reason": "unused_zNOUSE_policy"
+    }
+  ],
+  "legacyCataclysms": [
+    {
+      "sourceId": "Blizzard",
+      "isBlessing": false,
+      "nameEn": null,
+      "reason": "unlocalized_legacy_cataclysm_replaced_by_blessings"
+    },
+    {
+      "sourceId": "Desertion",
+      "isBlessing": false,
+      "nameEn": null,
+      "reason": "unlocalized_legacy_cataclysm_replaced_by_blessings"
+    },
+    {
+      "sourceId": "Earthquake",
+      "isBlessing": false,
+      "nameEn": null,
+      "reason": "unlocalized_legacy_cataclysm_replaced_by_blessings"
+    },
+    {
+      "sourceId": "Inflation",
+      "isBlessing": false,
+      "nameEn": null,
+      "reason": "unlocalized_legacy_cataclysm_replaced_by_blessings"
+    }
+  ],
+  "inactiveStores": [
+    {
+      "sourceId": "SpecialStore",
+      "nameEn": null,
+      "inActiveRotation": false,
+      "reason": "inactive_unlocalized_special_store_stub"
+    }
+  ],
+  "demoConfigs": [
+    {
+      "sourceId": "WaveOptions_DEMO",
+      "victoryWave": 27,
+      "canBuyPerks": false,
+      "reason": "demo_build_configuration"
+    }
+  ],
+  "unreferencedI2Terms": [
+    {
+      "termKey": "Blessing_Renovation",
+      "nameEn": "Renovation",
+      "descEn": "If the target plot is empty by the year of the prophecy, triggers a Royal Council event.",
+      "reason": "i2_localization_without_scriptable_asset"
+    },
+    {
+      "termKey": "Building_Temple",
+      "nameEn": "Temple",
+      "descEn": "Increases 5% of a random stat of a random troop, base, or tower.",
+      "reason": "i2_localization_without_scriptable_asset"
+    },
+    {
+      "termKey": "Policy_Colonies",
+      "nameEn": "Colonies",
+      "descEn": "Unlocks two new plots far from your kingdom.",
+      "reason": "i2_localization_without_scriptable_asset"
+    },
+    {
+      "termKey": "Policy_Conscription",
+      "nameEn": "Conscription",
+      "descEn": "Gains one soldier card for each empty plot in your kingdom.",
+      "reason": "i2_localization_without_scriptable_asset"
+    },
+    {
+      "termKey": "Policy_Diversification",
+      "nameEn": "Diversification",
+      "descEn": "Loot choices after battle contain 3 more options, but they cannot be re-rolled.",
+      "reason": "i2_localization_without_scriptable_asset"
+    },
+    {
+      "termKey": "Policy_Efficiency",
+      "nameEn": "Efficiency",
+      "descEn": "Buildings now also apply effects diagonally.",
+      "reason": "i2_localization_without_scriptable_asset"
+    },
+    {
+      "termKey": "Policy_Fortify",
+      "nameEn": "Fortify",
+      "descEn": "Maximizes the level of your castle.",
+      "reason": "i2_localization_without_scriptable_asset"
+    },
+    {
+      "termKey": "Policy_FreshBlood",
+      "nameEn": "Fresh Blood",
+      "descEn": "All new troop plots placed after this decree start with its stats tripled.",
+      "reason": "i2_localization_without_scriptable_asset"
+    },
+    {
+      "termKey": "Policy_Longtermism",
+      "nameEn": "Longtermism",
+      "descEn": "You can choose three decrees in the next Royal Council.",
+      "reason": "i2_localization_without_scriptable_asset"
+    },
+    {
+      "termKey": "Policy_Mulligan",
+      "nameEn": "Mulligan",
+      "descEn": "Gets one free re-roll every encounter.",
+      "reason": "i2_localization_without_scriptable_asset"
+    },
+    {
+      "termKey": "Policy_Taxes",
+      "nameEn": "Taxes",
+      "descEn": "Gains one gold every year for each building in your kingdom.",
+      "reason": "i2_localization_without_scriptable_asset"
+    },
+    {
+      "termKey": "Spell_Gigantify",
+      "nameEn": "Gigantify",
+      "descEn": "Doubles the size, damage, and HP of target troop.",
+      "reason": "i2_localization_without_scriptable_asset"
+    },
+    {
+      "termKey": "Spell_Patronage",
+      "nameEn": "Patronage",
+      "descEn": "Levels up your base plot by (up to) 3 levels.",
+      "reason": "i2_localization_without_scriptable_asset"
+    },
+    {
+      "termKey": "Spell_XRay",
+      "nameEn": "X-Ray",
+      "descEn": "Levels up all plots diagonal to the target plot.",
+      "reason": "i2_localization_without_scriptable_asset"
+    },
+    {
+      "termKey": "Troop_Chrononaut",
+      "nameEn": "Chrononaut",
+      "descEn": "Weak melee unit that gets a little stronger every year on the field. Stats stack FOREVER.",
+      "reason": "i2_localization_without_scriptable_asset"
+    },
+    {
+      "termKey": "Troop_Ogre",
+      "nameEn": "Ogre",
+      "descEn": "Lonely unit. Every year, increases 10% of all stats for each adjacent empty plot.",
+      "reason": "i2_localization_without_scriptable_asset"
+    },
+    {
+      "termKey": "Troop_Slime",
+      "nameEn": "Slime",
+      "descEn": "Melee troop that multiplies itself to one empty adjacent plot every year.",
+      "reason": "i2_localization_without_scriptable_asset"
+    }
+  ]
+}

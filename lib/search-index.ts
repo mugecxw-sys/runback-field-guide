@@ -1,4 +1,3 @@
-import { warhammerSearchRecords } from './game-hub-v1/warhammer-release';
 import { articleLibraries, articlePublishedAt, articleSortDate } from './game-articles';
 import { gameLibraries } from './game-catalog';
 import { repoGuidePages, guidePublishedAt, guideSortDate } from './repo-guide-pages';
@@ -6,8 +5,21 @@ import { repoEnemies } from './repo-enemies';
 import { wanderburgWikiPages } from './wanderburg-wiki-pages';
 import { sephiriaAllRecords, sephiriaWikiPages } from './sephiria-wiki-data';
 import sephiriaItemsSearchIndex from './sephiria-items-search-index.json';
+import { cultOfTheLambBoards } from './cult-of-the-lamb-databases';
+import { toPlainText } from './cult-of-the-lamb-text';
+import { nineKingsBoards, nineKingsDatabaseDate } from './9-kings-databases';
+
+const NINE_KINGS_SYSTEM_ANCHORS: Record<string, string> = {
+  'combat-and-stat-caps': 'combat-stat-caps',
+  'status-and-plot-caps': 'status-plot-limits',
+  'kingdom-economy-and-speeds': 'economy-rarity-weights-speeds',
+  'campaign-calendar-timeline': 'campaign-calendar-year-schedule',
+  'endless-chaos-scaling': 'endless-chaos-scaling',
+  'king-xp-progression': 'king-xp-progression',
+};
+
+const cultOfTheLambDatabaseDate = '2026-11-22T00:00:00.000Z';
 export const searchIndex = [
-  ...warhammerSearchRecords,
   ...gameLibraries.map((g) => ({
     title: g.title,
     game: g.title,
@@ -89,6 +101,53 @@ export const searchIndex = [
     text: [e.alias, e.behavior, e.trigger].join(' '),
     date: guidePublishedAt,
   })),
+  // Cult of the Lamb 数据库：板块页 + 全部实体（1118 条），站内搜索按名字/效果命中
+  ...cultOfTheLambBoards.flatMap((board) => [
+    {
+      title: `${board.label} — Cult of the Lamb`,
+      game: 'Cult of the Lamb',
+      kind: 'Database',
+      href: `/games/cult-of-the-lamb/${board.kind}`,
+      summary: `${board.count} entries with in-game descriptions`,
+      text: `${board.label} database cult of the lamb`,
+      date: cultOfTheLambDatabaseDate,
+    },
+    ...board.entities.map((entity) => ({
+      title: entity.name,
+      game: 'Cult of the Lamb',
+      kind: board.label,
+      href: `/games/cult-of-the-lamb/${board.kind}/${entity.slug}`,
+      summary: toPlainText(entity.description),
+      text: [board.label, entity.category, entity.family?.label].filter(Boolean).join(' '),
+      date: entity.verifiedAt ?? cultOfTheLambDatabaseDate,
+    })),
+  ]),
+  // 9 Kings wiki database: 9 boards + 199 verified entities (Strategy A)
+  ...nineKingsBoards.flatMap((board) => [
+    {
+      title: `${board.label} — 9 Kings`,
+      game: '9 Kings',
+      kind: 'Database',
+      href: `/games/9-kings/${board.kind}`,
+      summary: `${board.count} verified in-game entries for 9 Kings`,
+      text: `${board.label} database 9 kings`,
+      date: nineKingsDatabaseDate,
+    },
+    ...board.entities.map((entity) => ({
+      title: entity.name,
+      game: '9 Kings',
+      kind: board.label,
+      href:
+        board.kind === 'systems'
+          ? `/games/9-kings/systems#${NINE_KINGS_SYSTEM_ANCHORS[entity.slug] ?? entity.slug}`
+          : `/games/9-kings/${board.kind}/${entity.slug}`,
+      summary: entity.description,
+      text: [board.label, entity.category, entity.family, ...(entity.kingOwners ?? [])]
+        .filter(Boolean)
+        .join(' '),
+      date: entity.verifiedAt ?? nineKingsDatabaseDate,
+    })),
+  ]),
 ];
 export function searchGuides(query: string, game = 'All games') {
   const normalize = (s: string) =>

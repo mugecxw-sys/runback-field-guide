@@ -1,0 +1,54 @@
+{
+  "game": "cult-of-the-lamb",
+  "version": "1.0.0",
+  "gameVersion": "1.5.26.1059",
+  "time": {
+    "gameMinutesPerDay": 1200,
+    "gameMinutesPerLongNight": 1440,
+    "phasesPerDay": 5,
+    "gameMinutesPerPhase": 240,
+    "gameMinutesPerRealSecond": 2.5,
+    "realSecondsPerDay": 480,
+    "realSecondsPerLongNight": 576,
+    "realSecondsPerPhase": 96
+  },
+  "lifespan": {
+    "ageAtJoinMin": 15,
+    "ageAtJoinMax": 30,
+    "daysAfterJoinMin": 20,
+    "daysAfterJoinMax": 30,
+    "agePerDay": 1,
+    "oldAgeGateGameMinutes": 600,
+    "immortalBlocksOldAge": true,
+    "childAgeingUntil": 18,
+    "childAgeingStep": 3,
+    "realMinutesAfterJoinMin": 160,
+    "realMinutesAfterJoinMax": 240,
+    "difficultyGates": [
+      {
+        "name": "Easy",
+        "id": "Easy_Difficulty",
+        "multiplier": 0.6,
+        "gateGameMinutes": 1000
+      },
+      {
+        "name": "Medium",
+        "id": "Medium_Difficulty",
+        "multiplier": 1,
+        "gateGameMinutes": 600
+      },
+      {
+        "name": "Hard",
+        "id": "Hard_Difficulty",
+        "multiplier": 1.25,
+        "gateGameMinutes": 480
+      },
+      {
+        "name": "Extra Hard",
+        "id": "Extra_Hard_Difficulty",
+        "multiplier": 1.5,
+        "gateGameMinutes": 400
+      }
+    ]
+  }
+}

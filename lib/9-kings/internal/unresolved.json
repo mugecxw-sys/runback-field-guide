@@ -1,0 +1,154 @@
+{
+  "game": "9-kings",
+  "verifiedAt": "2026-11-29",
+  "gameVersionStatus": {
+    "value": "0.7.22",
+    "unityVersion": "6000.0.40f1",
+    "reason": "Confirmed game version 0.7.22 supplied by user; source package metadata records Unity 6000.0.40f1."
+  },
+  "iconsStatus": {
+    "exportedSourceSprites": 413,
+    "plannedWebIcons": 163,
+    "cardIconSpec": "63x49 (63x48 Blacksmith) lossless crisp pixel WebP"
+  },
+  "deferredDisplayPolicy": {
+    "strategy": "Strategy A (no public /enemies or /summons list pages; summon stats embedded in cards/decrees, boss stats embedded in kings)",
+    "unimplementedKings": [
+      "Nomads",
+      "Time"
+    ],
+    "legacyAndDuplicateCards": [
+      "Boar Enemy",
+      "OLDMecha_Big",
+      "OLDMecha_Mini",
+      "OLDMecha_Normal",
+      "OLDSplicer",
+      "Shrine 1"
+    ],
+    "unusedTokens": [
+      "Bear",
+      "Garrison"
+    ],
+    "deprecatedPerks": [
+      "zOLDOfferer",
+      "zOLDOutlaw",
+      "zOLDSettler",
+      "zOLDVisionary"
+    ],
+    "unusedOrUnlocalizedDecrees": [
+      "DemolitionCrew",
+      "Farshot",
+      "zNOUSEDDiplomacy",
+      "zNOUSEDInfinitykeep",
+      "zNOUSEMarketplace",
+      "zNOUSEProvidence",
+      "zNOUSEQualification",
+      "zNOUSEReinforce"
+    ],
+    "legacyCataclysms": [
+      "Blizzard",
+      "Desertion",
+      "Earthquake",
+      "Inflation"
+    ],
+    "inactiveStores": [
+      "SpecialStore"
+    ],
+    "demoWaveOptions": [
+      "WaveOptions_DEMO"
+    ],
+    "unreferencedI2TermsCount": 17
+  },
+  "gapsSummary": null,
+  "sourceValidation": {
+    "errors_count": 0,
+    "warnings_count": 0,
+    "errors": [],
+    "warnings": [],
+    "coverage_summary": [
+      {
+        "table": "kings",
+        "total": 9,
+        "name_en": 9,
+        "name_zh_cn": 9,
+        "desc_en": null,
+        "desc_zh_cn": null,
+        "icon_id": 8
+      },
+      {
+        "table": "cards",
+        "total": 96,
+        "name_en": 79,
+        "name_zh_cn": 79,
+        "desc_en": 77,
+        "desc_zh_cn": 77,
+        "icon_id": 85
+      },
+      {
+        "table": "perks",
+        "total": 31,
+        "name_en": 31,
+        "name_zh_cn": 31,
+        "desc_en": 31,
+        "desc_zh_cn": 31,
+        "icon_id": 27
+      },
+      {
+        "table": "policies",
+        "total": 54,
+        "name_en": 48,
+        "name_zh_cn": 48,
+        "desc_en": 48,
+        "desc_zh_cn": 48,
+        "icon_id": 49
+      },
+      {
+        "table": "cataclysms",
+        "total": 9,
+        "name_en": 5,
+        "name_zh_cn": 5,
+        "desc_en": 5,
+        "desc_zh_cn": 5,
+        "icon_id": 9
+      },
+      {
+        "table": "difficulties",
+        "total": 25,
+        "name_en": 25,
+        "name_zh_cn": 25,
+        "desc_en": null,
+        "desc_zh_cn": null,
+        "icon_id": null
+      },
+      {
+        "table": "merchant_stores",
+        "total": 4,
+        "name_en": 3,
+        "name_zh_cn": 3,
+        "desc_en": null,
+        "desc_zh_cn": null,
+        "icon_id": 4
+      },
+      {
+        "table": "achievements",
+        "total": 13,
+        "name_en": 13,
+        "name_zh_cn": 13,
+        "desc_en": 13,
+        "desc_zh_cn": 13,
+        "icon_id": null
+      },
+      {
+        "table": "ui_icons",
+        "total": 24,
+        "name_en": null,
+        "name_zh_cn": null,
+        "desc_en": null,
+        "desc_zh_cn": null,
+        "icon_id": 23
+      }
+    ],
+    "icons_exported": 413,
+    "gaps_count": 79
+  }
+}

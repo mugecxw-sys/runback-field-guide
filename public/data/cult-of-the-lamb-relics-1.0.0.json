@@ -1,0 +1,1118 @@
+{
+  "game": "cult-of-the-lamb",
+  "kind": "relics",
+  "label": "Relics",
+  "version": "1.0.0",
+  "gameVersion": "1.5.26.1059",
+  "verifiedAt": "2026-11-22",
+  "count": 72,
+  "statLabels": {
+    "charge_requirement": "Charge requirement"
+  },
+  "entities": [
+    {
+      "id": "cult-of-the-lamb:relics:blessed-beads-of-the-anchorite",
+      "game": "cult-of-the-lamb",
+      "kind": "relics",
+      "slug": "blessed-beads-of-the-anchorite",
+      "name": "Blessed Beads of the Anchorite",
+      "description": "Damage all enemies based on how many Elderly Followers you have.",
+      "lore": "Wisdom, calcified.",
+      "icon": "/images/games/cult-of-the-lamb/relics/blessed-beads-of-the-anchorite.webp",
+      "stats": {
+        "charge_requirement": 75
+      },
+      "gameVersion": "1.5.26.1059",
+      "verifiedAt": "2026-11-22"
+    },
+    {
+      "id": "cult-of-the-lamb:relics:damned-beads-of-the-anchorite",
+      "game": "cult-of-the-lamb",
+      "kind": "relics",
+      "slug": "damned-beads-of-the-anchorite",
+      "name": "Damned Beads of the Anchorite",
+      "description": "Damage all enemies based on how many Dissenting Followers you have.",
+      "lore": "Those who would question, be strung.",
+      "icon": "/images/games/cult-of-the-lamb/relics/damned-beads-of-the-anchorite.webp",
+      "stats": {
+        "charge_requirement": 75
+      },
+      "gameVersion": "1.5.26.1059",
+      "verifiedAt": "2026-11-22"
+    },
+    {
+      "id": "cult-of-the-lamb:relics:beads-of-the-anchorite",
+      "game": "cult-of-the-lamb",
+      "kind": "relics",
+      "slug": "beads-of-the-anchorite",
+      "name": "Beads of the Anchorite",
+      "description": "Damage all enemies based on how many Followers you have.",
+      "lore": "Each bead whispers a name...",
+      "icon": "/images/games/cult-of-the-lamb/relics/beads-of-the-anchorite.webp",
+      "stats": {
+        "charge_requirement": 75
+      },
+      "gameVersion": "1.5.26.1059",
+      "verifiedAt": "2026-11-22"
+    },
+    {
+      "id": "cult-of-the-lamb:relics:blessed-claunecks-mirror",
+      "game": "cult-of-the-lamb",
+      "kind": "relics",
+      "slug": "blessed-claunecks-mirror",
+      "name": "Blessed Clauneck's Mirror",
+      "description": "Destroy all active Tarot Cards. Each destroyed card will give half a Blue Heart.",
+      "lore": "Borrow from tomorrow's fortune.",
+      "icon": "/images/games/cult-of-the-lamb/relics/blessed-claunecks-mirror.webp",
+      "stats": {
+        "charge_requirement": 40
+      },
+      "gameVersion": "1.5.26.1059",
+      "verifiedAt": "2026-11-22"
+    },
+    {
+      "id": "cult-of-the-lamb:relics:damned-claunecks-mirror",
+      "game": "cult-of-the-lamb",
+      "kind": "relics",
+      "slug": "damned-claunecks-mirror",
+      "name": "Damned Clauneck's Mirror",
+      "description": "Destroy all active Tarot Cards. Each destroyed card will give half a Diseased Heart.",
+      "lore": "Agony of the past, serve me in present.",
+      "icon": "/images/games/cult-of-the-lamb/relics/damned-claunecks-mirror.webp",
+      "stats": {
+        "charge_requirement": 40
+      },
+      "gameVersion": "1.5.26.1059",
+      "verifiedAt": "2026-11-22"
+    },
+    {
+      "id": "cult-of-the-lamb:relics:claunecks-mirror",
+      "game": "cult-of-the-lamb",
+      "kind": "relics",
+      "slug": "claunecks-mirror",
+      "name": "Clauneck's Mirror",
+      "description": "Destroy all active Tarot Cards. Weapon and Curse level increases per destroyed Tarot Card.",
+      "lore": "The face that stares back; yours, and yet not.",
+      "icon": "/images/games/cult-of-the-lamb/relics/claunecks-mirror.webp",
+      "stats": {
+        "charge_requirement": 40
+      },
+      "gameVersion": "1.5.26.1059",
+      "verifiedAt": "2026-11-22"
+    },
+    {
+      "id": "cult-of-the-lamb:relics:blessed-claunecks-hair",
+      "game": "cult-of-the-lamb",
+      "kind": "relics",
+      "slug": "blessed-claunecks-hair",
+      "name": "Blessed Clauneck's Hair",
+      "description": "Deal damage to all enemies based on the amount of Tarot Cards you hold. Chance to gain Blue Hearts.",
+      "lore": "Plumage of luck and grace.",
+      "icon": "/images/games/cult-of-the-lamb/relics/blessed-claunecks-hair.webp",
+      "category": "Blessed",
+      "stats": {
+        "charge_requirement": 60
+      },
+      "gameVersion": "1.5.26.1059",
+      "verifiedAt": "2026-11-22"
+    },
+    {
+      "id": "cult-of-the-lamb:relics:damned-claunecks-hair",
+      "game": "cult-of-the-lamb",
+      "kind": "relics",
+      "slug": "damned-claunecks-hair",
+      "name": "Damned Clauneck's Hair",
+      "description": "Deal damage to all enemies based on the amount of Tarot Cards you hold. Chance to gain Diseased Hearts.",
+      "lore": "Cruel fortune, be kind to me.",
+      "icon": "/images/games/cult-of-the-lamb/relics/damned-claunecks-hair.webp",
+      "category": "Dammed",
+      "stats": {
+        "charge_requirement": 60
+      },
+      "gameVersion": "1.5.26.1059",
+      "verifiedAt": "2026-11-22"
+    },
+    {
+      "id": "cult-of-the-lamb:relics:claunecks-hair",
+      "game": "cult-of-the-lamb",
+      "kind": "relics",
+      "slug": "claunecks-hair",
+      "name": "Clauneck's Hair",
+      "description": "Deal damage to all enemies based on the amount of Tarot Cards you hold.",
+      "lore": "Feathered and fortuitous.",
+      "icon": "/images/games/cult-of-the-lamb/relics/claunecks-hair.webp",
+      "stats": {
+        "charge_requirement": 60
+      },
+      "gameVersion": "1.5.26.1059",
+      "verifiedAt": "2026-11-22"
+    },
+    {
+      "id": "cult-of-the-lamb:relics:blessed-laplaces-dice",
+      "game": "cult-of-the-lamb",
+      "kind": "relics",
+      "slug": "blessed-laplaces-dice",
+      "name": "Blessed Laplace's Dice",
+      "description": "50% chance to become invincible for 10 seconds, or a 50% chance to gain a Blue Heart.",
+      "lore": "What did the great gambler lose?",
+      "icon": "/images/games/cult-of-the-lamb/relics/blessed-laplaces-dice.webp",
+      "category": "Blessed",
+      "stats": {
+        "charge_requirement": 110
+      },
+      "gameVersion": "1.5.26.1059",
+      "verifiedAt": "2026-11-22"
+    },
+    {
+      "id": "cult-of-the-lamb:relics:damned-laplaces-dice",
+      "game": "cult-of-the-lamb",
+      "kind": "relics",
+      "slug": "damned-laplaces-dice",
+      "name": "Damned Laplace's Dice",
+      "description": "50% chance to gain a Diseased Heart, or a 50% chance to deal damage to all enemies.",
+      "lore": "Let the river of chance flow smooth.",
+      "icon": "/images/games/cult-of-the-lamb/relics/damned-laplaces-dice.webp",
+      "category": "Dammed",
+      "stats": {
+        "charge_requirement": 110
+      },
+      "gameVersion": "1.5.26.1059",
+      "verifiedAt": "2026-11-22"
+    },
+    {
+      "id": "cult-of-the-lamb:relics:laplaces-dice",
+      "game": "cult-of-the-lamb",
+      "kind": "relics",
+      "slug": "laplaces-dice",
+      "name": "Laplace's Dice",
+      "description": "50% chance to heal a Heart or a 50% chance to gain a Spirit Heart.",
+      "lore": "Worn on each side, roll with care.",
+      "icon": "/images/games/cult-of-the-lamb/relics/laplaces-dice.webp",
+      "stats": {
+        "charge_requirement": 110
+      },
+      "gameVersion": "1.5.26.1059",
+      "verifiedAt": "2026-11-22"
+    },
+    {
+      "id": "cult-of-the-lamb:relics:blessed-balm-of-the-anchorite",
+      "game": "cult-of-the-lamb",
+      "kind": "relics",
+      "slug": "blessed-balm-of-the-anchorite",
+      "name": "Blessed Balm of the Anchorite",
+      "description": "Gain half a Spirit Heart per Elderly Follower.",
+      "lore": "They shall never leave us.",
+      "icon": "/images/games/cult-of-the-lamb/relics/blessed-balm-of-the-anchorite.webp",
+      "stats": {
+        "charge_requirement": 30
+      },
+      "gameVersion": "1.5.26.1059",
+      "verifiedAt": "2026-11-22"
+    },
+    {
+      "id": "cult-of-the-lamb:relics:damned-balm-of-the-anchorite",
+      "game": "cult-of-the-lamb",
+      "kind": "relics",
+      "slug": "damned-balm-of-the-anchorite",
+      "name": "Damned Balm of the Anchorite",
+      "description": "Gain half a Spirit Heart per Dissenting Follower.",
+      "lore": "Even doubt may have its use.",
+      "icon": "/images/games/cult-of-the-lamb/relics/damned-balm-of-the-anchorite.webp",
+      "stats": {
+        "charge_requirement": 30
+      },
+      "gameVersion": "1.5.26.1059",
+      "verifiedAt": "2026-11-22"
+    },
+    {
+      "id": "cult-of-the-lamb:relics:balm-of-the-anchorite",
+      "game": "cult-of-the-lamb",
+      "kind": "relics",
+      "slug": "balm-of-the-anchorite",
+      "name": "Balm of the Anchorite",
+      "description": "For every 5 Followers, gain half a Spirit Heart [[icon:icon_UIHeartHalfSpirit]]",
+      "lore": "A balm of faith and rosemary.",
+      "icon": "/images/games/cult-of-the-lamb/relics/balm-of-the-anchorite.webp",
+      "stats": {
+        "charge_requirement": 30
+      },
+      "gameVersion": "1.5.26.1059",
+      "verifiedAt": "2026-11-22"
+    },
+    {
+      "id": "cult-of-the-lamb:relics:blessed-tears-of-the-vengeful-father",
+      "game": "cult-of-the-lamb",
+      "kind": "relics",
+      "slug": "blessed-tears-of-the-vengeful-father",
+      "name": "Blessed Tears of the Vengeful Father",
+      "description": "Convert Blue Hearts to Spirit Hearts.",
+      "lore": "What drives the patriach without clan?",
+      "icon": "/images/games/cult-of-the-lamb/relics/blessed-tears-of-the-vengeful-father.webp",
+      "category": "Blessed",
+      "stats": {
+        "charge_requirement": 30
+      },
+      "gameVersion": "1.5.26.1059",
+      "verifiedAt": "2026-11-22"
+    },
+    {
+      "id": "cult-of-the-lamb:relics:damned-tears-of-the-merciful-mother",
+      "game": "cult-of-the-lamb",
+      "kind": "relics",
+      "slug": "damned-tears-of-the-merciful-mother",
+      "name": "Damned Tears of the Merciful Mother",
+      "description": "Convert Blue Hearts into double the amount of Diseased Hearts.",
+      "lore": "None have mourned like the mother without child.",
+      "icon": "/images/games/cult-of-the-lamb/relics/damned-tears-of-the-merciful-mother.webp",
+      "category": "Dammed",
+      "stats": {
+        "charge_requirement": 30
+      },
+      "gameVersion": "1.5.26.1059",
+      "verifiedAt": "2026-11-22"
+    },
+    {
+      "id": "cult-of-the-lamb:relics:blessed-alas-teeth",
+      "game": "cult-of-the-lamb",
+      "kind": "relics",
+      "slug": "blessed-alas-teeth",
+      "name": "Blessed Ala's Teeth",
+      "description": "Rain down a storm of lightning. Chance to drop Blue Hearts.",
+      "lore": "Birthed from pain, survival.",
+      "icon": "/images/games/cult-of-the-lamb/relics/blessed-alas-teeth.webp",
+      "category": "Blessed",
+      "stats": {
+        "charge_requirement": 80
+      },
+      "gameVersion": "1.5.26.1059",
+      "verifiedAt": "2026-11-22"
+    },
+    {
+      "id": "cult-of-the-lamb:relics:damned-alas-teeth",
+      "game": "cult-of-the-lamb",
+      "kind": "relics",
+      "slug": "damned-alas-teeth",
+      "name": "Damned Ala's Teeth",
+      "description": "Rain down a storm of lightning. Chance to drop Diseased Hearts.",
+      "lore": "Maw of the monster, swallow them whole.",
+      "icon": "/images/games/cult-of-the-lamb/relics/damned-alas-teeth.webp",
+      "category": "Dammed",
+      "stats": {
+        "charge_requirement": 80
+      },
+      "gameVersion": "1.5.26.1059",
+      "verifiedAt": "2026-11-22"
+    },
+    {
+      "id": "cult-of-the-lamb:relics:blessed-exorcists-finger",
+      "game": "cult-of-the-lamb",
+      "kind": "relics",
+      "slug": "blessed-exorcists-finger",
+      "name": "Blessed Exorcist's Finger",
+      "description": "Summon two Demons to assist in battle.",
+      "lore": "Haunted bone, brittle sinew.",
+      "icon": "/images/games/cult-of-the-lamb/relics/blessed-exorcists-finger.webp",
+      "category": "Blessed",
+      "stats": {
+        "charge_requirement": 30
+      },
+      "gameVersion": "1.5.26.1059",
+      "verifiedAt": "2026-11-22"
+    },
+    {
+      "id": "cult-of-the-lamb:relics:damned-exorcists-finger",
+      "game": "cult-of-the-lamb",
+      "kind": "relics",
+      "slug": "damned-exorcists-finger",
+      "name": "Damned Exorcist's Finger",
+      "description": "Summon a powerful Demon to assist in battle.",
+      "lore": "Magnet to the damned.",
+      "icon": "/images/games/cult-of-the-lamb/relics/damned-exorcists-finger.webp",
+      "category": "Dammed",
+      "stats": {
+        "charge_requirement": 30
+      },
+      "gameVersion": "1.5.26.1059",
+      "verifiedAt": "2026-11-22"
+    },
+    {
+      "id": "cult-of-the-lamb:relics:blessed-aethriles-powder-box",
+      "game": "cult-of-the-lamb",
+      "kind": "relics",
+      "slug": "blessed-aethriles-powder-box",
+      "name": "Blessed Aethrile's Powder Box",
+      "description": "Use a random Blessed Relic.",
+      "lore": "Aetherile, be gentle.",
+      "icon": "/images/games/cult-of-the-lamb/relics/blessed-aethriles-powder-box.webp",
+      "category": "Blessed",
+      "stats": {
+        "charge_requirement": 50
+      },
+      "gameVersion": "1.5.26.1059",
+      "verifiedAt": "2026-11-22"
+    },
+    {
+      "id": "cult-of-the-lamb:relics:damned-aethriles-powder-box",
+      "game": "cult-of-the-lamb",
+      "kind": "relics",
+      "slug": "damned-aethriles-powder-box",
+      "name": "Damned Aethrile's Powder Box",
+      "description": "Use a random Damned Relic.",
+      "lore": "Aetherile, be cruel.",
+      "icon": "/images/games/cult-of-the-lamb/relics/damned-aethriles-powder-box.webp",
+      "stats": {
+        "charge_requirement": 50
+      },
+      "gameVersion": "1.5.26.1059",
+      "verifiedAt": "2026-11-22"
+    },
+    {
+      "id": "cult-of-the-lamb:relics:cross-eye-of-the-crow",
+      "game": "cult-of-the-lamb",
+      "kind": "relics",
+      "slug": "cross-eye-of-the-crow",
+      "name": "Cross Eye of the Crow",
+      "description": "Spawns an eye that travels between both players, dealing big damage to enemies on contact.",
+      "lore": "Spins to take all in.",
+      "icon": "/images/games/cult-of-the-lamb/relics/cross-eye-of-the-crow.webp",
+      "category": "Coop",
+      "stats": {
+        "charge_requirement": 110
+      },
+      "gameVersion": "1.5.26.1059",
+      "verifiedAt": "2026-11-22"
+    },
+    {
+      "id": "cult-of-the-lamb:relics:ashes-of-the-mercurial-mun",
+      "game": "cult-of-the-lamb",
+      "kind": "relics",
+      "slug": "ashes-of-the-mercurial-mun",
+      "name": "Ashes of the Mercurial Mun",
+      "description": "Create an explosive ring around both players.",
+      "lore": "Be cautious; it tends to spark.",
+      "icon": "/images/games/cult-of-the-lamb/relics/ashes-of-the-mercurial-mun.webp",
+      "category": "Coop",
+      "stats": {
+        "charge_requirement": 110
+      },
+      "gameVersion": "1.5.26.1059",
+      "verifiedAt": "2026-11-22"
+    },
+    {
+      "id": "cult-of-the-lamb:relics:the-clasped-hands",
+      "game": "cult-of-the-lamb",
+      "kind": "relics",
+      "slug": "the-clasped-hands",
+      "name": "The Clasped Hands",
+      "description": "Both players heal half a heart [[icon:icon_HalfRedHeart]]",
+      "lore": "Their names are forgotten, their longing remains.",
+      "icon": "/images/games/cult-of-the-lamb/relics/the-clasped-hands.webp",
+      "category": "Coop",
+      "stats": {
+        "charge_requirement": 110
+      },
+      "gameVersion": "1.5.26.1059",
+      "verifiedAt": "2026-11-22"
+    },
+    {
+      "id": "cult-of-the-lamb:relics:kudaais-lost-tooth",
+      "game": "cult-of-the-lamb",
+      "kind": "relics",
+      "slug": "kudaais-lost-tooth",
+      "name": "Kudaai's Lost Tooth",
+      "description": "Swap your Weapon and Curse with the other player.",
+      "lore": "Scarce as birds teeth.",
+      "icon": "/images/games/cult-of-the-lamb/relics/kudaais-lost-tooth.webp",
+      "category": "Coop",
+      "stats": {
+        "charge_requirement": 70
+      },
+      "gameVersion": "1.5.26.1059",
+      "verifiedAt": "2026-11-22"
+    },
+    {
+      "id": "cult-of-the-lamb:relics:wishbone-of-the-marbais",
+      "game": "cult-of-the-lamb",
+      "kind": "relics",
+      "slug": "wishbone-of-the-marbais",
+      "name": "Wishbone of the Marbais",
+      "description": "Take damage, other player will receive 10 seconds of invincibility.",
+      "lore": "Broken unevenly, granted unfairly.",
+      "icon": "/images/games/cult-of-the-lamb/relics/wishbone-of-the-marbais.webp",
+      "category": "Coop",
+      "stats": {
+        "charge_requirement": 90
+      },
+      "gameVersion": "1.5.26.1059",
+      "verifiedAt": "2026-11-22"
+    },
+    {
+      "id": "cult-of-the-lamb:relics:pouch-of-the-kephomite",
+      "game": "cult-of-the-lamb",
+      "kind": "relics",
+      "slug": "pouch-of-the-kephomite",
+      "name": "Pouch of the Kephomite",
+      "description": "Gain half a Blue Heart, lose 50 Coins.",
+      "lore": "From which something precious was once taken.",
+      "icon": "/images/games/cult-of-the-lamb/relics/pouch-of-the-kephomite.webp",
+      "category": "Corrupted",
+      "stats": {
+        "charge_requirement": 110
+      },
+      "gameVersion": "1.5.26.1059",
+      "verifiedAt": "2026-11-22"
+    },
+    {
+      "id": "cult-of-the-lamb:relics:scales-of-the-anchorite",
+      "game": "cult-of-the-lamb",
+      "kind": "relics",
+      "slug": "scales-of-the-anchorite",
+      "name": "Scales of the Anchorite",
+      "description": "Heal to full health, a random Follower dies.",
+      "lore": "Even the pious may be corrupt.",
+      "icon": "/images/games/cult-of-the-lamb/relics/scales-of-the-anchorite.webp",
+      "category": "Corrupted",
+      "stats": {
+        "charge_requirement": 90
+      },
+      "gameVersion": "1.5.26.1059",
+      "verifiedAt": "2026-11-22"
+    },
+    {
+      "id": "cult-of-the-lamb:relics:little-yacas-doll",
+      "game": "cult-of-the-lamb",
+      "kind": "relics",
+      "slug": "little-yacas-doll",
+      "name": "Little Yaca's Doll",
+      "description": "All enemies take big damage when you take damage.",
+      "lore": "A toy with too-wise eyes...",
+      "icon": "/images/games/cult-of-the-lamb/relics/little-yacas-doll.webp",
+      "category": "Corrupted",
+      "stats": {
+        "charge_requirement": 70
+      },
+      "gameVersion": "1.5.26.1059",
+      "verifiedAt": "2026-11-22"
+    },
+    {
+      "id": "cult-of-the-lamb:relics:ewer-of-the-widow",
+      "game": "cult-of-the-lamb",
+      "kind": "relics",
+      "slug": "ewer-of-the-widow",
+      "name": "Ewer of the Widow",
+      "description": "Gain half a Diseased Heart, spawn poison around the player.",
+      "lore": "Tears of loss, collected to rot.",
+      "icon": "/images/games/cult-of-the-lamb/relics/ewer-of-the-widow.webp",
+      "category": "Corrupted",
+      "stats": {
+        "charge_requirement": 110
+      },
+      "gameVersion": "1.5.26.1059",
+      "verifiedAt": "2026-11-22"
+    },
+    {
+      "id": "cult-of-the-lamb:relics:laplaces-coin",
+      "game": "cult-of-the-lamb",
+      "kind": "relics",
+      "slug": "laplaces-coin",
+      "name": "Laplace's Coin",
+      "description": "50% chance to spawn an undead Follower, 50% chance to spawn an enemy.",
+      "lore": "Payment to ferry the dead.",
+      "icon": "/images/games/cult-of-the-lamb/relics/laplaces-coin.webp",
+      "category": "Corrupted",
+      "stats": {
+        "charge_requirement": 110
+      },
+      "gameVersion": "1.5.26.1059",
+      "verifiedAt": "2026-11-22"
+    },
+    {
+      "id": "cult-of-the-lamb:relics:bones-of-the-fowler",
+      "game": "cult-of-the-lamb",
+      "kind": "relics",
+      "slug": "bones-of-the-fowler",
+      "name": "Bones of the Fowler",
+      "description": "Gain random resources, Fervour [[icon:icon_blackSoul]] is drained.",
+      "lore": "They could not live on faith alone...",
+      "icon": "/images/games/cult-of-the-lamb/relics/bones-of-the-fowler.webp",
+      "category": "Corrupted",
+      "stats": {
+        "charge_requirement": 50
+      },
+      "gameVersion": "1.5.26.1059",
+      "verifiedAt": "2026-11-22"
+    },
+    {
+      "id": "cult-of-the-lamb:relics:knuckle-of-the-tachach",
+      "game": "cult-of-the-lamb",
+      "kind": "relics",
+      "slug": "knuckle-of-the-tachach",
+      "name": "Knuckle of the Tachach",
+      "description": "Weapon damage is significantly increased for 5 seconds, movement speed is significantly decreased for 5 seconds.",
+      "lore": "Ancient and crumbling and thrumming with power.",
+      "icon": "/images/games/cult-of-the-lamb/relics/knuckle-of-the-tachach.webp",
+      "category": "Corrupted",
+      "stats": {
+        "charge_requirement": 90
+      },
+      "gameVersion": "1.5.26.1059",
+      "verifiedAt": "2026-11-22"
+    },
+    {
+      "id": "cult-of-the-lamb:relics:fang-of-the-starved",
+      "game": "cult-of-the-lamb",
+      "kind": "relics",
+      "slug": "fang-of-the-starved",
+      "name": "Fang of the Starved",
+      "description": "Deal 2x damage for 5 seconds, take 2x damage for 5 seconds.",
+      "lore": "Hunger that drives and consumes.",
+      "icon": "/images/games/cult-of-the-lamb/relics/fang-of-the-starved.webp",
+      "category": "Corrupted",
+      "stats": {
+        "charge_requirement": 70
+      },
+      "gameVersion": "1.5.26.1059",
+      "verifiedAt": "2026-11-22"
+    },
+    {
+      "id": "cult-of-the-lamb:relics:idol-of-the-immolated",
+      "game": "cult-of-the-lamb",
+      "kind": "relics",
+      "slug": "idol-of-the-immolated",
+      "name": "Idol of the Immolated",
+      "description": "Replace all hearts with Molten Hearts.",
+      "lore": "Covered in soot and yet unburned.",
+      "icon": "/images/games/cult-of-the-lamb/relics/idol-of-the-immolated.webp",
+      "stats": {
+        "charge_requirement": 30
+      },
+      "gameVersion": "1.5.26.1059",
+      "verifiedAt": "2026-11-22"
+    },
+    {
+      "id": "cult-of-the-lamb:relics:first-head-of-din",
+      "game": "cult-of-the-lamb",
+      "kind": "relics",
+      "slug": "first-head-of-din",
+      "name": "First Head of Din",
+      "description": "Burrow underground for 4 seconds, creating spikes that burn enemies on touch.",
+      "lore": "A pleading expression.",
+      "icon": "/images/games/cult-of-the-lamb/relics/first-head-of-din.webp",
+      "stats": {
+        "charge_requirement": 80
+      },
+      "gameVersion": "1.5.26.1059",
+      "verifiedAt": "2026-11-22"
+    },
+    {
+      "id": "cult-of-the-lamb:relics:embers-amber",
+      "game": "cult-of-the-lamb",
+      "kind": "relics",
+      "slug": "embers-amber",
+      "name": "Ember's Amber",
+      "description": "Rain down a flurry of fireballs upon the non-believers.",
+      "lore": "Once, long ago, a holy tree did burn.",
+      "icon": "/images/games/cult-of-the-lamb/relics/embers-amber.webp",
+      "stats": {
+        "charge_requirement": 80
+      },
+      "gameVersion": "1.5.26.1059",
+      "verifiedAt": "2026-11-22"
+    },
+    {
+      "id": "cult-of-the-lamb:relics:pelt-of-the-lost-kin",
+      "game": "cult-of-the-lamb",
+      "kind": "relics",
+      "slug": "pelt-of-the-lost-kin",
+      "name": "Pelt of the Lost Kin",
+      "description": "Deal 2x damage per Follower that has frozen to death.",
+      "lore": "Twas not enough to keep them warm.",
+      "icon": "/images/games/cult-of-the-lamb/relics/pelt-of-the-lost-kin.webp",
+      "stats": {
+        "charge_requirement": 75
+      },
+      "gameVersion": "1.5.26.1059",
+      "verifiedAt": "2026-11-22"
+    },
+    {
+      "id": "cult-of-the-lamb:relics:snout-of-the-trapper",
+      "game": "cult-of-the-lamb",
+      "kind": "relics",
+      "slug": "snout-of-the-trapper",
+      "name": "Snout of the Trapper",
+      "description": "Spawn spikes of ice that damage and freeze enemies.",
+      "lore": "The most valued tool of the mighty hunter.",
+      "icon": "/images/games/cult-of-the-lamb/relics/snout-of-the-trapper.webp",
+      "stats": {
+        "charge_requirement": 30
+      },
+      "gameVersion": "1.5.26.1059",
+      "verifiedAt": "2026-11-22"
+    },
+    {
+      "id": "cult-of-the-lamb:relics:veil-of-the-unmoved",
+      "game": "cult-of-the-lamb",
+      "kind": "relics",
+      "slug": "veil-of-the-unmoved",
+      "name": "Veil of the Unmoved",
+      "description": "Replace all hearts with Frozen Hearts.",
+      "lore": "Eyes guarded and heart untouched.",
+      "icon": "/images/games/cult-of-the-lamb/relics/veil-of-the-unmoved.webp",
+      "stats": {
+        "charge_requirement": 30
+      },
+      "gameVersion": "1.5.26.1059",
+      "verifiedAt": "2026-11-22"
+    },
+    {
+      "id": "cult-of-the-lamb:relics:second-head-of-din",
+      "game": "cult-of-the-lamb",
+      "kind": "relics",
+      "slug": "second-head-of-din",
+      "name": "Second Head of Din",
+      "description": "Burrow underground for 4 seconds, creating spikes that freeze enemies on touch.",
+      "lore": "A peaceful expression.",
+      "icon": "/images/games/cult-of-the-lamb/relics/second-head-of-din.webp",
+      "stats": {
+        "charge_requirement": 80
+      },
+      "gameVersion": "1.5.26.1059",
+      "verifiedAt": "2026-11-22"
+    },
+    {
+      "id": "cult-of-the-lamb:relics:husk-of-the-tundrane",
+      "game": "cult-of-the-lamb",
+      "kind": "relics",
+      "slug": "husk-of-the-tundrane",
+      "name": "Husk of the Tundrane",
+      "description": "Immune to projectiles for 10 seconds.",
+      "lore": "Shed from the back of a great crawling creature.",
+      "icon": "/images/games/cult-of-the-lamb/relics/husk-of-the-tundrane.webp",
+      "stats": {
+        "charge_requirement": 80
+      },
+      "gameVersion": "1.5.26.1059",
+      "verifiedAt": "2026-11-22"
+    },
+    {
+      "id": "cult-of-the-lamb:relics:spine-of-the-cinderfolk",
+      "game": "cult-of-the-lamb",
+      "kind": "relics",
+      "slug": "spine-of-the-cinderfolk",
+      "name": "Spine of the Cinderfolk",
+      "description": "Burn all active enemies.",
+      "lore": "Venom that burns from the inside out.",
+      "icon": "/images/games/cult-of-the-lamb/relics/spine-of-the-cinderfolk.webp",
+      "stats": {
+        "charge_requirement": 60
+      },
+      "gameVersion": "1.5.26.1059",
+      "verifiedAt": "2026-11-22"
+    },
+    {
+      "id": "cult-of-the-lamb:relics:eye-of-the-cinderfolk",
+      "game": "cult-of-the-lamb",
+      "kind": "relics",
+      "slug": "eye-of-the-cinderfolk",
+      "name": "Eye of the Cinderfolk",
+      "description": "Orbiting eyes that burn enemies on contact.",
+      "lore": "A blazing glare.",
+      "icon": "/images/games/cult-of-the-lamb/relics/eye-of-the-cinderfolk.webp",
+      "stats": {
+        "charge_requirement": 110
+      },
+      "gameVersion": "1.5.26.1059",
+      "verifiedAt": "2026-11-22"
+    },
+    {
+      "id": "cult-of-the-lamb:relics:galvars-charm",
+      "game": "cult-of-the-lamb",
+      "kind": "relics",
+      "slug": "galvars-charm",
+      "name": "Galvar's Charm",
+      "description": "Increase in size.",
+      "lore": "Galvar, famed friend.",
+      "icon": "/images/games/cult-of-the-lamb/relics/galvars-charm.webp",
+      "stats": {
+        "charge_requirement": 30
+      },
+      "gameVersion": "1.5.26.1059",
+      "verifiedAt": "2026-11-22"
+    },
+    {
+      "id": "cult-of-the-lamb:relics:eye-of-leshy",
+      "game": "cult-of-the-lamb",
+      "kind": "relics",
+      "slug": "eye-of-leshy",
+      "name": "Eye of Leshy",
+      "description": "Orbiting eyes that damages enemies on contact.",
+      "lore": "See no evil.",
+      "icon": "/images/games/cult-of-the-lamb/relics/eye-of-leshy.webp",
+      "stats": {
+        "charge_requirement": 110
+      },
+      "gameVersion": "1.5.26.1059",
+      "verifiedAt": "2026-11-22"
+    },
+    {
+      "id": "cult-of-the-lamb:relics:eye-of-the-icegore",
+      "game": "cult-of-the-lamb",
+      "kind": "relics",
+      "slug": "eye-of-the-icegore",
+      "name": "Eye of the Icegore",
+      "description": "Orbiting eyes that freezes enemies on contact.",
+      "lore": "An icy stare.",
+      "icon": "/images/games/cult-of-the-lamb/relics/eye-of-the-icegore.webp",
+      "stats": {
+        "charge_requirement": 110
+      },
+      "gameVersion": "1.5.26.1059",
+      "verifiedAt": "2026-11-22"
+    },
+    {
+      "id": "cult-of-the-lamb:relics:eye-of-the-slythor",
+      "game": "cult-of-the-lamb",
+      "kind": "relics",
+      "slug": "eye-of-the-slythor",
+      "name": "Eye of the Slythor",
+      "description": "Orbiting eyes that poisons enemies on contact.",
+      "lore": "A glare so corrosive.",
+      "icon": "/images/games/cult-of-the-lamb/relics/eye-of-the-slythor.webp",
+      "stats": {
+        "charge_requirement": 110
+      },
+      "gameVersion": "1.5.26.1059",
+      "verifiedAt": "2026-11-22"
+    },
+    {
+      "id": "cult-of-the-lamb:relics:eye-of-the-fervant",
+      "game": "cult-of-the-lamb",
+      "kind": "relics",
+      "slug": "eye-of-the-fervant",
+      "name": "Eye of the Fervant",
+      "description": "An orbiting eye that mimics any Curses cast.",
+      "lore": "Eyes open still in supplication.",
+      "icon": "/images/games/cult-of-the-lamb/relics/eye-of-the-fervant.webp",
+      "stats": {
+        "charge_requirement": 110
+      },
+      "gameVersion": "1.5.26.1059",
+      "verifiedAt": "2026-11-22"
+    },
+    {
+      "id": "cult-of-the-lamb:relics:beak-of-the-fowler",
+      "game": "cult-of-the-lamb",
+      "kind": "relics",
+      "slug": "beak-of-the-fowler",
+      "name": "Beak of the Fowler",
+      "description": "Instantly refill Fervour.",
+      "lore": "Fowler, drink deep our praise.",
+      "icon": "/images/games/cult-of-the-lamb/relics/beak-of-the-fowler.webp",
+      "stats": {
+        "charge_requirement": 30
+      },
+      "gameVersion": "1.5.26.1059",
+      "verifiedAt": "2026-11-22"
+    },
+    {
+      "id": "cult-of-the-lamb:relics:toe-of-the-icegore",
+      "game": "cult-of-the-lamb",
+      "kind": "relics",
+      "slug": "toe-of-the-icegore",
+      "name": "Toe of the Icegore",
+      "description": "Freeze all active enemies.",
+      "lore": "Footsteps like cracking ice.",
+      "icon": "/images/games/cult-of-the-lamb/relics/toe-of-the-icegore.webp",
+      "stats": {
+        "charge_requirement": 60
+      },
+      "gameVersion": "1.5.26.1059",
+      "verifiedAt": "2026-11-22"
+    },
+    {
+      "id": "cult-of-the-lamb:relics:seal-of-the-bishops",
+      "game": "cult-of-the-lamb",
+      "kind": "relics",
+      "slug": "seal-of-the-bishops",
+      "name": "Seal of the Bishops",
+      "description": "Freezes time for a short duration",
+      "lore": "Used once to seal the dogma of the Bishops.",
+      "icon": "/images/games/cult-of-the-lamb/relics/seal-of-the-bishops.webp",
+      "stats": {
+        "charge_requirement": 70
+      },
+      "gameVersion": "1.5.26.1059",
+      "verifiedAt": "2026-11-22"
+    },
+    {
+      "id": "cult-of-the-lamb:relics:shamuras-skull",
+      "game": "cult-of-the-lamb",
+      "kind": "relics",
+      "slug": "shamuras-skull",
+      "name": "Shamura's Skull",
+      "description": "Gain 8 seconds of invincibility.",
+      "lore": "Think no evil.",
+      "icon": "/images/games/cult-of-the-lamb/relics/shamuras-skull.webp",
+      "stats": {
+        "charge_requirement": 110
+      },
+      "gameVersion": "1.5.26.1059",
+      "verifiedAt": "2026-11-22"
+    },
+    {
+      "id": "cult-of-the-lamb:relics:hekets-throat",
+      "game": "cult-of-the-lamb",
+      "kind": "relics",
+      "slug": "hekets-throat",
+      "name": "Heket's Throat",
+      "description": "Increases attack damage for 10 seconds.",
+      "lore": "Speak no evil.",
+      "icon": "/images/games/cult-of-the-lamb/relics/hekets-throat.webp",
+      "stats": {
+        "charge_requirement": 70
+      },
+      "gameVersion": "1.5.26.1059",
+      "verifiedAt": "2026-11-22"
+    },
+    {
+      "id": "cult-of-the-lamb:relics:narinders-claw",
+      "game": "cult-of-the-lamb",
+      "kind": "relics",
+      "slug": "narinders-claw",
+      "name": "Narinder's Claw",
+      "description": "Kill all non-boss enemies.",
+      "lore": "Do no evil.",
+      "icon": "/images/games/cult-of-the-lamb/relics/narinders-claw.webp",
+      "stats": {
+        "charge_requirement": 150
+      },
+      "gameVersion": "1.5.26.1059",
+      "verifiedAt": "2026-11-22"
+    },
+    {
+      "id": "cult-of-the-lamb:relics:alas-teeth",
+      "game": "cult-of-the-lamb",
+      "kind": "relics",
+      "slug": "alas-teeth",
+      "name": "Ala's Teeth",
+      "description": "Rain down a storm of lightning upon the non-believers.",
+      "lore": "Proud Ala, smite the weak.",
+      "icon": "/images/games/cult-of-the-lamb/relics/alas-teeth.webp",
+      "stats": {
+        "charge_requirement": 80
+      },
+      "gameVersion": "1.5.26.1059",
+      "verifiedAt": "2026-11-22"
+    },
+    {
+      "id": "cult-of-the-lamb:relics:tail-of-the-slythor",
+      "game": "cult-of-the-lamb",
+      "kind": "relics",
+      "slug": "tail-of-the-slythor",
+      "name": "Tail of the Slythor",
+      "description": "Poison all active enemies.",
+      "lore": "Blood that corrodes.",
+      "icon": "/images/games/cult-of-the-lamb/relics/tail-of-the-slythor.webp",
+      "stats": {
+        "charge_requirement": 60
+      },
+      "gameVersion": "1.5.26.1059",
+      "verifiedAt": "2026-11-22"
+    },
+    {
+      "id": "cult-of-the-lamb:relics:claunecks-shoe",
+      "game": "cult-of-the-lamb",
+      "kind": "relics",
+      "slug": "claunecks-shoe",
+      "name": "Clauneck's Shoe",
+      "description": "Fire three projectiles for each equipped Tarot Card. If you have no Tarot Cards, fire two projectiles.",
+      "lore": "Does he even know that it's missing?",
+      "icon": "/images/games/cult-of-the-lamb/relics/claunecks-shoe.webp",
+      "stats": {
+        "charge_requirement": 60
+      },
+      "gameVersion": "1.5.26.1059",
+      "verifiedAt": "2026-11-22"
+    },
+    {
+      "id": "cult-of-the-lamb:relics:the-transmogricon",
+      "game": "cult-of-the-lamb",
+      "kind": "relics",
+      "slug": "the-transmogricon",
+      "name": "The Transmogricon",
+      "description": "Turn a random enemy into a critter.",
+      "lore": "Become anew, again and again.",
+      "icon": "/images/games/cult-of-the-lamb/relics/the-transmogricon.webp",
+      "stats": {
+        "charge_requirement": 70
+      },
+      "gameVersion": "1.5.26.1059",
+      "verifiedAt": "2026-11-22"
+    },
+    {
+      "id": "cult-of-the-lamb:relics:kudaais-toenail",
+      "game": "cult-of-the-lamb",
+      "kind": "relics",
+      "slug": "kudaais-toenail",
+      "name": "Kudaai's Toenail",
+      "description": "Summon a new Curse with an increased level.",
+      "lore": "The most ancient toenail around.",
+      "icon": "/images/games/cult-of-the-lamb/relics/kudaais-toenail.webp",
+      "stats": {
+        "charge_requirement": 70
+      },
+      "gameVersion": "1.5.26.1059",
+      "verifiedAt": "2026-11-22"
+    },
+    {
+      "id": "cult-of-the-lamb:relics:kudaais-fingernail",
+      "game": "cult-of-the-lamb",
+      "kind": "relics",
+      "slug": "kudaais-fingernail",
+      "name": "Kudaai's Fingernail",
+      "description": "Summon a new Weapon with an increased level.",
+      "lore": "Vicious claw, wickedly sharp.",
+      "icon": "/images/games/cult-of-the-lamb/relics/kudaais-fingernail.webp",
+      "stats": {
+        "charge_requirement": 70
+      },
+      "gameVersion": "1.5.26.1059",
+      "verifiedAt": "2026-11-22"
+    },
+    {
+      "id": "cult-of-the-lamb:relics:shunrues-charm",
+      "game": "cult-of-the-lamb",
+      "kind": "relics",
+      "slug": "shunrues-charm",
+      "name": "Shunrue's Charm",
+      "description": "Decrease in size.",
+      "lore": "Shunrue, famed foe.",
+      "icon": "/images/games/cult-of-the-lamb/relics/shunrues-charm.webp",
+      "stats": {
+        "charge_requirement": 30
+      },
+      "gameVersion": "1.5.26.1059",
+      "verifiedAt": "2026-11-22"
+    },
+    {
+      "id": "cult-of-the-lamb:relics:grand-mancers-bomb",
+      "game": "cult-of-the-lamb",
+      "kind": "relics",
+      "slug": "grand-mancers-bomb",
+      "name": "Grand Mancer's Bomb",
+      "description": "Spawns black Ichor around the player.",
+      "lore": "Pulsing with destructive desire.",
+      "icon": "/images/games/cult-of-the-lamb/relics/grand-mancers-bomb.webp",
+      "stats": {
+        "charge_requirement": 30
+      },
+      "gameVersion": "1.5.26.1059",
+      "verifiedAt": "2026-11-22"
+    },
+    {
+      "id": "cult-of-the-lamb:relics:stihis-tongue",
+      "game": "cult-of-the-lamb",
+      "kind": "relics",
+      "slug": "stihis-tongue",
+      "name": "Stihi's Tongue",
+      "description": "Spawn bombs across the room.",
+      "lore": "Venemous tongue, closed fist.",
+      "icon": "/images/games/cult-of-the-lamb/relics/stihis-tongue.webp",
+      "stats": {
+        "charge_requirement": 30
+      },
+      "gameVersion": "1.5.26.1059",
+      "verifiedAt": "2026-11-22"
+    },
+    {
+      "id": "cult-of-the-lamb:relics:warrackas-right-fist",
+      "game": "cult-of-the-lamb",
+      "kind": "relics",
+      "slug": "warrackas-right-fist",
+      "name": "Warracka's Right Fist",
+      "description": "Chance for dead bodies to reanimate and fight for you while Crusading.",
+      "lore": "Gripped in servitude.",
+      "icon": "/images/games/cult-of-the-lamb/relics/warrackas-right-fist.webp",
+      "stats": {
+        "charge_requirement": 100
+      },
+      "gameVersion": "1.5.26.1059",
+      "verifiedAt": "2026-11-22"
+    },
+    {
+      "id": "cult-of-the-lamb:relics:kallamars-ear",
+      "game": "cult-of-the-lamb",
+      "kind": "relics",
+      "slug": "kallamars-ear",
+      "name": "Kallamar's Ear",
+      "description": "Summon an undead Follower to help you in your Crusade.",
+      "lore": "Hear no evil.",
+      "icon": "/images/games/cult-of-the-lamb/relics/kallamars-ear.webp",
+      "stats": {
+        "charge_requirement": 100
+      },
+      "gameVersion": "1.5.26.1059",
+      "verifiedAt": "2026-11-22"
+    },
+    {
+      "id": "cult-of-the-lamb:relics:exorcists-finger",
+      "game": "cult-of-the-lamb",
+      "kind": "relics",
+      "slug": "exorcists-finger",
+      "name": "Exorcist's Finger",
+      "description": "Summon a Demon to assist in battle.",
+      "lore": "Appendage of the incompetent exorcist.",
+      "icon": "/images/games/cult-of-the-lamb/relics/exorcists-finger.webp",
+      "stats": {
+        "charge_requirement": 30
+      },
+      "gameVersion": "1.5.26.1059",
+      "verifiedAt": "2026-11-22"
+    },
+    {
+      "id": "cult-of-the-lamb:relics:turuas-tentacle",
+      "game": "cult-of-the-lamb",
+      "kind": "relics",
+      "slug": "turuas-tentacle",
+      "name": "Turua's Tentacle",
+      "description": "Spawn a tentacle that inflicts damage when touched.",
+      "lore": "Writhing arm, be wary of its reach.",
+      "icon": "/images/games/cult-of-the-lamb/relics/turuas-tentacle.webp",
+      "stats": {
+        "charge_requirement": 75
+      },
+      "gameVersion": "1.5.26.1059",
+      "verifiedAt": "2026-11-22"
+    },
+    {
+      "id": "cult-of-the-lamb:relics:nectar-of-the-crowns",
+      "game": "cult-of-the-lamb",
+      "kind": "relics",
+      "slug": "nectar-of-the-crowns",
+      "name": "Nectar of the Crowns",
+      "description": "Gain unlimited Fervour [[icon:icon_blackSoul]] for 5 seconds.",
+      "lore": "Not solid, nor liquid, nor smoke...",
+      "icon": "/images/games/cult-of-the-lamb/relics/nectar-of-the-crowns.webp",
+      "stats": {
+        "charge_requirement": 120
+      },
+      "gameVersion": "1.5.26.1059",
+      "verifiedAt": "2026-11-22"
+    },
+    {
+      "id": "cult-of-the-lamb:relics:aethriles-powder-box",
+      "game": "cult-of-the-lamb",
+      "kind": "relics",
+      "slug": "aethriles-powder-box",
+      "name": "Aethrile's Powder Box",
+      "description": "Use a random Relic.",
+      "lore": "Vanity may have its use.",
+      "icon": "/images/games/cult-of-the-lamb/relics/aethriles-powder-box.webp",
+      "stats": {
+        "charge_requirement": 50
+      },
+      "gameVersion": "1.5.26.1059",
+      "verifiedAt": "2026-11-22"
+    }
+  ]
+}

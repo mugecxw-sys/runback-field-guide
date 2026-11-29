@@ -1,0 +1,1143 @@
+{
+  "game": "cult-of-the-lamb",
+  "kind": "clothing",
+  "label": "Clothing",
+  "version": "1.0.0",
+  "gameVersion": "1.5.26.1059",
+  "verifiedAt": "2026-11-22",
+  "count": 48,
+  "statLabels": {
+    "cost": "Cost",
+    "cost_count": "Amount",
+    "protection": "Protection"
+  },
+  "entities": [
+    {
+      "id": "cult-of-the-lamb:clothing:spring-tunic",
+      "game": "cult-of-the-lamb",
+      "kind": "clothing",
+      "slug": "spring-tunic",
+      "name": "Spring Tunic",
+      "description": "A lovely tunic to celebrate spring.",
+      "stats": {
+        "cost": [
+          {
+            "item": "GRASS",
+            "amount": 20
+          },
+          {
+            "item": "FLOWER_RED",
+            "amount": 4
+          }
+        ],
+        "cost_count": 2,
+        "protection": "None"
+      },
+      "gameVersion": "1.5.26.1059",
+      "verifiedAt": "2026-11-22"
+    },
+    {
+      "id": "cult-of-the-lamb:clothing:flowering-frock",
+      "game": "cult-of-the-lamb",
+      "kind": "clothing",
+      "slug": "flowering-frock",
+      "name": "Flowering Frock",
+      "description": "A lush dress, woven of flowers.",
+      "stats": {
+        "cost": [
+          {
+            "item": "GRASS",
+            "amount": 30
+          },
+          {
+            "item": "FLOWER_RED",
+            "amount": 4
+          }
+        ],
+        "cost_count": 2,
+        "protection": "None"
+      },
+      "gameVersion": "1.5.26.1059",
+      "verifiedAt": "2026-11-22"
+    },
+    {
+      "id": "cult-of-the-lamb:clothing:garb-of-the-kawaii",
+      "game": "cult-of-the-lamb",
+      "kind": "clothing",
+      "slug": "garb-of-the-kawaii",
+      "name": "Garb of the Kawaii",
+      "description": "For the cutest Followers only.",
+      "stats": {
+        "cost": [
+          {
+            "item": "SILK_THREAD",
+            "amount": 1
+          },
+          {
+            "item": "COTTON",
+            "amount": 4
+          }
+        ],
+        "cost_count": 2,
+        "protection": "None"
+      },
+      "gameVersion": "1.5.26.1059",
+      "verifiedAt": "2026-11-22"
+    },
+    {
+      "id": "cult-of-the-lamb:clothing:yeoman-coat",
+      "game": "cult-of-the-lamb",
+      "kind": "clothing",
+      "slug": "yeoman-coat",
+      "name": "Yeoman Coat",
+      "description": "Well-presented and woodsy.",
+      "stats": {
+        "cost": [
+          {
+            "item": "COTTON",
+            "amount": 4
+          },
+          {
+            "item": "LOG",
+            "amount": 7
+          }
+        ],
+        "cost_count": 2,
+        "protection": "None"
+      },
+      "gameVersion": "1.5.26.1059",
+      "verifiedAt": "2026-11-22"
+    },
+    {
+      "id": "cult-of-the-lamb:clothing:gothic-dress",
+      "game": "cult-of-the-lamb",
+      "kind": "clothing",
+      "slug": "gothic-dress",
+      "name": "Gothic Dress",
+      "description": "Dark souls require dark clothes.",
+      "stats": {
+        "cost": [
+          {
+            "item": "COTTON",
+            "amount": 9
+          },
+          {
+            "item": "FOLLOWER_MEAT",
+            "amount": 3
+          }
+        ],
+        "cost_count": 2,
+        "protection": "None"
+      },
+      "gameVersion": "1.5.26.1059",
+      "verifiedAt": "2026-11-22"
+    },
+    {
+      "id": "cult-of-the-lamb:clothing:mystic-robes",
+      "game": "cult-of-the-lamb",
+      "kind": "clothing",
+      "slug": "mystic-robes",
+      "name": "Mystic Robes",
+      "description": "For those who want to look mysterious.",
+      "stats": {
+        "cost": [
+          {
+            "item": "COTTON",
+            "amount": 9
+          },
+          {
+            "item": "CRYSTAL",
+            "amount": 10
+          }
+        ],
+        "cost_count": 2,
+        "protection": "None"
+      },
+      "gameVersion": "1.5.26.1059",
+      "verifiedAt": "2026-11-22"
+    },
+    {
+      "id": "cult-of-the-lamb:clothing:officer-suit",
+      "game": "cult-of-the-lamb",
+      "kind": "clothing",
+      "slug": "officer-suit",
+      "name": "Officer Suit",
+      "description": "A sharp outfit for rule followers.",
+      "stats": {
+        "cost": [
+          {
+            "item": "COTTON",
+            "amount": 4
+          },
+          {
+            "item": "GOLD_REFINED",
+            "amount": 2
+          }
+        ],
+        "cost_count": 2,
+        "protection": "None"
+      },
+      "gameVersion": "1.5.26.1059",
+      "verifiedAt": "2026-11-22"
+    },
+    {
+      "id": "cult-of-the-lamb:clothing:olympian",
+      "game": "cult-of-the-lamb",
+      "kind": "clothing",
+      "slug": "olympian",
+      "name": "Olympian",
+      "description": "Muscular and free, like the champions of old.",
+      "stats": {
+        "cost": [
+          {
+            "item": "PLEASURE_POINT",
+            "amount": 1
+          }
+        ],
+        "cost_count": 1,
+        "protection": "None"
+      },
+      "gameVersion": "1.5.26.1059",
+      "verifiedAt": "2026-11-22"
+    },
+    {
+      "id": "cult-of-the-lamb:clothing:acolyte-robes",
+      "game": "cult-of-the-lamb",
+      "kind": "clothing",
+      "slug": "acolyte-robes",
+      "name": "Acolyte Robes",
+      "description": "Simple robes for simple Followers.",
+      "stats": {
+        "cost": [],
+        "cost_count": 0,
+        "protection": "None"
+      },
+      "gameVersion": "1.5.26.1059",
+      "verifiedAt": "2026-11-22"
+    },
+    {
+      "id": "cult-of-the-lamb:clothing:wedding-dress",
+      "game": "cult-of-the-lamb",
+      "kind": "clothing",
+      "slug": "wedding-dress",
+      "name": "Wedding Dress",
+      "description": "Fine regalia for that special someone.",
+      "stats": {
+        "cost": [
+          {
+            "item": "SILK_THREAD",
+            "amount": 4
+          },
+          {
+            "item": "COTTON",
+            "amount": 9
+          },
+          {
+            "item": "PLEASURE_POINT",
+            "amount": 1
+          }
+        ],
+        "cost_count": 3,
+        "protection": "None"
+      },
+      "gameVersion": "1.5.26.1059",
+      "verifiedAt": "2026-11-22"
+    },
+    {
+      "id": "cult-of-the-lamb:clothing:wedding-suit",
+      "game": "cult-of-the-lamb",
+      "kind": "clothing",
+      "slug": "wedding-suit",
+      "name": "Wedding Suit",
+      "description": "A smart suit for that special someone.",
+      "stats": {
+        "cost": [
+          {
+            "item": "SILK_THREAD",
+            "amount": 4
+          },
+          {
+            "item": "FLOWER_RED",
+            "amount": 1
+          },
+          {
+            "item": "PLEASURE_POINT",
+            "amount": 1
+          }
+        ],
+        "cost_count": 3,
+        "protection": "None"
+      },
+      "gameVersion": "1.5.26.1059",
+      "verifiedAt": "2026-11-22"
+    },
+    {
+      "id": "cult-of-the-lamb:clothing:acolyte-of-the-old-faith",
+      "game": "cult-of-the-lamb",
+      "kind": "clothing",
+      "slug": "acolyte-of-the-old-faith",
+      "name": "Acolyte of the Old Faith",
+      "description": "Simple robes, going out of style.",
+      "stats": {
+        "cost": [
+          {
+            "item": "COTTON",
+            "amount": 9
+          },
+          {
+            "item": "BONE",
+            "amount": 50
+          }
+        ],
+        "cost_count": 2,
+        "protection": "None"
+      },
+      "gameVersion": "1.5.26.1059",
+      "verifiedAt": "2026-11-22"
+    },
+    {
+      "id": "cult-of-the-lamb:clothing:enforcer-of-the-old-faith",
+      "game": "cult-of-the-lamb",
+      "kind": "clothing",
+      "slug": "enforcer-of-the-old-faith",
+      "name": "Enforcer of the Old Faith",
+      "description": "Garb for an Enforcer to wear.",
+      "stats": {
+        "cost": [
+          {
+            "item": "COTTON",
+            "amount": 9
+          },
+          {
+            "item": "BONE",
+            "amount": 75
+          }
+        ],
+        "cost_count": 2,
+        "protection": "None"
+      },
+      "gameVersion": "1.5.26.1059",
+      "verifiedAt": "2026-11-22"
+    },
+    {
+      "id": "cult-of-the-lamb:clothing:naked",
+      "game": "cult-of-the-lamb",
+      "kind": "clothing",
+      "slug": "naked",
+      "name": "Naked",
+      "description": "Feel the cool air everywhere.",
+      "stats": {
+        "cost": [
+          {
+            "item": "PLEASURE_POINT",
+            "amount": 1
+          }
+        ],
+        "cost_count": 1,
+        "protection": "None"
+      },
+      "gameVersion": "1.5.26.1059",
+      "verifiedAt": "2026-11-22"
+    },
+    {
+      "id": "cult-of-the-lamb:clothing:merchant-shirt",
+      "game": "cult-of-the-lamb",
+      "kind": "clothing",
+      "slug": "merchant-shirt",
+      "name": "Merchant Shirt",
+      "description": "Perfect for doing business in.",
+      "stats": {
+        "cost": [
+          {
+            "item": "COTTON",
+            "amount": 4
+          },
+          {
+            "item": "BLACK_GOLD",
+            "amount": 10
+          }
+        ],
+        "cost_count": 2,
+        "protection": "None"
+      },
+      "gameVersion": "1.5.26.1059",
+      "verifiedAt": "2026-11-22"
+    },
+    {
+      "id": "cult-of-the-lamb:clothing:evening-frock",
+      "game": "cult-of-the-lamb",
+      "kind": "clothing",
+      "slug": "evening-frock",
+      "name": "Evening Frock",
+      "description": "A frock for the evening.",
+      "stats": {
+        "cost": [
+          {
+            "item": "COTTON",
+            "amount": 6
+          },
+          {
+            "item": "BONE",
+            "amount": 35
+          }
+        ],
+        "cost_count": 2,
+        "protection": "None"
+      },
+      "gameVersion": "1.5.26.1059",
+      "verifiedAt": "2026-11-22"
+    },
+    {
+      "id": "cult-of-the-lamb:clothing:genteel-jacket",
+      "game": "cult-of-the-lamb",
+      "kind": "clothing",
+      "slug": "genteel-jacket",
+      "name": "Genteel Jacket",
+      "description": "A handsome jacket, for looking high class.",
+      "stats": {
+        "cost": [
+          {
+            "item": "COTTON",
+            "amount": 6
+          },
+          {
+            "item": "SPIDER_WEB",
+            "amount": 8
+          }
+        ],
+        "cost_count": 2,
+        "protection": "None"
+      },
+      "gameVersion": "1.5.26.1059",
+      "verifiedAt": "2026-11-22"
+    },
+    {
+      "id": "cult-of-the-lamb:clothing:peasant-blouse",
+      "game": "cult-of-the-lamb",
+      "kind": "clothing",
+      "slug": "peasant-blouse",
+      "name": "Peasant Blouse",
+      "description": "For the hardworking.",
+      "stats": {
+        "cost": [
+          {
+            "item": "COTTON",
+            "amount": 4
+          },
+          {
+            "item": "GOLD_NUGGET",
+            "amount": 12
+          }
+        ],
+        "cost_count": 2,
+        "protection": "None"
+      },
+      "gameVersion": "1.5.26.1059",
+      "verifiedAt": "2026-11-22"
+    },
+    {
+      "id": "cult-of-the-lamb:clothing:labourer-tunic",
+      "game": "cult-of-the-lamb",
+      "kind": "clothing",
+      "slug": "labourer-tunic",
+      "name": "Labourer Tunic",
+      "description": "A breathable tunic for working up a sweat.",
+      "stats": {
+        "cost": [
+          {
+            "item": "COTTON",
+            "amount": 4
+          },
+          {
+            "item": "SPIDER_WEB",
+            "amount": 6
+          }
+        ],
+        "cost_count": 2,
+        "protection": "None"
+      },
+      "gameVersion": "1.5.26.1059",
+      "verifiedAt": "2026-11-22"
+    },
+    {
+      "id": "cult-of-the-lamb:clothing:ragged-robes",
+      "game": "cult-of-the-lamb",
+      "kind": "clothing",
+      "slug": "ragged-robes",
+      "name": "Ragged Robes",
+      "description": "Either a design choice, or poorly made.",
+      "stats": {
+        "cost": [
+          {
+            "item": "COTTON",
+            "amount": 3
+          },
+          {
+            "item": "FOLLOWER_MEAT",
+            "amount": 2
+          }
+        ],
+        "cost_count": 2,
+        "protection": "None"
+      },
+      "gameVersion": "1.5.26.1059",
+      "verifiedAt": "2026-11-22"
+    },
+    {
+      "id": "cult-of-the-lamb:clothing:scholar-shirt",
+      "game": "cult-of-the-lamb",
+      "kind": "clothing",
+      "slug": "scholar-shirt",
+      "name": "Scholar Shirt",
+      "description": "An ideal outfit for gazing longingly in.",
+      "stats": {
+        "cost": [
+          {
+            "item": "COTTON",
+            "amount": 4
+          },
+          {
+            "item": "SPIDER_WEB",
+            "amount": 8
+          }
+        ],
+        "cost_count": 2,
+        "protection": "None"
+      },
+      "gameVersion": "1.5.26.1059",
+      "verifiedAt": "2026-11-22"
+    },
+    {
+      "id": "cult-of-the-lamb:clothing:modest-robes",
+      "game": "cult-of-the-lamb",
+      "kind": "clothing",
+      "slug": "modest-robes",
+      "name": "Modest Robes",
+      "description": "Modest dress in a lovely purple.",
+      "stats": {
+        "cost": [
+          {
+            "item": "COTTON",
+            "amount": 6
+          },
+          {
+            "item": "CRYSTAL",
+            "amount": 7
+          }
+        ],
+        "cost_count": 2,
+        "protection": "None"
+      },
+      "gameVersion": "1.5.26.1059",
+      "verifiedAt": "2026-11-22"
+    },
+    {
+      "id": "cult-of-the-lamb:clothing:sensible-dress",
+      "game": "cult-of-the-lamb",
+      "kind": "clothing",
+      "slug": "sensible-dress",
+      "name": "Sensible Dress",
+      "description": "A sensible outfit for everyday tasks.",
+      "stats": {
+        "cost": [
+          {
+            "item": "COTTON",
+            "amount": 4
+          },
+          {
+            "item": "SPIDER_WEB",
+            "amount": 6
+          }
+        ],
+        "cost_count": 2,
+        "protection": "None"
+      },
+      "gameVersion": "1.5.26.1059",
+      "verifiedAt": "2026-11-22"
+    },
+    {
+      "id": "cult-of-the-lamb:clothing:grass-skirt",
+      "game": "cult-of-the-lamb",
+      "kind": "clothing",
+      "slug": "grass-skirt",
+      "name": "Grass Skirt",
+      "description": "Ideal for Followers who don't like to be restricted.",
+      "stats": {
+        "cost": [
+          {
+            "item": "COTTON",
+            "amount": 2
+          },
+          {
+            "item": "GRASS",
+            "amount": 20
+          }
+        ],
+        "cost_count": 2,
+        "protection": "None"
+      },
+      "gameVersion": "1.5.26.1059",
+      "verifiedAt": "2026-11-22"
+    },
+    {
+      "id": "cult-of-the-lamb:clothing:night-shirt",
+      "game": "cult-of-the-lamb",
+      "kind": "clothing",
+      "slug": "night-shirt",
+      "name": "Night Shirt",
+      "description": "A moody ensemble, perfect for lurking.",
+      "stats": {
+        "cost": [
+          {
+            "item": "COTTON",
+            "amount": 4
+          },
+          {
+            "item": "CRYSTAL",
+            "amount": 5
+          }
+        ],
+        "cost_count": 2,
+        "protection": "None"
+      },
+      "gameVersion": "1.5.26.1059",
+      "verifiedAt": "2026-11-22"
+    },
+    {
+      "id": "cult-of-the-lamb:clothing:picnic-attire",
+      "game": "cult-of-the-lamb",
+      "kind": "clothing",
+      "slug": "picnic-attire",
+      "name": "Picnic Attire",
+      "description": "For Followers who like to frolic.",
+      "stats": {
+        "cost": [
+          {
+            "item": "COTTON",
+            "amount": 4
+          },
+          {
+            "item": "FLOWER_RED",
+            "amount": 3
+          }
+        ],
+        "cost_count": 2,
+        "protection": "None"
+      },
+      "gameVersion": "1.5.26.1059",
+      "verifiedAt": "2026-11-22"
+    },
+    {
+      "id": "cult-of-the-lamb:clothing:convict-uniform",
+      "game": "cult-of-the-lamb",
+      "kind": "clothing",
+      "slug": "convict-uniform",
+      "name": "Convict Uniform",
+      "description": "A uniform, reformed.",
+      "stats": {
+        "cost": [
+          {
+            "item": "WOOL",
+            "amount": 1
+          }
+        ],
+        "cost_count": 1,
+        "protection": "None"
+      },
+      "gameVersion": "1.5.26.1059",
+      "verifiedAt": "2026-11-22"
+    },
+    {
+      "id": "cult-of-the-lamb:clothing:bathing-suit",
+      "game": "cult-of-the-lamb",
+      "kind": "clothing",
+      "slug": "bathing-suit",
+      "name": "Bathing Suit",
+      "description": "Barely there!",
+      "stats": {
+        "cost": [
+          {
+            "item": "WOOL",
+            "amount": 1
+          }
+        ],
+        "cost_count": 1,
+        "protection": "None"
+      },
+      "gameVersion": "1.5.26.1059",
+      "verifiedAt": "2026-11-22"
+    },
+    {
+      "id": "cult-of-the-lamb:clothing:leopard-print-dress",
+      "game": "cult-of-the-lamb",
+      "kind": "clothing",
+      "slug": "leopard-print-dress",
+      "name": "Leopard Print Dress",
+      "description": "For the fierce and feisty.",
+      "stats": {
+        "cost": [
+          {
+            "item": "WOOL",
+            "amount": 1
+          }
+        ],
+        "cost_count": 1,
+        "protection": "None"
+      },
+      "gameVersion": "1.5.26.1059",
+      "verifiedAt": "2026-11-22"
+    },
+    {
+      "id": "cult-of-the-lamb:clothing:bandages",
+      "game": "cult-of-the-lamb",
+      "kind": "clothing",
+      "slug": "bandages",
+      "name": "Bandages",
+      "description": "Good for holding Followers together.",
+      "stats": {
+        "cost": [
+          {
+            "item": "WOOL",
+            "amount": 1
+          }
+        ],
+        "cost_count": 1,
+        "protection": "None"
+      },
+      "gameVersion": "1.5.26.1059",
+      "verifiedAt": "2026-11-22"
+    },
+    {
+      "id": "cult-of-the-lamb:clothing:layered-jacket",
+      "game": "cult-of-the-lamb",
+      "kind": "clothing",
+      "slug": "layered-jacket",
+      "name": "Layered Jacket",
+      "description": "It's all about the layers.",
+      "stats": {
+        "cost": [
+          {
+            "item": "WOOL",
+            "amount": 1
+          }
+        ],
+        "cost_count": 1,
+        "protection": "None"
+      },
+      "gameVersion": "1.5.26.1059",
+      "verifiedAt": "2026-11-22"
+    },
+    {
+      "id": "cult-of-the-lamb:clothing:poop-costume",
+      "game": "cult-of-the-lamb",
+      "kind": "clothing",
+      "slug": "poop-costume",
+      "name": "Poop Costume",
+      "description": "Who wouldn't want this?",
+      "stats": {
+        "cost": [
+          {
+            "item": "WOOL",
+            "amount": 1
+          }
+        ],
+        "cost_count": 1,
+        "protection": "None"
+      },
+      "gameVersion": "1.5.26.1059",
+      "verifiedAt": "2026-11-22"
+    },
+    {
+      "id": "cult-of-the-lamb:clothing:jalalas-coat",
+      "game": "cult-of-the-lamb",
+      "kind": "clothing",
+      "slug": "jalalas-coat",
+      "name": "Jalala's Coat",
+      "description": "Kept a pilgrim warm on a long, long journey.",
+      "stats": {
+        "cost": [
+          {
+            "item": "COTTON",
+            "amount": 9
+          },
+          {
+            "item": "SILK_THREAD",
+            "amount": 4
+          }
+        ],
+        "cost_count": 2,
+        "protection": "None"
+      },
+      "gameVersion": "1.5.26.1059",
+      "verifiedAt": "2026-11-22"
+    },
+    {
+      "id": "cult-of-the-lamb:clothing:rinors-robes",
+      "game": "cult-of-the-lamb",
+      "kind": "clothing",
+      "slug": "rinors-robes",
+      "name": "Rinor's Robes",
+      "description": "Quickly thrown together and surprisingly sturdy.",
+      "stats": {
+        "cost": [
+          {
+            "item": "COTTON",
+            "amount": 9
+          },
+          {
+            "item": "SILK_THREAD",
+            "amount": 4
+          }
+        ],
+        "cost_count": 2,
+        "protection": "None"
+      },
+      "gameVersion": "1.5.26.1059",
+      "verifiedAt": "2026-11-22"
+    },
+    {
+      "id": "cult-of-the-lamb:clothing:chefs-jacket",
+      "game": "cult-of-the-lamb",
+      "kind": "clothing",
+      "slug": "chefs-jacket",
+      "name": "Chef's Jacket",
+      "description": "For the culinary inclined.",
+      "stats": {
+        "cost": [
+          {
+            "item": "SILK_THREAD",
+            "amount": 4
+          },
+          {
+            "item": "YOLK",
+            "amount": 1
+          },
+          {
+            "item": "PLEASURE_POINT",
+            "amount": 1
+          }
+        ],
+        "cost_count": 3,
+        "protection": "None"
+      },
+      "gameVersion": "1.5.26.1059",
+      "verifiedAt": "2026-11-22"
+    },
+    {
+      "id": "cult-of-the-lamb:clothing:knight-armour",
+      "game": "cult-of-the-lamb",
+      "kind": "clothing",
+      "slug": "knight-armour",
+      "name": "Knight Armour",
+      "description": "Noble armour for brave Followers.",
+      "stats": {
+        "cost": [
+          {
+            "item": "SILK_THREAD",
+            "amount": 6
+          },
+          {
+            "item": "GOLD_REFINED",
+            "amount": 2
+          },
+          {
+            "item": "PLEASURE_POINT",
+            "amount": 1
+          }
+        ],
+        "cost_count": 3,
+        "protection": "None"
+      },
+      "gameVersion": "1.5.26.1059",
+      "verifiedAt": "2026-11-22"
+    },
+    {
+      "id": "cult-of-the-lamb:clothing:ceremonial-robes",
+      "game": "cult-of-the-lamb",
+      "kind": "clothing",
+      "slug": "ceremonial-robes",
+      "name": "Ceremonial Robes",
+      "description": "Ornamental dress for important occasions.",
+      "stats": {
+        "cost": [
+          {
+            "item": "SILK_THREAD",
+            "amount": 4
+          },
+          {
+            "item": "CRYSTAL",
+            "amount": 10
+          },
+          {
+            "item": "PLEASURE_POINT",
+            "amount": 1
+          }
+        ],
+        "cost_count": 3,
+        "protection": "None"
+      },
+      "gameVersion": "1.5.26.1059",
+      "verifiedAt": "2026-11-22"
+    },
+    {
+      "id": "cult-of-the-lamb:clothing:maid-dress",
+      "game": "cult-of-the-lamb",
+      "kind": "clothing",
+      "slug": "maid-dress",
+      "name": "Maid Dress",
+      "description": "Perfect for cleaning in.",
+      "stats": {
+        "cost": [
+          {
+            "item": "SILK_THREAD",
+            "amount": 6
+          },
+          {
+            "item": "COTTON",
+            "amount": 6
+          },
+          {
+            "item": "PLEASURE_POINT",
+            "amount": 1
+          }
+        ],
+        "cost_count": 3,
+        "protection": "None"
+      },
+      "gameVersion": "1.5.26.1059",
+      "verifiedAt": "2026-11-22"
+    },
+    {
+      "id": "cult-of-the-lamb:clothing:fancy-robes",
+      "game": "cult-of-the-lamb",
+      "kind": "clothing",
+      "slug": "fancy-robes",
+      "name": "Fancy Robes",
+      "description": "The fanciest Followers deserve the fanciest robes.",
+      "stats": {
+        "cost": [
+          {
+            "item": "SILK_THREAD",
+            "amount": 4
+          },
+          {
+            "item": "BONE",
+            "amount": 75
+          },
+          {
+            "item": "PLEASURE_POINT",
+            "amount": 1
+          }
+        ],
+        "cost_count": 3,
+        "protection": "None"
+      },
+      "gameVersion": "1.5.26.1059",
+      "verifiedAt": "2026-11-22"
+    },
+    {
+      "id": "cult-of-the-lamb:clothing:drinktender-vest",
+      "game": "cult-of-the-lamb",
+      "kind": "clothing",
+      "slug": "drinktender-vest",
+      "name": "Drinktender Vest",
+      "description": "Made for serving in.",
+      "stats": {
+        "cost": [
+          {
+            "item": "SILK_THREAD",
+            "amount": 4
+          },
+          {
+            "item": "COTTON",
+            "amount": 9
+          },
+          {
+            "item": "PLEASURE_POINT",
+            "amount": 1
+          }
+        ],
+        "cost_count": 3,
+        "protection": "None"
+      },
+      "gameVersion": "1.5.26.1059",
+      "verifiedAt": "2026-11-22"
+    },
+    {
+      "id": "cult-of-the-lamb:clothing:jester-costume",
+      "game": "cult-of-the-lamb",
+      "kind": "clothing",
+      "slug": "jester-costume",
+      "name": "Jester Costume",
+      "description": "Every Cult needs a clown.",
+      "stats": {
+        "cost": [
+          {
+            "item": "SILK_THREAD",
+            "amount": 8
+          },
+          {
+            "item": "COTTON",
+            "amount": 4
+          },
+          {
+            "item": "PLEASURE_POINT",
+            "amount": 1
+          }
+        ],
+        "cost_count": 3,
+        "protection": "None"
+      },
+      "gameVersion": "1.5.26.1059",
+      "verifiedAt": "2026-11-22"
+    },
+    {
+      "id": "cult-of-the-lamb:clothing:warriors-cuirass",
+      "game": "cult-of-the-lamb",
+      "kind": "clothing",
+      "slug": "warriors-cuirass",
+      "name": "Warrior's Cuirass",
+      "description": "Show the world how tough you are.",
+      "stats": {
+        "cost": [
+          {
+            "item": "SILK_THREAD",
+            "amount": 6
+          },
+          {
+            "item": "LOG_REFINED",
+            "amount": 2
+          },
+          {
+            "item": "PLEASURE_POINT",
+            "amount": 1
+          }
+        ],
+        "cost_count": 3,
+        "protection": "None"
+      },
+      "gameVersion": "1.5.26.1059",
+      "verifiedAt": "2026-11-22"
+    },
+    {
+      "id": "cult-of-the-lamb:clothing:fluffy-jumper",
+      "game": "cult-of-the-lamb",
+      "kind": "clothing",
+      "slug": "fluffy-jumper",
+      "name": "Fluffy Jumper",
+      "description": "Soft and cosy, like a big hug.",
+      "stats": {
+        "cost": [
+          {
+            "item": "WOOL",
+            "amount": 4
+          }
+        ],
+        "cost_count": 1,
+        "protection": "Cold"
+      },
+      "gameVersion": "1.5.26.1059",
+      "verifiedAt": "2026-11-22"
+    },
+    {
+      "id": "cult-of-the-lamb:clothing:acolyte-sweater",
+      "game": "cult-of-the-lamb",
+      "kind": "clothing",
+      "slug": "acolyte-sweater",
+      "name": "Acolyte Sweater",
+      "description": "Warm robes for warm Followers.",
+      "stats": {
+        "cost": [
+          {
+            "item": "WOOL",
+            "amount": 4
+          }
+        ],
+        "cost_count": 1,
+        "protection": "Cold"
+      },
+      "gameVersion": "1.5.26.1059",
+      "verifiedAt": "2026-11-22"
+    },
+    {
+      "id": "cult-of-the-lamb:clothing:cosy-shawl",
+      "game": "cult-of-the-lamb",
+      "kind": "clothing",
+      "slug": "cosy-shawl",
+      "name": "Cosy Shawl",
+      "description": "Perfect for watching snowflakes fall.",
+      "stats": {
+        "cost": [
+          {
+            "item": "WOOL",
+            "amount": 4
+          }
+        ],
+        "cost_count": 1,
+        "protection": "Cold"
+      },
+      "gameVersion": "1.5.26.1059",
+      "verifiedAt": "2026-11-22"
+    },
+    {
+      "id": "cult-of-the-lamb:clothing:padded-tunic",
+      "game": "cult-of-the-lamb",
+      "kind": "clothing",
+      "slug": "padded-tunic",
+      "name": "Padded Tunic",
+      "description": "For those who will not sacrifice style for warmth.",
+      "stats": {
+        "cost": [
+          {
+            "item": "WOOL",
+            "amount": 4
+          }
+        ],
+        "cost_count": 1,
+        "protection": "Cold"
+      },
+      "gameVersion": "1.5.26.1059",
+      "verifiedAt": "2026-11-22"
+    },
+    {
+      "id": "cult-of-the-lamb:clothing:rugged-coat",
+      "game": "cult-of-the-lamb",
+      "kind": "clothing",
+      "slug": "rugged-coat",
+      "name": "Rugged Coat",
+      "description": "Sturdy wear for those who fare forth.",
+      "stats": {
+        "cost": [
+          {
+            "item": "WOOL",
+            "amount": 4
+          }
+        ],
+        "cost_count": 1,
+        "protection": "Cold"
+      },
+      "gameVersion": "1.5.26.1059",
+      "verifiedAt": "2026-11-22"
+    },
+    {
+      "id": "cult-of-the-lamb:clothing:wool-lined-robes",
+      "game": "cult-of-the-lamb",
+      "kind": "clothing",
+      "slug": "wool-lined-robes",
+      "name": "Wool Lined Robes",
+      "description": "Woven with thick, warm wool.",
+      "stats": {
+        "cost": [
+          {
+            "item": "WOOL",
+            "amount": 4
+          }
+        ],
+        "cost_count": 1,
+        "protection": "Cold"
+      },
+      "gameVersion": "1.5.26.1059",
+      "verifiedAt": "2026-11-22"
+    }
+  ]
+}

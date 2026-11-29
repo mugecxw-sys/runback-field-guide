@@ -1,4 +1,5 @@
-import { sephiriaCurrentGameVersion } from './sephiria-current-version';
+﻿import { sephiriaCurrentGameVersion } from './sephiria-current-version';
+import { nineKingsCurrentGameVersion } from './9-kings-current-version';
 export type GameLibrary = {
   slug: string;
   title: string;
@@ -14,6 +15,16 @@ export type GameLibrary = {
 
 export const gameLibraries: GameLibrary[] = [
   {
+    slug: '9-kings',
+    title: '9 Kings',
+    type: 'Kingdom Roguelike',
+    version: `Patch ${nineKingsCurrentGameVersion}`,
+    description: 'Playable cards, 7 Kings and bosses, perks, royal decrees, prophecies, merchant pools, difficulty ranks, and combat systems.',
+    status: 'LIVE',
+    guideCount: 199,
+    categories: ['Cards', 'Kings', 'Systems'],
+    sourceHref: 'https://store.steampowered.com/app/2784470/9_Kings/',
+  },  {
     slug: 'warhammer-survivors',
     title: 'Warhammer Survivors',
     type: 'Arena survival roguelite',

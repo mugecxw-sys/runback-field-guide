@@ -1,0 +1,342 @@
+{
+  "count": 28,
+  "sameDescription": 0,
+  "rows": [
+    {
+      "name": "Wooden Planks",
+      "kinds": [
+        "items",
+        "structures"
+      ],
+      "same_description": false,
+      "entries": [
+        "items/wooden-planks",
+        "structures/wooden-planks"
+      ]
+    },
+    {
+      "name": "Lambs’ Slaughter",
+      "kinds": [
+        "items",
+        "weapons"
+      ],
+      "same_description": false,
+      "entries": [
+        "items/lambs-slaughter",
+        "weapons/lambs-slaughter"
+      ]
+    },
+    {
+      "name": "Illegible Letter",
+      "kinds": [
+        "items",
+        "items"
+      ],
+      "same_description": false,
+      "entries": [
+        "items/illegible-letter",
+        "items/illegible-letter-2"
+      ]
+    },
+    {
+      "name": "Golden End",
+      "kinds": [
+        "items",
+        "weapons"
+      ],
+      "same_description": false,
+      "entries": [
+        "items/golden-end",
+        "weapons/golden-end"
+      ]
+    },
+    {
+      "name": "Ruin of Nirah",
+      "kinds": [
+        "items",
+        "weapons"
+      ],
+      "same_description": false,
+      "entries": [
+        "items/ruin-of-nirah",
+        "weapons/ruin-of-nirah"
+      ]
+    },
+    {
+      "name": "Yngya's Torment",
+      "kinds": [
+        "items",
+        "weapons"
+      ],
+      "same_description": false,
+      "entries": [
+        "items/yngyas-torment",
+        "weapons/yngyas-torment"
+      ]
+    },
+    {
+      "name": "Crusader's Blade",
+      "kinds": [
+        "weapons",
+        "tarot"
+      ],
+      "same_description": false,
+      "entries": [
+        "weapons/crusaders-blade",
+        "tarot/crusaders-blade"
+      ]
+    },
+    {
+      "name": "Apostate's Cleaver",
+      "kinds": [
+        "weapons",
+        "others"
+      ],
+      "same_description": false,
+      "entries": [
+        "weapons/apostates-cleaver",
+        "others/apostates-cleaver"
+      ]
+    },
+    {
+      "name": "Tempest's Gauntlets",
+      "kinds": [
+        "weapons",
+        "others"
+      ],
+      "same_description": false,
+      "entries": [
+        "weapons/tempests-gauntlets",
+        "others/tempests-gauntlets"
+      ]
+    },
+    {
+      "name": "Flaming Shot",
+      "kinds": [
+        "curses",
+        "others"
+      ],
+      "same_description": false,
+      "entries": [
+        "curses/flaming-shot",
+        "others/flaming-shot"
+      ]
+    },
+    {
+      "name": "The Glory of Construction",
+      "kinds": [
+        "doctrines",
+        "rituals"
+      ],
+      "same_description": false,
+      "entries": [
+        "doctrines/the-glory-of-construction",
+        "rituals/the-glory-of-construction"
+      ]
+    },
+    {
+      "name": "Ritual of Enlightenment",
+      "kinds": [
+        "doctrines",
+        "rituals"
+      ],
+      "same_description": false,
+      "entries": [
+        "doctrines/ritual-of-enlightenment",
+        "rituals/ritual-of-enlightenment"
+      ]
+    },
+    {
+      "name": "Holy Day Ritual",
+      "kinds": [
+        "doctrines",
+        "rituals"
+      ],
+      "same_description": false,
+      "entries": [
+        "doctrines/holy-day-ritual",
+        "rituals/holy-day-ritual"
+      ]
+    },
+    {
+      "name": "Ritual of Enrichment",
+      "kinds": [
+        "doctrines",
+        "rituals"
+      ],
+      "same_description": false,
+      "entries": [
+        "doctrines/ritual-of-enrichment",
+        "rituals/ritual-of-enrichment"
+      ]
+    },
+    {
+      "name": "Ritual Fast",
+      "kinds": [
+        "doctrines",
+        "rituals"
+      ],
+      "same_description": false,
+      "entries": [
+        "doctrines/ritual-fast",
+        "rituals/ritual-fast"
+      ]
+    },
+    {
+      "name": "Feasting Ritual",
+      "kinds": [
+        "doctrines",
+        "rituals"
+      ],
+      "same_description": false,
+      "entries": [
+        "doctrines/feasting-ritual",
+        "rituals/feasting-ritual"
+      ]
+    },
+    {
+      "name": "Ritual of the Harvest",
+      "kinds": [
+        "doctrines",
+        "rituals"
+      ],
+      "same_description": false,
+      "entries": [
+        "doctrines/ritual-of-the-harvest",
+        "rituals/ritual-of-the-harvest"
+      ]
+    },
+    {
+      "name": "Ritual of the Ocean's Bounty",
+      "kinds": [
+        "doctrines",
+        "rituals"
+      ],
+      "same_description": false,
+      "entries": [
+        "doctrines/ritual-of-the-oceans-bounty",
+        "rituals/ritual-of-the-oceans-bounty"
+      ]
+    },
+    {
+      "name": "Ritual of Resurrection",
+      "kinds": [
+        "doctrines",
+        "rituals"
+      ],
+      "same_description": false,
+      "entries": [
+        "doctrines/ritual-of-resurrection",
+        "rituals/ritual-of-resurrection"
+      ]
+    },
+    {
+      "name": "Funeral",
+      "kinds": [
+        "doctrines",
+        "rituals"
+      ],
+      "same_description": false,
+      "entries": [
+        "doctrines/funeral",
+        "rituals/funeral"
+      ]
+    },
+    {
+      "name": "Ascend Follower Ritual",
+      "kinds": [
+        "doctrines",
+        "rituals"
+      ],
+      "same_description": false,
+      "entries": [
+        "doctrines/ascend-follower-ritual",
+        "rituals/ascend-follower-ritual"
+      ]
+    },
+    {
+      "name": "Wedding",
+      "kinds": [
+        "doctrines",
+        "rituals"
+      ],
+      "same_description": false,
+      "entries": [
+        "doctrines/wedding",
+        "rituals/wedding"
+      ]
+    },
+    {
+      "name": "Loyalty Enforcer",
+      "kinds": [
+        "doctrines",
+        "rituals"
+      ],
+      "same_description": false,
+      "entries": [
+        "doctrines/loyalty-enforcer",
+        "rituals/loyalty-enforcer"
+      ]
+    },
+    {
+      "name": "Tax Enforcer",
+      "kinds": [
+        "doctrines",
+        "rituals"
+      ],
+      "same_description": false,
+      "entries": [
+        "doctrines/tax-enforcer",
+        "rituals/tax-enforcer"
+      ]
+    },
+    {
+      "name": "Brainwashing Ritual",
+      "kinds": [
+        "doctrines",
+        "rituals"
+      ],
+      "same_description": false,
+      "entries": [
+        "doctrines/brainwashing-ritual",
+        "rituals/brainwashing-ritual"
+      ]
+    },
+    {
+      "name": "Solstice Lights",
+      "kinds": [
+        "doctrines",
+        "rituals"
+      ],
+      "same_description": false,
+      "entries": [
+        "doctrines/solstice-lights",
+        "rituals/solstice-lights"
+      ]
+    },
+    {
+      "name": "Midwinter Celebration",
+      "kinds": [
+        "doctrines",
+        "rituals"
+      ],
+      "same_description": false,
+      "entries": [
+        "doctrines/midwinter-celebration",
+        "rituals/midwinter-celebration"
+      ]
+    },
+    {
+      "name": "Heal the Decay",
+      "kinds": [
+        "doctrines",
+        "traits"
+      ],
+      "same_description": false,
+      "entries": [
+        "doctrines/heal-the-decay",
+        "traits/heal-the-decay"
+      ]
+    }
+  ]
+}

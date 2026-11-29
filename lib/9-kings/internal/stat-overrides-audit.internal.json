@@ -1,0 +1,278 @@
+[
+  {
+    "cardId": "Walls",
+    "category": "Summon",
+    "omittedField": "hp/damage (Walls dummy EntitySo)",
+    "suppressedRawValue": {
+      "hp": 1,
+      "atk": 0
+    },
+    "reason": "Walls uses WallMaker configured HP (500 base) in combat"
+  },
+  {
+    "cardId": "Demon_Enemy",
+    "category": "Enemy Unit",
+    "correctedField": "name",
+    "suppressedRawValue": "Paladin",
+    "mappedToValue": "Demon (Enemy)",
+    "reason": "Fixed misleading Paladin localization key reused on Demon_Enemy ScriptableObject."
+  },
+  {
+    "cardId": "Beacon",
+    "category": "Building",
+    "omittedField": "hp/damage/attackDelay/crit (all)",
+    "suppressedRawValue": {
+      "hp": 5,
+      "attack": 20,
+      "delay": 2
+    },
+    "reason": "Non-combat support Building has Building.ShowStats/ShowHP/ShowAttack=false; EntitySo carries cloned template defaults"
+  },
+  {
+    "cardId": "Blacksmith",
+    "category": "Building",
+    "omittedField": "hp/damage/attackDelay/crit (all)",
+    "suppressedRawValue": {
+      "hp": 5,
+      "attack": 1,
+      "delay": 1
+    },
+    "reason": "Non-combat support Building has Building.ShowStats/ShowHP/ShowAttack=false; EntitySo carries cloned template defaults"
+  },
+  {
+    "cardId": "Castle",
+    "category": "Castle",
+    "omittedField": "hp (as unit HP)",
+    "suppressedRawValue": 3,
+    "mappedToField": "kingdomLives",
+    "reason": "CastleBase.ShowHP=false; max_hp=3 represents starting Kingdom Hearts/Lives"
+  },
+  {
+    "cardId": "Cauldron",
+    "category": "Building",
+    "omittedField": "hp/damage/attackDelay/crit (all)",
+    "suppressedRawValue": {
+      "hp": 5,
+      "attack": 20,
+      "delay": 2
+    },
+    "reason": "Non-combat support Building has Building.ShowStats/ShowHP/ShowAttack=false; EntitySo carries cloned template defaults"
+  },
+  {
+    "cardId": "Cemetery",
+    "category": "Building",
+    "omittedField": "hp/damage/attackDelay (building template)",
+    "suppressedRawValue": {
+      "hp": 5,
+      "attack": 1,
+      "delay": 1
+    },
+    "reason": "Cemetery hover tooltip renders summoned Imp stats via C# getter overrides rather than template EntitySo stats"
+  },
+  {
+    "cardId": "Citadel",
+    "category": "Castle",
+    "omittedField": "hp (as unit HP)",
+    "suppressedRawValue": 3,
+    "mappedToField": "kingdomLives",
+    "reason": "CastleBase.ShowHP=false; max_hp=3 represents starting Kingdom Hearts/Lives"
+  },
+  {
+    "cardId": "Concabulator",
+    "category": "Building",
+    "omittedField": "hp/damage/attackDelay/crit (all)",
+    "suppressedRawValue": {
+      "hp": 5,
+      "attack": 1,
+      "delay": 1
+    },
+    "reason": "Non-combat support Building has Building.ShowStats/ShowHP/ShowAttack=false; EntitySo carries cloned template defaults"
+  },
+  {
+    "cardId": "Demon's Altar",
+    "category": "Building",
+    "omittedField": "hp/damage/attackDelay (building template)",
+    "suppressedRawValue": {
+      "hp": 5,
+      "attack": 1,
+      "delay": 1
+    },
+    "reason": "Demon's Altar hover tooltip renders summoned Demon stats via C# getter overrides rather than template EntitySo stats"
+  },
+  {
+    "cardId": "Dispenser",
+    "category": "Tower",
+    "omittedField": "hp",
+    "suppressedRawValue": 5,
+    "reason": "Tower hides HP in-game (Building.ShowHP=false)"
+  },
+  {
+    "cardId": "Farm",
+    "category": "Building",
+    "omittedField": "hp/damage/attackDelay/crit (all)",
+    "suppressedRawValue": {
+      "hp": 5,
+      "attack": 1,
+      "delay": 1
+    },
+    "reason": "Non-combat support Building has Building.ShowStats/ShowHP/ShowAttack=false; EntitySo carries cloned template defaults"
+  },
+  {
+    "cardId": "Flametower",
+    "category": "Tower",
+    "omittedField": "hp",
+    "suppressedRawValue": 5,
+    "reason": "Tower hides HP in-game (Building.ShowHP=false)"
+  },
+  {
+    "cardId": "Forest",
+    "category": "Building",
+    "omittedField": "hp/damage/attackDelay/crit (all)",
+    "suppressedRawValue": {
+      "hp": 5,
+      "attack": 1,
+      "delay": 1
+    },
+    "reason": "Non-combat support Building has Building.ShowStats/ShowHP/ShowAttack=false; EntitySo carries cloned template defaults"
+  },
+  {
+    "cardId": "Library",
+    "category": "Building",
+    "omittedField": "hp/damage/attackDelay/crit (all)",
+    "suppressedRawValue": {
+      "hp": 5,
+      "attack": 1,
+      "delay": 1
+    },
+    "reason": "Non-combat support Building has Building.ShowStats/ShowHP/ShowAttack=false; EntitySo carries cloned template defaults"
+  },
+  {
+    "cardId": "Mangler",
+    "category": "Tower",
+    "omittedField": "hp",
+    "suppressedRawValue": 5,
+    "reason": "Tower hides HP in-game (Building.ShowHP=false)"
+  },
+  {
+    "cardId": "Mothership",
+    "category": "Castle",
+    "omittedField": "hp (as unit HP)",
+    "suppressedRawValue": 3,
+    "mappedToField": "kingdomLives",
+    "reason": "CastleBase.ShowHP=false; max_hp=3 represents starting Kingdom Hearts/Lives"
+  },
+  {
+    "cardId": "Orchard",
+    "category": "Tower",
+    "omittedField": "hp",
+    "suppressedRawValue": 5,
+    "reason": "Tower hides HP in-game (Building.ShowHP=false)"
+  },
+  {
+    "cardId": "Pagoda",
+    "category": "Castle",
+    "omittedField": "hp (as unit HP)",
+    "suppressedRawValue": 3,
+    "mappedToField": "kingdomLives",
+    "reason": "CastleBase.ShowHP=false; max_hp=3 represents starting Kingdom Hearts/Lives"
+  },
+  {
+    "cardId": "Palace",
+    "category": "Castle",
+    "omittedField": "hp (as unit HP)",
+    "suppressedRawValue": 3,
+    "mappedToField": "kingdomLives",
+    "reason": "CastleBase.ShowHP=false; max_hp=3 represents starting Kingdom Hearts/Lives"
+  },
+  {
+    "cardId": "Quarry",
+    "category": "Building",
+    "omittedField": "hp/damage/attackDelay/crit (all)",
+    "suppressedRawValue": {
+      "hp": 5,
+      "attack": 20,
+      "delay": 2
+    },
+    "reason": "Non-combat support Building has Building.ShowStats/ShowHP/ShowAttack=false; EntitySo carries cloned template defaults"
+  },
+  {
+    "cardId": "Scout Tower",
+    "category": "Tower",
+    "omittedField": "hp",
+    "suppressedRawValue": 5,
+    "reason": "Tower hides HP in-game (Building.ShowHP=false)"
+  },
+  {
+    "cardId": "Shrine",
+    "category": "Building",
+    "omittedField": "hp/damage/attackDelay/crit (all)",
+    "suppressedRawValue": {
+      "hp": 5,
+      "attack": 20,
+      "delay": 2
+    },
+    "reason": "Non-combat support Building has Building.ShowStats/ShowHP/ShowAttack=false; EntitySo carries cloned template defaults"
+  },
+  {
+    "cardId": "Spire",
+    "category": "Tower",
+    "omittedField": "hp",
+    "suppressedRawValue": 5,
+    "reason": "Tower hides HP in-game (Building.ShowHP=false)"
+  },
+  {
+    "cardId": "Spore",
+    "category": "Building",
+    "omittedField": "hp/damage/attackDelay (building template)",
+    "suppressedRawValue": {
+      "hp": 5,
+      "attack": 1,
+      "delay": 9
+    },
+    "reason": "Spore hover tooltip renders summoned Sporeling stats via C# getter overrides rather than template EntitySo stats"
+  },
+  {
+    "cardId": "Stronghold",
+    "category": "Castle",
+    "omittedField": "hp (as unit HP)",
+    "suppressedRawValue": 3,
+    "mappedToField": "kingdomLives",
+    "reason": "CastleBase.ShowHP=false; max_hp=3 represents starting Kingdom Hearts/Lives"
+  },
+  {
+    "cardId": "Treant",
+    "category": "Castle",
+    "omittedField": "hp (as unit HP)",
+    "suppressedRawValue": 3,
+    "mappedToField": "kingdomLives",
+    "reason": "CastleBase.ShowHP=false; max_hp=3 represents starting Kingdom Hearts/Lives"
+  },
+  {
+    "cardId": "Trebuchet",
+    "category": "Tower",
+    "omittedField": "hp",
+    "suppressedRawValue": 5,
+    "reason": "Tower hides HP in-game (Building.ShowHP=false)"
+  },
+  {
+    "cardId": "Vault",
+    "category": "Building",
+    "omittedField": "hp/damage/attackDelay/crit (all)",
+    "suppressedRawValue": {
+      "hp": 5,
+      "attack": 20,
+      "delay": 2
+    },
+    "reason": "Non-combat support Building has Building.ShowStats/ShowHP/ShowAttack=false; EntitySo carries cloned template defaults"
+  },
+  {
+    "cardId": "WallMaker",
+    "category": "Building",
+    "omittedField": "damage/attackDelay/crit",
+    "suppressedRawValue": {
+      "attack": 20,
+      "delay": 2
+    },
+    "reason": "WallMaker overrides ShowHP=true only; attack_strength=20 & attack_delay=2 are ScoutTower clone defaults"
+  }
+]

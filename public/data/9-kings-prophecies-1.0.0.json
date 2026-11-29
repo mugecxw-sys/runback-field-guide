@@ -1,0 +1,105 @@
+{
+  "game": "9-kings",
+  "kind": "prophecies",
+  "label": "Prophecies & Blessings",
+  "version": "1.0.0",
+  "gameVersion": "0.7.22",
+  "verifiedAt": "2026-11-29",
+  "count": 5,
+  "statLabels": {
+    "triggerYear": "Prophecy Year",
+    "targetPlots": "Target Plots"
+  },
+  "entities": [
+    {
+      "id": "9-kings:prophecies:baby-boom",
+      "game": "9-kings",
+      "kind": "prophecies",
+      "slug": "baby-boom",
+      "name": "Baby Boom",
+      "description": "If you have a troop card on the target plot by the year of the prophecy, doubles its number of units.",
+      "category": "Plot Blessing",
+      "family": "Prophet",
+      "stats": {
+        "triggerYear": 17,
+        "targetPlots": 1
+      },
+      "gameVersion": "0.7.22",
+      "verifiedAt": "2026-11-29",
+      "icon": "/images/games/9-kings/prophecies/baby-boom.webp",
+      "plotTooltip": "A troop card on this plot will have its unit number doubled by year 17."
+    },
+    {
+      "id": "9-kings:prophecies:illuminism",
+      "game": "9-kings",
+      "kind": "prophecies",
+      "slug": "illuminism",
+      "name": "Illuminism",
+      "description": "The cards on the target plots will level up in the year of the prophecy.",
+      "category": "Plot Blessing",
+      "family": "Prophet",
+      "stats": {
+        "triggerYear": 17,
+        "targetPlots": 3
+      },
+      "gameVersion": "0.7.22",
+      "verifiedAt": "2026-11-29",
+      "icon": "/images/games/9-kings/prophecies/illuminism.webp",
+      "plotTooltip": "The cards on these plots will level up by year 17."
+    },
+    {
+      "id": "9-kings:prophecies:zenith",
+      "game": "9-kings",
+      "kind": "prophecies",
+      "slug": "zenith",
+      "name": "Zenith",
+      "description": "Doubles the damage of the card on the target plot in the year of the prophecy.",
+      "category": "Plot Blessing",
+      "family": "Prophet",
+      "stats": {
+        "triggerYear": 17,
+        "targetPlots": 1
+      },
+      "gameVersion": "0.7.22",
+      "verifiedAt": "2026-11-29",
+      "icon": "/images/games/9-kings/prophecies/zenith.webp",
+      "plotTooltip": "If you have any troop or tower on this plot by year 17, its damage will be doubled."
+    },
+    {
+      "id": "9-kings:prophecies:peacetime",
+      "game": "9-kings",
+      "kind": "prophecies",
+      "slug": "peacetime",
+      "name": "Peacetime",
+      "description": "Doubles the HP of the card on the target plot in the year of the prophecy.",
+      "category": "Plot Blessing",
+      "family": "Prophet",
+      "stats": {
+        "triggerYear": 17,
+        "targetPlots": 1
+      },
+      "gameVersion": "0.7.22",
+      "verifiedAt": "2026-11-29",
+      "icon": "/images/games/9-kings/prophecies/peacetime.webp",
+      "plotTooltip": "If you have any card on this plot by year 17, its HP will be doubled."
+    },
+    {
+      "id": "9-kings:prophecies:prosperity",
+      "game": "9-kings",
+      "kind": "prophecies",
+      "slug": "prosperity",
+      "name": "Prosperity",
+      "description": "If you have 20 gold or less by the year of the prophecy, multiplies your gold by 9.",
+      "category": "Kingdom Blessing",
+      "family": "Prophet",
+      "stats": {
+        "triggerYear": 17,
+        "targetPlots": 0
+      },
+      "gameVersion": "0.7.22",
+      "verifiedAt": "2026-11-29",
+      "icon": "/images/games/9-kings/prophecies/prosperity.webp",
+      "plotTooltip": "If you have 20 gold or less by year 17, multiplies your gold by 9."
+    }
+  ]
+}

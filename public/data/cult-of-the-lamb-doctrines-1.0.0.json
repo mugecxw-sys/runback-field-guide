@@ -1,0 +1,779 @@
+{
+  "game": "cult-of-the-lamb",
+  "kind": "doctrines",
+  "label": "Doctrines",
+  "version": "1.0.0",
+  "gameVersion": "1.5.26.1059",
+  "verifiedAt": "2026-11-22",
+  "count": 54,
+  "statLabels": {
+    "tier": "Tier"
+  },
+  "entities": [
+    {
+      "id": "cult-of-the-lamb:doctrines:inspire",
+      "game": "cult-of-the-lamb",
+      "kind": "doctrines",
+      "slug": "inspire",
+      "name": "Inspire",
+      "description": "Inspire a Follower to significantly increase their Loyalty. Replaces the Bless action.",
+      "icon": "/images/games/cult-of-the-lamb/doctrines/inspire.webp",
+      "category": "Work & Worship",
+      "stats": {
+        "tier": 0
+      },
+      "gameVersion": "1.5.26.1059",
+      "verifiedAt": "2026-11-22"
+    },
+    {
+      "id": "cult-of-the-lamb:doctrines:intimidate",
+      "game": "cult-of-the-lamb",
+      "kind": "doctrines",
+      "slug": "intimidate",
+      "name": "Intimidate",
+      "description": "Intimidate a Follower to slightly increase their Loyalty as well as make them work +10% harder for 2 days. Replaces the Bless action.",
+      "icon": "/images/games/cult-of-the-lamb/doctrines/intimidate.webp",
+      "category": "Work & Worship",
+      "stats": {
+        "tier": 1
+      },
+      "gameVersion": "1.5.26.1059",
+      "verifiedAt": "2026-11-22"
+    },
+    {
+      "id": "cult-of-the-lamb:doctrines:the-glory-of-construction",
+      "game": "cult-of-the-lamb",
+      "kind": "doctrines",
+      "slug": "the-glory-of-construction",
+      "name": "The Glory of Construction",
+      "description": "Perform a Ritual at your temple that will immediately build all structures currently under construction.",
+      "icon": "/images/games/cult-of-the-lamb/doctrines/the-glory-of-construction.webp",
+      "category": "Work & Worship",
+      "stats": {
+        "tier": 2
+      },
+      "gameVersion": "1.5.26.1059",
+      "verifiedAt": "2026-11-22"
+    },
+    {
+      "id": "cult-of-the-lamb:doctrines:ritual-of-enlightenment",
+      "game": "cult-of-the-lamb",
+      "kind": "doctrines",
+      "slug": "ritual-of-enlightenment",
+      "name": "Ritual of Enlightenment",
+      "description": "Perform a Ritual at your Temple that will temporarily increase Devotion generation speed at your shrine by 20% for 3 days.",
+      "icon": "/images/games/cult-of-the-lamb/doctrines/ritual-of-enlightenment.webp",
+      "category": "Work & Worship",
+      "stats": {
+        "tier": 3
+      },
+      "gameVersion": "1.5.26.1059",
+      "verifiedAt": "2026-11-22"
+    },
+    {
+      "id": "cult-of-the-lamb:doctrines:faithful-trait",
+      "game": "cult-of-the-lamb",
+      "kind": "doctrines",
+      "slug": "faithful-trait",
+      "name": "Faithful Trait",
+      "description": "All Cult members will gain the Faithful Trait. [[icon:icon_FaithUp]] Generate Devotion 15% faster.",
+      "icon": "/images/games/cult-of-the-lamb/doctrines/faithful-trait.webp",
+      "category": "Work & Worship",
+      "stats": {
+        "tier": 4
+      },
+      "gameVersion": "1.5.26.1059",
+      "verifiedAt": "2026-11-22"
+    },
+    {
+      "id": "cult-of-the-lamb:doctrines:industrious-trait",
+      "game": "cult-of-the-lamb",
+      "kind": "doctrines",
+      "slug": "industrious-trait",
+      "name": "Industrious Trait",
+      "description": "All Cult members will gain the Industrious Trait [[icon:icon_FaithUp]] and increase work speed by 15%.",
+      "icon": "/images/games/cult-of-the-lamb/doctrines/industrious-trait.webp",
+      "category": "Work & Worship",
+      "stats": {
+        "tier": 5
+      },
+      "gameVersion": "1.5.26.1059",
+      "verifiedAt": "2026-11-22"
+    },
+    {
+      "id": "cult-of-the-lamb:doctrines:glory-through-toil-ritual",
+      "game": "cult-of-the-lamb",
+      "kind": "doctrines",
+      "slug": "glory-through-toil-ritual",
+      "name": "Glory Through Toil Ritual",
+      "description": "Perform a Ritual at your Temple which allows your Followers to work through 3 days and nights without getting tired.",
+      "icon": "/images/games/cult-of-the-lamb/doctrines/glory-through-toil-ritual.webp",
+      "category": "Work & Worship",
+      "stats": {
+        "tier": 6
+      },
+      "gameVersion": "1.5.26.1059",
+      "verifiedAt": "2026-11-22"
+    },
+    {
+      "id": "cult-of-the-lamb:doctrines:holy-day-ritual",
+      "game": "cult-of-the-lamb",
+      "kind": "doctrines",
+      "slug": "holy-day-ritual",
+      "name": "Holy Day Ritual",
+      "description": "Perform a Ritual at your Temple declaring a day of rest. Your Followers will not work that day and gain +80 Faith.",
+      "icon": "/images/games/cult-of-the-lamb/doctrines/holy-day-ritual.webp",
+      "category": "Work & Worship",
+      "stats": {
+        "tier": 7
+      },
+      "gameVersion": "1.5.26.1059",
+      "verifiedAt": "2026-11-22"
+    },
+    {
+      "id": "cult-of-the-lamb:doctrines:extort-tithes",
+      "game": "cult-of-the-lamb",
+      "kind": "doctrines",
+      "slug": "extort-tithes",
+      "name": "Extort Tithes",
+      "description": "Unlocks the Extort Tithes Follower Action.\nCollect [[icon:icon_blackgold]] from a Follower once a day.",
+      "icon": "/images/games/cult-of-the-lamb/doctrines/extort-tithes.webp",
+      "category": "Possessions",
+      "stats": {
+        "tier": 0
+      },
+      "gameVersion": "1.5.26.1059",
+      "verifiedAt": "2026-11-22"
+    },
+    {
+      "id": "cult-of-the-lamb:doctrines:bribe-follower",
+      "game": "cult-of-the-lamb",
+      "kind": "doctrines",
+      "slug": "bribe-follower",
+      "name": "Bribe Follower",
+      "description": "Unlocks the Bribe Follower Follower Action.\nBribe a Follower with 3x [[icon:icon_blackgold]] to increase their Loyalty.",
+      "icon": "/images/games/cult-of-the-lamb/doctrines/bribe-follower.webp",
+      "category": "Possessions",
+      "stats": {
+        "tier": 1
+      },
+      "gameVersion": "1.5.26.1059",
+      "verifiedAt": "2026-11-22"
+    },
+    {
+      "id": "cult-of-the-lamb:doctrines:sacral-architecture-trait",
+      "game": "cult-of-the-lamb",
+      "kind": "doctrines",
+      "slug": "sacral-architecture-trait",
+      "name": "Sacral Architecture Trait",
+      "description": "All Cult members will gain the Sacral Architecture Trait [[icon:icon_FaithUp]] When a new building is constructed gain +5 Faith.",
+      "icon": "/images/games/cult-of-the-lamb/doctrines/sacral-architecture-trait.webp",
+      "category": "Possessions",
+      "stats": {
+        "tier": 2
+      },
+      "gameVersion": "1.5.26.1059",
+      "verifiedAt": "2026-11-22"
+    },
+    {
+      "id": "cult-of-the-lamb:doctrines:devotee-trait",
+      "game": "cult-of-the-lamb",
+      "kind": "doctrines",
+      "slug": "devotee-trait",
+      "name": "Devotee Trait",
+      "description": "All Cult members will gain the Devotee Trait [[icon:icon_FaithUp]] Gain more Faith when delivering a Sermon.",
+      "icon": "/images/games/cult-of-the-lamb/doctrines/devotee-trait.webp",
+      "category": "Possessions",
+      "stats": {
+        "tier": 3
+      },
+      "gameVersion": "1.5.26.1059",
+      "verifiedAt": "2026-11-22"
+    },
+    {
+      "id": "cult-of-the-lamb:doctrines:belief-in-materialism-trait",
+      "game": "cult-of-the-lamb",
+      "kind": "doctrines",
+      "slug": "belief-in-materialism-trait",
+      "name": "Belief in Materialism Trait",
+      "description": "All Cult members will gain the Materialistic Trait. [[icon:icon_FaithUp]]Gain Faith when building better sleeping quarters.",
+      "icon": "/images/games/cult-of-the-lamb/doctrines/belief-in-materialism-trait.webp",
+      "category": "Possessions",
+      "stats": {
+        "tier": 4
+      },
+      "gameVersion": "1.5.26.1059",
+      "verifiedAt": "2026-11-22"
+    },
+    {
+      "id": "cult-of-the-lamb:doctrines:belief-in-false-idols-trait",
+      "game": "cult-of-the-lamb",
+      "kind": "doctrines",
+      "slug": "belief-in-false-idols-trait",
+      "name": "Belief in False Idols Trait",
+      "description": "All Cult members will gain the False Idols Trait [[icon:icon_FaithUp]]Gain more Faith when placing a decoration building.",
+      "icon": "/images/games/cult-of-the-lamb/doctrines/belief-in-false-idols-trait.webp",
+      "category": "Possessions",
+      "stats": {
+        "tier": 5
+      },
+      "gameVersion": "1.5.26.1059",
+      "verifiedAt": "2026-11-22"
+    },
+    {
+      "id": "cult-of-the-lamb:doctrines:alms-for-the-poor-ritual",
+      "game": "cult-of-the-lamb",
+      "kind": "doctrines",
+      "slug": "alms-for-the-poor-ritual",
+      "name": "Alms for the Poor Ritual",
+      "description": "Perform a Ritual at your Temple in which you distribute [[icon:icon_blackgold]] to all Followers to increase their Loyalty. You will also gain +10 Faith.",
+      "icon": "/images/games/cult-of-the-lamb/doctrines/alms-for-the-poor-ritual.webp",
+      "category": "Possessions",
+      "stats": {
+        "tier": 6
+      },
+      "gameVersion": "1.5.26.1059",
+      "verifiedAt": "2026-11-22"
+    },
+    {
+      "id": "cult-of-the-lamb:doctrines:ritual-of-enrichment",
+      "game": "cult-of-the-lamb",
+      "kind": "doctrines",
+      "slug": "ritual-of-enrichment",
+      "name": "Ritual of Enrichment",
+      "description": "Perform a Ritual at your Temple in which all Followers donate [[icon:icon_blackgold]] to you.",
+      "icon": "/images/games/cult-of-the-lamb/doctrines/ritual-of-enrichment.webp",
+      "category": "Possessions",
+      "stats": {
+        "tier": 7
+      },
+      "gameVersion": "1.5.26.1059",
+      "verifiedAt": "2026-11-22"
+    },
+    {
+      "id": "cult-of-the-lamb:doctrines:ritual-fast",
+      "game": "cult-of-the-lamb",
+      "kind": "doctrines",
+      "slug": "ritual-fast",
+      "name": "Ritual Fast",
+      "description": "Perform a Ritual at your Temple to declare a fast. Followers will not eat or be hungry for 3 days.",
+      "icon": "/images/games/cult-of-the-lamb/doctrines/ritual-fast.webp",
+      "category": "Sustenance",
+      "stats": {
+        "tier": 0
+      },
+      "gameVersion": "1.5.26.1059",
+      "verifiedAt": "2026-11-22"
+    },
+    {
+      "id": "cult-of-the-lamb:doctrines:feasting-ritual",
+      "game": "cult-of-the-lamb",
+      "kind": "doctrines",
+      "slug": "feasting-ritual",
+      "name": "Feasting Ritual",
+      "description": "Unlock the Feasting Ritual Throw a grand feast for your Followers to refill their hunger and gain +25 Faith!",
+      "icon": "/images/games/cult-of-the-lamb/doctrines/feasting-ritual.webp",
+      "category": "Sustenance",
+      "stats": {
+        "tier": 1
+      },
+      "gameVersion": "1.5.26.1059",
+      "verifiedAt": "2026-11-22"
+    },
+    {
+      "id": "cult-of-the-lamb:doctrines:substances-encouraged-trait",
+      "game": "cult-of-the-lamb",
+      "kind": "doctrines",
+      "slug": "substances-encouraged-trait",
+      "name": "Substances Encouraged Trait",
+      "description": "All Cult members will gain the Substances Encouraged Trait.\nGain 20 Faith when Brainwashing Ritual is performed.",
+      "icon": "/images/games/cult-of-the-lamb/doctrines/substances-encouraged-trait.webp",
+      "category": "Sustenance",
+      "stats": {
+        "tier": 2
+      },
+      "gameVersion": "1.5.26.1059",
+      "verifiedAt": "2026-11-22"
+    },
+    {
+      "id": "cult-of-the-lamb:doctrines:belief-in-prohibitionism-trait",
+      "game": "cult-of-the-lamb",
+      "kind": "doctrines",
+      "slug": "belief-in-prohibitionism-trait",
+      "name": "Belief in Prohibitionism Trait",
+      "description": "All Cult members will gain the Prohibitionist Trait.\nIncrease work speed and devotion generation increased by 10% but [[icon:icon_FaithDown]] 50% chance of Followers becoming sick after the Brainwashing ritual.",
+      "icon": "/images/games/cult-of-the-lamb/doctrines/belief-in-prohibitionism-trait.webp",
+      "category": "Sustenance",
+      "stats": {
+        "tier": 3
+      },
+      "gameVersion": "1.5.26.1059",
+      "verifiedAt": "2026-11-22"
+    },
+    {
+      "id": "cult-of-the-lamb:doctrines:cannibal-trait",
+      "game": "cult-of-the-lamb",
+      "kind": "doctrines",
+      "slug": "cannibal-trait",
+      "name": "Cannibal Trait",
+      "description": "All Cult members will gain the Cannibal Trait. [[icon:icon_FaithUp]] +5 Faith when eating meal made from Follower meat.",
+      "icon": "/images/games/cult-of-the-lamb/doctrines/cannibal-trait.webp",
+      "category": "Sustenance",
+      "stats": {
+        "tier": 4
+      },
+      "gameVersion": "1.5.26.1059",
+      "verifiedAt": "2026-11-22"
+    },
+    {
+      "id": "cult-of-the-lamb:doctrines:grass-eater-trait",
+      "game": "cult-of-the-lamb",
+      "kind": "doctrines",
+      "slug": "grass-eater-trait",
+      "name": "Grass Eater Trait",
+      "description": "All Cult members will gain the Grass Eater Trait. [[icon:icon_FaithUp]] No negative Faith when a Follower eats a meal made from grass.",
+      "icon": "/images/games/cult-of-the-lamb/doctrines/grass-eater-trait.webp",
+      "category": "Sustenance",
+      "stats": {
+        "tier": 5
+      },
+      "gameVersion": "1.5.26.1059",
+      "verifiedAt": "2026-11-22"
+    },
+    {
+      "id": "cult-of-the-lamb:doctrines:ritual-of-the-harvest",
+      "game": "cult-of-the-lamb",
+      "kind": "doctrines",
+      "slug": "ritual-of-the-harvest",
+      "name": "Ritual of the Harvest",
+      "description": "Perform a Ritual at your Temple that causes all seeds to be immediately ready for harvest.",
+      "icon": "/images/games/cult-of-the-lamb/doctrines/ritual-of-the-harvest.webp",
+      "category": "Sustenance",
+      "stats": {
+        "tier": 6
+      },
+      "gameVersion": "1.5.26.1059",
+      "verifiedAt": "2026-11-22"
+    },
+    {
+      "id": "cult-of-the-lamb:doctrines:ritual-of-the-oceans-bounty",
+      "game": "cult-of-the-lamb",
+      "kind": "doctrines",
+      "slug": "ritual-of-the-oceans-bounty",
+      "name": "Ritual of the Ocean's Bounty",
+      "description": "Perform a Ritual at your Temple which for 2 days will make special fish more likely to appear while fishing. You will also catch double fish.",
+      "icon": "/images/games/cult-of-the-lamb/doctrines/ritual-of-the-oceans-bounty.webp",
+      "category": "Sustenance",
+      "stats": {
+        "tier": 7
+      },
+      "gameVersion": "1.5.26.1059",
+      "verifiedAt": "2026-11-22"
+    },
+    {
+      "id": "cult-of-the-lamb:doctrines:belief-in-sacrifice-trait",
+      "game": "cult-of-the-lamb",
+      "kind": "doctrines",
+      "slug": "belief-in-sacrifice-trait",
+      "name": "Belief in Sacrifice Trait",
+      "description": "All Cult members will gain the Belief in Sacrifice Trait. [[icon:icon_FaithUp]]+20 Faith when another Cult member is sacrificed.",
+      "icon": "/images/games/cult-of-the-lamb/doctrines/belief-in-sacrifice-trait.webp",
+      "category": "Afterlife",
+      "stats": {
+        "tier": 0
+      },
+      "gameVersion": "1.5.26.1059",
+      "verifiedAt": "2026-11-22"
+    },
+    {
+      "id": "cult-of-the-lamb:doctrines:belief-in-afterlife-trait",
+      "game": "cult-of-the-lamb",
+      "kind": "doctrines",
+      "slug": "belief-in-afterlife-trait",
+      "name": "Belief in Afterlife Trait",
+      "description": "All Cult members will gain the Belief in Afterlife Trait. [[icon:icon_FaithUp]] Only lose -5 Faith when a Follower dies instead of -20.",
+      "icon": "/images/games/cult-of-the-lamb/doctrines/belief-in-afterlife-trait.webp",
+      "category": "Afterlife",
+      "stats": {
+        "tier": 1
+      },
+      "gameVersion": "1.5.26.1059",
+      "verifiedAt": "2026-11-22"
+    },
+    {
+      "id": "cult-of-the-lamb:doctrines:ritual-of-resurrection",
+      "game": "cult-of-the-lamb",
+      "kind": "doctrines",
+      "slug": "ritual-of-resurrection",
+      "name": "Ritual of Resurrection",
+      "description": "Perform a Ritual at your temple that allows you to bring a dead Follower back to life.",
+      "icon": "/images/games/cult-of-the-lamb/doctrines/ritual-of-resurrection.webp",
+      "category": "Afterlife",
+      "stats": {
+        "tier": 2
+      },
+      "gameVersion": "1.5.26.1059",
+      "verifiedAt": "2026-11-22"
+    },
+    {
+      "id": "cult-of-the-lamb:doctrines:funeral",
+      "game": "cult-of-the-lamb",
+      "kind": "doctrines",
+      "slug": "funeral",
+      "name": "Funeral",
+      "description": "Perform a Ritual at your temple to conduct a funeral for a recently passed Follower. Gain 20 Faith.",
+      "icon": "/images/games/cult-of-the-lamb/doctrines/funeral.webp",
+      "category": "Afterlife",
+      "stats": {
+        "tier": 3
+      },
+      "gameVersion": "1.5.26.1059",
+      "verifiedAt": "2026-11-22"
+    },
+    {
+      "id": "cult-of-the-lamb:doctrines:respect-your-elders-trait",
+      "game": "cult-of-the-lamb",
+      "kind": "doctrines",
+      "slug": "respect-your-elders-trait",
+      "name": "Respect Your Elders Trait",
+      "description": "All Cult members will gain the Respect Your Elders Trait. [[icon:icon_FaithUp]]Followers receive +5 Faith for every elderly Follower in the Cult.",
+      "icon": "/images/games/cult-of-the-lamb/doctrines/respect-your-elders-trait.webp",
+      "category": "Afterlife",
+      "stats": {
+        "tier": 4
+      },
+      "gameVersion": "1.5.26.1059",
+      "verifiedAt": "2026-11-22"
+    },
+    {
+      "id": "cult-of-the-lamb:doctrines:good-die-young-trait",
+      "game": "cult-of-the-lamb",
+      "kind": "doctrines",
+      "slug": "good-die-young-trait",
+      "name": "Good Die Young Trait",
+      "description": "All Cult members will gain the Good Die Young Trait. [[icon:icon_FaithUp]]Gain 10 Faith if an elder is sacrificed, murdered or consumed, but [[icon:icon_FaithDown]] lose 20 Faith if an elder dies naturally.",
+      "icon": "/images/games/cult-of-the-lamb/doctrines/good-die-young-trait.webp",
+      "category": "Afterlife",
+      "stats": {
+        "tier": 5
+      },
+      "gameVersion": "1.5.26.1059",
+      "verifiedAt": "2026-11-22"
+    },
+    {
+      "id": "cult-of-the-lamb:doctrines:return-to-the-earth",
+      "game": "cult-of-the-lamb",
+      "kind": "doctrines",
+      "slug": "return-to-the-earth",
+      "name": "Return to the Earth",
+      "description": "Unlocks the Natural Burial building. The corpses of dead Followers may return to the earth by becoming fertiliser [[icon:icon_Poop]]",
+      "icon": "/images/games/cult-of-the-lamb/doctrines/return-to-the-earth.webp",
+      "category": "Afterlife",
+      "stats": {
+        "tier": 6
+      },
+      "gameVersion": "1.5.26.1059",
+      "verifiedAt": "2026-11-22"
+    },
+    {
+      "id": "cult-of-the-lamb:doctrines:grieve-the-fallen",
+      "game": "cult-of-the-lamb",
+      "kind": "doctrines",
+      "slug": "grieve-the-fallen",
+      "name": "Grieve the Fallen",
+      "description": "Unlocks the Grave building. Gain 2 Faith when followers grieve at the Grave.",
+      "icon": "/images/games/cult-of-the-lamb/doctrines/grieve-the-fallen.webp",
+      "category": "Afterlife",
+      "stats": {
+        "tier": 7
+      },
+      "gameVersion": "1.5.26.1059",
+      "verifiedAt": "2026-11-22"
+    },
+    {
+      "id": "cult-of-the-lamb:doctrines:murder-follower",
+      "game": "cult-of-the-lamb",
+      "kind": "doctrines",
+      "slug": "murder-follower",
+      "name": "Murder Follower",
+      "description": "Unlocks the Murder Follower Action.\nA simple solution to many problems, but some Followers may find this upsetting... if they're awake to witness it.",
+      "icon": "/images/games/cult-of-the-lamb/doctrines/murder-follower.webp",
+      "category": "Law & Order",
+      "stats": {
+        "tier": 0
+      },
+      "gameVersion": "1.5.26.1059",
+      "verifiedAt": "2026-11-22"
+    },
+    {
+      "id": "cult-of-the-lamb:doctrines:ascend-follower-ritual",
+      "game": "cult-of-the-lamb",
+      "kind": "doctrines",
+      "slug": "ascend-follower-ritual",
+      "name": "Ascend Follower Ritual",
+      "description": "Perform a Ritual at your temple in which you can ascend a Follower's spirit to a higher plane of existence. All Followers gain Loyalty.",
+      "icon": "/images/games/cult-of-the-lamb/doctrines/ascend-follower-ritual.webp",
+      "category": "Law & Order",
+      "stats": {
+        "tier": 1
+      },
+      "gameVersion": "1.5.26.1059",
+      "verifiedAt": "2026-11-22"
+    },
+    {
+      "id": "cult-of-the-lamb:doctrines:ritualistic-fight-pit",
+      "game": "cult-of-the-lamb",
+      "kind": "doctrines",
+      "slug": "ritualistic-fight-pit",
+      "name": "Ritualistic Fight Pit",
+      "description": "Perform a Ritual at your Temple in which two Followers fight to the death - unless you're feeling merciful...",
+      "icon": "/images/games/cult-of-the-lamb/doctrines/ritualistic-fight-pit.webp",
+      "category": "Law & Order",
+      "stats": {
+        "tier": 2
+      },
+      "gameVersion": "1.5.26.1059",
+      "verifiedAt": "2026-11-22"
+    },
+    {
+      "id": "cult-of-the-lamb:doctrines:wedding",
+      "game": "cult-of-the-lamb",
+      "kind": "doctrines",
+      "slug": "wedding",
+      "name": "Wedding",
+      "description": "Perform a Ritual at your Temple so you can marry one of your Followers. Gain 30 Faith.",
+      "icon": "/images/games/cult-of-the-lamb/doctrines/wedding.webp",
+      "category": "Law & Order",
+      "stats": {
+        "tier": 3
+      },
+      "gameVersion": "1.5.26.1059",
+      "verifiedAt": "2026-11-22"
+    },
+    {
+      "id": "cult-of-the-lamb:doctrines:loyalty-enforcer",
+      "game": "cult-of-the-lamb",
+      "kind": "doctrines",
+      "slug": "loyalty-enforcer",
+      "name": "Loyalty Enforcer",
+      "description": "Perform a Ritual at your temple in which you appoint a Follower as your Loyalty Enforcer, tasked with patrolling the Cult and raising the Loyalty of your Followers.",
+      "icon": "/images/games/cult-of-the-lamb/doctrines/loyalty-enforcer.webp",
+      "category": "Law & Order",
+      "stats": {
+        "tier": 4
+      },
+      "gameVersion": "1.5.26.1059",
+      "verifiedAt": "2026-11-22"
+    },
+    {
+      "id": "cult-of-the-lamb:doctrines:tax-enforcer",
+      "game": "cult-of-the-lamb",
+      "kind": "doctrines",
+      "slug": "tax-enforcer",
+      "name": "Tax Enforcer",
+      "description": "Perform a Ritual at your temple in which you appoint a Follower as your Tax Enforcer, tasked with collecting [[icon:icon_blackgold]] from other Cult members.",
+      "icon": "/images/games/cult-of-the-lamb/doctrines/tax-enforcer.webp",
+      "category": "Law & Order",
+      "stats": {
+        "tier": 5
+      },
+      "gameVersion": "1.5.26.1059",
+      "verifiedAt": "2026-11-22"
+    },
+    {
+      "id": "cult-of-the-lamb:doctrines:belief-in-original-sin-trait",
+      "game": "cult-of-the-lamb",
+      "kind": "doctrines",
+      "slug": "belief-in-original-sin-trait",
+      "name": "Belief in Original Sin Trait",
+      "description": "[[icon:icon_FaithUp]] All are born guilty. Reduced Faith loss when putting a Follower in jail who is not dissenting.",
+      "icon": "/images/games/cult-of-the-lamb/doctrines/belief-in-original-sin-trait.webp",
+      "category": "Law & Order",
+      "stats": {
+        "tier": 6
+      },
+      "gameVersion": "1.5.26.1059",
+      "verifiedAt": "2026-11-22"
+    },
+    {
+      "id": "cult-of-the-lamb:doctrines:belief-in-absolution-trait",
+      "game": "cult-of-the-lamb",
+      "kind": "doctrines",
+      "slug": "belief-in-absolution-trait",
+      "name": "Belief in Absolution Trait",
+      "description": "[[icon:icon_FaithUp]] Freedom above all else. Every day that begins without anyone in prison, gain +10 Faith.",
+      "icon": "/images/games/cult-of-the-lamb/doctrines/belief-in-absolution-trait.webp",
+      "category": "Law & Order",
+      "stats": {
+        "tier": 7
+      },
+      "gameVersion": "1.5.26.1059",
+      "verifiedAt": "2026-11-22"
+    },
+    {
+      "id": "cult-of-the-lamb:doctrines:brainwashing-ritual",
+      "game": "cult-of-the-lamb",
+      "kind": "doctrines",
+      "slug": "brainwashing-ritual",
+      "name": "Brainwashing Ritual",
+      "description": "Perform a Ritual at your Temple that brainwashes all your Followers. Faith will be locked at full for 2 days.",
+      "icon": "/images/games/cult-of-the-lamb/doctrines/brainwashing-ritual.webp",
+      "gameVersion": "1.5.26.1059",
+      "verifiedAt": "2026-11-22"
+    },
+    {
+      "id": "cult-of-the-lamb:doctrines:allow-the-crown-to-consume-a-follower-in-return-for-a-divine-inspiration",
+      "game": "cult-of-the-lamb",
+      "kind": "doctrines",
+      "slug": "allow-the-crown-to-consume-a-follower-in-return-for-a-divine-inspiration",
+      "name": "Allow the Crown to consume a Follower in return for a Divine Inspiration.",
+      "description": "Consume Follower",
+      "icon": "/images/games/cult-of-the-lamb/doctrines/allow-the-crown-to-consume-a-follower-in-return-for-a-divine-inspiration.webp",
+      "gameVersion": "1.5.26.1059",
+      "verifiedAt": "2026-11-22"
+    },
+    {
+      "id": "cult-of-the-lamb:doctrines:read-mind",
+      "game": "cult-of-the-lamb",
+      "kind": "doctrines",
+      "slug": "read-mind",
+      "name": "Read Mind",
+      "description": "Interact with Followers to read their thoughts, as well as see how hungry, tired or sick they are.",
+      "icon": "/images/games/cult-of-the-lamb/doctrines/read-mind.webp",
+      "gameVersion": "1.5.26.1059",
+      "verifiedAt": "2026-11-22"
+    },
+    {
+      "id": "cult-of-the-lamb:doctrines:bonfire-ritual",
+      "game": "cult-of-the-lamb",
+      "kind": "doctrines",
+      "slug": "bonfire-ritual",
+      "name": "Bonfire Ritual",
+      "description": "Dance around the flame to increase the Cult's faith.",
+      "icon": "/images/games/cult-of-the-lamb/doctrines/bonfire-ritual.webp",
+      "gameVersion": "1.5.26.1059",
+      "verifiedAt": "2026-11-22"
+    },
+    {
+      "id": "cult-of-the-lamb:doctrines:solstice-lights",
+      "game": "cult-of-the-lamb",
+      "kind": "doctrines",
+      "slug": "solstice-lights",
+      "name": "Solstice Lights",
+      "description": "Light the dark, illuminate the cold. Warmth will be locked at full for a day.",
+      "icon": "/images/games/cult-of-the-lamb/doctrines/solstice-lights.webp",
+      "gameVersion": "1.5.26.1059",
+      "verifiedAt": "2026-11-22"
+    },
+    {
+      "id": "cult-of-the-lamb:doctrines:midwinter-celebration",
+      "game": "cult-of-the-lamb",
+      "kind": "doctrines",
+      "slug": "midwinter-celebration",
+      "name": "Midwinter Celebration",
+      "description": "Heal all freezing and ill Followers with a celebration!\nCan only be performed once per winter during longest night.",
+      "icon": "/images/games/cult-of-the-lamb/doctrines/midwinter-celebration.webp",
+      "gameVersion": "1.5.26.1059",
+      "verifiedAt": "2026-11-22"
+    },
+    {
+      "id": "cult-of-the-lamb:doctrines:ritual-of-full-hearth",
+      "game": "cult-of-the-lamb",
+      "kind": "doctrines",
+      "slug": "ritual-of-full-hearth",
+      "name": "Ritual of Full Hearth",
+      "description": "The Rotburn Furnace will begin each winter already full.",
+      "icon": "/images/games/cult-of-the-lamb/doctrines/ritual-of-full-hearth.webp",
+      "gameVersion": "1.5.26.1059",
+      "verifiedAt": "2026-11-22"
+    },
+    {
+      "id": "cult-of-the-lamb:doctrines:snowplower-trait",
+      "game": "cult-of-the-lamb",
+      "kind": "doctrines",
+      "slug": "snowplower-trait",
+      "name": "Snowplower Trait",
+      "description": "Followers will work during blizzards.",
+      "icon": "/images/games/cult-of-the-lamb/doctrines/snowplower-trait.webp",
+      "category": "Winter",
+      "stats": {
+        "tier": 4
+      },
+      "gameVersion": "1.5.26.1059",
+      "verifiedAt": "2026-11-22"
+    },
+    {
+      "id": "cult-of-the-lamb:doctrines:thick-skinned-trait",
+      "game": "cult-of-the-lamb",
+      "kind": "doctrines",
+      "slug": "thick-skinned-trait",
+      "name": "Thick Skinned Trait",
+      "description": "Followers will not freeze during blizzards.",
+      "icon": "/images/games/cult-of-the-lamb/doctrines/thick-skinned-trait.webp",
+      "category": "Winter",
+      "stats": {
+        "tier": 5
+      },
+      "gameVersion": "1.5.26.1059",
+      "verifiedAt": "2026-11-22"
+    },
+    {
+      "id": "cult-of-the-lamb:doctrines:ritual-of-empty-earth",
+      "game": "cult-of-the-lamb",
+      "kind": "doctrines",
+      "slug": "ritual-of-empty-earth",
+      "name": "Ritual of Empty Earth",
+      "description": "Rotburn may be found in other dungeons.",
+      "icon": "/images/games/cult-of-the-lamb/doctrines/ritual-of-empty-earth.webp",
+      "gameVersion": "1.5.26.1059",
+      "verifiedAt": "2026-11-22"
+    },
+    {
+      "id": "cult-of-the-lamb:doctrines:unmarry",
+      "game": "cult-of-the-lamb",
+      "kind": "doctrines",
+      "slug": "unmarry",
+      "name": "Unmarry",
+      "description": "End the marriage between you and a spouse.",
+      "icon": "/images/games/cult-of-the-lamb/doctrines/unmarry.webp",
+      "gameVersion": "1.5.26.1059",
+      "verifiedAt": "2026-11-22"
+    },
+    {
+      "id": "cult-of-the-lamb:doctrines:bonfire-ritual-ii",
+      "game": "cult-of-the-lamb",
+      "kind": "doctrines",
+      "slug": "bonfire-ritual-ii",
+      "name": "Bonfire Ritual II",
+      "description": "Dance around the flame to increase the Cult's faith.\nLocks Cult Warmth at full for 1 day",
+      "gameVersion": "1.5.26.1059",
+      "verifiedAt": "2026-11-22"
+    },
+    {
+      "id": "cult-of-the-lamb:doctrines:heal-the-decay",
+      "game": "cult-of-the-lamb",
+      "kind": "doctrines",
+      "slug": "heal-the-decay",
+      "name": "Heal the Decay",
+      "description": "Gain the ability to remove the Rotten Trait from Followers at the Healing Bay.",
+      "icon": "/images/games/cult-of-the-lamb/doctrines/heal-the-decay.webp",
+      "category": "Winter",
+      "stats": {
+        "tier": 3
+      },
+      "gameVersion": "1.5.26.1059",
+      "verifiedAt": "2026-11-22"
+    },
+    {
+      "id": "cult-of-the-lamb:doctrines:warming-touch",
+      "game": "cult-of-the-lamb",
+      "kind": "doctrines",
+      "slug": "warming-touch",
+      "name": "Warming Touch",
+      "description": "Gain the ability to thaw frozen Followers with your touch.",
+      "icon": "/images/games/cult-of-the-lamb/doctrines/warming-touch.webp",
+      "gameVersion": "1.5.26.1059",
+      "verifiedAt": "2026-11-22"
+    }
+  ]
+}

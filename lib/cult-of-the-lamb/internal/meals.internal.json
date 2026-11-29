@@ -1,0 +1,1178 @@
+{
+  "kind": "meals",
+  "version": "1.0.0",
+  "counts": {
+    "sourceRows": 25,
+    "auxRows": 0,
+    "entities": 25,
+    "unresolved": 0,
+    "skipped": 0,
+    "merged": 25
+  },
+  "rows": [
+    {
+      "slug": "paltry-pumpkin-soup",
+      "id": "cult-of-the-lamb:meals:paltry-pumpkin-soup",
+      "name": "Paltry Pumpkin Soup",
+      "source_tables": [
+        "meals"
+      ],
+      "data_id": 32,
+      "origin_kind": null,
+      "zh": {
+        "name": "低劣南瓜汤",
+        "description": "蔬菜制作而成的健康餐点",
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "meals",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 32,
+        "enum_member": "MEAL",
+        "name_en": "Paltry Pumpkin Soup",
+        "name_zh": "低劣南瓜汤",
+        "desc_en": "A healthy meal of vegetables.",
+        "desc_zh": "蔬菜制作而成的健康餐点",
+        "icon_id": "Meal",
+        "food_satiation": null,
+        "source_table": "items",
+        "loc_key": "CookingData/MEAL/Name",
+        "recipe": [
+          [
+            {
+              "item": "PUMPKIN",
+              "quantity": 4
+            }
+          ]
+        ],
+        "recipe_variant_count": 1
+      }
+    },
+    {
+      "slug": "grassy-gruel",
+      "id": "cult-of-the-lamb:meals:grassy-gruel",
+      "name": "Grassy Gruel",
+      "source_tables": [
+        "meals"
+      ],
+      "data_id": 57,
+      "origin_kind": null,
+      "zh": {
+        "name": "青草稀粥",
+        "description": "总比没得吃好",
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "meals",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 57,
+        "enum_member": "MEAL_GRASS",
+        "name_en": "Grassy Gruel",
+        "name_zh": "青草稀粥",
+        "desc_en": "Better than nothing.",
+        "desc_zh": "总比没得吃好",
+        "icon_id": "Meal_Grass",
+        "food_satiation": null,
+        "source_table": "items",
+        "loc_key": "CookingData/MEAL_GRASS/Name",
+        "recipe": [
+          [
+            {
+              "item": "GRASS",
+              "quantity": 5
+            }
+          ]
+        ],
+        "recipe_variant_count": 1
+      }
+    },
+    {
+      "slug": "hearty-meat-broth",
+      "id": "cult-of-the-lamb:meals:hearty-meat-broth",
+      "name": "Hearty Meat Broth",
+      "source_tables": [
+        "meals"
+      ],
+      "data_id": 58,
+      "origin_kind": null,
+      "zh": {
+        "name": "丰盛肉汤",
+        "description": "饱足感十足的肉食餐点",
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "meals",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 58,
+        "enum_member": "MEAL_MEAT",
+        "name_en": "Hearty Meat Broth",
+        "name_zh": "丰盛肉汤",
+        "desc_en": "A filling, carnivorous affair.",
+        "desc_zh": "饱足感十足的肉食餐点",
+        "icon_id": "Meal Good",
+        "food_satiation": 75,
+        "source_table": "items",
+        "loc_key": "CookingData/MEAL_MEAT/Name",
+        "recipe": [
+          [
+            {
+              "item": "MEAT",
+              "quantity": 2
+            }
+          ]
+        ],
+        "recipe_variant_count": 1
+      }
+    },
+    {
+      "slug": "splendid-vegetable-feast",
+      "id": "cult-of-the-lamb:meals:splendid-vegetable-feast",
+      "name": "Splendid Vegetable Feast",
+      "source_tables": [
+        "meals"
+      ],
+      "data_id": 59,
+      "origin_kind": null,
+      "zh": {
+        "name": "丰盛蔬食盛宴",
+        "description": "极致的美味飨宴！",
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "meals",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 59,
+        "enum_member": "MEAL_GREAT",
+        "name_en": "Splendid Vegetable Feast",
+        "name_zh": "丰盛蔬食盛宴",
+        "desc_en": "A divine culinary experience!",
+        "desc_zh": "极致的美味飨宴！",
+        "icon_id": "Meal_Great",
+        "food_satiation": 100,
+        "source_table": "items",
+        "loc_key": "CookingData/MEAL_GREAT/Name",
+        "recipe": [
+          [
+            {
+              "item": "BEETROOT",
+              "quantity": 6
+            },
+            {
+              "item": "PUMPKIN",
+              "quantity": 2
+            },
+            {
+              "item": "CAULIFLOWER",
+              "quantity": 2
+            }
+          ]
+        ],
+        "recipe_variant_count": 1
+      }
+    },
+    {
+      "slug": "tasty-fish-meal",
+      "id": "cult-of-the-lamb:meals:tasty-fish-meal",
+      "name": "Tasty Fish Meal",
+      "source_tables": [
+        "meals"
+      ],
+      "data_id": 60,
+      "origin_kind": null,
+      "zh": {
+        "name": "可口鱼餐",
+        "description": "用心制作且令人满足的料理",
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "meals",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 60,
+        "enum_member": "MEAL_GOOD_FISH",
+        "name_en": "Tasty Fish Meal",
+        "name_zh": "可口鱼餐",
+        "desc_en": "A satisfying dish, made with care.",
+        "desc_zh": "用心制作且令人满足的料理",
+        "icon_id": "Meal_Good_Fish",
+        "food_satiation": 75,
+        "source_table": "items",
+        "loc_key": "CookingData/MEAL_GOOD_FISH/Name",
+        "recipe": [
+          [
+            {
+              "item": "FISH",
+              "quantity": 3
+            }
+          ]
+        ],
+        "recipe_variant_count": 1
+      }
+    },
+    {
+      "slug": "minced-follower-meat",
+      "id": "cult-of-the-lamb:meals:minced-follower-meat",
+      "name": "Minced Follower Meat",
+      "source_tables": [
+        "meals"
+      ],
+      "data_id": 65,
+      "origin_kind": null,
+      "zh": {
+        "name": "教徒绞肉",
+        "description": "使用教徒的肉制作而成的餐点",
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "meals",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 65,
+        "enum_member": "MEAL_FOLLOWER_MEAT",
+        "name_en": "Minced Follower Meat",
+        "name_zh": "教徒绞肉",
+        "desc_en": "A dish made of the flesh of fellow Cult members.",
+        "desc_zh": "使用教徒的肉制作而成的餐点",
+        "icon_id": "Meal_Follower_Meat",
+        "food_satiation": null,
+        "source_table": "items",
+        "loc_key": "CookingData/MEAL_FOLLOWER_MEAT/Name",
+        "recipe": [
+          [
+            {
+              "item": "FOLLOWER_MEAT",
+              "quantity": 3
+            },
+            {
+              "item": "BONE",
+              "quantity": 5
+            }
+          ]
+        ],
+        "recipe_variant_count": 1
+      }
+    },
+    {
+      "slug": "bowl-of-poop",
+      "id": "cult-of-the-lamb:meals:bowl-of-poop",
+      "name": "Bowl of Poop",
+      "source_tables": [
+        "meals"
+      ],
+      "data_id": 69,
+      "origin_kind": null,
+      "zh": {
+        "name": "便便碗",
+        "description": "使用粪便制作成的“餐点”……",
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "meals",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 69,
+        "enum_member": "MEAL_POOP",
+        "name_en": "Bowl of Poop",
+        "name_zh": "便便碗",
+        "desc_en": "A \"meal\" made of excrement...",
+        "desc_zh": "使用粪便制作成的“餐点”……",
+        "icon_id": "Meal_Poop",
+        "food_satiation": null,
+        "source_table": "items",
+        "loc_key": "CookingData/MEAL_POOP/Name",
+        "recipe": [
+          [
+            {
+              "item": "POOP",
+              "quantity": 3
+            }
+          ]
+        ],
+        "recipe_variant_count": 1
+      }
+    },
+    {
+      "slug": "mushroom-meal",
+      "id": "cult-of-the-lamb:meals:mushroom-meal",
+      "name": "Mushroom Meal",
+      "source_tables": [
+        "meals"
+      ],
+      "data_id": 80,
+      "origin_kind": null,
+      "zh": {
+        "name": "蘑菇餐",
+        "description": "煎蘑菇，希望没有毒。",
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "meals",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 80,
+        "enum_member": "MEAL_MUSHROOMS",
+        "name_en": "Mushroom Meal",
+        "name_zh": "蘑菇餐",
+        "desc_en": "Sauteed mushrooms, hopefully not poisonous.",
+        "desc_zh": "煎蘑菇，希望没有毒。",
+        "icon_id": "Meal_Great",
+        "food_satiation": null,
+        "source_table": "items",
+        "loc_key": "CookingData/MEAL_MUSHROOMS/Name",
+        "recipe": null,
+        "recipe_variant_count": null
+      }
+    },
+    {
+      "slug": "delicious-fish-feast",
+      "id": "cult-of-the-lamb:meals:delicious-fish-feast",
+      "name": "Delicious Fish Feast",
+      "source_tables": [
+        "meals"
+      ],
+      "data_id": 99,
+      "origin_kind": null,
+      "zh": {
+        "name": "美味鱼盛宴",
+        "description": "以味鲜浓郁的食材完美烹煮而成",
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "meals",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 99,
+        "enum_member": "MEAL_GREAT_FISH",
+        "name_en": "Delicious Fish Feast",
+        "name_zh": "美味鱼盛宴",
+        "desc_en": "Rich ingredients, perfectly prepared.",
+        "desc_zh": "以味鲜浓郁的食材完美烹煮而成",
+        "icon_id": "Meal_Great_Fish",
+        "food_satiation": 100,
+        "source_table": "items",
+        "loc_key": "CookingData/MEAL_GREAT_FISH/Name",
+        "recipe": [
+          [
+            {
+              "item": "FISH_SQUID",
+              "quantity": 1
+            },
+            {
+              "item": "FISH_OCTOPUS",
+              "quantity": 1
+            },
+            {
+              "item": "FISH_BLOWFISH",
+              "quantity": 1
+            },
+            {
+              "item": "FISH_SWORDFISH",
+              "quantity": 1
+            }
+          ]
+        ],
+        "recipe_variant_count": 1
+      }
+    },
+    {
+      "slug": "pungent-fish-stew",
+      "id": "cult-of-the-lamb:meals:pungent-fish-stew",
+      "name": "Pungent Fish Stew",
+      "source_tables": [
+        "meals"
+      ],
+      "data_id": 100,
+      "origin_kind": null,
+      "zh": {
+        "name": "辛辣炖鱼",
+        "description": "尝起来比外表可口",
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "meals",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 100,
+        "enum_member": "MEAL_BAD_FISH",
+        "name_en": "Pungent Fish Stew",
+        "name_zh": "辛辣炖鱼",
+        "desc_en": "Tastes better than it looks.",
+        "desc_zh": "尝起来比外表可口",
+        "icon_id": "Meal_Bad_Fish",
+        "food_satiation": null,
+        "source_table": "items",
+        "loc_key": "CookingData/MEAL_BAD_FISH/Name",
+        "recipe": [
+          [
+            {
+              "item": "FISH_SMALL",
+              "quantity": 3
+            }
+          ]
+        ],
+        "recipe_variant_count": 1
+      }
+    },
+    {
+      "slug": "basic-berry-bowl",
+      "id": "cult-of-the-lamb:meals:basic-berry-bowl",
+      "name": "Basic Berry Bowl",
+      "source_tables": [
+        "meals"
+      ],
+      "data_id": 106,
+      "origin_kind": null,
+      "zh": {
+        "name": "基本莓果碗",
+        "description": "以莓果制作的简餐",
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "meals",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 106,
+        "enum_member": "MEAL_BERRIES",
+        "name_en": "Basic Berry Bowl",
+        "name_zh": "基本莓果碗",
+        "desc_en": "Simple meal made from berries.",
+        "desc_zh": "以莓果制作的简餐",
+        "icon_id": "Meal_Berries",
+        "food_satiation": null,
+        "source_table": "items",
+        "loc_key": "CookingData/MEAL_BERRIES/Name",
+        "recipe": [
+          [
+            {
+              "item": "BERRY",
+              "quantity": 6
+            }
+          ]
+        ],
+        "recipe_variant_count": 1
+      }
+    },
+    {
+      "slug": "cheery-cauliflower-chowder",
+      "id": "cult-of-the-lamb:meals:cheery-cauliflower-chowder",
+      "name": "Cheery Cauliflower Chowder",
+      "source_tables": [
+        "meals"
+      ],
+      "data_id": 107,
+      "origin_kind": null,
+      "zh": {
+        "name": "愉快白花椰菜巧达浓汤",
+        "description": "美味的蔬食料理",
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "meals",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 107,
+        "enum_member": "MEAL_MEDIUM_VEG",
+        "name_en": "Cheery Cauliflower Chowder",
+        "name_zh": "愉快白花椰菜巧达浓汤",
+        "desc_en": "Tasty veggie dish.",
+        "desc_zh": "美味的蔬食料理",
+        "icon_id": "Meal_Medium_Veg",
+        "food_satiation": 75,
+        "source_table": "items",
+        "loc_key": "CookingData/MEAL_MEDIUM_VEG/Name",
+        "recipe": [
+          [
+            {
+              "item": "CAULIFLOWER",
+              "quantity": 4
+            }
+          ]
+        ],
+        "recipe_variant_count": 1
+      }
+    },
+    {
+      "slug": "meager-mixed-meal",
+      "id": "cult-of-the-lamb:meals:meager-mixed-meal",
+      "name": "Meager Mixed Meal",
+      "source_tables": [
+        "meals"
+      ],
+      "data_id": 108,
+      "origin_kind": null,
+      "zh": {
+        "name": "粗劣什锦餐",
+        "description": "不好吃",
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "meals",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 108,
+        "enum_member": "MEAL_BAD_MIXED",
+        "name_en": "Meager Mixed Meal",
+        "name_zh": "粗劣什锦餐",
+        "desc_en": "Not great.",
+        "desc_zh": "不好吃",
+        "icon_id": "Meal_Bad_Mixed",
+        "food_satiation": null,
+        "source_table": "items",
+        "loc_key": "CookingData/MEAL_BAD_MIXED/Name",
+        "recipe": [
+          [
+            {
+              "item": "BERRY",
+              "quantity": 4
+            },
+            {
+              "item": "FISH_SMALL",
+              "quantity": 2
+            },
+            {
+              "item": "MEAT_MORSEL",
+              "quantity": 2
+            }
+          ]
+        ],
+        "recipe_variant_count": 1
+      }
+    },
+    {
+      "slug": "modest-mixed-meal",
+      "id": "cult-of-the-lamb:meals:modest-mixed-meal",
+      "name": "Modest Mixed Meal",
+      "source_tables": [
+        "meals"
+      ],
+      "data_id": 109,
+      "origin_kind": null,
+      "zh": {
+        "name": "朴实什锦餐",
+        "description": "尝起来比外表可口",
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "meals",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 109,
+        "enum_member": "MEAL_MEDIUM_MIXED",
+        "name_en": "Modest Mixed Meal",
+        "name_zh": "朴实什锦餐",
+        "desc_en": "Tastes better than it looks.",
+        "desc_zh": "尝起来比外表可口",
+        "icon_id": "Meal_Medium_Mixed",
+        "food_satiation": 75,
+        "source_table": "items",
+        "loc_key": "CookingData/MEAL_MEDIUM_MIXED/Name",
+        "recipe": [
+          [
+            {
+              "item": "PUMPKIN",
+              "quantity": 4
+            },
+            {
+              "item": "FISH",
+              "quantity": 2
+            },
+            {
+              "item": "MEAT",
+              "quantity": 2
+            }
+          ]
+        ],
+        "recipe_variant_count": 1
+      }
+    },
+    {
+      "slug": "magnificent-mixed-meal",
+      "id": "cult-of-the-lamb:meals:magnificent-mixed-meal",
+      "name": "Magnificent Mixed Meal",
+      "source_tables": [
+        "meals"
+      ],
+      "data_id": 110,
+      "origin_kind": null,
+      "zh": {
+        "name": "豪华什锦餐",
+        "description": "使用多种顶级食材制作成的可口餐点",
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "meals",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 110,
+        "enum_member": "MEAL_GREAT_MIXED",
+        "name_en": "Magnificent Mixed Meal",
+        "name_zh": "豪华什锦餐",
+        "desc_en": "A fine meal made from the very best mixed ingredients.",
+        "desc_zh": "使用多种顶级食材制作成的可口餐点",
+        "icon_id": "Meal_Great_Mixed",
+        "food_satiation": 100,
+        "source_table": "items",
+        "loc_key": "CookingData/MEAL_GREAT_MIXED/Name",
+        "recipe": [
+          [
+            {
+              "item": "BEETROOT",
+              "quantity": 4
+            },
+            {
+              "item": "FISH_BIG",
+              "quantity": 2
+            },
+            {
+              "item": "MEAT",
+              "quantity": 2
+            }
+          ]
+        ],
+        "recipe_variant_count": 1
+      }
+    },
+    {
+      "slug": "deadly-dish",
+      "id": "cult-of-the-lamb:meals:deadly-dish",
+      "name": "Deadly Dish",
+      "source_tables": [
+        "meals"
+      ],
+      "data_id": 111,
+      "origin_kind": null,
+      "zh": {
+        "name": "夺命餐",
+        "description": "邪恶无比的食材组合",
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "meals",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 111,
+        "enum_member": "MEAL_DEADLY",
+        "name_en": "Deadly Dish",
+        "name_zh": "夺命餐",
+        "desc_en": "A truly vile concoction.",
+        "desc_zh": "邪恶无比的食材组合",
+        "icon_id": "Meal_Deadly",
+        "food_satiation": null,
+        "source_table": "items",
+        "loc_key": "CookingData/MEAL_DEADLY/Name",
+        "recipe": [
+          [
+            {
+              "item": "FOLLOWER_MEAT",
+              "quantity": 1
+            },
+            {
+              "item": "POOP",
+              "quantity": 1
+            },
+            {
+              "item": "GRASS",
+              "quantity": 1
+            }
+          ]
+        ],
+        "recipe_variant_count": 1
+      }
+    },
+    {
+      "slug": "stringy-meat-gruel",
+      "id": "cult-of-the-lamb:meals:stringy-meat-gruel",
+      "name": "Stringy Meat Gruel",
+      "source_tables": [
+        "meals"
+      ],
+      "data_id": 112,
+      "origin_kind": null,
+      "zh": {
+        "name": "粘稠肉肉稀粥",
+        "description": "以剩肉制成",
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "meals",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 112,
+        "enum_member": "MEAL_BAD_MEAT",
+        "name_en": "Stringy Meat Gruel",
+        "name_zh": "粘稠肉肉稀粥",
+        "desc_en": "Made from scraps.",
+        "desc_zh": "以剩肉制成",
+        "icon_id": "Meal_Bad_Meat",
+        "food_satiation": null,
+        "source_table": "items",
+        "loc_key": "CookingData/MEAL_BAD_MEAT/Name",
+        "recipe": [
+          [
+            {
+              "item": "MEAT_MORSEL",
+              "quantity": 3
+            }
+          ]
+        ],
+        "recipe_variant_count": 1
+      }
+    },
+    {
+      "slug": "mighty-meat-feast",
+      "id": "cult-of-the-lamb:meals:mighty-meat-feast",
+      "name": "Mighty Meat Feast",
+      "source_tables": [
+        "meals"
+      ],
+      "data_id": 113,
+      "origin_kind": null,
+      "zh": {
+        "name": "美味肉肉盛宴",
+        "description": "美味多汁的大块肉餐",
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "meals",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 113,
+        "enum_member": "MEAL_GREAT_MEAT",
+        "name_en": "Mighty Meat Feast",
+        "name_zh": "美味肉肉盛宴",
+        "desc_en": "Great hunks of juicy meat.",
+        "desc_zh": "美味多汁的大块肉餐",
+        "icon_id": "Meal_Great_Meat",
+        "food_satiation": 100,
+        "source_table": "items",
+        "loc_key": "CookingData/MEAL_GREAT_MEAT/Name",
+        "recipe": [
+          [
+            {
+              "item": "MEAT",
+              "quantity": 4
+            },
+            {
+              "item": "FISH_CRAB",
+              "quantity": 1
+            },
+            {
+              "item": "FISH_LOBSTER",
+              "quantity": 1
+            }
+          ]
+        ],
+        "recipe_variant_count": 1
+      }
+    },
+    {
+      "slug": "burnt-meal",
+      "id": "cult-of-the-lamb:meals:burnt-meal",
+      "name": "Burnt Meal",
+      "source_tables": [
+        "meals"
+      ],
+      "data_id": 115,
+      "origin_kind": null,
+      "zh": {
+        "name": "烧糊餐点",
+        "description": "调出了糊味。",
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "meals",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 115,
+        "enum_member": "MEAL_BURNED",
+        "name_en": "Burnt Meal",
+        "name_zh": "烧糊餐点",
+        "desc_en": "Seasoned with flames.",
+        "desc_zh": "调出了糊味。",
+        "icon_id": null,
+        "food_satiation": null,
+        "source_table": "items",
+        "loc_key": "CookingData/MEAL_BURNED/Name",
+        "recipe": null,
+        "recipe_variant_count": null,
+        "icon_missing_reason": "not_in_icon_mapping",
+        "icon_note": "菜品图标只来自 InventoryIconMapping（与 items 表同一条链）；该菜品对应的 enum=115 没有映射记录，游戏内落到 `image.color = Color.magenta` 洋红占位"
+      }
+    },
+    {
+      "slug": "hot-chilli-mash",
+      "id": "cult-of-the-lamb:meals:hot-chilli-mash",
+      "name": "Hot Chilli Mash",
+      "source_tables": [
+        "meals"
+      ],
+      "data_id": 134,
+      "origin_kind": null,
+      "zh": {
+        "name": "辣椒泥",
+        "description": "小心，这个很辣！",
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "meals",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 134,
+        "enum_member": "MEAL_SPICY",
+        "name_en": "Hot Chilli Mash",
+        "name_zh": "辣椒泥",
+        "desc_en": "Be careful, it's spicy!",
+        "desc_zh": "小心，这个很辣！",
+        "icon_id": "Meal_Spicy",
+        "food_satiation": 75,
+        "source_table": "items",
+        "loc_key": "CookingData/MEAL_SPICY/Name",
+        "recipe": [
+          [
+            {
+              "item": "CHILLI",
+              "quantity": 5
+            }
+          ]
+        ],
+        "recipe_variant_count": 1
+      }
+    },
+    {
+      "slug": "egg-meal",
+      "id": "cult-of-the-lamb:meals:egg-meal",
+      "name": "Egg Meal",
+      "source_tables": [
+        "meals"
+      ],
+      "data_id": 161,
+      "origin_kind": null,
+      "zh": {
+        "name": "蛋蛋餐",
+        "description": "新鲜美味的蛋制成的餐点。",
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "meals",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 161,
+        "enum_member": "MEAL_EGG",
+        "name_en": "Egg Meal",
+        "name_zh": "蛋蛋餐",
+        "desc_en": "A meal made from a delicious fresh egg.",
+        "desc_zh": "新鲜美味的蛋制成的餐点。",
+        "icon_id": "Meal_Egg",
+        "food_satiation": 100,
+        "source_table": "items",
+        "loc_key": "CookingData/MEAL_EGG/Name",
+        "recipe": [
+          [
+            {
+              "item": "YOLK",
+              "quantity": 1
+            }
+          ]
+        ],
+        "recipe_variant_count": 1
+      }
+    },
+    {
+      "slug": "snow-fruit-sundae",
+      "id": "cult-of-the-lamb:meals:snow-fruit-sundae",
+      "name": "Snow Fruit Sundae",
+      "source_tables": [
+        "meals"
+      ],
+      "data_id": 171,
+      "origin_kind": null,
+      "zh": {
+        "name": "雪果圣代",
+        "description": "香浓的奶油甜品。",
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "meals",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 171,
+        "enum_member": "MEAL_SNOW_FRUIT",
+        "name_en": "Snow Fruit Sundae",
+        "name_zh": "雪果圣代",
+        "desc_en": "A sweet, creamy treat.",
+        "desc_zh": "香浓的奶油甜品。",
+        "icon_id": "Meal_SnowFruit",
+        "food_satiation": 100,
+        "source_table": "items",
+        "loc_key": "CookingData/MEAL_SNOW_FRUIT/Name",
+        "recipe": [
+          [
+            {
+              "item": "SNOW_FRUIT",
+              "quantity": 1
+            }
+          ]
+        ],
+        "recipe_variant_count": 1
+      }
+    },
+    {
+      "slug": "spoiled-milk-curd",
+      "id": "cult-of-the-lamb:meals:spoiled-milk-curd",
+      "name": "Spoiled Milk Curd",
+      "source_tables": [
+        "meals"
+      ],
+      "data_id": 198,
+      "origin_kind": null,
+      "zh": {
+        "name": "变质奶豆腐",
+        "description": "一大块，酸酸的。",
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "meals",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 198,
+        "enum_member": "MEAL_MILK_BAD",
+        "name_en": "Spoiled Milk Curd",
+        "name_zh": "变质奶豆腐",
+        "desc_en": "Chunky and sour.",
+        "desc_zh": "一大块，酸酸的。",
+        "icon_id": "MealMilkBad",
+        "food_satiation": null,
+        "source_table": "items",
+        "loc_key": "CookingData/MEAL_MILK_BAD/Name",
+        "recipe": [
+          [
+            {
+              "item": "MILK",
+              "quantity": 1
+            }
+          ]
+        ],
+        "recipe_variant_count": 1
+      }
+    },
+    {
+      "slug": "cheese-fondue",
+      "id": "cult-of-the-lamb:meals:cheese-fondue",
+      "name": "Cheese Fondue",
+      "source_tables": [
+        "meals"
+      ],
+      "data_id": 199,
+      "origin_kind": null,
+      "zh": {
+        "name": "芝士奶酪锅",
+        "description": "最适合大家分着吃。",
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "meals",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 199,
+        "enum_member": "MEAL_MILK_GOOD",
+        "name_en": "Cheese Fondue",
+        "name_zh": "芝士奶酪锅",
+        "desc_en": "Perfect for sharing.",
+        "desc_zh": "最适合大家分着吃。",
+        "icon_id": "MealMilkGood",
+        "food_satiation": 75,
+        "source_table": "items",
+        "loc_key": "CookingData/MEAL_MILK_GOOD/Name",
+        "recipe": [
+          [
+            {
+              "item": "MILK",
+              "quantity": 1
+            },
+            {
+              "item": "PUMPKIN",
+              "quantity": 3
+            }
+          ]
+        ],
+        "recipe_variant_count": 1
+      }
+    },
+    {
+      "slug": "shepherds-pie",
+      "id": "cult-of-the-lamb:meals:shepherds-pie",
+      "name": "Shepherd's Pie",
+      "source_tables": [
+        "meals"
+      ],
+      "data_id": 200,
+      "origin_kind": null,
+      "zh": {
+        "name": "牧者奶派",
+        "description": "牧者的餐食。",
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "meals",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 200,
+        "enum_member": "MEAL_MILK_GREAT",
+        "name_en": "Shepherd's Pie",
+        "name_zh": "牧者奶派",
+        "desc_en": "A meal made for shepherds.",
+        "desc_zh": "牧者的餐食。",
+        "icon_id": "MealMilkGreat",
+        "food_satiation": 100,
+        "source_table": "items",
+        "loc_key": "CookingData/MEAL_MILK_GREAT/Name",
+        "recipe": [
+          [
+            {
+              "item": "MILK",
+              "quantity": 1
+            },
+            {
+              "item": "CAULIFLOWER",
+              "quantity": 3
+            },
+            {
+              "item": "BEETROOT",
+              "quantity": 3
+            }
+          ]
+        ],
+        "recipe_variant_count": 1
+      }
+    }
+  ]
+}

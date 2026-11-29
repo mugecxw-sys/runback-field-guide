@@ -1,0 +1,79 @@
+{
+  "note": "token → items 实体（按 enum_member / icon_id 归一化精确匹配；null 表示无对应物品）",
+  "resolved": 15,
+  "tokens": {
+    "icon_blackgold": {
+      "slug": "coin",
+      "name": "Coin"
+    },
+    "icon_blackSoul": null,
+    "icon_BlueHeart": {
+      "slug": "blue-heart",
+      "name": "Blue Heart"
+    },
+    "icon_CrystalDoctrineStone": {
+      "slug": "forgotten-commandment-stone",
+      "name": "Forgotten Commandment Stone"
+    },
+    "icon_DoctrineStone": {
+      "slug": "commandment-stone-fragment",
+      "name": "Commandment Stone Fragment"
+    },
+    "icon_FaithDown": null,
+    "icon_FaithUp": null,
+    "icon_Freezing": null,
+    "icon_GoldRefined": {
+      "slug": "gold-bars",
+      "name": "Gold Bars"
+    },
+    "icon_HalfBlueHeart": {
+      "slug": "half-blue-heart",
+      "name": "Half Blue Heart"
+    },
+    "icon_HalfRedHeart": null,
+    "icon_LightningShard": {
+      "slug": "charged-shard",
+      "name": "Charged Shard"
+    },
+    "icon_LogRefined": {
+      "slug": "wooden-planks",
+      "name": "Wooden Planks"
+    },
+    "icon_MagmaStone": {
+      "slug": "rotburn",
+      "name": "Rotburn"
+    },
+    "icon_Meal": null,
+    "icon_meat": {
+      "slug": "meat",
+      "name": "Meat"
+    },
+    "icon_Poop": {
+      "slug": "fertilizer",
+      "name": "Fertilizer"
+    },
+    "icon_RedHeart": {
+      "slug": "red-heart",
+      "name": "Red Heart"
+    },
+    "icon_SinDoctrine": null,
+    "icon_spirits": null,
+    "icon_stone": {
+      "slug": "stone",
+      "name": "Stone"
+    },
+    "icon_StoneRefined": {
+      "slug": "stone-blocks",
+      "name": "Stone Blocks"
+    },
+    "icon_UIHeartBlack": null,
+    "icon_UIHeartFire": null,
+    "icon_UIHeartHalfSpirit": null,
+    "icon_UIHeartIce": null,
+    "icon_UIHeartSpirit": null,
+    "icon_wood": {
+      "slug": "lumber",
+      "name": "Lumber"
+    }
+  }
+}

@@ -1,0 +1,1474 @@
+{
+  "game": "9-kings",
+  "verifiedAt": "2026-11-29",
+  "count": 163,
+  "items": [
+    {
+      "kind": "cards",
+      "slug": "archer",
+      "label": "Archer",
+      "sourceFile": "Archer__1306.png",
+      "width": 63,
+      "height": 49,
+      "targetRelPath": "public/images/games/9-kings/cards/archer.webp"
+    },
+    {
+      "kind": "cards",
+      "slug": "ballista",
+      "label": "Ballista",
+      "sourceFile": "Balista__1091.png",
+      "width": 63,
+      "height": 49,
+      "targetRelPath": "public/images/games/9-kings/cards/ballista.webp"
+    },
+    {
+      "kind": "cards",
+      "slug": "beacon",
+      "label": "Beacon",
+      "sourceFile": "Beacon__973.png",
+      "width": 63,
+      "height": 49,
+      "targetRelPath": "public/images/games/9-kings/cards/beacon.webp"
+    },
+    {
+      "kind": "cards",
+      "slug": "blacksmith",
+      "label": "Blacksmith",
+      "sourceFile": "Blacksmith__1309.png",
+      "width": 63,
+      "height": 48,
+      "targetRelPath": "public/images/games/9-kings/cards/blacksmith.webp"
+    },
+    {
+      "kind": "cards",
+      "slug": "boar",
+      "label": "Boar",
+      "sourceFile": "Boar__1287.png",
+      "width": 63,
+      "height": 49,
+      "targetRelPath": "public/images/games/9-kings/cards/boar.webp"
+    },
+    {
+      "kind": "cards",
+      "slug": "bomber",
+      "label": "Bomber",
+      "sourceFile": "Bomber__1039.png",
+      "width": 63,
+      "height": 49,
+      "targetRelPath": "public/images/games/9-kings/cards/bomber.webp"
+    },
+    {
+      "kind": "cards",
+      "slug": "carnage",
+      "label": "Carnage",
+      "sourceFile": "Carnage__1360.png",
+      "width": 63,
+      "height": 49,
+      "targetRelPath": "public/images/games/9-kings/cards/carnage.webp"
+    },
+    {
+      "kind": "cards",
+      "slug": "castle",
+      "label": "Castle",
+      "sourceFile": "Castle__901.png",
+      "width": 63,
+      "height": 49,
+      "targetRelPath": "public/images/games/9-kings/cards/castle.webp"
+    },
+    {
+      "kind": "cards",
+      "slug": "cauldron",
+      "label": "Cauldron",
+      "sourceFile": "Cauldron__1035.png",
+      "width": 63,
+      "height": 49,
+      "targetRelPath": "public/images/games/9-kings/cards/cauldron.webp"
+    },
+    {
+      "kind": "cards",
+      "slug": "cemetery",
+      "label": "Cemetery",
+      "sourceFile": "Cemetery__1061.png",
+      "width": 63,
+      "height": 49,
+      "targetRelPath": "public/images/games/9-kings/cards/cemetery.webp"
+    },
+    {
+      "kind": "cards",
+      "slug": "citadel",
+      "label": "Citadel",
+      "sourceFile": "Citadel__931.png",
+      "width": 63,
+      "height": 49,
+      "targetRelPath": "public/images/games/9-kings/cards/citadel.webp"
+    },
+    {
+      "kind": "cards",
+      "slug": "clone",
+      "label": "Clone",
+      "sourceFile": "Clone__1420.png",
+      "width": 63,
+      "height": 49,
+      "targetRelPath": "public/images/games/9-kings/cards/clone.webp"
+    },
+    {
+      "kind": "cards",
+      "slug": "combustion",
+      "label": "Combustion",
+      "sourceFile": "Combustion__1405.png",
+      "width": 63,
+      "height": 49,
+      "targetRelPath": "public/images/games/9-kings/cards/combustion.webp"
+    },
+    {
+      "kind": "cards",
+      "slug": "concabulator",
+      "label": "Concabulator",
+      "sourceFile": "Concabulator__915.png",
+      "width": 63,
+      "height": 49,
+      "targetRelPath": "public/images/games/9-kings/cards/concabulator.webp"
+    },
+    {
+      "kind": "cards",
+      "slug": "converter",
+      "label": "Converter",
+      "sourceFile": "Converter__1102.png",
+      "width": 63,
+      "height": 49,
+      "targetRelPath": "public/images/games/9-kings/cards/converter.webp"
+    },
+    {
+      "kind": "cards",
+      "slug": "defender",
+      "label": "Defender",
+      "sourceFile": "Splicer__923.png",
+      "width": 63,
+      "height": 49,
+      "targetRelPath": "public/images/games/9-kings/cards/defender.webp"
+    },
+    {
+      "kind": "cards",
+      "slug": "demons-altar",
+      "label": "Demon's Altar",
+      "sourceFile": "Demon_s_Altar__900.png",
+      "width": 63,
+      "height": 49,
+      "targetRelPath": "public/images/games/9-kings/cards/demons-altar.webp"
+    },
+    {
+      "kind": "cards",
+      "slug": "dispenser",
+      "label": "Dispenser",
+      "sourceFile": "Dispenser__1340.png",
+      "width": 63,
+      "height": 49,
+      "targetRelPath": "public/images/games/9-kings/cards/dispenser.webp"
+    },
+    {
+      "kind": "cards",
+      "slug": "earthworks",
+      "label": "Earthworks",
+      "sourceFile": "Earthworks__958.png",
+      "width": 63,
+      "height": 49,
+      "targetRelPath": "public/images/games/9-kings/cards/earthworks.webp"
+    },
+    {
+      "kind": "cards",
+      "slug": "elf",
+      "label": "Elf",
+      "sourceFile": "Elf__1234.png",
+      "width": 63,
+      "height": 49,
+      "targetRelPath": "public/images/games/9-kings/cards/elf.webp"
+    },
+    {
+      "kind": "cards",
+      "slug": "executioner",
+      "label": "Executioner",
+      "sourceFile": "Executioner__1023.png",
+      "width": 63,
+      "height": 49,
+      "targetRelPath": "public/images/games/9-kings/cards/executioner.webp"
+    },
+    {
+      "kind": "cards",
+      "slug": "farm",
+      "label": "Farm",
+      "sourceFile": "Farm__1062.png",
+      "width": 63,
+      "height": 49,
+      "targetRelPath": "public/images/games/9-kings/cards/farm.webp"
+    },
+    {
+      "kind": "cards",
+      "slug": "flametower",
+      "label": "Flametower",
+      "sourceFile": "Megaflail__1440.png",
+      "width": 63,
+      "height": 49,
+      "targetRelPath": "public/images/games/9-kings/cards/flametower.webp"
+    },
+    {
+      "kind": "cards",
+      "slug": "forest",
+      "label": "Forest",
+      "sourceFile": "Forest__1393.png",
+      "width": 63,
+      "height": 49,
+      "targetRelPath": "public/images/games/9-kings/cards/forest.webp"
+    },
+    {
+      "kind": "cards",
+      "slug": "imp",
+      "label": "Imp",
+      "sourceFile": "Imp__905.png",
+      "width": 63,
+      "height": 49,
+      "targetRelPath": "public/images/games/9-kings/cards/imp.webp"
+    },
+    {
+      "kind": "cards",
+      "slug": "lab-rat",
+      "label": "Lab Rat",
+      "sourceFile": "Lab_Rat__1092.png",
+      "width": 63,
+      "height": 49,
+      "targetRelPath": "public/images/games/9-kings/cards/lab-rat.webp"
+    },
+    {
+      "kind": "cards",
+      "slug": "library",
+      "label": "Library",
+      "sourceFile": "Library__1117.png",
+      "width": 63,
+      "height": 49,
+      "targetRelPath": "public/images/games/9-kings/cards/library.webp"
+    },
+    {
+      "kind": "cards",
+      "slug": "mangler",
+      "label": "Mangler",
+      "sourceFile": "Mangler__1421.png",
+      "width": 63,
+      "height": 49,
+      "targetRelPath": "public/images/games/9-kings/cards/mangler.webp"
+    },
+    {
+      "kind": "cards",
+      "slug": "mercenary",
+      "label": "Mercenary",
+      "sourceFile": "Mercenary__1116.png",
+      "width": 63,
+      "height": 49,
+      "targetRelPath": "public/images/games/9-kings/cards/mercenary.webp"
+    },
+    {
+      "kind": "cards",
+      "slug": "midas-touch",
+      "label": "Midas Touch",
+      "sourceFile": "Midas_Touch__1438.png",
+      "width": 63,
+      "height": 49,
+      "targetRelPath": "public/images/games/9-kings/cards/midas-touch.webp"
+    },
+    {
+      "kind": "cards",
+      "slug": "mortgage",
+      "label": "Mortgage",
+      "sourceFile": "Mortgage__956.png",
+      "width": 63,
+      "height": 49,
+      "targetRelPath": "public/images/games/9-kings/cards/mortgage.webp"
+    },
+    {
+      "kind": "cards",
+      "slug": "mothership",
+      "label": "Mothership",
+      "sourceFile": "Mothership__1386.png",
+      "width": 63,
+      "height": 49,
+      "targetRelPath": "public/images/games/9-kings/cards/mothership.webp"
+    },
+    {
+      "kind": "cards",
+      "slug": "offering",
+      "label": "Offering",
+      "sourceFile": "Offering__957.png",
+      "width": 63,
+      "height": 49,
+      "targetRelPath": "public/images/games/9-kings/cards/offering.webp"
+    },
+    {
+      "kind": "cards",
+      "slug": "orchard",
+      "label": "Orchard",
+      "sourceFile": "Orchard__1376.png",
+      "width": 63,
+      "height": 49,
+      "targetRelPath": "public/images/games/9-kings/cards/orchard.webp"
+    },
+    {
+      "kind": "cards",
+      "slug": "over-invest",
+      "label": "Over-invest",
+      "sourceFile": "Overinvest__1089.png",
+      "width": 63,
+      "height": 49,
+      "targetRelPath": "public/images/games/9-kings/cards/over-invest.webp"
+    },
+    {
+      "kind": "cards",
+      "slug": "overhaul",
+      "label": "Overhaul",
+      "sourceFile": "Overhaul__1112.png",
+      "width": 63,
+      "height": 49,
+      "targetRelPath": "public/images/games/9-kings/cards/overhaul.webp"
+    },
+    {
+      "kind": "cards",
+      "slug": "pagoda",
+      "label": "Pagoda",
+      "sourceFile": "Ziggurat__918.png",
+      "width": 63,
+      "height": 49,
+      "targetRelPath": "public/images/games/9-kings/cards/pagoda.webp"
+    },
+    {
+      "kind": "cards",
+      "slug": "palace",
+      "label": "Palace",
+      "sourceFile": "Wat__930.png",
+      "width": 63,
+      "height": 49,
+      "targetRelPath": "public/images/games/9-kings/cards/palace.webp"
+    },
+    {
+      "kind": "cards",
+      "slug": "paladin",
+      "label": "Paladin",
+      "sourceFile": "Knight__1319.png",
+      "width": 63,
+      "height": 49,
+      "targetRelPath": "public/images/games/9-kings/cards/paladin.webp"
+    },
+    {
+      "kind": "cards",
+      "slug": "precision",
+      "label": "Precision",
+      "sourceFile": "Precision__1371.png",
+      "width": 63,
+      "height": 49,
+      "targetRelPath": "public/images/games/9-kings/cards/precision.webp"
+    },
+    {
+      "kind": "cards",
+      "slug": "procreate",
+      "label": "Procreate",
+      "sourceFile": "Procreate__1260.png",
+      "width": 63,
+      "height": 49,
+      "targetRelPath": "public/images/games/9-kings/cards/procreate.webp"
+    },
+    {
+      "kind": "cards",
+      "slug": "quarry",
+      "label": "Quarry",
+      "sourceFile": "Masonry__1118.png",
+      "width": 63,
+      "height": 49,
+      "targetRelPath": "public/images/games/9-kings/cards/quarry.webp"
+    },
+    {
+      "kind": "cards",
+      "slug": "razing",
+      "label": "Razing",
+      "sourceFile": "Razing__1492.png",
+      "width": 63,
+      "height": 49,
+      "targetRelPath": "public/images/games/9-kings/cards/razing.webp"
+    },
+    {
+      "kind": "cards",
+      "slug": "reinforce",
+      "label": "Reinforce",
+      "sourceFile": "Reinforce__1006.png",
+      "width": 63,
+      "height": 49,
+      "targetRelPath": "public/images/games/9-kings/cards/reinforce.webp"
+    },
+    {
+      "kind": "cards",
+      "slug": "sacrifice",
+      "label": "Sacrifice",
+      "sourceFile": "Sacrifice__1009.png",
+      "width": 63,
+      "height": 49,
+      "targetRelPath": "public/images/games/9-kings/cards/sacrifice.webp"
+    },
+    {
+      "kind": "cards",
+      "slug": "scapegoat",
+      "label": "Scapegoat",
+      "sourceFile": "Scapegoat__1488.png",
+      "width": 63,
+      "height": 49,
+      "targetRelPath": "public/images/games/9-kings/cards/scapegoat.webp"
+    },
+    {
+      "kind": "cards",
+      "slug": "scout-tower",
+      "label": "Scout Tower",
+      "sourceFile": "ScoutTower__937.png",
+      "width": 63,
+      "height": 49,
+      "targetRelPath": "public/images/games/9-kings/cards/scout-tower.webp"
+    },
+    {
+      "kind": "cards",
+      "slug": "shaman",
+      "label": "Shaman",
+      "sourceFile": "Shaman__1439.png",
+      "width": 63,
+      "height": 49,
+      "targetRelPath": "public/images/games/9-kings/cards/shaman.webp"
+    },
+    {
+      "kind": "cards",
+      "slug": "shrine",
+      "label": "Shrine",
+      "sourceFile": "Hourglass__1484.png",
+      "width": 63,
+      "height": 49,
+      "targetRelPath": "public/images/games/9-kings/cards/shrine.webp"
+    },
+    {
+      "kind": "cards",
+      "slug": "soldier",
+      "label": "Soldier",
+      "sourceFile": "Soldier__1126.png",
+      "width": 63,
+      "height": 49,
+      "targetRelPath": "public/images/games/9-kings/cards/soldier.webp"
+    },
+    {
+      "kind": "cards",
+      "slug": "spire",
+      "label": "Spire",
+      "sourceFile": "Spire__1341.png",
+      "width": 63,
+      "height": 49,
+      "targetRelPath": "public/images/games/9-kings/cards/spire.webp"
+    },
+    {
+      "kind": "cards",
+      "slug": "mycelium",
+      "label": "Mycelium",
+      "sourceFile": "Micelium__1020.png",
+      "width": 63,
+      "height": 49,
+      "targetRelPath": "public/images/games/9-kings/cards/mycelium.webp"
+    },
+    {
+      "kind": "cards",
+      "slug": "sporeling",
+      "label": "Sporeling",
+      "sourceFile": "Spore__1000.png",
+      "width": 63,
+      "height": 49,
+      "targetRelPath": "public/images/games/9-kings/cards/sporeling.webp"
+    },
+    {
+      "kind": "cards",
+      "slug": "static",
+      "label": "Static",
+      "sourceFile": "Static__1090.png",
+      "width": 63,
+      "height": 49,
+      "targetRelPath": "public/images/games/9-kings/cards/static.webp"
+    },
+    {
+      "kind": "cards",
+      "slug": "steel-coat",
+      "label": "Steel Coat",
+      "sourceFile": "SteelCoat__1073.png",
+      "width": 63,
+      "height": 49,
+      "targetRelPath": "public/images/games/9-kings/cards/steel-coat.webp"
+    },
+    {
+      "kind": "cards",
+      "slug": "stronghold",
+      "label": "Stronghold",
+      "sourceFile": "Stronghold__932.png",
+      "width": 63,
+      "height": 49,
+      "targetRelPath": "public/images/games/9-kings/cards/stronghold.webp"
+    },
+    {
+      "kind": "cards",
+      "slug": "thief",
+      "label": "Thief",
+      "sourceFile": "Thief__1404.png",
+      "width": 63,
+      "height": 49,
+      "targetRelPath": "public/images/games/9-kings/cards/thief.webp"
+    },
+    {
+      "kind": "cards",
+      "slug": "trapper",
+      "label": "Trapper",
+      "sourceFile": "Trapper__1406.png",
+      "width": 63,
+      "height": 49,
+      "targetRelPath": "public/images/games/9-kings/cards/trapper.webp"
+    },
+    {
+      "kind": "cards",
+      "slug": "treant",
+      "label": "Treant",
+      "sourceFile": "Ent__1357.png",
+      "width": 63,
+      "height": 49,
+      "targetRelPath": "public/images/games/9-kings/cards/treant.webp"
+    },
+    {
+      "kind": "cards",
+      "slug": "trebuchet",
+      "label": "Trebuchet",
+      "sourceFile": "Trebuchet__1342.png",
+      "width": 63,
+      "height": 49,
+      "targetRelPath": "public/images/games/9-kings/cards/trebuchet.webp"
+    },
+    {
+      "kind": "cards",
+      "slug": "unify",
+      "label": "Unify",
+      "sourceFile": "Unify__1038.png",
+      "width": 63,
+      "height": 49,
+      "targetRelPath": "public/images/games/9-kings/cards/unify.webp"
+    },
+    {
+      "kind": "cards",
+      "slug": "vampirism",
+      "label": "Vampirism",
+      "sourceFile": "Vampirism__1004.png",
+      "width": 63,
+      "height": 49,
+      "targetRelPath": "public/images/games/9-kings/cards/vampirism.webp"
+    },
+    {
+      "kind": "cards",
+      "slug": "vault",
+      "label": "Vault",
+      "sourceFile": "Vault__1033.png",
+      "width": 63,
+      "height": 49,
+      "targetRelPath": "public/images/games/9-kings/cards/vault.webp"
+    },
+    {
+      "kind": "cards",
+      "slug": "poison-vial",
+      "label": "Poison Vial",
+      "sourceFile": "Venom__1227.png",
+      "width": 63,
+      "height": 49,
+      "targetRelPath": "public/images/games/9-kings/cards/poison-vial.webp"
+    },
+    {
+      "kind": "cards",
+      "slug": "wallmaker",
+      "label": "Wallmaker",
+      "sourceFile": "Walls__975.png",
+      "width": 63,
+      "height": 49,
+      "targetRelPath": "public/images/games/9-kings/cards/wallmaker.webp"
+    },
+    {
+      "kind": "cards",
+      "slug": "warlock",
+      "label": "Warlock",
+      "sourceFile": "Warlock__1034.png",
+      "width": 63,
+      "height": 49,
+      "targetRelPath": "public/images/games/9-kings/cards/warlock.webp"
+    },
+    {
+      "kind": "cards",
+      "slug": "wildcard",
+      "label": "Wildcard",
+      "sourceFile": "Wildcard__1059.png",
+      "width": 63,
+      "height": 49,
+      "targetRelPath": "public/images/games/9-kings/cards/wildcard.webp"
+    },
+    {
+      "kind": "cards",
+      "slug": "wizard",
+      "label": "Wizard",
+      "sourceFile": "Wizard__974.png",
+      "width": 63,
+      "height": 49,
+      "targetRelPath": "public/images/games/9-kings/cards/wizard.webp"
+    },
+    {
+      "kind": "kings",
+      "slug": "king-of-blood",
+      "label": "King of Blood",
+      "sourceFile": "Blood_Face__1011.png",
+      "width": 50,
+      "height": 50,
+      "targetRelPath": "public/images/games/9-kings/kings/king-of-blood.webp"
+    },
+    {
+      "kind": "kings",
+      "slug": "king-of-blood-card",
+      "label": "King of Blood Card",
+      "sourceFile": "KingOfBlood_Unlock__1289.png",
+      "width": 115,
+      "height": 171,
+      "targetRelPath": "public/images/games/9-kings/kings/king-of-blood-card.webp"
+    },
+    {
+      "kind": "kings",
+      "slug": "king-of-greed",
+      "label": "King of Greed",
+      "sourceFile": "Greed_Face__1025.png",
+      "width": 50,
+      "height": 50,
+      "targetRelPath": "public/images/games/9-kings/kings/king-of-greed.webp"
+    },
+    {
+      "kind": "kings",
+      "slug": "king-of-greed-card",
+      "label": "King of Greed Card",
+      "sourceFile": "KingOfGreed_Unlock__1475.png",
+      "width": 115,
+      "height": 171,
+      "targetRelPath": "public/images/games/9-kings/kings/king-of-greed-card.webp"
+    },
+    {
+      "kind": "kings",
+      "slug": "king-of-nature",
+      "label": "King of Nature",
+      "sourceFile": "Nature_Face__1292.png",
+      "width": 50,
+      "height": 50,
+      "targetRelPath": "public/images/games/9-kings/kings/king-of-nature.webp"
+    },
+    {
+      "kind": "kings",
+      "slug": "king-of-nature-card",
+      "label": "King of Nature Card",
+      "sourceFile": "KingOfNature_Unlock__1066.png",
+      "width": 115,
+      "height": 171,
+      "targetRelPath": "public/images/games/9-kings/kings/king-of-nature-card.webp"
+    },
+    {
+      "kind": "kings",
+      "slug": "king-of-nothing",
+      "label": "King of Nothing",
+      "sourceFile": "Nothing_Face__916.png",
+      "width": 50,
+      "height": 50,
+      "targetRelPath": "public/images/games/9-kings/kings/king-of-nothing.webp"
+    },
+    {
+      "kind": "kings",
+      "slug": "king-of-nothing-card",
+      "label": "King of Nothing Card",
+      "sourceFile": "KingOfNothing_Unlock__1065.png",
+      "width": 114,
+      "height": 171,
+      "targetRelPath": "public/images/games/9-kings/kings/king-of-nothing-card.webp"
+    },
+    {
+      "kind": "kings",
+      "slug": "king-of-progress",
+      "label": "King of Progress",
+      "sourceFile": "Progress_Face__1284.png",
+      "width": 50,
+      "height": 50,
+      "targetRelPath": "public/images/games/9-kings/kings/king-of-progress.webp"
+    },
+    {
+      "kind": "kings",
+      "slug": "king-of-progress-card",
+      "label": "King of Progress Card",
+      "sourceFile": "KingOfProgress_Unlock__1060.png",
+      "width": 115,
+      "height": 171,
+      "targetRelPath": "public/images/games/9-kings/kings/king-of-progress-card.webp"
+    },
+    {
+      "kind": "kings",
+      "slug": "king-of-spells",
+      "label": "King of Spells",
+      "sourceFile": "Spells_Face__1042.png",
+      "width": 50,
+      "height": 50,
+      "targetRelPath": "public/images/games/9-kings/kings/king-of-spells.webp"
+    },
+    {
+      "kind": "kings",
+      "slug": "king-of-spells-card",
+      "label": "King of Spells Card",
+      "sourceFile": "KingOfSpells_Unlock__1305.png",
+      "width": 115,
+      "height": 171,
+      "targetRelPath": "public/images/games/9-kings/kings/king-of-spells-card.webp"
+    },
+    {
+      "kind": "kings",
+      "slug": "king-of-stone",
+      "label": "King of Stone",
+      "sourceFile": "Stone_Face__1424.png",
+      "width": 50,
+      "height": 50,
+      "targetRelPath": "public/images/games/9-kings/kings/king-of-stone.webp"
+    },
+    {
+      "kind": "kings",
+      "slug": "king-of-stone-card",
+      "label": "King of Stone Card",
+      "sourceFile": "KingOfStone_Unlock__940.png",
+      "width": 114,
+      "height": 171,
+      "targetRelPath": "public/images/games/9-kings/kings/king-of-stone-card.webp"
+    },
+    {
+      "kind": "perks",
+      "slug": "admiral",
+      "label": "Admiral",
+      "sourceFile": "Perk_Admiral__1084.png",
+      "width": 29,
+      "height": 36,
+      "targetRelPath": "public/images/games/9-kings/perks/admiral.webp"
+    },
+    {
+      "kind": "perks",
+      "slug": "cultist",
+      "label": "Cultist",
+      "sourceFile": "Perk_Cultist__1351.png",
+      "width": 29,
+      "height": 36,
+      "targetRelPath": "public/images/games/9-kings/perks/cultist.webp"
+    },
+    {
+      "kind": "perks",
+      "slug": "expansionist",
+      "label": "Expansionist",
+      "sourceFile": "Perk_Expansionist__1236.png",
+      "width": 29,
+      "height": 36,
+      "targetRelPath": "public/images/games/9-kings/perks/expansionist.webp"
+    },
+    {
+      "kind": "perks",
+      "slug": "fortifier",
+      "label": "Fortifier",
+      "sourceFile": "Perk_Fortifier__1115.png",
+      "width": 29,
+      "height": 36,
+      "targetRelPath": "public/images/games/9-kings/perks/fortifier.webp"
+    },
+    {
+      "kind": "perks",
+      "slug": "healer",
+      "label": "Healer",
+      "sourceFile": "Perk_Healer__1307.png",
+      "width": 29,
+      "height": 36,
+      "targetRelPath": "public/images/games/9-kings/perks/healer.webp"
+    },
+    {
+      "kind": "perks",
+      "slug": "nepobaby",
+      "label": "Nepobaby",
+      "sourceFile": "Perk_Nepobaby__1291.png",
+      "width": 29,
+      "height": 36,
+      "targetRelPath": "public/images/games/9-kings/perks/nepobaby.webp"
+    },
+    {
+      "kind": "perks",
+      "slug": "hoarder",
+      "label": "Hoarder",
+      "sourceFile": "Perk_Hoarder__933.png",
+      "width": 29,
+      "height": 36,
+      "targetRelPath": "public/images/games/9-kings/perks/hoarder.webp"
+    },
+    {
+      "kind": "perks",
+      "slug": "impervious",
+      "label": "Impervious",
+      "sourceFile": "Perk_Impervious__1430.png",
+      "width": 29,
+      "height": 36,
+      "targetRelPath": "public/images/games/9-kings/perks/impervious.webp"
+    },
+    {
+      "kind": "perks",
+      "slug": "ingenious",
+      "label": "Ingenious",
+      "sourceFile": "Perk_Ingenious__1403.png",
+      "width": 29,
+      "height": 36,
+      "targetRelPath": "public/images/games/9-kings/perks/ingenious.webp"
+    },
+    {
+      "kind": "perks",
+      "slug": "innovator",
+      "label": "Innovator",
+      "sourceFile": "Perk_Innovative__1326.png",
+      "width": 29,
+      "height": 36,
+      "targetRelPath": "public/images/games/9-kings/perks/innovator.webp"
+    },
+    {
+      "kind": "perks",
+      "slug": "lucky",
+      "label": "Lucky",
+      "sourceFile": "Perk_Lucky__924.png",
+      "width": 29,
+      "height": 36,
+      "targetRelPath": "public/images/games/9-kings/perks/lucky.webp"
+    },
+    {
+      "kind": "perks",
+      "slug": "mystic",
+      "label": "Mystic",
+      "sourceFile": "Perk_Mystic__1474.png",
+      "width": 29,
+      "height": 36,
+      "targetRelPath": "public/images/games/9-kings/perks/mystic.webp"
+    },
+    {
+      "kind": "perks",
+      "slug": "nurturer",
+      "label": "Nurturer",
+      "sourceFile": "Perk_Nurturer__1072.png",
+      "width": 29,
+      "height": 36,
+      "targetRelPath": "public/images/games/9-kings/perks/nurturer.webp"
+    },
+    {
+      "kind": "perks",
+      "slug": "oligarch",
+      "label": "Oligarch",
+      "sourceFile": "Perk_Oligarch__1002.png",
+      "width": 29,
+      "height": 36,
+      "targetRelPath": "public/images/games/9-kings/perks/oligarch.webp"
+    },
+    {
+      "kind": "perks",
+      "slug": "opportunist",
+      "label": "Opportunist",
+      "sourceFile": "Perk_Opportunist__1257.png",
+      "width": 29,
+      "height": 36,
+      "targetRelPath": "public/images/games/9-kings/perks/opportunist.webp"
+    },
+    {
+      "kind": "perks",
+      "slug": "pagan",
+      "label": "Pagan",
+      "sourceFile": "Perk_Pagan__1048.png",
+      "width": 29,
+      "height": 36,
+      "targetRelPath": "public/images/games/9-kings/perks/pagan.webp"
+    },
+    {
+      "kind": "perks",
+      "slug": "peddler",
+      "label": "Peddler",
+      "sourceFile": "Perk_Peddler__1388.png",
+      "width": 29,
+      "height": 36,
+      "targetRelPath": "public/images/games/9-kings/perks/peddler.webp"
+    },
+    {
+      "kind": "perks",
+      "slug": "persistent",
+      "label": "Persistent",
+      "sourceFile": "Perk_Persistent__1031.png",
+      "width": 29,
+      "height": 36,
+      "targetRelPath": "public/images/games/9-kings/perks/persistent.webp"
+    },
+    {
+      "kind": "perks",
+      "slug": "planner",
+      "label": "Planner",
+      "sourceFile": "Perk_Planner__1057.png",
+      "width": 29,
+      "height": 36,
+      "targetRelPath": "public/images/games/9-kings/perks/planner.webp"
+    },
+    {
+      "kind": "perks",
+      "slug": "politician",
+      "label": "Politician",
+      "sourceFile": "Perk_Politician__1100.png",
+      "width": 29,
+      "height": 36,
+      "targetRelPath": "public/images/games/9-kings/perks/politician.webp"
+    },
+    {
+      "kind": "perks",
+      "slug": "pollinator",
+      "label": "Pollinator",
+      "sourceFile": "Perk_Pollinizer__922.png",
+      "width": 29,
+      "height": 36,
+      "targetRelPath": "public/images/games/9-kings/perks/pollinator.webp"
+    },
+    {
+      "kind": "perks",
+      "slug": "ruthless",
+      "label": "Ruthless",
+      "sourceFile": "Perk_Ruthless__1473.png",
+      "width": 29,
+      "height": 36,
+      "targetRelPath": "public/images/games/9-kings/perks/ruthless.webp"
+    },
+    {
+      "kind": "perks",
+      "slug": "scholar",
+      "label": "Scholar",
+      "sourceFile": "Perk_Scholar__1418.png",
+      "width": 29,
+      "height": 36,
+      "targetRelPath": "public/images/games/9-kings/perks/scholar.webp"
+    },
+    {
+      "kind": "perks",
+      "slug": "summoner",
+      "label": "Summoner",
+      "sourceFile": "Perk_Summoner__1288.png",
+      "width": 29,
+      "height": 36,
+      "targetRelPath": "public/images/games/9-kings/perks/summoner.webp"
+    },
+    {
+      "kind": "perks",
+      "slug": "tactician",
+      "label": "Tactician",
+      "sourceFile": "Perk_Tactician__1367.png",
+      "width": 29,
+      "height": 36,
+      "targetRelPath": "public/images/games/9-kings/perks/tactician.webp"
+    },
+    {
+      "kind": "perks",
+      "slug": "tenacious",
+      "label": "Tenacious",
+      "sourceFile": "Perk_Tenacious__1459.png",
+      "width": 29,
+      "height": 36,
+      "targetRelPath": "public/images/games/9-kings/perks/tenacious.webp"
+    },
+    {
+      "kind": "perks",
+      "slug": "warden",
+      "label": "Warden",
+      "sourceFile": "Perk_Warden__1109.png",
+      "width": 29,
+      "height": 36,
+      "targetRelPath": "public/images/games/9-kings/perks/warden.webp"
+    },
+    {
+      "kind": "decrees",
+      "slug": "abracadabra",
+      "label": "Abracadabra",
+      "sourceFile": "Decree_Abrakadabra__934.png",
+      "width": 29,
+      "height": 30,
+      "targetRelPath": "public/images/games/9-kings/decrees/abracadabra.webp"
+    },
+    {
+      "kind": "decrees",
+      "slug": "glass-staffs",
+      "label": "Glass Staffs",
+      "sourceFile": "Decree_GlassStaff__1422.png",
+      "width": 29,
+      "height": 30,
+      "targetRelPath": "public/images/games/9-kings/decrees/glass-staffs.webp"
+    },
+    {
+      "kind": "decrees",
+      "slug": "overwork",
+      "label": "Overwork",
+      "sourceFile": "Decree_Overwork__1322.png",
+      "width": 29,
+      "height": 30,
+      "targetRelPath": "public/images/games/9-kings/decrees/overwork.webp"
+    },
+    {
+      "kind": "decrees",
+      "slug": "fertility",
+      "label": "Fertility",
+      "sourceFile": "Decree_BabyBoom__1010.png",
+      "width": 29,
+      "height": 30,
+      "targetRelPath": "public/images/games/9-kings/decrees/fertility.webp"
+    },
+    {
+      "kind": "decrees",
+      "slug": "bargain",
+      "label": "Bargain",
+      "sourceFile": "Decree_Bargain__1365.png",
+      "width": 29,
+      "height": 30,
+      "targetRelPath": "public/images/games/9-kings/decrees/bargain.webp"
+    },
+    {
+      "kind": "decrees",
+      "slug": "barricade",
+      "label": "Barricade",
+      "sourceFile": "Decree_Spikes__1241.png",
+      "width": 29,
+      "height": 30,
+      "targetRelPath": "public/images/games/9-kings/decrees/barricade.webp"
+    },
+    {
+      "kind": "decrees",
+      "slug": "leatherworks",
+      "label": "Leatherworks",
+      "sourceFile": "Decree_Leatherworks__1266.png",
+      "width": 29,
+      "height": 30,
+      "targetRelPath": "public/images/games/9-kings/decrees/leatherworks.webp"
+    },
+    {
+      "kind": "decrees",
+      "slug": "insurance",
+      "label": "Insurance",
+      "sourceFile": "Decree_Insurance__939.png",
+      "width": 29,
+      "height": 30,
+      "targetRelPath": "public/images/games/9-kings/decrees/insurance.webp"
+    },
+    {
+      "kind": "decrees",
+      "slug": "burglary",
+      "label": "Burglary",
+      "sourceFile": "Decree_Burglary__1349.png",
+      "width": 29,
+      "height": 30,
+      "targetRelPath": "public/images/games/9-kings/decrees/burglary.webp"
+    },
+    {
+      "kind": "decrees",
+      "slug": "covenant",
+      "label": "Covenant",
+      "sourceFile": "Decree_Covenant__1250.png",
+      "width": 29,
+      "height": 30,
+      "targetRelPath": "public/images/games/9-kings/decrees/covenant.webp"
+    },
+    {
+      "kind": "decrees",
+      "slug": "dynamites",
+      "label": "Dynamites",
+      "sourceFile": "Decree_Dynamites__1080.png",
+      "width": 29,
+      "height": 30,
+      "targetRelPath": "public/images/games/9-kings/decrees/dynamites.webp"
+    },
+    {
+      "kind": "decrees",
+      "slug": "embalming",
+      "label": "Embalming",
+      "sourceFile": "Decree_Embalming__953.png",
+      "width": 29,
+      "height": 30,
+      "targetRelPath": "public/images/games/9-kings/decrees/embalming.webp"
+    },
+    {
+      "kind": "decrees",
+      "slug": "sharp-blades",
+      "label": "Sharp Blades",
+      "sourceFile": "Decree_SharpBlades__1242.png",
+      "width": 29,
+      "height": 30,
+      "targetRelPath": "public/images/games/9-kings/decrees/sharp-blades.webp"
+    },
+    {
+      "kind": "decrees",
+      "slug": "engineering",
+      "label": "Engineering",
+      "sourceFile": "Decree_Engineering__1254.png",
+      "width": 29,
+      "height": 30,
+      "targetRelPath": "public/images/games/9-kings/decrees/engineering.webp"
+    },
+    {
+      "kind": "decrees",
+      "slug": "re-enchant",
+      "label": "Re-enchant",
+      "sourceFile": "Decree_Reenchant__1293.png",
+      "width": 29,
+      "height": 30,
+      "targetRelPath": "public/images/games/9-kings/decrees/re-enchant.webp"
+    },
+    {
+      "kind": "decrees",
+      "slug": "exploration",
+      "label": "Exploration",
+      "sourceFile": "Decree_Explore__1412.png",
+      "width": 29,
+      "height": 30,
+      "targetRelPath": "public/images/games/9-kings/decrees/exploration.webp"
+    },
+    {
+      "kind": "decrees",
+      "slug": "eyeglass",
+      "label": "Eyeglass",
+      "sourceFile": "Decree_Eyeglass__1071.png",
+      "width": 29,
+      "height": 30,
+      "targetRelPath": "public/images/games/9-kings/decrees/eyeglass.webp"
+    },
+    {
+      "kind": "decrees",
+      "slug": "fireworks",
+      "label": "Fireworks",
+      "sourceFile": "Decree_Fireworks__1313.png",
+      "width": 29,
+      "height": 30,
+      "targetRelPath": "public/images/games/9-kings/decrees/fireworks.webp"
+    },
+    {
+      "kind": "decrees",
+      "slug": "frankensteinian",
+      "label": "Frankensteinian",
+      "sourceFile": "Decree_Frankensteinian__1279.png",
+      "width": 29,
+      "height": 30,
+      "targetRelPath": "public/images/games/9-kings/decrees/frankensteinian.webp"
+    },
+    {
+      "kind": "decrees",
+      "slug": "gambling",
+      "label": "Gambling",
+      "sourceFile": "Decree_Gambling__1103.png",
+      "width": 29,
+      "height": 30,
+      "targetRelPath": "public/images/games/9-kings/decrees/gambling.webp"
+    },
+    {
+      "kind": "decrees",
+      "slug": "garrison",
+      "label": "Garrison",
+      "sourceFile": "Decree_Garrison__1315.png",
+      "width": 29,
+      "height": 30,
+      "targetRelPath": "public/images/games/9-kings/decrees/garrison.webp"
+    },
+    {
+      "kind": "decrees",
+      "slug": "gunpowder",
+      "label": "Gunpowder",
+      "sourceFile": "Decree_Gunpowder__964.png",
+      "width": 29,
+      "height": 30,
+      "targetRelPath": "public/images/games/9-kings/decrees/gunpowder.webp"
+    },
+    {
+      "kind": "decrees",
+      "slug": "gentrify",
+      "label": "Gentrify",
+      "sourceFile": "Decree_Gentrify__1452.png",
+      "width": 29,
+      "height": 30,
+      "targetRelPath": "public/images/games/9-kings/decrees/gentrify.webp"
+    },
+    {
+      "kind": "decrees",
+      "slug": "evil-pact",
+      "label": "Evil Pact",
+      "sourceFile": "Decree_Pact__1436.png",
+      "width": 29,
+      "height": 30,
+      "targetRelPath": "public/images/games/9-kings/decrees/evil-pact.webp"
+    },
+    {
+      "kind": "decrees",
+      "slug": "iron-fist",
+      "label": "Iron Fist",
+      "sourceFile": "Decree_IronFist__989.png",
+      "width": 29,
+      "height": 30,
+      "targetRelPath": "public/images/games/9-kings/decrees/iron-fist.webp"
+    },
+    {
+      "kind": "decrees",
+      "slug": "loan",
+      "label": "Loan",
+      "sourceFile": "Decree_Loan__1077.png",
+      "width": 29,
+      "height": 30,
+      "targetRelPath": "public/images/games/9-kings/decrees/loan.webp"
+    },
+    {
+      "kind": "decrees",
+      "slug": "nettle",
+      "label": "Nettle",
+      "sourceFile": "Decree_Nettle__1434.png",
+      "width": 29,
+      "height": 30,
+      "targetRelPath": "public/images/games/9-kings/decrees/nettle.webp"
+    },
+    {
+      "kind": "decrees",
+      "slug": "outsourcing",
+      "label": "Outsourcing",
+      "sourceFile": "Decree_Outsourcin__1058.png",
+      "width": 29,
+      "height": 30,
+      "targetRelPath": "public/images/games/9-kings/decrees/outsourcing.webp"
+    },
+    {
+      "kind": "decrees",
+      "slug": "populate",
+      "label": "Populate",
+      "sourceFile": "Decree_Populate__1016.png",
+      "width": 29,
+      "height": 30,
+      "targetRelPath": "public/images/games/9-kings/decrees/populate.webp"
+    },
+    {
+      "kind": "decrees",
+      "slug": "feast",
+      "label": "Feast",
+      "sourceFile": "Decree_Feast__1107.png",
+      "width": 29,
+      "height": 30,
+      "targetRelPath": "public/images/games/9-kings/decrees/feast.webp"
+    },
+    {
+      "kind": "decrees",
+      "slug": "revitalize",
+      "label": "Revitalize",
+      "sourceFile": "Decree_Revitalize__1276.png",
+      "width": 29,
+      "height": 30,
+      "targetRelPath": "public/images/games/9-kings/decrees/revitalize.webp"
+    },
+    {
+      "kind": "decrees",
+      "slug": "salvage",
+      "label": "Salvage",
+      "sourceFile": "Decree_Salvage__1297.png",
+      "width": 29,
+      "height": 30,
+      "targetRelPath": "public/images/games/9-kings/decrees/salvage.webp"
+    },
+    {
+      "kind": "decrees",
+      "slug": "scimitars",
+      "label": "Scimitars",
+      "sourceFile": "Decree_Scimitars__1238.png",
+      "width": 29,
+      "height": 30,
+      "targetRelPath": "public/images/games/9-kings/decrees/scimitars.webp"
+    },
+    {
+      "kind": "decrees",
+      "slug": "scopes",
+      "label": "Scopes",
+      "sourceFile": "Decree_Scopes__1411.png",
+      "width": 29,
+      "height": 30,
+      "targetRelPath": "public/images/games/9-kings/decrees/scopes.webp"
+    },
+    {
+      "kind": "decrees",
+      "slug": "solitude",
+      "label": "Solitude",
+      "sourceFile": "Decree_Solitude__1111.png",
+      "width": 29,
+      "height": 30,
+      "targetRelPath": "public/images/games/9-kings/decrees/solitude.webp"
+    },
+    {
+      "kind": "decrees",
+      "slug": "poison-thorns",
+      "label": "Poison Thorns",
+      "sourceFile": "Decree_PoisonSpikes__968.png",
+      "width": 29,
+      "height": 30,
+      "targetRelPath": "public/images/games/9-kings/decrees/poison-thorns.webp"
+    },
+    {
+      "kind": "decrees",
+      "slug": "spiremania",
+      "label": "Spiremania",
+      "sourceFile": "Decree_Spiremania__1239.png",
+      "width": 29,
+      "height": 30,
+      "targetRelPath": "public/images/games/9-kings/decrees/spiremania.webp"
+    },
+    {
+      "kind": "decrees",
+      "slug": "splicing",
+      "label": "Splicing",
+      "sourceFile": "Decree_Splice__988.png",
+      "width": 29,
+      "height": 30,
+      "targetRelPath": "public/images/games/9-kings/decrees/splicing.webp"
+    },
+    {
+      "kind": "decrees",
+      "slug": "bunker",
+      "label": "Bunker",
+      "sourceFile": "Decree_Bunker__1332.png",
+      "width": 29,
+      "height": 30,
+      "targetRelPath": "public/images/games/9-kings/decrees/bunker.webp"
+    },
+    {
+      "kind": "decrees",
+      "slug": "static-fields",
+      "label": "Static Fields",
+      "sourceFile": "Decree_StaticFields__1043.png",
+      "width": 29,
+      "height": 30,
+      "targetRelPath": "public/images/games/9-kings/decrees/static-fields.webp"
+    },
+    {
+      "kind": "decrees",
+      "slug": "towerdome",
+      "label": "Towerdome",
+      "sourceFile": "Decree_Towerdome__1409.png",
+      "width": 29,
+      "height": 30,
+      "targetRelPath": "public/images/games/9-kings/decrees/towerdome.webp"
+    },
+    {
+      "kind": "decrees",
+      "slug": "transmutation",
+      "label": "Transmutation",
+      "sourceFile": "Decree_Transmutation__1262.png",
+      "width": 29,
+      "height": 30,
+      "targetRelPath": "public/images/games/9-kings/decrees/transmutation.webp"
+    },
+    {
+      "kind": "decrees",
+      "slug": "ultragravity",
+      "label": "Ultragravity",
+      "sourceFile": "Decree_Hypergravity__969.png",
+      "width": 29,
+      "height": 30,
+      "targetRelPath": "public/images/games/9-kings/decrees/ultragravity.webp"
+    },
+    {
+      "kind": "decrees",
+      "slug": "venom",
+      "label": "Venom",
+      "sourceFile": "Decree_Venom__1225.png",
+      "width": 29,
+      "height": 30,
+      "targetRelPath": "public/images/games/9-kings/decrees/venom.webp"
+    },
+    {
+      "kind": "decrees",
+      "slug": "war-horns",
+      "label": "War Horns",
+      "sourceFile": "Decree_Warhorn__1423.png",
+      "width": 29,
+      "height": 30,
+      "targetRelPath": "public/images/games/9-kings/decrees/war-horns.webp"
+    },
+    {
+      "kind": "decrees",
+      "slug": "wilderness",
+      "label": "Wilderness",
+      "sourceFile": "Decree_Wilderness__959.png",
+      "width": 29,
+      "height": 30,
+      "targetRelPath": "public/images/games/9-kings/decrees/wilderness.webp"
+    },
+    {
+      "kind": "prophecies",
+      "slug": "baby-boom",
+      "label": "Baby Boom",
+      "sourceFile": "Blessing_BabyBoom__921.png",
+      "width": 36,
+      "height": 36,
+      "targetRelPath": "public/images/games/9-kings/prophecies/baby-boom.webp"
+    },
+    {
+      "kind": "prophecies",
+      "slug": "illuminism",
+      "label": "Illuminism",
+      "sourceFile": "Blessing_Illuminism__1374.png",
+      "width": 36,
+      "height": 36,
+      "targetRelPath": "public/images/games/9-kings/prophecies/illuminism.webp"
+    },
+    {
+      "kind": "prophecies",
+      "slug": "zenith",
+      "label": "Zenith",
+      "sourceFile": "Blessing_Zenith__1008.png",
+      "width": 36,
+      "height": 36,
+      "targetRelPath": "public/images/games/9-kings/prophecies/zenith.webp"
+    },
+    {
+      "kind": "prophecies",
+      "slug": "peacetime",
+      "label": "Peacetime",
+      "sourceFile": "Blessing_Peacetime__1472.png",
+      "width": 36,
+      "height": 36,
+      "targetRelPath": "public/images/games/9-kings/prophecies/peacetime.webp"
+    },
+    {
+      "kind": "prophecies",
+      "slug": "prosperity",
+      "label": "Prosperity",
+      "sourceFile": "Blessing_Prosperity__1049.png",
+      "width": 36,
+      "height": 36,
+      "targetRelPath": "public/images/games/9-kings/prophecies/prosperity.webp"
+    },
+    {
+      "kind": "merchants",
+      "slug": "architect",
+      "label": "Architect",
+      "sourceFile": "MerchantCardBlue_0__1312.png",
+      "width": 115,
+      "height": 171,
+      "targetRelPath": "public/images/games/9-kings/merchants/architect.webp"
+    },
+    {
+      "kind": "merchants",
+      "slug": "sage",
+      "label": "Sage",
+      "sourceFile": "MerchantCardBlue_1__1106.png",
+      "width": 115,
+      "height": 171,
+      "targetRelPath": "public/images/games/9-kings/merchants/sage.webp"
+    },
+    {
+      "kind": "merchants",
+      "slug": "warmonger",
+      "label": "Warmonger",
+      "sourceFile": "MerchantCardBlue_2__1285.png",
+      "width": 115,
+      "height": 171,
+      "targetRelPath": "public/images/games/9-kings/merchants/warmonger.webp"
+    }
+  ]
+}

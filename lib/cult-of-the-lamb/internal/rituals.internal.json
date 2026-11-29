@@ -1,0 +1,1454 @@
+{
+  "kind": "rituals",
+  "version": "1.0.0",
+  "counts": {
+    "sourceRows": 48,
+    "auxRows": 0,
+    "entities": 40,
+    "unresolved": 1,
+    "skipped": 0,
+    "merged": 40
+  },
+  "rows": [
+    {
+      "slug": "sacrifice-of-the-flesh",
+      "id": "cult-of-the-lamb:rituals:sacrifice-of-the-flesh",
+      "name": "Sacrifice of the Flesh",
+      "source_tables": [
+        "rituals"
+      ],
+      "data_id": 60,
+      "origin_kind": null,
+      "zh": {
+        "name": "献祭肉身",
+        "description": "献祭一位教徒，壮大你的力量，解锁新的能力与武器。等级较高的教徒被献祭时，价值更高。",
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "rituals",
+          "source_file": "upgrade_types.json (is_ritual=1) → work/Assembly-CSharp.decompiled.cs",
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 60,
+        "enum_member": "Ritual_Sacrifice",
+        "name_en": "Sacrifice of the Flesh",
+        "name_zh": "献祭肉身",
+        "desc_en": "Sacrifice a Follower to grow your strength and unlock new abilities and weapons. Higher level Followers will be more valuable when sacrificed.",
+        "desc_zh": "献祭一位教徒，壮大你的力量，解锁新的能力与武器。等级较高的教徒被献祭时，价值更高。",
+        "icon_id": "DeathSacrifice_TraitSacrificeEnthusiast",
+        "loc_key": "UpgradeSystem/Ritual_Sacrifice/Name",
+        "derived_from": "upgrade_types.json (filter is_ritual=1)",
+        "note": null,
+        "source_file": "upgrade_types.json (is_ritual=1) → work/Assembly-CSharp.decompiled.cs"
+      }
+    },
+    {
+      "slug": "consume-follower",
+      "id": "cult-of-the-lamb:rituals:consume-follower",
+      "name": "Consume Follower",
+      "source_tables": [
+        "rituals"
+      ],
+      "data_id": 62,
+      "origin_kind": null,
+      "zh": {
+        "name": "吞噬教徒",
+        "description": "让圣冠吞噬一位教徒，换得一点圣冠灵感",
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "rituals",
+          "source_file": "upgrade_types.json (is_ritual=1) → work/Assembly-CSharp.decompiled.cs",
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 62,
+        "enum_member": "Ritual_ConsumeFollower",
+        "name_en": "Consume Follower",
+        "name_zh": "吞噬教徒",
+        "desc_en": "Allow the Crown to consume a Follower in return for a <color=#FFD201>Divine Inspiration.",
+        "desc_zh": "让圣冠吞噬一位教徒，换得一点<color=#FFD201>圣冠灵感",
+        "icon_id": "Sustenance_TraitCannibal",
+        "loc_key": "UpgradeSystem/Ritual_ConsumeFollower/Name",
+        "derived_from": "upgrade_types.json (filter is_ritual=1)",
+        "note": null,
+        "source_file": "upgrade_types.json (is_ritual=1) → work/Assembly-CSharp.decompiled.cs"
+      }
+    },
+    {
+      "slug": "faith-of-the-flock",
+      "id": "cult-of-the-lamb:rituals:faith-of-the-flock",
+      "name": "Faith of the Flock",
+      "source_tables": [
+        "rituals"
+      ],
+      "data_id": 65,
+      "origin_kind": null,
+      "zh": {
+        "name": "众教信仰",
+        "description": "使用戒律石 [[icon:icon_DoctrineStone]] 颁布新的教会教条。\n先选择一个类别，再选择要解锁新仪式、新特质或新的教徒互动选项。",
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "rituals",
+          "source_file": "upgrade_types.json (is_ritual=1) → work/Assembly-CSharp.decompiled.cs",
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 65,
+        "enum_member": "Ritual_HeartsOfTheFaithful1",
+        "name_en": "Faith of the Flock",
+        "name_zh": "众教信仰",
+        "desc_en": "Use a Commandment Stone <sprite name=\"icon_DoctrineStone\"> to declare a new doctrine for your Cult. <br><br> Select from a category and make a choice that will unlock either a new Ritual, Trait or Follower Interaction.",
+        "desc_zh": "使用戒律石 <sprite name=\"icon_DoctrineStone\"> 颁布新的教会教条。<br><br>先选择一个类别，再选择要解锁新仪式、新特质或新的教徒互动选项。",
+        "icon_id": "Ritual_HeartsOfTheFaithful",
+        "loc_key": "UpgradeSystem/Ritual_HeartsOfTheFaithful1/Name",
+        "derived_from": "upgrade_types.json (filter is_ritual=1)",
+        "note": null,
+        "source_file": "upgrade_types.json (is_ritual=1) → work/Assembly-CSharp.decompiled.cs"
+      }
+    },
+    {
+      "slug": "faith-of-the-flock-ii",
+      "id": "cult-of-the-lamb:rituals:faith-of-the-flock-ii",
+      "name": "Faith of the Flock II",
+      "source_tables": [
+        "rituals"
+      ],
+      "data_id": 66,
+      "origin_kind": null,
+      "zh": {
+        "name": "众教信仰 II",
+        "description": "让圣教通过信仰之力更加壮大。",
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "rituals",
+          "source_file": "upgrade_types.json (is_ritual=1) → work/Assembly-CSharp.decompiled.cs",
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 66,
+        "enum_member": "Ritual_HeartsOfTheFaithful2",
+        "name_en": "Faith of the Flock II",
+        "name_zh": "众教信仰 II",
+        "desc_en": "Through Faith, the Cult grows stronger.",
+        "desc_zh": "让圣教通过信仰之力更加壮大。",
+        "icon_id": "Ritual_HeartsOfTheFaithful",
+        "loc_key": "UpgradeSystem/Ritual_HeartsOfTheFaithful2/Name",
+        "derived_from": "upgrade_types.json (filter is_ritual=1)",
+        "note": null,
+        "source_file": "upgrade_types.json (is_ritual=1) → work/Assembly-CSharp.decompiled.cs"
+      }
+    },
+    {
+      "slug": "faith-of-the-flock-iii",
+      "id": "cult-of-the-lamb:rituals:faith-of-the-flock-iii",
+      "name": "Faith of the Flock III",
+      "source_tables": [
+        "rituals"
+      ],
+      "data_id": 67,
+      "origin_kind": null,
+      "zh": {
+        "name": "众教信仰 III",
+        "description": "让圣教通过信仰之力更加壮大。",
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "rituals",
+          "source_file": "upgrade_types.json (is_ritual=1) → work/Assembly-CSharp.decompiled.cs",
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 67,
+        "enum_member": "Ritual_HeartsOfTheFaithful3",
+        "name_en": "Faith of the Flock III",
+        "name_zh": "众教信仰 III",
+        "desc_en": "Through Faith, the Cult grows stronger.",
+        "desc_zh": "让圣教通过信仰之力更加壮大。",
+        "icon_id": "Ritual_HeartsOfTheFaithful",
+        "loc_key": "UpgradeSystem/Ritual_HeartsOfTheFaithful3/Name",
+        "derived_from": "upgrade_types.json (filter is_ritual=1)",
+        "note": null,
+        "source_file": "upgrade_types.json (is_ritual=1) → work/Assembly-CSharp.decompiled.cs"
+      }
+    },
+    {
+      "slug": "faith-of-the-flock-iv",
+      "id": "cult-of-the-lamb:rituals:faith-of-the-flock-iv",
+      "name": "Faith of the Flock IV",
+      "source_tables": [
+        "rituals"
+      ],
+      "data_id": 68,
+      "origin_kind": null,
+      "zh": {
+        "name": "众教信仰 IV",
+        "description": "让圣教通过信仰之力更加壮大。",
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "rituals",
+          "source_file": "upgrade_types.json (is_ritual=1) → work/Assembly-CSharp.decompiled.cs",
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 68,
+        "enum_member": "Ritual_HeartsOfTheFaithful4",
+        "name_en": "Faith of the Flock IV",
+        "name_zh": "众教信仰 IV",
+        "desc_en": "Through Faith, the Cult grows stronger.",
+        "desc_zh": "让圣教通过信仰之力更加壮大。",
+        "icon_id": "Ritual_HeartsOfTheFaithful",
+        "loc_key": "UpgradeSystem/Ritual_HeartsOfTheFaithful4/Name",
+        "derived_from": "upgrade_types.json (filter is_ritual=1)",
+        "note": null,
+        "source_file": "upgrade_types.json (is_ritual=1) → work/Assembly-CSharp.decompiled.cs"
+      }
+    },
+    {
+      "slug": "faith-of-the-flock-v",
+      "id": "cult-of-the-lamb:rituals:faith-of-the-flock-v",
+      "name": "Faith of the Flock V",
+      "source_tables": [
+        "rituals"
+      ],
+      "data_id": 69,
+      "origin_kind": null,
+      "zh": {
+        "name": "众教信仰 V",
+        "description": "让圣教通过信仰之力更加壮大。",
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "rituals",
+          "source_file": "upgrade_types.json (is_ritual=1) → work/Assembly-CSharp.decompiled.cs",
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 69,
+        "enum_member": "Ritual_HeartsOfTheFaithful5",
+        "name_en": "Faith of the Flock V",
+        "name_zh": "众教信仰 V",
+        "desc_en": "Through Faith, the Cult grows stronger.",
+        "desc_zh": "让圣教通过信仰之力更加壮大。",
+        "icon_id": "Ritual_HeartsOfTheFaithful",
+        "loc_key": "UpgradeSystem/Ritual_HeartsOfTheFaithful5/Name",
+        "derived_from": "upgrade_types.json (filter is_ritual=1)",
+        "note": null,
+        "source_file": "upgrade_types.json (is_ritual=1) → work/Assembly-CSharp.decompiled.cs"
+      }
+    },
+    {
+      "slug": "faith-of-the-flock-vi",
+      "id": "cult-of-the-lamb:rituals:faith-of-the-flock-vi",
+      "name": "Faith of the Flock VI",
+      "source_tables": [
+        "rituals"
+      ],
+      "data_id": 70,
+      "origin_kind": null,
+      "zh": {
+        "name": "众教信仰 VI",
+        "description": "让圣教通过信仰之力更加壮大。",
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "rituals",
+          "source_file": "upgrade_types.json (is_ritual=1) → work/Assembly-CSharp.decompiled.cs",
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 70,
+        "enum_member": "Ritual_HeartsOfTheFaithful6",
+        "name_en": "Faith of the Flock VI",
+        "name_zh": "众教信仰 VI",
+        "desc_en": "Through Faith, the Cult grows stronger.",
+        "desc_zh": "让圣教通过信仰之力更加壮大。",
+        "icon_id": "Ritual_HeartsOfTheFaithful",
+        "loc_key": "UpgradeSystem/Ritual_HeartsOfTheFaithful6/Name",
+        "derived_from": "upgrade_types.json (filter is_ritual=1)",
+        "note": null,
+        "source_file": "upgrade_types.json (is_ritual=1) → work/Assembly-CSharp.decompiled.cs"
+      }
+    },
+    {
+      "slug": "the-glory-of-construction",
+      "id": "cult-of-the-lamb:rituals:the-glory-of-construction",
+      "name": "The Glory of Construction",
+      "source_tables": [
+        "rituals"
+      ],
+      "data_id": 100,
+      "origin_kind": null,
+      "zh": {
+        "name": "建构荣耀",
+        "description": "立即建成目前正在建造的所有建筑。",
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "rituals",
+          "source_file": "upgrade_types.json (is_ritual=1) → work/Assembly-CSharp.decompiled.cs",
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 100,
+        "enum_member": "Ritual_FasterBuilding",
+        "name_en": "The Glory of Construction",
+        "name_zh": "建构荣耀",
+        "desc_en": "Instantly build all structures currently under construction.",
+        "desc_zh": "立即建成目前正在建造的所有建筑。",
+        "icon_id": "WorkWorship_FasterBuilding",
+        "loc_key": "UpgradeSystem/Ritual_FasterBuilding/Name",
+        "derived_from": "upgrade_types.json (filter is_ritual=1)",
+        "note": null,
+        "source_file": "upgrade_types.json (is_ritual=1) → work/Assembly-CSharp.decompiled.cs"
+      }
+    },
+    {
+      "slug": "ritual-of-enlightenment",
+      "id": "cult-of-the-lamb:rituals:ritual-of-enlightenment",
+      "name": "Ritual of Enlightenment",
+      "source_tables": [
+        "rituals"
+      ],
+      "data_id": 101,
+      "origin_kind": null,
+      "zh": {
+        "name": "启蒙仪式",
+        "description": "暂时增加教徒在圣坛产生虔诚度的速度 20%，持续 3 天。",
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "rituals",
+          "source_file": "upgrade_types.json (is_ritual=1) → work/Assembly-CSharp.decompiled.cs",
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 101,
+        "enum_member": "Ritual_Enlightenment",
+        "name_en": "Ritual of Enlightenment",
+        "name_zh": "启蒙仪式",
+        "desc_en": "Temporarily increase devotion generation speed at your shrine by 20% for 3 days.",
+        "desc_zh": "暂时增加教徒在圣坛产生虔诚度的速度 20%，持续 3 天。",
+        "icon_id": "WorkWorship_Enlightenment",
+        "loc_key": "UpgradeSystem/Ritual_Enlightenment/Name",
+        "derived_from": "upgrade_types.json (filter is_ritual=1)",
+        "note": null,
+        "source_file": "upgrade_types.json (is_ritual=1) → work/Assembly-CSharp.decompiled.cs"
+      }
+    },
+    {
+      "slug": "glory-through-toil",
+      "id": "cult-of-the-lamb:rituals:glory-through-toil",
+      "name": "Glory Through Toil",
+      "source_tables": [
+        "rituals"
+      ],
+      "data_id": 102,
+      "origin_kind": null,
+      "zh": {
+        "name": "劳累中求荣耀",
+        "description": "教徒将工作 3 天 3 夜，不觉得疲惫。",
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "rituals",
+          "source_file": "upgrade_types.json (is_ritual=1) → work/Assembly-CSharp.decompiled.cs",
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 102,
+        "enum_member": "Ritual_WorkThroughNight",
+        "name_en": "Glory Through Toil",
+        "name_zh": "劳累中求荣耀",
+        "desc_en": "Followers will work through 3 days and nights without getting tired.",
+        "desc_zh": "教徒将工作 3 天 3 夜，不觉得疲惫。",
+        "icon_id": "WorkWorship_WorkThroughNightRitual",
+        "loc_key": "UpgradeSystem/Ritual_WorkThroughNight/Name",
+        "derived_from": "upgrade_types.json (filter is_ritual=1)",
+        "note": null,
+        "source_file": "upgrade_types.json (is_ritual=1) → work/Assembly-CSharp.decompiled.cs"
+      }
+    },
+    {
+      "slug": "holy-day-ritual",
+      "id": "cult-of-the-lamb:rituals:holy-day-ritual",
+      "name": "Holy Day Ritual",
+      "source_tables": [
+        "rituals"
+      ],
+      "data_id": 103,
+      "origin_kind": null,
+      "zh": {
+        "name": "圣日仪式",
+        "description": "你的教徒停止工作一天，信仰值 +80。",
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "rituals",
+          "source_file": "upgrade_types.json (is_ritual=1) → work/Assembly-CSharp.decompiled.cs",
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 103,
+        "enum_member": "Ritual_Holiday",
+        "name_en": "Holy Day Ritual",
+        "name_zh": "圣日仪式",
+        "desc_en": "Your Followers will not work for a day and gain +80 Faith.",
+        "desc_zh": "你的教徒停止工作一天，信仰值 +80。",
+        "icon_id": "WorkWorship_HolidayRitual",
+        "loc_key": "UpgradeSystem/Ritual_Holiday/Name",
+        "derived_from": "upgrade_types.json (filter is_ritual=1)",
+        "note": null,
+        "source_file": "upgrade_types.json (is_ritual=1) → work/Assembly-CSharp.decompiled.cs"
+      }
+    },
+    {
+      "slug": "alms-for-the-poor",
+      "id": "cult-of-the-lamb:rituals:alms-for-the-poor",
+      "name": "Alms for the Poor",
+      "source_tables": [
+        "rituals"
+      ],
+      "data_id": 104,
+      "origin_kind": null,
+      "zh": {
+        "name": "济寒赈贫",
+        "description": "将[[icon:icon_blackgold]]分送给所有教徒，提升他们的忠诚度。你也将获得信仰值 +10。",
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "rituals",
+          "source_file": "upgrade_types.json (is_ritual=1) → work/Assembly-CSharp.decompiled.cs",
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 104,
+        "enum_member": "Ritual_AlmsToPoor",
+        "name_en": "Alms for the Poor",
+        "name_zh": "济寒赈贫",
+        "desc_en": "Distribute <sprite name=\"icon_blackgold\"> to all Followers to increase their <color=#FFD201>Loyalty.</color> You will also gain +10 Faith.",
+        "desc_zh": "将<sprite name=\"icon_blackgold\">分送给所有教徒，提升他们的<color=#FFD201>忠诚度。</color>你也将获得信仰值 +10。",
+        "icon_id": "Possessions_AlmsToPoorRitual",
+        "loc_key": "UpgradeSystem/Ritual_AlmsToPoor/Name",
+        "derived_from": "upgrade_types.json (filter is_ritual=1)",
+        "note": null,
+        "source_file": "upgrade_types.json (is_ritual=1) → work/Assembly-CSharp.decompiled.cs"
+      }
+    },
+    {
+      "slug": "ritual-of-enrichment",
+      "id": "cult-of-the-lamb:rituals:ritual-of-enrichment",
+      "name": "Ritual of Enrichment",
+      "source_tables": [
+        "rituals"
+      ],
+      "data_id": 105,
+      "origin_kind": null,
+      "zh": {
+        "name": "富强仪式",
+        "description": "所有教徒都会捐[[icon:icon_blackgold]]给你。",
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "rituals",
+          "source_file": "upgrade_types.json (is_ritual=1) → work/Assembly-CSharp.decompiled.cs",
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 105,
+        "enum_member": "Ritual_DonationRitual",
+        "name_en": "Ritual of Enrichment",
+        "name_zh": "富强仪式",
+        "desc_en": "All Followers donate <sprite name=\"icon_blackgold\"> to you.",
+        "desc_zh": "所有教徒都会捐<sprite name=\"icon_blackgold\">给你。",
+        "icon_id": "Possessions_DonationRitual",
+        "loc_key": "UpgradeSystem/Ritual_DonationRitual/Name",
+        "derived_from": "upgrade_types.json (filter is_ritual=1)",
+        "note": null,
+        "source_file": "upgrade_types.json (is_ritual=1) → work/Assembly-CSharp.decompiled.cs"
+      }
+    },
+    {
+      "slug": "ritual-fast",
+      "id": "cult-of-the-lamb:rituals:ritual-fast",
+      "name": "Ritual Fast",
+      "source_tables": [
+        "rituals"
+      ],
+      "data_id": 106,
+      "origin_kind": null,
+      "zh": {
+        "name": "禁食仪式",
+        "description": "教徒 3 天不需要进食。",
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "rituals",
+          "source_file": "upgrade_types.json (is_ritual=1) → work/Assembly-CSharp.decompiled.cs",
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 106,
+        "enum_member": "Ritual_Fast",
+        "name_en": "Ritual Fast",
+        "name_zh": "禁食仪式",
+        "desc_en": "Followers will not need to eat for 3 days.",
+        "desc_zh": "教徒 3 天不需要进食。",
+        "icon_id": "Sustenance_Fast",
+        "loc_key": "UpgradeSystem/Ritual_Fast/Name",
+        "derived_from": "upgrade_types.json (filter is_ritual=1)",
+        "note": null,
+        "source_file": "upgrade_types.json (is_ritual=1) → work/Assembly-CSharp.decompiled.cs"
+      }
+    },
+    {
+      "slug": "feasting-ritual",
+      "id": "cult-of-the-lamb:rituals:feasting-ritual",
+      "name": "Feasting Ritual",
+      "source_tables": [
+        "rituals"
+      ],
+      "data_id": 107,
+      "origin_kind": null,
+      "zh": {
+        "name": "盛宴仪式",
+        "description": "为你的教徒举行盛宴，补满全教的饱足感，信仰值 +30。",
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "rituals",
+          "source_file": "upgrade_types.json (is_ritual=1) → work/Assembly-CSharp.decompiled.cs",
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 107,
+        "enum_member": "Ritual_Feast",
+        "name_en": "Feasting Ritual",
+        "name_zh": "盛宴仪式",
+        "desc_en": "Throw a feast for your Followers to completely fill up Cult hunger and gain +30 Faith.",
+        "desc_zh": "为你的教徒举行盛宴，补满全教的饱足感，信仰值 +30。",
+        "icon_id": "Sustenance_Feast",
+        "loc_key": "UpgradeSystem/Ritual_Feast/Name",
+        "derived_from": "upgrade_types.json (filter is_ritual=1)",
+        "note": null,
+        "source_file": "upgrade_types.json (is_ritual=1) → work/Assembly-CSharp.decompiled.cs"
+      }
+    },
+    {
+      "slug": "ritual-of-the-harvest",
+      "id": "cult-of-the-lamb:rituals:ritual-of-the-harvest",
+      "name": "Ritual of the Harvest",
+      "source_tables": [
+        "rituals"
+      ],
+      "data_id": 108,
+      "origin_kind": null,
+      "zh": {
+        "name": "收成仪式",
+        "description": "所有已播种的农地将能立即收成。",
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "rituals",
+          "source_file": "upgrade_types.json (is_ritual=1) → work/Assembly-CSharp.decompiled.cs",
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 108,
+        "enum_member": "Ritual_HarvestRitual",
+        "name_en": "Ritual of the Harvest",
+        "name_zh": "收成仪式",
+        "desc_en": "All sown Farm Plots will immediately be ready for harvest.",
+        "desc_zh": "所有已播种的农地将能立即收成。",
+        "icon_id": "Sustenance_TraitHarvestRitual",
+        "loc_key": "UpgradeSystem/Ritual_HarvestRitual/Name",
+        "derived_from": "upgrade_types.json (filter is_ritual=1)",
+        "note": null,
+        "source_file": "upgrade_types.json (is_ritual=1) → work/Assembly-CSharp.decompiled.cs"
+      }
+    },
+    {
+      "slug": "ritual-of-the-oceans-bounty",
+      "id": "cult-of-the-lamb:rituals:ritual-of-the-oceans-bounty",
+      "name": "Ritual of the Ocean's Bounty",
+      "source_tables": [
+        "rituals"
+      ],
+      "data_id": 109,
+      "origin_kind": null,
+      "zh": {
+        "name": "海洋的赠礼仪式",
+        "description": "两天之内会钓到双倍的鱼，且特殊的鱼会变得更为常见。",
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "rituals",
+          "source_file": "upgrade_types.json (is_ritual=1) → work/Assembly-CSharp.decompiled.cs",
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 109,
+        "enum_member": "Ritual_FishingRitual",
+        "name_en": "Ritual of the Ocean's Bounty",
+        "name_zh": "海洋的赠礼仪式",
+        "desc_en": "Catch double fish for two days, and special fish will be more common.",
+        "desc_zh": "两天之内会钓到双倍的鱼，且特殊的鱼会变得更为常见。",
+        "icon_id": "Sustenance_TraitFishingRitual",
+        "loc_key": "UpgradeSystem/Ritual_FishingRitual/Name",
+        "derived_from": "upgrade_types.json (filter is_ritual=1)",
+        "note": null,
+        "source_file": "upgrade_types.json (is_ritual=1) → work/Assembly-CSharp.decompiled.cs"
+      }
+    },
+    {
+      "slug": "ritual-of-resurrection",
+      "id": "cult-of-the-lamb:rituals:ritual-of-resurrection",
+      "name": "Ritual of Resurrection",
+      "source_tables": [
+        "rituals"
+      ],
+      "data_id": 110,
+      "origin_kind": null,
+      "zh": {
+        "name": "复活仪式",
+        "description": "让一位死亡的教徒复活。",
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "rituals",
+          "source_file": "upgrade_types.json (is_ritual=1) → work/Assembly-CSharp.decompiled.cs",
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 110,
+        "enum_member": "Ritual_Ressurect",
+        "name_en": "Ritual of Resurrection",
+        "name_zh": "复活仪式",
+        "desc_en": "Bring a dead Follower back to life.",
+        "desc_zh": "让一位死亡的教徒复活。",
+        "icon_id": "DeathSacrifice_RessurectionRitual",
+        "loc_key": "UpgradeSystem/Ritual_Ressurect/Name",
+        "derived_from": "upgrade_types.json (filter is_ritual=1)",
+        "note": null,
+        "source_file": "upgrade_types.json (is_ritual=1) → work/Assembly-CSharp.decompiled.cs"
+      }
+    },
+    {
+      "slug": "funeral",
+      "id": "cult-of-the-lamb:rituals:funeral",
+      "name": "Funeral",
+      "source_tables": [
+        "rituals"
+      ],
+      "data_id": 111,
+      "origin_kind": null,
+      "zh": {
+        "name": "葬礼",
+        "description": "为近日过世的一位教徒举行葬礼，信仰值 +20。",
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "rituals",
+          "source_file": "upgrade_types.json (is_ritual=1) → work/Assembly-CSharp.decompiled.cs",
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 111,
+        "enum_member": "Ritual_Funeral",
+        "name_en": "Funeral",
+        "name_zh": "葬礼",
+        "desc_en": "Conduct a funeral for a recently passed Follower and gain +20 faith.",
+        "desc_zh": "为近日过世的一位教徒举行葬礼，信仰值 +20。",
+        "icon_id": "DeathSacrifice_Funeral",
+        "loc_key": "UpgradeSystem/Ritual_Funeral/Name",
+        "derived_from": "upgrade_types.json (filter is_ritual=1)",
+        "note": null,
+        "source_file": "upgrade_types.json (is_ritual=1) → work/Assembly-CSharp.decompiled.cs"
+      }
+    },
+    {
+      "slug": "fight-pit-ritual",
+      "id": "cult-of-the-lamb:rituals:fight-pit-ritual",
+      "name": "Fight Pit Ritual",
+      "source_tables": [
+        "rituals"
+      ],
+      "data_id": 112,
+      "origin_kind": null,
+      "zh": {
+        "name": "决斗场仪式",
+        "description": "命令 2 位教徒互斗到死——当然了，你也可以大发慈悲……",
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "rituals",
+          "source_file": "upgrade_types.json (is_ritual=1) → work/Assembly-CSharp.decompiled.cs",
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 112,
+        "enum_member": "Ritual_Fightpit",
+        "name_en": "Fight Pit Ritual",
+        "name_zh": "决斗场仪式",
+        "desc_en": "Command 2 Followers to fight to the death - unless, of course, you decide to show mercy...",
+        "desc_zh": "命令 2 位教徒互斗到死——当然了，你也可以大发慈悲……",
+        "icon_id": "LawOrder_FightPitRitual",
+        "loc_key": "UpgradeSystem/Ritual_Fightpit/Name",
+        "derived_from": "upgrade_types.json (filter is_ritual=1)",
+        "note": null,
+        "source_file": "upgrade_types.json (is_ritual=1) → work/Assembly-CSharp.decompiled.cs"
+      }
+    },
+    {
+      "slug": "wedding",
+      "id": "cult-of-the-lamb:rituals:wedding",
+      "name": "Wedding",
+      "source_tables": [
+        "rituals"
+      ],
+      "data_id": 113,
+      "origin_kind": null,
+      "zh": {
+        "name": "婚礼",
+        "description": "和你的一位教徒结婚，信仰值 +30。",
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "rituals",
+          "source_file": "upgrade_types.json (is_ritual=1) → work/Assembly-CSharp.decompiled.cs",
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 113,
+        "enum_member": "Ritual_Wedding",
+        "name_en": "Wedding",
+        "name_zh": "婚礼",
+        "desc_en": "Marry one of your Followers and gain +30 faith.",
+        "desc_zh": "和你的一位教徒结婚，信仰值 +30。",
+        "icon_id": "LawOrder_JudgementRitual",
+        "loc_key": "UpgradeSystem/Ritual_Wedding/Name",
+        "derived_from": "upgrade_types.json (filter is_ritual=1)",
+        "note": null,
+        "source_file": "upgrade_types.json (is_ritual=1) → work/Assembly-CSharp.decompiled.cs"
+      }
+    },
+    {
+      "slug": "loyalty-enforcer",
+      "id": "cult-of-the-lamb:rituals:loyalty-enforcer",
+      "name": "Loyalty Enforcer",
+      "source_tables": [
+        "rituals"
+      ],
+      "data_id": 114,
+      "origin_kind": null,
+      "zh": {
+        "name": "信仰巩固者",
+        "description": "任命一名教徒成为信仰巩固者的仪式，他们负责巡视教会内部和提升教徒的忠诚度。",
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "rituals",
+          "source_file": "upgrade_types.json (is_ritual=1) → work/Assembly-CSharp.decompiled.cs",
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 114,
+        "enum_member": "Ritual_AssignFaithEnforcer",
+        "name_en": "Loyalty Enforcer",
+        "name_zh": "信仰巩固者",
+        "desc_en": "A Ritual to appoint a Follower as your <color=#FFD201>Loyalty Enforcer,</color> tasked with patrolling the Cult and raising the <color=#FFD201>Loyalty</color> of Followers.",
+        "desc_zh": "任命一名教徒成为<color=#FFD201>信仰巩固者</color>的仪式，他们负责巡视教会内部和提升教徒的<color=#FFD201>忠诚度</color>。",
+        "icon_id": "LawOrder_AssignFaithEnforcerRitual",
+        "loc_key": "UpgradeSystem/Ritual_AssignFaithEnforcer/Name",
+        "derived_from": "upgrade_types.json (filter is_ritual=1)",
+        "note": null,
+        "source_file": "upgrade_types.json (is_ritual=1) → work/Assembly-CSharp.decompiled.cs"
+      }
+    },
+    {
+      "slug": "tax-enforcer",
+      "id": "cult-of-the-lamb:rituals:tax-enforcer",
+      "name": "Tax Enforcer",
+      "source_tables": [
+        "rituals"
+      ],
+      "data_id": 115,
+      "origin_kind": null,
+      "zh": {
+        "name": "收税员",
+        "description": "任命一名教徒成为收税员的仪式，他们负责向其他教徒收取[[icon:icon_blackgold]]。",
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "rituals",
+          "source_file": "upgrade_types.json (is_ritual=1) → work/Assembly-CSharp.decompiled.cs",
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 115,
+        "enum_member": "Ritual_AssignTaxCollector",
+        "name_en": "Tax Enforcer",
+        "name_zh": "收税员",
+        "desc_en": "A Ritual to appoint a Follower as your <color=#FFD201>Tax Enforcer.</color> They will gather <sprite name=\"icon_blackgold\"> from other Cult members.",
+        "desc_zh": "任命一名教徒成为<color=#FFD201>收税员</color>的仪式，他们负责向其他教徒收取<sprite name=\"icon_blackgold\">。",
+        "icon_id": "LawOrder_AssignTaxCollectorRitual",
+        "loc_key": "UpgradeSystem/Ritual_AssignTaxCollector/Name",
+        "derived_from": "upgrade_types.json (filter is_ritual=1)",
+        "note": null,
+        "source_file": "upgrade_types.json (is_ritual=1) → work/Assembly-CSharp.decompiled.cs"
+      }
+    },
+    {
+      "slug": "brainwashing-ritual",
+      "id": "cult-of-the-lamb:rituals:brainwashing-ritual",
+      "name": "Brainwashing Ritual",
+      "source_tables": [
+        "rituals"
+      ],
+      "data_id": 146,
+      "origin_kind": null,
+      "zh": {
+        "name": "洗脑仪式",
+        "description": "教徒将受到洗脑，信仰值将维持全满 2 天。",
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "rituals",
+          "source_file": "upgrade_types.json (is_ritual=1) → work/Assembly-CSharp.decompiled.cs",
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 146,
+        "enum_member": "Ritual_Brainwashing",
+        "name_en": "Brainwashing Ritual",
+        "name_zh": "洗脑仪式",
+        "desc_en": "Followers will become brainwashed. Faith will be locked at full for 2 days.",
+        "desc_zh": "教徒将受到洗脑，信仰值将维持全满 2 天。",
+        "icon_id": "Special_Brainwashed",
+        "loc_key": "UpgradeSystem/Ritual_Brainwashing/Name",
+        "derived_from": "upgrade_types.json (filter is_ritual=1)",
+        "note": null,
+        "source_file": "upgrade_types.json (is_ritual=1) → work/Assembly-CSharp.decompiled.cs"
+      }
+    },
+    {
+      "slug": "ascend-follower-ritual",
+      "id": "cult-of-the-lamb:rituals:ascend-follower-ritual",
+      "name": "Ascend Follower Ritual",
+      "source_tables": [
+        "rituals"
+      ],
+      "data_id": 154,
+      "origin_kind": null,
+      "zh": {
+        "name": "教徒飞升仪式",
+        "description": "在你的圣殿举行仪式，让一位教徒的灵魂向更高层次的存在飞升。所有教徒都能获得忠诚度。",
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "rituals",
+          "source_file": "upgrade_types.json (is_ritual=1) → work/Assembly-CSharp.decompiled.cs",
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 154,
+        "enum_member": "Ritual_Ascend",
+        "name_en": "Ascend Follower Ritual",
+        "name_zh": "教徒飞升仪式",
+        "desc_en": "Perform a <color=#FFD201>Ritual</color> at your temple in which you can ascend a Followers spirit to a higher plane of existence. All Followers gain <color=#FFD201>Loyalty.</color>",
+        "desc_zh": "在你的圣殿举行<color=#FFD201>仪式</color>，让一位教徒的灵魂向更高层次的存在飞升。所有教徒都能获得<color=#FFD201>忠诚度。</color>",
+        "icon_id": "LawOrder_AscendFollower",
+        "loc_key": "UpgradeSystem/Ritual_Ascend/Name",
+        "derived_from": "upgrade_types.json (filter is_ritual=1)",
+        "note": null,
+        "source_file": "upgrade_types.json (is_ritual=1) → work/Assembly-CSharp.decompiled.cs"
+      }
+    },
+    {
+      "slug": "blood-moon-ritual",
+      "id": "cult-of-the-lamb:rituals:blood-moon-ritual",
+      "name": "Blood Moon Ritual",
+      "source_tables": [
+        "rituals"
+      ],
+      "data_id": 232,
+      "origin_kind": null,
+      "zh": {
+        "name": "血月仪式",
+        "description": "施法召唤出血月，映照出亡者的存在。持续 3 天。",
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "rituals",
+          "source_file": "upgrade_types.json (is_ritual=1) → work/Assembly-CSharp.decompiled.cs",
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 232,
+        "enum_member": "Ritual_Halloween",
+        "name_en": "Blood Moon Ritual",
+        "name_zh": "血月仪式",
+        "desc_en": "Conjures a <color=#FFD201>Blood Moon</color> which illuminates the dead. Lasts 3 days.",
+        "desc_zh": "施法召唤出<color=#FFD201>血月</color>，映照出亡者的存在。持续 3 天。",
+        "icon_id": "Special_Halloween",
+        "loc_key": "UpgradeSystem/Ritual_Halloween/Name",
+        "derived_from": "upgrade_types.json (filter is_ritual=1)",
+        "note": null,
+        "source_file": "upgrade_types.json (is_ritual=1) → work/Assembly-CSharp.decompiled.cs"
+      }
+    },
+    {
+      "slug": "declare-forgotten-doctrine",
+      "id": "cult-of-the-lamb:rituals:declare-forgotten-doctrine",
+      "name": "Declare Forgotten Doctrine",
+      "source_tables": [
+        "rituals"
+      ],
+      "data_id": 252,
+      "origin_kind": null,
+      "zh": {
+        "name": "颁布忘却教条",
+        "description": "使用忘却戒律石 [[icon:icon_CrystalDoctrineStone]] 向教会颁布之前未选择的教条。",
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "rituals",
+          "source_file": "upgrade_types.json (is_ritual=1) → work/Assembly-CSharp.decompiled.cs",
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 252,
+        "enum_member": "Ritual_CrystalDoctrine",
+        "name_en": "Declare Forgotten Doctrine",
+        "name_zh": "颁布忘却教条",
+        "desc_en": "Use a <color=#20D1D6>Forgotten Commandment Stone</color> <sprite name=\"icon_CrystalDoctrineStone\"> to declare a previously unchosen Doctrine for your Cult.",
+        "desc_zh": "使用<color=#20D1D6>忘却戒律石 </color><sprite name=\"icon_CrystalDoctrineStone\"> 向教会颁布之前未选择的教条。",
+        "icon_id": "CrystalDoctrine",
+        "loc_key": "UpgradeSystem/Ritual_CrystalDoctrine/Name",
+        "derived_from": "upgrade_types.json (filter is_ritual=1)",
+        "note": null,
+        "source_file": "upgrade_types.json (is_ritual=1) → work/Assembly-CSharp.decompiled.cs"
+      }
+    },
+    {
+      "slug": "ritual-of-discipleship",
+      "id": "cult-of-the-lamb:rituals:ritual-of-discipleship",
+      "name": "Ritual of Discipleship",
+      "source_tables": [
+        "rituals"
+      ],
+      "data_id": 261,
+      "origin_kind": null,
+      "zh": {
+        "name": "门徒仪式",
+        "description": "封最忠诚的教徒为门徒。门徒能协助管理反教者及其他事务。",
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "rituals",
+          "source_file": "upgrade_types.json (is_ritual=1) → work/Assembly-CSharp.decompiled.cs",
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 261,
+        "enum_member": "Ritual_BecomeDisciple",
+        "name_en": "Ritual of Discipleship",
+        "name_zh": "门徒仪式",
+        "desc_en": "Elevate your most loyal Followers to Disciples. Disciples can help manage Dissenters and more.",
+        "desc_zh": "封最忠诚的教徒为门徒。门徒能协助管理反教者及其他事务。",
+        "icon_id": "Ritual_BecomeDisciple",
+        "loc_key": "UpgradeSystem/Ritual_BecomeDisciple/Name",
+        "derived_from": "upgrade_types.json (filter is_ritual=1)",
+        "note": null,
+        "source_file": "upgrade_types.json (is_ritual=1) → work/Assembly-CSharp.decompiled.cs"
+      }
+    },
+    {
+      "slug": "rite-of-wrath",
+      "id": "cult-of-the-lamb:rituals:rite-of-wrath",
+      "name": "Rite of Wrath",
+      "source_tables": [
+        "rituals"
+      ],
+      "data_id": 267,
+      "origin_kind": null,
+      "zh": {
+        "name": "愤怒仪式",
+        "description": "让教徒沉浸在混乱及暴力之中。选出愤怒领袖获得罪孽 [[icon:icon_SinDoctrine]]",
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "rituals",
+          "source_file": "upgrade_types.json (is_ritual=1) → work/Assembly-CSharp.decompiled.cs",
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 267,
+        "enum_member": "Ritual_Purge",
+        "name_en": "Rite of Wrath",
+        "name_zh": "愤怒仪式",
+        "desc_en": "Let your Followers indulge in havoc and violence. Select the Wrath Leader to receive <color=#FFD201>Sin</color> <sprite name=\"icon_SinDoctrine\">",
+        "desc_zh": "让教徒沉浸在混乱及暴力之中。选出愤怒领袖获得<color=#FFD201>罪孽</color> <sprite name=\"icon_SinDoctrine\">",
+        "icon_id": "Pleasure_Purge",
+        "loc_key": "UpgradeSystem/Ritual_Purge/Name",
+        "derived_from": "upgrade_types.json (filter is_ritual=1)",
+        "note": null,
+        "source_file": "upgrade_types.json (is_ritual=1) → work/Assembly-CSharp.decompiled.cs"
+      }
+    },
+    {
+      "slug": "rite-of-lust",
+      "id": "cult-of-the-lamb:rituals:rite-of-lust",
+      "name": "Rite of Lust",
+      "source_tables": [
+        "rituals"
+      ],
+      "data_id": 268,
+      "origin_kind": null,
+      "zh": {
+        "name": "色欲仪式",
+        "description": "教徒将举办挑逗的裸体舞蹈比赛。选出你最喜爱的舞者获得罪孽 [[icon:icon_SinDoctrine]]",
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "rituals",
+          "source_file": "upgrade_types.json (is_ritual=1) → work/Assembly-CSharp.decompiled.cs",
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 268,
+        "enum_member": "Ritual_Nudism",
+        "name_en": "Rite of Lust",
+        "name_zh": "色欲仪式",
+        "desc_en": "Followers compete in a naughty naked dance. Select your favourite dancer to receive <color=#FFD201>Sin</color> <sprite name=\"icon_SinDoctrine\">",
+        "desc_zh": "教徒将举办挑逗的裸体舞蹈比赛。选出你最喜爱的舞者获得<color=#FFD201>罪孽</color> <sprite name=\"icon_SinDoctrine\">",
+        "icon_id": "Pleasure_Nudist",
+        "loc_key": "UpgradeSystem/Ritual_Nudism/Name",
+        "derived_from": "upgrade_types.json (filter is_ritual=1)",
+        "note": null,
+        "source_file": "upgrade_types.json (is_ritual=1) → work/Assembly-CSharp.decompiled.cs"
+      }
+    },
+    {
+      "slug": "gluttony-of-cannibals",
+      "id": "cult-of-the-lamb:rituals:gluttony-of-cannibals",
+      "name": "Gluttony of Cannibals",
+      "source_tables": [
+        "rituals"
+      ],
+      "data_id": 276,
+      "origin_kind": null,
+      "zh": {
+        "name": "暴食同类",
+        "description": "徒众一起吃下一位获选的教徒。\n产生完整罪孽 [[icon:icon_SinDoctrine]] 但信仰值 -40。\n（不受同类相食特质影响。）",
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "rituals",
+          "source_file": "upgrade_types.json (is_ritual=1) → work/Assembly-CSharp.decompiled.cs",
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 276,
+        "enum_member": "Ritual_Cannibal",
+        "name_en": "Gluttony of Cannibals",
+        "name_zh": "暴食同类",
+        "desc_en": "Followers feast upon a chosen Follower. <br>Generates full <color=#FFD201>Sin</color> <sprite name=\"icon_SinDoctrine\"> but lose -40 Faith. <br><br>(This is unaffected by the <color=#FFD201>Cannibal trait.</color>)",
+        "desc_zh": "徒众一起吃下一位获选的教徒。<br>产生完整<color=#FFD201>罪孽</color> <sprite name=\"icon_SinDoctrine\"> 但信仰值 -40。<br><br>（不受<color=#FFD201>同类相食特质</color>影响。）",
+        "icon_id": "Pleasure_Cannibal",
+        "loc_key": "UpgradeSystem/Ritual_Cannibal/Name",
+        "derived_from": "upgrade_types.json (filter is_ritual=1)",
+        "note": null,
+        "source_file": "upgrade_types.json (is_ritual=1) → work/Assembly-CSharp.decompiled.cs"
+      }
+    },
+    {
+      "slug": "sinners-pride",
+      "id": "cult-of-the-lamb:rituals:sinners-pride",
+      "name": "Sinner's Pride",
+      "source_tables": [
+        "rituals"
+      ],
+      "data_id": 277,
+      "origin_kind": null,
+      "zh": {
+        "name": "罪人之傲慢",
+        "description": "选出一位教徒承受他人的罪孽 [[icon:icon_SinDoctrine]]。产生罪孽。",
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "rituals",
+          "source_file": "upgrade_types.json (is_ritual=1) → work/Assembly-CSharp.decompiled.cs",
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 277,
+        "enum_member": "Ritual_AtoneSin",
+        "name_en": "Sinner's Pride",
+        "name_zh": "罪人之傲慢",
+        "desc_en": "Choose a Follower to take on the <color=#FFD201>Sin</color> <sprite name=\"icon_SinDoctrine\"> of others. <color=#FFD201>Generates Sin.</color>",
+        "desc_zh": "选出一位教徒承受他人的<color=#FFD201>罪孽</color> <sprite name=\"icon_SinDoctrine\">。<color=#FFD201>产生罪孽。</color>",
+        "icon_id": "Pleasure_AtoneSin",
+        "loc_key": "UpgradeSystem/Ritual_AtoneSin/Name",
+        "derived_from": "upgrade_types.json (filter is_ritual=1)",
+        "note": null,
+        "source_file": "upgrade_types.json (is_ritual=1) → work/Assembly-CSharp.decompiled.cs"
+      }
+    },
+    {
+      "slug": "life-to-the-ice",
+      "id": "cult-of-the-lamb:rituals:life-to-the-ice",
+      "name": "Life to the Ice",
+      "source_tables": [
+        "rituals"
+      ],
+      "data_id": 298,
+      "origin_kind": null,
+      "zh": {
+        "name": "以冰赋生",
+        "description": "为雪羊羔短暂注入生命，使其像教徒一样工作。",
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "rituals",
+          "source_file": "upgrade_types.json (is_ritual=1) → work/Assembly-CSharp.decompiled.cs",
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 298,
+        "enum_member": "Ritual_Snowman",
+        "name_en": "Life to the Ice",
+        "name_zh": "以冰赋生",
+        "desc_en": "Temporarily imbue Snowlambs with life, allowing them to work as Followers.",
+        "desc_zh": "为雪羊羔短暂注入生命，使其像教徒一样工作。",
+        "icon_id": "Winter_Snowman_Ritual",
+        "loc_key": "UpgradeSystem/Ritual_Snowman/Name",
+        "derived_from": "upgrade_types.json (filter is_ritual=1)",
+        "note": null,
+        "source_file": "upgrade_types.json (is_ritual=1) → work/Assembly-CSharp.decompiled.cs"
+      }
+    },
+    {
+      "slug": "midwinter-celebration",
+      "id": "cult-of-the-lamb:rituals:midwinter-celebration",
+      "name": "Midwinter Celebration",
+      "source_tables": [
+        "rituals"
+      ],
+      "data_id": 299,
+      "origin_kind": null,
+      "zh": {
+        "name": "冬至庆典",
+        "description": "举行庆典，治愈所有受冻和生病的教徒！\n每个冬季，只能在夜晚举行一次。",
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "rituals",
+          "source_file": "upgrade_types.json (is_ritual=1) → work/Assembly-CSharp.decompiled.cs",
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 299,
+        "enum_member": "Ritual_Midwinter",
+        "name_en": "Midwinter Celebration",
+        "name_zh": "冬至庆典",
+        "desc_en": "Heal all <color=#FFD201>freezing</color> and <color=#FFD201>ill</color> Followers with a celebration! <br><br><color=#FFD201>Can only be performed once per winter during night.</color>",
+        "desc_zh": "举行庆典，治愈所有<color=#FFD201>受冻</color>和<color=#FFD201>生病</color>的教徒！<br><br><color=#FFD201>每个冬季，只能在夜晚举行一次。</color>",
+        "icon_id": "Winter_RitualMidwinter",
+        "loc_key": "UpgradeSystem/Ritual_Midwinter/Name",
+        "derived_from": "upgrade_types.json (filter is_ritual=1)",
+        "note": null,
+        "source_file": "upgrade_types.json (is_ritual=1) → work/Assembly-CSharp.decompiled.cs"
+      }
+    },
+    {
+      "slug": "solstice-lights",
+      "id": "cult-of-the-lamb:rituals:solstice-lights",
+      "name": "Solstice Lights",
+      "source_tables": [
+        "rituals"
+      ],
+      "data_id": 300,
+      "origin_kind": null,
+      "zh": {
+        "name": "至日之光",
+        "description": "点亮最黑暗的夜晚。温暖值将维持全满一整天。",
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "rituals",
+          "source_file": "upgrade_types.json (is_ritual=1) → work/Assembly-CSharp.decompiled.cs",
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 300,
+        "enum_member": "Ritual_Warmth",
+        "name_en": "Solstice Lights",
+        "name_zh": "至日之光",
+        "desc_en": "Light the darkest night. Warmth will be locked at full for a day.",
+        "desc_zh": "点亮最黑暗的夜晚。温暖值将维持全满一整天。",
+        "icon_id": "Winter_RitualWarmth",
+        "loc_key": "UpgradeSystem/Ritual_Warmth/Name",
+        "derived_from": "upgrade_types.json (filter is_ritual=1)",
+        "note": null,
+        "source_file": "upgrade_types.json (is_ritual=1) → work/Assembly-CSharp.decompiled.cs"
+      }
+    },
+    {
+      "slug": "follower-wedding-ceremony",
+      "id": "cult-of-the-lamb:rituals:follower-wedding-ceremony",
+      "name": "Follower Wedding Ceremony",
+      "source_tables": [
+        "rituals"
+      ],
+      "data_id": 310,
+      "origin_kind": null,
+      "zh": {
+        "name": "教徒结婚典礼",
+        "description": "允许两名教徒在幸福的婚礼中结为连理。",
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "rituals",
+          "source_file": "upgrade_types.json (is_ritual=1) → work/Assembly-CSharp.decompiled.cs",
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 310,
+        "enum_member": "Ritual_FollowerWedding",
+        "name_en": "Follower Wedding Ceremony",
+        "name_zh": "教徒结婚典礼",
+        "desc_en": "Allow two Followers to be joined together in wedded bliss.",
+        "desc_zh": "允许两名教徒在幸福的婚礼中结为连理。",
+        "icon_id": "Winter_Follower_Wedding_Ritual",
+        "loc_key": "UpgradeSystem/Ritual_FollowerWedding/Name",
+        "derived_from": "upgrade_types.json (filter is_ritual=1)",
+        "note": null,
+        "source_file": "upgrade_types.json (is_ritual=1) → work/Assembly-CSharp.decompiled.cs"
+      }
+    },
+    {
+      "slug": "ritual-of-gorging",
+      "id": "cult-of-the-lamb:rituals:ritual-of-gorging",
+      "name": "Ritual of Gorging",
+      "source_tables": [
+        "rituals"
+      ],
+      "data_id": 334,
+      "origin_kind": null,
+      "zh": {
+        "name": "暴食仪式",
+        "description": "屠宰牧场动物可获得 2x 肉食，持续 1 天。",
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "rituals",
+          "source_file": "upgrade_types.json (is_ritual=1) → work/Assembly-CSharp.decompiled.cs",
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 334,
+        "enum_member": "Ritual_RanchMeat",
+        "name_en": "Ritual of Gorging",
+        "name_zh": "暴食仪式",
+        "desc_en": "Butcher Ranch Animals for <color=#FFD201>2x</color> meat for 1 day.",
+        "desc_zh": "屠宰牧场动物可获得 <color=#FFD201>2x</color> 肉食，持续 1 天。",
+        "icon_id": "Winter_RanchMeat",
+        "loc_key": "UpgradeSystem/Ritual_RanchMeat/Name",
+        "derived_from": "upgrade_types.json (filter is_ritual=1)",
+        "note": null,
+        "source_file": "upgrade_types.json (is_ritual=1) → work/Assembly-CSharp.decompiled.cs"
+      }
+    },
+    {
+      "slug": "ritual-of-shearing",
+      "id": "cult-of-the-lamb:rituals:ritual-of-shearing",
+      "name": "Ritual of Shearing",
+      "source_tables": [
+        "rituals"
+      ],
+      "data_id": 335,
+      "origin_kind": null,
+      "zh": {
+        "name": "剪羊毛仪式",
+        "description": "从牧场动物身上可收获 2x 资源，持续 1 天。",
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "rituals",
+          "source_file": "upgrade_types.json (is_ritual=1) → work/Assembly-CSharp.decompiled.cs",
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 335,
+        "enum_member": "Ritual_RanchHarvest",
+        "name_en": "Ritual of Shearing",
+        "name_zh": "剪羊毛仪式",
+        "desc_en": "Harvest <color=#FFD201>2x</color> resources from Ranch Animals for 1 day.",
+        "desc_zh": "从牧场动物身上可收获 <color=#FFD201>2x</color> 资源，持续 1 天。",
+        "icon_id": "Winter_RanchHarvest",
+        "loc_key": "UpgradeSystem/Ritual_RanchHarvest/Name",
+        "derived_from": "upgrade_types.json (filter is_ritual=1)",
+        "note": null,
+        "source_file": "upgrade_types.json (is_ritual=1) → work/Assembly-CSharp.decompiled.cs"
+      }
+    },
+    {
+      "slug": "ritual-of-decay",
+      "id": "cult-of-the-lamb:rituals:ritual-of-decay",
+      "name": "Ritual of Decay",
+      "source_tables": [
+        "rituals"
+      ],
+      "data_id": 336,
+      "origin_kind": null,
+      "zh": {
+        "name": "腐烂仪式",
+        "description": "从深渊创造一个新的腐烂教徒，为你所用。",
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "rituals",
+          "source_file": "upgrade_types.json (is_ritual=1) → work/Assembly-CSharp.decompiled.cs",
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 336,
+        "enum_member": "Ritual_ConvertToRot",
+        "name_en": "Ritual of Decay",
+        "name_zh": "腐烂仪式",
+        "desc_en": "Create a new <color=#FFD201>Rotten Follower</color> from the depths to serve you.",
+        "desc_zh": "从深渊创造一个新的<color=#FFD201>腐烂教徒</color>，为你所用。",
+        "icon_id": "Winter_ConvertToRot",
+        "loc_key": "UpgradeSystem/Ritual_ConvertToRot/Name",
+        "derived_from": "upgrade_types.json (filter is_ritual=1)",
+        "note": null,
+        "source_file": "upgrade_types.json (is_ritual=1) → work/Assembly-CSharp.decompiled.cs"
+      }
+    }
+  ]
+}

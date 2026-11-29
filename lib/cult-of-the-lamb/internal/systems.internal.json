@@ -1,0 +1,225 @@
+{
+  "version": "1.0.0",
+  "gameVersion": "1.5.26.1059",
+  "source": "work/Assembly-CSharp.decompiled.cs",
+  "extractedAt": "2026-11-28",
+  "evidence": [
+    {
+      "field": "time.gameMinutesPerDay",
+      "file": "work/Assembly-CSharp.decompiled.cs",
+      "line": 473847,
+      "snippet": "return 1200;"
+    },
+    {
+      "field": "time.gameMinutesPerLongNight",
+      "file": "work/Assembly-CSharp.decompiled.cs",
+      "line": 473849,
+      "snippet": "return 1440;"
+    },
+    {
+      "field": "time.gameMinutesPerPhase",
+      "file": "work/Assembly-CSharp.decompiled.cs",
+      "line": 473854,
+      "snippet": "(float)(240 * (int)(CurrentPhase + 1)) - CurrentGameTime;"
+    },
+    {
+      "field": "time.gameMinutesPerRealSecond",
+      "file": "work/Assembly-CSharp.decompiled.cs",
+      "line": 434989,
+      "snippet": "SimulationSpeed / 480f * 1200f;",
+      "note": "1200/480"
+    },
+    {
+      "field": "lifespan.ageAtJoin",
+      "file": "work/Assembly-CSharp.decompiled.cs",
+      "line": 77424,
+      "snippet": "Random.Range(15, 30);"
+    },
+    {
+      "field": "lifespan.daysAfterJoin",
+      "file": "work/Assembly-CSharp.decompiled.cs",
+      "line": 209807,
+      "snippet": "Random.Range(20, 30);"
+    },
+    {
+      "field": "lifespan.agePerDay",
+      "file": "work/Assembly-CSharp.decompiled.cs",
+      "line": 209196,
+      "snippet": "if (Info.Age++ >= Info.LifeExpectancy && Info.CursedState != Thought.OldAge && Info.CursedState != Thought.Zombie && !HasTrait(FollowerTrait.TraitType.Immortal)",
+      "note": "+1"
+    },
+    {
+      "field": "lifespan.oldAgeGateGameMinutes",
+      "file": "work/Assembly-CSharp.decompiled.cs",
+      "line": 209198,
+      "snippet": "< 600f / DifficultyManager.GetTimeBetweenOldAgeMultiplier())"
+    },
+    {
+      "field": "lifespan.immortalBlocksOldAge",
+      "file": "work/Assembly-CSharp.decompiled.cs",
+      "line": 209196,
+      "snippet": "Immortal) && DataManager.Instance.OnboardedOldFollower && (CurrentTask == null || !CurrentTask.BlockThoughts))"
+    },
+    {
+      "field": "lifespan.childAgeing",
+      "file": "work/Assembly-CSharp.decompiled.cs",
+      "line": 209204,
+      "snippet": "Thought.Child && Info.Age < 18)"
+    },
+    {
+      "field": "cooldowns.SERMON_OF_ENLIGHTENMENT",
+      "file": "work/Assembly-CSharp.decompiled.cs",
+      "line": 428442,
+      "snippet": "SermonRitualType.SERMON_OF_ENLIGHTENMENT => 2,"
+    },
+    {
+      "field": "cooldowns.SERMON_RENOUNCE_FOOD",
+      "file": "work/Assembly-CSharp.decompiled.cs",
+      "line": 428443,
+      "snippet": "SermonRitualType.SERMON_RENOUNCE_FOOD => 5,"
+    },
+    {
+      "field": "cooldowns.SERMON_LOVE_THY_NEIGHBOUR",
+      "file": "work/Assembly-CSharp.decompiled.cs",
+      "line": 428444,
+      "snippet": "SermonRitualType.SERMON_LOVE_THY_NEIGHBOUR => 7,"
+    },
+    {
+      "field": "cooldowns.SERMON_DENOUNCE_NONBELEIVERS",
+      "file": "work/Assembly-CSharp.decompiled.cs",
+      "line": 428445,
+      "snippet": "SermonRitualType.SERMON_DENOUNCE_NONBELEIVERS => 7,"
+    },
+    {
+      "field": "cooldowns.SERMON_THREAT_DISSENTERS",
+      "file": "work/Assembly-CSharp.decompiled.cs",
+      "line": 428446,
+      "snippet": "SermonRitualType.SERMON_THREAT_DISSENTERS => 7,"
+    },
+    {
+      "field": "cooldowns.SERMON_PURGE_SICKNESS",
+      "file": "work/Assembly-CSharp.decompiled.cs",
+      "line": 428447,
+      "snippet": "SermonRitualType.SERMON_PURGE_SICKNESS => 0,"
+    },
+    {
+      "field": "costs.RITUAL_REBIRTH",
+      "file": "work/Assembly-CSharp.decompiled.cs",
+      "line": 428456,
+      "snippet": "SermonRitualType.RITUAL_REBIRTH => 25,"
+    },
+    {
+      "field": "costs.SERMON_OF_ENLIGHTENMENT",
+      "file": "work/Assembly-CSharp.decompiled.cs",
+      "line": 428457,
+      "snippet": "SermonRitualType.SERMON_OF_ENLIGHTENMENT => 0,"
+    },
+    {
+      "field": "costs.SERMON_RENOUNCE_FOOD",
+      "file": "work/Assembly-CSharp.decompiled.cs",
+      "line": 428458,
+      "snippet": "SermonRitualType.SERMON_RENOUNCE_FOOD => 7,"
+    },
+    {
+      "field": "costs.SERMON_LOVE_THY_NEIGHBOUR",
+      "file": "work/Assembly-CSharp.decompiled.cs",
+      "line": 428459,
+      "snippet": "SermonRitualType.SERMON_LOVE_THY_NEIGHBOUR => 7,"
+    },
+    {
+      "field": "costs.SERMON_DENOUNCE_NONBELEIVERS",
+      "file": "work/Assembly-CSharp.decompiled.cs",
+      "line": 428460,
+      "snippet": "SermonRitualType.SERMON_DENOUNCE_NONBELEIVERS => 7,"
+    },
+    {
+      "field": "costs.SERMON_THREAT_DISSENTERS",
+      "file": "work/Assembly-CSharp.decompiled.cs",
+      "line": 428461,
+      "snippet": "SermonRitualType.SERMON_THREAT_DISSENTERS => 7,"
+    },
+    {
+      "field": "costs.SERMON_PURGE_SICKNESS",
+      "file": "work/Assembly-CSharp.decompiled.cs",
+      "line": 428462,
+      "snippet": "SermonRitualType.SERMON_PURGE_SICKNESS => 10,"
+    }
+  ],
+  "devotions": [
+    {
+      "type": "RITUAL_REBIRTH",
+      "cost": 25
+    },
+    {
+      "type": "SERMON_OF_ENLIGHTENMENT",
+      "cost": 0
+    },
+    {
+      "type": "SERMON_RENOUNCE_FOOD",
+      "cost": 7
+    },
+    {
+      "type": "SERMON_LOVE_THY_NEIGHBOUR",
+      "cost": 7
+    },
+    {
+      "type": "SERMON_DENOUNCE_NONBELEIVERS",
+      "cost": 7
+    },
+    {
+      "type": "SERMON_THREAT_DISSENTERS",
+      "cost": 7
+    },
+    {
+      "type": "SERMON_PURGE_SICKNESS",
+      "cost": 10
+    }
+  ],
+  "cooldowns": {
+    "defaultCooldownDays": 0,
+    "rows": [
+      {
+        "type": "SERMON_DENOUNCE_NONBELEIVERS",
+        "name": "Sermon Denounce Nonbeleivers",
+        "nameSource": "derived",
+        "cooldownDays": 7,
+        "devotionCost": 7
+      },
+      {
+        "type": "SERMON_LOVE_THY_NEIGHBOUR",
+        "name": "Sermon Love thy Neighbour",
+        "nameSource": "derived",
+        "cooldownDays": 7,
+        "devotionCost": 7
+      },
+      {
+        "type": "SERMON_THREAT_DISSENTERS",
+        "name": "Sermon Threat Dissenters",
+        "nameSource": "derived",
+        "cooldownDays": 7,
+        "devotionCost": 7
+      },
+      {
+        "type": "SERMON_RENOUNCE_FOOD",
+        "name": "Sermon Renounce Food",
+        "nameSource": "derived",
+        "cooldownDays": 5,
+        "devotionCost": 7
+      },
+      {
+        "type": "SERMON_OF_ENLIGHTENMENT",
+        "name": "Sermon of Enlightenment",
+        "nameSource": "derived",
+        "cooldownDays": 2,
+        "devotionCost": 0
+      },
+      {
+        "type": "SERMON_PURGE_SICKNESS",
+        "name": "Sermon Purge Sickness",
+        "nameSource": "derived",
+        "cooldownDays": 0,
+        "devotionCost": 10
+      }
+    ]
+  }
+}

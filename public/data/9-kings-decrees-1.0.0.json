@@ -1,0 +1,947 @@
+{
+  "game": "9-kings",
+  "kind": "decrees",
+  "label": "Royal Decrees",
+  "version": "1.0.0",
+  "gameVersion": "0.7.22",
+  "verifiedAt": "2026-11-29",
+  "count": 46,
+  "statLabels": {
+    "maxTakes": "Max Picks"
+  },
+  "entities": [
+    {
+      "id": "9-kings:decrees:abracadabra",
+      "game": "9-kings",
+      "kind": "decrees",
+      "slug": "abracadabra",
+      "name": "Abracadabra",
+      "description": "10% of all enemies turn into frogs.",
+      "category": "Unique Decree",
+      "family": "King of Spells",
+      "stats": {
+        "maxTakes": 1
+      },
+      "gameVersion": "0.7.22",
+      "verifiedAt": "2026-11-29",
+      "icon": "/images/games/9-kings/decrees/abracadabra.webp",
+      "repeatable": false,
+      "kingOwners": [
+        "King of Spells"
+      ],
+      "transformsInto": {
+        "name": "Frog",
+        "category": "Transformed Unit",
+        "description": "Amphibian unit spawned when enemies are transformed by the Abracadabra decree.",
+        "stats": {
+          "hp": 14,
+          "damage": 1.5,
+          "hitsPerSecond": 0.71,
+          "dps": 1.06,
+          "moveSpeed": 2,
+          "attackRange": 10
+        }
+      }
+    },
+    {
+      "id": "9-kings:decrees:glass-staffs",
+      "game": "9-kings",
+      "kind": "decrees",
+      "slug": "glass-staffs",
+      "name": "Glass Staffs",
+      "description": "Your wizards now have 100 attack points but only 1 HP.",
+      "category": "Unique Decree",
+      "family": "King of Spells",
+      "stats": {
+        "maxTakes": 1
+      },
+      "gameVersion": "0.7.22",
+      "verifiedAt": "2026-11-29",
+      "icon": "/images/games/9-kings/decrees/glass-staffs.webp",
+      "repeatable": false,
+      "kingOwners": [
+        "King of Spells"
+      ]
+    },
+    {
+      "id": "9-kings:decrees:overwork",
+      "game": "9-kings",
+      "kind": "decrees",
+      "slug": "overwork",
+      "name": "Overwork",
+      "description": "Your buildings apply their effects one more time.",
+      "category": "Repeatable Decree",
+      "family": "All Kings",
+      "stats": {
+        "maxTakes": 2
+      },
+      "gameVersion": "0.7.22",
+      "verifiedAt": "2026-11-29",
+      "icon": "/images/games/9-kings/decrees/overwork.webp",
+      "repeatable": true,
+      "kingOwners": [
+        "All Kings"
+      ]
+    },
+    {
+      "id": "9-kings:decrees:fertility",
+      "game": "9-kings",
+      "kind": "decrees",
+      "slug": "fertility",
+      "name": "Fertility",
+      "description": "Receive 3 Procreate cards immediately.",
+      "category": "Repeatable Decree",
+      "family": "King of Nature",
+      "stats": {
+        "maxTakes": 3
+      },
+      "gameVersion": "0.7.22",
+      "verifiedAt": "2026-11-29",
+      "icon": "/images/games/9-kings/decrees/fertility.webp",
+      "repeatable": true,
+      "kingOwners": [
+        "King of Nature"
+      ]
+    },
+    {
+      "id": "9-kings:decrees:bargain",
+      "game": "9-kings",
+      "kind": "decrees",
+      "slug": "bargain",
+      "name": "Bargain",
+      "description": "Merchant's cards cost half the price.",
+      "category": "Repeatable Decree",
+      "family": "King of Greed",
+      "stats": {
+        "maxTakes": 20
+      },
+      "gameVersion": "0.7.22",
+      "verifiedAt": "2026-11-29",
+      "icon": "/images/games/9-kings/decrees/bargain.webp",
+      "repeatable": true,
+      "kingOwners": [
+        "King of Greed"
+      ]
+    },
+    {
+      "id": "9-kings:decrees:barricade",
+      "game": "9-kings",
+      "kind": "decrees",
+      "slug": "barricade",
+      "name": "Barricade",
+      "description": "Walls reflect 10% of damage taken.",
+      "category": "Repeatable Decree",
+      "family": "King of Stone",
+      "stats": {
+        "maxTakes": 3
+      },
+      "gameVersion": "0.7.22",
+      "verifiedAt": "2026-11-29",
+      "icon": "/images/games/9-kings/decrees/barricade.webp",
+      "repeatable": true,
+      "kingOwners": [
+        "King of Stone"
+      ]
+    },
+    {
+      "id": "9-kings:decrees:leatherworks",
+      "game": "9-kings",
+      "kind": "decrees",
+      "slug": "leatherworks",
+      "name": "Leatherworks",
+      "description": "Doubles the movement speed of all your units.",
+      "category": "Repeatable Decree",
+      "family": "All Kings",
+      "stats": {
+        "maxTakes": 20
+      },
+      "gameVersion": "0.7.22",
+      "verifiedAt": "2026-11-29",
+      "icon": "/images/games/9-kings/decrees/leatherworks.webp",
+      "repeatable": true,
+      "kingOwners": [
+        "All Kings"
+      ]
+    },
+    {
+      "id": "9-kings:decrees:insurance",
+      "game": "9-kings",
+      "kind": "decrees",
+      "slug": "insurance",
+      "name": "Insurance",
+      "description": "Receive 1 gold for every 9 allied unit deaths.",
+      "category": "Repeatable Decree",
+      "family": "King of Greed",
+      "stats": {
+        "maxTakes": 20
+      },
+      "gameVersion": "0.7.22",
+      "verifiedAt": "2026-11-29",
+      "icon": "/images/games/9-kings/decrees/insurance.webp",
+      "repeatable": true,
+      "kingOwners": [
+        "King of Greed"
+      ]
+    },
+    {
+      "id": "9-kings:decrees:burglary",
+      "game": "9-kings",
+      "kind": "decrees",
+      "slug": "burglary",
+      "name": "Burglary",
+      "description": "All active troops gain 2 stacks of Midas Touch.",
+      "category": "Repeatable Decree",
+      "family": "King of Greed",
+      "stats": {
+        "maxTakes": 20
+      },
+      "gameVersion": "0.7.22",
+      "verifiedAt": "2026-11-29",
+      "icon": "/images/games/9-kings/decrees/burglary.webp",
+      "repeatable": true,
+      "kingOwners": [
+        "King of Greed"
+      ]
+    },
+    {
+      "id": "9-kings:decrees:covenant",
+      "game": "9-kings",
+      "kind": "decrees",
+      "slug": "covenant",
+      "name": "Covenant",
+      "description": "Doubles the stats of all active Demon's Altars.",
+      "category": "Repeatable Decree",
+      "family": "King of Blood",
+      "stats": {
+        "maxTakes": 3
+      },
+      "gameVersion": "0.7.22",
+      "verifiedAt": "2026-11-29",
+      "icon": "/images/games/9-kings/decrees/covenant.webp",
+      "repeatable": true,
+      "kingOwners": [
+        "King of Blood"
+      ]
+    },
+    {
+      "id": "9-kings:decrees:dynamites",
+      "game": "9-kings",
+      "kind": "decrees",
+      "slug": "dynamites",
+      "name": "Dynamites",
+      "description": "Traps now cause double damage.",
+      "category": "Repeatable Decree",
+      "family": "King of Stone",
+      "stats": {
+        "maxTakes": 4
+      },
+      "gameVersion": "0.7.22",
+      "verifiedAt": "2026-11-29",
+      "icon": "/images/games/9-kings/decrees/dynamites.webp",
+      "repeatable": true,
+      "kingOwners": [
+        "King of Stone"
+      ]
+    },
+    {
+      "id": "9-kings:decrees:embalming",
+      "game": "9-kings",
+      "kind": "decrees",
+      "slug": "embalming",
+      "name": "Embalming",
+      "description": "Enemies killed have a 10% chance to be summoned back to life as allies.",
+      "category": "Repeatable Decree",
+      "family": "King of Blood",
+      "stats": {
+        "maxTakes": 20
+      },
+      "gameVersion": "0.7.22",
+      "verifiedAt": "2026-11-29",
+      "icon": "/images/games/9-kings/decrees/embalming.webp",
+      "repeatable": true,
+      "kingOwners": [
+        "King of Blood"
+      ]
+    },
+    {
+      "id": "9-kings:decrees:sharp-blades",
+      "game": "9-kings",
+      "kind": "decrees",
+      "slug": "sharp-blades",
+      "name": "Sharp Blades",
+      "description": "Increases the attack of all your units and towers by 30%.",
+      "category": "Repeatable Decree",
+      "family": "All Kings",
+      "stats": {
+        "maxTakes": 20
+      },
+      "gameVersion": "0.7.22",
+      "verifiedAt": "2026-11-29",
+      "icon": "/images/games/9-kings/decrees/sharp-blades.webp",
+      "repeatable": true,
+      "kingOwners": [
+        "All Kings"
+      ]
+    },
+    {
+      "id": "9-kings:decrees:engineering",
+      "game": "9-kings",
+      "kind": "decrees",
+      "slug": "engineering",
+      "name": "Engineering",
+      "description": "Doubles the damage of all towers.",
+      "category": "Repeatable Decree",
+      "family": "King of Stone",
+      "stats": {
+        "maxTakes": 2
+      },
+      "gameVersion": "0.7.22",
+      "verifiedAt": "2026-11-29",
+      "icon": "/images/games/9-kings/decrees/engineering.webp",
+      "repeatable": true,
+      "kingOwners": [
+        "King of Stone"
+      ]
+    },
+    {
+      "id": "9-kings:decrees:re-enchant",
+      "game": "9-kings",
+      "kind": "decrees",
+      "slug": "re-enchant",
+      "name": "Re-enchant",
+      "description": "Doubles all enchantments of all your active troops.",
+      "category": "Repeatable Decree",
+      "family": "King of Spells",
+      "stats": {
+        "maxTakes": 2
+      },
+      "gameVersion": "0.7.22",
+      "verifiedAt": "2026-11-29",
+      "icon": "/images/games/9-kings/decrees/re-enchant.webp",
+      "repeatable": true,
+      "kingOwners": [
+        "King of Spells"
+      ]
+    },
+    {
+      "id": "9-kings:decrees:exploration",
+      "game": "9-kings",
+      "kind": "decrees",
+      "slug": "exploration",
+      "name": "Exploration",
+      "description": "Unlocks 3 new random plots.",
+      "category": "Repeatable Decree",
+      "family": "All Kings",
+      "stats": {
+        "maxTakes": 20
+      },
+      "gameVersion": "0.7.22",
+      "verifiedAt": "2026-11-29",
+      "icon": "/images/games/9-kings/decrees/exploration.webp",
+      "repeatable": true,
+      "kingOwners": [
+        "All Kings"
+      ]
+    },
+    {
+      "id": "9-kings:decrees:eyeglass",
+      "game": "9-kings",
+      "kind": "decrees",
+      "slug": "eyeglass",
+      "name": "Eyeglass",
+      "description": "All your units and towers have +20% chance to deal critical damage.",
+      "category": "Repeatable Decree",
+      "family": "All Kings",
+      "stats": {
+        "maxTakes": 5
+      },
+      "gameVersion": "0.7.22",
+      "verifiedAt": "2026-11-29",
+      "icon": "/images/games/9-kings/decrees/eyeglass.webp",
+      "repeatable": true,
+      "kingOwners": [
+        "All Kings"
+      ]
+    },
+    {
+      "id": "9-kings:decrees:fireworks",
+      "game": "9-kings",
+      "kind": "decrees",
+      "slug": "fireworks",
+      "name": "Fireworks",
+      "description": "Bombers have their attack range area doubled.",
+      "category": "Repeatable Decree",
+      "family": "King of Blood",
+      "stats": {
+        "maxTakes": 2
+      },
+      "gameVersion": "0.7.22",
+      "verifiedAt": "2026-11-29",
+      "icon": "/images/games/9-kings/decrees/fireworks.webp",
+      "repeatable": true,
+      "kingOwners": [
+        "King of Blood"
+      ]
+    },
+    {
+      "id": "9-kings:decrees:frankensteinian",
+      "game": "9-kings",
+      "kind": "decrees",
+      "slug": "frankensteinian",
+      "name": "Frankensteinian",
+      "description": "Converter towers now summon Bombers instead of Lab Rats.",
+      "category": "Unique Decree",
+      "family": "King of Progress",
+      "stats": {
+        "maxTakes": 1
+      },
+      "gameVersion": "0.7.22",
+      "verifiedAt": "2026-11-29",
+      "icon": "/images/games/9-kings/decrees/frankensteinian.webp",
+      "repeatable": false,
+      "kingOwners": [
+        "King of Progress"
+      ]
+    },
+    {
+      "id": "9-kings:decrees:gambling",
+      "game": "9-kings",
+      "kind": "decrees",
+      "slug": "gambling",
+      "name": "Gambling",
+      "description": "Receive two cards after every battle. You can no longer choose your loot.",
+      "category": "Unique Decree",
+      "family": "All Kings",
+      "stats": {
+        "maxTakes": 1
+      },
+      "gameVersion": "0.7.22",
+      "verifiedAt": "2026-11-29",
+      "icon": "/images/games/9-kings/decrees/gambling.webp",
+      "repeatable": false,
+      "kingOwners": [
+        "All Kings"
+      ]
+    },
+    {
+      "id": "9-kings:decrees:garrison",
+      "game": "9-kings",
+      "kind": "decrees",
+      "slug": "garrison",
+      "name": "Garrison",
+      "description": "All buildings now shoot arrows. Arrows cause as much damage as the year you're in.",
+      "category": "Unique Decree",
+      "family": "General",
+      "stats": {
+        "maxTakes": 1
+      },
+      "gameVersion": "0.7.22",
+      "verifiedAt": "2026-11-29",
+      "icon": "/images/games/9-kings/decrees/garrison.webp",
+      "repeatable": false,
+      "kingOwners": [
+        "General"
+      ]
+    },
+    {
+      "id": "9-kings:decrees:gunpowder",
+      "game": "9-kings",
+      "kind": "decrees",
+      "slug": "gunpowder",
+      "name": "Gunpowder",
+      "description": "Increases the damaging range of area attacks by 30%.",
+      "category": "Repeatable Decree",
+      "family": "All Kings",
+      "stats": {
+        "maxTakes": 20
+      },
+      "gameVersion": "0.7.22",
+      "verifiedAt": "2026-11-29",
+      "icon": "/images/games/9-kings/decrees/gunpowder.webp",
+      "repeatable": true,
+      "kingOwners": [
+        "All Kings"
+      ]
+    },
+    {
+      "id": "9-kings:decrees:gentrify",
+      "game": "9-kings",
+      "kind": "decrees",
+      "slug": "gentrify",
+      "name": "Gentrify",
+      "description": "All currently active plots gain one level.",
+      "category": "Repeatable Decree",
+      "family": "King of Progress",
+      "stats": {
+        "maxTakes": 20
+      },
+      "gameVersion": "0.7.22",
+      "verifiedAt": "2026-11-29",
+      "icon": "/images/games/9-kings/decrees/gentrify.webp",
+      "repeatable": true,
+      "kingOwners": [
+        "King of Progress"
+      ]
+    },
+    {
+      "id": "9-kings:decrees:evil-pact",
+      "game": "9-kings",
+      "kind": "decrees",
+      "slug": "evil-pact",
+      "name": "Evil Pact",
+      "description": "Doubles the maximum quantity of Pagoda's summoned imps.",
+      "category": "Repeatable Decree",
+      "family": "King of Blood",
+      "stats": {
+        "maxTakes": 20
+      },
+      "gameVersion": "0.7.22",
+      "verifiedAt": "2026-11-29",
+      "icon": "/images/games/9-kings/decrees/evil-pact.webp",
+      "repeatable": true,
+      "kingOwners": [
+        "King of Blood"
+      ]
+    },
+    {
+      "id": "9-kings:decrees:iron-fist",
+      "game": "9-kings",
+      "kind": "decrees",
+      "slug": "iron-fist",
+      "name": "Iron Fist",
+      "description": "Doubles critical damage.",
+      "category": "Repeatable Decree",
+      "family": "All Kings",
+      "stats": {
+        "maxTakes": 3
+      },
+      "gameVersion": "0.7.22",
+      "verifiedAt": "2026-11-29",
+      "icon": "/images/games/9-kings/decrees/iron-fist.webp",
+      "repeatable": true,
+      "kingOwners": [
+        "All Kings"
+      ]
+    },
+    {
+      "id": "9-kings:decrees:loan",
+      "game": "9-kings",
+      "kind": "decrees",
+      "slug": "loan",
+      "name": "Loan",
+      "description": "Receive 99 gold coins.",
+      "category": "Repeatable Decree",
+      "family": "All Kings",
+      "stats": {
+        "maxTakes": 20
+      },
+      "gameVersion": "0.7.22",
+      "verifiedAt": "2026-11-29",
+      "icon": "/images/games/9-kings/decrees/loan.webp",
+      "repeatable": true,
+      "kingOwners": [
+        "All Kings"
+      ]
+    },
+    {
+      "id": "9-kings:decrees:nettle",
+      "game": "9-kings",
+      "kind": "decrees",
+      "slug": "nettle",
+      "name": "Nettle",
+      "description": "Your Treant attack now deals damage to enemies.",
+      "category": "Unique Decree",
+      "family": "King of Nature",
+      "stats": {
+        "maxTakes": 1
+      },
+      "gameVersion": "0.7.22",
+      "verifiedAt": "2026-11-29",
+      "icon": "/images/games/9-kings/decrees/nettle.webp",
+      "repeatable": false,
+      "kingOwners": [
+        "King of Nature"
+      ]
+    },
+    {
+      "id": "9-kings:decrees:outsourcing",
+      "game": "9-kings",
+      "kind": "decrees",
+      "slug": "outsourcing",
+      "name": "Outsourcing",
+      "description": "Receive 9 free re-rolls.",
+      "category": "Repeatable Decree",
+      "family": "All Kings",
+      "stats": {
+        "maxTakes": 20
+      },
+      "gameVersion": "0.7.22",
+      "verifiedAt": "2026-11-29",
+      "icon": "/images/games/9-kings/decrees/outsourcing.webp",
+      "repeatable": true,
+      "kingOwners": [
+        "All Kings"
+      ]
+    },
+    {
+      "id": "9-kings:decrees:populate",
+      "game": "9-kings",
+      "kind": "decrees",
+      "slug": "populate",
+      "name": "Populate",
+      "description": "Whenever any unit is added to any plot, add one extra unit.",
+      "category": "Repeatable Decree",
+      "family": "King of Nature",
+      "stats": {
+        "maxTakes": 20
+      },
+      "gameVersion": "0.7.22",
+      "verifiedAt": "2026-11-29",
+      "icon": "/images/games/9-kings/decrees/populate.webp",
+      "repeatable": true,
+      "kingOwners": [
+        "King of Nature"
+      ]
+    },
+    {
+      "id": "9-kings:decrees:feast",
+      "game": "9-kings",
+      "kind": "decrees",
+      "slug": "feast",
+      "name": "Feast",
+      "description": "Doubles the maximum HP of all currently active troops.",
+      "category": "Repeatable Decree",
+      "family": "All Kings",
+      "stats": {
+        "maxTakes": 20
+      },
+      "gameVersion": "0.7.22",
+      "verifiedAt": "2026-11-29",
+      "icon": "/images/games/9-kings/decrees/feast.webp",
+      "repeatable": true,
+      "kingOwners": [
+        "All Kings"
+      ]
+    },
+    {
+      "id": "9-kings:decrees:revitalize",
+      "game": "9-kings",
+      "kind": "decrees",
+      "slug": "revitalize",
+      "name": "Revitalize",
+      "description": "Doubles every heal effect you receive.",
+      "category": "Repeatable Decree",
+      "family": "King of Nature",
+      "stats": {
+        "maxTakes": 20
+      },
+      "gameVersion": "0.7.22",
+      "verifiedAt": "2026-11-29",
+      "icon": "/images/games/9-kings/decrees/revitalize.webp",
+      "repeatable": true,
+      "kingOwners": [
+        "King of Nature"
+      ]
+    },
+    {
+      "id": "9-kings:decrees:salvage",
+      "game": "9-kings",
+      "kind": "decrees",
+      "slug": "salvage",
+      "name": "Salvage",
+      "description": "Cards thrown into the pit return 3x more gold.",
+      "category": "Repeatable Decree",
+      "family": "King of Greed",
+      "stats": {
+        "maxTakes": 3
+      },
+      "gameVersion": "0.7.22",
+      "verifiedAt": "2026-11-29",
+      "icon": "/images/games/9-kings/decrees/salvage.webp",
+      "repeatable": true,
+      "kingOwners": [
+        "King of Greed"
+      ]
+    },
+    {
+      "id": "9-kings:decrees:scimitars",
+      "game": "9-kings",
+      "kind": "decrees",
+      "slug": "scimitars",
+      "name": "Scimitars",
+      "description": "Thief attacks are always critical strikes.",
+      "category": "Unique Decree",
+      "family": "King of Greed",
+      "stats": {
+        "maxTakes": 1
+      },
+      "gameVersion": "0.7.22",
+      "verifiedAt": "2026-11-29",
+      "icon": "/images/games/9-kings/decrees/scimitars.webp",
+      "repeatable": false,
+      "kingOwners": [
+        "King of Greed"
+      ]
+    },
+    {
+      "id": "9-kings:decrees:scopes",
+      "game": "9-kings",
+      "kind": "decrees",
+      "slug": "scopes",
+      "name": "Scopes",
+      "description": "Adds 9 Precision cards to your hand.",
+      "category": "Repeatable Decree",
+      "family": "King of Progress",
+      "stats": {
+        "maxTakes": 20
+      },
+      "gameVersion": "0.7.22",
+      "verifiedAt": "2026-11-29",
+      "icon": "/images/games/9-kings/decrees/scopes.webp",
+      "repeatable": true,
+      "kingOwners": [
+        "King of Progress"
+      ]
+    },
+    {
+      "id": "9-kings:decrees:solitude",
+      "game": "9-kings",
+      "kind": "decrees",
+      "slug": "solitude",
+      "name": "Solitude",
+      "description": "Troops with no adjacent used plots have their attributes doubled.",
+      "category": "Repeatable Decree",
+      "family": "General",
+      "stats": {
+        "maxTakes": 20
+      },
+      "gameVersion": "0.7.22",
+      "verifiedAt": "2026-11-29",
+      "icon": "/images/games/9-kings/decrees/solitude.webp",
+      "repeatable": true,
+      "kingOwners": [
+        "General"
+      ]
+    },
+    {
+      "id": "9-kings:decrees:poison-thorns",
+      "game": "9-kings",
+      "kind": "decrees",
+      "slug": "poison-thorns",
+      "name": "Poison Thorns",
+      "description": "Every time enemies attack your units, those enemies gain 1 poison stack.",
+      "category": "Repeatable Decree",
+      "family": "All Kings",
+      "stats": {
+        "maxTakes": 20
+      },
+      "gameVersion": "0.7.22",
+      "verifiedAt": "2026-11-29",
+      "icon": "/images/games/9-kings/decrees/poison-thorns.webp",
+      "repeatable": true,
+      "kingOwners": [
+        "All Kings"
+      ]
+    },
+    {
+      "id": "9-kings:decrees:spiremania",
+      "game": "9-kings",
+      "kind": "decrees",
+      "slug": "spiremania",
+      "name": "Spiremania",
+      "description": "Doubles the amount of healing rays of your Spires.",
+      "category": "Repeatable Decree",
+      "family": "King of Spells",
+      "stats": {
+        "maxTakes": 5
+      },
+      "gameVersion": "0.7.22",
+      "verifiedAt": "2026-11-29",
+      "icon": "/images/games/9-kings/decrees/spiremania.webp",
+      "repeatable": true,
+      "kingOwners": [
+        "King of Spells"
+      ]
+    },
+    {
+      "id": "9-kings:decrees:splicing",
+      "game": "9-kings",
+      "kind": "decrees",
+      "slug": "splicing",
+      "name": "Splicing",
+      "description": "The level of all active Lab Rats is doubled.",
+      "category": "Unique Decree",
+      "family": "King of Progress",
+      "stats": {
+        "maxTakes": 1
+      },
+      "gameVersion": "0.7.22",
+      "verifiedAt": "2026-11-29",
+      "icon": "/images/games/9-kings/decrees/splicing.webp",
+      "repeatable": false,
+      "kingOwners": [
+        "King of Progress"
+      ]
+    },
+    {
+      "id": "9-kings:decrees:bunker",
+      "game": "9-kings",
+      "kind": "decrees",
+      "slug": "bunker",
+      "name": "Bunker",
+      "description": "Increases the attack speed of your towers by 50%.",
+      "category": "Repeatable Decree",
+      "family": "All Kings",
+      "stats": {
+        "maxTakes": 20
+      },
+      "gameVersion": "0.7.22",
+      "verifiedAt": "2026-11-29",
+      "icon": "/images/games/9-kings/decrees/bunker.webp",
+      "repeatable": true,
+      "kingOwners": [
+        "All Kings"
+      ]
+    },
+    {
+      "id": "9-kings:decrees:static-fields",
+      "game": "9-kings",
+      "kind": "decrees",
+      "slug": "static-fields",
+      "name": "Static Fields",
+      "description": "Doubles the attack speed of your Citadel’s lightning bolts.",
+      "category": "Repeatable Decree",
+      "family": "King of Spells",
+      "stats": {
+        "maxTakes": 20
+      },
+      "gameVersion": "0.7.22",
+      "verifiedAt": "2026-11-29",
+      "icon": "/images/games/9-kings/decrees/static-fields.webp",
+      "repeatable": true,
+      "kingOwners": [
+        "King of Spells"
+      ]
+    },
+    {
+      "id": "9-kings:decrees:towerdome",
+      "game": "9-kings",
+      "kind": "decrees",
+      "slug": "towerdome",
+      "name": "Towerdome",
+      "description": "Stronghold can now build towers twice as fast.",
+      "category": "Repeatable Decree",
+      "family": "King of Stone",
+      "stats": {
+        "maxTakes": 3
+      },
+      "gameVersion": "0.7.22",
+      "verifiedAt": "2026-11-29",
+      "icon": "/images/games/9-kings/decrees/towerdome.webp",
+      "repeatable": true,
+      "kingOwners": [
+        "King of Stone"
+      ]
+    },
+    {
+      "id": "9-kings:decrees:transmutation",
+      "game": "9-kings",
+      "kind": "decrees",
+      "slug": "transmutation",
+      "name": "Transmutation",
+      "description": "All active allied troops are replaced with level 3 Imps.",
+      "category": "Repeatable Decree",
+      "family": "King of Blood",
+      "stats": {
+        "maxTakes": 20
+      },
+      "gameVersion": "0.7.22",
+      "verifiedAt": "2026-11-29",
+      "icon": "/images/games/9-kings/decrees/transmutation.webp",
+      "repeatable": true,
+      "kingOwners": [
+        "King of Blood"
+      ]
+    },
+    {
+      "id": "9-kings:decrees:ultragravity",
+      "game": "9-kings",
+      "kind": "decrees",
+      "slug": "ultragravity",
+      "name": "Ultragravity",
+      "description": "Doubles the attack range of your Mothership.",
+      "category": "Repeatable Decree",
+      "family": "King of Progress",
+      "stats": {
+        "maxTakes": 2
+      },
+      "gameVersion": "0.7.22",
+      "verifiedAt": "2026-11-29",
+      "icon": "/images/games/9-kings/decrees/ultragravity.webp",
+      "repeatable": true,
+      "kingOwners": [
+        "King of Progress"
+      ]
+    },
+    {
+      "id": "9-kings:decrees:venom",
+      "game": "9-kings",
+      "kind": "decrees",
+      "slug": "venom",
+      "name": "Venom",
+      "description": "Every poison effect is now applied twice.",
+      "category": "Repeatable Decree",
+      "family": "All Kings",
+      "stats": {
+        "maxTakes": 3
+      },
+      "gameVersion": "0.7.22",
+      "verifiedAt": "2026-11-29",
+      "icon": "/images/games/9-kings/decrees/venom.webp",
+      "repeatable": true,
+      "kingOwners": [
+        "All Kings"
+      ]
+    },
+    {
+      "id": "9-kings:decrees:war-horns",
+      "game": "9-kings",
+      "kind": "decrees",
+      "slug": "war-horns",
+      "name": "War Horns",
+      "description": "Summons are 50% stronger.",
+      "category": "Repeatable Decree",
+      "family": "All Kings",
+      "stats": {
+        "maxTakes": 20
+      },
+      "gameVersion": "0.7.22",
+      "verifiedAt": "2026-11-29",
+      "icon": "/images/games/9-kings/decrees/war-horns.webp",
+      "repeatable": true,
+      "kingOwners": [
+        "All Kings"
+      ]
+    },
+    {
+      "id": "9-kings:decrees:wilderness",
+      "game": "9-kings",
+      "kind": "decrees",
+      "slug": "wilderness",
+      "name": "Wilderness",
+      "description": "Unlocks 3 new random plots, with Forests on each of them.",
+      "category": "Repeatable Decree",
+      "family": "King of Nature",
+      "stats": {
+        "maxTakes": 20
+      },
+      "gameVersion": "0.7.22",
+      "verifiedAt": "2026-11-29",
+      "icon": "/images/games/9-kings/decrees/wilderness.webp",
+      "repeatable": true,
+      "kingOwners": [
+        "King of Nature"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1619 @@
+{
+  "game": "cult-of-the-lamb",
+  "kind": "weapons",
+  "label": "Weapons",
+  "version": "1.0.0",
+  "gameVersion": "1.5.26.1059",
+  "verifiedAt": "2026-11-22",
+  "count": 64,
+  "statLabels": {
+    "tier": "Tier",
+    "damage_min": "Base damage (min)",
+    "damage_max": "Base damage (max)",
+    "average_damage": "Base damage per hit",
+    "combo_count": "Combo hits",
+    "combo_total": "Base combo total"
+  },
+  "entities": [
+    {
+      "id": "cult-of-the-lamb:weapons:crusaders-blade",
+      "game": "cult-of-the-lamb",
+      "kind": "weapons",
+      "slug": "crusaders-blade",
+      "name": "Crusader's Blade",
+      "description": "A well balanced blade dealing moderate damage.",
+      "lore": "Stalwart companion to the wandering warrior.",
+      "icon": "/images/games/cult-of-the-lamb/weapons/crusaders-blade.webp",
+      "category": "Sword",
+      "family": {
+        "slug": "sword",
+        "label": "Sword"
+      },
+      "stats": {
+        "tier": 1,
+        "damage_min": 1,
+        "damage_max": 1,
+        "average_damage": 1,
+        "combo_count": 3,
+        "combo_total": 3
+      },
+      "gameVersion": "1.5.26.1059",
+      "verifiedAt": "2026-11-22"
+    },
+    {
+      "id": "cult-of-the-lamb:weapons:bane-sword",
+      "game": "cult-of-the-lamb",
+      "kind": "weapons",
+      "slug": "bane-sword",
+      "name": "Bane Sword",
+      "description": "Chance of poisoning enemies when attacking.",
+      "lore": "Coated in the bile of a beast, long forgotten.",
+      "icon": "/images/games/cult-of-the-lamb/weapons/bane-sword.webp",
+      "category": "Sword",
+      "family": {
+        "slug": "sword",
+        "label": "Sword"
+      },
+      "stats": {
+        "tier": 2,
+        "damage_min": 1,
+        "damage_max": 1,
+        "average_damage": 1,
+        "combo_count": 3,
+        "combo_total": 3
+      },
+      "gameVersion": "1.5.26.1059",
+      "verifiedAt": "2026-11-22"
+    },
+    {
+      "id": "cult-of-the-lamb:weapons:merciless-sword",
+      "game": "cult-of-the-lamb",
+      "kind": "weapons",
+      "slug": "merciless-sword",
+      "name": "Merciless Sword",
+      "description": "Chance to deal a Critical Hit when attacking enemies.",
+      "lore": "Grant no mercy, take no chances.",
+      "icon": "/images/games/cult-of-the-lamb/weapons/merciless-sword.webp",
+      "category": "Sword",
+      "family": {
+        "slug": "sword",
+        "label": "Sword"
+      },
+      "stats": {
+        "tier": 3,
+        "damage_min": 1,
+        "damage_max": 1,
+        "average_damage": 1,
+        "combo_count": 3,
+        "combo_total": 3
+      },
+      "gameVersion": "1.5.26.1059",
+      "verifiedAt": "2026-11-22"
+    },
+    {
+      "id": "cult-of-the-lamb:weapons:vampiric-sword",
+      "game": "cult-of-the-lamb",
+      "kind": "weapons",
+      "slug": "vampiric-sword",
+      "name": "Vampiric Sword",
+      "description": "Chance to heal the wielder using the life force of a slain foe.",
+      "lore": "Vitality to those bold enough to take it.",
+      "icon": "/images/games/cult-of-the-lamb/weapons/vampiric-sword.webp",
+      "category": "Sword",
+      "family": {
+        "slug": "sword",
+        "label": "Sword"
+      },
+      "stats": {
+        "tier": 4,
+        "damage_min": 1,
+        "damage_max": 1,
+        "average_damage": 1,
+        "combo_count": 3,
+        "combo_total": 3
+      },
+      "gameVersion": "1.5.26.1059",
+      "verifiedAt": "2026-11-22"
+    },
+    {
+      "id": "cult-of-the-lamb:weapons:zealous-sword",
+      "game": "cult-of-the-lamb",
+      "kind": "weapons",
+      "slug": "zealous-sword",
+      "name": "Zealous Sword",
+      "description": "Collected Fervour [[icon:icon_blackSoul]] will also increase your Divine Inspiration bar.",
+      "lore": "The blade of the great Fanatic.",
+      "icon": "/images/games/cult-of-the-lamb/weapons/zealous-sword.webp",
+      "category": "Sword",
+      "family": {
+        "slug": "sword",
+        "label": "Sword"
+      },
+      "stats": {
+        "tier": 5,
+        "damage_min": 1,
+        "damage_max": 1,
+        "average_damage": 1,
+        "combo_count": 3,
+        "combo_total": 3
+      },
+      "gameVersion": "1.5.26.1059",
+      "verifiedAt": "2026-11-22"
+    },
+    {
+      "id": "cult-of-the-lamb:weapons:godly-sword",
+      "game": "cult-of-the-lamb",
+      "kind": "weapons",
+      "slug": "godly-sword",
+      "name": "Godly Sword",
+      "description": "Deal significantly more damage than mortal weapons.",
+      "lore": "Once used to draw Godly blood...",
+      "icon": "/images/games/cult-of-the-lamb/weapons/godly-sword.webp",
+      "category": "Sword",
+      "family": {
+        "slug": "sword",
+        "label": "Sword"
+      },
+      "stats": {
+        "tier": 6,
+        "damage_min": 2,
+        "damage_max": 2,
+        "average_damage": 2,
+        "combo_count": 3,
+        "combo_total": 6
+      },
+      "gameVersion": "1.5.26.1059",
+      "verifiedAt": "2026-11-22"
+    },
+    {
+      "id": "cult-of-the-lamb:weapons:necromantic-sword",
+      "game": "cult-of-the-lamb",
+      "kind": "weapons",
+      "slug": "necromantic-sword",
+      "name": "Necromantic Sword",
+      "description": "When slaying a foe chance to summon a ghost that will attack nearby enemies.",
+      "lore": "Death's own blade.",
+      "icon": "/images/games/cult-of-the-lamb/weapons/necromantic-sword.webp",
+      "category": "Sword",
+      "family": {
+        "slug": "sword",
+        "label": "Sword"
+      },
+      "stats": {
+        "tier": 7,
+        "damage_min": 1,
+        "damage_max": 1,
+        "average_damage": 1,
+        "combo_count": 3,
+        "combo_total": 3
+      },
+      "gameVersion": "1.5.26.1059",
+      "verifiedAt": "2026-11-22"
+    },
+    {
+      "id": "cult-of-the-lamb:weapons:golden-end",
+      "game": "cult-of-the-lamb",
+      "kind": "weapons",
+      "slug": "golden-end",
+      "name": "Golden End",
+      "description": "1.5x attack speed.",
+      "lore": "The sword of legendary swiftness.",
+      "icon": "/images/games/cult-of-the-lamb/weapons/golden-end.webp",
+      "category": "Sword",
+      "family": {
+        "slug": "sword",
+        "label": "Sword"
+      },
+      "stats": {
+        "tier": 8,
+        "damage_min": 1,
+        "damage_max": 1,
+        "average_damage": 1,
+        "combo_count": 3,
+        "combo_total": 3
+      },
+      "gameVersion": "1.5.26.1059",
+      "verifiedAt": "2026-11-22"
+    },
+    {
+      "id": "cult-of-the-lamb:weapons:rataus-staff",
+      "game": "cult-of-the-lamb",
+      "kind": "weapons",
+      "slug": "rataus-staff",
+      "name": "Ratau’s Staff",
+      "description": "Barely more than a stick. Enemies will drop Fervor on hit.",
+      "lore": "A supple piece of wood, with three notches etched.",
+      "icon": "/images/games/cult-of-the-lamb/weapons/rataus-staff.webp",
+      "category": "Sword",
+      "family": {
+        "slug": "sword",
+        "label": "Sword"
+      },
+      "stats": {
+        "tier": 9,
+        "damage_min": 0.20000000298023224,
+        "damage_max": 0.20000000298023224,
+        "average_damage": 0.2,
+        "combo_count": 3,
+        "combo_total": 0.6
+      },
+      "gameVersion": "1.5.26.1059",
+      "verifiedAt": "2026-11-22"
+    },
+    {
+      "id": "cult-of-the-lamb:weapons:apostates-cleaver",
+      "game": "cult-of-the-lamb",
+      "kind": "weapons",
+      "slug": "apostates-cleaver",
+      "name": "Apostate's Cleaver",
+      "description": "Swing with intent.",
+      "lore": "A mighty tool of unstoppable brutality.",
+      "icon": "/images/games/cult-of-the-lamb/weapons/apostates-cleaver.webp",
+      "category": "Axe",
+      "family": {
+        "slug": "axe",
+        "label": "Axe"
+      },
+      "stats": {
+        "tier": 1,
+        "damage_min": 2,
+        "damage_max": 2,
+        "average_damage": 2,
+        "combo_count": 3,
+        "combo_total": 6
+      },
+      "gameVersion": "1.5.26.1059",
+      "verifiedAt": "2026-11-22"
+    },
+    {
+      "id": "cult-of-the-lamb:weapons:bane-axe",
+      "game": "cult-of-the-lamb",
+      "kind": "weapons",
+      "slug": "bane-axe",
+      "name": "Bane Axe",
+      "description": "Chance of poisoning enemies when attacking.",
+      "lore": "Once struck by the toxins, one begs for the blade.",
+      "icon": "/images/games/cult-of-the-lamb/weapons/bane-axe.webp",
+      "category": "Axe",
+      "family": {
+        "slug": "axe",
+        "label": "Axe"
+      },
+      "stats": {
+        "tier": 2,
+        "damage_min": 2,
+        "damage_max": 2,
+        "average_damage": 2,
+        "combo_count": 3,
+        "combo_total": 6
+      },
+      "gameVersion": "1.5.26.1059",
+      "verifiedAt": "2026-11-22"
+    },
+    {
+      "id": "cult-of-the-lamb:weapons:merciless-axe",
+      "game": "cult-of-the-lamb",
+      "kind": "weapons",
+      "slug": "merciless-axe",
+      "name": "Merciless Axe",
+      "description": "Chance to deal a Critical Hit when attacking enemies.",
+      "lore": "Once borne by the executioners of old.",
+      "icon": "/images/games/cult-of-the-lamb/weapons/merciless-axe.webp",
+      "category": "Axe",
+      "family": {
+        "slug": "axe",
+        "label": "Axe"
+      },
+      "stats": {
+        "tier": 3,
+        "damage_min": 2,
+        "damage_max": 2,
+        "average_damage": 2,
+        "combo_count": 3,
+        "combo_total": 6
+      },
+      "gameVersion": "1.5.26.1059",
+      "verifiedAt": "2026-11-22"
+    },
+    {
+      "id": "cult-of-the-lamb:weapons:vampiric-axe",
+      "game": "cult-of-the-lamb",
+      "kind": "weapons",
+      "slug": "vampiric-axe",
+      "name": "Vampiric Axe",
+      "description": "Chance to heal the wielder using the life force of a slain foe.",
+      "lore": "Consumer of the blood it spills.",
+      "icon": "/images/games/cult-of-the-lamb/weapons/vampiric-axe.webp",
+      "category": "Axe",
+      "family": {
+        "slug": "axe",
+        "label": "Axe"
+      },
+      "stats": {
+        "tier": 4,
+        "damage_min": 2,
+        "damage_max": 2,
+        "average_damage": 2,
+        "combo_count": 3,
+        "combo_total": 6
+      },
+      "gameVersion": "1.5.26.1059",
+      "verifiedAt": "2026-11-22"
+    },
+    {
+      "id": "cult-of-the-lamb:weapons:zealous-axe",
+      "game": "cult-of-the-lamb",
+      "kind": "weapons",
+      "slug": "zealous-axe",
+      "name": "Zealous Axe",
+      "description": "Collected Fervour [[icon:icon_blackSoul]] will also increase your Divine Inspiration bar.",
+      "lore": "Used by the great Fanatic to execute heretics.",
+      "icon": "/images/games/cult-of-the-lamb/weapons/zealous-axe.webp",
+      "category": "Axe",
+      "family": {
+        "slug": "axe",
+        "label": "Axe"
+      },
+      "stats": {
+        "tier": 5,
+        "damage_min": 2,
+        "damage_max": 2,
+        "average_damage": 2,
+        "combo_count": 3,
+        "combo_total": 6
+      },
+      "gameVersion": "1.5.26.1059",
+      "verifiedAt": "2026-11-22"
+    },
+    {
+      "id": "cult-of-the-lamb:weapons:godly-axe",
+      "game": "cult-of-the-lamb",
+      "kind": "weapons",
+      "slug": "godly-axe",
+      "name": "Godly Axe",
+      "description": "Deal significantly more damage than mortal weapons.",
+      "lore": "The blade that severed the Lands of the Old Faith from the world.",
+      "icon": "/images/games/cult-of-the-lamb/weapons/godly-axe.webp",
+      "category": "Axe",
+      "family": {
+        "slug": "axe",
+        "label": "Axe"
+      },
+      "stats": {
+        "tier": 6,
+        "damage_min": 3,
+        "damage_max": 3,
+        "average_damage": 3,
+        "combo_count": 3,
+        "combo_total": 9
+      },
+      "gameVersion": "1.5.26.1059",
+      "verifiedAt": "2026-11-22"
+    },
+    {
+      "id": "cult-of-the-lamb:weapons:necromantic-axe",
+      "game": "cult-of-the-lamb",
+      "kind": "weapons",
+      "slug": "necromantic-axe",
+      "name": "Necromantic Axe",
+      "description": "When slaying a foe chance to summon a ghost that will attack nearby enemies.",
+      "lore": "Severed heads still may talk.",
+      "icon": "/images/games/cult-of-the-lamb/weapons/necromantic-axe.webp",
+      "category": "Axe",
+      "family": {
+        "slug": "axe",
+        "label": "Axe"
+      },
+      "stats": {
+        "tier": 7,
+        "damage_min": 2,
+        "damage_max": 2,
+        "average_damage": 2,
+        "combo_count": 3,
+        "combo_total": 6
+      },
+      "gameVersion": "1.5.26.1059",
+      "verifiedAt": "2026-11-22"
+    },
+    {
+      "id": "cult-of-the-lamb:weapons:lambs-slaughter",
+      "game": "cult-of-the-lamb",
+      "kind": "weapons",
+      "slug": "lambs-slaughter",
+      "name": "Lambs’ Slaughter",
+      "description": "When an enemy is killed, a soul is released which damages another enemy.",
+      "lore": "The axe of legendary sacrifice.",
+      "icon": "/images/games/cult-of-the-lamb/weapons/lambs-slaughter.webp",
+      "category": "Axe",
+      "family": {
+        "slug": "axe",
+        "label": "Axe"
+      },
+      "stats": {
+        "tier": 8,
+        "damage_min": 2,
+        "damage_max": 2,
+        "average_damage": 2,
+        "combo_count": 3,
+        "combo_total": 6
+      },
+      "gameVersion": "1.5.26.1059",
+      "verifiedAt": "2026-11-22"
+    },
+    {
+      "id": "cult-of-the-lamb:weapons:warmakers-hammer",
+      "game": "cult-of-the-lamb",
+      "kind": "weapons",
+      "slug": "warmakers-hammer",
+      "name": "Warmaker's Hammer",
+      "description": "Slow to fall, yet calamitous upon landing.",
+      "lore": "Splinterer of skulls.",
+      "icon": "/images/games/cult-of-the-lamb/weapons/warmakers-hammer.webp",
+      "category": "Hammer",
+      "family": {
+        "slug": "hammer",
+        "label": "Hammer"
+      },
+      "stats": {
+        "tier": 1,
+        "damage_min": 4,
+        "damage_max": 4,
+        "average_damage": 4,
+        "combo_count": 1,
+        "combo_total": 4
+      },
+      "gameVersion": "1.5.26.1059",
+      "verifiedAt": "2026-11-22"
+    },
+    {
+      "id": "cult-of-the-lamb:weapons:bane-hammer",
+      "game": "cult-of-the-lamb",
+      "kind": "weapons",
+      "slug": "bane-hammer",
+      "name": "Bane Hammer",
+      "description": "Chance of poisoning enemies when attacking.",
+      "lore": "Forged with ill-intent and evil spirits.",
+      "icon": "/images/games/cult-of-the-lamb/weapons/bane-hammer.webp",
+      "category": "Hammer",
+      "family": {
+        "slug": "hammer",
+        "label": "Hammer"
+      },
+      "stats": {
+        "tier": 2,
+        "damage_min": 4,
+        "damage_max": 4,
+        "average_damage": 4,
+        "combo_count": 1,
+        "combo_total": 4
+      },
+      "gameVersion": "1.5.26.1059",
+      "verifiedAt": "2026-11-22"
+    },
+    {
+      "id": "cult-of-the-lamb:weapons:merciless-hammer",
+      "game": "cult-of-the-lamb",
+      "kind": "weapons",
+      "slug": "merciless-hammer",
+      "name": "Merciless Hammer",
+      "description": "Chance to deal a Critical Hit when attacking enemies.",
+      "lore": "What remains once the hammer has struck?",
+      "icon": "/images/games/cult-of-the-lamb/weapons/merciless-hammer.webp",
+      "category": "Hammer",
+      "family": {
+        "slug": "hammer",
+        "label": "Hammer"
+      },
+      "stats": {
+        "tier": 3,
+        "damage_min": 4,
+        "damage_max": 4,
+        "average_damage": 4,
+        "combo_count": 1,
+        "combo_total": 4
+      },
+      "gameVersion": "1.5.26.1059",
+      "verifiedAt": "2026-11-22"
+    },
+    {
+      "id": "cult-of-the-lamb:weapons:vampiric-hammer",
+      "game": "cult-of-the-lamb",
+      "kind": "weapons",
+      "slug": "vampiric-hammer",
+      "name": "Vampiric Hammer",
+      "description": "Chance to heal the wielder using the life force of a slain foe.",
+      "lore": "Driver of stakes.",
+      "icon": "/images/games/cult-of-the-lamb/weapons/vampiric-hammer.webp",
+      "category": "Hammer",
+      "family": {
+        "slug": "hammer",
+        "label": "Hammer"
+      },
+      "stats": {
+        "tier": 4,
+        "damage_min": 4,
+        "damage_max": 4,
+        "average_damage": 4,
+        "combo_count": 1,
+        "combo_total": 4
+      },
+      "gameVersion": "1.5.26.1059",
+      "verifiedAt": "2026-11-22"
+    },
+    {
+      "id": "cult-of-the-lamb:weapons:zealous-hammer",
+      "game": "cult-of-the-lamb",
+      "kind": "weapons",
+      "slug": "zealous-hammer",
+      "name": "Zealous Hammer",
+      "description": "Collected Fervour [[icon:icon_blackSoul]] will also increase your Divine Inspiration bar.",
+      "lore": "Gavel of judgement, strike true.",
+      "icon": "/images/games/cult-of-the-lamb/weapons/zealous-hammer.webp",
+      "category": "Hammer",
+      "family": {
+        "slug": "hammer",
+        "label": "Hammer"
+      },
+      "stats": {
+        "tier": 5,
+        "damage_min": 4,
+        "damage_max": 4,
+        "average_damage": 4,
+        "combo_count": 1,
+        "combo_total": 4
+      },
+      "gameVersion": "1.5.26.1059",
+      "verifiedAt": "2026-11-22"
+    },
+    {
+      "id": "cult-of-the-lamb:weapons:godly-hammer",
+      "game": "cult-of-the-lamb",
+      "kind": "weapons",
+      "slug": "godly-hammer",
+      "name": "Godly Hammer",
+      "description": "Deal significantly more damage than mortal weapons.",
+      "lore": "Shaped these lands to the desires of their Gods.",
+      "icon": "/images/games/cult-of-the-lamb/weapons/godly-hammer.webp",
+      "category": "Hammer",
+      "family": {
+        "slug": "hammer",
+        "label": "Hammer"
+      },
+      "stats": {
+        "tier": 6,
+        "damage_min": 5,
+        "damage_max": 5,
+        "average_damage": 5,
+        "combo_count": 1,
+        "combo_total": 5
+      },
+      "gameVersion": "1.5.26.1059",
+      "verifiedAt": "2026-11-22"
+    },
+    {
+      "id": "cult-of-the-lamb:weapons:necromantic-hammer",
+      "game": "cult-of-the-lamb",
+      "kind": "weapons",
+      "slug": "necromantic-hammer",
+      "name": "Necromantic Hammer",
+      "description": "When slaying a foe chance to summon a ghost that will attack nearby enemies.",
+      "lore": "Used in ancient rituals to grind bones to dust.",
+      "icon": "/images/games/cult-of-the-lamb/weapons/necromantic-hammer.webp",
+      "category": "Hammer",
+      "family": {
+        "slug": "hammer",
+        "label": "Hammer"
+      },
+      "stats": {
+        "tier": 7,
+        "damage_min": 4,
+        "damage_max": 4,
+        "average_damage": 4,
+        "combo_count": 1,
+        "combo_total": 4
+      },
+      "gameVersion": "1.5.26.1059",
+      "verifiedAt": "2026-11-22"
+    },
+    {
+      "id": "cult-of-the-lamb:weapons:scourge-of-svarog",
+      "game": "cult-of-the-lamb",
+      "kind": "weapons",
+      "slug": "scourge-of-svarog",
+      "name": "Scourge of Svarog",
+      "description": "Create a ring of lightning when the hammer is slammed.",
+      "lore": "The hammer of legendary power.",
+      "icon": "/images/games/cult-of-the-lamb/weapons/scourge-of-svarog.webp",
+      "category": "Hammer",
+      "family": {
+        "slug": "hammer",
+        "label": "Hammer"
+      },
+      "stats": {
+        "tier": 8,
+        "damage_min": 4,
+        "damage_max": 4,
+        "average_damage": 4,
+        "combo_count": 1,
+        "combo_total": 4
+      },
+      "gameVersion": "1.5.26.1059",
+      "verifiedAt": "2026-11-22"
+    },
+    {
+      "id": "cult-of-the-lamb:weapons:traitors-razor",
+      "game": "cult-of-the-lamb",
+      "kind": "weapons",
+      "slug": "traitors-razor",
+      "name": "Traitor's Razor",
+      "description": "A fast blade designed for many cuts, low damage but lightning quick.",
+      "lore": "Never given, only taken.",
+      "icon": "/images/games/cult-of-the-lamb/weapons/traitors-razor.webp",
+      "category": "Dagger",
+      "family": {
+        "slug": "dagger",
+        "label": "Dagger"
+      },
+      "stats": {
+        "tier": 1,
+        "damage_min": 1,
+        "damage_max": 1.7000000476837158,
+        "average_damage": 1.14,
+        "combo_count": 5,
+        "combo_total": 5.7
+      },
+      "gameVersion": "1.5.26.1059",
+      "verifiedAt": "2026-11-22"
+    },
+    {
+      "id": "cult-of-the-lamb:weapons:bane-dagger",
+      "game": "cult-of-the-lamb",
+      "kind": "weapons",
+      "slug": "bane-dagger",
+      "name": "Bane Dagger",
+      "description": "Chance of poisoning enemies when attacking.",
+      "lore": "Signature weapon of the jealous lover.",
+      "icon": "/images/games/cult-of-the-lamb/weapons/bane-dagger.webp",
+      "category": "Dagger",
+      "family": {
+        "slug": "dagger",
+        "label": "Dagger"
+      },
+      "stats": {
+        "tier": 2,
+        "damage_min": 1,
+        "damage_max": 1.7000000476837158,
+        "average_damage": 1.14,
+        "combo_count": 5,
+        "combo_total": 5.7
+      },
+      "gameVersion": "1.5.26.1059",
+      "verifiedAt": "2026-11-22"
+    },
+    {
+      "id": "cult-of-the-lamb:weapons:merciless-dagger",
+      "game": "cult-of-the-lamb",
+      "kind": "weapons",
+      "slug": "merciless-dagger",
+      "name": "Merciless Dagger",
+      "description": "Chance to deal a Critical Hit when attacking enemies.",
+      "lore": "Piercer of hearts.",
+      "icon": "/images/games/cult-of-the-lamb/weapons/merciless-dagger.webp",
+      "category": "Dagger",
+      "family": {
+        "slug": "dagger",
+        "label": "Dagger"
+      },
+      "stats": {
+        "tier": 3,
+        "damage_min": 1,
+        "damage_max": 1.7000000476837158,
+        "average_damage": 1.14,
+        "combo_count": 5,
+        "combo_total": 5.7
+      },
+      "gameVersion": "1.5.26.1059",
+      "verifiedAt": "2026-11-22"
+    },
+    {
+      "id": "cult-of-the-lamb:weapons:vampiric-dagger",
+      "game": "cult-of-the-lamb",
+      "kind": "weapons",
+      "slug": "vampiric-dagger",
+      "name": "Vampiric Dagger",
+      "description": "Chance to heal the wielder using the life force of a slain foe.",
+      "lore": "Eerily similar to the canine of some fierce beast...",
+      "icon": "/images/games/cult-of-the-lamb/weapons/vampiric-dagger.webp",
+      "category": "Dagger",
+      "family": {
+        "slug": "dagger",
+        "label": "Dagger"
+      },
+      "stats": {
+        "tier": 4,
+        "damage_min": 1,
+        "damage_max": 1.7000000476837158,
+        "average_damage": 1.14,
+        "combo_count": 5,
+        "combo_total": 5.7
+      },
+      "gameVersion": "1.5.26.1059",
+      "verifiedAt": "2026-11-22"
+    },
+    {
+      "id": "cult-of-the-lamb:weapons:zealous-dagger",
+      "game": "cult-of-the-lamb",
+      "kind": "weapons",
+      "slug": "zealous-dagger",
+      "name": "Zealous Dagger",
+      "description": "Collected Fervour [[icon:icon_blackSoul]] will also increase your Divine Inspiration bar.",
+      "lore": "Used by the Fanatic to give offerings of blood.",
+      "icon": "/images/games/cult-of-the-lamb/weapons/zealous-dagger.webp",
+      "category": "Dagger",
+      "family": {
+        "slug": "dagger",
+        "label": "Dagger"
+      },
+      "stats": {
+        "tier": 5,
+        "damage_min": 1,
+        "damage_max": 1.7000000476837158,
+        "average_damage": 1.14,
+        "combo_count": 5,
+        "combo_total": 5.7
+      },
+      "gameVersion": "1.5.26.1059",
+      "verifiedAt": "2026-11-22"
+    },
+    {
+      "id": "cult-of-the-lamb:weapons:godly-dagger",
+      "game": "cult-of-the-lamb",
+      "kind": "weapons",
+      "slug": "godly-dagger",
+      "name": "Godly Dagger",
+      "description": "Deal significantly more damage than mortal weapons.",
+      "lore": "Stolen from the tomb of one of the Old Gods.",
+      "icon": "/images/games/cult-of-the-lamb/weapons/godly-dagger.webp",
+      "category": "Dagger",
+      "family": {
+        "slug": "dagger",
+        "label": "Dagger"
+      },
+      "stats": {
+        "tier": 6,
+        "damage_min": 1.7000000476837158,
+        "damage_max": 2.5999999046325684,
+        "average_damage": 1.88,
+        "combo_count": 5,
+        "combo_total": 9.4
+      },
+      "gameVersion": "1.5.26.1059",
+      "verifiedAt": "2026-11-22"
+    },
+    {
+      "id": "cult-of-the-lamb:weapons:necromantic-dagger",
+      "game": "cult-of-the-lamb",
+      "kind": "weapons",
+      "slug": "necromantic-dagger",
+      "name": "Necromantic Dagger",
+      "description": "When slaying a foe chance to summon a ghost that will attack nearby enemies.",
+      "lore": "Only the God of Death may cut souls free.",
+      "icon": "/images/games/cult-of-the-lamb/weapons/necromantic-dagger.webp",
+      "category": "Dagger",
+      "family": {
+        "slug": "dagger",
+        "label": "Dagger"
+      },
+      "stats": {
+        "tier": 7,
+        "damage_min": 1,
+        "damage_max": 1.7000000476837158,
+        "average_damage": 1.14,
+        "combo_count": 5,
+        "combo_total": 5.7
+      },
+      "gameVersion": "1.5.26.1059",
+      "verifiedAt": "2026-11-22"
+    },
+    {
+      "id": "cult-of-the-lamb:weapons:ruin-of-nirah",
+      "game": "cult-of-the-lamb",
+      "kind": "weapons",
+      "slug": "ruin-of-nirah",
+      "name": "Ruin of Nirah",
+      "description": "Become invincible during the fourth hit of a combo.",
+      "lore": "The dagger of legendary sharpness.",
+      "icon": "/images/games/cult-of-the-lamb/weapons/ruin-of-nirah.webp",
+      "category": "Dagger",
+      "family": {
+        "slug": "dagger",
+        "label": "Dagger"
+      },
+      "stats": {
+        "tier": 8,
+        "damage_min": 1,
+        "damage_max": 1.7000000476837158,
+        "average_damage": 1.14,
+        "combo_count": 5,
+        "combo_total": 5.7
+      },
+      "gameVersion": "1.5.26.1059",
+      "verifiedAt": "2026-11-22"
+    },
+    {
+      "id": "cult-of-the-lamb:weapons:tempests-gauntlets",
+      "game": "cult-of-the-lamb",
+      "kind": "weapons",
+      "slug": "tempests-gauntlets",
+      "name": "Tempest's Gauntlets",
+      "description": "A set of deadly spiked gloves. Weak at first, but devastating on a complete combo.",
+      "lore": "An iron fist from which none can escape.",
+      "icon": "/images/games/cult-of-the-lamb/weapons/tempests-gauntlets.webp",
+      "category": "Gauntlet",
+      "family": {
+        "slug": "gauntlet",
+        "label": "Gauntlet"
+      },
+      "stats": {
+        "tier": 1,
+        "damage_min": 1,
+        "damage_max": 3,
+        "average_damage": 1.666667,
+        "combo_count": 3,
+        "combo_total": 5
+      },
+      "gameVersion": "1.5.26.1059",
+      "verifiedAt": "2026-11-22"
+    },
+    {
+      "id": "cult-of-the-lamb:weapons:bane-gauntlet",
+      "game": "cult-of-the-lamb",
+      "kind": "weapons",
+      "slug": "bane-gauntlet",
+      "name": "Bane Gauntlet",
+      "description": "Chance of poisoning enemies when attacking.",
+      "lore": "A venomous touch, however gentle.",
+      "icon": "/images/games/cult-of-the-lamb/weapons/bane-gauntlet.webp",
+      "category": "Gauntlet",
+      "family": {
+        "slug": "gauntlet",
+        "label": "Gauntlet"
+      },
+      "stats": {
+        "tier": 2,
+        "damage_min": 1,
+        "damage_max": 3,
+        "average_damage": 1.666667,
+        "combo_count": 3,
+        "combo_total": 5
+      },
+      "gameVersion": "1.5.26.1059",
+      "verifiedAt": "2026-11-22"
+    },
+    {
+      "id": "cult-of-the-lamb:weapons:merciless-gauntlet",
+      "game": "cult-of-the-lamb",
+      "kind": "weapons",
+      "slug": "merciless-gauntlet",
+      "name": "Merciless Gauntlet",
+      "description": "Chance to deal a Critical Hit when attacking enemies.",
+      "lore": "Imbued with the restless spirit of a fallen crusader.",
+      "icon": "/images/games/cult-of-the-lamb/weapons/merciless-gauntlet.webp",
+      "category": "Gauntlet",
+      "family": {
+        "slug": "gauntlet",
+        "label": "Gauntlet"
+      },
+      "stats": {
+        "tier": 3,
+        "damage_min": 1,
+        "damage_max": 3,
+        "average_damage": 1.666667,
+        "combo_count": 3,
+        "combo_total": 5
+      },
+      "gameVersion": "1.5.26.1059",
+      "verifiedAt": "2026-11-22"
+    },
+    {
+      "id": "cult-of-the-lamb:weapons:vampiric-gauntlet",
+      "game": "cult-of-the-lamb",
+      "kind": "weapons",
+      "slug": "vampiric-gauntlet",
+      "name": "Vampiric Gauntlet",
+      "description": "Chance to heal the wielder using the life force of a slain foe.",
+      "lore": "Made for drawing out the fire of life.",
+      "icon": "/images/games/cult-of-the-lamb/weapons/vampiric-gauntlet.webp",
+      "category": "Gauntlet",
+      "family": {
+        "slug": "gauntlet",
+        "label": "Gauntlet"
+      },
+      "stats": {
+        "tier": 4,
+        "damage_min": 1,
+        "damage_max": 3,
+        "average_damage": 1.666667,
+        "combo_count": 3,
+        "combo_total": 5
+      },
+      "gameVersion": "1.5.26.1059",
+      "verifiedAt": "2026-11-22"
+    },
+    {
+      "id": "cult-of-the-lamb:weapons:zealous-gauntlet",
+      "game": "cult-of-the-lamb",
+      "kind": "weapons",
+      "slug": "zealous-gauntlet",
+      "name": "Zealous Gauntlet",
+      "description": "Collected Fervour [[icon:icon_blackSoul]] will also increase your Divine Inspiration bar.",
+      "lore": "Protects against doubt.",
+      "icon": "/images/games/cult-of-the-lamb/weapons/zealous-gauntlet.webp",
+      "category": "Gauntlet",
+      "family": {
+        "slug": "gauntlet",
+        "label": "Gauntlet"
+      },
+      "stats": {
+        "tier": 5,
+        "damage_min": 1,
+        "damage_max": 3,
+        "average_damage": 1.666667,
+        "combo_count": 3,
+        "combo_total": 5
+      },
+      "gameVersion": "1.5.26.1059",
+      "verifiedAt": "2026-11-22"
+    },
+    {
+      "id": "cult-of-the-lamb:weapons:godly-gauntlet",
+      "game": "cult-of-the-lamb",
+      "kind": "weapons",
+      "slug": "godly-gauntlet",
+      "name": "Godly Gauntlet",
+      "description": "Deal significantly more damage than mortal weapons.",
+      "lore": "The last remnant of divine armour, long lost.",
+      "icon": "/images/games/cult-of-the-lamb/weapons/godly-gauntlet.webp",
+      "category": "Gauntlet",
+      "family": {
+        "slug": "gauntlet",
+        "label": "Gauntlet"
+      },
+      "stats": {
+        "tier": 6,
+        "damage_min": 2,
+        "damage_max": 3,
+        "average_damage": 2.333333,
+        "combo_count": 3,
+        "combo_total": 7
+      },
+      "gameVersion": "1.5.26.1059",
+      "verifiedAt": "2026-11-22"
+    },
+    {
+      "id": "cult-of-the-lamb:weapons:necromantic-gauntlet",
+      "game": "cult-of-the-lamb",
+      "kind": "weapons",
+      "slug": "necromantic-gauntlet",
+      "name": "Necromantic Gauntlet",
+      "description": "When slaying a foe chance to summon a ghost that will attack nearby enemies.",
+      "lore": "Once worn to gather the souls of the departed.",
+      "icon": "/images/games/cult-of-the-lamb/weapons/necromantic-gauntlet.webp",
+      "category": "Gauntlet",
+      "family": {
+        "slug": "gauntlet",
+        "label": "Gauntlet"
+      },
+      "stats": {
+        "tier": 7,
+        "damage_min": 1,
+        "damage_max": 3,
+        "average_damage": 1.666667,
+        "combo_count": 3,
+        "combo_total": 5
+      },
+      "gameVersion": "1.5.26.1059",
+      "verifiedAt": "2026-11-22"
+    },
+    {
+      "id": "cult-of-the-lamb:weapons:defiler-of-the-divine",
+      "game": "cult-of-the-lamb",
+      "kind": "weapons",
+      "slug": "defiler-of-the-divine",
+      "name": "Defiler of the Divine",
+      "description": "The third attack in a combo summons a lightning strike.",
+      "lore": "The gauntlets of legendary blasphemy.",
+      "icon": "/images/games/cult-of-the-lamb/weapons/defiler-of-the-divine.webp",
+      "category": "Gauntlet",
+      "family": {
+        "slug": "gauntlet",
+        "label": "Gauntlet"
+      },
+      "stats": {
+        "tier": 8,
+        "damage_min": 1,
+        "damage_max": 3,
+        "average_damage": 1.666667,
+        "combo_count": 3,
+        "combo_total": 5
+      },
+      "gameVersion": "1.5.26.1059",
+      "verifiedAt": "2026-11-22"
+    },
+    {
+      "id": "cult-of-the-lamb:weapons:mayhems-cannon",
+      "game": "cult-of-the-lamb",
+      "kind": "weapons",
+      "slug": "mayhems-cannon",
+      "name": "Mayhem's Cannon",
+      "description": "A vicious ranged weapon.",
+      "lore": "It kicks back with the smell of burning iron.",
+      "icon": "/images/games/cult-of-the-lamb/weapons/mayhems-cannon.webp",
+      "category": "Blunderbuss",
+      "family": {
+        "slug": "blunderbuss",
+        "label": "Blunderbuss"
+      },
+      "stats": {
+        "tier": 1,
+        "damage_min": 2.700000047683716,
+        "damage_max": 2.700000047683716,
+        "average_damage": 2.7,
+        "combo_count": 1,
+        "combo_total": 2.7
+      },
+      "gameVersion": "1.5.26.1059",
+      "verifiedAt": "2026-11-22"
+    },
+    {
+      "id": "cult-of-the-lamb:weapons:bane-blunderbuss",
+      "game": "cult-of-the-lamb",
+      "kind": "weapons",
+      "slug": "bane-blunderbuss",
+      "name": "Bane Blunderbuss",
+      "description": "Chance of poisoning enemies when attacking.",
+      "lore": "Bullets dipped in something vile...",
+      "icon": "/images/games/cult-of-the-lamb/weapons/bane-blunderbuss.webp",
+      "category": "Blunderbuss",
+      "family": {
+        "slug": "blunderbuss",
+        "label": "Blunderbuss"
+      },
+      "stats": {
+        "tier": 2,
+        "damage_min": 2.700000047683716,
+        "damage_max": 2.700000047683716,
+        "average_damage": 2.7,
+        "combo_count": 1,
+        "combo_total": 2.7
+      },
+      "gameVersion": "1.5.26.1059",
+      "verifiedAt": "2026-11-22"
+    },
+    {
+      "id": "cult-of-the-lamb:weapons:merciless-blunderbuss",
+      "game": "cult-of-the-lamb",
+      "kind": "weapons",
+      "slug": "merciless-blunderbuss",
+      "name": "Merciless Blunderbuss",
+      "description": "Chance to deal a Critical Hit when attacking enemies.",
+      "lore": "To be fired without regret.",
+      "icon": "/images/games/cult-of-the-lamb/weapons/merciless-blunderbuss.webp",
+      "category": "Blunderbuss",
+      "family": {
+        "slug": "blunderbuss",
+        "label": "Blunderbuss"
+      },
+      "stats": {
+        "tier": 3,
+        "damage_min": 2.700000047683716,
+        "damage_max": 2.700000047683716,
+        "average_damage": 2.7,
+        "combo_count": 1,
+        "combo_total": 2.7
+      },
+      "gameVersion": "1.5.26.1059",
+      "verifiedAt": "2026-11-22"
+    },
+    {
+      "id": "cult-of-the-lamb:weapons:vampiric-blunderbuss",
+      "game": "cult-of-the-lamb",
+      "kind": "weapons",
+      "slug": "vampiric-blunderbuss",
+      "name": "Vampiric Blunderbuss",
+      "description": "Chance to heal the wielder using the life force of a slain foe.",
+      "lore": "Fetch a life to be consumed.",
+      "icon": "/images/games/cult-of-the-lamb/weapons/vampiric-blunderbuss.webp",
+      "category": "Blunderbuss",
+      "family": {
+        "slug": "blunderbuss",
+        "label": "Blunderbuss"
+      },
+      "stats": {
+        "tier": 4,
+        "damage_min": 2.700000047683716,
+        "damage_max": 2.700000047683716,
+        "average_damage": 2.7,
+        "combo_count": 1,
+        "combo_total": 2.7
+      },
+      "gameVersion": "1.5.26.1059",
+      "verifiedAt": "2026-11-22"
+    },
+    {
+      "id": "cult-of-the-lamb:weapons:zealous-blunderbuss",
+      "game": "cult-of-the-lamb",
+      "kind": "weapons",
+      "slug": "zealous-blunderbuss",
+      "name": "Zealous Blunderbuss",
+      "description": "Collected Fervour [[icon:icon_blackSoul]] will also increase your Divine Inspiration bar.",
+      "lore": "Aimed with a righteous eye.",
+      "icon": "/images/games/cult-of-the-lamb/weapons/zealous-blunderbuss.webp",
+      "category": "Blunderbuss",
+      "family": {
+        "slug": "blunderbuss",
+        "label": "Blunderbuss"
+      },
+      "stats": {
+        "tier": 5,
+        "damage_min": 2.700000047683716,
+        "damage_max": 2.700000047683716,
+        "average_damage": 2.7,
+        "combo_count": 1,
+        "combo_total": 2.7
+      },
+      "gameVersion": "1.5.26.1059",
+      "verifiedAt": "2026-11-22"
+    },
+    {
+      "id": "cult-of-the-lamb:weapons:godly-blunderbuss",
+      "game": "cult-of-the-lamb",
+      "kind": "weapons",
+      "slug": "godly-blunderbuss",
+      "name": "Godly Blunderbuss",
+      "description": "Deal significantly more damage than mortal weapons.",
+      "lore": "A cruel invention by crueller Gods.",
+      "icon": "/images/games/cult-of-the-lamb/weapons/godly-blunderbuss.webp",
+      "category": "Blunderbuss",
+      "family": {
+        "slug": "blunderbuss",
+        "label": "Blunderbuss"
+      },
+      "stats": {
+        "tier": 6,
+        "damage_min": 3.200000047683716,
+        "damage_max": 3.200000047683716,
+        "average_damage": 3.2,
+        "combo_count": 1,
+        "combo_total": 3.2
+      },
+      "gameVersion": "1.5.26.1059",
+      "verifiedAt": "2026-11-22"
+    },
+    {
+      "id": "cult-of-the-lamb:weapons:necromantic-blunderbuss",
+      "game": "cult-of-the-lamb",
+      "kind": "weapons",
+      "slug": "necromantic-blunderbuss",
+      "name": "Necromantic Blunderbuss",
+      "description": "Destroy a dead body to release a ghost that will attack nearby enemies.",
+      "lore": "Deliver death twice for good fortune.",
+      "icon": "/images/games/cult-of-the-lamb/weapons/necromantic-blunderbuss.webp",
+      "category": "Blunderbuss",
+      "family": {
+        "slug": "blunderbuss",
+        "label": "Blunderbuss"
+      },
+      "stats": {
+        "tier": 7,
+        "damage_min": 2.700000047683716,
+        "damage_max": 2.700000047683716,
+        "average_damage": 2.7,
+        "combo_count": 1,
+        "combo_total": 2.7
+      },
+      "gameVersion": "1.5.26.1059",
+      "verifiedAt": "2026-11-22"
+    },
+    {
+      "id": "cult-of-the-lamb:weapons:fate-of-plimbo-the-first",
+      "game": "cult-of-the-lamb",
+      "kind": "weapons",
+      "slug": "fate-of-plimbo-the-first",
+      "name": "Fate of Plimbo the First",
+      "description": "Shoots 3 projectiles in one shot.",
+      "lore": "The blunderbuss of legendary greed.",
+      "icon": "/images/games/cult-of-the-lamb/weapons/fate-of-plimbo-the-first.webp",
+      "category": "Blunderbuss",
+      "family": {
+        "slug": "blunderbuss",
+        "label": "Blunderbuss"
+      },
+      "stats": {
+        "tier": 8,
+        "damage_min": 2.700000047683716,
+        "damage_max": 2.700000047683716,
+        "average_damage": 2.7,
+        "combo_count": 1,
+        "combo_total": 2.7
+      },
+      "gameVersion": "1.5.26.1059",
+      "verifiedAt": "2026-11-22"
+    },
+    {
+      "id": "cult-of-the-lamb:weapons:convictions-guard",
+      "game": "cult-of-the-lamb",
+      "kind": "weapons",
+      "slug": "convictions-guard",
+      "name": "Conviction's Guard",
+      "description": "A shield that may defend and attack.",
+      "lore": "Stand firm and do not question.",
+      "icon": "/images/games/cult-of-the-lamb/weapons/convictions-guard.webp",
+      "category": "Shield",
+      "family": {
+        "slug": "shield",
+        "label": "Shield"
+      },
+      "stats": {
+        "tier": 1,
+        "damage_min": 1,
+        "damage_max": 1,
+        "average_damage": 1,
+        "combo_count": 3,
+        "combo_total": 3
+      },
+      "gameVersion": "1.5.26.1059",
+      "verifiedAt": "2026-11-22"
+    },
+    {
+      "id": "cult-of-the-lamb:weapons:bane-shield",
+      "game": "cult-of-the-lamb",
+      "kind": "weapons",
+      "slug": "bane-shield",
+      "name": "Bane Shield",
+      "description": "Chance of poisoning enemies when attacking.",
+      "lore": "Slick with venom yet welcomes touch.",
+      "icon": "/images/games/cult-of-the-lamb/weapons/bane-shield.webp",
+      "category": "Shield",
+      "family": {
+        "slug": "shield",
+        "label": "Shield"
+      },
+      "stats": {
+        "tier": 2,
+        "damage_min": 1,
+        "damage_max": 1,
+        "average_damage": 1,
+        "combo_count": 3,
+        "combo_total": 3
+      },
+      "gameVersion": "1.5.26.1059",
+      "verifiedAt": "2026-11-22"
+    },
+    {
+      "id": "cult-of-the-lamb:weapons:merciless-shield",
+      "game": "cult-of-the-lamb",
+      "kind": "weapons",
+      "slug": "merciless-shield",
+      "name": "Merciless Shield",
+      "description": "Chance to deal a Critical Hit when attacking enemies.",
+      "lore": "Onwards, onwards, and do not look back.",
+      "icon": "/images/games/cult-of-the-lamb/weapons/merciless-shield.webp",
+      "category": "Shield",
+      "family": {
+        "slug": "shield",
+        "label": "Shield"
+      },
+      "stats": {
+        "tier": 3,
+        "damage_min": 1,
+        "damage_max": 1,
+        "average_damage": 1,
+        "combo_count": 3,
+        "combo_total": 3
+      },
+      "gameVersion": "1.5.26.1059",
+      "verifiedAt": "2026-11-22"
+    },
+    {
+      "id": "cult-of-the-lamb:weapons:vampiric-shield",
+      "game": "cult-of-the-lamb",
+      "kind": "weapons",
+      "slug": "vampiric-shield",
+      "name": "Vampiric Shield",
+      "description": "Chance to heal the wielder using the life force of a slain foe.",
+      "lore": "Touched by rust... or perchance dried blood...",
+      "icon": "/images/games/cult-of-the-lamb/weapons/vampiric-shield.webp",
+      "category": "Shield",
+      "family": {
+        "slug": "shield",
+        "label": "Shield"
+      },
+      "stats": {
+        "tier": 4,
+        "damage_min": 1,
+        "damage_max": 1,
+        "average_damage": 1,
+        "combo_count": 3,
+        "combo_total": 3
+      },
+      "gameVersion": "1.5.26.1059",
+      "verifiedAt": "2026-11-22"
+    },
+    {
+      "id": "cult-of-the-lamb:weapons:zealous-shield",
+      "game": "cult-of-the-lamb",
+      "kind": "weapons",
+      "slug": "zealous-shield",
+      "name": "Zealous Shield",
+      "description": "Enemies will drop Fervour on each hit, not just when slain.",
+      "lore": "Guard up! Doubt shall not penetrate.",
+      "icon": "/images/games/cult-of-the-lamb/weapons/zealous-shield.webp",
+      "category": "Shield",
+      "family": {
+        "slug": "shield",
+        "label": "Shield"
+      },
+      "stats": {
+        "tier": 5,
+        "damage_min": 1,
+        "damage_max": 1,
+        "average_damage": 1,
+        "combo_count": 3,
+        "combo_total": 3
+      },
+      "gameVersion": "1.5.26.1059",
+      "verifiedAt": "2026-11-22"
+    },
+    {
+      "id": "cult-of-the-lamb:weapons:godly-shield",
+      "game": "cult-of-the-lamb",
+      "kind": "weapons",
+      "slug": "godly-shield",
+      "name": "Godly Shield",
+      "description": "Deal significantly more damage than mortal weapons.",
+      "lore": "Once, a God did wish to protect...",
+      "icon": "/images/games/cult-of-the-lamb/weapons/godly-shield.webp",
+      "category": "Shield",
+      "family": {
+        "slug": "shield",
+        "label": "Shield"
+      },
+      "stats": {
+        "tier": 6,
+        "damage_min": 2,
+        "damage_max": 2,
+        "average_damage": 2,
+        "combo_count": 3,
+        "combo_total": 6
+      },
+      "gameVersion": "1.5.26.1059",
+      "verifiedAt": "2026-11-22"
+    },
+    {
+      "id": "cult-of-the-lamb:weapons:necromantic-shield",
+      "game": "cult-of-the-lamb",
+      "kind": "weapons",
+      "slug": "necromantic-shield",
+      "name": "Necromantic Shield",
+      "description": "Destroy a dead body to release a ghost that will attack nearby enemies.",
+      "lore": "Pierce not the veil; thou may not like what's found...",
+      "icon": "/images/games/cult-of-the-lamb/weapons/necromantic-shield.webp",
+      "category": "Shield",
+      "family": {
+        "slug": "shield",
+        "label": "Shield"
+      },
+      "stats": {
+        "tier": 7,
+        "damage_min": 1,
+        "damage_max": 1,
+        "average_damage": 1,
+        "combo_count": 3,
+        "combo_total": 3
+      },
+      "gameVersion": "1.5.26.1059",
+      "verifiedAt": "2026-11-22"
+    },
+    {
+      "id": "cult-of-the-lamb:weapons:battlers-bludgeon",
+      "game": "cult-of-the-lamb",
+      "kind": "weapons",
+      "slug": "battlers-bludgeon",
+      "name": "Battler's Bludgeon",
+      "description": "Spiked and ragged and swung with force.",
+      "lore": "Swung with the spirit of a barbarous battler.",
+      "icon": "/images/games/cult-of-the-lamb/weapons/battlers-bludgeon.webp",
+      "category": "Chain",
+      "family": {
+        "slug": "chain",
+        "label": "Chain"
+      },
+      "stats": {
+        "tier": 1,
+        "damage_min": 1.25,
+        "damage_max": 4,
+        "average_damage": 2.166667,
+        "combo_count": 3,
+        "combo_total": 6.5
+      },
+      "gameVersion": "1.5.26.1059",
+      "verifiedAt": "2026-11-22"
+    },
+    {
+      "id": "cult-of-the-lamb:weapons:bane-flail",
+      "game": "cult-of-the-lamb",
+      "kind": "weapons",
+      "slug": "bane-flail",
+      "name": "Bane Flail",
+      "description": "Chance of poisoning enemies when attacking.",
+      "lore": "Covered in a slick, iridescent sheen.",
+      "icon": "/images/games/cult-of-the-lamb/weapons/bane-flail.webp",
+      "category": "Chain",
+      "family": {
+        "slug": "chain",
+        "label": "Chain"
+      },
+      "stats": {
+        "tier": 2,
+        "damage_min": 1.25,
+        "damage_max": 4,
+        "average_damage": 2.166667,
+        "combo_count": 3,
+        "combo_total": 6.5
+      },
+      "gameVersion": "1.5.26.1059",
+      "verifiedAt": "2026-11-22"
+    },
+    {
+      "id": "cult-of-the-lamb:weapons:merciless-flail",
+      "game": "cult-of-the-lamb",
+      "kind": "weapons",
+      "slug": "merciless-flail",
+      "name": "Merciless Flail",
+      "description": "Chance to deal a Critical Hit when attacking enemies.",
+      "lore": "A fearsome weight that rumbles in the quiet...",
+      "icon": "/images/games/cult-of-the-lamb/weapons/merciless-flail.webp",
+      "category": "Chain",
+      "family": {
+        "slug": "chain",
+        "label": "Chain"
+      },
+      "stats": {
+        "tier": 3,
+        "damage_min": 1.25,
+        "damage_max": 4,
+        "average_damage": 2.166667,
+        "combo_count": 3,
+        "combo_total": 6.5
+      },
+      "gameVersion": "1.5.26.1059",
+      "verifiedAt": "2026-11-22"
+    },
+    {
+      "id": "cult-of-the-lamb:weapons:vampiric-flail",
+      "game": "cult-of-the-lamb",
+      "kind": "weapons",
+      "slug": "vampiric-flail",
+      "name": "Vampiric Flail",
+      "description": "Chance to heal the wielder using the life force of a slain foe.",
+      "lore": "Be wary lest it bite you, too.",
+      "icon": "/images/games/cult-of-the-lamb/weapons/vampiric-flail.webp",
+      "category": "Chain",
+      "family": {
+        "slug": "chain",
+        "label": "Chain"
+      },
+      "stats": {
+        "tier": 4,
+        "damage_min": 1.25,
+        "damage_max": 4,
+        "average_damage": 2.166667,
+        "combo_count": 3,
+        "combo_total": 6.5
+      },
+      "gameVersion": "1.5.26.1059",
+      "verifiedAt": "2026-11-22"
+    },
+    {
+      "id": "cult-of-the-lamb:weapons:zealous-flail",
+      "game": "cult-of-the-lamb",
+      "kind": "weapons",
+      "slug": "zealous-flail",
+      "name": "Zealous Flail",
+      "description": "Collected Fervour [[icon:icon_blackSoul]] will also increase your Divine Inspiration bar.",
+      "lore": "Belief is a heavy burden to bear.",
+      "icon": "/images/games/cult-of-the-lamb/weapons/zealous-flail.webp",
+      "category": "Chain",
+      "family": {
+        "slug": "chain",
+        "label": "Chain"
+      },
+      "stats": {
+        "tier": 5,
+        "damage_min": 1.25,
+        "damage_max": 4,
+        "average_damage": 2.166667,
+        "combo_count": 3,
+        "combo_total": 6.5
+      },
+      "gameVersion": "1.5.26.1059",
+      "verifiedAt": "2026-11-22"
+    },
+    {
+      "id": "cult-of-the-lamb:weapons:godly-flail",
+      "game": "cult-of-the-lamb",
+      "kind": "weapons",
+      "slug": "godly-flail",
+      "name": "Godly Flail",
+      "description": "Deal significantly more damage than mortal weapons.",
+      "lore": "Once did mortals believe the falling of this flail to be thunder.",
+      "icon": "/images/games/cult-of-the-lamb/weapons/godly-flail.webp",
+      "category": "Chain",
+      "family": {
+        "slug": "chain",
+        "label": "Chain"
+      },
+      "stats": {
+        "tier": 6,
+        "damage_min": 1.25,
+        "damage_max": 4,
+        "average_damage": 2.166667,
+        "combo_count": 3,
+        "combo_total": 6.5
+      },
+      "gameVersion": "1.5.26.1059",
+      "verifiedAt": "2026-11-22"
+    },
+    {
+      "id": "cult-of-the-lamb:weapons:necromantic-flail",
+      "game": "cult-of-the-lamb",
+      "kind": "weapons",
+      "slug": "necromantic-flail",
+      "name": "Necromantic Flail",
+      "description": "Destroy a dead body to release a ghost that will attack nearby enemies.",
+      "lore": "Built of bone stronger than steel.",
+      "icon": "/images/games/cult-of-the-lamb/weapons/necromantic-flail.webp",
+      "category": "Chain",
+      "family": {
+        "slug": "chain",
+        "label": "Chain"
+      },
+      "stats": {
+        "tier": 7,
+        "damage_min": 1.25,
+        "damage_max": 4,
+        "average_damage": 2.166667,
+        "combo_count": 3,
+        "combo_total": 6.5
+      },
+      "gameVersion": "1.5.26.1059",
+      "verifiedAt": "2026-11-22"
+    },
+    {
+      "id": "cult-of-the-lamb:weapons:yngyas-torment",
+      "game": "cult-of-the-lamb",
+      "kind": "weapons",
+      "slug": "yngyas-torment",
+      "name": "Yngya's Torment",
+      "description": "Shoots rotten projectiles when slammed.",
+      "lore": "The flail of legendary suffering.",
+      "icon": "/images/games/cult-of-the-lamb/weapons/yngyas-torment.webp",
+      "category": "Chain",
+      "family": {
+        "slug": "chain",
+        "label": "Chain"
+      },
+      "stats": {
+        "tier": 8,
+        "damage_min": 1.25,
+        "damage_max": 4,
+        "average_damage": 2.166667,
+        "combo_count": 3,
+        "combo_total": 6.5
+      },
+      "gameVersion": "1.5.26.1059",
+      "verifiedAt": "2026-11-22"
+    }
+  ]
+}

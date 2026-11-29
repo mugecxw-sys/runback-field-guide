@@ -1,0 +1,296 @@
+/* 数据库板块页：搜索 + A–Z + 等宽卡片 */
+
+.toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.75rem;
+  margin-top: 1.25rem;
+}
+
+.search {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  flex: 1 1 22rem;
+  border: 1px solid var(--gold-border);
+  background: var(--surface);
+  padding: 0.35rem 0.6rem;
+}
+
+.searchLabel {
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--gold-label);
+}
+
+.searchInput {
+  flex: 1;
+  min-width: 0;
+  border: 0;
+  background: transparent;
+  padding: 0.25rem 0;
+  font-size: 0.9rem;
+  color: var(--text);
+  outline: none;
+}
+
+.searchInput::placeholder {
+  color: var(--muted);
+}
+
+.count {
+  font-family: var(--font-mono, ui-monospace, monospace);
+  font-size: 0.75rem;
+  color: var(--muted);
+}
+
+.abc {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2px;
+  margin-top: 0.6rem;
+}
+
+.abcItem {
+  min-width: 1.6rem;
+  padding: 0.18rem 0.3rem;
+  border: 1px solid transparent;
+  background: transparent;
+  font-size: 0.7rem;
+  font-weight: 600;
+  color: var(--muted);
+  cursor: pointer;
+}
+
+.abcItem:hover:not(:disabled) {
+  color: var(--orange-hover);
+  border-color: var(--gold-border);
+}
+
+.abcItem:disabled {
+  opacity: 0.28;
+  cursor: default;
+}
+
+.abcActive {
+  border-color: var(--gold-border);
+  background: var(--surface-raised);
+  color: var(--heading);
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(19rem, 1fr));
+  align-items: start;
+  gap: 0.5rem;
+  margin-top: 0.9rem;
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  height: 158px;
+  border: 1px solid var(--gold-border);
+  background: var(--surface);
+  padding: 0.6rem 0.7rem 0.3rem;
+  overflow: hidden;
+  transition: border-color 120ms ease;
+}
+
+.card:hover {
+  border-color: var(--orange-text);
+}
+
+/* 展开只让这张卡变高，不改变列宽、不铺满整行 */
+.cardOpen {
+  height: auto;
+}
+
+.cardRow {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.6rem;
+  min-width: 0;
+  min-height: 0;
+  flex: 1;
+}
+
+.cardText {
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+  min-width: 0;
+  min-height: 0;
+  flex: 1;
+}
+
+.cardName {
+  font-size: 0.92rem;
+  font-weight: 600;
+  line-height: 1.25;
+  color: var(--heading);
+}
+
+.cardName a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.cardName a:hover {
+  color: var(--orange-hover);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.cardCat {
+  font-size: 0.62rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+.cardQuality {
+  display: block;
+  margin-top: 0.15rem;
+  font-size: 0.8rem;
+  letter-spacing: 0.18em;
+  color: var(--gold-label);
+  text-transform: none;
+}
+
+.cardDesc {
+  flex: 1 1 auto;
+  min-height: 0;
+  font-size: 0.78rem;
+  line-height: 1.45;
+  color: var(--body-soft);
+  overflow: hidden;
+}
+
+.cardDescOpen {
+  flex: 0 0 auto;
+  font-size: 0.82rem;
+  line-height: 1.55;
+  color: var(--body-soft);
+}
+
+/* 建筑花费：总价 + 材料清单，收起时单行省略 */
+.cardCost {
+  display: flex;
+  align-items: baseline;
+  gap: 0.4rem;
+  min-width: 0;
+  font-size: 0.68rem;
+  line-height: 1.4;
+  color: var(--muted);
+  overflow: hidden;
+}
+
+.costLabel {
+  flex: none;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  color: var(--heading);
+}
+
+.costList {
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.cardCostOpen {
+  display: flex;
+  flex-direction: column;
+  gap: 0.15rem;
+  font-size: 0.72rem;
+  line-height: 1.5;
+  color: var(--muted);
+}
+
+.cardCostOpen .costLabel {
+  color: var(--heading);
+}
+
+.cardCostOpen .costList {
+  white-space: normal;
+}
+
+.cardIcon {
+  display: grid;
+  place-items: center;
+  width: 64px;
+  height: 64px;
+  flex: none;
+}
+
+.cardIconImg {
+  width: 64px;
+  height: 64px;
+  object-fit: contain;
+}
+
+.cardIconEmpty {
+  color: var(--muted);
+  font-size: 0.8rem;
+}
+
+/* 固定高度的页脚，保证 收起/展开 时说明区高度一致，量截断才稳定 */
+.cardFooter {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  height: 18px;
+  flex: none;
+}
+
+.cardToggle {
+  border: 0;
+  background: transparent;
+  padding: 0 0.15rem;
+  font-size: 0.66rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--muted);
+  cursor: pointer;
+}
+
+.cardToggle:hover {
+  color: var(--orange-hover);
+}
+
+.cardToggle:focus-visible,
+.cardName a:focus-visible,
+.searchInput:focus-visible,
+.abcItem:focus-visible,
+.moreButton:focus-visible {
+  outline: 2px solid var(--orange-text);
+  outline-offset: 2px;
+}
+
+.empty {
+  margin-top: 1.2rem;
+  font-size: 0.85rem;
+  color: var(--muted);
+}
+
+.moreButton {
+  display: block;
+  margin: 1rem auto 0;
+  border: 1px solid var(--gold-border);
+  background: var(--surface);
+  padding: 0.45rem 1.1rem;
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--heading);
+  cursor: pointer;
+}
+
+.moreButton:hover {
+  border-color: var(--orange-text);
+  color: var(--orange-hover);
+}

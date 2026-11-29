@@ -1,0 +1,155 @@
+{
+  "count": 30,
+  "rows": [
+    {
+      "name": "Potted Bush",
+      "from": "structures/potted-bush-2",
+      "to": "structures/potted-bush"
+    },
+    {
+      "name": "Flag of the Crown",
+      "from": "structures/flag-of-the-crown-2",
+      "to": "structures/flag-of-the-crown"
+    },
+    {
+      "name": "Stone Flag",
+      "from": "structures/stone-flag-2",
+      "to": "structures/stone-flag"
+    },
+    {
+      "name": "Warmaker's Hammer",
+      "from": "tarot/warmakers-hammer",
+      "to": "weapons/warmakers-hammer"
+    },
+    {
+      "name": "Traitor's Razor",
+      "from": "tarot/traitors-razor",
+      "to": "weapons/traitors-razor"
+    },
+    {
+      "name": "Battler's Bludgeon",
+      "from": "weapons/battlers-bludgeon-2",
+      "to": "weapons/battlers-bludgeon"
+    },
+    {
+      "name": "Touch of Turua",
+      "from": "tarot/touch-of-turua",
+      "to": "curses/touch-of-turua"
+    },
+    {
+      "name": "Divine Blast",
+      "from": "tarot/divine-blast",
+      "to": "curses/divine-blast"
+    },
+    {
+      "name": "Ichor Thrown",
+      "from": "tarot/ichor-thrown",
+      "to": "curses/ichor-thrown"
+    },
+    {
+      "name": "Death's Sweep",
+      "from": "tarot/deaths-sweep",
+      "to": "curses/deaths-sweep"
+    },
+    {
+      "name": "Ratau’s Cloak",
+      "from": "fleece/rataus-cloak-2",
+      "to": "fleece/rataus-cloak"
+    },
+    {
+      "name": "Sacrifice of the Flesh",
+      "from": "doctrines/sacrifice-of-the-flesh",
+      "to": "rituals/sacrifice-of-the-flesh"
+    },
+    {
+      "name": "Rite of Lust",
+      "from": "doctrines/rite-of-lust",
+      "to": "rituals/rite-of-lust"
+    },
+    {
+      "name": "Rite of Wrath",
+      "from": "doctrines/rite-of-wrath",
+      "to": "rituals/rite-of-wrath"
+    },
+    {
+      "name": "Doctrinal Extremist",
+      "from": "doctrines/doctrinal-extremist",
+      "to": "traits/doctrinal-extremist"
+    },
+    {
+      "name": "Violent Extremist",
+      "from": "doctrines/violent-extremist",
+      "to": "traits/violent-extremist"
+    },
+    {
+      "name": "Born of Sin",
+      "from": "doctrines/born-of-sin",
+      "to": "traits/born-of-sin"
+    },
+    {
+      "name": "Blind Allegiance",
+      "from": "doctrines/blind-allegiance",
+      "to": "traits/blind-allegiance"
+    },
+    {
+      "name": "Gluttony of Cannibals",
+      "from": "doctrines/gluttony-of-cannibals",
+      "to": "rituals/gluttony-of-cannibals"
+    },
+    {
+      "name": "Sinner's Pride",
+      "from": "doctrines/sinners-pride",
+      "to": "rituals/sinners-pride"
+    },
+    {
+      "name": "Follower Wedding Ceremony",
+      "from": "doctrines/follower-wedding-ceremony",
+      "to": "rituals/follower-wedding-ceremony"
+    },
+    {
+      "name": "Life to the Ice",
+      "from": "doctrines/life-to-the-ice",
+      "to": "rituals/life-to-the-ice"
+    },
+    {
+      "name": "Ritual of Shearing",
+      "from": "doctrines/ritual-of-shearing",
+      "to": "rituals/ritual-of-shearing"
+    },
+    {
+      "name": "Ritual of Gorging",
+      "from": "doctrines/ritual-of-gorging",
+      "to": "rituals/ritual-of-gorging"
+    },
+    {
+      "name": "Cremation of Followers",
+      "from": "doctrines/cremation-of-followers",
+      "to": "traits/cremation-of-followers"
+    },
+    {
+      "name": "Cremation of Animals",
+      "from": "doctrines/cremation-of-animals",
+      "to": "traits/cremation-of-animals"
+    },
+    {
+      "name": "Ritual of Decay",
+      "from": "doctrines/ritual-of-decay",
+      "to": "rituals/ritual-of-decay"
+    },
+    {
+      "name": "Embrace the Rot",
+      "from": "doctrines/embrace-the-rot",
+      "to": "traits/embrace-the-rot"
+    },
+    {
+      "name": "Purge the Rot",
+      "from": "doctrines/purge-the-rot",
+      "to": "traits/purge-the-rot"
+    },
+    {
+      "name": "Chionophile",
+      "from": "traits/chionophile-2",
+      "to": "traits/chionophile"
+    }
+  ]
+}

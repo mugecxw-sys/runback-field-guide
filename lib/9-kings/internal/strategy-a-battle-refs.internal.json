@@ -1,0 +1,488 @@
+{
+  "game": "9-kings",
+  "version": "1.0.0",
+  "verifiedAt": "2026-11-29",
+  "summons": [
+    {
+      "sourceId": "Demon",
+      "slug": "demon",
+      "name": "Demon",
+      "description": "Heavy demon summoned onto the battlefield by Demon's Altar.",
+      "category": "Summoned Unit",
+      "family": "King of Blood",
+      "stats": {
+        "hp": 50,
+        "damage": 12,
+        "hitsPerSecond": 0.5,
+        "dps": 6,
+        "moveSpeed": 1.2,
+        "attackRange": 1
+      },
+      "summonedBy": [
+        {
+          "name": "Demon's Altar",
+          "board": "cards",
+          "slug": "demons-altar"
+        }
+      ],
+      "levelStats": [
+        {
+          "level": 1,
+          "hp": 50,
+          "damage": 12,
+          "attackDelay": 2,
+          "hitsPerSecond": 0.5,
+          "dps": 6,
+          "critChancePercent": 5,
+          "critMultiplier": 2
+        },
+        {
+          "level": 2,
+          "hp": 75,
+          "damage": 12,
+          "attackDelay": 1.6,
+          "hitsPerSecond": 0.63,
+          "dps": 7.56,
+          "critChancePercent": 5,
+          "critMultiplier": 2
+        },
+        {
+          "level": 3,
+          "hp": 112.5,
+          "damage": 12,
+          "attackDelay": 1.28,
+          "hitsPerSecond": 0.78,
+          "dps": 9.36,
+          "critChancePercent": 5,
+          "critMultiplier": 2
+        }
+      ]
+    },
+    {
+      "sourceId": "Frog",
+      "slug": "frog",
+      "name": "Frog",
+      "description": "Amphibian unit spawned when enemies are transformed by the Abracadabra decree.",
+      "category": "Transformed Unit",
+      "family": "King of Spells",
+      "stats": {
+        "hp": 14,
+        "damage": 1.5,
+        "hitsPerSecond": 0.71,
+        "dps": 1.06,
+        "moveSpeed": 2,
+        "attackRange": 10
+      },
+      "summonedBy": [
+        {
+          "name": "Abracadabra",
+          "board": "decrees",
+          "slug": "abracadabra"
+        }
+      ],
+      "levelStats": [
+        {
+          "level": 1,
+          "hp": 14,
+          "damage": 1.5,
+          "attackDelay": 1.4,
+          "hitsPerSecond": 0.71,
+          "dps": 1.06,
+          "critChancePercent": 5,
+          "critMultiplier": 2
+        },
+        {
+          "level": 2,
+          "hp": 17.5,
+          "damage": 2.25,
+          "attackDelay": 1.4,
+          "hitsPerSecond": 0.71,
+          "dps": 1.6,
+          "critChancePercent": 5,
+          "critMultiplier": 2
+        },
+        {
+          "level": 3,
+          "hp": 21.88,
+          "damage": 3.38,
+          "attackDelay": 1.4,
+          "hitsPerSecond": 0.71,
+          "dps": 2.4,
+          "critChancePercent": 5,
+          "critMultiplier": 2
+        }
+      ]
+    },
+    {
+      "sourceId": "Sporeling",
+      "slug": "sporeling",
+      "name": "Sporeling",
+      "description": "Swarm fighter spawned every 5 seconds in battle by Mycelium.",
+      "category": "Summoned Unit",
+      "family": "King of Nature",
+      "stats": {
+        "hp": 1,
+        "damage": 5,
+        "hitsPerSecond": 0.45,
+        "dps": 2.25,
+        "moveSpeed": 2.5,
+        "attackRange": 4
+      },
+      "summonedBy": [
+        {
+          "name": "Mycelium",
+          "board": "cards",
+          "slug": "mycelium"
+        }
+      ],
+      "levelStats": [
+        {
+          "level": 1,
+          "hp": 1,
+          "damage": 5,
+          "attackDelay": 2.2,
+          "hitsPerSecond": 0.45,
+          "dps": 2.25
+        },
+        {
+          "level": 2,
+          "hp": 1.25,
+          "damage": 7.5,
+          "attackDelay": 2.2,
+          "hitsPerSecond": 0.45,
+          "dps": 3.38
+        },
+        {
+          "level": 3,
+          "hp": 1.56,
+          "damage": 11.25,
+          "attackDelay": 2.2,
+          "hitsPerSecond": 0.45,
+          "dps": 5.06
+        }
+      ]
+    },
+    {
+      "sourceId": "Stronghold Tower",
+      "slug": "stronghold-tower",
+      "name": "Stronghold Tower",
+      "description": "Automated defensive turret constructed around Stronghold.",
+      "category": "Summoned Tower",
+      "family": "King of Stone",
+      "stats": {
+        "damage": 5,
+        "hitsPerSecond": 0.5,
+        "dps": 2.5,
+        "attackRange": 4
+      },
+      "summonedBy": [
+        {
+          "name": "Stronghold",
+          "board": "cards",
+          "slug": "stronghold"
+        }
+      ],
+      "levelStats": [
+        {
+          "level": 1,
+          "damage": 5,
+          "attackDelay": 2,
+          "hitsPerSecond": 0.5,
+          "dps": 2.5
+        },
+        {
+          "level": 2,
+          "damage": 7.5,
+          "attackDelay": 1.6,
+          "hitsPerSecond": 0.63,
+          "dps": 4.72
+        },
+        {
+          "level": 3,
+          "damage": 11.25,
+          "attackDelay": 1.28,
+          "hitsPerSecond": 0.78,
+          "dps": 8.78
+        }
+      ]
+    },
+    {
+      "sourceId": "Walls",
+      "slug": "wall-segment",
+      "name": "Wall Segment",
+      "description": "Protective wall segment deployed by Wallmaker. In-game HP scales by Wallmaker level (500 / 1000 / 2000).",
+      "category": "Summoned Defense",
+      "family": "King of Stone",
+      "stats": {
+        "hp": 500
+      },
+      "summonedBy": [
+        {
+          "name": "Wallmaker",
+          "board": "cards",
+          "slug": "wallmaker"
+        }
+      ],
+      "levelStats": [
+        {
+          "level": 1,
+          "hp": 500
+        },
+        {
+          "level": 2,
+          "hp": 1000
+        },
+        {
+          "level": 3,
+          "hp": 2000
+        }
+      ]
+    }
+  ],
+  "enemies": [
+    {
+      "sourceId": "Boar_Enemy",
+      "slug": "boar-enemy",
+      "name": "Boar (Enemy)",
+      "description": "Enemy Boar variant encountered in King of Nature waves.",
+      "category": "Enemy Unit",
+      "family": "King of Nature",
+      "stats": {
+        "hp": 32,
+        "damage": 4,
+        "hitsPerSecond": 0.67,
+        "dps": 2.68,
+        "moveSpeed": 1.7,
+        "critChancePercent": 5,
+        "critMultiplier": 2
+      },
+      "rangeType": "Melee",
+      "difficultyTier": "Strong"
+    },
+    {
+      "sourceId": "Boss_Blood",
+      "slug": "boss-blood",
+      "name": "King of Blood (Boss)",
+      "description": "Final wave boss representing King of Blood.",
+      "category": "Boss",
+      "family": "King of Blood",
+      "stats": {
+        "hp": 700,
+        "damage": 25,
+        "hitsPerSecond": 0.19,
+        "dps": 4.75,
+        "moveSpeed": 1.2
+      },
+      "rangeType": "Ranged",
+      "difficultyTier": "Medium"
+    },
+    {
+      "sourceId": "Boss_Greed",
+      "slug": "boss-greed",
+      "name": "King of Greed (Boss)",
+      "description": "Final wave boss representing King of Greed.",
+      "category": "Boss",
+      "family": "King of Greed",
+      "stats": {
+        "hp": 700,
+        "damage": 25,
+        "hitsPerSecond": 0.45,
+        "dps": 11.25,
+        "moveSpeed": 1.2
+      },
+      "rangeType": "Ranged",
+      "difficultyTier": "Medium"
+    },
+    {
+      "sourceId": "Boss_Nature",
+      "slug": "boss-nature",
+      "name": "King of Nature (Boss)",
+      "description": "Final wave boss representing King of Nature.",
+      "category": "Boss",
+      "family": "King of Nature",
+      "stats": {
+        "hp": 700,
+        "damage": 3,
+        "hitsPerSecond": 0.13,
+        "dps": 0.39,
+        "moveSpeed": 1.2
+      },
+      "rangeType": "Ranged",
+      "difficultyTier": "Medium"
+    },
+    {
+      "sourceId": "Boss_Nothing",
+      "slug": "boss-nothing",
+      "name": "King of Nothing (Boss)",
+      "description": "Final wave boss representing King of Nothing.",
+      "category": "Boss",
+      "family": "King of Nothing",
+      "stats": {
+        "hp": 700,
+        "damage": 16,
+        "hitsPerSecond": 0.2,
+        "dps": 3.2,
+        "moveSpeed": 1.2
+      },
+      "rangeType": "Ranged",
+      "difficultyTier": "Medium"
+    },
+    {
+      "sourceId": "Boss_Progress",
+      "slug": "boss-progress",
+      "name": "King of Progress (Boss)",
+      "description": "Final wave boss representing King of Progress.",
+      "category": "Boss",
+      "family": "King of Progress",
+      "stats": {
+        "hp": 700,
+        "damage": 6,
+        "hitsPerSecond": 0.25,
+        "dps": 1.5,
+        "moveSpeed": 1,
+        "critChancePercent": 5,
+        "critMultiplier": 2
+      },
+      "rangeType": "Ranged",
+      "difficultyTier": "Medium"
+    },
+    {
+      "sourceId": "Boss_Spells",
+      "slug": "boss-spells",
+      "name": "King of Spells (Boss)",
+      "description": "Final wave boss representing King of Spells.",
+      "category": "Boss",
+      "family": "King of Spells",
+      "stats": {
+        "hp": 700,
+        "damage": 22,
+        "hitsPerSecond": 0.42,
+        "dps": 9.24,
+        "moveSpeed": 1.2
+      },
+      "rangeType": "Ranged",
+      "difficultyTier": "Medium"
+    },
+    {
+      "sourceId": "Boss_Stone",
+      "slug": "boss-stone",
+      "name": "King of Stone (Boss)",
+      "description": "Final wave boss representing King of Stone.",
+      "category": "Boss",
+      "family": "King of Stone",
+      "stats": {
+        "hp": 700,
+        "damage": 8,
+        "hitsPerSecond": 0.19,
+        "dps": 1.52,
+        "moveSpeed": 1.2
+      },
+      "rangeType": "Ranged",
+      "difficultyTier": "Medium"
+    },
+    {
+      "sourceId": "Defender_Enemy",
+      "slug": "defender-enemy",
+      "name": "Defender (Enemy)",
+      "description": "Enemy Defender variant encountered in King of Progress waves.",
+      "category": "Enemy Unit",
+      "family": "King of Progress",
+      "stats": {
+        "hp": 25,
+        "damage": 0,
+        "hitsPerSecond": 1,
+        "dps": 0,
+        "moveSpeed": 1
+      },
+      "rangeType": "Melee",
+      "difficultyTier": "Medium"
+    },
+    {
+      "sourceId": "Demon_Enemy",
+      "slug": "demon-enemy",
+      "name": "Demon (Enemy)",
+      "description": "Enemy Demon variant encountered in King of Blood waves. (Source asset mistakenly shares the Paladin localization key.)",
+      "category": "Enemy Unit",
+      "family": "King of Blood",
+      "stats": {
+        "hp": 26,
+        "damage": 9,
+        "hitsPerSecond": 0.2,
+        "dps": 1.8,
+        "moveSpeed": 0.8,
+        "critChancePercent": 5,
+        "critMultiplier": 2
+      },
+      "rangeType": "Melee",
+      "difficultyTier": "Strong"
+    },
+    {
+      "sourceId": "Exploder_Enemy",
+      "slug": "exploder-enemy",
+      "name": "Bomber (Enemy)",
+      "description": "Enemy Bomber variant encountered in King of Blood waves.",
+      "category": "Enemy Unit",
+      "family": "King of Blood",
+      "stats": {
+        "hp": 26,
+        "damage": 30,
+        "hitsPerSecond": 1,
+        "dps": 30,
+        "moveSpeed": 1.8
+      },
+      "rangeType": "Melee",
+      "difficultyTier": "Strong"
+    },
+    {
+      "sourceId": "Sporeling_Enemy",
+      "slug": "sporeling-enemy",
+      "name": "Sporeling (Enemy)",
+      "description": "Enemy Sporeling variant encountered in King of Nature waves.",
+      "category": "Enemy Unit",
+      "family": "King of Nature",
+      "stats": {
+        "hp": 5,
+        "damage": 1,
+        "hitsPerSecond": 0.71,
+        "dps": 0.71,
+        "moveSpeed": 1
+      },
+      "rangeType": "Melee",
+      "difficultyTier": "Medium"
+    },
+    {
+      "sourceId": "Stronghold Tower Enemy",
+      "slug": "stronghold-tower-enemy",
+      "name": "Stronghold Tower (Enemy)",
+      "description": "Enemy defensive turret deployed by opposing King of Stone castles.",
+      "category": "Enemy Tower",
+      "family": "King of Stone",
+      "stats": {
+        "damage": 3,
+        "hitsPerSecond": 0.4,
+        "dps": 1.2
+      },
+      "rangeType": "Melee",
+      "difficultyTier": null
+    },
+    {
+      "sourceId": "Trapper_Enemy",
+      "slug": "trapper-enemy",
+      "name": "Trapper (Enemy)",
+      "description": "Enemy Trapper variant encountered in King of Stone waves.",
+      "category": "Enemy Unit",
+      "family": "King of Stone",
+      "stats": {
+        "hp": 18,
+        "damage": 3,
+        "hitsPerSecond": 0.33,
+        "dps": 0.99,
+        "moveSpeed": 1.7,
+        "critChancePercent": 5,
+        "critMultiplier": 2
+      },
+      "rangeType": "Melee",
+      "difficultyTier": "Medium"
+    }
+  ]
+}

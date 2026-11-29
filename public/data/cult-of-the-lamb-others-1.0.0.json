@@ -1,0 +1,104 @@
+{
+  "game": "cult-of-the-lamb",
+  "kind": "others",
+  "label": "Other content",
+  "version": "1.0.0",
+  "gameVersion": "1.5.26.1059",
+  "verifiedAt": "2026-11-22",
+  "count": 8,
+  "statLabels": {},
+  "entities": [
+    {
+      "id": "cult-of-the-lamb:others:apostates-cleaver",
+      "game": "cult-of-the-lamb",
+      "kind": "others",
+      "slug": "apostates-cleaver",
+      "name": "Apostate's Cleaver",
+      "description": "A mighty tool of unstoppable brutality.",
+      "lore": "Cleave the earth itself in twain.",
+      "category": "Selection card",
+      "gameVersion": "1.5.26.1059",
+      "verifiedAt": "2026-11-22"
+    },
+    {
+      "id": "cult-of-the-lamb:others:flaming-shot",
+      "game": "cult-of-the-lamb",
+      "kind": "others",
+      "slug": "flaming-shot",
+      "name": "Flaming Shot",
+      "description": "Shoot a piercing bolt of fire.",
+      "lore": "Send forth the flames of the Underworld.",
+      "category": "Selection card",
+      "gameVersion": "1.5.26.1059",
+      "verifiedAt": "2026-11-22"
+    },
+    {
+      "id": "cult-of-the-lamb:others:tempests-gauntlets",
+      "game": "cult-of-the-lamb",
+      "kind": "others",
+      "slug": "tempests-gauntlets",
+      "name": "Tempest's Gauntlets",
+      "description": "A set of deadly spiked gloves.",
+      "lore": "An iron fist from which none can escape.",
+      "category": "Selection card",
+      "gameVersion": "1.5.26.1059",
+      "verifiedAt": "2026-11-22"
+    },
+    {
+      "id": "cult-of-the-lamb:others:the-gates",
+      "game": "cult-of-the-lamb",
+      "kind": "others",
+      "slug": "the-gates",
+      "name": "The Gates",
+      "description": "Create a vortex that pulls enemies towards it.",
+      "lore": "We must all pass through, in time.",
+      "category": "Selection card",
+      "gameVersion": "1.5.26.1059",
+      "verifiedAt": "2026-11-22"
+    },
+    {
+      "id": "cult-of-the-lamb:others:shrine-ii",
+      "game": "cult-of-the-lamb",
+      "kind": "others",
+      "slug": "shrine-ii",
+      "name": "Shrine II",
+      "description": "Upgrade your shrine to increase its maximum capacity to 30x [[icon:icon_spirits]] Devotion.",
+      "category": "Building upgrade",
+      "gameVersion": "1.5.26.1059",
+      "verifiedAt": "2026-11-22"
+    },
+    {
+      "id": "cult-of-the-lamb:others:shrine-iii",
+      "game": "cult-of-the-lamb",
+      "kind": "others",
+      "slug": "shrine-iii",
+      "name": "Shrine III",
+      "description": "Upgrade your shrine to increase its maximum capacity to ??? [[icon:icon_spirits]] Devotion.",
+      "category": "Building upgrade",
+      "gameVersion": "1.5.26.1059",
+      "verifiedAt": "2026-11-22"
+    },
+    {
+      "id": "cult-of-the-lamb:others:shrine-iv",
+      "game": "cult-of-the-lamb",
+      "kind": "others",
+      "slug": "shrine-iv",
+      "name": "Shrine IV",
+      "description": "Upgrade your shrine to increase its maximum capacity to ????[[icon:icon_spirits]] Devotion.",
+      "category": "Building upgrade",
+      "gameVersion": "1.5.26.1059",
+      "verifiedAt": "2026-11-22"
+    },
+    {
+      "id": "cult-of-the-lamb:others:feasting-table",
+      "game": "cult-of-the-lamb",
+      "kind": "others",
+      "slug": "feasting-table",
+      "name": "Feasting Table",
+      "description": "Throw a grand feast for your Followers.",
+      "category": "Ritual object",
+      "gameVersion": "1.5.26.1059",
+      "verifiedAt": "2026-11-22"
+    }
+  ]
+}

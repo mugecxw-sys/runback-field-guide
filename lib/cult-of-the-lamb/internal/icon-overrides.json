@@ -1,0 +1,11 @@
+{
+  "count": 1,
+  "rows": [
+    {
+      "kind": "traits",
+      "slug": "chionophile",
+      "icon_id": "Icon_Trait_Frigidophile",
+      "reason": "Chionophile(84) 与 Frigidophile(89) 共用同一条本地化文本「嗜雪」；只有 89 绑定了图标"
+    }
+  ]
+}

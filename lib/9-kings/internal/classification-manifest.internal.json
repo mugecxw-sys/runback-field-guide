@@ -1,0 +1,1704 @@
+{
+  "game": "9-kings",
+  "version": "1.0.0",
+  "verifiedAt": "2026-11-29",
+  "sourceRoot": "C:\\Users\\46067\\Desktop\\9kings 数据包",
+  "counts": {
+    "cardsTotal": 96,
+    "cardsPublicPlayable": 67,
+    "cardsPublicSummons": 5,
+    "cardsPublicEnemies": 14,
+    "cardsEncounterNpc": 2,
+    "cardsDeferred": 8,
+    "kingsTotal": 9,
+    "kingsPlayable": 7,
+    "kingsDeferred": 2,
+    "perksTotal": 31,
+    "perksActive": 27,
+    "perksDeferred": 4,
+    "decreesTotal": 54,
+    "decreesActive": 46,
+    "decreesDeferred": 8,
+    "propheciesTotal": 9,
+    "propheciesActive": 5,
+    "propheciesDeferred": 4,
+    "storesTotal": 4,
+    "storesActive": 3,
+    "storesDeferred": 1,
+    "difficultiesTotal": 25,
+    "achievementsTotal": 13,
+    "waveOptionsTotal": 2
+  },
+  "records": [
+    {
+      "domain": "cards",
+      "sourceId": "Archer",
+      "disposition": "public",
+      "board": "cards",
+      "slug": "archer"
+    },
+    {
+      "domain": "cards",
+      "sourceId": "Ballista",
+      "disposition": "public",
+      "board": "cards",
+      "slug": "ballista"
+    },
+    {
+      "domain": "cards",
+      "sourceId": "Beacon",
+      "disposition": "public",
+      "board": "cards",
+      "slug": "beacon"
+    },
+    {
+      "domain": "cards",
+      "sourceId": "Bear",
+      "disposition": "deferred",
+      "bucket": "unusedTokens"
+    },
+    {
+      "domain": "cards",
+      "sourceId": "Blacksmith",
+      "disposition": "public",
+      "board": "cards",
+      "slug": "blacksmith"
+    },
+    {
+      "domain": "cards",
+      "sourceId": "Boar",
+      "disposition": "public",
+      "board": "cards",
+      "slug": "boar"
+    },
+    {
+      "domain": "cards",
+      "sourceId": "Boar Enemy",
+      "disposition": "deferred",
+      "bucket": "legacyAndDuplicateCards"
+    },
+    {
+      "domain": "cards",
+      "sourceId": "Boar_Enemy",
+      "disposition": "strategy-a-internal",
+      "board": "enemies",
+      "slug": "boar-enemy"
+    },
+    {
+      "domain": "cards",
+      "sourceId": "Bomber",
+      "disposition": "public",
+      "board": "cards",
+      "slug": "bomber"
+    },
+    {
+      "domain": "cards",
+      "sourceId": "Boss_Blood",
+      "disposition": "strategy-a-internal",
+      "board": "enemies",
+      "slug": "boss-blood"
+    },
+    {
+      "domain": "cards",
+      "sourceId": "Boss_Greed",
+      "disposition": "strategy-a-internal",
+      "board": "enemies",
+      "slug": "boss-greed"
+    },
+    {
+      "domain": "cards",
+      "sourceId": "Boss_Nature",
+      "disposition": "strategy-a-internal",
+      "board": "enemies",
+      "slug": "boss-nature"
+    },
+    {
+      "domain": "cards",
+      "sourceId": "Boss_Nothing",
+      "disposition": "strategy-a-internal",
+      "board": "enemies",
+      "slug": "boss-nothing"
+    },
+    {
+      "domain": "cards",
+      "sourceId": "Boss_Progress",
+      "disposition": "strategy-a-internal",
+      "board": "enemies",
+      "slug": "boss-progress"
+    },
+    {
+      "domain": "cards",
+      "sourceId": "Boss_Spells",
+      "disposition": "strategy-a-internal",
+      "board": "enemies",
+      "slug": "boss-spells"
+    },
+    {
+      "domain": "cards",
+      "sourceId": "Boss_Stone",
+      "disposition": "strategy-a-internal",
+      "board": "enemies",
+      "slug": "boss-stone"
+    },
+    {
+      "domain": "cards",
+      "sourceId": "Carnage",
+      "disposition": "public",
+      "board": "cards",
+      "slug": "carnage"
+    },
+    {
+      "domain": "cards",
+      "sourceId": "Castle",
+      "disposition": "public",
+      "board": "cards",
+      "slug": "castle"
+    },
+    {
+      "domain": "cards",
+      "sourceId": "Cauldron",
+      "disposition": "public",
+      "board": "cards",
+      "slug": "cauldron"
+    },
+    {
+      "domain": "cards",
+      "sourceId": "Cemetery",
+      "disposition": "public",
+      "board": "cards",
+      "slug": "cemetery"
+    },
+    {
+      "domain": "cards",
+      "sourceId": "Citadel",
+      "disposition": "public",
+      "board": "cards",
+      "slug": "citadel"
+    },
+    {
+      "domain": "cards",
+      "sourceId": "Clone",
+      "disposition": "public",
+      "board": "cards",
+      "slug": "clone"
+    },
+    {
+      "domain": "cards",
+      "sourceId": "Combustion",
+      "disposition": "public",
+      "board": "cards",
+      "slug": "combustion"
+    },
+    {
+      "domain": "cards",
+      "sourceId": "Concabulator",
+      "disposition": "public",
+      "board": "cards",
+      "slug": "concabulator"
+    },
+    {
+      "domain": "cards",
+      "sourceId": "Converter",
+      "disposition": "public",
+      "board": "cards",
+      "slug": "converter"
+    },
+    {
+      "domain": "cards",
+      "sourceId": "Defender",
+      "disposition": "public",
+      "board": "cards",
+      "slug": "defender"
+    },
+    {
+      "domain": "cards",
+      "sourceId": "Defender_Enemy",
+      "disposition": "strategy-a-internal",
+      "board": "enemies",
+      "slug": "defender-enemy"
+    },
+    {
+      "domain": "cards",
+      "sourceId": "Demon",
+      "disposition": "strategy-a-internal",
+      "board": "summons",
+      "slug": "demon"
+    },
+    {
+      "domain": "cards",
+      "sourceId": "Demon's Altar",
+      "disposition": "public",
+      "board": "cards",
+      "slug": "demons-altar"
+    },
+    {
+      "domain": "cards",
+      "sourceId": "Demon_Enemy",
+      "disposition": "strategy-a-internal",
+      "board": "enemies",
+      "slug": "demon-enemy"
+    },
+    {
+      "domain": "cards",
+      "sourceId": "Diplomat",
+      "disposition": "system-encounter",
+      "bucket": "encounter-npc"
+    },
+    {
+      "domain": "cards",
+      "sourceId": "Dispenser",
+      "disposition": "public",
+      "board": "cards",
+      "slug": "dispenser"
+    },
+    {
+      "domain": "cards",
+      "sourceId": "Earthworks",
+      "disposition": "public",
+      "board": "cards",
+      "slug": "earthworks"
+    },
+    {
+      "domain": "cards",
+      "sourceId": "Elf",
+      "disposition": "public",
+      "board": "cards",
+      "slug": "elf"
+    },
+    {
+      "domain": "cards",
+      "sourceId": "Executioner",
+      "disposition": "public",
+      "board": "cards",
+      "slug": "executioner"
+    },
+    {
+      "domain": "cards",
+      "sourceId": "Exploder_Enemy",
+      "disposition": "strategy-a-internal",
+      "board": "enemies",
+      "slug": "exploder-enemy"
+    },
+    {
+      "domain": "cards",
+      "sourceId": "Farm",
+      "disposition": "public",
+      "board": "cards",
+      "slug": "farm"
+    },
+    {
+      "domain": "cards",
+      "sourceId": "Flametower",
+      "disposition": "public",
+      "board": "cards",
+      "slug": "flametower"
+    },
+    {
+      "domain": "cards",
+      "sourceId": "Forest",
+      "disposition": "public",
+      "board": "cards",
+      "slug": "forest"
+    },
+    {
+      "domain": "cards",
+      "sourceId": "Frog",
+      "disposition": "strategy-a-internal",
+      "board": "summons",
+      "slug": "frog"
+    },
+    {
+      "domain": "cards",
+      "sourceId": "Garrison",
+      "disposition": "deferred",
+      "bucket": "unusedTokens"
+    },
+    {
+      "domain": "cards",
+      "sourceId": "Imp",
+      "disposition": "public",
+      "board": "cards",
+      "slug": "imp"
+    },
+    {
+      "domain": "cards",
+      "sourceId": "Lab Rat",
+      "disposition": "public",
+      "board": "cards",
+      "slug": "lab-rat"
+    },
+    {
+      "domain": "cards",
+      "sourceId": "Library",
+      "disposition": "public",
+      "board": "cards",
+      "slug": "library"
+    },
+    {
+      "domain": "cards",
+      "sourceId": "Mangler",
+      "disposition": "public",
+      "board": "cards",
+      "slug": "mangler"
+    },
+    {
+      "domain": "cards",
+      "sourceId": "Mercenary",
+      "disposition": "public",
+      "board": "cards",
+      "slug": "mercenary"
+    },
+    {
+      "domain": "cards",
+      "sourceId": "Merchant",
+      "disposition": "system-encounter",
+      "bucket": "encounter-npc"
+    },
+    {
+      "domain": "cards",
+      "sourceId": "Midas Touch",
+      "disposition": "public",
+      "board": "cards",
+      "slug": "midas-touch"
+    },
+    {
+      "domain": "cards",
+      "sourceId": "Mortgage",
+      "disposition": "public",
+      "board": "cards",
+      "slug": "mortgage"
+    },
+    {
+      "domain": "cards",
+      "sourceId": "Mothership",
+      "disposition": "public",
+      "board": "cards",
+      "slug": "mothership"
+    },
+    {
+      "domain": "cards",
+      "sourceId": "OLDMecha_Big",
+      "disposition": "deferred",
+      "bucket": "legacyAndDuplicateCards"
+    },
+    {
+      "domain": "cards",
+      "sourceId": "OLDMecha_Mini",
+      "disposition": "deferred",
+      "bucket": "legacyAndDuplicateCards"
+    },
+    {
+      "domain": "cards",
+      "sourceId": "OLDMecha_Normal",
+      "disposition": "deferred",
+      "bucket": "legacyAndDuplicateCards"
+    },
+    {
+      "domain": "cards",
+      "sourceId": "OLDSplicer",
+      "disposition": "deferred",
+      "bucket": "legacyAndDuplicateCards"
+    },
+    {
+      "domain": "cards",
+      "sourceId": "Offering",
+      "disposition": "public",
+      "board": "cards",
+      "slug": "offering"
+    },
+    {
+      "domain": "cards",
+      "sourceId": "Orchard",
+      "disposition": "public",
+      "board": "cards",
+      "slug": "orchard"
+    },
+    {
+      "domain": "cards",
+      "sourceId": "OverInvest",
+      "disposition": "public",
+      "board": "cards",
+      "slug": "over-invest"
+    },
+    {
+      "domain": "cards",
+      "sourceId": "Overhaul",
+      "disposition": "public",
+      "board": "cards",
+      "slug": "overhaul"
+    },
+    {
+      "domain": "cards",
+      "sourceId": "Pagoda",
+      "disposition": "public",
+      "board": "cards",
+      "slug": "pagoda"
+    },
+    {
+      "domain": "cards",
+      "sourceId": "Palace",
+      "disposition": "public",
+      "board": "cards",
+      "slug": "palace"
+    },
+    {
+      "domain": "cards",
+      "sourceId": "Paladin",
+      "disposition": "public",
+      "board": "cards",
+      "slug": "paladin"
+    },
+    {
+      "domain": "cards",
+      "sourceId": "Precision",
+      "disposition": "public",
+      "board": "cards",
+      "slug": "precision"
+    },
+    {
+      "domain": "cards",
+      "sourceId": "Procreate",
+      "disposition": "public",
+      "board": "cards",
+      "slug": "procreate"
+    },
+    {
+      "domain": "cards",
+      "sourceId": "Quarry",
+      "disposition": "public",
+      "board": "cards",
+      "slug": "quarry"
+    },
+    {
+      "domain": "cards",
+      "sourceId": "Razing",
+      "disposition": "public",
+      "board": "cards",
+      "slug": "razing"
+    },
+    {
+      "domain": "cards",
+      "sourceId": "Reinforce",
+      "disposition": "public",
+      "board": "cards",
+      "slug": "reinforce"
+    },
+    {
+      "domain": "cards",
+      "sourceId": "Sacrifice",
+      "disposition": "public",
+      "board": "cards",
+      "slug": "sacrifice"
+    },
+    {
+      "domain": "cards",
+      "sourceId": "Scapegoat",
+      "disposition": "public",
+      "board": "cards",
+      "slug": "scapegoat"
+    },
+    {
+      "domain": "cards",
+      "sourceId": "Scout Tower",
+      "disposition": "public",
+      "board": "cards",
+      "slug": "scout-tower"
+    },
+    {
+      "domain": "cards",
+      "sourceId": "Shaman",
+      "disposition": "public",
+      "board": "cards",
+      "slug": "shaman"
+    },
+    {
+      "domain": "cards",
+      "sourceId": "Shrine",
+      "disposition": "public",
+      "board": "cards",
+      "slug": "shrine"
+    },
+    {
+      "domain": "cards",
+      "sourceId": "Shrine 1",
+      "disposition": "deferred",
+      "bucket": "legacyAndDuplicateCards"
+    },
+    {
+      "domain": "cards",
+      "sourceId": "Soldier",
+      "disposition": "public",
+      "board": "cards",
+      "slug": "soldier"
+    },
+    {
+      "domain": "cards",
+      "sourceId": "Spire",
+      "disposition": "public",
+      "board": "cards",
+      "slug": "spire"
+    },
+    {
+      "domain": "cards",
+      "sourceId": "Spore",
+      "disposition": "public",
+      "board": "cards",
+      "slug": "mycelium"
+    },
+    {
+      "domain": "cards",
+      "sourceId": "Sporeling",
+      "disposition": "strategy-a-internal",
+      "board": "summons",
+      "slug": "sporeling"
+    },
+    {
+      "domain": "cards",
+      "sourceId": "Sporeling_Enemy",
+      "disposition": "strategy-a-internal",
+      "board": "enemies",
+      "slug": "sporeling-enemy"
+    },
+    {
+      "domain": "cards",
+      "sourceId": "Static",
+      "disposition": "public",
+      "board": "cards",
+      "slug": "static"
+    },
+    {
+      "domain": "cards",
+      "sourceId": "Steel Coat",
+      "disposition": "public",
+      "board": "cards",
+      "slug": "steel-coat"
+    },
+    {
+      "domain": "cards",
+      "sourceId": "Stronghold",
+      "disposition": "public",
+      "board": "cards",
+      "slug": "stronghold"
+    },
+    {
+      "domain": "cards",
+      "sourceId": "Stronghold Tower",
+      "disposition": "strategy-a-internal",
+      "board": "summons",
+      "slug": "stronghold-tower"
+    },
+    {
+      "domain": "cards",
+      "sourceId": "Stronghold Tower Enemy",
+      "disposition": "strategy-a-internal",
+      "board": "enemies",
+      "slug": "stronghold-tower-enemy"
+    },
+    {
+      "domain": "cards",
+      "sourceId": "Thief",
+      "disposition": "public",
+      "board": "cards",
+      "slug": "thief"
+    },
+    {
+      "domain": "cards",
+      "sourceId": "Trapper",
+      "disposition": "public",
+      "board": "cards",
+      "slug": "trapper"
+    },
+    {
+      "domain": "cards",
+      "sourceId": "Trapper_Enemy",
+      "disposition": "strategy-a-internal",
+      "board": "enemies",
+      "slug": "trapper-enemy"
+    },
+    {
+      "domain": "cards",
+      "sourceId": "Treant",
+      "disposition": "public",
+      "board": "cards",
+      "slug": "treant"
+    },
+    {
+      "domain": "cards",
+      "sourceId": "Trebuchet",
+      "disposition": "public",
+      "board": "cards",
+      "slug": "trebuchet"
+    },
+    {
+      "domain": "cards",
+      "sourceId": "Unify",
+      "disposition": "public",
+      "board": "cards",
+      "slug": "unify"
+    },
+    {
+      "domain": "cards",
+      "sourceId": "Vampirism",
+      "disposition": "public",
+      "board": "cards",
+      "slug": "vampirism"
+    },
+    {
+      "domain": "cards",
+      "sourceId": "Vault",
+      "disposition": "public",
+      "board": "cards",
+      "slug": "vault"
+    },
+    {
+      "domain": "cards",
+      "sourceId": "Venom",
+      "disposition": "public",
+      "board": "cards",
+      "slug": "poison-vial"
+    },
+    {
+      "domain": "cards",
+      "sourceId": "WallMaker",
+      "disposition": "public",
+      "board": "cards",
+      "slug": "wallmaker"
+    },
+    {
+      "domain": "cards",
+      "sourceId": "Walls",
+      "disposition": "strategy-a-internal",
+      "board": "summons",
+      "slug": "wall-segment"
+    },
+    {
+      "domain": "cards",
+      "sourceId": "Warlock",
+      "disposition": "public",
+      "board": "cards",
+      "slug": "warlock"
+    },
+    {
+      "domain": "cards",
+      "sourceId": "Wildcard",
+      "disposition": "public",
+      "board": "cards",
+      "slug": "wildcard"
+    },
+    {
+      "domain": "cards",
+      "sourceId": "Wizard",
+      "disposition": "public",
+      "board": "cards",
+      "slug": "wizard"
+    },
+    {
+      "domain": "kings",
+      "sourceId": "Blood",
+      "disposition": "public",
+      "board": "kings",
+      "slug": "king-of-blood"
+    },
+    {
+      "domain": "kings",
+      "sourceId": "Greed",
+      "disposition": "public",
+      "board": "kings",
+      "slug": "king-of-greed"
+    },
+    {
+      "domain": "kings",
+      "sourceId": "Nature",
+      "disposition": "public",
+      "board": "kings",
+      "slug": "king-of-nature"
+    },
+    {
+      "domain": "kings",
+      "sourceId": "Nomads",
+      "disposition": "deferred",
+      "bucket": "unimplementedKings"
+    },
+    {
+      "domain": "kings",
+      "sourceId": "Nothing",
+      "disposition": "public",
+      "board": "kings",
+      "slug": "king-of-nothing"
+    },
+    {
+      "domain": "kings",
+      "sourceId": "Progress",
+      "disposition": "public",
+      "board": "kings",
+      "slug": "king-of-progress"
+    },
+    {
+      "domain": "kings",
+      "sourceId": "Spells",
+      "disposition": "public",
+      "board": "kings",
+      "slug": "king-of-spells"
+    },
+    {
+      "domain": "kings",
+      "sourceId": "Stone",
+      "disposition": "public",
+      "board": "kings",
+      "slug": "king-of-stone"
+    },
+    {
+      "domain": "kings",
+      "sourceId": "Time",
+      "disposition": "deferred",
+      "bucket": "unimplementedKings"
+    },
+    {
+      "domain": "perks",
+      "sourceId": "Admiral",
+      "disposition": "public",
+      "board": "perks",
+      "slug": "admiral"
+    },
+    {
+      "domain": "perks",
+      "sourceId": "Cultist",
+      "disposition": "public",
+      "board": "perks",
+      "slug": "cultist"
+    },
+    {
+      "domain": "perks",
+      "sourceId": "Expansionism",
+      "disposition": "public",
+      "board": "perks",
+      "slug": "expansionist"
+    },
+    {
+      "domain": "perks",
+      "sourceId": "Fortifier",
+      "disposition": "public",
+      "board": "perks",
+      "slug": "fortifier"
+    },
+    {
+      "domain": "perks",
+      "sourceId": "Healer",
+      "disposition": "public",
+      "board": "perks",
+      "slug": "healer"
+    },
+    {
+      "domain": "perks",
+      "sourceId": "Heir",
+      "disposition": "public",
+      "board": "perks",
+      "slug": "nepobaby"
+    },
+    {
+      "domain": "perks",
+      "sourceId": "Hoarder",
+      "disposition": "public",
+      "board": "perks",
+      "slug": "hoarder"
+    },
+    {
+      "domain": "perks",
+      "sourceId": "Impervious",
+      "disposition": "public",
+      "board": "perks",
+      "slug": "impervious"
+    },
+    {
+      "domain": "perks",
+      "sourceId": "Ingenious",
+      "disposition": "public",
+      "board": "perks",
+      "slug": "ingenious"
+    },
+    {
+      "domain": "perks",
+      "sourceId": "Innovator",
+      "disposition": "public",
+      "board": "perks",
+      "slug": "innovator"
+    },
+    {
+      "domain": "perks",
+      "sourceId": "Lucky",
+      "disposition": "public",
+      "board": "perks",
+      "slug": "lucky"
+    },
+    {
+      "domain": "perks",
+      "sourceId": "Mystic",
+      "disposition": "public",
+      "board": "perks",
+      "slug": "mystic"
+    },
+    {
+      "domain": "perks",
+      "sourceId": "Nurturer",
+      "disposition": "public",
+      "board": "perks",
+      "slug": "nurturer"
+    },
+    {
+      "domain": "perks",
+      "sourceId": "Oligarch",
+      "disposition": "public",
+      "board": "perks",
+      "slug": "oligarch"
+    },
+    {
+      "domain": "perks",
+      "sourceId": "Opportunist",
+      "disposition": "public",
+      "board": "perks",
+      "slug": "opportunist"
+    },
+    {
+      "domain": "perks",
+      "sourceId": "Pagan",
+      "disposition": "public",
+      "board": "perks",
+      "slug": "pagan"
+    },
+    {
+      "domain": "perks",
+      "sourceId": "Peddler",
+      "disposition": "public",
+      "board": "perks",
+      "slug": "peddler"
+    },
+    {
+      "domain": "perks",
+      "sourceId": "Persistent",
+      "disposition": "public",
+      "board": "perks",
+      "slug": "persistent"
+    },
+    {
+      "domain": "perks",
+      "sourceId": "Planner",
+      "disposition": "public",
+      "board": "perks",
+      "slug": "planner"
+    },
+    {
+      "domain": "perks",
+      "sourceId": "Politician",
+      "disposition": "public",
+      "board": "perks",
+      "slug": "politician"
+    },
+    {
+      "domain": "perks",
+      "sourceId": "Pollinator",
+      "disposition": "public",
+      "board": "perks",
+      "slug": "pollinator"
+    },
+    {
+      "domain": "perks",
+      "sourceId": "Ruthless",
+      "disposition": "public",
+      "board": "perks",
+      "slug": "ruthless"
+    },
+    {
+      "domain": "perks",
+      "sourceId": "Scholar",
+      "disposition": "public",
+      "board": "perks",
+      "slug": "scholar"
+    },
+    {
+      "domain": "perks",
+      "sourceId": "Summoner",
+      "disposition": "public",
+      "board": "perks",
+      "slug": "summoner"
+    },
+    {
+      "domain": "perks",
+      "sourceId": "Tactician",
+      "disposition": "public",
+      "board": "perks",
+      "slug": "tactician"
+    },
+    {
+      "domain": "perks",
+      "sourceId": "Tenacious",
+      "disposition": "public",
+      "board": "perks",
+      "slug": "tenacious"
+    },
+    {
+      "domain": "perks",
+      "sourceId": "Warden",
+      "disposition": "public",
+      "board": "perks",
+      "slug": "warden"
+    },
+    {
+      "domain": "perks",
+      "sourceId": "zOLDOfferer",
+      "disposition": "deferred",
+      "bucket": "deprecatedPerks"
+    },
+    {
+      "domain": "perks",
+      "sourceId": "zOLDOutlaw",
+      "disposition": "deferred",
+      "bucket": "deprecatedPerks"
+    },
+    {
+      "domain": "perks",
+      "sourceId": "zOLDSettler",
+      "disposition": "deferred",
+      "bucket": "deprecatedPerks"
+    },
+    {
+      "domain": "perks",
+      "sourceId": "zOLDVisionary",
+      "disposition": "deferred",
+      "bucket": "deprecatedPerks"
+    },
+    {
+      "domain": "policies",
+      "sourceId": "Abrakadabra",
+      "disposition": "public",
+      "board": "decrees",
+      "slug": "abracadabra"
+    },
+    {
+      "domain": "policies",
+      "sourceId": "ArcanePinnacle",
+      "disposition": "public",
+      "board": "decrees",
+      "slug": "glass-staffs"
+    },
+    {
+      "domain": "policies",
+      "sourceId": "Augur",
+      "disposition": "public",
+      "board": "decrees",
+      "slug": "overwork"
+    },
+    {
+      "domain": "policies",
+      "sourceId": "BabyBoom",
+      "disposition": "public",
+      "board": "decrees",
+      "slug": "fertility"
+    },
+    {
+      "domain": "policies",
+      "sourceId": "Bargain",
+      "disposition": "public",
+      "board": "decrees",
+      "slug": "bargain"
+    },
+    {
+      "domain": "policies",
+      "sourceId": "Barricade",
+      "disposition": "public",
+      "board": "decrees",
+      "slug": "barricade"
+    },
+    {
+      "domain": "policies",
+      "sourceId": "Blitzhaste",
+      "disposition": "public",
+      "board": "decrees",
+      "slug": "leatherworks"
+    },
+    {
+      "domain": "policies",
+      "sourceId": "Bounty",
+      "disposition": "public",
+      "board": "decrees",
+      "slug": "insurance"
+    },
+    {
+      "domain": "policies",
+      "sourceId": "Burglary",
+      "disposition": "public",
+      "board": "decrees",
+      "slug": "burglary"
+    },
+    {
+      "domain": "policies",
+      "sourceId": "Covenant",
+      "disposition": "public",
+      "board": "decrees",
+      "slug": "covenant"
+    },
+    {
+      "domain": "policies",
+      "sourceId": "DemolitionCrew",
+      "disposition": "deferred",
+      "bucket": "unusedOrUnlocalizedDecrees"
+    },
+    {
+      "domain": "policies",
+      "sourceId": "Dynamites",
+      "disposition": "public",
+      "board": "decrees",
+      "slug": "dynamites"
+    },
+    {
+      "domain": "policies",
+      "sourceId": "Embalming",
+      "disposition": "public",
+      "board": "decrees",
+      "slug": "embalming"
+    },
+    {
+      "domain": "policies",
+      "sourceId": "Empower",
+      "disposition": "public",
+      "board": "decrees",
+      "slug": "sharp-blades"
+    },
+    {
+      "domain": "policies",
+      "sourceId": "Engineering",
+      "disposition": "public",
+      "board": "decrees",
+      "slug": "engineering"
+    },
+    {
+      "domain": "policies",
+      "sourceId": "Enrichment",
+      "disposition": "public",
+      "board": "decrees",
+      "slug": "re-enchant"
+    },
+    {
+      "domain": "policies",
+      "sourceId": "Exploration",
+      "disposition": "public",
+      "board": "decrees",
+      "slug": "exploration"
+    },
+    {
+      "domain": "policies",
+      "sourceId": "Eyeglass",
+      "disposition": "public",
+      "board": "decrees",
+      "slug": "eyeglass"
+    },
+    {
+      "domain": "policies",
+      "sourceId": "Farshot",
+      "disposition": "deferred",
+      "bucket": "unusedOrUnlocalizedDecrees"
+    },
+    {
+      "domain": "policies",
+      "sourceId": "Fireworks",
+      "disposition": "public",
+      "board": "decrees",
+      "slug": "fireworks"
+    },
+    {
+      "domain": "policies",
+      "sourceId": "Frankensteinian",
+      "disposition": "public",
+      "board": "decrees",
+      "slug": "frankensteinian"
+    },
+    {
+      "domain": "policies",
+      "sourceId": "Gambling",
+      "disposition": "public",
+      "board": "decrees",
+      "slug": "gambling"
+    },
+    {
+      "domain": "policies",
+      "sourceId": "Garrison",
+      "disposition": "public",
+      "board": "decrees",
+      "slug": "garrison"
+    },
+    {
+      "domain": "policies",
+      "sourceId": "Gunpowder",
+      "disposition": "public",
+      "board": "decrees",
+      "slug": "gunpowder"
+    },
+    {
+      "domain": "policies",
+      "sourceId": "Homeschooling",
+      "disposition": "public",
+      "board": "decrees",
+      "slug": "gentrify"
+    },
+    {
+      "domain": "policies",
+      "sourceId": "Implication",
+      "disposition": "public",
+      "board": "decrees",
+      "slug": "evil-pact"
+    },
+    {
+      "domain": "policies",
+      "sourceId": "IronFist",
+      "disposition": "public",
+      "board": "decrees",
+      "slug": "iron-fist"
+    },
+    {
+      "domain": "policies",
+      "sourceId": "Loan",
+      "disposition": "public",
+      "board": "decrees",
+      "slug": "loan"
+    },
+    {
+      "domain": "policies",
+      "sourceId": "Nettle",
+      "disposition": "public",
+      "board": "decrees",
+      "slug": "nettle"
+    },
+    {
+      "domain": "policies",
+      "sourceId": "Outsourcing",
+      "disposition": "public",
+      "board": "decrees",
+      "slug": "outsourcing"
+    },
+    {
+      "domain": "policies",
+      "sourceId": "Populate",
+      "disposition": "public",
+      "board": "decrees",
+      "slug": "populate"
+    },
+    {
+      "domain": "policies",
+      "sourceId": "Resilience",
+      "disposition": "public",
+      "board": "decrees",
+      "slug": "feast"
+    },
+    {
+      "domain": "policies",
+      "sourceId": "Revitalize",
+      "disposition": "public",
+      "board": "decrees",
+      "slug": "revitalize"
+    },
+    {
+      "domain": "policies",
+      "sourceId": "Salvage",
+      "disposition": "public",
+      "board": "decrees",
+      "slug": "salvage"
+    },
+    {
+      "domain": "policies",
+      "sourceId": "Scimitar",
+      "disposition": "public",
+      "board": "decrees",
+      "slug": "scimitars"
+    },
+    {
+      "domain": "policies",
+      "sourceId": "Scopes",
+      "disposition": "public",
+      "board": "decrees",
+      "slug": "scopes"
+    },
+    {
+      "domain": "policies",
+      "sourceId": "Solitude",
+      "disposition": "public",
+      "board": "decrees",
+      "slug": "solitude"
+    },
+    {
+      "domain": "policies",
+      "sourceId": "Spikes",
+      "disposition": "public",
+      "board": "decrees",
+      "slug": "poison-thorns"
+    },
+    {
+      "domain": "policies",
+      "sourceId": "Spiremania",
+      "disposition": "public",
+      "board": "decrees",
+      "slug": "spiremania"
+    },
+    {
+      "domain": "policies",
+      "sourceId": "Splicing",
+      "disposition": "public",
+      "board": "decrees",
+      "slug": "splicing"
+    },
+    {
+      "domain": "policies",
+      "sourceId": "Swiftfire",
+      "disposition": "public",
+      "board": "decrees",
+      "slug": "bunker"
+    },
+    {
+      "domain": "policies",
+      "sourceId": "Tempest",
+      "disposition": "public",
+      "board": "decrees",
+      "slug": "static-fields"
+    },
+    {
+      "domain": "policies",
+      "sourceId": "Towerdome",
+      "disposition": "public",
+      "board": "decrees",
+      "slug": "towerdome"
+    },
+    {
+      "domain": "policies",
+      "sourceId": "Transmutation",
+      "disposition": "public",
+      "board": "decrees",
+      "slug": "transmutation"
+    },
+    {
+      "domain": "policies",
+      "sourceId": "Ultragravity",
+      "disposition": "public",
+      "board": "decrees",
+      "slug": "ultragravity"
+    },
+    {
+      "domain": "policies",
+      "sourceId": "Venom",
+      "disposition": "public",
+      "board": "decrees",
+      "slug": "venom"
+    },
+    {
+      "domain": "policies",
+      "sourceId": "WarHorns",
+      "disposition": "public",
+      "board": "decrees",
+      "slug": "war-horns"
+    },
+    {
+      "domain": "policies",
+      "sourceId": "Wilderness",
+      "disposition": "public",
+      "board": "decrees",
+      "slug": "wilderness"
+    },
+    {
+      "domain": "policies",
+      "sourceId": "zNOUSEDDiplomacy",
+      "disposition": "deferred",
+      "bucket": "unusedOrUnlocalizedDecrees"
+    },
+    {
+      "domain": "policies",
+      "sourceId": "zNOUSEDInfinitykeep",
+      "disposition": "deferred",
+      "bucket": "unusedOrUnlocalizedDecrees"
+    },
+    {
+      "domain": "policies",
+      "sourceId": "zNOUSEMarketplace",
+      "disposition": "deferred",
+      "bucket": "unusedOrUnlocalizedDecrees"
+    },
+    {
+      "domain": "policies",
+      "sourceId": "zNOUSEProvidence",
+      "disposition": "deferred",
+      "bucket": "unusedOrUnlocalizedDecrees"
+    },
+    {
+      "domain": "policies",
+      "sourceId": "zNOUSEQualification",
+      "disposition": "deferred",
+      "bucket": "unusedOrUnlocalizedDecrees"
+    },
+    {
+      "domain": "policies",
+      "sourceId": "zNOUSEReinforce",
+      "disposition": "deferred",
+      "bucket": "unusedOrUnlocalizedDecrees"
+    },
+    {
+      "domain": "cataclysms",
+      "sourceId": "BabyBoom",
+      "disposition": "public",
+      "board": "prophecies",
+      "slug": "baby-boom"
+    },
+    {
+      "domain": "cataclysms",
+      "sourceId": "Blizzard",
+      "disposition": "deferred",
+      "bucket": "legacyCataclysms"
+    },
+    {
+      "domain": "cataclysms",
+      "sourceId": "Desertion",
+      "disposition": "deferred",
+      "bucket": "legacyCataclysms"
+    },
+    {
+      "domain": "cataclysms",
+      "sourceId": "Earthquake",
+      "disposition": "deferred",
+      "bucket": "legacyCataclysms"
+    },
+    {
+      "domain": "cataclysms",
+      "sourceId": "Illuminism",
+      "disposition": "public",
+      "board": "prophecies",
+      "slug": "illuminism"
+    },
+    {
+      "domain": "cataclysms",
+      "sourceId": "Inflation",
+      "disposition": "deferred",
+      "bucket": "legacyCataclysms"
+    },
+    {
+      "domain": "cataclysms",
+      "sourceId": "MartialLaw",
+      "disposition": "public",
+      "board": "prophecies",
+      "slug": "zenith"
+    },
+    {
+      "domain": "cataclysms",
+      "sourceId": "PeaceTime",
+      "disposition": "public",
+      "board": "prophecies",
+      "slug": "peacetime"
+    },
+    {
+      "domain": "cataclysms",
+      "sourceId": "Prosperity",
+      "disposition": "public",
+      "board": "prophecies",
+      "slug": "prosperity"
+    },
+    {
+      "domain": "merchant_stores",
+      "sourceId": "BuildStore",
+      "disposition": "public",
+      "board": "merchants",
+      "slug": "architect"
+    },
+    {
+      "domain": "merchant_stores",
+      "sourceId": "SpecialStore",
+      "disposition": "deferred",
+      "bucket": "inactiveStores"
+    },
+    {
+      "domain": "merchant_stores",
+      "sourceId": "SpellStore",
+      "disposition": "public",
+      "board": "merchants",
+      "slug": "sage"
+    },
+    {
+      "domain": "merchant_stores",
+      "sourceId": "TroopStore",
+      "disposition": "public",
+      "board": "merchants",
+      "slug": "warmonger"
+    },
+    {
+      "domain": "difficulties",
+      "sourceId": "1. Peasant",
+      "disposition": "public",
+      "board": "difficulties",
+      "slug": "peasant"
+    },
+    {
+      "domain": "difficulties",
+      "sourceId": "2. Squire",
+      "disposition": "public",
+      "board": "difficulties",
+      "slug": "squire"
+    },
+    {
+      "domain": "difficulties",
+      "sourceId": "3. Knight",
+      "disposition": "public",
+      "board": "difficulties",
+      "slug": "knight"
+    },
+    {
+      "domain": "difficulties",
+      "sourceId": "4. Lord",
+      "disposition": "public",
+      "board": "difficulties",
+      "slug": "lord"
+    },
+    {
+      "domain": "difficulties",
+      "sourceId": "5. Baron",
+      "disposition": "public",
+      "board": "difficulties",
+      "slug": "baron"
+    },
+    {
+      "domain": "difficulties",
+      "sourceId": "6. Count",
+      "disposition": "public",
+      "board": "difficulties",
+      "slug": "count"
+    },
+    {
+      "domain": "difficulties",
+      "sourceId": "7. Duke",
+      "disposition": "public",
+      "board": "difficulties",
+      "slug": "duke"
+    },
+    {
+      "domain": "difficulties",
+      "sourceId": "8. Prince",
+      "disposition": "public",
+      "board": "difficulties",
+      "slug": "prince"
+    },
+    {
+      "domain": "difficulties",
+      "sourceId": "9. King",
+      "disposition": "public",
+      "board": "difficulties",
+      "slug": "king"
+    },
+    {
+      "domain": "difficulties",
+      "sourceId": "10. King II",
+      "disposition": "public",
+      "board": "difficulties",
+      "slug": "king-ii"
+    },
+    {
+      "domain": "difficulties",
+      "sourceId": "11. King III",
+      "disposition": "public",
+      "board": "difficulties",
+      "slug": "king-iii"
+    },
+    {
+      "domain": "difficulties",
+      "sourceId": "12. King IV",
+      "disposition": "public",
+      "board": "difficulties",
+      "slug": "king-iv"
+    },
+    {
+      "domain": "difficulties",
+      "sourceId": "13. King V",
+      "disposition": "public",
+      "board": "difficulties",
+      "slug": "king-v"
+    },
+    {
+      "domain": "difficulties",
+      "sourceId": "14. King VI",
+      "disposition": "public",
+      "board": "difficulties",
+      "slug": "king-vi"
+    },
+    {
+      "domain": "difficulties",
+      "sourceId": "15. King VII",
+      "disposition": "public",
+      "board": "difficulties",
+      "slug": "king-vii"
+    },
+    {
+      "domain": "difficulties",
+      "sourceId": "16. King VIII",
+      "disposition": "public",
+      "board": "difficulties",
+      "slug": "king-viii"
+    },
+    {
+      "domain": "difficulties",
+      "sourceId": "17. King IX",
+      "disposition": "public",
+      "board": "difficulties",
+      "slug": "king-ix"
+    },
+    {
+      "domain": "difficulties",
+      "sourceId": "18. King IX II",
+      "disposition": "public",
+      "board": "difficulties",
+      "slug": "king-ix-ii"
+    },
+    {
+      "domain": "difficulties",
+      "sourceId": "19. King IX III",
+      "disposition": "public",
+      "board": "difficulties",
+      "slug": "king-ix-iii"
+    },
+    {
+      "domain": "difficulties",
+      "sourceId": "19. King IX IV",
+      "disposition": "public",
+      "board": "difficulties",
+      "slug": "king-ix-iv"
+    },
+    {
+      "domain": "difficulties",
+      "sourceId": "20. King IX V",
+      "disposition": "public",
+      "board": "difficulties",
+      "slug": "king-ix-v"
+    },
+    {
+      "domain": "difficulties",
+      "sourceId": "20. King IX VI",
+      "disposition": "public",
+      "board": "difficulties",
+      "slug": "king-ix-vi"
+    },
+    {
+      "domain": "difficulties",
+      "sourceId": "21. King IX VII",
+      "disposition": "public",
+      "board": "difficulties",
+      "slug": "king-ix-vii"
+    },
+    {
+      "domain": "difficulties",
+      "sourceId": "22. King IX VIII",
+      "disposition": "public",
+      "board": "difficulties",
+      "slug": "king-ix-viii"
+    },
+    {
+      "domain": "difficulties",
+      "sourceId": "23. King IX IX",
+      "disposition": "public",
+      "board": "difficulties",
+      "slug": "king-ix-ix"
+    },
+    {
+      "domain": "achievements",
+      "sourceId": "ACHIEV_1",
+      "disposition": "public",
+      "board": "achievements",
+      "slug": "his-winningness"
+    },
+    {
+      "domain": "achievements",
+      "sourceId": "ACHIEV_2",
+      "disposition": "public",
+      "board": "achievements",
+      "slug": "true-royalty"
+    },
+    {
+      "domain": "achievements",
+      "sourceId": "ACHIEV_3",
+      "disposition": "public",
+      "board": "achievements",
+      "slug": "cheapskate"
+    },
+    {
+      "domain": "achievements",
+      "sourceId": "ACHIEV_4",
+      "disposition": "public",
+      "board": "achievements",
+      "slug": "king-of-the-hill"
+    },
+    {
+      "domain": "achievements",
+      "sourceId": "ACHIEV_5",
+      "disposition": "public",
+      "board": "achievements",
+      "slug": "tower-defense"
+    },
+    {
+      "domain": "achievements",
+      "sourceId": "ACHIEV_6",
+      "disposition": "public",
+      "board": "achievements",
+      "slug": "like-sardines"
+    },
+    {
+      "domain": "achievements",
+      "sourceId": "ACHIEV_7",
+      "disposition": "public",
+      "board": "achievements",
+      "slug": "sir-spends-a-lot"
+    },
+    {
+      "domain": "achievements",
+      "sourceId": "ACHIEV_8",
+      "disposition": "public",
+      "board": "achievements",
+      "slug": "so-you-think-you-can-speedrun"
+    },
+    {
+      "domain": "achievements",
+      "sourceId": "ACHIEV_9",
+      "disposition": "public",
+      "board": "achievements",
+      "slug": "beefed-up"
+    },
+    {
+      "domain": "achievements",
+      "sourceId": "ACHIEV_10",
+      "disposition": "public",
+      "board": "achievements",
+      "slug": "crossboar"
+    },
+    {
+      "domain": "achievements",
+      "sourceId": "ACHIEV_11",
+      "disposition": "public",
+      "board": "achievements",
+      "slug": "alibaba"
+    },
+    {
+      "domain": "achievements",
+      "sourceId": "ACHIEV_12",
+      "disposition": "public",
+      "board": "achievements",
+      "slug": "die-hard"
+    },
+    {
+      "domain": "achievements",
+      "sourceId": "ACHIEV_13",
+      "disposition": "public",
+      "board": "achievements",
+      "slug": "ratticus-the-first"
+    },
+    {
+      "domain": "wave_options",
+      "sourceId": "WaveOptions",
+      "disposition": "public",
+      "board": "systems"
+    },
+    {
+      "domain": "wave_options",
+      "sourceId": "WaveOptions_DEMO",
+      "disposition": "deferred",
+      "bucket": "demoConfigs"
+    }
+  ]
+}

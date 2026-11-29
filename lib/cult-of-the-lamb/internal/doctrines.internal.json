@@ -1,0 +1,2769 @@
+{
+  "kind": "doctrines",
+  "version": "1.0.0",
+  "counts": {
+    "sourceRows": 81,
+    "auxRows": 79,
+    "entities": 72,
+    "unresolved": 0,
+    "skipped": 0,
+    "merged": 54
+  },
+  "rows": [
+    {
+      "slug": "inspire",
+      "id": "cult-of-the-lamb:doctrines:inspire",
+      "name": "Inspire",
+      "source_tables": [
+        "doctrines",
+        "doctrine_system"
+      ],
+      "data_id": 6,
+      "origin_kind": null,
+      "zh": {
+        "name": "鼓舞",
+        "description": "鼓舞一位教徒，显著提升对方的忠诚度。此动作将取代“祝福”。",
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "doctrines",
+          "source_file": "work/Assembly-CSharp.decompiled.cs",
+          "source_line": 87439,
+          "source_path_id": null
+        },
+        {
+          "table": "doctrine_system",
+          "source_file": "work/Assembly-CSharp.decompiled.cs",
+          "source_line": 87439,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 6,
+        "enum_member": "WorkWorship_Inspire",
+        "name_en": "Inspire",
+        "name_zh": "鼓舞",
+        "desc_en": "Inspire a Follower to significantly increase their <color=#FFD201>Loyalty.</color> Replaces the Bless action.",
+        "desc_zh": "鼓舞一位教徒，显著提升对方的<color=#FFD201>忠诚度。</color>此动作将取代“祝福”。",
+        "lore_en": null,
+        "lore_zh": null,
+        "icon_id": "WorkWorship_Inspire",
+        "loc_key": "DoctrineUpgradeSystem/WorkWorship_Inspire",
+        "enum_value": 6,
+        "sermon_category": "WorkAndWorship",
+        "category_order": 0,
+        "unlock_type": "FollowerAbility",
+        "description_en": "Inspire a Follower to significantly increase their <color=#FFD201>Loyalty.</color> Replaces the Bless action.",
+        "description_zh": "鼓舞一位教徒，显著提升对方的<color=#FFD201>忠诚度。</color>此动作将取代“祝福”。",
+        "source_file": "work/Assembly-CSharp.decompiled.cs",
+        "source_line": 87439,
+        "version": "2026-11-24"
+      }
+    },
+    {
+      "slug": "intimidate",
+      "id": "cult-of-the-lamb:doctrines:intimidate",
+      "name": "Intimidate",
+      "source_tables": [
+        "doctrines",
+        "doctrine_system"
+      ],
+      "data_id": 7,
+      "origin_kind": null,
+      "zh": {
+        "name": "威吓",
+        "description": "威吓一位教徒，稍微增加对方的忠诚度，并且让教徒的工作卖力程度 +10%，持续 2 天。此动作将取代“祝福”。",
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "doctrines",
+          "source_file": "work/Assembly-CSharp.decompiled.cs",
+          "source_line": 87439,
+          "source_path_id": null
+        },
+        {
+          "table": "doctrine_system",
+          "source_file": "work/Assembly-CSharp.decompiled.cs",
+          "source_line": 87439,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 7,
+        "enum_member": "WorkWorship_Intimidate",
+        "name_en": "Intimidate",
+        "name_zh": "威吓",
+        "desc_en": "Intimidate a Follower to slightly increase their <color=#FFD201>Loyalty</color> as well as make them work +10% harder for 2 days. Replaces the Bless action.",
+        "desc_zh": "威吓一位教徒，稍微增加对方的<color=#FFD201>忠诚度</color>，并且让教徒的工作卖力程度 +10%，持续 2 天。此动作将取代“祝福”。",
+        "lore_en": null,
+        "lore_zh": null,
+        "icon_id": "WorkWorship_Intimidate",
+        "loc_key": "DoctrineUpgradeSystem/WorkWorship_Intimidate",
+        "enum_value": 7,
+        "sermon_category": "WorkAndWorship",
+        "category_order": 1,
+        "unlock_type": "FollowerAbility",
+        "description_en": "Intimidate a Follower to slightly increase their <color=#FFD201>Loyalty</color> as well as make them work +10% harder for 2 days. Replaces the Bless action.",
+        "description_zh": "威吓一位教徒，稍微增加对方的<color=#FFD201>忠诚度</color>，并且让教徒的工作卖力程度 +10%，持续 2 天。此动作将取代“祝福”。",
+        "source_file": "work/Assembly-CSharp.decompiled.cs",
+        "source_line": 87439,
+        "version": "2026-11-24"
+      }
+    },
+    {
+      "slug": "the-glory-of-construction",
+      "id": "cult-of-the-lamb:doctrines:the-glory-of-construction",
+      "name": "The Glory of Construction",
+      "source_tables": [
+        "doctrines",
+        "doctrine_system"
+      ],
+      "data_id": 8,
+      "origin_kind": null,
+      "zh": {
+        "name": "建构荣耀",
+        "description": "在圣殿举行仪式，立即建成目前正在建造的所有建筑。",
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "doctrines",
+          "source_file": "work/Assembly-CSharp.decompiled.cs",
+          "source_line": 87439,
+          "source_path_id": null
+        },
+        {
+          "table": "doctrine_system",
+          "source_file": "work/Assembly-CSharp.decompiled.cs",
+          "source_line": 87439,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 8,
+        "enum_member": "WorkWorship_FasterBuilding",
+        "name_en": "The Glory of Construction",
+        "name_zh": "建构荣耀",
+        "desc_en": "Perform a <color=#FFD201>Ritual</color> at your temple that will immediately build all structures currently under construction.",
+        "desc_zh": "在圣殿举行<color=#FFD201>仪式</color>，立即建成目前正在建造的所有建筑。",
+        "lore_en": null,
+        "lore_zh": null,
+        "icon_id": "WorkWorship_FasterBuilding",
+        "loc_key": "DoctrineUpgradeSystem/WorkWorship_FasterBuilding",
+        "enum_value": 8,
+        "sermon_category": "WorkAndWorship",
+        "category_order": 2,
+        "unlock_type": "Ritual",
+        "ritual_upgrade": "Ritual_FasterBuilding",
+        "description_en": "Perform a <color=#FFD201>Ritual</color> at your temple that will immediately build all structures currently under construction.",
+        "description_zh": "在圣殿举行<color=#FFD201>仪式</color>，立即建成目前正在建造的所有建筑。",
+        "source_file": "work/Assembly-CSharp.decompiled.cs",
+        "source_line": 87439,
+        "version": "2026-11-24"
+      }
+    },
+    {
+      "slug": "ritual-of-enlightenment",
+      "id": "cult-of-the-lamb:doctrines:ritual-of-enlightenment",
+      "name": "Ritual of Enlightenment",
+      "source_tables": [
+        "doctrines",
+        "doctrine_system"
+      ],
+      "data_id": 9,
+      "origin_kind": null,
+      "zh": {
+        "name": "启蒙仪式",
+        "description": "在你的圣殿举行仪式，暂时增加教徒在圣坛产生虔诚度的速度 20%，持续 3 天。",
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "doctrines",
+          "source_file": "work/Assembly-CSharp.decompiled.cs",
+          "source_line": 87439,
+          "source_path_id": null
+        },
+        {
+          "table": "doctrine_system",
+          "source_file": "work/Assembly-CSharp.decompiled.cs",
+          "source_line": 87439,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 9,
+        "enum_member": "WorkWorship_Enlightenment",
+        "name_en": "Ritual of Enlightenment",
+        "name_zh": "启蒙仪式",
+        "desc_en": "Perform a <color=#FFD201>Ritual</color> at your Temple that will temporarily increase Devotion generation speed at your shrine by 20% for 3 days.",
+        "desc_zh": "在你的圣殿举行<color=#FFD201>仪式</color>，暂时增加教徒在圣坛产生虔诚度的速度 20%，持续 3 天。",
+        "lore_en": null,
+        "lore_zh": null,
+        "icon_id": "WorkWorship_Enlightenment",
+        "loc_key": "DoctrineUpgradeSystem/WorkWorship_Enlightenment",
+        "enum_value": 9,
+        "sermon_category": "WorkAndWorship",
+        "category_order": 3,
+        "unlock_type": "Ritual",
+        "ritual_upgrade": "Ritual_Enlightenment",
+        "description_en": "Perform a <color=#FFD201>Ritual</color> at your Temple that will temporarily increase Devotion generation speed at your shrine by 20% for 3 days.",
+        "description_zh": "在你的圣殿举行<color=#FFD201>仪式</color>，暂时增加教徒在圣坛产生虔诚度的速度 20%，持续 3 天。",
+        "source_file": "work/Assembly-CSharp.decompiled.cs",
+        "source_line": 87439,
+        "version": "2026-11-24"
+      }
+    },
+    {
+      "slug": "faithful-trait",
+      "id": "cult-of-the-lamb:doctrines:faithful-trait",
+      "name": "Faithful Trait",
+      "source_tables": [
+        "doctrines",
+        "doctrine_system"
+      ],
+      "data_id": 10,
+      "origin_kind": null,
+      "zh": {
+        "name": "深信特质",
+        "description": "所有教会成员将获得虔诚特质。 [[icon:icon_FaithUp]] 产生虔诚度的速度增加 15%。",
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "doctrines",
+          "source_file": "work/Assembly-CSharp.decompiled.cs",
+          "source_line": 87439,
+          "source_path_id": null
+        },
+        {
+          "table": "doctrine_system",
+          "source_file": "work/Assembly-CSharp.decompiled.cs",
+          "source_line": 87439,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 10,
+        "enum_member": "WorkWorship_FaithfulTrait",
+        "name_en": "Faithful Trait",
+        "name_zh": "深信特质",
+        "desc_en": "All Cult members will gain the <color=#FFD201>Faithful Trait.</color> <br> <sprite name=\"icon_FaithUp\"> Generate Devotion 15% faster.",
+        "desc_zh": "所有教会成员将获得<color=#FFD201>虔诚特质。</color> <br> <sprite name=\"icon_FaithUp\"> 产生虔诚度的速度增加 15%。",
+        "lore_en": null,
+        "lore_zh": null,
+        "icon_id": "WorkWorship_FaithfulTrait",
+        "loc_key": "DoctrineUpgradeSystem/WorkWorship_FaithfulTrait",
+        "enum_value": 10,
+        "sermon_category": "WorkAndWorship",
+        "category_order": 4,
+        "unlock_type": "Trait",
+        "description_en": "All Cult members will gain the <color=#FFD201>Faithful Trait.</color> <br> <sprite name=\"icon_FaithUp\"> Generate Devotion 15% faster.",
+        "description_zh": "所有教会成员将获得<color=#FFD201>虔诚特质。</color> <br> <sprite name=\"icon_FaithUp\"> 产生虔诚度的速度增加 15%。",
+        "source_file": "work/Assembly-CSharp.decompiled.cs",
+        "source_line": 87439,
+        "version": "2026-11-24"
+      }
+    },
+    {
+      "slug": "industrious-trait",
+      "id": "cult-of-the-lamb:doctrines:industrious-trait",
+      "name": "Industrious Trait",
+      "source_tables": [
+        "doctrines",
+        "doctrine_system"
+      ],
+      "data_id": 11,
+      "origin_kind": null,
+      "zh": {
+        "name": "勤奋特质",
+        "description": "所有教会成员将获得勤奋特质 [[icon:icon_FaithUp]]工作速度增加 15%。",
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "doctrines",
+          "source_file": "work/Assembly-CSharp.decompiled.cs",
+          "source_line": 87439,
+          "source_path_id": null
+        },
+        {
+          "table": "doctrine_system",
+          "source_file": "work/Assembly-CSharp.decompiled.cs",
+          "source_line": 87439,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 11,
+        "enum_member": "WorkWorship_GoodWorkerTrait",
+        "name_en": "Industrious Trait",
+        "name_zh": "勤奋特质",
+        "desc_en": "All Cult members will gain the <color=#FFD201>Industrious Trait</color> <br> <sprite name=\"icon_FaithUp\"> and increase work speed by 15%.",
+        "desc_zh": "所有教会成员将获得<color=#FFD201>勤奋特质</color> <br> <sprite name=\"icon_FaithUp\">工作速度增加 15%。",
+        "lore_en": null,
+        "lore_zh": null,
+        "icon_id": "WorkWorship_GoodWorkerTrait",
+        "loc_key": "DoctrineUpgradeSystem/WorkWorship_GoodWorkerTrait",
+        "enum_value": 11,
+        "sermon_category": "WorkAndWorship",
+        "category_order": 5,
+        "unlock_type": "Trait",
+        "description_en": "All Cult members will gain the <color=#FFD201>Industrious Trait</color> <br> <sprite name=\"icon_FaithUp\"> and increase work speed by 15%.",
+        "description_zh": "所有教会成员将获得<color=#FFD201>勤奋特质</color> <br> <sprite name=\"icon_FaithUp\">工作速度增加 15%。",
+        "source_file": "work/Assembly-CSharp.decompiled.cs",
+        "source_line": 87439,
+        "version": "2026-11-24"
+      }
+    },
+    {
+      "slug": "glory-through-toil-ritual",
+      "id": "cult-of-the-lamb:doctrines:glory-through-toil-ritual",
+      "name": "Glory Through Toil Ritual",
+      "source_tables": [
+        "doctrines",
+        "doctrine_system"
+      ],
+      "data_id": 12,
+      "origin_kind": null,
+      "zh": {
+        "name": "劳累中求荣耀仪式",
+        "description": "在你的圣殿举行仪式，让教徒能工作 3 天 3 夜，不觉得疲惫。",
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "doctrines",
+          "source_file": "work/Assembly-CSharp.decompiled.cs",
+          "source_line": 87439,
+          "source_path_id": null
+        },
+        {
+          "table": "doctrine_system",
+          "source_file": "work/Assembly-CSharp.decompiled.cs",
+          "source_line": 87439,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 12,
+        "enum_member": "WorkWorship_WorkThroughNightRitual",
+        "name_en": "Glory Through Toil Ritual",
+        "name_zh": "劳累中求荣耀仪式",
+        "desc_en": "Perform a <color=#FFD201>Ritual</color> at your Temple which allows your Followers to work through 3 days and nights without getting tired.",
+        "desc_zh": "在你的圣殿举行<color=#FFD201>仪式</color>，让教徒能工作 3 天 3 夜，不觉得疲惫。",
+        "lore_en": null,
+        "lore_zh": null,
+        "icon_id": "WorkWorship_WorkThroughNightRitual",
+        "loc_key": "DoctrineUpgradeSystem/WorkWorship_WorkThroughNightRitual",
+        "enum_value": 12,
+        "sermon_category": "WorkAndWorship",
+        "category_order": 6,
+        "unlock_type": "Ritual",
+        "ritual_upgrade": "Ritual_WorkThroughNight",
+        "description_en": "Perform a <color=#FFD201>Ritual</color> at your Temple which allows your Followers to work through 3 days and nights without getting tired.",
+        "description_zh": "在你的圣殿举行<color=#FFD201>仪式</color>，让教徒能工作 3 天 3 夜，不觉得疲惫。",
+        "source_file": "work/Assembly-CSharp.decompiled.cs",
+        "source_line": 87439,
+        "version": "2026-11-24"
+      }
+    },
+    {
+      "slug": "holy-day-ritual",
+      "id": "cult-of-the-lamb:doctrines:holy-day-ritual",
+      "name": "Holy Day Ritual",
+      "source_tables": [
+        "doctrines",
+        "doctrine_system"
+      ],
+      "data_id": 13,
+      "origin_kind": null,
+      "zh": {
+        "name": "圣日仪式",
+        "description": "在你的圣殿举行仪式，宣布休息一天。教徒那一天将停止工作，信仰值 +80",
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "doctrines",
+          "source_file": "work/Assembly-CSharp.decompiled.cs",
+          "source_line": 87439,
+          "source_path_id": null
+        },
+        {
+          "table": "doctrine_system",
+          "source_file": "work/Assembly-CSharp.decompiled.cs",
+          "source_line": 87439,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 13,
+        "enum_member": "WorkWorship_HolidayRitual",
+        "name_en": "Holy Day Ritual",
+        "name_zh": "圣日仪式",
+        "desc_en": "Perform a <color=#FFD201>Ritual</color> at your Temple declaring a day of rest. Your Followers will not work that day and gain +80 Faith.",
+        "desc_zh": "在你的圣殿举行<color=#FFD201>仪式</color>，宣布休息一天。教徒那一天将停止工作，信仰值 +80",
+        "lore_en": null,
+        "lore_zh": null,
+        "icon_id": "WorkWorship_HolidayRitual",
+        "loc_key": "DoctrineUpgradeSystem/WorkWorship_HolidayRitual",
+        "enum_value": 13,
+        "sermon_category": "WorkAndWorship",
+        "category_order": 7,
+        "unlock_type": "Ritual",
+        "ritual_upgrade": "Ritual_Holiday",
+        "description_en": "Perform a <color=#FFD201>Ritual</color> at your Temple declaring a day of rest. Your Followers will not work that day and gain +80 Faith.",
+        "description_zh": "在你的圣殿举行<color=#FFD201>仪式</color>，宣布休息一天。教徒那一天将停止工作，信仰值 +80",
+        "source_file": "work/Assembly-CSharp.decompiled.cs",
+        "source_line": 87439,
+        "version": "2026-11-24"
+      }
+    },
+    {
+      "slug": "extort-tithes",
+      "id": "cult-of-the-lamb:doctrines:extort-tithes",
+      "name": "Extort Tithes",
+      "source_tables": [
+        "doctrines",
+        "doctrine_system"
+      ],
+      "data_id": 14,
+      "origin_kind": null,
+      "zh": {
+        "name": "强征什一税",
+        "description": "解锁向教徒强征什一税的动作。\n每天向一位教徒收取[[icon:icon_blackgold]]一次。",
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "doctrines",
+          "source_file": "work/Assembly-CSharp.decompiled.cs",
+          "source_line": 87439,
+          "source_path_id": null
+        },
+        {
+          "table": "doctrine_system",
+          "source_file": "work/Assembly-CSharp.decompiled.cs",
+          "source_line": 87439,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 14,
+        "enum_member": "Possessions_ExtortTithes",
+        "name_en": "Extort Tithes",
+        "name_zh": "强征什一税",
+        "desc_en": "Unlocks the <color=#FFD201>Extort Tithes</color> Follower Action. <br> <i> Collect <sprite name=\"icon_blackgold\"> from a Follower once a day.</i>",
+        "desc_zh": "解锁向教徒<color=#FFD201>强征什一税</color>的动作。<br><i>每天向一位教徒收取<sprite name=\"icon_blackgold\">一次。</i>",
+        "lore_en": null,
+        "lore_zh": null,
+        "icon_id": "Possessions_ExtortTithes",
+        "loc_key": "DoctrineUpgradeSystem/Possessions_ExtortTithes",
+        "enum_value": 14,
+        "sermon_category": "Possession",
+        "category_order": 0,
+        "description_en": "Unlocks the <color=#FFD201>Extort Tithes</color> Follower Action. <br> <i> Collect <sprite name=\"icon_blackgold\"> from a Follower once a day.</i>",
+        "description_zh": "解锁向教徒<color=#FFD201>强征什一税</color>的动作。<br><i>每天向一位教徒收取<sprite name=\"icon_blackgold\">一次。</i>",
+        "source_file": "work/Assembly-CSharp.decompiled.cs",
+        "source_line": 87439,
+        "version": "2026-11-24",
+        "note": "GetUnlockType 未覆盖（运行时输出 None 并打日志）"
+      }
+    },
+    {
+      "slug": "bribe-follower",
+      "id": "cult-of-the-lamb:doctrines:bribe-follower",
+      "name": "Bribe Follower",
+      "source_tables": [
+        "doctrines",
+        "doctrine_system"
+      ],
+      "data_id": 15,
+      "origin_kind": null,
+      "zh": {
+        "name": "贿赂教徒",
+        "description": "解锁贿赂教徒的动作。\n用 3 枚[[icon:icon_blackgold]]贿赂教徒，增加对方的忠诚度。",
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "doctrines",
+          "source_file": "work/Assembly-CSharp.decompiled.cs",
+          "source_line": 87439,
+          "source_path_id": null
+        },
+        {
+          "table": "doctrine_system",
+          "source_file": "work/Assembly-CSharp.decompiled.cs",
+          "source_line": 87439,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 15,
+        "enum_member": "Possessions_Bribe",
+        "name_en": "Bribe Follower",
+        "name_zh": "贿赂教徒",
+        "desc_en": "Unlocks the <color=#FFD201>Bribe Follower</color> Follower Action. <br> <i> Bribe a Follower with 3x <sprite name=\"icon_blackgold\"> to increase their <color=#FFD201>Loyalty.</color></i>",
+        "desc_zh": "解锁<color=#FFD201>贿赂</color>教徒的动作。<br> <i>用 3 枚<sprite name=\"icon_blackgold\">贿赂教徒，增加对方的<color=#FFD201>忠诚度。</color></i>",
+        "lore_en": null,
+        "lore_zh": null,
+        "icon_id": "Possessions_Bribe",
+        "loc_key": "DoctrineUpgradeSystem/Possessions_Bribe",
+        "enum_value": 15,
+        "sermon_category": "Possession",
+        "category_order": 1,
+        "description_en": "Unlocks the <color=#FFD201>Bribe Follower</color> Follower Action. <br> <i> Bribe a Follower with 3x <sprite name=\"icon_blackgold\"> to increase their <color=#FFD201>Loyalty.</color></i>",
+        "description_zh": "解锁<color=#FFD201>贿赂</color>教徒的动作。<br> <i>用 3 枚<sprite name=\"icon_blackgold\">贿赂教徒，增加对方的<color=#FFD201>忠诚度。</color></i>",
+        "source_file": "work/Assembly-CSharp.decompiled.cs",
+        "source_line": 87439,
+        "version": "2026-11-24",
+        "note": "GetUnlockType 未覆盖（运行时输出 None 并打日志）"
+      }
+    },
+    {
+      "slug": "sacral-architecture-trait",
+      "id": "cult-of-the-lamb:doctrines:sacral-architecture-trait",
+      "name": "Sacral Architecture Trait",
+      "source_tables": [
+        "doctrines",
+        "doctrine_system"
+      ],
+      "data_id": 16,
+      "origin_kind": null,
+      "zh": {
+        "name": "圣礼建筑特质",
+        "description": "所有教会成员将获得圣礼建筑特质 [[icon:icon_FaithUp]]新建筑建造完成时信仰值 +5",
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "doctrines",
+          "source_file": "work/Assembly-CSharp.decompiled.cs",
+          "source_line": 87439,
+          "source_path_id": null
+        },
+        {
+          "table": "doctrine_system",
+          "source_file": "work/Assembly-CSharp.decompiled.cs",
+          "source_line": 87439,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 16,
+        "enum_member": "Possessions_MoreFaithFromHomes",
+        "name_en": "Sacral Architecture Trait",
+        "name_zh": "圣礼建筑特质",
+        "desc_en": "All Cult members will gain the <color=#FFD201>Sacral Architecture Trait</color> <br> <sprite name=\"icon_FaithUp\"> When a new building is constructed gain +5 Faith.",
+        "desc_zh": "所有教会成员将获得<color=#FFD201>圣礼建筑特质</color> <br> <sprite name=\"icon_FaithUp\">新建筑建造完成时信仰值 +5",
+        "lore_en": null,
+        "lore_zh": null,
+        "icon_id": "Possessions_MoreFaithFromHomes",
+        "loc_key": "DoctrineUpgradeSystem/Possessions_MoreFaithFromHomes",
+        "enum_value": 16,
+        "sermon_category": "Possession",
+        "category_order": 2,
+        "description_en": "All Cult members will gain the <color=#FFD201>Sacral Architecture Trait</color> <br> <sprite name=\"icon_FaithUp\"> When a new building is constructed gain +5 Faith.",
+        "description_zh": "所有教会成员将获得<color=#FFD201>圣礼建筑特质</color> <br> <sprite name=\"icon_FaithUp\">新建筑建造完成时信仰值 +5",
+        "source_file": "work/Assembly-CSharp.decompiled.cs",
+        "source_line": 87439,
+        "version": "2026-11-24",
+        "note": "GetUnlockType 未覆盖（运行时输出 None 并打日志）"
+      }
+    },
+    {
+      "slug": "devotee-trait",
+      "id": "cult-of-the-lamb:doctrines:devotee-trait",
+      "name": "Devotee Trait",
+      "source_tables": [
+        "doctrines",
+        "doctrine_system"
+      ],
+      "data_id": 17,
+      "origin_kind": null,
+      "zh": {
+        "name": "虔诚教徒特质",
+        "description": "所有教会成员将获得虔诚教徒特质 [[icon:icon_FaithUp]] 布道时成员获得的信仰值增加。",
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "doctrines",
+          "source_file": "work/Assembly-CSharp.decompiled.cs",
+          "source_line": 87439,
+          "source_path_id": null
+        },
+        {
+          "table": "doctrine_system",
+          "source_file": "work/Assembly-CSharp.decompiled.cs",
+          "source_line": 87439,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 17,
+        "enum_member": "Possessions_MoreFaithFromRituals",
+        "name_en": "Devotee Trait",
+        "name_zh": "虔诚教徒特质",
+        "desc_en": "All Cult members will gain the <color=#FFD201>Devotee Trait</color> <br> <sprite name=\"icon_FaithUp\"> Gain more Faith when delivering a Sermon.",
+        "desc_zh": "所有教会成员将获得<color=#FFD201>虔诚教徒特质</color> <br> <sprite name=\"icon_FaithUp\"> 布道时成员获得的信仰值增加。",
+        "lore_en": null,
+        "lore_zh": null,
+        "icon_id": "Possessions_MoreFaithFromRituals",
+        "loc_key": "DoctrineUpgradeSystem/Possessions_MoreFaithFromRituals",
+        "enum_value": 17,
+        "sermon_category": "Possession",
+        "category_order": 3,
+        "description_en": "All Cult members will gain the <color=#FFD201>Devotee Trait</color> <br> <sprite name=\"icon_FaithUp\"> Gain more Faith when delivering a Sermon.",
+        "description_zh": "所有教会成员将获得<color=#FFD201>虔诚教徒特质</color> <br> <sprite name=\"icon_FaithUp\"> 布道时成员获得的信仰值增加。",
+        "source_file": "work/Assembly-CSharp.decompiled.cs",
+        "source_line": 87439,
+        "version": "2026-11-24",
+        "note": "GetUnlockType 未覆盖（运行时输出 None 并打日志）"
+      }
+    },
+    {
+      "slug": "belief-in-materialism-trait",
+      "id": "cult-of-the-lamb:doctrines:belief-in-materialism-trait",
+      "name": "Belief in Materialism Trait",
+      "source_tables": [
+        "doctrines",
+        "doctrine_system"
+      ],
+      "data_id": 18,
+      "origin_kind": null,
+      "zh": {
+        "name": "唯物论信念特质",
+        "description": "所有教会成员将获得唯物论特质。 [[icon:icon_FaithUp]]建造更好的休息处时获得信仰值",
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "doctrines",
+          "source_file": "work/Assembly-CSharp.decompiled.cs",
+          "source_line": 87439,
+          "source_path_id": null
+        },
+        {
+          "table": "doctrine_system",
+          "source_file": "work/Assembly-CSharp.decompiled.cs",
+          "source_line": 87439,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 18,
+        "enum_member": "Possessions_TraitMaterialistic",
+        "name_en": "Belief in Materialism Trait",
+        "name_zh": "唯物论信念特质",
+        "desc_en": "All Cult members will gain the <color=#FFD201>Materialistic Trait.</color> <br> <sprite name=\"icon_FaithUp\">Gain Faith when building better sleeping quarters.",
+        "desc_zh": "所有教会成员将获得<color=#FFD201>唯物论特质。</color> <br> <sprite name=\"icon_FaithUp\">建造更好的休息处时获得信仰值",
+        "lore_en": null,
+        "lore_zh": null,
+        "icon_id": "Possessions_TraitMaterialistic",
+        "loc_key": "DoctrineUpgradeSystem/Possessions_TraitMaterialistic",
+        "enum_value": 18,
+        "sermon_category": "Possession",
+        "category_order": 4,
+        "unlock_type": "Trait",
+        "description_en": "All Cult members will gain the <color=#FFD201>Materialistic Trait.</color> <br> <sprite name=\"icon_FaithUp\">Gain Faith when building better sleeping quarters.",
+        "description_zh": "所有教会成员将获得<color=#FFD201>唯物论特质。</color> <br> <sprite name=\"icon_FaithUp\">建造更好的休息处时获得信仰值",
+        "source_file": "work/Assembly-CSharp.decompiled.cs",
+        "source_line": 87439,
+        "version": "2026-11-24"
+      }
+    },
+    {
+      "slug": "belief-in-false-idols-trait",
+      "id": "cult-of-the-lamb:doctrines:belief-in-false-idols-trait",
+      "name": "Belief in False Idols Trait",
+      "source_tables": [
+        "doctrines",
+        "doctrine_system"
+      ],
+      "data_id": 19,
+      "origin_kind": null,
+      "zh": {
+        "name": "虚假偶像信念特质",
+        "description": "所有教会成员将获得虚假偶像特质 [[icon:icon_FaithUp]] 放置装饰性建筑时获得额外的信仰值。",
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "doctrines",
+          "source_file": "work/Assembly-CSharp.decompiled.cs",
+          "source_line": 87439,
+          "source_path_id": null
+        },
+        {
+          "table": "doctrine_system",
+          "source_file": "work/Assembly-CSharp.decompiled.cs",
+          "source_line": 87439,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 19,
+        "enum_member": "Possessions_TraitFalseIdols",
+        "name_en": "Belief in False Idols Trait",
+        "name_zh": "虚假偶像信念特质",
+        "desc_en": "All Cult members will gain the <color=#FFD201>False Idols Trait</color> <br> <sprite name=\"icon_FaithUp\">Gain more Faith when placing a decoration building.",
+        "desc_zh": "所有教会成员将获得<color=#FFD201>虚假偶像特质</color> <br> <sprite name=\"icon_FaithUp\"> 放置装饰性建筑时获得额外的信仰值。",
+        "lore_en": null,
+        "lore_zh": null,
+        "icon_id": "Possessions_TraitFalseIdols",
+        "loc_key": "DoctrineUpgradeSystem/Possessions_TraitFalseIdols",
+        "enum_value": 19,
+        "sermon_category": "Possession",
+        "category_order": 5,
+        "unlock_type": "Trait",
+        "description_en": "All Cult members will gain the <color=#FFD201>False Idols Trait</color> <br> <sprite name=\"icon_FaithUp\">Gain more Faith when placing a decoration building.",
+        "description_zh": "所有教会成员将获得<color=#FFD201>虚假偶像特质</color> <br> <sprite name=\"icon_FaithUp\"> 放置装饰性建筑时获得额外的信仰值。",
+        "source_file": "work/Assembly-CSharp.decompiled.cs",
+        "source_line": 87439,
+        "version": "2026-11-24"
+      }
+    },
+    {
+      "slug": "alms-for-the-poor-ritual",
+      "id": "cult-of-the-lamb:doctrines:alms-for-the-poor-ritual",
+      "name": "Alms for the Poor Ritual",
+      "source_tables": [
+        "doctrines",
+        "doctrine_system"
+      ],
+      "data_id": 20,
+      "origin_kind": null,
+      "zh": {
+        "name": "济寒赈贫仪式",
+        "description": "在你的圣殿举行仪式，将[[icon:icon_blackgold]]分送给所有教徒，提升他们的忠诚度。你也将获得信仰值 +10",
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "doctrines",
+          "source_file": "work/Assembly-CSharp.decompiled.cs",
+          "source_line": 87439,
+          "source_path_id": null
+        },
+        {
+          "table": "doctrine_system",
+          "source_file": "work/Assembly-CSharp.decompiled.cs",
+          "source_line": 87439,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 20,
+        "enum_member": "Possessions_AlmsToPoorRitual",
+        "name_en": "Alms for the Poor Ritual",
+        "name_zh": "济寒赈贫仪式",
+        "desc_en": "Perform a <color=#FFD201>Ritual</color> at your Temple in which you distribute <sprite name=\"icon_blackgold\"> to all Followers to increase their <color=#FFD201>Loyalty.</color> You will also gain +10 Faith.",
+        "desc_zh": "在你的圣殿举行<color=#FFD201>仪式</color>，将<sprite name=\"icon_blackgold\">分送给所有教徒，提升他们的<color=#FFD201>忠诚度。</color>你也将获得信仰值 +10",
+        "lore_en": null,
+        "lore_zh": null,
+        "icon_id": "Possessions_AlmsToPoorRitual",
+        "loc_key": "DoctrineUpgradeSystem/Possessions_AlmsToPoorRitual",
+        "enum_value": 20,
+        "sermon_category": "Possession",
+        "category_order": 6,
+        "unlock_type": "Ritual",
+        "ritual_upgrade": "Ritual_AlmsToPoor",
+        "description_en": "Perform a <color=#FFD201>Ritual</color> at your Temple in which you distribute <sprite name=\"icon_blackgold\"> to all Followers to increase their <color=#FFD201>Loyalty.</color> You will also gain +10 Faith.",
+        "description_zh": "在你的圣殿举行<color=#FFD201>仪式</color>，将<sprite name=\"icon_blackgold\">分送给所有教徒，提升他们的<color=#FFD201>忠诚度。</color>你也将获得信仰值 +10",
+        "source_file": "work/Assembly-CSharp.decompiled.cs",
+        "source_line": 87439,
+        "version": "2026-11-24"
+      }
+    },
+    {
+      "slug": "ritual-of-enrichment",
+      "id": "cult-of-the-lamb:doctrines:ritual-of-enrichment",
+      "name": "Ritual of Enrichment",
+      "source_tables": [
+        "doctrines",
+        "doctrine_system"
+      ],
+      "data_id": 21,
+      "origin_kind": null,
+      "zh": {
+        "name": "富强仪式",
+        "description": "在你的圣殿举行仪式，所有教徒都会捐[[icon:icon_blackgold]]给你。",
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "doctrines",
+          "source_file": "work/Assembly-CSharp.decompiled.cs",
+          "source_line": 87439,
+          "source_path_id": null
+        },
+        {
+          "table": "doctrine_system",
+          "source_file": "work/Assembly-CSharp.decompiled.cs",
+          "source_line": 87439,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 21,
+        "enum_member": "Possessions_DonationRitual",
+        "name_en": "Ritual of Enrichment",
+        "name_zh": "富强仪式",
+        "desc_en": "Perform a <color=#FFD201>Ritual</color> at your Temple in which all Followers donate <sprite name=\"icon_blackgold\"> to you.",
+        "desc_zh": "在你的圣殿举行<color=#FFD201>仪式</color>，所有教徒都会捐<sprite name=\"icon_blackgold\">给你。",
+        "lore_en": null,
+        "lore_zh": null,
+        "icon_id": "Possessions_DonationRitual",
+        "loc_key": "DoctrineUpgradeSystem/Possessions_DonationRitual",
+        "enum_value": 21,
+        "sermon_category": "Possession",
+        "category_order": 7,
+        "unlock_type": "Ritual",
+        "ritual_upgrade": "Ritual_DonationRitual",
+        "description_en": "Perform a <color=#FFD201>Ritual</color> at your Temple in which all Followers donate <sprite name=\"icon_blackgold\"> to you.",
+        "description_zh": "在你的圣殿举行<color=#FFD201>仪式</color>，所有教徒都会捐<sprite name=\"icon_blackgold\">给你。",
+        "source_file": "work/Assembly-CSharp.decompiled.cs",
+        "source_line": 87439,
+        "version": "2026-11-24"
+      }
+    },
+    {
+      "slug": "ritual-fast",
+      "id": "cult-of-the-lamb:doctrines:ritual-fast",
+      "name": "Ritual Fast",
+      "source_tables": [
+        "doctrines",
+        "doctrine_system"
+      ],
+      "data_id": 22,
+      "origin_kind": null,
+      "zh": {
+        "name": "禁食仪式",
+        "description": "在你的圣殿举行仪式，宣布禁食。教徒将不再进食或觉得饥饿，持续 3 天。",
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "doctrines",
+          "source_file": "work/Assembly-CSharp.decompiled.cs",
+          "source_line": 87439,
+          "source_path_id": null
+        },
+        {
+          "table": "doctrine_system",
+          "source_file": "work/Assembly-CSharp.decompiled.cs",
+          "source_line": 87439,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 22,
+        "enum_member": "Sustenance_Fast",
+        "name_en": "Ritual Fast",
+        "name_zh": "禁食仪式",
+        "desc_en": "Perform a <color=#FFD201>Ritual</color> at your Temple to declare a fast. Followers will not eat or be hungry for 3 days.",
+        "desc_zh": "在你的圣殿举行<color=#FFD201>仪式</color>，宣布禁食。教徒将不再进食或觉得饥饿，持续 3 天。",
+        "lore_en": null,
+        "lore_zh": null,
+        "icon_id": "Sustenance_Fast",
+        "loc_key": "DoctrineUpgradeSystem/Sustenance_Fast",
+        "enum_value": 22,
+        "sermon_category": "Food",
+        "category_order": 0,
+        "unlock_type": "Ritual",
+        "ritual_upgrade": "Ritual_Fast",
+        "description_en": "Perform a <color=#FFD201>Ritual</color> at your Temple to declare a fast. Followers will not eat or be hungry for 3 days.",
+        "description_zh": "在你的圣殿举行<color=#FFD201>仪式</color>，宣布禁食。教徒将不再进食或觉得饥饿，持续 3 天。",
+        "source_file": "work/Assembly-CSharp.decompiled.cs",
+        "source_line": 87439,
+        "version": "2026-11-24"
+      }
+    },
+    {
+      "slug": "feasting-ritual",
+      "id": "cult-of-the-lamb:doctrines:feasting-ritual",
+      "name": "Feasting Ritual",
+      "source_tables": [
+        "doctrines",
+        "doctrine_system"
+      ],
+      "data_id": 23,
+      "origin_kind": null,
+      "zh": {
+        "name": "盛宴仪式",
+        "description": "解锁盛宴仪式。为你的教徒举行盛宴，补满全教饱足感，信仰值 +25！",
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "doctrines",
+          "source_file": "work/Assembly-CSharp.decompiled.cs",
+          "source_line": 87439,
+          "source_path_id": null
+        },
+        {
+          "table": "doctrine_system",
+          "source_file": "work/Assembly-CSharp.decompiled.cs",
+          "source_line": 87439,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 23,
+        "enum_member": "Sustenance_Feast",
+        "name_en": "Feasting Ritual",
+        "name_zh": "盛宴仪式",
+        "desc_en": "Unlock the <color=#FFD201>Feasting Ritual</color> Throw a grand feast for your Followers to refill their hunger and gain +25 Faith!",
+        "desc_zh": "解锁<color=#FFD201>盛宴仪式</color>。为你的教徒举行盛宴，补满全教饱足感，信仰值 +25！",
+        "lore_en": null,
+        "lore_zh": null,
+        "icon_id": "Sustenance_Feast",
+        "loc_key": "DoctrineUpgradeSystem/Sustenance_Feast",
+        "enum_value": 23,
+        "sermon_category": "Food",
+        "category_order": 1,
+        "unlock_type": "Ritual",
+        "ritual_upgrade": "Ritual_Feast",
+        "description_en": "Unlock the <color=#FFD201>Feasting Ritual</color> Throw a grand feast for your Followers to refill their hunger and gain +25 Faith!",
+        "description_zh": "解锁<color=#FFD201>盛宴仪式</color>。为你的教徒举行盛宴，补满全教饱足感，信仰值 +25！",
+        "source_file": "work/Assembly-CSharp.decompiled.cs",
+        "source_line": 87439,
+        "version": "2026-11-24"
+      }
+    },
+    {
+      "slug": "substances-encouraged-trait",
+      "id": "cult-of-the-lamb:doctrines:substances-encouraged-trait",
+      "name": "Substances Encouraged Trait",
+      "source_tables": [
+        "doctrines",
+        "doctrine_system"
+      ],
+      "data_id": 24,
+      "origin_kind": null,
+      "zh": {
+        "name": "鼓励使用物质特质",
+        "description": "所有教会成员将获得鼓励使用物质特质。\n举行洗脑仪式时，获得 20 点信仰值",
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "doctrines",
+          "source_file": "work/Assembly-CSharp.decompiled.cs",
+          "source_line": 87439,
+          "source_path_id": null
+        },
+        {
+          "table": "doctrine_system",
+          "source_file": "work/Assembly-CSharp.decompiled.cs",
+          "source_line": 87439,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 24,
+        "enum_member": "Sustenance_TraitMushroomEncouraged",
+        "name_en": "Substances Encouraged Trait",
+        "name_zh": "鼓励使用物质特质",
+        "desc_en": "All Cult members will gain the <color=#FFD201>Substances Encouraged Trait.</color> <br>Gain 20 Faith when Brainwashing Ritual is performed.",
+        "desc_zh": "所有教会成员将获得<color=#FFD201>鼓励使用物质特质。</color> <br>举行洗脑仪式时，获得 20 点信仰值",
+        "lore_en": null,
+        "lore_zh": null,
+        "icon_id": "Sustenance_TraitMushroomEncouraged",
+        "loc_key": "DoctrineUpgradeSystem/Sustenance_TraitMushroomEncouraged",
+        "enum_value": 24,
+        "sermon_category": "Food",
+        "category_order": 2,
+        "unlock_type": "Trait",
+        "description_en": "All Cult members will gain the <color=#FFD201>Substances Encouraged Trait.</color> <br>Gain 20 Faith when Brainwashing Ritual is performed.",
+        "description_zh": "所有教会成员将获得<color=#FFD201>鼓励使用物质特质。</color> <br>举行洗脑仪式时，获得 20 点信仰值",
+        "source_file": "work/Assembly-CSharp.decompiled.cs",
+        "source_line": 87439,
+        "version": "2026-11-24"
+      }
+    },
+    {
+      "slug": "belief-in-prohibitionism-trait",
+      "id": "cult-of-the-lamb:doctrines:belief-in-prohibitionism-trait",
+      "name": "Belief in Prohibitionism Trait",
+      "source_tables": [
+        "doctrines",
+        "doctrine_system"
+      ],
+      "data_id": 25,
+      "origin_kind": null,
+      "zh": {
+        "name": "禁菇信念特质",
+        "description": "所有教会成员将获得禁菇特质。\n工作速度与产生虔诚度的速度增加 10%，但是[[icon:icon_FaithDown]]教徒在洗脑仪式之后有 50% 的机率生病。",
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "doctrines",
+          "source_file": "work/Assembly-CSharp.decompiled.cs",
+          "source_line": 87439,
+          "source_path_id": null
+        },
+        {
+          "table": "doctrine_system",
+          "source_file": "work/Assembly-CSharp.decompiled.cs",
+          "source_line": 87439,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 25,
+        "enum_member": "Sustenance_TraitMushroomBanned",
+        "name_en": "Belief in Prohibitionism Trait",
+        "name_zh": "禁菇信念特质",
+        "desc_en": "All Cult members will gain the <color=#FFD201>Prohibitionist Trait.</color> <br> Increase work speed and devotion generation increased by 10% but <sprite name=\"icon_FaithDown\"> 50% chance of Followers becoming sick after the Brainwashing ritual.",
+        "desc_zh": "所有教会成员将获得<color=#FFD201>禁菇特质。</color> <br>工作速度与产生虔诚度的速度增加 10%，但是<sprite name=\"icon_FaithDown\">教徒在洗脑仪式之后有 50% 的机率生病。",
+        "lore_en": null,
+        "lore_zh": null,
+        "icon_id": "Sustenance_TraitMushroomBanned",
+        "loc_key": "DoctrineUpgradeSystem/Sustenance_TraitMushroomBanned",
+        "enum_value": 25,
+        "sermon_category": "Food",
+        "category_order": 3,
+        "unlock_type": "Trait",
+        "description_en": "All Cult members will gain the <color=#FFD201>Prohibitionist Trait.</color> <br> Increase work speed and devotion generation increased by 10% but <sprite name=\"icon_FaithDown\"> 50% chance of Followers becoming sick after the Brainwashing ritual.",
+        "description_zh": "所有教会成员将获得<color=#FFD201>禁菇特质。</color> <br>工作速度与产生虔诚度的速度增加 10%，但是<sprite name=\"icon_FaithDown\">教徒在洗脑仪式之后有 50% 的机率生病。",
+        "source_file": "work/Assembly-CSharp.decompiled.cs",
+        "source_line": 87439,
+        "version": "2026-11-24"
+      }
+    },
+    {
+      "slug": "cannibal-trait",
+      "id": "cult-of-the-lamb:doctrines:cannibal-trait",
+      "name": "Cannibal Trait",
+      "source_tables": [
+        "doctrines",
+        "doctrine_system"
+      ],
+      "data_id": 26,
+      "origin_kind": null,
+      "zh": {
+        "name": "同类相食特质",
+        "description": "所有教会成员将获得同类相食特质。 [[icon:icon_FaithUp]] 食用教徒之肉制成的餐点时信仰值 +5。",
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "doctrines",
+          "source_file": "work/Assembly-CSharp.decompiled.cs",
+          "source_line": 87439,
+          "source_path_id": null
+        },
+        {
+          "table": "doctrine_system",
+          "source_file": "work/Assembly-CSharp.decompiled.cs",
+          "source_line": 87439,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 26,
+        "enum_member": "Sustenance_TraitCannibal",
+        "name_en": "Cannibal Trait",
+        "name_zh": "同类相食特质",
+        "desc_en": "All Cult members will gain the <color=#FFD201>Cannibal Trait.</color> <br> <sprite name=\"icon_FaithUp\"> +5 Faith when eating meal made from Follower meat.",
+        "desc_zh": "所有教会成员将获得<color=#FFD201>同类相食特质。</color> <br> <sprite name=\"icon_FaithUp\"> 食用教徒之肉制成的餐点时信仰值 +5。",
+        "lore_en": null,
+        "lore_zh": null,
+        "icon_id": "Sustenance_TraitCannibal",
+        "loc_key": "DoctrineUpgradeSystem/Sustenance_TraitCannibal",
+        "enum_value": 26,
+        "sermon_category": "Food",
+        "category_order": 4,
+        "unlock_type": "Trait",
+        "description_en": "All Cult members will gain the <color=#FFD201>Cannibal Trait.</color> <br> <sprite name=\"icon_FaithUp\"> +5 Faith when eating meal made from Follower meat.",
+        "description_zh": "所有教会成员将获得<color=#FFD201>同类相食特质。</color> <br> <sprite name=\"icon_FaithUp\"> 食用教徒之肉制成的餐点时信仰值 +5。",
+        "source_file": "work/Assembly-CSharp.decompiled.cs",
+        "source_line": 87439,
+        "version": "2026-11-24"
+      }
+    },
+    {
+      "slug": "grass-eater-trait",
+      "id": "cult-of-the-lamb:doctrines:grass-eater-trait",
+      "name": "Grass Eater Trait",
+      "source_tables": [
+        "doctrines",
+        "doctrine_system"
+      ],
+      "data_id": 27,
+      "origin_kind": null,
+      "zh": {
+        "name": "草食者特质",
+        "description": "所有教会成员将获得草食者特质。 [[icon:icon_FaithUp]] 教徒食用青草制成的餐点时不会产生负面信仰值。",
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "doctrines",
+          "source_file": "work/Assembly-CSharp.decompiled.cs",
+          "source_line": 87439,
+          "source_path_id": null
+        },
+        {
+          "table": "doctrine_system",
+          "source_file": "work/Assembly-CSharp.decompiled.cs",
+          "source_line": 87439,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 27,
+        "enum_member": "Sustenance_TraitGrassEater",
+        "name_en": "Grass Eater Trait",
+        "name_zh": "草食者特质",
+        "desc_en": "All Cult members will gain the <color=#FFD201>Grass Eater Trait.</color> <br> <sprite name=\"icon_FaithUp\"> No negative Faith when a Follower eats a meal made from grass.",
+        "desc_zh": "所有教会成员将获得<color=#FFD201>草食者特质。</color> <br> <sprite name=\"icon_FaithUp\"> 教徒食用青草制成的餐点时不会产生负面信仰值。",
+        "lore_en": null,
+        "lore_zh": null,
+        "icon_id": "Sustenance_TraitGrassEater",
+        "loc_key": "DoctrineUpgradeSystem/Sustenance_TraitGrassEater",
+        "enum_value": 27,
+        "sermon_category": "Food",
+        "category_order": 5,
+        "unlock_type": "Trait",
+        "description_en": "All Cult members will gain the <color=#FFD201>Grass Eater Trait.</color> <br> <sprite name=\"icon_FaithUp\"> No negative Faith when a Follower eats a meal made from grass.",
+        "description_zh": "所有教会成员将获得<color=#FFD201>草食者特质。</color> <br> <sprite name=\"icon_FaithUp\"> 教徒食用青草制成的餐点时不会产生负面信仰值。",
+        "source_file": "work/Assembly-CSharp.decompiled.cs",
+        "source_line": 87439,
+        "version": "2026-11-24"
+      }
+    },
+    {
+      "slug": "ritual-of-the-harvest",
+      "id": "cult-of-the-lamb:doctrines:ritual-of-the-harvest",
+      "name": "Ritual of the Harvest",
+      "source_tables": [
+        "doctrines",
+        "doctrine_system"
+      ],
+      "data_id": 28,
+      "origin_kind": null,
+      "zh": {
+        "name": "收成仪式",
+        "description": "在你的圣殿举行仪式，使所有种子立即准备收成。",
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "doctrines",
+          "source_file": "work/Assembly-CSharp.decompiled.cs",
+          "source_line": 87439,
+          "source_path_id": null
+        },
+        {
+          "table": "doctrine_system",
+          "source_file": "work/Assembly-CSharp.decompiled.cs",
+          "source_line": 87439,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 28,
+        "enum_member": "Sustenance_TraitHarvestRitual",
+        "name_en": "Ritual of the Harvest",
+        "name_zh": "收成仪式",
+        "desc_en": "Perform a <color=#FFD201>Ritual</color> at your Temple that causes all seeds to be immediately ready for harvest.",
+        "desc_zh": "在你的圣殿举行<color=#FFD201>仪式</color>，使所有种子立即准备收成。",
+        "lore_en": null,
+        "lore_zh": null,
+        "icon_id": "Sustenance_TraitHarvestRitual",
+        "loc_key": "DoctrineUpgradeSystem/Sustenance_TraitHarvestRitual",
+        "enum_value": 28,
+        "sermon_category": "Food",
+        "category_order": 6,
+        "unlock_type": "Ritual",
+        "ritual_upgrade": "Ritual_HarvestRitual",
+        "description_en": "Perform a <color=#FFD201>Ritual</color> at your Temple that causes all seeds to be immediately ready for harvest.",
+        "description_zh": "在你的圣殿举行<color=#FFD201>仪式</color>，使所有种子立即准备收成。",
+        "source_file": "work/Assembly-CSharp.decompiled.cs",
+        "source_line": 87439,
+        "version": "2026-11-24"
+      }
+    },
+    {
+      "slug": "ritual-of-the-oceans-bounty",
+      "id": "cult-of-the-lamb:doctrines:ritual-of-the-oceans-bounty",
+      "name": "Ritual of the Ocean's Bounty",
+      "source_tables": [
+        "doctrines",
+        "doctrine_system"
+      ],
+      "data_id": 29,
+      "origin_kind": null,
+      "zh": {
+        "name": "海洋的赠礼仪式",
+        "description": "在你的圣殿举行仪式，让特殊鱼种在钓鱼时更有可能出现，持续 2 天。你钓到的鱼也将加倍。",
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "doctrines",
+          "source_file": "work/Assembly-CSharp.decompiled.cs",
+          "source_line": 87439,
+          "source_path_id": null
+        },
+        {
+          "table": "doctrine_system",
+          "source_file": "work/Assembly-CSharp.decompiled.cs",
+          "source_line": 87439,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 29,
+        "enum_member": "Sustenance_TraitFishingRitual",
+        "name_en": "Ritual of the Ocean's Bounty",
+        "name_zh": "海洋的赠礼仪式",
+        "desc_en": "Perform a <color=#FFD201>Ritual</color> at your Temple which for 2 days will make special fish more likely to appear while fishing. You will also catch double fish.",
+        "desc_zh": "在你的圣殿举行<color=#FFD201>仪式</color>，让特殊鱼种在钓鱼时更有可能出现，持续 2 天。你钓到的鱼也将加倍。",
+        "lore_en": null,
+        "lore_zh": null,
+        "icon_id": "Sustenance_TraitFishingRitual",
+        "loc_key": "DoctrineUpgradeSystem/Sustenance_TraitFishingRitual",
+        "enum_value": 29,
+        "sermon_category": "Food",
+        "category_order": 7,
+        "unlock_type": "Ritual",
+        "ritual_upgrade": "Ritual_FishingRitual",
+        "description_en": "Perform a <color=#FFD201>Ritual</color> at your Temple which for 2 days will make special fish more likely to appear while fishing. You will also catch double fish.",
+        "description_zh": "在你的圣殿举行<color=#FFD201>仪式</color>，让特殊鱼种在钓鱼时更有可能出现，持续 2 天。你钓到的鱼也将加倍。",
+        "source_file": "work/Assembly-CSharp.decompiled.cs",
+        "source_line": 87439,
+        "version": "2026-11-24"
+      }
+    },
+    {
+      "slug": "belief-in-sacrifice-trait",
+      "id": "cult-of-the-lamb:doctrines:belief-in-sacrifice-trait",
+      "name": "Belief in Sacrifice Trait",
+      "source_tables": [
+        "doctrines",
+        "doctrine_system"
+      ],
+      "data_id": 30,
+      "origin_kind": null,
+      "zh": {
+        "name": "信仰献祭特质",
+        "description": "所有教会成员将获得信仰献祭特质。 [[icon:icon_FaithUp]] 其他教会成员被献祭时，信仰值 +20。",
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "doctrines",
+          "source_file": "work/Assembly-CSharp.decompiled.cs",
+          "source_line": 87439,
+          "source_path_id": null
+        },
+        {
+          "table": "doctrine_system",
+          "source_file": "work/Assembly-CSharp.decompiled.cs",
+          "source_line": 87439,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 30,
+        "enum_member": "DeathSacrifice_TraitSacrificeEnthusiast",
+        "name_en": "<sprite name=\"icon_Trait_SacrificeEnthusiast\">Belief in Sacrifice Trait",
+        "name_zh": "<sprite name=\"icon_Trait_SacrificeEnthusiast\"> 信仰献祭特质",
+        "desc_en": "All Cult members will gain the <color=#FFD201>Belief in Sacrifice Trait.</color> <br> <sprite name=\"icon_FaithUp\">+20 Faith when another Cult member is sacrificed.",
+        "desc_zh": "所有教会成员将获得<color=#FFD201>信仰献祭特质。</color> <br> <sprite name=\"icon_FaithUp\"> 其他教会成员被献祭时，信仰值 +20。",
+        "lore_en": null,
+        "lore_zh": null,
+        "icon_id": "DeathSacrifice_TraitSacrificeEnthusiast",
+        "loc_key": "DoctrineUpgradeSystem/DeathSacrifice_TraitSacrificeEnthusiast",
+        "enum_value": 30,
+        "sermon_category": "Afterlife",
+        "category_order": 0,
+        "unlock_type": "Trait",
+        "description_en": "All Cult members will gain the <color=#FFD201>Belief in Sacrifice Trait.</color> <br> <sprite name=\"icon_FaithUp\">+20 Faith when another Cult member is sacrificed.",
+        "description_zh": "所有教会成员将获得<color=#FFD201>信仰献祭特质。</color> <br> <sprite name=\"icon_FaithUp\"> 其他教会成员被献祭时，信仰值 +20。",
+        "source_file": "work/Assembly-CSharp.decompiled.cs",
+        "source_line": 87439,
+        "version": "2026-11-24"
+      }
+    },
+    {
+      "slug": "belief-in-afterlife-trait",
+      "id": "cult-of-the-lamb:doctrines:belief-in-afterlife-trait",
+      "name": "Belief in Afterlife Trait",
+      "source_tables": [
+        "doctrines",
+        "doctrine_system"
+      ],
+      "data_id": 31,
+      "origin_kind": null,
+      "zh": {
+        "name": "死后世界信念特质",
+        "description": "所有教会成员将获得相信死后世界特质。 [[icon:icon_FaithUp]] 有教徒死亡时，信仰值从 -20 改为 -5",
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "doctrines",
+          "source_file": "work/Assembly-CSharp.decompiled.cs",
+          "source_line": 87439,
+          "source_path_id": null
+        },
+        {
+          "table": "doctrine_system",
+          "source_file": "work/Assembly-CSharp.decompiled.cs",
+          "source_line": 87439,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 31,
+        "enum_member": "DeathSacrifice_TraitDesensitisedToDeath",
+        "name_en": "<sprite name=\"icon_Trait_DesensitisedToDeath\">Belief in Afterlife Trait",
+        "name_zh": "<sprite name=\"icon_Trait_DesensitisedToDeath\">死后世界信念特质",
+        "desc_en": "All Cult members will gain the <color=#FFD201>Belief in Afterlife Trait.</color> <br> <sprite name=\"icon_FaithUp\"> Only lose -5 Faith when a Follower dies instead of -20.",
+        "desc_zh": "所有教会成员将获得<color=#FFD201>相信死后世界特质。</color> <br><sprite name=\"icon_FaithUp\"> 有教徒死亡时，信仰值从 -20 改为 -5",
+        "lore_en": null,
+        "lore_zh": null,
+        "icon_id": "DeathSacrifice_TraitDesensitisedToDeath",
+        "loc_key": "DoctrineUpgradeSystem/DeathSacrifice_TraitDesensitisedToDeath",
+        "enum_value": 31,
+        "sermon_category": "Afterlife",
+        "category_order": 1,
+        "unlock_type": "Trait",
+        "description_en": "All Cult members will gain the <color=#FFD201>Belief in Afterlife Trait.</color> <br> <sprite name=\"icon_FaithUp\"> Only lose -5 Faith when a Follower dies instead of -20.",
+        "description_zh": "所有教会成员将获得<color=#FFD201>相信死后世界特质。</color> <br><sprite name=\"icon_FaithUp\"> 有教徒死亡时，信仰值从 -20 改为 -5",
+        "source_file": "work/Assembly-CSharp.decompiled.cs",
+        "source_line": 87439,
+        "version": "2026-11-24"
+      }
+    },
+    {
+      "slug": "ritual-of-resurrection",
+      "id": "cult-of-the-lamb:doctrines:ritual-of-resurrection",
+      "name": "Ritual of Resurrection",
+      "source_tables": [
+        "doctrines",
+        "doctrine_system"
+      ],
+      "data_id": 32,
+      "origin_kind": null,
+      "zh": {
+        "name": "复活仪式",
+        "description": "在你的圣殿举行仪式，让一位死去的教徒起死回生。",
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "doctrines",
+          "source_file": "work/Assembly-CSharp.decompiled.cs",
+          "source_line": 87439,
+          "source_path_id": null
+        },
+        {
+          "table": "doctrine_system",
+          "source_file": "work/Assembly-CSharp.decompiled.cs",
+          "source_line": 87439,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 32,
+        "enum_member": "DeathSacrifice_RessurectionRitual",
+        "name_en": "Ritual of Resurrection",
+        "name_zh": "复活仪式",
+        "desc_en": "Perform a <color=#FFD201>Ritual</color> at your temple that allows you to bring a dead Follower back to life.",
+        "desc_zh": "在你的圣殿举行<color=#FFD201>仪式</color>，让一位死去的教徒起死回生。",
+        "lore_en": null,
+        "lore_zh": null,
+        "icon_id": "DeathSacrifice_RessurectionRitual",
+        "loc_key": "DoctrineUpgradeSystem/DeathSacrifice_RessurectionRitual",
+        "enum_value": 32,
+        "sermon_category": "Afterlife",
+        "category_order": 2,
+        "unlock_type": "Ritual",
+        "ritual_upgrade": "Ritual_Ressurect",
+        "description_en": "Perform a <color=#FFD201>Ritual</color> at your temple that allows you to bring a dead Follower back to life.",
+        "description_zh": "在你的圣殿举行<color=#FFD201>仪式</color>，让一位死去的教徒起死回生。",
+        "source_file": "work/Assembly-CSharp.decompiled.cs",
+        "source_line": 87439,
+        "version": "2026-11-24"
+      }
+    },
+    {
+      "slug": "funeral",
+      "id": "cult-of-the-lamb:doctrines:funeral",
+      "name": "Funeral",
+      "source_tables": [
+        "doctrines",
+        "doctrine_system"
+      ],
+      "data_id": 33,
+      "origin_kind": null,
+      "zh": {
+        "name": "葬礼",
+        "description": "在你的圣殿举行仪式，为近日过世的一位教徒举行葬礼。获得 20 点信仰值",
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "doctrines",
+          "source_file": "work/Assembly-CSharp.decompiled.cs",
+          "source_line": 87439,
+          "source_path_id": null
+        },
+        {
+          "table": "doctrine_system",
+          "source_file": "work/Assembly-CSharp.decompiled.cs",
+          "source_line": 87439,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 33,
+        "enum_member": "DeathSacrifice_Funeral",
+        "name_en": "Funeral",
+        "name_zh": "葬礼",
+        "desc_en": "Perform a <color=#FFD201>Ritual</color> at your temple to conduct a funeral for a recently passed Follower. Gain 20 Faith.",
+        "desc_zh": "在你的圣殿举行<color=#FFD201>仪式</color>，为近日过世的一位教徒举行葬礼。获得 20 点信仰值",
+        "lore_en": null,
+        "lore_zh": null,
+        "icon_id": "DeathSacrifice_Funeral",
+        "loc_key": "DoctrineUpgradeSystem/DeathSacrifice_Funeral",
+        "enum_value": 33,
+        "sermon_category": "Afterlife",
+        "category_order": 3,
+        "unlock_type": "Ritual",
+        "ritual_upgrade": "Ritual_Funeral",
+        "description_en": "Perform a <color=#FFD201>Ritual</color> at your temple to conduct a funeral for a recently passed Follower. Gain 20 Faith.",
+        "description_zh": "在你的圣殿举行<color=#FFD201>仪式</color>，为近日过世的一位教徒举行葬礼。获得 20 点信仰值",
+        "source_file": "work/Assembly-CSharp.decompiled.cs",
+        "source_line": 87439,
+        "version": "2026-11-24"
+      }
+    },
+    {
+      "slug": "respect-your-elders-trait",
+      "id": "cult-of-the-lamb:doctrines:respect-your-elders-trait",
+      "name": "Respect Your Elders Trait",
+      "source_tables": [
+        "doctrines",
+        "doctrine_system"
+      ],
+      "data_id": 34,
+      "origin_kind": null,
+      "zh": {
+        "name": "敬老尊贤特质",
+        "description": "所有教会成员将获得敬老尊贤特质。\n教会里每多一位年长教徒，[[icon:icon_FaithUp]]教徒就信仰值 +5。",
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "doctrines",
+          "source_file": "work/Assembly-CSharp.decompiled.cs",
+          "source_line": 87439,
+          "source_path_id": null
+        },
+        {
+          "table": "doctrine_system",
+          "source_file": "work/Assembly-CSharp.decompiled.cs",
+          "source_line": 87439,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 34,
+        "enum_member": "DeathSacrifice_TraitRespectElders",
+        "name_en": "<sprite name=\"icon_Trait_RespectElders\">Respect Your Elders Trait",
+        "name_zh": "<sprite name=\"icon_Trait_RespectElders\">敬老尊贤特质",
+        "desc_en": "All Cult members will gain the <color=#FFD201>Respect Your Elders Trait.</color> <br> <sprite name=\"icon_FaithUp\">Followers receive +5 Faith for every elderly Follower in the Cult.",
+        "desc_zh": "所有教会成员将获得<color=#FFD201>敬老尊贤特质。</color> <br>教会里每多一位年长教徒，<sprite name=\"icon_FaithUp\">教徒就信仰值 +5。",
+        "lore_en": null,
+        "lore_zh": null,
+        "icon_id": "DeathSacrifice_TraitRespectElders",
+        "loc_key": "DoctrineUpgradeSystem/DeathSacrifice_TraitRespectElders",
+        "enum_value": 34,
+        "sermon_category": "Afterlife",
+        "category_order": 4,
+        "unlock_type": "Trait",
+        "description_en": "All Cult members will gain the <color=#FFD201>Respect Your Elders Trait.</color> <br> <sprite name=\"icon_FaithUp\">Followers receive +5 Faith for every elderly Follower in the Cult.",
+        "description_zh": "所有教会成员将获得<color=#FFD201>敬老尊贤特质。</color> <br>教会里每多一位年长教徒，<sprite name=\"icon_FaithUp\">教徒就信仰值 +5。",
+        "source_file": "work/Assembly-CSharp.decompiled.cs",
+        "source_line": 87439,
+        "version": "2026-11-24"
+      }
+    },
+    {
+      "slug": "good-die-young-trait",
+      "id": "cult-of-the-lamb:doctrines:good-die-young-trait",
+      "name": "Good Die Young Trait",
+      "source_tables": [
+        "doctrines",
+        "doctrine_system"
+      ],
+      "data_id": 35,
+      "origin_kind": null,
+      "zh": {
+        "name": "好人不长命特质",
+        "description": "所有教会成员将获得好人不长命特质。\n献祭、杀害或吞噬年长教徒时，[[icon:icon_FaithUp]]获得 10 点信仰值。年长教徒自然死亡时则[[icon:icon_FaithDown]]失去 20 点信仰值",
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "doctrines",
+          "source_file": "work/Assembly-CSharp.decompiled.cs",
+          "source_line": 87439,
+          "source_path_id": null
+        },
+        {
+          "table": "doctrine_system",
+          "source_file": "work/Assembly-CSharp.decompiled.cs",
+          "source_line": 87439,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 35,
+        "enum_member": "DeathSacrifice_TraitOldDieYoung",
+        "name_en": "<sprite name=\"icon_Trait_OldDieYoung\">Good Die Young Trait",
+        "name_zh": "<sprite name=\"icon_Trait_OldDieYoung\">好人不长命特质",
+        "desc_en": "All Cult members will gain the <color=#FFD201>Good Die Young Trait.</color> <br> <sprite name=\"icon_FaithUp\">Gain 10 Faith if an elder is sacrificed, murdered or consumed, but <sprite name=\"icon_FaithDown\"> lose 20 Faith if an elder dies naturally.",
+        "desc_zh": "所有教会成员将获得<color=#FFD201>好人不长命特质。</color> <br> 献祭、杀害或吞噬年长教徒时，<sprite name=\"icon_FaithUp\">获得 10 点信仰值。年长教徒自然死亡时则<sprite name=\"icon_FaithDown\">失去 20 点信仰值",
+        "lore_en": null,
+        "lore_zh": null,
+        "icon_id": "DeathSacrifice_TraitOldDieYoung",
+        "loc_key": "DoctrineUpgradeSystem/DeathSacrifice_TraitOldDieYoung",
+        "enum_value": 35,
+        "sermon_category": "Afterlife",
+        "category_order": 5,
+        "unlock_type": "Trait",
+        "description_en": "All Cult members will gain the <color=#FFD201>Good Die Young Trait.</color> <br> <sprite name=\"icon_FaithUp\">Gain 10 Faith if an elder is sacrificed, murdered or consumed, but <sprite name=\"icon_FaithDown\"> lose 20 Faith if an elder dies naturally.",
+        "description_zh": "所有教会成员将获得<color=#FFD201>好人不长命特质。</color> <br> 献祭、杀害或吞噬年长教徒时，<sprite name=\"icon_FaithUp\">获得 10 点信仰值。年长教徒自然死亡时则<sprite name=\"icon_FaithDown\">失去 20 点信仰值",
+        "source_file": "work/Assembly-CSharp.decompiled.cs",
+        "source_line": 87439,
+        "version": "2026-11-24"
+      }
+    },
+    {
+      "slug": "return-to-the-earth",
+      "id": "cult-of-the-lamb:doctrines:return-to-the-earth",
+      "name": "Return to the Earth",
+      "source_tables": [
+        "doctrines",
+        "doctrine_system"
+      ],
+      "data_id": 36,
+      "origin_kind": null,
+      "zh": {
+        "name": "回归大地",
+        "description": "解锁自然葬点建筑。死去教徒的遗体可以回归大地，成为肥料[[icon:icon_Poop]]",
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "doctrines",
+          "source_file": "work/Assembly-CSharp.decompiled.cs",
+          "source_line": 87439,
+          "source_path_id": null
+        },
+        {
+          "table": "doctrine_system",
+          "source_file": "work/Assembly-CSharp.decompiled.cs",
+          "source_line": 87439,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 36,
+        "enum_member": "DeathSacrifice_BuildingReturnToEarth",
+        "name_en": "Return to the Earth",
+        "name_zh": "回归大地",
+        "desc_en": "Unlocks the <color=#FFD201>Natural Burial</color> building. The corpses of dead Followers may return to the earth by becoming fertiliser <sprite name=icon_Poop>",
+        "desc_zh": "解锁<color=#FFD201>自然葬点</color>建筑。死去教徒的遗体可以回归大地，成为肥料<sprite name=icon_Poop>",
+        "lore_en": null,
+        "lore_zh": null,
+        "icon_id": "DeathSacrifice_BuildingReturnToEarth",
+        "loc_key": "DoctrineUpgradeSystem/DeathSacrifice_BuildingReturnToEarth",
+        "enum_value": 36,
+        "sermon_category": "Afterlife",
+        "category_order": 6,
+        "unlock_type": "Building",
+        "description_en": "Unlocks the <color=#FFD201>Natural Burial</color> building. The corpses of dead Followers may return to the earth by becoming fertiliser <sprite name=icon_Poop>",
+        "description_zh": "解锁<color=#FFD201>自然葬点</color>建筑。死去教徒的遗体可以回归大地，成为肥料<sprite name=icon_Poop>",
+        "source_file": "work/Assembly-CSharp.decompiled.cs",
+        "source_line": 87439,
+        "version": "2026-11-24"
+      }
+    },
+    {
+      "slug": "grieve-the-fallen",
+      "id": "cult-of-the-lamb:doctrines:grieve-the-fallen",
+      "name": "Grieve the Fallen",
+      "source_tables": [
+        "doctrines",
+        "doctrine_system"
+      ],
+      "data_id": 37,
+      "origin_kind": null,
+      "zh": {
+        "name": "哀悼死者",
+        "description": "解锁坟墓建筑。教徒前往坟墓哀悼时获得 2 点信仰值。",
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "doctrines",
+          "source_file": "work/Assembly-CSharp.decompiled.cs",
+          "source_line": 87439,
+          "source_path_id": null
+        },
+        {
+          "table": "doctrine_system",
+          "source_file": "work/Assembly-CSharp.decompiled.cs",
+          "source_line": 87439,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 37,
+        "enum_member": "DeathSacrifice_BuildingGoodGraves",
+        "name_en": "Grieve the Fallen",
+        "name_zh": "哀悼死者",
+        "desc_en": "Unlocks the <color=#FFD201>Grave</color> building. Gain 2 Faith when followers grieve at the <color=#FFD201>Grave.</color>",
+        "desc_zh": "解锁<color=#FFD201>坟墓</color>建筑。教徒前往坟墓哀悼时获得 2 点信仰值。",
+        "lore_en": null,
+        "lore_zh": null,
+        "icon_id": "DeathSacrifice_BuildingGoodGraves",
+        "loc_key": "DoctrineUpgradeSystem/DeathSacrifice_BuildingGoodGraves",
+        "enum_value": 37,
+        "sermon_category": "Afterlife",
+        "category_order": 7,
+        "unlock_type": "Building",
+        "description_en": "Unlocks the <color=#FFD201>Grave</color> building. Gain 2 Faith when followers grieve at the <color=#FFD201>Grave.</color>",
+        "description_zh": "解锁<color=#FFD201>坟墓</color>建筑。教徒前往坟墓哀悼时获得 2 点信仰值。",
+        "source_file": "work/Assembly-CSharp.decompiled.cs",
+        "source_line": 87439,
+        "version": "2026-11-24"
+      }
+    },
+    {
+      "slug": "murder-follower",
+      "id": "cult-of-the-lamb:doctrines:murder-follower",
+      "name": "Murder Follower",
+      "source_tables": [
+        "doctrines",
+        "doctrine_system"
+      ],
+      "data_id": 38,
+      "origin_kind": null,
+      "zh": {
+        "name": "杀害教徒",
+        "description": "解锁杀害教徒的动作。\n这是解决很多问题的简单办法，不过可能会让一些教徒觉得慌乱……前提是他们醒着目睹杀害过程。",
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "doctrines",
+          "source_file": "work/Assembly-CSharp.decompiled.cs",
+          "source_line": 87439,
+          "source_path_id": null
+        },
+        {
+          "table": "doctrine_system",
+          "source_file": "work/Assembly-CSharp.decompiled.cs",
+          "source_line": 87439,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 38,
+        "enum_member": "LawOrder_MurderFollower",
+        "name_en": "Murder Follower",
+        "name_zh": "杀害教徒",
+        "desc_en": "Unlocks the <color=#FFD201>Murder</color> Follower Action. <br> <i>A simple solution to many problems, but some Followers may find this upsetting... if they're awake to witness it.</i>",
+        "desc_zh": "解锁<color=#FFD201>杀害</color>教徒的动作。<br><i>这是解决很多问题的简单办法，不过可能会让一些教徒觉得慌乱……前提是他们醒着目睹杀害过程。</i>",
+        "lore_en": null,
+        "lore_zh": null,
+        "icon_id": "LawOrder_MurderFollower",
+        "loc_key": "DoctrineUpgradeSystem/LawOrder_MurderFollower",
+        "enum_value": 38,
+        "sermon_category": "LawAndOrder",
+        "category_order": 0,
+        "description_en": "Unlocks the <color=#FFD201>Murder</color> Follower Action. <br> <i>A simple solution to many problems, but some Followers may find this upsetting... if they're awake to witness it.</i>",
+        "description_zh": "解锁<color=#FFD201>杀害</color>教徒的动作。<br><i>这是解决很多问题的简单办法，不过可能会让一些教徒觉得慌乱……前提是他们醒着目睹杀害过程。</i>",
+        "source_file": "work/Assembly-CSharp.decompiled.cs",
+        "source_line": 87439,
+        "version": "2026-11-24",
+        "note": "GetUnlockType 未覆盖（运行时输出 None 并打日志）"
+      }
+    },
+    {
+      "slug": "ascend-follower-ritual",
+      "id": "cult-of-the-lamb:doctrines:ascend-follower-ritual",
+      "name": "Ascend Follower Ritual",
+      "source_tables": [
+        "doctrines",
+        "doctrine_system"
+      ],
+      "data_id": 39,
+      "origin_kind": null,
+      "zh": {
+        "name": "教徒飞升仪式",
+        "description": "在你的圣殿举行仪式，让一位教徒的灵魂向更高层次的存在飞升。所有教徒都能获得忠诚度。",
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "doctrines",
+          "source_file": "work/Assembly-CSharp.decompiled.cs",
+          "source_line": 87439,
+          "source_path_id": null
+        },
+        {
+          "table": "doctrine_system",
+          "source_file": "work/Assembly-CSharp.decompiled.cs",
+          "source_line": 87439,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 39,
+        "enum_member": "LawOrder_AscendFollower",
+        "name_en": "Ascend Follower Ritual",
+        "name_zh": "教徒飞升仪式",
+        "desc_en": "Perform a <color=#FFD201>Ritual</color> at your temple in which you can ascend a Follower's spirit to a higher plane of existence. All Followers gain <color=#FFD201>Loyalty.</color>",
+        "desc_zh": "在你的圣殿举行<color=#FFD201>仪式</color>，让一位教徒的灵魂向更高层次的存在飞升。所有教徒都能获得<color=#FFD201>忠诚度。</color>",
+        "lore_en": null,
+        "lore_zh": null,
+        "icon_id": "LawOrder_AscendFollower",
+        "loc_key": "DoctrineUpgradeSystem/LawOrder_AscendFollower",
+        "enum_value": 39,
+        "sermon_category": "LawAndOrder",
+        "category_order": 1,
+        "ritual_upgrade": "Ritual_Ascend",
+        "description_en": "Perform a <color=#FFD201>Ritual</color> at your temple in which you can ascend a Follower's spirit to a higher plane of existence. All Followers gain <color=#FFD201>Loyalty.</color>",
+        "description_zh": "在你的圣殿举行<color=#FFD201>仪式</color>，让一位教徒的灵魂向更高层次的存在飞升。所有教徒都能获得<color=#FFD201>忠诚度。</color>",
+        "source_file": "work/Assembly-CSharp.decompiled.cs",
+        "source_line": 87439,
+        "version": "2026-11-24",
+        "note": "GetUnlockType 未覆盖（运行时输出 None 并打日志）"
+      }
+    },
+    {
+      "slug": "ritualistic-fight-pit",
+      "id": "cult-of-the-lamb:doctrines:ritualistic-fight-pit",
+      "name": "Ritualistic Fight Pit",
+      "source_tables": [
+        "doctrines",
+        "doctrine_system"
+      ],
+      "data_id": 40,
+      "origin_kind": null,
+      "zh": {
+        "name": "仪式性决斗场",
+        "description": "在你的圣殿举行仪式，命令两位教徒互斗到死——除非你大发慈悲……",
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "doctrines",
+          "source_file": "work/Assembly-CSharp.decompiled.cs",
+          "source_line": 87439,
+          "source_path_id": null
+        },
+        {
+          "table": "doctrine_system",
+          "source_file": "work/Assembly-CSharp.decompiled.cs",
+          "source_line": 87439,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 40,
+        "enum_member": "LawOrder_FightPitRitual",
+        "name_en": "Ritualistic Fight Pit",
+        "name_zh": "仪式性决斗场",
+        "desc_en": "Perform a <color=#FFD201>Ritual</color> at your Temple in which two Followers fight to the death - unless you're feeling merciful...",
+        "desc_zh": "在你的<color=#FFD201>圣殿</color>举行仪式，命令两位教徒互斗到死——除非你大发慈悲……",
+        "lore_en": null,
+        "lore_zh": null,
+        "icon_id": "LawOrder_FightPitRitual",
+        "loc_key": "DoctrineUpgradeSystem/LawOrder_FightPitRitual",
+        "enum_value": 40,
+        "sermon_category": "LawAndOrder",
+        "category_order": 2,
+        "unlock_type": "Ritual",
+        "ritual_upgrade": "Ritual_Fightpit",
+        "description_en": "Perform a <color=#FFD201>Ritual</color> at your Temple in which two Followers fight to the death - unless you're feeling merciful...",
+        "description_zh": "在你的<color=#FFD201>圣殿</color>举行仪式，命令两位教徒互斗到死——除非你大发慈悲……",
+        "source_file": "work/Assembly-CSharp.decompiled.cs",
+        "source_line": 87439,
+        "version": "2026-11-24"
+      }
+    },
+    {
+      "slug": "wedding",
+      "id": "cult-of-the-lamb:doctrines:wedding",
+      "name": "Wedding",
+      "source_tables": [
+        "doctrines",
+        "doctrine_system"
+      ],
+      "data_id": 41,
+      "origin_kind": null,
+      "zh": {
+        "name": "婚礼",
+        "description": "在你的圣殿举行仪式，让你和一位教徒结婚。获得 30 点信仰值",
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "doctrines",
+          "source_file": "work/Assembly-CSharp.decompiled.cs",
+          "source_line": 87439,
+          "source_path_id": null
+        },
+        {
+          "table": "doctrine_system",
+          "source_file": "work/Assembly-CSharp.decompiled.cs",
+          "source_line": 87439,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 41,
+        "enum_member": "LawOrder_JudgementRitual",
+        "name_en": "Wedding",
+        "name_zh": "婚礼",
+        "desc_en": "Perform a <color=#FFD201>Ritual</color> at your Temple so you can marry one of your Followers. Gain 30 Faith.",
+        "desc_zh": "在你的圣殿举行<color=#FFD201>仪式</color>，让你和一位教徒结婚。获得 30 点信仰值",
+        "lore_en": null,
+        "lore_zh": null,
+        "icon_id": "LawOrder_JudgementRitual",
+        "loc_key": "DoctrineUpgradeSystem/LawOrder_JudgementRitual",
+        "enum_value": 41,
+        "sermon_category": "LawAndOrder",
+        "category_order": 3,
+        "unlock_type": "Ritual",
+        "ritual_upgrade": "Ritual_Wedding",
+        "description_en": "Perform a <color=#FFD201>Ritual</color> at your Temple so you can marry one of your Followers. Gain 30 Faith.",
+        "description_zh": "在你的圣殿举行<color=#FFD201>仪式</color>，让你和一位教徒结婚。获得 30 点信仰值",
+        "source_file": "work/Assembly-CSharp.decompiled.cs",
+        "source_line": 87439,
+        "version": "2026-11-24"
+      }
+    },
+    {
+      "slug": "loyalty-enforcer",
+      "id": "cult-of-the-lamb:doctrines:loyalty-enforcer",
+      "name": "Loyalty Enforcer",
+      "source_tables": [
+        "doctrines",
+        "doctrine_system"
+      ],
+      "data_id": 42,
+      "origin_kind": null,
+      "zh": {
+        "name": "信仰巩固者",
+        "description": "在圣殿举行仪式，任命一名教徒成为信仰巩固者，他们负责巡视教会内部和提升教徒的忠诚度。",
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "doctrines",
+          "source_file": "work/Assembly-CSharp.decompiled.cs",
+          "source_line": 87439,
+          "source_path_id": null
+        },
+        {
+          "table": "doctrine_system",
+          "source_file": "work/Assembly-CSharp.decompiled.cs",
+          "source_line": 87439,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 42,
+        "enum_member": "LawOrder_AssignFaithEnforcerRitual",
+        "name_en": "Loyalty Enforcer",
+        "name_zh": "信仰巩固者",
+        "desc_en": "Perform a <color=#FFD201>Ritual</color> at your temple in which you appoint a Follower as your <color=#FFD201>Loyalty Enforcer,</color> tasked with patrolling the Cult and raising the <color=#FFD201>Loyalty</color> of your Followers.",
+        "desc_zh": "在圣殿举行<color=#FFD201>仪式</color>，任命一名教徒成为<color=#FFD201>信仰巩固者</color>，他们负责巡视教会内部和提升教徒的<color=#FFD201>忠诚度</color>。",
+        "lore_en": null,
+        "lore_zh": null,
+        "icon_id": "LawOrder_AssignFaithEnforcerRitual",
+        "loc_key": "DoctrineUpgradeSystem/LawOrder_AssignFaithEnforcerRitual",
+        "enum_value": 42,
+        "sermon_category": "LawAndOrder",
+        "category_order": 4,
+        "unlock_type": "Ritual",
+        "ritual_upgrade": "Ritual_AssignFaithEnforcer",
+        "description_en": "Perform a <color=#FFD201>Ritual</color> at your temple in which you appoint a Follower as your <color=#FFD201>Loyalty Enforcer,</color> tasked with patrolling the Cult and raising the <color=#FFD201>Loyalty</color> of your Followers.",
+        "description_zh": "在圣殿举行<color=#FFD201>仪式</color>，任命一名教徒成为<color=#FFD201>信仰巩固者</color>，他们负责巡视教会内部和提升教徒的<color=#FFD201>忠诚度</color>。",
+        "source_file": "work/Assembly-CSharp.decompiled.cs",
+        "source_line": 87439,
+        "version": "2026-11-24"
+      }
+    },
+    {
+      "slug": "tax-enforcer",
+      "id": "cult-of-the-lamb:doctrines:tax-enforcer",
+      "name": "Tax Enforcer",
+      "source_tables": [
+        "doctrines",
+        "doctrine_system"
+      ],
+      "data_id": 43,
+      "origin_kind": null,
+      "zh": {
+        "name": "收税员",
+        "description": "在圣殿举行仪式，任命一名教徒成为收税员，负责向其他教徒收取[[icon:icon_blackgold]]。",
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "doctrines",
+          "source_file": "work/Assembly-CSharp.decompiled.cs",
+          "source_line": 87439,
+          "source_path_id": null
+        },
+        {
+          "table": "doctrine_system",
+          "source_file": "work/Assembly-CSharp.decompiled.cs",
+          "source_line": 87439,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 43,
+        "enum_member": "LawOrder_AssignTaxCollectorRitual",
+        "name_en": "Tax Enforcer",
+        "name_zh": "收税员",
+        "desc_en": "Perform a <color=#FFD201>Ritual</color> at your temple in which you appoint a Follower as your <color=#FFD201>Tax Enforcer,</color> tasked with collecting <sprite name=\"icon_blackgold\"> from other Cult members.",
+        "desc_zh": "在圣殿举行<color=#FFD201>仪式</color>，任命一名教徒成为<color=#FFD201>收税员</color>，负责向其他教徒收取<sprite name=\"icon_blackgold\">。",
+        "lore_en": null,
+        "lore_zh": null,
+        "icon_id": "LawOrder_AssignTaxCollectorRitual",
+        "loc_key": "DoctrineUpgradeSystem/LawOrder_AssignTaxCollectorRitual",
+        "enum_value": 43,
+        "sermon_category": "LawAndOrder",
+        "category_order": 5,
+        "unlock_type": "Ritual",
+        "ritual_upgrade": "Ritual_AssignTaxCollector",
+        "description_en": "Perform a <color=#FFD201>Ritual</color> at your temple in which you appoint a Follower as your <color=#FFD201>Tax Enforcer,</color> tasked with collecting <sprite name=\"icon_blackgold\"> from other Cult members.",
+        "description_zh": "在圣殿举行<color=#FFD201>仪式</color>，任命一名教徒成为<color=#FFD201>收税员</color>，负责向其他教徒收取<sprite name=\"icon_blackgold\">。",
+        "source_file": "work/Assembly-CSharp.decompiled.cs",
+        "source_line": 87439,
+        "version": "2026-11-24"
+      }
+    },
+    {
+      "slug": "belief-in-original-sin-trait",
+      "id": "cult-of-the-lamb:doctrines:belief-in-original-sin-trait",
+      "name": "Belief in Original Sin Trait",
+      "source_tables": [
+        "doctrines",
+        "doctrine_system"
+      ],
+      "data_id": 44,
+      "origin_kind": null,
+      "zh": {
+        "name": "原罪信念特质",
+        "description": "[[icon:icon_FaithUp]]人人生来有罪。囚禁并未反教的教徒时，损失信仰值的幅度降低。",
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "doctrines",
+          "source_file": "work/Assembly-CSharp.decompiled.cs",
+          "source_line": 87439,
+          "source_path_id": null
+        },
+        {
+          "table": "doctrine_system",
+          "source_file": "work/Assembly-CSharp.decompiled.cs",
+          "source_line": 87439,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 44,
+        "enum_member": "LawOrder_TraitDisciplinarian",
+        "name_en": "Belief in Original Sin Trait",
+        "name_zh": "原罪信念特质",
+        "desc_en": "<sprite name=\"icon_FaithUp\"> All are born guilty. Reduced Faith loss when putting a Follower in jail who is not dissenting.",
+        "desc_zh": "<sprite name=\"icon_FaithUp\">人人生来有罪。囚禁并未反教的教徒时，损失信仰值的幅度降低。",
+        "lore_en": null,
+        "lore_zh": null,
+        "icon_id": "LawOrder_TraitDisciplinarian",
+        "loc_key": "DoctrineUpgradeSystem/LawOrder_TraitDisciplinarian",
+        "enum_value": 44,
+        "sermon_category": "LawAndOrder",
+        "category_order": 6,
+        "unlock_type": "Trait",
+        "description_en": "<sprite name=\"icon_FaithUp\"> All are born guilty. Reduced Faith loss when putting a Follower in jail who is not dissenting.",
+        "description_zh": "<sprite name=\"icon_FaithUp\">人人生来有罪。囚禁并未反教的教徒时，损失信仰值的幅度降低。",
+        "source_file": "work/Assembly-CSharp.decompiled.cs",
+        "source_line": 87439,
+        "version": "2026-11-24"
+      }
+    },
+    {
+      "slug": "belief-in-absolution-trait",
+      "id": "cult-of-the-lamb:doctrines:belief-in-absolution-trait",
+      "name": "Belief in Absolution Trait",
+      "source_tables": [
+        "doctrines",
+        "doctrine_system"
+      ],
+      "data_id": 45,
+      "origin_kind": null,
+      "zh": {
+        "name": "赦罪信念特质",
+        "description": "[[icon:icon_FaithUp]]自由胜过一切。一天开始时如果没有教徒入狱，信仰值 +10。",
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "doctrines",
+          "source_file": "work/Assembly-CSharp.decompiled.cs",
+          "source_line": 87439,
+          "source_path_id": null
+        },
+        {
+          "table": "doctrine_system",
+          "source_file": "work/Assembly-CSharp.decompiled.cs",
+          "source_line": 87439,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 45,
+        "enum_member": "LawOrder_TraitLibertarian",
+        "name_en": "Belief in Absolution Trait",
+        "name_zh": "赦罪信念特质",
+        "desc_en": "<sprite name=\"icon_FaithUp\"> Freedom above all else. Every day that begins without anyone in prison, gain +10 Faith.",
+        "desc_zh": "<sprite name=\"icon_FaithUp\">自由胜过一切。一天开始时如果没有教徒入狱，信仰值 +10。",
+        "lore_en": null,
+        "lore_zh": null,
+        "icon_id": "LawOrder_TraitLibertarian",
+        "loc_key": "DoctrineUpgradeSystem/LawOrder_TraitLibertarian",
+        "enum_value": 45,
+        "sermon_category": "LawAndOrder",
+        "category_order": 7,
+        "unlock_type": "Trait",
+        "description_en": "<sprite name=\"icon_FaithUp\"> Freedom above all else. Every day that begins without anyone in prison, gain +10 Faith.",
+        "description_zh": "<sprite name=\"icon_FaithUp\">自由胜过一切。一天开始时如果没有教徒入狱，信仰值 +10。",
+        "source_file": "work/Assembly-CSharp.decompiled.cs",
+        "source_line": 87439,
+        "version": "2026-11-24"
+      }
+    },
+    {
+      "slug": "brainwashing-ritual",
+      "id": "cult-of-the-lamb:doctrines:brainwashing-ritual",
+      "name": "Brainwashing Ritual",
+      "source_tables": [
+        "doctrines",
+        "doctrine_system"
+      ],
+      "data_id": 46,
+      "origin_kind": null,
+      "zh": {
+        "name": "洗脑仪式",
+        "description": "在你的圣殿举行仪式，洗脑所有教徒。信仰值将维持全满 2 天。",
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "doctrines",
+          "source_file": "work/Assembly-CSharp.decompiled.cs",
+          "source_line": 87439,
+          "source_path_id": null
+        },
+        {
+          "table": "doctrine_system",
+          "source_file": "work/Assembly-CSharp.decompiled.cs",
+          "source_line": 87439,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 46,
+        "enum_member": "Special_Brainwashed",
+        "name_en": "Brainwashing Ritual",
+        "name_zh": "洗脑仪式",
+        "desc_en": "Perform a <color=#FFD201>Ritual</color> at your Temple that brainwashes all your Followers. Faith will be locked at full for 2 days.",
+        "desc_zh": "在你的圣殿举行<color=#FFD201>仪式</color>，洗脑所有教徒。信仰值将维持全满 2 天。",
+        "lore_en": null,
+        "lore_zh": null,
+        "icon_id": "Special_Brainwashed",
+        "loc_key": "DoctrineUpgradeSystem/Special_Brainwashed",
+        "enum_value": 46,
+        "ritual_upgrade": "Ritual_Brainwashing",
+        "description_en": "Perform a <color=#FFD201>Ritual</color> at your Temple that brainwashes all your Followers. Faith will be locked at full for 2 days.",
+        "description_zh": "在你的圣殿举行<color=#FFD201>仪式</color>，洗脑所有教徒。信仰值将维持全满 2 天。",
+        "source_file": "work/Assembly-CSharp.decompiled.cs",
+        "source_line": 87439,
+        "version": "2026-11-24",
+        "note": "GetUnlockType 未覆盖（运行时输出 None 并打日志）"
+      }
+    },
+    {
+      "slug": "allow-the-crown-to-consume-a-follower-in-return-for-a-divine-inspiration",
+      "id": "cult-of-the-lamb:doctrines:allow-the-crown-to-consume-a-follower-in-return-for-a-divine-inspiration",
+      "name": "Allow the Crown to consume a Follower in return for a Divine Inspiration.",
+      "source_tables": [
+        "doctrines",
+        "doctrine_system"
+      ],
+      "data_id": 48,
+      "origin_kind": null,
+      "zh": {
+        "name": "让圣冠吞噬一位教徒，换得一点圣冠灵感",
+        "description": "吞噬教徒",
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "doctrines",
+          "source_file": "work/Assembly-CSharp.decompiled.cs",
+          "source_line": 87439,
+          "source_path_id": null
+        },
+        {
+          "table": "doctrine_system",
+          "source_file": "work/Assembly-CSharp.decompiled.cs",
+          "source_line": 87439,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 48,
+        "enum_member": "Special_Consume",
+        "name_en": "Allow the Crown to consume a Follower in return for a <color=#FFD201>Divine Inspiration.",
+        "name_zh": "让圣冠吞噬一位教徒，换得一点<color=#FFD201>圣冠灵感",
+        "desc_en": "Consume Follower",
+        "desc_zh": "吞噬教徒",
+        "lore_en": null,
+        "lore_zh": null,
+        "icon_id": "Special_Consume",
+        "loc_key": "DoctrineUpgradeSystem/Special_Consume",
+        "enum_value": 48,
+        "unlock_type": "Ritual",
+        "ritual_upgrade": "Ritual_ConsumeFollower",
+        "description_en": "Consume Follower",
+        "description_zh": "吞噬教徒",
+        "source_file": "work/Assembly-CSharp.decompiled.cs",
+        "source_line": 87439,
+        "version": "2026-11-24"
+      }
+    },
+    {
+      "slug": "read-mind",
+      "id": "cult-of-the-lamb:doctrines:read-mind",
+      "name": "Read Mind",
+      "source_tables": [
+        "doctrines",
+        "doctrine_system"
+      ],
+      "data_id": 49,
+      "origin_kind": null,
+      "zh": {
+        "name": "读取思想",
+        "description": "你现在可以和教徒互动，读取教徒的想法，以及了解对方饥饿、疲累或生病的程度。",
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "doctrines",
+          "source_file": "work/Assembly-CSharp.decompiled.cs",
+          "source_line": 87439,
+          "source_path_id": null
+        },
+        {
+          "table": "doctrine_system",
+          "source_file": "work/Assembly-CSharp.decompiled.cs",
+          "source_line": 87439,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 49,
+        "enum_member": "Special_ReadMind",
+        "name_en": "Read Mind",
+        "name_zh": "读取思想",
+        "desc_en": "Interact with Followers to <color=#FFD201>read their thoughts,</color> as well as see how hungry, tired or sick they are.",
+        "desc_zh": "你现在可以和教徒互动，<color=#FFD201>读取教徒的想法，</color>以及了解对方饥饿、疲累或生病的程度。",
+        "lore_en": null,
+        "lore_zh": null,
+        "icon_id": "Special_ReadMind",
+        "loc_key": "DoctrineUpgradeSystem/Special_ReadMind",
+        "enum_value": 49,
+        "unlock_type": "FollowerAbility",
+        "description_en": "Interact with Followers to <color=#FFD201>read their thoughts,</color> as well as see how hungry, tired or sick they are.",
+        "description_zh": "你现在可以和教徒互动，<color=#FFD201>读取教徒的想法，</color>以及了解对方饥饿、疲累或生病的程度。",
+        "source_file": "work/Assembly-CSharp.decompiled.cs",
+        "source_line": 87439,
+        "version": "2026-11-24"
+      }
+    },
+    {
+      "slug": "bonfire-ritual",
+      "id": "cult-of-the-lamb:doctrines:bonfire-ritual",
+      "name": "Bonfire Ritual",
+      "source_tables": [
+        "doctrines",
+        "doctrine_system"
+      ],
+      "data_id": 50,
+      "origin_kind": null,
+      "zh": {
+        "name": "火堆仪式",
+        "description": "在火焰旁跳舞来提升圣教的信仰值。",
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "doctrines",
+          "source_file": "work/Assembly-CSharp.decompiled.cs",
+          "source_line": 87439,
+          "source_path_id": null
+        },
+        {
+          "table": "doctrine_system",
+          "source_file": "work/Assembly-CSharp.decompiled.cs",
+          "source_line": 87439,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 50,
+        "enum_member": "Special_Bonfire",
+        "name_en": "Bonfire Ritual",
+        "name_zh": "火堆仪式",
+        "desc_en": "Dance around the flame to increase the Cult's faith.",
+        "desc_zh": "在火焰旁跳舞来提升圣教的信仰值。",
+        "lore_en": null,
+        "lore_zh": null,
+        "icon_id": "Special_Bonfire",
+        "loc_key": "DoctrineUpgradeSystem/Special_Bonfire",
+        "enum_value": 50,
+        "unlock_type": "Ritual",
+        "ritual_upgrade": "Ritual_FirePit",
+        "description_en": "Dance around the flame to increase the Cult's faith.",
+        "description_zh": "在火焰旁跳舞来提升圣教的信仰值。",
+        "source_file": "work/Assembly-CSharp.decompiled.cs",
+        "source_line": 87439,
+        "version": "2026-11-24"
+      }
+    },
+    {
+      "slug": "solstice-lights",
+      "id": "cult-of-the-lamb:doctrines:solstice-lights",
+      "name": "Solstice Lights",
+      "source_tables": [
+        "doctrines",
+        "doctrine_system"
+      ],
+      "data_id": 61,
+      "origin_kind": null,
+      "zh": {
+        "name": "至日之光",
+        "description": "点亮最黑暗的夜晚。温暖值将维持全满一整天。",
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "doctrines",
+          "source_file": "work/Assembly-CSharp.decompiled.cs",
+          "source_line": 87439,
+          "source_path_id": null
+        },
+        {
+          "table": "doctrine_system",
+          "source_file": "work/Assembly-CSharp.decompiled.cs",
+          "source_line": 87439,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 61,
+        "enum_member": "Winter_RitualWarmth",
+        "name_en": "Solstice Lights",
+        "name_zh": "至日之光",
+        "desc_en": "Light the dark, illuminate the cold. Warmth will be locked at full for a day.",
+        "desc_zh": "点亮最黑暗的夜晚。温暖值将维持全满一整天。",
+        "lore_en": null,
+        "lore_zh": null,
+        "icon_id": "Winter_RitualWarmth",
+        "loc_key": "DoctrineUpgradeSystem/Winter_RitualWarmth",
+        "enum_value": 61,
+        "description_en": "Light the dark, illuminate the cold. Warmth will be locked at full for a day.",
+        "description_zh": "点亮最黑暗的夜晚。温暖值将维持全满一整天。",
+        "source_file": "work/Assembly-CSharp.decompiled.cs",
+        "source_line": 87439,
+        "version": "2026-11-24",
+        "note": "GetUnlockType 未覆盖（运行时输出 None 并打日志）"
+      }
+    },
+    {
+      "slug": "midwinter-celebration",
+      "id": "cult-of-the-lamb:doctrines:midwinter-celebration",
+      "name": "Midwinter Celebration",
+      "source_tables": [
+        "doctrines",
+        "doctrine_system"
+      ],
+      "data_id": 62,
+      "origin_kind": null,
+      "zh": {
+        "name": "冬至庆典",
+        "description": "举行庆典，治愈所有受冻和生病的教徒！\n每个冬季，只能在夜晚举行一次。",
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "doctrines",
+          "source_file": "work/Assembly-CSharp.decompiled.cs",
+          "source_line": 87439,
+          "source_path_id": null
+        },
+        {
+          "table": "doctrine_system",
+          "source_file": "work/Assembly-CSharp.decompiled.cs",
+          "source_line": 87439,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 62,
+        "enum_member": "Winter_RitualMidwinter",
+        "name_en": "Midwinter Celebration",
+        "name_zh": "冬至庆典",
+        "desc_en": "Heal all <color=#FFD201>freezing</color> and <color=#FFD201>ill</color> Followers with a celebration!<br><br><color=#FFD201>Can only be performed once per winter during longest night.</color>",
+        "desc_zh": "举行庆典，治愈所有<color=#FFD201>受冻</color>和<color=#FFD201>生病</color>的教徒！<br><br><color=#FFD201>每个冬季，只能在夜晚举行一次。</color>",
+        "lore_en": null,
+        "lore_zh": null,
+        "icon_id": "Winter_RitualMidwinter",
+        "loc_key": "DoctrineUpgradeSystem/Winter_RitualMidwinter",
+        "enum_value": 62,
+        "description_en": "Heal all <color=#FFD201>freezing</color> and <color=#FFD201>ill</color> Followers with a celebration!<br><br><color=#FFD201>Can only be performed once per winter during longest night.</color>",
+        "description_zh": "举行庆典，治愈所有<color=#FFD201>受冻</color>和<color=#FFD201>生病</color>的教徒！<br><br><color=#FFD201>每个冬季，只能在夜晚举行一次。</color>",
+        "source_file": "work/Assembly-CSharp.decompiled.cs",
+        "source_line": 87439,
+        "version": "2026-11-24",
+        "note": "GetUnlockType 未覆盖（运行时输出 None 并打日志）"
+      }
+    },
+    {
+      "slug": "ritual-of-full-hearth",
+      "id": "cult-of-the-lamb:doctrines:ritual-of-full-hearth",
+      "name": "Ritual of Full Hearth",
+      "source_tables": [
+        "doctrines",
+        "doctrine_system"
+      ],
+      "data_id": 63,
+      "origin_kind": null,
+      "zh": {
+        "name": "炉火仪式",
+        "description": "每个冬天开始时，腐石炉都会是满的。",
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "doctrines",
+          "source_file": "work/Assembly-CSharp.decompiled.cs",
+          "source_line": 87439,
+          "source_path_id": null
+        },
+        {
+          "table": "doctrine_system",
+          "source_file": "work/Assembly-CSharp.decompiled.cs",
+          "source_line": 87439,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 63,
+        "enum_member": "Winter_Furnace_Full",
+        "name_en": "Ritual of Full Hearth",
+        "name_zh": "炉火仪式",
+        "desc_en": "The <color=#FFD201>Rotburn Furnace</color> will begin each winter already full.",
+        "desc_zh": "每个冬天开始时，<color=#FFD201>腐石炉</color>都会是满的。",
+        "lore_en": null,
+        "lore_zh": null,
+        "icon_id": "Winter_Furnace_Full",
+        "loc_key": "DoctrineUpgradeSystem/Winter_Furnace_Full",
+        "enum_value": 63,
+        "description_en": "The <color=#FFD201>Rotburn Furnace</color> will begin each winter already full.",
+        "description_zh": "每个冬天开始时，<color=#FFD201>腐石炉</color>都会是满的。",
+        "source_file": "work/Assembly-CSharp.decompiled.cs",
+        "source_line": 87439,
+        "version": "2026-11-24",
+        "note": "GetUnlockType 未覆盖（运行时输出 None 并打日志）"
+      }
+    },
+    {
+      "slug": "snowplower-trait",
+      "id": "cult-of-the-lamb:doctrines:snowplower-trait",
+      "name": "Snowplower Trait",
+      "source_tables": [
+        "doctrines",
+        "doctrine_system"
+      ],
+      "data_id": 64,
+      "origin_kind": null,
+      "zh": {
+        "name": "雪耕者特质",
+        "description": "冬天开始时，[[icon:icon_FaithDown]] 信仰值 -50，但暴风雪期间教徒仍能工作。",
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "doctrines",
+          "source_file": "work/Assembly-CSharp.decompiled.cs",
+          "source_line": 87439,
+          "source_path_id": null
+        },
+        {
+          "table": "doctrine_system",
+          "source_file": "work/Assembly-CSharp.decompiled.cs",
+          "source_line": 87439,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 64,
+        "enum_member": "Winter_WorkThroughBlizzard_Trait",
+        "name_en": "Snowplower Trait",
+        "name_zh": "雪耕者特质",
+        "desc_en": "Followers will work during <color=#FFD201>blizzards</color>.",
+        "desc_zh": "冬天开始时，<sprite name=\"icon_FaithDown\"> 信仰值 -50，但暴风雪期间教徒仍能工作。",
+        "lore_en": null,
+        "lore_zh": null,
+        "icon_id": "Winter_WorkThroughBlizzard_Trait",
+        "loc_key": "DoctrineUpgradeSystem/Winter_WorkThroughBlizzard_Trait",
+        "enum_value": 64,
+        "sermon_category": "Winter",
+        "category_order": 4,
+        "unlock_type": "Trait",
+        "description_en": "Followers will work during <color=#FFD201>blizzards</color>.",
+        "description_zh": "冬天开始时，<sprite name=\"icon_FaithDown\"> 信仰值 -50，但暴风雪期间教徒仍能工作。",
+        "source_file": "work/Assembly-CSharp.decompiled.cs",
+        "source_line": 87439,
+        "version": "2026-11-24"
+      }
+    },
+    {
+      "slug": "thick-skinned-trait",
+      "id": "cult-of-the-lamb:doctrines:thick-skinned-trait",
+      "name": "Thick Skinned Trait",
+      "source_tables": [
+        "doctrines",
+        "doctrine_system"
+      ],
+      "data_id": 65,
+      "origin_kind": null,
+      "zh": {
+        "name": "皮糙特质",
+        "description": "暴风雪期间，教徒不会受冻。",
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "doctrines",
+          "source_file": "work/Assembly-CSharp.decompiled.cs",
+          "source_line": 87439,
+          "source_path_id": null
+        },
+        {
+          "table": "doctrine_system",
+          "source_file": "work/Assembly-CSharp.decompiled.cs",
+          "source_line": 87439,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 65,
+        "enum_member": "Winter_ColdEnthusiast_Trait",
+        "name_en": "Thick Skinned Trait",
+        "name_zh": "皮糙特质",
+        "desc_en": "Followers will not freeze during <color=#FFD201>blizzards</color>.",
+        "desc_zh": "暴风雪期间，教徒不会受冻。",
+        "lore_en": null,
+        "lore_zh": null,
+        "icon_id": "Winter_ColdEnthusiast_Trait",
+        "loc_key": "DoctrineUpgradeSystem/Winter_ColdEnthusiast_Trait",
+        "enum_value": 65,
+        "sermon_category": "Winter",
+        "category_order": 5,
+        "unlock_type": "Trait",
+        "description_en": "Followers will not freeze during <color=#FFD201>blizzards</color>.",
+        "description_zh": "暴风雪期间，教徒不会受冻。",
+        "source_file": "work/Assembly-CSharp.decompiled.cs",
+        "source_line": 87439,
+        "version": "2026-11-24"
+      }
+    },
+    {
+      "slug": "ritual-of-empty-earth",
+      "id": "cult-of-the-lamb:doctrines:ritual-of-empty-earth",
+      "name": "Ritual of Empty Earth",
+      "source_tables": [
+        "doctrines",
+        "doctrine_system"
+      ],
+      "data_id": 66,
+      "origin_kind": null,
+      "zh": {
+        "name": "腐烂仪式",
+        "description": "腐石可以在其他地牢中找到。",
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "doctrines",
+          "source_file": "work/Assembly-CSharp.decompiled.cs",
+          "source_line": 87439,
+          "source_path_id": null
+        },
+        {
+          "table": "doctrine_system",
+          "source_file": "work/Assembly-CSharp.decompiled.cs",
+          "source_line": 87439,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 66,
+        "enum_member": "Winter_Rotstone_Spread",
+        "name_en": "Ritual of Empty Earth",
+        "name_zh": "腐烂仪式",
+        "desc_en": "<color=#FFD201>Rotburn</color> may be found in other dungeons.",
+        "desc_zh": "<color=#FFD201>腐石</color>可以在其他地牢中找到。",
+        "lore_en": null,
+        "lore_zh": null,
+        "icon_id": "Winter_Rotstone_Spread",
+        "loc_key": "DoctrineUpgradeSystem/Winter_Rotstone_Spread",
+        "enum_value": 66,
+        "description_en": "<color=#FFD201>Rotburn</color> may be found in other dungeons.",
+        "description_zh": "<color=#FFD201>腐石</color>可以在其他地牢中找到。",
+        "source_file": "work/Assembly-CSharp.decompiled.cs",
+        "source_line": 87439,
+        "version": "2026-11-24",
+        "note": "GetUnlockType 未覆盖（运行时输出 None 并打日志）"
+      }
+    },
+    {
+      "slug": "unmarry",
+      "id": "cult-of-the-lamb:doctrines:unmarry",
+      "name": "Unmarry",
+      "source_tables": [
+        "doctrines",
+        "doctrine_system"
+      ],
+      "data_id": 67,
+      "origin_kind": null,
+      "zh": {
+        "name": "断缘",
+        "description": "终结你和配偶之间的婚姻关系。",
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "doctrines",
+          "source_file": "work/Assembly-CSharp.decompiled.cs",
+          "source_line": 87439,
+          "source_path_id": null
+        },
+        {
+          "table": "doctrine_system",
+          "source_file": "work/Assembly-CSharp.decompiled.cs",
+          "source_line": 87439,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 67,
+        "enum_member": "Winter_Divorce_Ritual",
+        "name_en": "Unmarry",
+        "name_zh": "断缘",
+        "desc_en": "End the marriage between you and a spouse.",
+        "desc_zh": "终结你和配偶之间的婚姻关系。",
+        "lore_en": null,
+        "lore_zh": null,
+        "icon_id": "Winter_Divorce_Ritual",
+        "loc_key": "DoctrineUpgradeSystem/Winter_Divorce_Ritual",
+        "enum_value": 67,
+        "description_en": "End the marriage between you and a spouse.",
+        "description_zh": "终结你和配偶之间的婚姻关系。",
+        "source_file": "work/Assembly-CSharp.decompiled.cs",
+        "source_line": 87439,
+        "version": "2026-11-24",
+        "note": "GetUnlockType 未覆盖（运行时输出 None 并打日志）"
+      }
+    },
+    {
+      "slug": "bonfire-ritual-ii",
+      "id": "cult-of-the-lamb:doctrines:bonfire-ritual-ii",
+      "name": "Bonfire Ritual II",
+      "source_tables": [
+        "doctrines",
+        "doctrine_system"
+      ],
+      "data_id": 75,
+      "origin_kind": null,
+      "zh": {
+        "name": "火堆仪式 II",
+        "description": "在火焰旁跳舞来提升圣教的信仰值。\n圣教温暖值定格在全满状态，持续 1 天",
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "doctrines",
+          "source_file": "work/Assembly-CSharp.decompiled.cs",
+          "source_line": 87439,
+          "source_path_id": null
+        },
+        {
+          "table": "doctrine_system",
+          "source_file": "work/Assembly-CSharp.decompiled.cs",
+          "source_line": 87439,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 75,
+        "enum_member": "Special_Bonfire_2",
+        "name_en": "Bonfire Ritual II",
+        "name_zh": "火堆仪式 II",
+        "desc_en": "Dance around the flame to increase the Cult's faith. <br>\n  <color=#FFD201>Locks Cult Warmth at full for 1 day</color>",
+        "desc_zh": "在火焰旁跳舞来提升圣教的信仰值。<br>\n  <color=#FFD201>圣教温暖值定格在全满状态，持续 1 天</color>",
+        "lore_en": null,
+        "lore_zh": null,
+        "icon_id": null,
+        "loc_key": "DoctrineUpgradeSystem/Special_Bonfire_2",
+        "icon_missing_reason": "sprite_not_in_index",
+        "icon_note": "doctrine 图标按\"裸成员名\"在 doctrine 图标集中取 sprite，索引里没有 'Special_Bonfire_2' 这个名字；UpgradeTypeMapping 里同数值 enum=75 的 sprite=PPtr 0；没有做模糊匹配",
+        "enum_value": 75,
+        "description_en": "Dance around the flame to increase the Cult's faith. <br>\n  <color=#FFD201>Locks Cult Warmth at full for 1 day</color>",
+        "description_zh": "在火焰旁跳舞来提升圣教的信仰值。<br>\n  <color=#FFD201>圣教温暖值定格在全满状态，持续 1 天</color>",
+        "source_file": "work/Assembly-CSharp.decompiled.cs",
+        "source_line": 87439,
+        "version": "2026-11-24",
+        "note": "doctrineIcons 图集中未找到同名 Sprite; GetUnlockType 未覆盖（运行时输出 None 并打日志）"
+      }
+    },
+    {
+      "slug": "heal-the-decay",
+      "id": "cult-of-the-lamb:doctrines:heal-the-decay",
+      "name": "Heal the Decay",
+      "source_tables": [
+        "doctrines",
+        "doctrine_system"
+      ],
+      "data_id": 78,
+      "origin_kind": null,
+      "zh": {
+        "name": "治愈腐烂",
+        "description": "获取能力：在治疗间为教徒移除腐烂特质。",
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "doctrines",
+          "source_file": "work/Assembly-CSharp.decompiled.cs",
+          "source_line": 87439,
+          "source_path_id": null
+        },
+        {
+          "table": "doctrine_system",
+          "source_file": "work/Assembly-CSharp.decompiled.cs",
+          "source_line": 87439,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 78,
+        "enum_member": "Winter_RemoveRot",
+        "name_en": "Heal the Decay",
+        "name_zh": "治愈腐烂",
+        "desc_en": "Gain the ability to remove the <color=#FFD201>Rotten</color> Trait from Followers at the <color=#FFD201>Healing Bay</color>.",
+        "desc_zh": "获取能力：在<color=#FFD201>治疗间</color>为教徒移除<color=#FFD201>腐烂</color>特质。",
+        "lore_en": null,
+        "lore_zh": null,
+        "icon_id": "Winter_RemoveRot",
+        "loc_key": "DoctrineUpgradeSystem/Winter_RemoveRot",
+        "enum_value": 78,
+        "sermon_category": "Winter",
+        "category_order": 3,
+        "unlock_type": "Trait",
+        "ritual_upgrade": "Winter_RemoveRot",
+        "description_en": "Gain the ability to remove the <color=#FFD201>Rotten</color> Trait from Followers at the <color=#FFD201>Healing Bay</color>.",
+        "description_zh": "获取能力：在<color=#FFD201>治疗间</color>为教徒移除<color=#FFD201>腐烂</color>特质。",
+        "source_file": "work/Assembly-CSharp.decompiled.cs",
+        "source_line": 87439,
+        "version": "2026-11-24"
+      }
+    },
+    {
+      "slug": "warming-touch",
+      "id": "cult-of-the-lamb:doctrines:warming-touch",
+      "name": "Warming Touch",
+      "source_tables": [
+        "doctrines",
+        "doctrine_system"
+      ],
+      "data_id": 79,
+      "origin_kind": null,
+      "zh": {
+        "name": "升温之触",
+        "description": "获得能力：触碰冻僵的教徒，可为其解冻。",
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "doctrines",
+          "source_file": "work/Assembly-CSharp.decompiled.cs",
+          "source_line": 87439,
+          "source_path_id": null
+        },
+        {
+          "table": "doctrine_system",
+          "source_file": "work/Assembly-CSharp.decompiled.cs",
+          "source_line": 87439,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 79,
+        "enum_member": "Special_HealingTouch",
+        "name_en": "Warming Touch",
+        "name_zh": "升温之触",
+        "desc_en": "Gain the ability to thaw frozen Followers with your touch.",
+        "desc_zh": "获得能力：触碰冻僵的教徒，可为其解冻。",
+        "lore_en": null,
+        "lore_zh": null,
+        "icon_id": "Special_HealingTouch",
+        "loc_key": "DoctrineUpgradeSystem/Special_HealingTouch",
+        "enum_value": 79,
+        "unlock_type": "FollowerAbility",
+        "description_en": "Gain the ability to thaw frozen Followers with your touch.",
+        "description_zh": "获得能力：触碰冻僵的教徒，可为其解冻。",
+        "source_file": "work/Assembly-CSharp.decompiled.cs",
+        "source_line": 87439,
+        "version": "2026-11-24"
+      }
+    }
+  ]
+}

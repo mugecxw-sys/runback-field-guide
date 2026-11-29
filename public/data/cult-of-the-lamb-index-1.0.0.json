@@ -1,0 +1,107 @@
+{
+  "game": "cult-of-the-lamb",
+  "version": "1.0.0",
+  "gameVersion": "1.5.26.1059",
+  "verifiedAt": "2026-11-22",
+  "total": 1087,
+  "boards": [
+    {
+      "kind": "items",
+      "label": "Items",
+      "count": 145,
+      "href": "/games/cult-of-the-lamb/items",
+      "file": "/data/cult-of-the-lamb-items-1.0.0.json"
+    },
+    {
+      "kind": "meals",
+      "label": "Meals",
+      "count": 25,
+      "href": "/games/cult-of-the-lamb/meals",
+      "file": "/data/cult-of-the-lamb-meals-1.0.0.json"
+    },
+    {
+      "kind": "structures",
+      "label": "Structures",
+      "count": 326,
+      "href": "/games/cult-of-the-lamb/structures",
+      "file": "/data/cult-of-the-lamb-structures-1.0.0.json"
+    },
+    {
+      "kind": "weapons",
+      "label": "Weapons",
+      "count": 64,
+      "href": "/games/cult-of-the-lamb/weapons",
+      "file": "/data/cult-of-the-lamb-weapons-1.0.0.json"
+    },
+    {
+      "kind": "curses",
+      "label": "Curses",
+      "count": 31,
+      "href": "/games/cult-of-the-lamb/curses",
+      "file": "/data/cult-of-the-lamb-curses-1.0.0.json"
+    },
+    {
+      "kind": "tarot",
+      "label": "Tarot Cards",
+      "count": 88,
+      "href": "/games/cult-of-the-lamb/tarot",
+      "file": "/data/cult-of-the-lamb-tarot-1.0.0.json"
+    },
+    {
+      "kind": "relics",
+      "label": "Relics",
+      "count": 72,
+      "href": "/games/cult-of-the-lamb/relics",
+      "file": "/data/cult-of-the-lamb-relics-1.0.0.json"
+    },
+    {
+      "kind": "fleece",
+      "label": "Fleece",
+      "count": 30,
+      "href": "/games/cult-of-the-lamb/fleece",
+      "file": "/data/cult-of-the-lamb-fleece-1.0.0.json"
+    },
+    {
+      "kind": "clothing",
+      "label": "Clothing",
+      "count": 48,
+      "href": "/games/cult-of-the-lamb/clothing",
+      "file": "/data/cult-of-the-lamb-clothing-1.0.0.json"
+    },
+    {
+      "kind": "flockade",
+      "label": "Flockade Pieces",
+      "count": 36,
+      "href": "/games/cult-of-the-lamb/flockade",
+      "file": "/data/cult-of-the-lamb-flockade-1.0.0.json"
+    },
+    {
+      "kind": "doctrines",
+      "label": "Doctrines",
+      "count": 54,
+      "href": "/games/cult-of-the-lamb/doctrines",
+      "file": "/data/cult-of-the-lamb-doctrines-1.0.0.json"
+    },
+    {
+      "kind": "rituals",
+      "label": "Rituals",
+      "count": 40,
+      "href": "/games/cult-of-the-lamb/rituals",
+      "file": "/data/cult-of-the-lamb-rituals-1.0.0.json"
+    },
+    {
+      "kind": "traits",
+      "label": "Follower Traits",
+      "count": 120,
+      "href": "/games/cult-of-the-lamb/traits",
+      "file": "/data/cult-of-the-lamb-traits-1.0.0.json"
+    },
+    {
+      "kind": "others",
+      "label": "Other content",
+      "count": 8,
+      "href": "/games/cult-of-the-lamb/others",
+      "file": "/data/cult-of-the-lamb-others-1.0.0.json"
+    }
+  ]
+}

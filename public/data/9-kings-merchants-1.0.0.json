@@ -1,0 +1,330 @@
+{
+  "game": "9-kings",
+  "kind": "merchants",
+  "label": "Merchant Shops",
+  "version": "1.0.0",
+  "gameVersion": "0.7.22",
+  "verifiedAt": "2026-11-29",
+  "count": 3,
+  "statLabels": {
+    "cardsOffered": "Cards Offered",
+    "baseCardCost": "Initial Card Cost",
+    "costStepPerBuy": "Cost Step / Buy",
+    "baseRerollCost": "Initial Reroll Cost",
+    "rerollCostStep": "Reroll Step",
+    "specialChancePercent": "Special Chance %",
+    "poolSize": "Pool Size"
+  },
+  "entities": [
+    {
+      "id": "9-kings:merchants:architect",
+      "game": "9-kings",
+      "kind": "merchants",
+      "slug": "architect",
+      "name": "Architect",
+      "description": "Sells Buildings and Towers.",
+      "category": "Merchant Shop",
+      "family": "Merchant",
+      "stats": {
+        "cardsOffered": 6,
+        "baseCardCost": 30,
+        "costStepPerBuy": 15,
+        "baseRerollCost": 10,
+        "rerollCostStep": 10,
+        "specialChancePercent": 2,
+        "poolSize": 20
+      },
+      "gameVersion": "0.7.22",
+      "verifiedAt": "2026-11-29",
+      "icon": "/images/games/9-kings/merchants/architect.webp",
+      "normalCards": [
+        {
+          "name": "Castle",
+          "slug": "castle"
+        },
+        {
+          "name": "Cemetery",
+          "slug": "cemetery"
+        },
+        {
+          "name": "Demon's Altar",
+          "slug": "demons-altar"
+        },
+        {
+          "name": "Farm",
+          "slug": "farm"
+        },
+        {
+          "name": "Forest",
+          "slug": "forest"
+        },
+        {
+          "name": "Library",
+          "slug": "library"
+        },
+        {
+          "name": "Mangler",
+          "slug": "mangler"
+        },
+        {
+          "name": "Scout Tower",
+          "slug": "scout-tower"
+        },
+        {
+          "name": "Spire",
+          "slug": "spire"
+        },
+        {
+          "name": "Dispenser",
+          "slug": "dispenser"
+        },
+        {
+          "name": "Beacon",
+          "slug": "beacon"
+        },
+        {
+          "name": "Vault",
+          "slug": "vault"
+        },
+        {
+          "name": "Blacksmith",
+          "slug": "blacksmith"
+        },
+        {
+          "name": "Orchard",
+          "slug": "orchard"
+        },
+        {
+          "name": "Mycelium",
+          "slug": "mycelium"
+        },
+        {
+          "name": "Concabulator",
+          "slug": "concabulator"
+        },
+        {
+          "name": "Trebuchet",
+          "slug": "trebuchet"
+        },
+        {
+          "name": "Quarry",
+          "slug": "quarry"
+        },
+        {
+          "name": "Cauldron",
+          "slug": "cauldron"
+        }
+      ],
+      "specialCards": [
+        {
+          "name": "Shrine",
+          "slug": "shrine"
+        }
+      ]
+    },
+    {
+      "id": "9-kings:merchants:sage",
+      "game": "9-kings",
+      "kind": "merchants",
+      "slug": "sage",
+      "name": "Sage",
+      "description": "Sells Spells and Tomes.",
+      "category": "Merchant Shop",
+      "family": "Merchant",
+      "stats": {
+        "cardsOffered": 6,
+        "baseCardCost": 30,
+        "costStepPerBuy": 15,
+        "baseRerollCost": 10,
+        "rerollCostStep": 10,
+        "specialChancePercent": 2,
+        "poolSize": 20
+      },
+      "gameVersion": "0.7.22",
+      "verifiedAt": "2026-11-29",
+      "icon": "/images/games/9-kings/merchants/sage.webp",
+      "normalCards": [
+        {
+          "name": "Carnage",
+          "slug": "carnage"
+        },
+        {
+          "name": "Combustion",
+          "slug": "combustion"
+        },
+        {
+          "name": "Midas Touch",
+          "slug": "midas-touch"
+        },
+        {
+          "name": "Mortgage",
+          "slug": "mortgage"
+        },
+        {
+          "name": "Offering",
+          "slug": "offering"
+        },
+        {
+          "name": "Over-invest",
+          "slug": "over-invest"
+        },
+        {
+          "name": "Sacrifice",
+          "slug": "sacrifice"
+        },
+        {
+          "name": "Static",
+          "slug": "static"
+        },
+        {
+          "name": "Steel Coat",
+          "slug": "steel-coat"
+        },
+        {
+          "name": "Vampirism",
+          "slug": "vampirism"
+        },
+        {
+          "name": "Wildcard",
+          "slug": "wildcard"
+        },
+        {
+          "name": "Clone",
+          "slug": "clone"
+        },
+        {
+          "name": "Procreate",
+          "slug": "procreate"
+        },
+        {
+          "name": "Poison Vial",
+          "slug": "poison-vial"
+        },
+        {
+          "name": "Precision",
+          "slug": "precision"
+        },
+        {
+          "name": "Earthworks",
+          "slug": "earthworks"
+        },
+        {
+          "name": "Overhaul",
+          "slug": "overhaul"
+        },
+        {
+          "name": "Reinforce",
+          "slug": "reinforce"
+        }
+      ],
+      "specialCards": [
+        {
+          "name": "Razing",
+          "slug": "razing"
+        },
+        {
+          "name": "Unify",
+          "slug": "unify"
+        }
+      ]
+    },
+    {
+      "id": "9-kings:merchants:warmonger",
+      "game": "9-kings",
+      "kind": "merchants",
+      "slug": "warmonger",
+      "name": "Warmonger",
+      "description": "Sells Troops.",
+      "category": "Merchant Shop",
+      "family": "Merchant",
+      "stats": {
+        "cardsOffered": 6,
+        "baseCardCost": 30,
+        "costStepPerBuy": 15,
+        "baseRerollCost": 10,
+        "rerollCostStep": 10,
+        "specialChancePercent": 2,
+        "poolSize": 18
+      },
+      "gameVersion": "0.7.22",
+      "verifiedAt": "2026-11-29",
+      "icon": "/images/games/9-kings/merchants/warmonger.webp",
+      "normalCards": [
+        {
+          "name": "Archer",
+          "slug": "archer"
+        },
+        {
+          "name": "Bomber",
+          "slug": "bomber"
+        },
+        {
+          "name": "Paladin",
+          "slug": "paladin"
+        },
+        {
+          "name": "Shaman",
+          "slug": "shaman"
+        },
+        {
+          "name": "Imp",
+          "slug": "imp"
+        },
+        {
+          "name": "Soldier",
+          "slug": "soldier"
+        },
+        {
+          "name": "Warlock",
+          "slug": "warlock"
+        },
+        {
+          "name": "Wizard",
+          "slug": "wizard"
+        },
+        {
+          "name": "Boar",
+          "slug": "boar"
+        },
+        {
+          "name": "Elf",
+          "slug": "elf"
+        },
+        {
+          "name": "Thief",
+          "slug": "thief"
+        },
+        {
+          "name": "Mercenary",
+          "slug": "mercenary"
+        },
+        {
+          "name": "Ballista",
+          "slug": "ballista"
+        },
+        {
+          "name": "Trapper",
+          "slug": "trapper"
+        },
+        {
+          "name": "Executioner",
+          "slug": "executioner"
+        },
+        {
+          "name": "Lab Rat",
+          "slug": "lab-rat"
+        },
+        {
+          "name": "Defender",
+          "slug": "defender"
+        }
+      ],
+      "specialCards": [
+        {
+          "name": "Scapegoat",
+          "slug": "scapegoat"
+        }
+      ]
+    }
+  ]
+}

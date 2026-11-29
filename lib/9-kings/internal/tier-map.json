@@ -1,0 +1,35 @@
+{
+  "game": "9-kings",
+  "version": "1.0.0",
+  "gameVersion": "0.7.22",
+  "verifiedAt": "2026-11-29",
+  "policy": "Strategy A: playable wiki boards public (9 boards); summons embedded inline in cards/decrees; bosses embedded inline in kings; standalone enemy/summon lists and unimplemented items archived internally.",
+  "tiers": {
+    "tierA_playerWikiBoards": [
+      "cards",
+      "kings",
+      "perks",
+      "decrees",
+      "prophecies",
+      "merchants",
+      "difficulties",
+      "achievements",
+      "systems"
+    ],
+    "tierB_embeddedInPublicCardsAndKings": {
+      "summonsEmbeddedCount": 5,
+      "enemiesArchivedCount": 14
+    },
+    "tierC_deferredArchived": {
+      "unimplementedKings": 2,
+      "legacyAndDuplicateCards": 6,
+      "unusedTokens": 2,
+      "deprecatedPerks": 4,
+      "unusedOrUnlocalizedDecrees": 8,
+      "legacyCataclysms": 4,
+      "inactiveStores": 1,
+      "demoConfigs": 1,
+      "unreferencedI2Terms": 17
+    }
+  }
+}

@@ -1,0 +1,733 @@
+{
+  "game": "cult-of-the-lamb",
+  "kind": "meals",
+  "label": "Meals",
+  "version": "1.0.0",
+  "gameVersion": "1.5.26.1059",
+  "verifiedAt": "2026-11-22",
+  "count": 25,
+  "statLabels": {
+    "meal_quality": "Meal quality",
+    "satiation": "Satiation"
+  },
+  "entities": [
+    {
+      "id": "cult-of-the-lamb:meals:paltry-pumpkin-soup",
+      "game": "cult-of-the-lamb",
+      "kind": "meals",
+      "slug": "paltry-pumpkin-soup",
+      "name": "Paltry Pumpkin Soup",
+      "description": "A healthy meal of vegetables.",
+      "icon": "/images/games/cult-of-the-lamb/meals/paltry-pumpkin-soup.webp",
+      "stats": {
+        "meal_quality": 1,
+        "satiation": 60
+      },
+      "ingredients": [
+        {
+          "name": "Pumpkin",
+          "slug": "pumpkin",
+          "quantity": 4
+        }
+      ],
+      "related": [
+        "cult-of-the-lamb:items:pumpkin"
+      ],
+      "gameVersion": "1.5.26.1059",
+      "verifiedAt": "2026-11-22"
+    },
+    {
+      "id": "cult-of-the-lamb:meals:grassy-gruel",
+      "game": "cult-of-the-lamb",
+      "kind": "meals",
+      "slug": "grassy-gruel",
+      "name": "Grassy Gruel",
+      "description": "Better than nothing.",
+      "icon": "/images/games/cult-of-the-lamb/meals/grassy-gruel.webp",
+      "stats": {
+        "meal_quality": 0,
+        "satiation": 60
+      },
+      "ingredients": [
+        {
+          "name": "Grass",
+          "slug": "grass",
+          "quantity": 5
+        }
+      ],
+      "related": [
+        "cult-of-the-lamb:items:grass"
+      ],
+      "gameVersion": "1.5.26.1059",
+      "verifiedAt": "2026-11-22"
+    },
+    {
+      "id": "cult-of-the-lamb:meals:hearty-meat-broth",
+      "game": "cult-of-the-lamb",
+      "kind": "meals",
+      "slug": "hearty-meat-broth",
+      "name": "Hearty Meat Broth",
+      "description": "A filling, carnivorous affair.",
+      "icon": "/images/games/cult-of-the-lamb/meals/hearty-meat-broth.webp",
+      "stats": {
+        "meal_quality": 2,
+        "satiation": 75
+      },
+      "ingredients": [
+        {
+          "name": "Meat",
+          "slug": "meat",
+          "quantity": 2
+        }
+      ],
+      "related": [
+        "cult-of-the-lamb:items:meat"
+      ],
+      "gameVersion": "1.5.26.1059",
+      "verifiedAt": "2026-11-22"
+    },
+    {
+      "id": "cult-of-the-lamb:meals:splendid-vegetable-feast",
+      "game": "cult-of-the-lamb",
+      "kind": "meals",
+      "slug": "splendid-vegetable-feast",
+      "name": "Splendid Vegetable Feast",
+      "description": "A divine culinary experience!",
+      "icon": "/images/games/cult-of-the-lamb/meals/splendid-vegetable-feast.webp",
+      "stats": {
+        "meal_quality": 3,
+        "satiation": 100
+      },
+      "ingredients": [
+        {
+          "name": "Beetroot",
+          "slug": "beetroot",
+          "quantity": 6
+        },
+        {
+          "name": "Pumpkin",
+          "slug": "pumpkin",
+          "quantity": 2
+        },
+        {
+          "name": "Cauliflower",
+          "slug": "cauliflower",
+          "quantity": 2
+        }
+      ],
+      "related": [
+        "cult-of-the-lamb:items:beetroot",
+        "cult-of-the-lamb:items:pumpkin",
+        "cult-of-the-lamb:items:cauliflower"
+      ],
+      "gameVersion": "1.5.26.1059",
+      "verifiedAt": "2026-11-22"
+    },
+    {
+      "id": "cult-of-the-lamb:meals:tasty-fish-meal",
+      "game": "cult-of-the-lamb",
+      "kind": "meals",
+      "slug": "tasty-fish-meal",
+      "name": "Tasty Fish Meal",
+      "description": "A satisfying dish, made with care.",
+      "icon": "/images/games/cult-of-the-lamb/meals/tasty-fish-meal.webp",
+      "stats": {
+        "meal_quality": 2,
+        "satiation": 75
+      },
+      "ingredients": [
+        {
+          "name": "Salmon",
+          "slug": "salmon",
+          "quantity": 3
+        }
+      ],
+      "related": [
+        "cult-of-the-lamb:items:salmon"
+      ],
+      "gameVersion": "1.5.26.1059",
+      "verifiedAt": "2026-11-22"
+    },
+    {
+      "id": "cult-of-the-lamb:meals:minced-follower-meat",
+      "game": "cult-of-the-lamb",
+      "kind": "meals",
+      "slug": "minced-follower-meat",
+      "name": "Minced Follower Meat",
+      "description": "A dish made of the flesh of fellow Cult members.",
+      "icon": "/images/games/cult-of-the-lamb/meals/minced-follower-meat.webp",
+      "stats": {
+        "meal_quality": 1,
+        "satiation": 60
+      },
+      "ingredients": [
+        {
+          "name": "Follower Meat",
+          "slug": "follower-meat",
+          "quantity": 3
+        },
+        {
+          "name": "Bone",
+          "slug": "bone",
+          "quantity": 5
+        }
+      ],
+      "related": [
+        "cult-of-the-lamb:items:follower-meat",
+        "cult-of-the-lamb:items:bone"
+      ],
+      "gameVersion": "1.5.26.1059",
+      "verifiedAt": "2026-11-22"
+    },
+    {
+      "id": "cult-of-the-lamb:meals:bowl-of-poop",
+      "game": "cult-of-the-lamb",
+      "kind": "meals",
+      "slug": "bowl-of-poop",
+      "name": "Bowl of Poop",
+      "description": "A \"meal\" made of excrement...",
+      "icon": "/images/games/cult-of-the-lamb/meals/bowl-of-poop.webp",
+      "stats": {
+        "meal_quality": 0,
+        "satiation": 60
+      },
+      "ingredients": [
+        {
+          "name": "Fertilizer",
+          "slug": "fertilizer",
+          "quantity": 3
+        }
+      ],
+      "related": [
+        "cult-of-the-lamb:items:fertilizer"
+      ],
+      "gameVersion": "1.5.26.1059",
+      "verifiedAt": "2026-11-22"
+    },
+    {
+      "id": "cult-of-the-lamb:meals:mushroom-meal",
+      "game": "cult-of-the-lamb",
+      "kind": "meals",
+      "slug": "mushroom-meal",
+      "name": "Mushroom Meal",
+      "description": "Sauteed mushrooms, hopefully not poisonous.",
+      "icon": "/images/games/cult-of-the-lamb/meals/mushroom-meal.webp",
+      "stats": {
+        "meal_quality": 1,
+        "satiation": 60
+      },
+      "gameVersion": "1.5.26.1059",
+      "verifiedAt": "2026-11-22"
+    },
+    {
+      "id": "cult-of-the-lamb:meals:delicious-fish-feast",
+      "game": "cult-of-the-lamb",
+      "kind": "meals",
+      "slug": "delicious-fish-feast",
+      "name": "Delicious Fish Feast",
+      "description": "Rich ingredients, perfectly prepared.",
+      "icon": "/images/games/cult-of-the-lamb/meals/delicious-fish-feast.webp",
+      "stats": {
+        "meal_quality": 3,
+        "satiation": 100
+      },
+      "ingredients": [
+        {
+          "name": "Squid",
+          "slug": "squid",
+          "quantity": 1
+        },
+        {
+          "name": "Octopus",
+          "slug": "octopus",
+          "quantity": 1
+        },
+        {
+          "name": "Blowfish",
+          "slug": "blowfish",
+          "quantity": 1
+        },
+        {
+          "name": "Swordfish",
+          "slug": "swordfish",
+          "quantity": 1
+        }
+      ],
+      "related": [
+        "cult-of-the-lamb:items:squid",
+        "cult-of-the-lamb:items:octopus",
+        "cult-of-the-lamb:items:blowfish",
+        "cult-of-the-lamb:items:swordfish"
+      ],
+      "gameVersion": "1.5.26.1059",
+      "verifiedAt": "2026-11-22"
+    },
+    {
+      "id": "cult-of-the-lamb:meals:pungent-fish-stew",
+      "game": "cult-of-the-lamb",
+      "kind": "meals",
+      "slug": "pungent-fish-stew",
+      "name": "Pungent Fish Stew",
+      "description": "Tastes better than it looks.",
+      "icon": "/images/games/cult-of-the-lamb/meals/pungent-fish-stew.webp",
+      "stats": {
+        "meal_quality": 1,
+        "satiation": 60
+      },
+      "ingredients": [
+        {
+          "name": "Minnow",
+          "slug": "minnow",
+          "quantity": 3
+        }
+      ],
+      "related": [
+        "cult-of-the-lamb:items:minnow"
+      ],
+      "gameVersion": "1.5.26.1059",
+      "verifiedAt": "2026-11-22"
+    },
+    {
+      "id": "cult-of-the-lamb:meals:basic-berry-bowl",
+      "game": "cult-of-the-lamb",
+      "kind": "meals",
+      "slug": "basic-berry-bowl",
+      "name": "Basic Berry Bowl",
+      "description": "Simple meal made from berries.",
+      "icon": "/images/games/cult-of-the-lamb/meals/basic-berry-bowl.webp",
+      "stats": {
+        "meal_quality": 1,
+        "satiation": 60
+      },
+      "ingredients": [
+        {
+          "name": "Berry",
+          "slug": "berry",
+          "quantity": 6
+        }
+      ],
+      "related": [
+        "cult-of-the-lamb:items:berry"
+      ],
+      "gameVersion": "1.5.26.1059",
+      "verifiedAt": "2026-11-22"
+    },
+    {
+      "id": "cult-of-the-lamb:meals:cheery-cauliflower-chowder",
+      "game": "cult-of-the-lamb",
+      "kind": "meals",
+      "slug": "cheery-cauliflower-chowder",
+      "name": "Cheery Cauliflower Chowder",
+      "description": "Tasty veggie dish.",
+      "icon": "/images/games/cult-of-the-lamb/meals/cheery-cauliflower-chowder.webp",
+      "stats": {
+        "meal_quality": 2,
+        "satiation": 75
+      },
+      "ingredients": [
+        {
+          "name": "Cauliflower",
+          "slug": "cauliflower",
+          "quantity": 4
+        }
+      ],
+      "related": [
+        "cult-of-the-lamb:items:cauliflower"
+      ],
+      "gameVersion": "1.5.26.1059",
+      "verifiedAt": "2026-11-22"
+    },
+    {
+      "id": "cult-of-the-lamb:meals:meager-mixed-meal",
+      "game": "cult-of-the-lamb",
+      "kind": "meals",
+      "slug": "meager-mixed-meal",
+      "name": "Meager Mixed Meal",
+      "description": "Not great.",
+      "icon": "/images/games/cult-of-the-lamb/meals/meager-mixed-meal.webp",
+      "stats": {
+        "meal_quality": 1,
+        "satiation": 60
+      },
+      "ingredients": [
+        {
+          "name": "Berry",
+          "slug": "berry",
+          "quantity": 4
+        },
+        {
+          "name": "Minnow",
+          "slug": "minnow",
+          "quantity": 2
+        },
+        {
+          "name": "Morsel",
+          "slug": "morsel",
+          "quantity": 2
+        }
+      ],
+      "related": [
+        "cult-of-the-lamb:items:berry",
+        "cult-of-the-lamb:items:minnow",
+        "cult-of-the-lamb:items:morsel"
+      ],
+      "gameVersion": "1.5.26.1059",
+      "verifiedAt": "2026-11-22"
+    },
+    {
+      "id": "cult-of-the-lamb:meals:modest-mixed-meal",
+      "game": "cult-of-the-lamb",
+      "kind": "meals",
+      "slug": "modest-mixed-meal",
+      "name": "Modest Mixed Meal",
+      "description": "Tastes better than it looks.",
+      "icon": "/images/games/cult-of-the-lamb/meals/modest-mixed-meal.webp",
+      "stats": {
+        "meal_quality": 2,
+        "satiation": 75
+      },
+      "ingredients": [
+        {
+          "name": "Pumpkin",
+          "slug": "pumpkin",
+          "quantity": 4
+        },
+        {
+          "name": "Salmon",
+          "slug": "salmon",
+          "quantity": 2
+        },
+        {
+          "name": "Meat",
+          "slug": "meat",
+          "quantity": 2
+        }
+      ],
+      "related": [
+        "cult-of-the-lamb:items:pumpkin",
+        "cult-of-the-lamb:items:salmon",
+        "cult-of-the-lamb:items:meat"
+      ],
+      "gameVersion": "1.5.26.1059",
+      "verifiedAt": "2026-11-22"
+    },
+    {
+      "id": "cult-of-the-lamb:meals:magnificent-mixed-meal",
+      "game": "cult-of-the-lamb",
+      "kind": "meals",
+      "slug": "magnificent-mixed-meal",
+      "name": "Magnificent Mixed Meal",
+      "description": "A fine meal made from the very best mixed ingredients.",
+      "icon": "/images/games/cult-of-the-lamb/meals/magnificent-mixed-meal.webp",
+      "stats": {
+        "meal_quality": 3,
+        "satiation": 100
+      },
+      "ingredients": [
+        {
+          "name": "Beetroot",
+          "slug": "beetroot",
+          "quantity": 4
+        },
+        {
+          "name": "Tuna",
+          "slug": "tuna",
+          "quantity": 2
+        },
+        {
+          "name": "Meat",
+          "slug": "meat",
+          "quantity": 2
+        }
+      ],
+      "related": [
+        "cult-of-the-lamb:items:beetroot",
+        "cult-of-the-lamb:items:tuna",
+        "cult-of-the-lamb:items:meat"
+      ],
+      "gameVersion": "1.5.26.1059",
+      "verifiedAt": "2026-11-22"
+    },
+    {
+      "id": "cult-of-the-lamb:meals:deadly-dish",
+      "game": "cult-of-the-lamb",
+      "kind": "meals",
+      "slug": "deadly-dish",
+      "name": "Deadly Dish",
+      "description": "A truly vile concoction.",
+      "icon": "/images/games/cult-of-the-lamb/meals/deadly-dish.webp",
+      "stats": {
+        "meal_quality": 1,
+        "satiation": 60
+      },
+      "ingredients": [
+        {
+          "name": "Follower Meat",
+          "slug": "follower-meat",
+          "quantity": 1
+        },
+        {
+          "name": "Fertilizer",
+          "slug": "fertilizer",
+          "quantity": 1
+        },
+        {
+          "name": "Grass",
+          "slug": "grass",
+          "quantity": 1
+        }
+      ],
+      "related": [
+        "cult-of-the-lamb:items:follower-meat",
+        "cult-of-the-lamb:items:fertilizer",
+        "cult-of-the-lamb:items:grass"
+      ],
+      "gameVersion": "1.5.26.1059",
+      "verifiedAt": "2026-11-22"
+    },
+    {
+      "id": "cult-of-the-lamb:meals:stringy-meat-gruel",
+      "game": "cult-of-the-lamb",
+      "kind": "meals",
+      "slug": "stringy-meat-gruel",
+      "name": "Stringy Meat Gruel",
+      "description": "Made from scraps.",
+      "icon": "/images/games/cult-of-the-lamb/meals/stringy-meat-gruel.webp",
+      "stats": {
+        "meal_quality": 1,
+        "satiation": 60
+      },
+      "ingredients": [
+        {
+          "name": "Morsel",
+          "slug": "morsel",
+          "quantity": 3
+        }
+      ],
+      "related": [
+        "cult-of-the-lamb:items:morsel"
+      ],
+      "gameVersion": "1.5.26.1059",
+      "verifiedAt": "2026-11-22"
+    },
+    {
+      "id": "cult-of-the-lamb:meals:mighty-meat-feast",
+      "game": "cult-of-the-lamb",
+      "kind": "meals",
+      "slug": "mighty-meat-feast",
+      "name": "Mighty Meat Feast",
+      "description": "Great hunks of juicy meat.",
+      "icon": "/images/games/cult-of-the-lamb/meals/mighty-meat-feast.webp",
+      "stats": {
+        "meal_quality": 3,
+        "satiation": 100
+      },
+      "ingredients": [
+        {
+          "name": "Meat",
+          "slug": "meat",
+          "quantity": 4
+        },
+        {
+          "name": "Crab",
+          "slug": "crab",
+          "quantity": 1
+        },
+        {
+          "name": "Lobster",
+          "slug": "lobster",
+          "quantity": 1
+        }
+      ],
+      "related": [
+        "cult-of-the-lamb:items:meat",
+        "cult-of-the-lamb:items:crab",
+        "cult-of-the-lamb:items:lobster"
+      ],
+      "gameVersion": "1.5.26.1059",
+      "verifiedAt": "2026-11-22"
+    },
+    {
+      "id": "cult-of-the-lamb:meals:burnt-meal",
+      "game": "cult-of-the-lamb",
+      "kind": "meals",
+      "slug": "burnt-meal",
+      "name": "Burnt Meal",
+      "description": "Seasoned with flames.",
+      "stats": {
+        "meal_quality": 1,
+        "satiation": 60
+      },
+      "gameVersion": "1.5.26.1059",
+      "verifiedAt": "2026-11-22"
+    },
+    {
+      "id": "cult-of-the-lamb:meals:hot-chilli-mash",
+      "game": "cult-of-the-lamb",
+      "kind": "meals",
+      "slug": "hot-chilli-mash",
+      "name": "Hot Chilli Mash",
+      "description": "Be careful, it's spicy!",
+      "icon": "/images/games/cult-of-the-lamb/meals/hot-chilli-mash.webp",
+      "stats": {
+        "meal_quality": 2,
+        "satiation": 75
+      },
+      "ingredients": [
+        {
+          "name": "Chilli",
+          "slug": "chilli",
+          "quantity": 5
+        }
+      ],
+      "related": [
+        "cult-of-the-lamb:items:chilli"
+      ],
+      "gameVersion": "1.5.26.1059",
+      "verifiedAt": "2026-11-22"
+    },
+    {
+      "id": "cult-of-the-lamb:meals:egg-meal",
+      "game": "cult-of-the-lamb",
+      "kind": "meals",
+      "slug": "egg-meal",
+      "name": "Egg Meal",
+      "description": "A meal made from a delicious fresh egg.",
+      "icon": "/images/games/cult-of-the-lamb/meals/egg-meal.webp",
+      "stats": {
+        "meal_quality": 3,
+        "satiation": 100
+      },
+      "ingredients": [
+        {
+          "name": "Yolk",
+          "slug": "yolk",
+          "quantity": 1
+        }
+      ],
+      "related": [
+        "cult-of-the-lamb:items:yolk"
+      ],
+      "gameVersion": "1.5.26.1059",
+      "verifiedAt": "2026-11-22"
+    },
+    {
+      "id": "cult-of-the-lamb:meals:snow-fruit-sundae",
+      "game": "cult-of-the-lamb",
+      "kind": "meals",
+      "slug": "snow-fruit-sundae",
+      "name": "Snow Fruit Sundae",
+      "description": "A sweet, creamy treat.",
+      "icon": "/images/games/cult-of-the-lamb/meals/snow-fruit-sundae.webp",
+      "stats": {
+        "meal_quality": 3,
+        "satiation": 100
+      },
+      "ingredients": [
+        {
+          "name": "Snow Fruit",
+          "slug": "snow-fruit",
+          "quantity": 1
+        }
+      ],
+      "related": [
+        "cult-of-the-lamb:items:snow-fruit"
+      ],
+      "gameVersion": "1.5.26.1059",
+      "verifiedAt": "2026-11-22"
+    },
+    {
+      "id": "cult-of-the-lamb:meals:spoiled-milk-curd",
+      "game": "cult-of-the-lamb",
+      "kind": "meals",
+      "slug": "spoiled-milk-curd",
+      "name": "Spoiled Milk Curd",
+      "description": "Chunky and sour.",
+      "icon": "/images/games/cult-of-the-lamb/meals/spoiled-milk-curd.webp",
+      "stats": {
+        "meal_quality": 1,
+        "satiation": 60
+      },
+      "ingredients": [
+        {
+          "name": "Milk",
+          "slug": "milk",
+          "quantity": 1
+        }
+      ],
+      "related": [
+        "cult-of-the-lamb:items:milk"
+      ],
+      "gameVersion": "1.5.26.1059",
+      "verifiedAt": "2026-11-22"
+    },
+    {
+      "id": "cult-of-the-lamb:meals:cheese-fondue",
+      "game": "cult-of-the-lamb",
+      "kind": "meals",
+      "slug": "cheese-fondue",
+      "name": "Cheese Fondue",
+      "description": "Perfect for sharing.",
+      "icon": "/images/games/cult-of-the-lamb/meals/cheese-fondue.webp",
+      "stats": {
+        "meal_quality": 2,
+        "satiation": 75
+      },
+      "ingredients": [
+        {
+          "name": "Milk",
+          "slug": "milk",
+          "quantity": 1
+        },
+        {
+          "name": "Pumpkin",
+          "slug": "pumpkin",
+          "quantity": 3
+        }
+      ],
+      "related": [
+        "cult-of-the-lamb:items:milk",
+        "cult-of-the-lamb:items:pumpkin"
+      ],
+      "gameVersion": "1.5.26.1059",
+      "verifiedAt": "2026-11-22"
+    },
+    {
+      "id": "cult-of-the-lamb:meals:shepherds-pie",
+      "game": "cult-of-the-lamb",
+      "kind": "meals",
+      "slug": "shepherds-pie",
+      "name": "Shepherd's Pie",
+      "description": "A meal made for shepherds.",
+      "icon": "/images/games/cult-of-the-lamb/meals/shepherds-pie.webp",
+      "stats": {
+        "meal_quality": 4,
+        "satiation": 100
+      },
+      "ingredients": [
+        {
+          "name": "Milk",
+          "slug": "milk",
+          "quantity": 1
+        },
+        {
+          "name": "Cauliflower",
+          "slug": "cauliflower",
+          "quantity": 3
+        },
+        {
+          "name": "Beetroot",
+          "slug": "beetroot",
+          "quantity": 3
+        }
+      ],
+      "related": [
+        "cult-of-the-lamb:items:milk",
+        "cult-of-the-lamb:items:cauliflower",
+        "cult-of-the-lamb:items:beetroot"
+      ],
+      "gameVersion": "1.5.26.1059",
+      "verifiedAt": "2026-11-22"
+    }
+  ]
+}

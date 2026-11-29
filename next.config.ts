@@ -1,5 +1,6 @@
-import type { NextConfig } from 'next';
+﻿import type { NextConfig } from 'next';
 import { sephiriaLegacyRedirects } from './lib/sephiria-wiki-data';
+import { cultOfTheLambRedirects } from './lib/cult-of-the-lamb-redirects';
 import sampleData from './data/warhammer-survivors/wiki-stage13-samples.json';
 
 const warhammerCompactSampleRedirects = sampleData.groups.flatMap((group) =>
@@ -30,7 +31,10 @@ const nextConfig: NextConfig = {
         destination,
         permanent: true,
       })),
+      ...cultOfTheLambRedirects,
       ...warhammerCompactSampleRedirects,
+      { source: '/videos/:path*', destination: 'https://media.roguelikegame.org/videos/:path*', permanent: false },
+      { source: '/images/:path*', destination: 'https://media.roguelikegame.org/images/:path*', permanent: false },
     ];
   },
 };

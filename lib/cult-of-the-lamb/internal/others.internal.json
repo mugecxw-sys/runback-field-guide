@@ -1,0 +1,389 @@
+{
+  "kind": "others",
+  "version": "1.0.0",
+  "counts": {
+    "sourceRows": 8,
+    "auxRows": 0,
+    "entities": 8,
+    "unresolved": 0,
+    "skipped": 0,
+    "merged": 8
+  },
+  "rows": [
+    {
+      "slug": "apostates-cleaver",
+      "id": "cult-of-the-lamb:others:apostates-cleaver",
+      "name": "Apostate's Cleaver",
+      "source_tables": [
+        "tarot_cards"
+      ],
+      "data_id": 21,
+      "origin_kind": "tarot",
+      "zh": {
+        "name": "叛教者的屠斧",
+        "description": "残暴无人能挡的强大武器。",
+        "lore": "将大地一劈为二。"
+      },
+      "provenance": [
+        {
+          "table": "tarot_cards",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 21,
+        "enum_member": "Axe",
+        "name_en": "Apostate's Cleaver",
+        "name_zh": "叛教者的屠斧",
+        "desc_en": "A mighty tool of unstoppable brutality.",
+        "desc_zh": "残暴无人能挡的强大武器。",
+        "lore_en": "Cleave the earth itself in twain.",
+        "lore_zh": "将大地一劈为二。",
+        "icon_id": null,
+        "loc_key": "TarotCards/Axe/Name",
+        "icon_source": null,
+        "note": "TarotCards.Skin() 返回 \"Weapons/Axe\"，但 WeaponCard.skel（96 个 named skin，按 spine-unity 运行时格式顺序解析）中不存在该 skin，游戏无法取到卡面",
+        "icon_missing_reason": "skin_not_in_skeleton",
+        "icon_note": "TarotCards.Skin() 返回的 Spine skin 名在 WeaponCard.skel（96 个 named skin）里不存在，spine-unity 运行时取不到该 skin，故卡面无图（原始数据如此）"
+      }
+    },
+    {
+      "slug": "flaming-shot",
+      "id": "cult-of-the-lamb:others:flaming-shot",
+      "name": "Flaming Shot",
+      "source_tables": [
+        "tarot_cards"
+      ],
+      "data_id": 24,
+      "origin_kind": "tarot",
+      "zh": {
+        "name": "烈焰弹",
+        "description": "射出一团火球穿刺敌人。",
+        "lore": "放射出冥界的火焰。"
+      },
+      "provenance": [
+        {
+          "table": "tarot_cards",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 24,
+        "enum_member": "Fireball",
+        "name_en": "Flaming Shot",
+        "name_zh": "烈焰弹",
+        "desc_en": "Shoot a piercing bolt of fire.",
+        "desc_zh": "射出一团火球穿刺敌人。",
+        "lore_en": "Send forth the flames of the Underworld.",
+        "lore_zh": "放射出冥界的火焰。",
+        "icon_id": null,
+        "loc_key": "TarotCards/Fireball/Name",
+        "icon_source": null,
+        "note": "TarotCards.Skin() 返回 \"Curses/Fireball\"，但 WeaponCard.skel（96 个 named skin，按 spine-unity 运行时格式顺序解析）中不存在该 skin，游戏无法取到卡面",
+        "icon_missing_reason": "skin_not_in_skeleton",
+        "icon_note": "TarotCards.Skin() 返回的 Spine skin 名在 WeaponCard.skel（96 个 named skin）里不存在，spine-unity 运行时取不到该 skin，故卡面无图（原始数据如此）"
+      }
+    },
+    {
+      "slug": "tempests-gauntlets",
+      "id": "cult-of-the-lamb:others:tempests-gauntlets",
+      "name": "Tempest's Gauntlets",
+      "source_tables": [
+        "tarot_cards"
+      ],
+      "data_id": 49,
+      "origin_kind": "tarot",
+      "zh": {
+        "name": "风暴拳套",
+        "description": "一双装有致命尖刺的手套。",
+        "lore": "没人逃得掉的黑铁之拳。"
+      },
+      "provenance": [
+        {
+          "table": "tarot_cards",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 49,
+        "enum_member": "Gauntlet",
+        "name_en": "Tempest's Gauntlets",
+        "name_zh": "风暴拳套",
+        "desc_en": "A set of deadly spiked gloves.",
+        "desc_zh": "一双装有致命尖刺的手套。",
+        "lore_en": "An iron fist from which none can escape.",
+        "lore_zh": "没人逃得掉的黑铁之拳。",
+        "icon_id": null,
+        "loc_key": "TarotCards/Gauntlet/Name",
+        "icon_source": null,
+        "note": "TarotCards.Skin(Card) 无 Card.Gauntlet 的 case（default 返回 \"\"）；WeaponCard.skel 96 个 named skin 中亦无 Skin() 映射到该卡",
+        "icon_missing_reason": "skin_not_in_skeleton",
+        "icon_note": "TarotCards.Skin() 返回的 Spine skin 名在 WeaponCard.skel（96 个 named skin）里不存在，spine-unity 运行时取不到该 skin，故卡面无图（原始数据如此）"
+      }
+    },
+    {
+      "slug": "the-gates",
+      "id": "cult-of-the-lamb:others:the-gates",
+      "name": "The Gates",
+      "source_tables": [
+        "tarot_cards"
+      ],
+      "data_id": 29,
+      "origin_kind": "tarot",
+      "zh": {
+        "name": "异界之门",
+        "description": "创造一个漩涡将敌人拉近。",
+        "lore": "所有人总有一天都必须穿越。"
+      },
+      "provenance": [
+        {
+          "table": "tarot_cards",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 29,
+        "enum_member": "Vortex",
+        "name_en": "The Gates",
+        "name_zh": "异界之门",
+        "desc_en": "Create a vortex that pulls enemies towards it.",
+        "desc_zh": "创造一个漩涡将敌人拉近。",
+        "lore_en": "We must all pass through, in time.",
+        "lore_zh": "所有人总有一天都必须穿越。",
+        "icon_id": null,
+        "loc_key": "TarotCards/Vortex/Name",
+        "icon_source": null,
+        "note": "TarotCards.Skin(Card) 无 Card.Vortex 的 case（default 返回 \"\"）；WeaponCard.skel 96 个 named skin 中亦无 Skin() 映射到该卡",
+        "icon_missing_reason": "skin_not_in_skeleton",
+        "icon_note": "TarotCards.Skin() 返回的 Spine skin 名在 WeaponCard.skel（96 个 named skin）里不存在，spine-unity 运行时取不到该 skin，故卡面无图（原始数据如此）"
+      }
+    },
+    {
+      "slug": "shrine-ii",
+      "id": "cult-of-the-lamb:others:shrine-ii",
+      "name": "Shrine II",
+      "source_tables": [
+        "structures"
+      ],
+      "data_id": 126,
+      "origin_kind": "structures",
+      "zh": {
+        "name": "圣坛 II",
+        "description": "升级版圣坛，保留的虔诚度上限增加至 30 点[[icon:icon_spirits]]",
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "structures",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 126,
+        "enum_member": "SHRINE_II",
+        "name_en": "Shrine II",
+        "name_zh": "圣坛 II",
+        "desc_en": "Upgrade your shrine to increase its maximum capacity to 30x <sprite name=\"icon_spirits\"> Devotion.",
+        "desc_zh": "升级版圣坛，保留的虔诚度上限增加至 30 点<sprite name=\"icon_spirits\">",
+        "lore_en": null,
+        "lore_zh": null,
+        "icon_id": null,
+        "loc_key": "Structures/SHRINE_II",
+        "prefab_path": "Prefabs/Structures/Buildings/Building Base Shrine II",
+        "icon_note": "TypeAndPlacementObjects 中存在该 Type 的条目（Category=FAITH, Tier=Zero, placement_object=485f68a25fc3147a7acbcc2e1501885d），但 IconImage 为 null；游戏 UI 直接使用该 Sprite，故该条目的图标在游戏内为空（原始数据如此）",
+        "build_category_value": 2,
+        "build_category": "FAITH",
+        "build_tier_value": 0,
+        "build_tier": "Zero",
+        "placement_object_guid": "485f68a25fc3147a7acbcc2e1501885d",
+        "build_cost": [
+          {
+            "item": "LOG_REFINED",
+            "quantity": 10
+          },
+          {
+            "item": "STONE_REFINED",
+            "quantity": 5
+          },
+          {
+            "item": "BLACK_GOLD",
+            "quantity": 25
+          }
+        ],
+        "build_cost_total": 40,
+        "icon_missing_reason": "table_entry_null_icon"
+      }
+    },
+    {
+      "slug": "shrine-iii",
+      "id": "cult-of-the-lamb:others:shrine-iii",
+      "name": "Shrine III",
+      "source_tables": [
+        "structures"
+      ],
+      "data_id": 151,
+      "origin_kind": "structures",
+      "zh": {
+        "name": "圣坛 III",
+        "description": "升级版圣坛，保留的虔诚度上限增加至？？？点[[icon:icon_spirits]]",
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "structures",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 151,
+        "enum_member": "SHRINE_III",
+        "name_en": "Shrine III",
+        "name_zh": "圣坛 III",
+        "desc_en": "Upgrade your shrine to increase its maximum capacity to ??? <sprite name=\"icon_spirits\"> Devotion.",
+        "desc_zh": "升级版圣坛，保留的虔诚度上限增加至？？？点<sprite name=\"icon_spirits\">",
+        "lore_en": null,
+        "lore_zh": null,
+        "icon_id": null,
+        "loc_key": "Structures/SHRINE_III",
+        "prefab_path": "Prefabs/Structures/Buildings/Building Base Shrine III",
+        "icon_note": "TypeAndPlacementObjects 中存在该 Type 的条目（Category=FAITH, Tier=Zero, placement_object=01f173aae9afd437cbdd34b0c6796ee3），但 IconImage 为 null；游戏 UI 直接使用该 Sprite，故该条目的图标在游戏内为空（原始数据如此）",
+        "build_category_value": 2,
+        "build_category": "FAITH",
+        "build_tier_value": 0,
+        "build_tier": "Zero",
+        "placement_object_guid": "01f173aae9afd437cbdd34b0c6796ee3",
+        "build_cost": [
+          {
+            "item": "STONE_REFINED",
+            "quantity": 15
+          },
+          {
+            "item": "LOG_REFINED",
+            "quantity": 15
+          },
+          {
+            "item": "BLACK_GOLD",
+            "quantity": 30
+          }
+        ],
+        "build_cost_total": 60,
+        "icon_missing_reason": "table_entry_null_icon"
+      }
+    },
+    {
+      "slug": "shrine-iv",
+      "id": "cult-of-the-lamb:others:shrine-iv",
+      "name": "Shrine IV",
+      "source_tables": [
+        "structures"
+      ],
+      "data_id": 152,
+      "origin_kind": "structures",
+      "zh": {
+        "name": "圣坛 IV",
+        "description": "升级版圣坛，保留的虔诚度上限增加至？？？？点[[icon:icon_spirits]]",
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "structures",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 152,
+        "enum_member": "SHRINE_IV",
+        "name_en": "Shrine IV",
+        "name_zh": "圣坛 IV",
+        "desc_en": "Upgrade your shrine to increase its maximum capacity to ????<sprite name=\"icon_spirits\"> Devotion.",
+        "desc_zh": "升级版圣坛，保留的虔诚度上限增加至？？？？点<sprite name=\"icon_spirits\">",
+        "lore_en": null,
+        "lore_zh": null,
+        "icon_id": null,
+        "loc_key": "Structures/SHRINE_IV",
+        "prefab_path": "Prefabs/Structures/Buildings/Building Base Shrine IV",
+        "icon_note": "TypeAndPlacementObjects 中存在该 Type 的条目（Category=FAITH, Tier=Zero, placement_object=c4b0ed45a641b49fe97fa4e99132a3ba），但 IconImage 为 null；游戏 UI 直接使用该 Sprite，故该条目的图标在游戏内为空（原始数据如此）",
+        "build_category_value": 2,
+        "build_category": "FAITH",
+        "build_tier_value": 0,
+        "build_tier": "Zero",
+        "placement_object_guid": "c4b0ed45a641b49fe97fa4e99132a3ba",
+        "build_cost": [
+          {
+            "item": "STONE_REFINED",
+            "quantity": 5
+          },
+          {
+            "item": "LOG_REFINED",
+            "quantity": 5
+          },
+          {
+            "item": "GOLD_REFINED",
+            "quantity": 15
+          }
+        ],
+        "build_cost_total": 25,
+        "icon_missing_reason": "table_entry_null_icon"
+      }
+    },
+    {
+      "slug": "feasting-table",
+      "id": "cult-of-the-lamb:others:feasting-table",
+      "name": "Feasting Table",
+      "source_tables": [
+        "structures"
+      ],
+      "data_id": 168,
+      "origin_kind": "structures",
+      "zh": {
+        "name": "盛宴桌",
+        "description": "为你的教徒举行盛宴",
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "structures",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 168,
+        "enum_member": "FEAST_TABLE",
+        "name_en": "Feasting Table",
+        "name_zh": "盛宴桌",
+        "desc_en": "Throw a grand feast for your Followers.",
+        "desc_zh": "为你的教徒举行盛宴",
+        "lore_en": null,
+        "lore_zh": null,
+        "icon_id": null,
+        "loc_key": "Structures/FEAST_TABLE",
+        "prefab_path": null,
+        "icon_note": "TypeAndPlacementObjects 中存在该 Type 的条目（Category=FOLLOWERS, Tier=Zero, placement_object=aa57848a876cd3c48916e503e0cd8919），但 IconImage 为 null；游戏 UI 直接使用该 Sprite，故该条目的图标在游戏内为空（原始数据如此）",
+        "build_category_value": 0,
+        "build_category": "FOLLOWERS",
+        "build_tier_value": 0,
+        "build_tier": "Zero",
+        "placement_object_guid": "aa57848a876cd3c48916e503e0cd8919",
+        "build_cost": null,
+        "build_cost_total": null,
+        "icon_missing_reason": "table_entry_null_icon"
+      }
+    }
+  ]
+}

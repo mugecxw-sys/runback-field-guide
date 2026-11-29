@@ -1,0 +1,1994 @@
+{
+  "kind": "flockade",
+  "version": "1.0.0",
+  "counts": {
+    "sourceRows": 36,
+    "auxRows": 0,
+    "entities": 36,
+    "unresolved": 0,
+    "skipped": 0,
+    "merged": 36
+  },
+  "rows": [
+    {
+      "slug": "mutton-scribe",
+      "id": "cult-of-the-lamb:flockade:mutton-scribe",
+      "name": "Mutton Scribe",
+      "source_tables": [
+        "flockade_pieces"
+      ],
+      "data_id": "FlockadePieceType.Scribe",
+      "origin_kind": null,
+      "zh": {
+        "name": "羊肉文书",
+        "description": "羔羊圣教的牧师。",
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "flockade_pieces",
+          "source_file": "resources.assets",
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": "FlockadePieceType.Scribe",
+        "name_en": "Mutton Scribe",
+        "name_zh": "羊肉文书",
+        "icon_id": "FlockadeScribe",
+        "piece_type": 200,
+        "piece_type_name": "Scribe",
+        "name_key": "UI/Flockade/Piece/Scribe/Name",
+        "description_key": "UI/Flockade/Piece/Scribe/Description",
+        "hint_key": null,
+        "description_en": "Cleric of the order of lamb.",
+        "description_zh": "羔羊圣教的牧师。",
+        "hint_en": null,
+        "hint_zh": null,
+        "base_config_path_id": 27698,
+        "base_kind": 1,
+        "base_kind_name": "Scribe",
+        "base_kind_name_key": "UI/Flockade/Kind/Scribe/Name",
+        "base_kind_description_key": "UI/Flockade/Kind/Scribe/Description",
+        "base_kind_name_en": "scribe",
+        "base_kind_name_zh": "文书",
+        "base_kind_description_en": "Scripture that overcomes shields.",
+        "base_kind_description_zh": "文书可以击败盾牌。",
+        "attacking_image_id": "FlockadeScribeAttacking",
+        "flinching_image_id": "FlockadeScribeFlinching",
+        "outline_id": "FlockadeScribeOutline",
+        "attacking_sound": "event:/dlc/ui/flockade_minigame/battle_scribe_attack",
+        "blessing_config_path_id": 0,
+        "source_file": "resources.assets",
+        "version": "steam_buildid:25223484",
+        "note": null
+      }
+    },
+    {
+      "slug": "antons-rotten-scribe",
+      "id": "cult-of-the-lamb:flockade:antons-rotten-scribe",
+      "name": "Antons, Rotten Scribe",
+      "source_tables": [
+        "flockade_pieces"
+      ],
+      "data_id": "FlockadePieceType.ScribeCursed",
+      "origin_kind": null,
+      "zh": {
+        "name": "安托斯，腐朽文书",
+        "description": "古卷与古墓的解读者。",
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "flockade_pieces",
+          "source_file": "resources.assets",
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": "FlockadePieceType.ScribeCursed",
+        "name_en": "Antons, Rotten Scribe",
+        "name_zh": "安托斯，腐朽文书",
+        "icon_id": "FlockadeScribeCursed",
+        "piece_type": 205,
+        "piece_type_name": "ScribeCursed",
+        "name_key": "UI/Flockade/Piece/ScribeCursed/Name",
+        "description_key": "UI/Flockade/Piece/ScribeCursed/Description",
+        "hint_key": null,
+        "description_en": "Decipherer of ancient scrolls and tombs.",
+        "description_zh": "古卷与古墓的解读者。",
+        "hint_en": null,
+        "hint_zh": null,
+        "base_config_path_id": 27698,
+        "base_kind": 1,
+        "base_kind_name": "Scribe",
+        "base_kind_name_key": "UI/Flockade/Kind/Scribe/Name",
+        "base_kind_description_key": "UI/Flockade/Kind/Scribe/Description",
+        "base_kind_name_en": "scribe",
+        "base_kind_name_zh": "文书",
+        "base_kind_description_en": "Scripture that overcomes shields.",
+        "base_kind_description_zh": "文书可以击败盾牌。",
+        "attacking_image_id": "FlockadeScribeCursedAttacking",
+        "flinching_image_id": "FlockadeScribeCursedFlinching",
+        "outline_id": "FlockadeScribeCursedOutline",
+        "attacking_sound": "event:/dlc/ui/flockade_minigame/battle_scribe_attack",
+        "blessing_config_path_id": 27703,
+        "source_file": "resources.assets",
+        "version": "steam_buildid:25223484",
+        "note": null
+      }
+    },
+    {
+      "slug": "aniel-fallen-scribe",
+      "id": "cult-of-the-lamb:flockade:aniel-fallen-scribe",
+      "name": "Aniel, Fallen Scribe",
+      "source_tables": [
+        "flockade_pieces"
+      ],
+      "data_id": "FlockadePieceType.ScribeFallen",
+      "origin_kind": null,
+      "zh": {
+        "name": "阿尼尔，堕落文书",
+        "description": "历史及其重演的记录者。",
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "flockade_pieces",
+          "source_file": "resources.assets",
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": "FlockadePieceType.ScribeFallen",
+        "name_en": "Aniel, Fallen Scribe",
+        "name_zh": "阿尼尔，堕落文书",
+        "icon_id": "FlockadeScribeFallen",
+        "piece_type": 202,
+        "piece_type_name": "ScribeFallen",
+        "name_key": "UI/Flockade/Piece/ScribeFallen/Name",
+        "description_key": "UI/Flockade/Piece/ScribeFallen/Description",
+        "hint_key": null,
+        "description_en": "Recorder of history and all its repetitions.",
+        "description_zh": "历史及其重演的记录者。",
+        "hint_en": null,
+        "hint_zh": null,
+        "base_config_path_id": 27698,
+        "base_kind": 1,
+        "base_kind_name": "Scribe",
+        "base_kind_name_key": "UI/Flockade/Kind/Scribe/Name",
+        "base_kind_description_key": "UI/Flockade/Kind/Scribe/Description",
+        "base_kind_name_en": "scribe",
+        "base_kind_name_zh": "文书",
+        "base_kind_description_en": "Scripture that overcomes shields.",
+        "base_kind_description_zh": "文书可以击败盾牌。",
+        "attacking_image_id": "FlockadeScribeFallenAttacking",
+        "flinching_image_id": "FlockadeScribeFallenFlinching",
+        "outline_id": "FlockadeScribeFallenOutline",
+        "attacking_sound": "event:/dlc/ui/flockade_minigame/battle_scribe_attack",
+        "blessing_config_path_id": 27704,
+        "source_file": "resources.assets",
+        "version": "steam_buildid:25223484",
+        "note": null
+      }
+    },
+    {
+      "slug": "tartys-just-scribe",
+      "id": "cult-of-the-lamb:flockade:tartys-just-scribe",
+      "name": "Tartys, Just Scribe",
+      "source_tables": [
+        "flockade_pieces"
+      ],
+      "data_id": "FlockadePieceType.ScribeJust",
+      "origin_kind": null,
+      "zh": {
+        "name": "塔蒂斯，公正文书",
+        "description": "文化、习俗与法律等知识的守护者。",
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "flockade_pieces",
+          "source_file": "resources.assets",
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": "FlockadePieceType.ScribeJust",
+        "name_en": "Tartys, Just Scribe",
+        "name_zh": "塔蒂斯，公正文书",
+        "icon_id": "FlockadeScribeJust",
+        "piece_type": 201,
+        "piece_type_name": "ScribeJust",
+        "name_key": "UI/Flockade/Piece/ScribeJust/Name",
+        "description_key": "UI/Flockade/Piece/ScribeJust/Description",
+        "hint_key": null,
+        "description_en": "Knowledge keeper of culture, custom and law.",
+        "description_zh": "文化、习俗与法律等知识的守护者。",
+        "hint_en": null,
+        "hint_zh": null,
+        "base_config_path_id": 27698,
+        "base_kind": 1,
+        "base_kind_name": "Scribe",
+        "base_kind_name_key": "UI/Flockade/Kind/Scribe/Name",
+        "base_kind_description_key": "UI/Flockade/Kind/Scribe/Description",
+        "base_kind_name_en": "scribe",
+        "base_kind_name_zh": "文书",
+        "base_kind_description_en": "Scripture that overcomes shields.",
+        "base_kind_description_zh": "文书可以击败盾牌。",
+        "attacking_image_id": "FlockadeScribeJustAttacking",
+        "flinching_image_id": "FlockadeScribeJustFlinching",
+        "outline_id": "FlockadeScribeJustOutline",
+        "attacking_sound": "event:/dlc/ui/flockade_minigame/battle_scribe_attack",
+        "blessing_config_path_id": 27708,
+        "source_file": "resources.assets",
+        "version": "steam_buildid:25223484",
+        "note": null
+      }
+    },
+    {
+      "slug": "angoel-marked-scribe",
+      "id": "cult-of-the-lamb:flockade:angoel-marked-scribe",
+      "name": "Angoel, Marked Scribe",
+      "source_tables": [
+        "flockade_pieces"
+      ],
+      "data_id": "FlockadePieceType.ScribeMarked",
+      "origin_kind": null,
+      "zh": {
+        "name": "安戈尔，标记文书",
+        "description": "深入虎穴。",
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "flockade_pieces",
+          "source_file": "resources.assets",
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": "FlockadePieceType.ScribeMarked",
+        "name_en": "Angoel, Marked Scribe",
+        "name_zh": "安戈尔，标记文书",
+        "icon_id": "FlockadeScribeMarked",
+        "piece_type": 208,
+        "piece_type_name": "ScribeMarked",
+        "name_key": "UI/Flockade/Piece/ScribeMarked/Name",
+        "description_key": "UI/Flockade/Piece/ScribeMarked/Description",
+        "hint_key": null,
+        "description_en": "Into the belly of Tooth and Claw he went.",
+        "description_zh": "深入虎穴。",
+        "hint_en": null,
+        "hint_zh": null,
+        "base_config_path_id": 27698,
+        "base_kind": 1,
+        "base_kind_name": "Scribe",
+        "base_kind_name_key": "UI/Flockade/Kind/Scribe/Name",
+        "base_kind_description_key": "UI/Flockade/Kind/Scribe/Description",
+        "base_kind_name_en": "scribe",
+        "base_kind_name_zh": "文书",
+        "base_kind_description_en": "Scripture that overcomes shields.",
+        "base_kind_description_zh": "文书可以击败盾牌。",
+        "attacking_image_id": "FlockadeScribeMarkedAttacking",
+        "flinching_image_id": "FlockadeScribeMarkedFlinching",
+        "outline_id": "FlockadeScribeMarkedOutline",
+        "attacking_sound": "event:/dlc/ui/flockade_minigame/battle_scribe_attack",
+        "blessing_config_path_id": 27710,
+        "source_file": "resources.assets",
+        "version": "steam_buildid:25223484",
+        "note": null
+      }
+    },
+    {
+      "slug": "jomazel-mercenary-scribe",
+      "id": "cult-of-the-lamb:flockade:jomazel-mercenary-scribe",
+      "name": "Jomazel, Mercenary Scribe",
+      "source_tables": [
+        "flockade_pieces"
+      ],
+      "data_id": "FlockadePieceType.ScribeMercenary",
+      "origin_kind": null,
+      "zh": {
+        "name": "乔马泽尔，雇佣兵文书",
+        "description": "在失蹄之战中阵亡。",
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "flockade_pieces",
+          "source_file": "resources.assets",
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": "FlockadePieceType.ScribeMercenary",
+        "name_en": "Jomazel, Mercenary Scribe",
+        "name_zh": "乔马泽尔，雇佣兵文书",
+        "icon_id": "FlockadeScribeMercenary",
+        "piece_type": 207,
+        "piece_type_name": "ScribeMercenary",
+        "name_key": "UI/Flockade/Piece/ScribeMercenary/Name",
+        "description_key": "UI/Flockade/Piece/ScribeMercenary/Description",
+        "hint_key": null,
+        "description_en": "Fell at the battle of Lost Hoof.",
+        "description_zh": "在失蹄之战中阵亡。",
+        "hint_en": null,
+        "hint_zh": null,
+        "base_config_path_id": 27698,
+        "base_kind": 1,
+        "base_kind_name": "Scribe",
+        "base_kind_name_key": "UI/Flockade/Kind/Scribe/Name",
+        "base_kind_description_key": "UI/Flockade/Kind/Scribe/Description",
+        "base_kind_name_en": "scribe",
+        "base_kind_name_zh": "文书",
+        "base_kind_description_en": "Scripture that overcomes shields.",
+        "base_kind_description_zh": "文书可以击败盾牌。",
+        "attacking_image_id": "FlockadeScribeMercenaryAttacking",
+        "flinching_image_id": "FlockadeScribeMercenaryFlinching",
+        "outline_id": "FlockadeScribeMercenaryOutline",
+        "attacking_sound": "event:/dlc/ui/flockade_minigame/battle_scribe_attack",
+        "blessing_config_path_id": 27711,
+        "source_file": "resources.assets",
+        "version": "steam_buildid:25223484",
+        "note": null
+      }
+    },
+    {
+      "slug": "valiuk-prize-scribe",
+      "id": "cult-of-the-lamb:flockade:valiuk-prize-scribe",
+      "name": "Valiuk, Prize Scribe",
+      "source_tables": [
+        "flockade_pieces"
+      ],
+      "data_id": "FlockadePieceType.ScribePrize",
+      "origin_kind": null,
+      "zh": {
+        "name": "瓦利克，奖赏文书",
+        "description": "战利品的统计者。",
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "flockade_pieces",
+          "source_file": "resources.assets",
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": "FlockadePieceType.ScribePrize",
+        "name_en": "Valiuk, Prize Scribe",
+        "name_zh": "瓦利克，奖赏文书",
+        "icon_id": "FlockadeScribePrize",
+        "piece_type": 204,
+        "piece_type_name": "ScribePrize",
+        "name_key": "UI/Flockade/Piece/ScribePrize/Name",
+        "description_key": "UI/Flockade/Piece/ScribePrize/Description",
+        "hint_key": null,
+        "description_en": "Tallier of the spoils of war.",
+        "description_zh": "战利品的统计者。",
+        "hint_en": null,
+        "hint_zh": null,
+        "base_config_path_id": 27698,
+        "base_kind": 1,
+        "base_kind_name": "Scribe",
+        "base_kind_name_key": "UI/Flockade/Kind/Scribe/Name",
+        "base_kind_description_key": "UI/Flockade/Kind/Scribe/Description",
+        "base_kind_name_en": "scribe",
+        "base_kind_name_zh": "文书",
+        "base_kind_description_en": "Scripture that overcomes shields.",
+        "base_kind_description_zh": "文书可以击败盾牌。",
+        "attacking_image_id": "FlockadeScribePrizeAttacking",
+        "flinching_image_id": "FlockadeScribePrizeFlinching",
+        "outline_id": "FlockadeScribePrizeOutline",
+        "attacking_sound": "event:/dlc/ui/flockade_minigame/battle_scribe_attack",
+        "blessing_config_path_id": 27712,
+        "source_file": "resources.assets",
+        "version": "steam_buildid:25223484",
+        "note": null
+      }
+    },
+    {
+      "slug": "narayus-risen-scribe",
+      "id": "cult-of-the-lamb:flockade:narayus-risen-scribe",
+      "name": "Narayus, Risen Scribe",
+      "source_tables": [
+        "flockade_pieces"
+      ],
+      "data_id": "FlockadePieceType.ScribeRisen",
+      "origin_kind": null,
+      "zh": {
+        "name": "纳拉尤斯，复活文书",
+        "description": "伟大著作《圣羊戒律》的作者。",
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "flockade_pieces",
+          "source_file": "resources.assets",
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": "FlockadePieceType.ScribeRisen",
+        "name_en": "Narayus, Risen Scribe",
+        "name_zh": "纳拉尤斯，复活文书",
+        "icon_id": "FlockadeScribeRisen",
+        "piece_type": 203,
+        "piece_type_name": "ScribeRisen",
+        "name_key": "UI/Flockade/Piece/ScribeRisen/Name",
+        "description_key": "UI/Flockade/Piece/ScribeRisen/Description",
+        "hint_key": null,
+        "description_en": "Writer of the great Comlambments.",
+        "description_zh": "伟大著作《圣羊戒律》的作者。",
+        "hint_en": null,
+        "hint_zh": null,
+        "base_config_path_id": 27698,
+        "base_kind": 1,
+        "base_kind_name": "Scribe",
+        "base_kind_name_key": "UI/Flockade/Kind/Scribe/Name",
+        "base_kind_description_key": "UI/Flockade/Kind/Scribe/Description",
+        "base_kind_name_en": "scribe",
+        "base_kind_name_zh": "文书",
+        "base_kind_description_en": "Scripture that overcomes shields.",
+        "base_kind_description_zh": "文书可以击败盾牌。",
+        "attacking_image_id": "FlockadeScribeRisenAttacking",
+        "flinching_image_id": "FlockadeScribeRisenFlinching",
+        "outline_id": "FlockadeScribeRisenOutline",
+        "attacking_sound": "event:/dlc/ui/flockade_minigame/battle_scribe_attack",
+        "blessing_config_path_id": 27713,
+        "source_file": "resources.assets",
+        "version": "steam_buildid:25223484",
+        "note": null
+      }
+    },
+    {
+      "slug": "poochan-scout-scribe",
+      "id": "cult-of-the-lamb:flockade:poochan-scout-scribe",
+      "name": "Poochan, Scout Scribe",
+      "source_tables": [
+        "flockade_pieces"
+      ],
+      "data_id": "FlockadePieceType.ScribeScout",
+      "origin_kind": null,
+      "zh": {
+        "name": "普奥坎，侦察文书",
+        "description": "胜利、投降与失败的使者。",
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "flockade_pieces",
+          "source_file": "resources.assets",
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": "FlockadePieceType.ScribeScout",
+        "name_en": "Poochan, Scout Scribe",
+        "name_zh": "普奥坎，侦察文书",
+        "icon_id": "FlockadeScribeScout",
+        "piece_type": 206,
+        "piece_type_name": "ScribeScout",
+        "name_key": "UI/Flockade/Piece/ScribeScout/Name",
+        "description_key": "UI/Flockade/Piece/ScribeScout/Description",
+        "hint_key": null,
+        "description_en": "Herald of victories, of surrender and of loss.",
+        "description_zh": "胜利、投降与失败的使者。",
+        "hint_en": null,
+        "hint_zh": null,
+        "base_config_path_id": 27698,
+        "base_kind": 1,
+        "base_kind_name": "Scribe",
+        "base_kind_name_key": "UI/Flockade/Kind/Scribe/Name",
+        "base_kind_description_key": "UI/Flockade/Kind/Scribe/Description",
+        "base_kind_name_en": "scribe",
+        "base_kind_name_zh": "文书",
+        "base_kind_description_en": "Scripture that overcomes shields.",
+        "base_kind_description_zh": "文书可以击败盾牌。",
+        "attacking_image_id": "FlockadeScribeScoutAttacking",
+        "flinching_image_id": "FlockadeScribeScoutFlinching",
+        "outline_id": "FlockadeScribeScoutOutline",
+        "attacking_sound": "event:/dlc/ui/flockade_minigame/battle_scribe_attack",
+        "blessing_config_path_id": 27714,
+        "source_file": "resources.assets",
+        "version": "steam_buildid:25223484",
+        "note": null
+      }
+    },
+    {
+      "slug": "lamb-trickster-scribe",
+      "id": "cult-of-the-lamb:flockade:lamb-trickster-scribe",
+      "name": "Lamb, Trickster Scribe",
+      "source_tables": [
+        "flockade_pieces"
+      ],
+      "data_id": "FlockadePieceType.ScribeTrickster",
+      "origin_kind": null,
+      "zh": {
+        "name": "兰姆，骗术师文书",
+        "description": "骗术师教众的圣羊。",
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "flockade_pieces",
+          "source_file": "resources.assets",
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": "FlockadePieceType.ScribeTrickster",
+        "name_en": "Lamb, Trickster Scribe",
+        "name_zh": "兰姆，骗术师文书",
+        "icon_id": "FlockadeScribeTrickster",
+        "piece_type": 209,
+        "piece_type_name": "ScribeTrickster",
+        "name_key": "UI/Flockade/Piece/ScribeTrickster/Name",
+        "description_key": "UI/Flockade/Piece/ScribeTrickster/Description",
+        "hint_key": null,
+        "description_en": "Lamb of the trickster flock.",
+        "description_zh": "骗术师教众的圣羊。",
+        "hint_en": null,
+        "hint_zh": null,
+        "base_config_path_id": 27698,
+        "base_kind": 1,
+        "base_kind_name": "Scribe",
+        "base_kind_name_key": "UI/Flockade/Kind/Scribe/Name",
+        "base_kind_description_key": "UI/Flockade/Kind/Scribe/Description",
+        "base_kind_name_en": "scribe",
+        "base_kind_name_zh": "文书",
+        "base_kind_description_en": "Scripture that overcomes shields.",
+        "base_kind_description_zh": "文书可以击败盾牌。",
+        "attacking_image_id": "FlockadeScribeTricksterAttacking",
+        "flinching_image_id": "FlockadeScribeTricksterFlinching",
+        "outline_id": "FlockadeScribeTricksterOutline",
+        "attacking_sound": "event:/dlc/ui/flockade_minigame/battle_scribe_attack",
+        "blessing_config_path_id": 27715,
+        "source_file": "resources.assets",
+        "version": "steam_buildid:25223484",
+        "note": null
+      }
+    },
+    {
+      "slug": "the-rotten-shepherd",
+      "id": "cult-of-the-lamb:flockade:the-rotten-shepherd",
+      "name": "The Rotten Shepherd",
+      "source_tables": [
+        "flockade_pieces"
+      ],
+      "data_id": "FlockadePieceType.ShepherdCursed",
+      "origin_kind": null,
+      "zh": {
+        "name": "腐烂牧羊人",
+        "description": "纯洁已被玷污。",
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "flockade_pieces",
+          "source_file": "resources.assets",
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": "FlockadePieceType.ShepherdCursed",
+        "name_en": "The Rotten Shepherd",
+        "name_zh": "腐烂牧羊人",
+        "icon_id": "FlockadeShepherdCursed",
+        "piece_type": 1003,
+        "piece_type_name": "ShepherdCursed",
+        "name_key": "UI/Flockade/Piece/ShepherdCursed/Name",
+        "description_key": "UI/Flockade/Piece/ShepherdCursed/Description",
+        "hint_key": null,
+        "description_en": "Purity now stained.",
+        "description_zh": "纯洁已被玷污。",
+        "hint_en": null,
+        "hint_zh": null,
+        "base_config_path_id": 27699,
+        "base_kind": 3,
+        "base_kind_name": "Shepherd",
+        "base_kind_name_key": null,
+        "base_kind_description_key": null,
+        "base_kind_name_en": null,
+        "base_kind_name_zh": null,
+        "base_kind_description_en": null,
+        "base_kind_description_zh": null,
+        "attacking_image_id": null,
+        "flinching_image_id": "FlockadeShepherdCursedFlinching",
+        "outline_id": "FlockadeShepherdCursedOutline",
+        "attacking_sound": "event:/dlc/ui/flockade_minigame/battle_shepherd_attack",
+        "blessing_config_path_id": 27702,
+        "source_file": "resources.assets",
+        "version": "steam_buildid:25223484",
+        "note": null
+      }
+    },
+    {
+      "slug": "the-false-shepherd",
+      "id": "cult-of-the-lamb:flockade:the-false-shepherd",
+      "name": "The False Shepherd",
+      "source_tables": [
+        "flockade_pieces"
+      ],
+      "data_id": "FlockadePieceType.ShepherdFalse",
+      "origin_kind": null,
+      "zh": {
+        "name": "伪牧羊人",
+        "description": "愿我们能识破伪牧羊人。",
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "flockade_pieces",
+          "source_file": "resources.assets",
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": "FlockadePieceType.ShepherdFalse",
+        "name_en": "The False Shepherd",
+        "name_zh": "伪牧羊人",
+        "icon_id": "FlockadeShepherdFalse",
+        "piece_type": 1002,
+        "piece_type_name": "ShepherdFalse",
+        "name_key": "UI/Flockade/Piece/ShepherdFalse/Name",
+        "description_key": "UI/Flockade/Piece/ShepherdFalse/Description",
+        "hint_key": null,
+        "description_en": "May we know the False Shepherd when they come.",
+        "description_zh": "愿我们能识破伪牧羊人。",
+        "hint_en": null,
+        "hint_zh": null,
+        "base_config_path_id": 27699,
+        "base_kind": 3,
+        "base_kind_name": "Shepherd",
+        "base_kind_name_key": null,
+        "base_kind_description_key": null,
+        "base_kind_name_en": null,
+        "base_kind_name_zh": null,
+        "base_kind_description_en": null,
+        "base_kind_description_zh": null,
+        "attacking_image_id": null,
+        "flinching_image_id": "FlockadeShepherdFalseFlinching",
+        "outline_id": "FlockadeShepherdFalseOutline",
+        "attacking_sound": "event:/dlc/ui/flockade_minigame/battle_shepherd_attack",
+        "blessing_config_path_id": 27705,
+        "source_file": "resources.assets",
+        "version": "steam_buildid:25223484",
+        "note": null
+      }
+    },
+    {
+      "slug": "the-golden-shepherd",
+      "id": "cult-of-the-lamb:flockade:the-golden-shepherd",
+      "name": "The Golden Shepherd",
+      "source_tables": [
+        "flockade_pieces"
+      ],
+      "data_id": "FlockadePieceType.ShepherdGolden",
+      "origin_kind": null,
+      "zh": {
+        "name": "黄金牧羊人",
+        "description": "引领我们走向财富，土地、知识、羊群。",
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "flockade_pieces",
+          "source_file": "resources.assets",
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": "FlockadePieceType.ShepherdGolden",
+        "name_en": "The Golden Shepherd",
+        "name_zh": "黄金牧羊人",
+        "icon_id": "FlockadeShepherdGolden",
+        "piece_type": 1004,
+        "piece_type_name": "ShepherdGolden",
+        "name_key": "UI/Flockade/Piece/ShepherdGolden/Name",
+        "description_key": "UI/Flockade/Piece/ShepherdGolden/Description",
+        "hint_key": null,
+        "description_en": "Guide us to Riches, of land, of lore, of herd.",
+        "description_zh": "引领我们走向财富，土地、知识、羊群。",
+        "hint_en": null,
+        "hint_zh": null,
+        "base_config_path_id": 27699,
+        "base_kind": 3,
+        "base_kind_name": "Shepherd",
+        "base_kind_name_key": null,
+        "base_kind_description_key": null,
+        "base_kind_name_en": null,
+        "base_kind_name_zh": null,
+        "base_kind_description_en": null,
+        "base_kind_description_zh": null,
+        "attacking_image_id": null,
+        "flinching_image_id": "FlockadeShepherdGoldenFlinching",
+        "outline_id": "FlockadeShepherdGoldenOutline",
+        "attacking_sound": "event:/dlc/ui/flockade_minigame/battle_shepherd_attack",
+        "blessing_config_path_id": 27706,
+        "source_file": "resources.assets",
+        "version": "steam_buildid:25223484",
+        "note": null
+      }
+    },
+    {
+      "slug": "the-guardian-shepherd",
+      "id": "cult-of-the-lamb:flockade:the-guardian-shepherd",
+      "name": "The Guardian Shepherd",
+      "source_tables": [
+        "flockade_pieces"
+      ],
+      "data_id": "FlockadePieceType.ShepherdGuardian",
+      "origin_kind": null,
+      "zh": {
+        "name": "守护牧羊人",
+        "description": "我们依仗您的牧杖前行。",
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "flockade_pieces",
+          "source_file": "resources.assets",
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": "FlockadePieceType.ShepherdGuardian",
+        "name_en": "The Guardian Shepherd",
+        "name_zh": "守护牧羊人",
+        "icon_id": "FlockadeShepherdGuardian",
+        "piece_type": 1001,
+        "piece_type_name": "ShepherdGuardian",
+        "name_key": "UI/Flockade/Piece/ShepherdGuardian/Name",
+        "description_key": "UI/Flockade/Piece/ShepherdGuardian/Description",
+        "hint_key": null,
+        "description_en": "By your Crook we do march.",
+        "description_zh": "我们依仗您的牧杖前行。",
+        "hint_en": null,
+        "hint_zh": null,
+        "base_config_path_id": 27699,
+        "base_kind": 3,
+        "base_kind_name": "Shepherd",
+        "base_kind_name_key": null,
+        "base_kind_description_key": null,
+        "base_kind_name_en": null,
+        "base_kind_name_zh": null,
+        "base_kind_description_en": null,
+        "base_kind_description_zh": null,
+        "attacking_image_id": "FlockadeShepherdGuardianAttacking",
+        "flinching_image_id": "FlockadeShepherdGuardianFlinching",
+        "outline_id": "FlockadeShepherdGuardianOutline",
+        "attacking_sound": "event:/dlc/ui/flockade_minigame/battle_shepherd_attack",
+        "blessing_config_path_id": 27707,
+        "source_file": "resources.assets",
+        "version": "steam_buildid:25223484",
+        "note": null
+      }
+    },
+    {
+      "slug": "the-lone-shepherd",
+      "id": "cult-of-the-lamb:flockade:the-lone-shepherd",
+      "name": "The Lone Shepherd",
+      "source_tables": [
+        "flockade_pieces"
+      ],
+      "data_id": "FlockadePieceType.ShepherdLone",
+      "origin_kind": null,
+      "zh": {
+        "name": "孤独牧羊人",
+        "description": "牧羊人，您的羊群如何了？",
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "flockade_pieces",
+          "source_file": "resources.assets",
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": "FlockadePieceType.ShepherdLone",
+        "name_en": "The Lone Shepherd",
+        "name_zh": "孤独牧羊人",
+        "icon_id": "FlockadeShepherdLone",
+        "piece_type": 1005,
+        "piece_type_name": "ShepherdLone",
+        "name_key": "UI/Flockade/Piece/ShepherdLone/Name",
+        "description_key": "UI/Flockade/Piece/ShepherdLone/Description",
+        "hint_key": null,
+        "description_en": "Shepherd, what of your flock?",
+        "description_zh": "牧羊人，您的羊群如何了？",
+        "hint_en": null,
+        "hint_zh": null,
+        "base_config_path_id": 27699,
+        "base_kind": 3,
+        "base_kind_name": "Shepherd",
+        "base_kind_name_key": null,
+        "base_kind_description_key": null,
+        "base_kind_name_en": null,
+        "base_kind_name_zh": null,
+        "base_kind_description_en": null,
+        "base_kind_description_zh": null,
+        "attacking_image_id": null,
+        "flinching_image_id": "FlockadeShepherdLoneFlinching",
+        "outline_id": "FlockadeShepherdLoneOutline",
+        "attacking_sound": "event:/dlc/ui/flockade_minigame/battle_shepherd_attack",
+        "blessing_config_path_id": 27709,
+        "source_file": "resources.assets",
+        "version": "steam_buildid:25223484",
+        "note": null
+      }
+    },
+    {
+      "slug": "the-wandering-shepherd",
+      "id": "cult-of-the-lamb:flockade:the-wandering-shepherd",
+      "name": "The Wandering Shepherd",
+      "source_tables": [
+        "flockade_pieces"
+      ],
+      "data_id": "FlockadePieceType.ShepherdWandering",
+      "origin_kind": null,
+      "zh": {
+        "name": "流浪牧羊人",
+        "description": "世俗羊群的牧羊人；我们皆为您的羊群。",
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "flockade_pieces",
+          "source_file": "resources.assets",
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": "FlockadePieceType.ShepherdWandering",
+        "name_en": "The Wandering Shepherd",
+        "name_zh": "流浪牧羊人",
+        "icon_id": "FlockadeShepherdWandering",
+        "piece_type": 1007,
+        "piece_type_name": "ShepherdWandering",
+        "name_key": "UI/Flockade/Piece/ShepherdWandering/Name",
+        "description_key": "UI/Flockade/Piece/ShepherdWandering/Description",
+        "hint_key": null,
+        "description_en": "Shepherd of the Worldly Flock; we are all your Herd.",
+        "description_zh": "世俗羊群的牧羊人；我们皆为您的羊群。",
+        "hint_en": null,
+        "hint_zh": null,
+        "base_config_path_id": 27699,
+        "base_kind": 3,
+        "base_kind_name": "Shepherd",
+        "base_kind_name_key": null,
+        "base_kind_description_key": null,
+        "base_kind_name_en": null,
+        "base_kind_name_zh": null,
+        "base_kind_description_en": null,
+        "base_kind_description_zh": null,
+        "attacking_image_id": null,
+        "flinching_image_id": "FlockadeShepherdWanderingFlinching",
+        "outline_id": "FlockadeShepherdWanderingOutline",
+        "attacking_sound": "event:/dlc/ui/flockade_minigame/battle_shepherd_attack",
+        "blessing_config_path_id": 27716,
+        "source_file": "resources.assets",
+        "version": "steam_buildid:25223484",
+        "note": null
+      }
+    },
+    {
+      "slug": "mutton-shield",
+      "id": "cult-of-the-lamb:flockade:mutton-shield",
+      "name": "Mutton Shield",
+      "source_tables": [
+        "flockade_pieces"
+      ],
+      "data_id": "FlockadePieceType.Shield",
+      "origin_kind": null,
+      "zh": {
+        "name": "羊肉盾牌",
+        "description": "羊群的捍卫者。",
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "flockade_pieces",
+          "source_file": "resources.assets",
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": "FlockadePieceType.Shield",
+        "name_en": "Mutton Shield",
+        "name_zh": "羊肉盾牌",
+        "icon_id": "FlockadeShield",
+        "piece_type": 100,
+        "piece_type_name": "Shield",
+        "name_key": "UI/Flockade/Piece/Shield/Name",
+        "description_key": "UI/Flockade/Piece/Shield/Description",
+        "hint_key": null,
+        "description_en": "A defender of lambkind.",
+        "description_zh": "羊群的捍卫者。",
+        "hint_en": null,
+        "hint_zh": null,
+        "base_config_path_id": 27700,
+        "base_kind": 0,
+        "base_kind_name": "Shield",
+        "base_kind_name_key": "UI/Flockade/Kind/Shield/Name",
+        "base_kind_description_key": "UI/Flockade/Kind/Shield/Description",
+        "base_kind_name_en": "shield",
+        "base_kind_name_zh": "盾牌",
+        "base_kind_description_en": "A shield that blocks swords.",
+        "base_kind_description_zh": "盾牌可以抵挡利剑。",
+        "attacking_image_id": "FlockadeShieldAttacking",
+        "flinching_image_id": "FlockadeShieldFlinching",
+        "outline_id": "FlockadeShieldOutline",
+        "attacking_sound": "event:/dlc/ui/flockade_minigame/battle_shield_attack",
+        "blessing_config_path_id": 0,
+        "source_file": "resources.assets",
+        "version": "steam_buildid:25223484",
+        "note": null
+      }
+    },
+    {
+      "slug": "elyon-rotten-shield",
+      "id": "cult-of-the-lamb:flockade:elyon-rotten-shield",
+      "name": "Elyon, Rotten Shield",
+      "source_tables": [
+        "flockade_pieces"
+      ],
+      "data_id": "FlockadePieceType.ShieldCursed",
+      "origin_kind": null,
+      "zh": {
+        "name": "艾利翁，腐烂盾牌",
+        "description": "草原的英雄。",
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "flockade_pieces",
+          "source_file": "resources.assets",
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": "FlockadePieceType.ShieldCursed",
+        "name_en": "Elyon, Rotten Shield",
+        "name_zh": "艾利翁，腐烂盾牌",
+        "icon_id": "FlockadeShieldCursed",
+        "piece_type": 105,
+        "piece_type_name": "ShieldCursed",
+        "name_key": "UI/Flockade/Piece/ShieldCursed/Name",
+        "description_key": "UI/Flockade/Piece/ShieldCursed/Description",
+        "hint_key": null,
+        "description_en": "Hero of the Grasslands.",
+        "description_zh": "草原的英雄。",
+        "hint_en": null,
+        "hint_zh": null,
+        "base_config_path_id": 27700,
+        "base_kind": 0,
+        "base_kind_name": "Shield",
+        "base_kind_name_key": "UI/Flockade/Kind/Shield/Name",
+        "base_kind_description_key": "UI/Flockade/Kind/Shield/Description",
+        "base_kind_name_en": "shield",
+        "base_kind_name_zh": "盾牌",
+        "base_kind_description_en": "A shield that blocks swords.",
+        "base_kind_description_zh": "盾牌可以抵挡利剑。",
+        "attacking_image_id": "FlockadeShieldCursedAttacking",
+        "flinching_image_id": "FlockadeShieldCursedFlinching",
+        "outline_id": "FlockadeShieldCursedOutline",
+        "attacking_sound": "event:/dlc/ui/flockade_minigame/battle_shield_attack",
+        "blessing_config_path_id": 27703,
+        "source_file": "resources.assets",
+        "version": "steam_buildid:25223484",
+        "note": null
+      }
+    },
+    {
+      "slug": "kelsen-fallen-shield",
+      "id": "cult-of-the-lamb:flockade:kelsen-fallen-shield",
+      "name": "Kelsen, Fallen Shield",
+      "source_tables": [
+        "flockade_pieces"
+      ],
+      "data_id": "FlockadePieceType.ShieldFallen",
+      "origin_kind": null,
+      "zh": {
+        "name": "凯尔森，堕落盾牌",
+        "description": "最后的捍卫者，失落的胜利者。",
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "flockade_pieces",
+          "source_file": "resources.assets",
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": "FlockadePieceType.ShieldFallen",
+        "name_en": "Kelsen, Fallen Shield",
+        "name_zh": "凯尔森，堕落盾牌",
+        "icon_id": "FlockadeShieldFallen",
+        "piece_type": 102,
+        "piece_type_name": "ShieldFallen",
+        "name_key": "UI/Flockade/Piece/ShieldFallen/Name",
+        "description_key": "UI/Flockade/Piece/ShieldFallen/Description",
+        "hint_key": null,
+        "description_en": "The last defender, the lost victor.",
+        "description_zh": "最后的捍卫者，失落的胜利者。",
+        "hint_en": null,
+        "hint_zh": null,
+        "base_config_path_id": 27700,
+        "base_kind": 0,
+        "base_kind_name": "Shield",
+        "base_kind_name_key": "UI/Flockade/Kind/Shield/Name",
+        "base_kind_description_key": "UI/Flockade/Kind/Shield/Description",
+        "base_kind_name_en": "shield",
+        "base_kind_name_zh": "盾牌",
+        "base_kind_description_en": "A shield that blocks swords.",
+        "base_kind_description_zh": "盾牌可以抵挡利剑。",
+        "attacking_image_id": "FlockadeShieldFallenAttacking",
+        "flinching_image_id": "FlockadeShieldFallenFlinching",
+        "outline_id": "FlockadeShieldFallenOutline",
+        "attacking_sound": "event:/dlc/ui/flockade_minigame/battle_shield_attack",
+        "blessing_config_path_id": 27704,
+        "source_file": "resources.assets",
+        "version": "steam_buildid:25223484",
+        "note": null
+      }
+    },
+    {
+      "slug": "mihr-just-shield",
+      "id": "cult-of-the-lamb:flockade:mihr-just-shield",
+      "name": "Mihr, Just Shield",
+      "source_tables": [
+        "flockade_pieces"
+      ],
+      "data_id": "FlockadePieceType.ShieldJust",
+      "origin_kind": null,
+      "zh": {
+        "name": "米尔，公正盾牌",
+        "description": "正义的捍卫者。",
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "flockade_pieces",
+          "source_file": "resources.assets",
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": "FlockadePieceType.ShieldJust",
+        "name_en": "Mihr, Just Shield",
+        "name_zh": "米尔，公正盾牌",
+        "icon_id": "FlockadeShieldJust",
+        "piece_type": 101,
+        "piece_type_name": "ShieldJust",
+        "name_key": "UI/Flockade/Piece/ShieldJust/Name",
+        "description_key": "UI/Flockade/Piece/ShieldJust/Description",
+        "hint_key": null,
+        "description_en": "Defender of justice.",
+        "description_zh": "正义的捍卫者。",
+        "hint_en": null,
+        "hint_zh": null,
+        "base_config_path_id": 27700,
+        "base_kind": 0,
+        "base_kind_name": "Shield",
+        "base_kind_name_key": "UI/Flockade/Kind/Shield/Name",
+        "base_kind_description_key": "UI/Flockade/Kind/Shield/Description",
+        "base_kind_name_en": "shield",
+        "base_kind_name_zh": "盾牌",
+        "base_kind_description_en": "A shield that blocks swords.",
+        "base_kind_description_zh": "盾牌可以抵挡利剑。",
+        "attacking_image_id": "FlockadeShieldJustAttacking",
+        "flinching_image_id": "FlockadeShieldJustFlinching",
+        "outline_id": "FlockadeShieldJustOutline",
+        "attacking_sound": "event:/dlc/ui/flockade_minigame/battle_shield_attack",
+        "blessing_config_path_id": 27708,
+        "source_file": "resources.assets",
+        "version": "steam_buildid:25223484",
+        "note": null
+      }
+    },
+    {
+      "slug": "januros-marked-shield",
+      "id": "cult-of-the-lamb:flockade:januros-marked-shield",
+      "name": "Januros, Marked Shield",
+      "source_tables": [
+        "flockade_pieces"
+      ],
+      "data_id": "FlockadePieceType.ShieldMarked",
+      "origin_kind": null,
+      "zh": {
+        "name": "贾努罗斯，标记盾牌",
+        "description": "坚定地抵御掠食者。",
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "flockade_pieces",
+          "source_file": "resources.assets",
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": "FlockadePieceType.ShieldMarked",
+        "name_en": "Januros, Marked Shield",
+        "name_zh": "贾努罗斯，标记盾牌",
+        "icon_id": "FlockadeShieldMarked",
+        "piece_type": 108,
+        "piece_type_name": "ShieldMarked",
+        "name_key": "UI/Flockade/Piece/ShieldMarked/Name",
+        "description_key": "UI/Flockade/Piece/ShieldMarked/Description",
+        "hint_key": null,
+        "description_en": "Stood stalwart against predators.",
+        "description_zh": "坚定地抵御掠食者。",
+        "hint_en": null,
+        "hint_zh": null,
+        "base_config_path_id": 27700,
+        "base_kind": 0,
+        "base_kind_name": "Shield",
+        "base_kind_name_key": "UI/Flockade/Kind/Shield/Name",
+        "base_kind_description_key": "UI/Flockade/Kind/Shield/Description",
+        "base_kind_name_en": "shield",
+        "base_kind_name_zh": "盾牌",
+        "base_kind_description_en": "A shield that blocks swords.",
+        "base_kind_description_zh": "盾牌可以抵挡利剑。",
+        "attacking_image_id": "FlockadeShieldMarkedAttacking",
+        "flinching_image_id": "FlockadeShieldMarkedFlinching",
+        "outline_id": "FlockadeShieldMarkedOutline",
+        "attacking_sound": "event:/dlc/ui/flockade_minigame/battle_shield_attack",
+        "blessing_config_path_id": 27710,
+        "source_file": "resources.assets",
+        "version": "steam_buildid:25223484",
+        "note": null
+      }
+    },
+    {
+      "slug": "adriel-mercenary-shield",
+      "id": "cult-of-the-lamb:flockade:adriel-mercenary-shield",
+      "name": "Adriel, Mercenary Shield",
+      "source_tables": [
+        "flockade_pieces"
+      ],
+      "data_id": "FlockadePieceType.ShieldMercenary",
+      "origin_kind": null,
+      "zh": {
+        "name": "阿德里尔，雇佣兵盾牌",
+        "description": "蹄步飞快，风将她送回了家。",
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "flockade_pieces",
+          "source_file": "resources.assets",
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": "FlockadePieceType.ShieldMercenary",
+        "name_en": "Adriel, Mercenary Shield",
+        "name_zh": "阿德里尔，雇佣兵盾牌",
+        "icon_id": "FlockadeShieldMercenary",
+        "piece_type": 107,
+        "piece_type_name": "ShieldMercenary",
+        "name_key": "UI/Flockade/Piece/ShieldMercenary/Name",
+        "description_key": "UI/Flockade/Piece/ShieldMercenary/Description",
+        "hint_key": null,
+        "description_en": "Fleet of hoof, the wind brought her home.",
+        "description_zh": "蹄步飞快，风将她送回了家。",
+        "hint_en": null,
+        "hint_zh": null,
+        "base_config_path_id": 27700,
+        "base_kind": 0,
+        "base_kind_name": "Shield",
+        "base_kind_name_key": "UI/Flockade/Kind/Shield/Name",
+        "base_kind_description_key": "UI/Flockade/Kind/Shield/Description",
+        "base_kind_name_en": "shield",
+        "base_kind_name_zh": "盾牌",
+        "base_kind_description_en": "A shield that blocks swords.",
+        "base_kind_description_zh": "盾牌可以抵挡利剑。",
+        "attacking_image_id": "FlockadeShieldMercenaryAttacking",
+        "flinching_image_id": "FlockadeShieldMercenaryFlinching",
+        "outline_id": "FlockadeShieldMercenaryOutline",
+        "attacking_sound": "event:/dlc/ui/flockade_minigame/battle_shield_attack",
+        "blessing_config_path_id": 27711,
+        "source_file": "resources.assets",
+        "version": "steam_buildid:25223484",
+        "note": null
+      }
+    },
+    {
+      "slug": "domiel-prize-shield",
+      "id": "cult-of-the-lamb:flockade:domiel-prize-shield",
+      "name": "Domiel, Prize Shield",
+      "source_tables": [
+        "flockade_pieces"
+      ],
+      "data_id": "FlockadePieceType.ShieldPrize",
+      "origin_kind": null,
+      "zh": {
+        "name": "多米埃尔，奖赏盾牌",
+        "description": "守护着巨额财富。",
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "flockade_pieces",
+          "source_file": "resources.assets",
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": "FlockadePieceType.ShieldPrize",
+        "name_en": "Domiel, Prize Shield",
+        "name_zh": "多米埃尔，奖赏盾牌",
+        "icon_id": "FlockadeShieldPrize",
+        "piece_type": 104,
+        "piece_type_name": "ShieldPrize",
+        "name_key": "UI/Flockade/Piece/ShieldPrize/Name",
+        "description_key": "UI/Flockade/Piece/ShieldPrize/Description",
+        "hint_key": null,
+        "description_en": "Protector of grand riches.",
+        "description_zh": "守护着巨额财富。",
+        "hint_en": null,
+        "hint_zh": null,
+        "base_config_path_id": 27700,
+        "base_kind": 0,
+        "base_kind_name": "Shield",
+        "base_kind_name_key": "UI/Flockade/Kind/Shield/Name",
+        "base_kind_description_key": "UI/Flockade/Kind/Shield/Description",
+        "base_kind_name_en": "shield",
+        "base_kind_name_zh": "盾牌",
+        "base_kind_description_en": "A shield that blocks swords.",
+        "base_kind_description_zh": "盾牌可以抵挡利剑。",
+        "attacking_image_id": "FlockadeShieldPrizeAttacking",
+        "flinching_image_id": "FlockadeShieldPrizeFlinching",
+        "outline_id": "FlockadeShieldPrizeOutline",
+        "attacking_sound": "event:/dlc/ui/flockade_minigame/battle_shield_attack",
+        "blessing_config_path_id": 27712,
+        "source_file": "resources.assets",
+        "version": "steam_buildid:25223484",
+        "note": null
+      }
+    },
+    {
+      "slug": "aidonius-risen-shield",
+      "id": "cult-of-the-lamb:flockade:aidonius-risen-shield",
+      "name": "Aidonius, Risen Shield",
+      "source_tables": [
+        "flockade_pieces"
+      ],
+      "data_id": "FlockadePieceType.ShieldRisen",
+      "origin_kind": null,
+      "zh": {
+        "name": "艾迪奥尼乌斯，复活盾牌",
+        "description": "第一个冲向獠牙与利爪。",
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "flockade_pieces",
+          "source_file": "resources.assets",
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": "FlockadePieceType.ShieldRisen",
+        "name_en": "Aidonius, Risen Shield",
+        "name_zh": "艾迪奥尼乌斯，复活盾牌",
+        "icon_id": "FlockadeShieldRisen",
+        "piece_type": 103,
+        "piece_type_name": "ShieldRisen",
+        "name_key": "UI/Flockade/Piece/ShieldRisen/Name",
+        "description_key": "UI/Flockade/Piece/ShieldRisen/Description",
+        "hint_key": null,
+        "description_en": "The first to press forward against Tooth and Claw.",
+        "description_zh": "第一个冲向獠牙与利爪。",
+        "hint_en": null,
+        "hint_zh": null,
+        "base_config_path_id": 27700,
+        "base_kind": 0,
+        "base_kind_name": "Shield",
+        "base_kind_name_key": "UI/Flockade/Kind/Shield/Name",
+        "base_kind_description_key": "UI/Flockade/Kind/Shield/Description",
+        "base_kind_name_en": "shield",
+        "base_kind_name_zh": "盾牌",
+        "base_kind_description_en": "A shield that blocks swords.",
+        "base_kind_description_zh": "盾牌可以抵挡利剑。",
+        "attacking_image_id": "FlockadeShieldRisenAttacking",
+        "flinching_image_id": "FlockadeShieldRisenFlinching",
+        "outline_id": "FlockadeShieldRisenOutline",
+        "attacking_sound": "event:/dlc/ui/flockade_minigame/battle_shield_attack",
+        "blessing_config_path_id": 27713,
+        "source_file": "resources.assets",
+        "version": "steam_buildid:25223484",
+        "note": null
+      }
+    },
+    {
+      "slug": "icirath-scout-shield",
+      "id": "cult-of-the-lamb:flockade:icirath-scout-shield",
+      "name": "Icirath, Scout Shield",
+      "source_tables": [
+        "flockade_pieces"
+      ],
+      "data_id": "FlockadePieceType.ShieldScout",
+      "origin_kind": null,
+      "zh": {
+        "name": "伊西拉特，侦察盾牌",
+        "description": "将牧羊人的牧杖送回。",
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "flockade_pieces",
+          "source_file": "resources.assets",
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": "FlockadePieceType.ShieldScout",
+        "name_en": "Icirath, Scout Shield",
+        "name_zh": "伊西拉特，侦察盾牌",
+        "icon_id": "FlockadeShieldScout",
+        "piece_type": 106,
+        "piece_type_name": "ShieldScout",
+        "name_key": "UI/Flockade/Piece/ShieldScout/Name",
+        "description_key": "UI/Flockade/Piece/ShieldScout/Description",
+        "hint_key": null,
+        "description_en": "Returned the Shepherd's Crook home.",
+        "description_zh": "将牧羊人的牧杖送回。",
+        "hint_en": null,
+        "hint_zh": null,
+        "base_config_path_id": 27700,
+        "base_kind": 0,
+        "base_kind_name": "Shield",
+        "base_kind_name_key": "UI/Flockade/Kind/Shield/Name",
+        "base_kind_description_key": "UI/Flockade/Kind/Shield/Description",
+        "base_kind_name_en": "shield",
+        "base_kind_name_zh": "盾牌",
+        "base_kind_description_en": "A shield that blocks swords.",
+        "base_kind_description_zh": "盾牌可以抵挡利剑。",
+        "attacking_image_id": "FlockadeShieldScoutAttacking",
+        "flinching_image_id": "FlockadeShieldScoutFlinching",
+        "outline_id": "FlockadeShieldScoutOutline",
+        "attacking_sound": "event:/dlc/ui/flockade_minigame/battle_shield_attack",
+        "blessing_config_path_id": 27714,
+        "source_file": "resources.assets",
+        "version": "steam_buildid:25223484",
+        "note": null
+      }
+    },
+    {
+      "slug": "ram-trickster-shield",
+      "id": "cult-of-the-lamb:flockade:ram-trickster-shield",
+      "name": "Ram, Trickster Shield",
+      "source_tables": [
+        "flockade_pieces"
+      ],
+      "data_id": "FlockadePieceType.ShieldTrickster",
+      "origin_kind": null,
+      "zh": {
+        "name": "公羊，骗术师盾牌",
+        "description": "骗术师教众的公羊。",
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "flockade_pieces",
+          "source_file": "resources.assets",
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": "FlockadePieceType.ShieldTrickster",
+        "name_en": "Ram, Trickster Shield",
+        "name_zh": "公羊，骗术师盾牌",
+        "icon_id": "FlockadeShieldTrickster",
+        "piece_type": 109,
+        "piece_type_name": "ShieldTrickster",
+        "name_key": "UI/Flockade/Piece/ShieldTrickster/Name",
+        "description_key": "UI/Flockade/Piece/ShieldTrickster/Description",
+        "hint_key": null,
+        "description_en": "Ram of the trickster flock.",
+        "description_zh": "骗术师教众的公羊。",
+        "hint_en": null,
+        "hint_zh": null,
+        "base_config_path_id": 27700,
+        "base_kind": 0,
+        "base_kind_name": "Shield",
+        "base_kind_name_key": "UI/Flockade/Kind/Shield/Name",
+        "base_kind_description_key": "UI/Flockade/Kind/Shield/Description",
+        "base_kind_name_en": "shield",
+        "base_kind_name_zh": "盾牌",
+        "base_kind_description_en": "A shield that blocks swords.",
+        "base_kind_description_zh": "盾牌可以抵挡利剑。",
+        "attacking_image_id": "FlockadeShieldTricksterAttacking",
+        "flinching_image_id": "FlockadeShieldTricksterFlinching",
+        "outline_id": "FlockadeShieldTricksterOutline",
+        "attacking_sound": "event:/dlc/ui/flockade_minigame/battle_shield_attack",
+        "blessing_config_path_id": 27715,
+        "source_file": "resources.assets",
+        "version": "steam_buildid:25223484",
+        "note": null
+      }
+    },
+    {
+      "slug": "mutton-sword",
+      "id": "cult-of-the-lamb:flockade:mutton-sword",
+      "name": "Mutton Sword",
+      "source_tables": [
+        "flockade_pieces"
+      ],
+      "data_id": "FlockadePieceType.Sword",
+      "origin_kind": null,
+      "zh": {
+        "name": "羊肉利剑",
+        "description": "羔羊勇士中最勇敢的一位。",
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "flockade_pieces",
+          "source_file": "resources.assets",
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": "FlockadePieceType.Sword",
+        "name_en": "Mutton Sword",
+        "name_zh": "羊肉利剑",
+        "icon_id": "FlockadeSword",
+        "piece_type": 0,
+        "piece_type_name": "Sword",
+        "name_key": "UI/Flockade/Piece/Sword/Name",
+        "description_key": "UI/Flockade/Piece/Sword/Description",
+        "hint_key": null,
+        "description_en": "Bravest of lamb warriors.",
+        "description_zh": "羔羊勇士中最勇敢的一位。",
+        "hint_en": null,
+        "hint_zh": null,
+        "base_config_path_id": 27701,
+        "base_kind": 2,
+        "base_kind_name": "Sword",
+        "base_kind_name_key": "UI/Flockade/Kind/Sword/Name",
+        "base_kind_description_key": "UI/Flockade/Kind/Sword/Description",
+        "base_kind_name_en": "sword",
+        "base_kind_name_zh": "利剑",
+        "base_kind_description_en": "A sword that cuts scripture.",
+        "base_kind_description_zh": "利剑可以砍破文书",
+        "attacking_image_id": "FlockadeSwordAttacking",
+        "flinching_image_id": "FlockadeSwordFlinching",
+        "outline_id": "FlockadeSwordOutline",
+        "attacking_sound": "event:/dlc/ui/flockade_minigame/battle_sword_attack",
+        "blessing_config_path_id": 0,
+        "source_file": "resources.assets",
+        "version": "steam_buildid:25223484",
+        "note": null
+      }
+    },
+    {
+      "slug": "lornileth-rotten-sword",
+      "id": "cult-of-the-lamb:flockade:lornileth-rotten-sword",
+      "name": "Lornileth, Rotten Sword",
+      "source_tables": [
+        "flockade_pieces"
+      ],
+      "data_id": "FlockadePieceType.SwordCursed",
+      "origin_kind": null,
+      "zh": {
+        "name": "洛尼莱斯，腐朽利剑",
+        "description": "对獠牙与利爪给予致命一击。",
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "flockade_pieces",
+          "source_file": "resources.assets",
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": "FlockadePieceType.SwordCursed",
+        "name_en": "Lornileth, Rotten Sword",
+        "name_zh": "洛尼莱斯，腐朽利剑",
+        "icon_id": "FlockadeSwordCursed",
+        "piece_type": 5,
+        "piece_type_name": "SwordCursed",
+        "name_key": "UI/Flockade/Piece/SwordCursed/Name",
+        "description_key": "UI/Flockade/Piece/SwordCursed/Description",
+        "hint_key": null,
+        "description_en": "Dealt the killing blow against Tooth and Claw.",
+        "description_zh": "对獠牙与利爪给予致命一击。",
+        "hint_en": null,
+        "hint_zh": null,
+        "base_config_path_id": 27701,
+        "base_kind": 2,
+        "base_kind_name": "Sword",
+        "base_kind_name_key": "UI/Flockade/Kind/Sword/Name",
+        "base_kind_description_key": "UI/Flockade/Kind/Sword/Description",
+        "base_kind_name_en": "sword",
+        "base_kind_name_zh": "利剑",
+        "base_kind_description_en": "A sword that cuts scripture.",
+        "base_kind_description_zh": "利剑可以砍破文书",
+        "attacking_image_id": "FlockadeSwordCursedAttacking",
+        "flinching_image_id": "FlockadeSwordCursedFlinching",
+        "outline_id": "FlockadeSwordCursedOutline",
+        "attacking_sound": "event:/dlc/ui/flockade_minigame/battle_sword_attack",
+        "blessing_config_path_id": 27703,
+        "source_file": "resources.assets",
+        "version": "steam_buildid:25223484",
+        "note": null
+      }
+    },
+    {
+      "slug": "jorpiel-fallen-sword",
+      "id": "cult-of-the-lamb:flockade:jorpiel-fallen-sword",
+      "name": "Jorpiel, Fallen Sword",
+      "source_tables": [
+        "flockade_pieces"
+      ],
+      "data_id": "FlockadePieceType.SwordFallen",
+      "origin_kind": null,
+      "zh": {
+        "name": "乔皮尔，堕落利剑",
+        "description": "宁愿战死剑下，也不愿投降。",
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "flockade_pieces",
+          "source_file": "resources.assets",
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": "FlockadePieceType.SwordFallen",
+        "name_en": "Jorpiel, Fallen Sword",
+        "name_zh": "乔皮尔，堕落利剑",
+        "icon_id": "FlockadeSwordFallen",
+        "piece_type": 2,
+        "piece_type_name": "SwordFallen",
+        "name_key": "UI/Flockade/Piece/SwordFallen/Name",
+        "description_key": "UI/Flockade/Piece/SwordFallen/Description",
+        "hint_key": null,
+        "description_en": "Upon their sword they fell, rather than surrender.",
+        "description_zh": "宁愿战死剑下，也不愿投降。",
+        "hint_en": null,
+        "hint_zh": null,
+        "base_config_path_id": 27701,
+        "base_kind": 2,
+        "base_kind_name": "Sword",
+        "base_kind_name_key": "UI/Flockade/Kind/Sword/Name",
+        "base_kind_description_key": "UI/Flockade/Kind/Sword/Description",
+        "base_kind_name_en": "sword",
+        "base_kind_name_zh": "利剑",
+        "base_kind_description_en": "A sword that cuts scripture.",
+        "base_kind_description_zh": "利剑可以砍破文书",
+        "attacking_image_id": "FlockadeSwordFallenAttacking",
+        "flinching_image_id": "FlockadeSwordFallenFlinching",
+        "outline_id": "FlockadeSwordFallenOutline",
+        "attacking_sound": "event:/dlc/ui/flockade_minigame/battle_sword_attack",
+        "blessing_config_path_id": 27704,
+        "source_file": "resources.assets",
+        "version": "steam_buildid:25223484",
+        "note": null
+      }
+    },
+    {
+      "slug": "usiu-just-sword",
+      "id": "cult-of-the-lamb:flockade:usiu-just-sword",
+      "name": "Usiu, Just Sword",
+      "source_tables": [
+        "flockade_pieces"
+      ],
+      "data_id": "FlockadePieceType.SwordJust",
+      "origin_kind": null,
+      "zh": {
+        "name": "乌西乌，正义利剑",
+        "description": "母羊之陨战斗的胜利者。",
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "flockade_pieces",
+          "source_file": "resources.assets",
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": "FlockadePieceType.SwordJust",
+        "name_en": "Usiu, Just Sword",
+        "name_zh": "乌西乌，正义利剑",
+        "icon_id": "FlockadeSwordJust",
+        "piece_type": 1,
+        "piece_type_name": "SwordJust",
+        "name_key": "UI/Flockade/Piece/SwordJust/Name",
+        "description_key": "UI/Flockade/Piece/SwordJust/Description",
+        "hint_key": null,
+        "description_en": "Victor of the Ewefall skirmish.",
+        "description_zh": "母羊之陨战斗的胜利者。",
+        "hint_en": null,
+        "hint_zh": null,
+        "base_config_path_id": 27701,
+        "base_kind": 2,
+        "base_kind_name": "Sword",
+        "base_kind_name_key": "UI/Flockade/Kind/Sword/Name",
+        "base_kind_description_key": "UI/Flockade/Kind/Sword/Description",
+        "base_kind_name_en": "sword",
+        "base_kind_name_zh": "利剑",
+        "base_kind_description_en": "A sword that cuts scripture.",
+        "base_kind_description_zh": "利剑可以砍破文书",
+        "attacking_image_id": "FlockadeSwordJustAttacking",
+        "flinching_image_id": "FlockadeSwordJustFlinching",
+        "outline_id": "FlockadeSwordJustOutline",
+        "attacking_sound": "event:/dlc/ui/flockade_minigame/battle_sword_attack",
+        "blessing_config_path_id": 27708,
+        "source_file": "resources.assets",
+        "version": "steam_buildid:25223484",
+        "note": null
+      }
+    },
+    {
+      "slug": "harriath-marked-sword",
+      "id": "cult-of-the-lamb:flockade:harriath-marked-sword",
+      "name": "Harriath, Marked Sword",
+      "source_tables": [
+        "flockade_pieces"
+      ],
+      "data_id": "FlockadePieceType.SwordMarked",
+      "origin_kind": null,
+      "zh": {
+        "name": "哈里亚斯，标记利剑",
+        "description": "被利爪划伤，被獠牙咬伤，他们消失了。",
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "flockade_pieces",
+          "source_file": "resources.assets",
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": "FlockadePieceType.SwordMarked",
+        "name_en": "Harriath, Marked Sword",
+        "name_zh": "哈里亚斯，标记利剑",
+        "icon_id": "FlockadeSwordMarked",
+        "piece_type": 8,
+        "piece_type_name": "SwordMarked",
+        "name_key": "UI/Flockade/Piece/SwordMarked/Name",
+        "description_key": "UI/Flockade/Piece/SwordMarked/Description",
+        "hint_key": null,
+        "description_en": "Marred by Claw, wounded by Tooth, they vanished.",
+        "description_zh": "被利爪划伤，被獠牙咬伤，他们消失了。",
+        "hint_en": null,
+        "hint_zh": null,
+        "base_config_path_id": 27701,
+        "base_kind": 2,
+        "base_kind_name": "Sword",
+        "base_kind_name_key": "UI/Flockade/Kind/Sword/Name",
+        "base_kind_description_key": "UI/Flockade/Kind/Sword/Description",
+        "base_kind_name_en": "sword",
+        "base_kind_name_zh": "利剑",
+        "base_kind_description_en": "A sword that cuts scripture.",
+        "base_kind_description_zh": "利剑可以砍破文书",
+        "attacking_image_id": "FlockadeSwordMarkedAttacking",
+        "flinching_image_id": "FlockadeSwordMarkedFlinching",
+        "outline_id": "FlockadeSwordMarkedOutline",
+        "attacking_sound": "event:/dlc/ui/flockade_minigame/battle_sword_attack",
+        "blessing_config_path_id": 27710,
+        "source_file": "resources.assets",
+        "version": "steam_buildid:25223484",
+        "note": null
+      }
+    },
+    {
+      "slug": "carlen-mercenary-sword",
+      "id": "cult-of-the-lamb:flockade:carlen-mercenary-sword",
+      "name": "Carlen, Mercenary Sword",
+      "source_tables": [
+        "flockade_pieces"
+      ],
+      "data_id": "FlockadePieceType.SwordMercenary",
+      "origin_kind": null,
+      "zh": {
+        "name": "卡伦，雇佣兵利剑",
+        "description": "以锋利的剑刃和机智闻名。",
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "flockade_pieces",
+          "source_file": "resources.assets",
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": "FlockadePieceType.SwordMercenary",
+        "name_en": "Carlen, Mercenary Sword",
+        "name_zh": "卡伦，雇佣兵利剑",
+        "icon_id": "FlockadeSwordMercenary",
+        "piece_type": 7,
+        "piece_type_name": "SwordMercenary",
+        "name_key": "UI/Flockade/Piece/SwordMercenary/Name",
+        "description_key": "UI/Flockade/Piece/SwordMercenary/Description",
+        "hint_key": null,
+        "description_en": "Renowned for sharp blade and wit.",
+        "description_zh": "以锋利的剑刃和机智闻名。",
+        "hint_en": null,
+        "hint_zh": null,
+        "base_config_path_id": 27701,
+        "base_kind": 2,
+        "base_kind_name": "Sword",
+        "base_kind_name_key": "UI/Flockade/Kind/Sword/Name",
+        "base_kind_description_key": "UI/Flockade/Kind/Sword/Description",
+        "base_kind_name_en": "sword",
+        "base_kind_name_zh": "利剑",
+        "base_kind_description_en": "A sword that cuts scripture.",
+        "base_kind_description_zh": "利剑可以砍破文书",
+        "attacking_image_id": "FlockadeSwordMercenaryAttacking",
+        "flinching_image_id": "FlockadeSwordMercenaryFlinching",
+        "outline_id": "FlockadeSwordMercenaryOutline",
+        "attacking_sound": "event:/dlc/ui/flockade_minigame/battle_sword_attack",
+        "blessing_config_path_id": 27711,
+        "source_file": "resources.assets",
+        "version": "steam_buildid:25223484",
+        "note": null
+      }
+    },
+    {
+      "slug": "madan-prize-sword",
+      "id": "cult-of-the-lamb:flockade:madan-prize-sword",
+      "name": "Madan, Prize Sword",
+      "source_tables": [
+        "flockade_pieces"
+      ],
+      "data_id": "FlockadePieceType.SwordPrize",
+      "origin_kind": null,
+      "zh": {
+        "name": "马丹，奖赏利剑",
+        "description": "羊族最伟大的勇士之一。",
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "flockade_pieces",
+          "source_file": "resources.assets",
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": "FlockadePieceType.SwordPrize",
+        "name_en": "Madan, Prize Sword",
+        "name_zh": "马丹，奖赏利剑",
+        "icon_id": "FlockadeSwordPrize",
+        "piece_type": 4,
+        "piece_type_name": "SwordPrize",
+        "name_key": "UI/Flockade/Piece/SwordPrize/Name",
+        "description_key": "UI/Flockade/Piece/SwordPrize/Description",
+        "hint_key": null,
+        "description_en": "One of lambkind's greatest champions.",
+        "description_zh": "羊族最伟大的勇士之一。",
+        "hint_en": null,
+        "hint_zh": null,
+        "base_config_path_id": 27701,
+        "base_kind": 2,
+        "base_kind_name": "Sword",
+        "base_kind_name_key": "UI/Flockade/Kind/Sword/Name",
+        "base_kind_description_key": "UI/Flockade/Kind/Sword/Description",
+        "base_kind_name_en": "sword",
+        "base_kind_name_zh": "利剑",
+        "base_kind_description_en": "A sword that cuts scripture.",
+        "base_kind_description_zh": "利剑可以砍破文书",
+        "attacking_image_id": "FlockadeSwordPrizeAttacking",
+        "flinching_image_id": "FlockadeSwordPrizeFlinching",
+        "outline_id": "FlockadeSwordPrizeOutline",
+        "attacking_sound": "event:/dlc/ui/flockade_minigame/battle_sword_attack",
+        "blessing_config_path_id": 27712,
+        "source_file": "resources.assets",
+        "version": "steam_buildid:25223484",
+        "note": null
+      }
+    },
+    {
+      "slug": "douma-risen-sword",
+      "id": "cult-of-the-lamb:flockade:douma-risen-sword",
+      "name": "Douma, Risen Sword",
+      "source_tables": [
+        "flockade_pieces"
+      ],
+      "data_id": "FlockadePieceType.SwordRisen",
+      "origin_kind": null,
+      "zh": {
+        "name": "杜马，复活利剑",
+        "description": "她的叫声预示着在失蹄之战的冲锋。",
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "flockade_pieces",
+          "source_file": "resources.assets",
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": "FlockadePieceType.SwordRisen",
+        "name_en": "Douma, Risen Sword",
+        "name_zh": "杜马，复活利剑",
+        "icon_id": "FlockadeSwordRisen",
+        "piece_type": 3,
+        "piece_type_name": "SwordRisen",
+        "name_key": "UI/Flockade/Piece/SwordRisen/Name",
+        "description_key": "UI/Flockade/Piece/SwordRisen/Description",
+        "hint_key": null,
+        "description_en": "Her bleats signalled the charge at Lost Hoof.",
+        "description_zh": "她的叫声预示着在失蹄之战的冲锋。",
+        "hint_en": null,
+        "hint_zh": null,
+        "base_config_path_id": 27701,
+        "base_kind": 2,
+        "base_kind_name": "Sword",
+        "base_kind_name_key": "UI/Flockade/Kind/Sword/Name",
+        "base_kind_description_key": "UI/Flockade/Kind/Sword/Description",
+        "base_kind_name_en": "sword",
+        "base_kind_name_zh": "利剑",
+        "base_kind_description_en": "A sword that cuts scripture.",
+        "base_kind_description_zh": "利剑可以砍破文书",
+        "attacking_image_id": "FlockadeSwordRisenAttacking",
+        "flinching_image_id": "FlockadeSwordRisenFlinching",
+        "outline_id": "FlockadeSwordRisenOutline",
+        "attacking_sound": "event:/dlc/ui/flockade_minigame/battle_sword_attack",
+        "blessing_config_path_id": 27713,
+        "source_file": "resources.assets",
+        "version": "steam_buildid:25223484",
+        "note": null
+      }
+    },
+    {
+      "slug": "phine-scout-sword",
+      "id": "cult-of-the-lamb:flockade:phine-scout-sword",
+      "name": "Phine, Scout Sword",
+      "source_tables": [
+        "flockade_pieces"
+      ],
+      "data_id": "FlockadePieceType.SwordScout",
+      "origin_kind": null,
+      "zh": {
+        "name": "菲恩，侦察利剑",
+        "description": "最快、最安静的士兵。",
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "flockade_pieces",
+          "source_file": "resources.assets",
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": "FlockadePieceType.SwordScout",
+        "name_en": "Phine, Scout Sword",
+        "name_zh": "菲恩，侦察利剑",
+        "icon_id": "FlockadeSwordScout",
+        "piece_type": 6,
+        "piece_type_name": "SwordScout",
+        "name_key": "UI/Flockade/Piece/SwordScout/Name",
+        "description_key": "UI/Flockade/Piece/SwordScout/Description",
+        "hint_key": null,
+        "description_en": "Quickest, quietest of soldiers.",
+        "description_zh": "最快、最安静的士兵。",
+        "hint_en": null,
+        "hint_zh": null,
+        "base_config_path_id": 27701,
+        "base_kind": 2,
+        "base_kind_name": "Sword",
+        "base_kind_name_key": "UI/Flockade/Kind/Sword/Name",
+        "base_kind_description_key": "UI/Flockade/Kind/Sword/Description",
+        "base_kind_name_en": "sword",
+        "base_kind_name_zh": "利剑",
+        "base_kind_description_en": "A sword that cuts scripture.",
+        "base_kind_description_zh": "利剑可以砍破文书",
+        "attacking_image_id": "FlockadeSwordScoutAttacking",
+        "flinching_image_id": "FlockadeSwordScoutFlinching",
+        "outline_id": "FlockadeSwordScoutOutline",
+        "attacking_sound": "event:/dlc/ui/flockade_minigame/battle_sword_attack",
+        "blessing_config_path_id": 27714,
+        "source_file": "resources.assets",
+        "version": "steam_buildid:25223484",
+        "note": null
+      }
+    },
+    {
+      "slug": "ewe-trickster-sword",
+      "id": "cult-of-the-lamb:flockade:ewe-trickster-sword",
+      "name": "Ewe, Trickster Sword",
+      "source_tables": [
+        "flockade_pieces"
+      ],
+      "data_id": "FlockadePieceType.SwordTrickster",
+      "origin_kind": null,
+      "zh": {
+        "name": "母羊，骗术师利剑",
+        "description": "骗术师教众的母羊。",
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "flockade_pieces",
+          "source_file": "resources.assets",
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": "FlockadePieceType.SwordTrickster",
+        "name_en": "Ewe, Trickster Sword",
+        "name_zh": "母羊，骗术师利剑",
+        "icon_id": "FlockadeSwordTrickster",
+        "piece_type": 9,
+        "piece_type_name": "SwordTrickster",
+        "name_key": "UI/Flockade/Piece/SwordTrickster/Name",
+        "description_key": "UI/Flockade/Piece/SwordTrickster/Description",
+        "hint_key": null,
+        "description_en": "Ewe of the trickster flock.",
+        "description_zh": "骗术师教众的母羊。",
+        "hint_en": null,
+        "hint_zh": null,
+        "base_config_path_id": 27701,
+        "base_kind": 2,
+        "base_kind_name": "Sword",
+        "base_kind_name_key": "UI/Flockade/Kind/Sword/Name",
+        "base_kind_description_key": "UI/Flockade/Kind/Sword/Description",
+        "base_kind_name_en": "sword",
+        "base_kind_name_zh": "利剑",
+        "base_kind_description_en": "A sword that cuts scripture.",
+        "base_kind_description_zh": "利剑可以砍破文书",
+        "attacking_image_id": "FlockadeSwordTricksterAttacking",
+        "flinching_image_id": "FlockadeSwordTricksterFlinching",
+        "outline_id": "FlockadeSwordTricksterOutline",
+        "attacking_sound": "event:/dlc/ui/flockade_minigame/battle_sword_attack",
+        "blessing_config_path_id": 27715,
+        "source_file": "resources.assets",
+        "version": "steam_buildid:25223484",
+        "note": null
+      }
+    }
+  ]
+}

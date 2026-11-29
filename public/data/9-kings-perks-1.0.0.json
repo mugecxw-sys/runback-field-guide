@@ -1,0 +1,567 @@
+{
+  "game": "9-kings",
+  "kind": "perks",
+  "label": "Perks",
+  "version": "1.0.0",
+  "gameVersion": "0.7.22",
+  "verifiedAt": "2026-11-29",
+  "count": 27,
+  "statLabels": {
+    "maxRank": "Max Rank"
+  },
+  "entities": [
+    {
+      "id": "9-kings:perks:admiral",
+      "game": "9-kings",
+      "kind": "perks",
+      "slug": "admiral",
+      "name": "Admiral",
+      "description": "Mothership’s movement and attack speed are increased by 10% per rank.",
+      "category": "King Perk",
+      "family": "King of Progress",
+      "stats": {
+        "maxRank": 3
+      },
+      "gameVersion": "0.7.22",
+      "verifiedAt": "2026-11-29",
+      "icon": "/images/games/9-kings/perks/admiral.webp",
+      "kingOwners": [
+        "King of Progress"
+      ]
+    },
+    {
+      "id": "9-kings:perks:cultist",
+      "game": "9-kings",
+      "kind": "perks",
+      "slug": "cultist",
+      "name": "Cultist",
+      "description": "Start with +1 Imp card in hand per rank.",
+      "category": "King Perk",
+      "family": "King of Blood",
+      "stats": {
+        "maxRank": 2
+      },
+      "gameVersion": "0.7.22",
+      "verifiedAt": "2026-11-29",
+      "icon": "/images/games/9-kings/perks/cultist.webp",
+      "kingOwners": [
+        "King of Blood"
+      ]
+    },
+    {
+      "id": "9-kings:perks:expansionist",
+      "game": "9-kings",
+      "kind": "perks",
+      "slug": "expansionist",
+      "name": "Expansionist",
+      "description": "Start with +1 random unlocked plot per rank.",
+      "category": "Universal Perk",
+      "family": "Multi-King",
+      "stats": {
+        "maxRank": 3
+      },
+      "gameVersion": "0.7.22",
+      "verifiedAt": "2026-11-29",
+      "icon": "/images/games/9-kings/perks/expansionist.webp",
+      "kingOwners": [
+        "King of Nothing",
+        "King of Spells",
+        "King of Blood",
+        "King of Greed",
+        "King of Progress",
+        "King of Stone"
+      ]
+    },
+    {
+      "id": "9-kings:perks:fortifier",
+      "game": "9-kings",
+      "kind": "perks",
+      "slug": "fortifier",
+      "name": "Fortifier",
+      "description": "Towers deal 10% more damage per rank.",
+      "category": "Universal Perk",
+      "family": "Multi-King",
+      "stats": {
+        "maxRank": 3
+      },
+      "gameVersion": "0.7.22",
+      "verifiedAt": "2026-11-29",
+      "icon": "/images/games/9-kings/perks/fortifier.webp",
+      "kingOwners": [
+        "King of Nothing",
+        "King of Blood",
+        "King of Stone"
+      ]
+    },
+    {
+      "id": "9-kings:perks:healer",
+      "game": "9-kings",
+      "kind": "perks",
+      "slug": "healer",
+      "name": "Healer",
+      "description": "Treant's attacks are 10% stronger per rank.",
+      "category": "King Perk",
+      "family": "King of Nature",
+      "stats": {
+        "maxRank": 3
+      },
+      "gameVersion": "0.7.22",
+      "verifiedAt": "2026-11-29",
+      "icon": "/images/games/9-kings/perks/healer.webp",
+      "kingOwners": [
+        "King of Nature"
+      ]
+    },
+    {
+      "id": "9-kings:perks:nepobaby",
+      "game": "9-kings",
+      "kind": "perks",
+      "slug": "nepobaby",
+      "name": "Nepobaby",
+      "description": "Start with +20 gold per rank.",
+      "category": "King Perk",
+      "family": "King of Greed",
+      "stats": {
+        "maxRank": 3
+      },
+      "gameVersion": "0.7.22",
+      "verifiedAt": "2026-11-29",
+      "icon": "/images/games/9-kings/perks/nepobaby.webp",
+      "kingOwners": [
+        "King of Greed"
+      ]
+    },
+    {
+      "id": "9-kings:perks:hoarder",
+      "game": "9-kings",
+      "kind": "perks",
+      "slug": "hoarder",
+      "name": "Hoarder",
+      "description": "Start with +1 random card from your king in hand per rank.",
+      "category": "Universal Perk",
+      "family": "Multi-King",
+      "stats": {
+        "maxRank": 2
+      },
+      "gameVersion": "0.7.22",
+      "verifiedAt": "2026-11-29",
+      "icon": "/images/games/9-kings/perks/hoarder.webp",
+      "kingOwners": [
+        "King of Nothing",
+        "King of Nature"
+      ]
+    },
+    {
+      "id": "9-kings:perks:impervious",
+      "game": "9-kings",
+      "kind": "perks",
+      "slug": "impervious",
+      "name": "Impervious",
+      "description": "Losing a life gives you +2 Wallmaker cards per rank.",
+      "category": "King Perk",
+      "family": "King of Stone",
+      "stats": {
+        "maxRank": 3
+      },
+      "gameVersion": "0.7.22",
+      "verifiedAt": "2026-11-29",
+      "icon": "/images/games/9-kings/perks/impervious.webp",
+      "kingOwners": [
+        "King of Stone"
+      ]
+    },
+    {
+      "id": "9-kings:perks:ingenious",
+      "game": "9-kings",
+      "kind": "perks",
+      "slug": "ingenious",
+      "name": "Ingenious",
+      "description": "Your castle can now level up 3 more times per rank.",
+      "category": "Universal Perk",
+      "family": "Multi-King",
+      "stats": {
+        "maxRank": 2
+      },
+      "gameVersion": "0.7.22",
+      "verifiedAt": "2026-11-29",
+      "icon": "/images/games/9-kings/perks/ingenious.webp",
+      "kingOwners": [
+        "King of Nothing",
+        "King of Spells",
+        "King of Blood",
+        "King of Greed",
+        "King of Progress",
+        "King of Stone",
+        "King of Nature"
+      ]
+    },
+    {
+      "id": "9-kings:perks:innovator",
+      "game": "9-kings",
+      "kind": "perks",
+      "slug": "innovator",
+      "name": "Innovator",
+      "description": "Start with +1 Reinforce card in hand per rank.",
+      "category": "King Perk",
+      "family": "King of Progress",
+      "stats": {
+        "maxRank": 2
+      },
+      "gameVersion": "0.7.22",
+      "verifiedAt": "2026-11-29",
+      "icon": "/images/games/9-kings/perks/innovator.webp",
+      "kingOwners": [
+        "King of Progress"
+      ]
+    },
+    {
+      "id": "9-kings:perks:lucky",
+      "game": "9-kings",
+      "kind": "perks",
+      "slug": "lucky",
+      "name": "Lucky",
+      "description": "Special cards are 10% more likely to appear in shops per rank.",
+      "category": "Universal Perk",
+      "family": "Multi-King",
+      "stats": {
+        "maxRank": 3
+      },
+      "gameVersion": "0.7.22",
+      "verifiedAt": "2026-11-29",
+      "icon": "/images/games/9-kings/perks/lucky.webp",
+      "kingOwners": [
+        "King of Nothing",
+        "King of Spells",
+        "King of Blood",
+        "King of Greed",
+        "King of Progress",
+        "King of Stone",
+        "King of Nomads",
+        "King of Nature",
+        "King of Time"
+      ]
+    },
+    {
+      "id": "9-kings:perks:mystic",
+      "game": "9-kings",
+      "kind": "perks",
+      "slug": "mystic",
+      "name": "Mystic",
+      "description": "Start with +1 completely random enchantment in hand per rank.",
+      "category": "King Perk",
+      "family": "King of Spells",
+      "stats": {
+        "maxRank": 3
+      },
+      "gameVersion": "0.7.22",
+      "verifiedAt": "2026-11-29",
+      "icon": "/images/games/9-kings/perks/mystic.webp",
+      "kingOwners": [
+        "King of Spells"
+      ]
+    },
+    {
+      "id": "9-kings:perks:nurturer",
+      "game": "9-kings",
+      "kind": "perks",
+      "slug": "nurturer",
+      "name": "Nurturer",
+      "description": "All troops start with +10% HP per rank.",
+      "category": "Universal Perk",
+      "family": "Multi-King",
+      "stats": {
+        "maxRank": 3
+      },
+      "gameVersion": "0.7.22",
+      "verifiedAt": "2026-11-29",
+      "icon": "/images/games/9-kings/perks/nurturer.webp",
+      "kingOwners": [
+        "King of Nothing",
+        "King of Progress",
+        "King of Nature"
+      ]
+    },
+    {
+      "id": "9-kings:perks:oligarch",
+      "game": "9-kings",
+      "kind": "perks",
+      "slug": "oligarch",
+      "name": "Oligarch",
+      "description": "Starts with +1 Vault card in your hand per rank.",
+      "category": "King Perk",
+      "family": "King of Greed",
+      "stats": {
+        "maxRank": 2
+      },
+      "gameVersion": "0.7.22",
+      "verifiedAt": "2026-11-29",
+      "icon": "/images/games/9-kings/perks/oligarch.webp",
+      "kingOwners": [
+        "King of Greed"
+      ]
+    },
+    {
+      "id": "9-kings:perks:opportunist",
+      "game": "9-kings",
+      "kind": "perks",
+      "slug": "opportunist",
+      "name": "Opportunist",
+      "description": "Receive +1 gold for each level up per rank.",
+      "category": "King Perk",
+      "family": "King of Progress",
+      "stats": {
+        "maxRank": 3
+      },
+      "gameVersion": "0.7.22",
+      "verifiedAt": "2026-11-29",
+      "icon": "/images/games/9-kings/perks/opportunist.webp",
+      "kingOwners": [
+        "King of Progress"
+      ]
+    },
+    {
+      "id": "9-kings:perks:pagan",
+      "game": "9-kings",
+      "kind": "perks",
+      "slug": "pagan",
+      "name": "Pagan",
+      "description": "Start with a Demon's Altar in a random corner plot. +1 Altar per rank.",
+      "category": "King Perk",
+      "family": "King of Blood",
+      "stats": {
+        "maxRank": 2
+      },
+      "gameVersion": "0.7.22",
+      "verifiedAt": "2026-11-29",
+      "icon": "/images/games/9-kings/perks/pagan.webp",
+      "kingOwners": [
+        "King of Blood"
+      ]
+    },
+    {
+      "id": "9-kings:perks:peddler",
+      "game": "9-kings",
+      "kind": "perks",
+      "slug": "peddler",
+      "name": "Peddler",
+      "description": "+1 free shop purchase per rank.",
+      "category": "King Perk",
+      "family": "King of Greed",
+      "stats": {
+        "maxRank": 3
+      },
+      "gameVersion": "0.7.22",
+      "verifiedAt": "2026-11-29",
+      "icon": "/images/games/9-kings/perks/peddler.webp",
+      "kingOwners": [
+        "King of Greed"
+      ]
+    },
+    {
+      "id": "9-kings:perks:persistent",
+      "game": "9-kings",
+      "kind": "perks",
+      "slug": "persistent",
+      "name": "Persistent",
+      "description": "Receive 2 free re-rolls per rank.",
+      "category": "Universal Perk",
+      "family": "Multi-King",
+      "stats": {
+        "maxRank": 3
+      },
+      "gameVersion": "0.7.22",
+      "verifiedAt": "2026-11-29",
+      "icon": "/images/games/9-kings/perks/persistent.webp",
+      "kingOwners": [
+        "King of Nothing",
+        "King of Spells",
+        "King of Blood",
+        "King of Greed",
+        "King of Progress",
+        "King of Stone",
+        "King of Nature"
+      ]
+    },
+    {
+      "id": "9-kings:perks:planner",
+      "game": "9-kings",
+      "kind": "perks",
+      "slug": "planner",
+      "name": "Planner",
+      "description": "Losing a life gives you +30 gold per rank.",
+      "category": "Universal Perk",
+      "family": "Multi-King",
+      "stats": {
+        "maxRank": 3
+      },
+      "gameVersion": "0.7.22",
+      "verifiedAt": "2026-11-29",
+      "icon": "/images/games/9-kings/perks/planner.webp",
+      "kingOwners": [
+        "King of Nothing",
+        "King of Spells",
+        "King of Greed"
+      ]
+    },
+    {
+      "id": "9-kings:perks:politician",
+      "game": "9-kings",
+      "kind": "perks",
+      "slug": "politician",
+      "name": "Politician",
+      "description": "+1 royal decree option per rank.",
+      "category": "Universal Perk",
+      "family": "Multi-King",
+      "stats": {
+        "maxRank": 2
+      },
+      "gameVersion": "0.7.22",
+      "verifiedAt": "2026-11-29",
+      "icon": "/images/games/9-kings/perks/politician.webp",
+      "kingOwners": [
+        "King of Nothing",
+        "King of Spells",
+        "King of Blood",
+        "King of Greed",
+        "King of Progress",
+        "King of Stone",
+        "King of Nomads",
+        "King of Nature",
+        "King of Time"
+      ]
+    },
+    {
+      "id": "9-kings:perks:pollinator",
+      "game": "9-kings",
+      "kind": "perks",
+      "slug": "pollinator",
+      "name": "Pollinator",
+      "description": "Start with a Mycelium in a random outer plot. Each rank gives it +1 level.",
+      "category": "King Perk",
+      "family": "King of Nature",
+      "stats": {
+        "maxRank": 3
+      },
+      "gameVersion": "0.7.22",
+      "verifiedAt": "2026-11-29",
+      "icon": "/images/games/9-kings/perks/pollinator.webp",
+      "kingOwners": [
+        "King of Nature"
+      ]
+    },
+    {
+      "id": "9-kings:perks:ruthless",
+      "game": "9-kings",
+      "kind": "perks",
+      "slug": "ruthless",
+      "name": "Ruthless",
+      "description": "Castle attack has a 5% chance to insta-kill per rank.",
+      "category": "King Perk",
+      "family": "King of Spells",
+      "stats": {
+        "maxRank": 3
+      },
+      "gameVersion": "0.7.22",
+      "verifiedAt": "2026-11-29",
+      "icon": "/images/games/9-kings/perks/ruthless.webp",
+      "kingOwners": [
+        "King of Spells"
+      ]
+    },
+    {
+      "id": "9-kings:perks:scholar",
+      "game": "9-kings",
+      "kind": "perks",
+      "slug": "scholar",
+      "name": "Scholar",
+      "description": "Libraries always start at level 2.",
+      "category": "King Perk",
+      "family": "King of Spells",
+      "stats": {
+        "maxRank": 1
+      },
+      "gameVersion": "0.7.22",
+      "verifiedAt": "2026-11-29",
+      "icon": "/images/games/9-kings/perks/scholar.webp",
+      "kingOwners": [
+        "King of Spells"
+      ]
+    },
+    {
+      "id": "9-kings:perks:summoner",
+      "game": "9-kings",
+      "kind": "perks",
+      "slug": "summoner",
+      "name": "Summoner",
+      "description": "All summons are 10% stronger per rank.",
+      "category": "King Perk",
+      "family": "King of Blood",
+      "stats": {
+        "maxRank": 3
+      },
+      "gameVersion": "0.7.22",
+      "verifiedAt": "2026-11-29",
+      "icon": "/images/games/9-kings/perks/summoner.webp",
+      "kingOwners": [
+        "King of Blood"
+      ]
+    },
+    {
+      "id": "9-kings:perks:tactician",
+      "game": "9-kings",
+      "kind": "perks",
+      "slug": "tactician",
+      "name": "Tactician",
+      "description": "Start with +1 completely random tower card in hand per rank.",
+      "category": "King Perk",
+      "family": "King of Stone",
+      "stats": {
+        "maxRank": 2
+      },
+      "gameVersion": "0.7.22",
+      "verifiedAt": "2026-11-29",
+      "icon": "/images/games/9-kings/perks/tactician.webp",
+      "kingOwners": [
+        "King of Stone"
+      ]
+    },
+    {
+      "id": "9-kings:perks:tenacious",
+      "game": "9-kings",
+      "kind": "perks",
+      "slug": "tenacious",
+      "name": "Tenacious",
+      "description": "Receive +1 Procreate card every time you lose a life.",
+      "category": "King Perk",
+      "family": "King of Nature",
+      "stats": {
+        "maxRank": 3
+      },
+      "gameVersion": "0.7.22",
+      "verifiedAt": "2026-11-29",
+      "icon": "/images/games/9-kings/perks/tenacious.webp",
+      "kingOwners": [
+        "King of Nature"
+      ]
+    },
+    {
+      "id": "9-kings:perks:warden",
+      "game": "9-kings",
+      "kind": "perks",
+      "slug": "warden",
+      "name": "Warden",
+      "description": "Stronghold starts with +1 level per rank.",
+      "category": "King Perk",
+      "family": "King of Stone",
+      "stats": {
+        "maxRank": 2
+      },
+      "gameVersion": "0.7.22",
+      "verifiedAt": "2026-11-29",
+      "icon": "/images/games/9-kings/perks/warden.webp",
+      "kingOwners": [
+        "King of Stone"
+      ]
+    }
+  ]
+}

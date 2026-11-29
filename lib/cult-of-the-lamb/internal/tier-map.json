@@ -1,0 +1,281 @@
+{
+  "generatedAt": "2026-11-22",
+  "rows": [
+    {
+      "file": "data/clothing.json",
+      "table": "clothing",
+      "tier": "A",
+      "reason": "作为实体页的主表或附属字段表"
+    },
+    {
+      "file": "data/curses.json",
+      "table": "curses",
+      "tier": "A",
+      "reason": "作为实体页的主表或附属字段表"
+    },
+    {
+      "file": "data/curse_damage.json",
+      "table": "curse_damage",
+      "tier": "A",
+      "reason": "作为实体页的主表或附属字段表"
+    },
+    {
+      "file": "data/difficulty.json",
+      "table": "difficulty",
+      "tier": "B",
+      "reason": "出数值/图表页，不出实体页"
+    },
+    {
+      "file": "data/doctrines.json",
+      "table": "doctrines",
+      "tier": "A",
+      "reason": "作为实体页的主表或附属字段表"
+    },
+    {
+      "file": "data/doctrine_categories.json",
+      "table": "doctrine_categories",
+      "tier": "A",
+      "reason": "作为实体页的主表或附属字段表"
+    },
+    {
+      "file": "data/doctrine_sermon_tiers.json",
+      "table": "doctrine_sermon_tiers",
+      "tier": "A",
+      "reason": "作为实体页的主表或附属字段表"
+    },
+    {
+      "file": "data/doctrine_system.json",
+      "table": "doctrine_system",
+      "tier": "A",
+      "reason": "作为实体页的主表或附属字段表"
+    },
+    {
+      "file": "data/enemies.json",
+      "table": "enemies",
+      "tier": "C",
+      "reason": "无名字、无描述、无 2D 图标，当前不可用"
+    },
+    {
+      "file": "data/equipment.json",
+      "table": "equipment",
+      "tier": "A",
+      "reason": "作为实体页的主表或附属字段表"
+    },
+    {
+      "file": "data/fleece.json",
+      "table": "fleece",
+      "tier": "A",
+      "reason": "作为实体页的主表或附属字段表"
+    },
+    {
+      "file": "data/flockade_pieces.json",
+      "table": "flockade_pieces",
+      "tier": "A",
+      "reason": "作为实体页的主表或附属字段表"
+    },
+    {
+      "file": "data/follower_looks.json",
+      "table": "follower_looks",
+      "tier": "C",
+      "reason": "外观枚举，56 行只有 4 个名字，不足以成页"
+    },
+    {
+      "file": "data/follower_names.json",
+      "table": "follower_names",
+      "tier": "C",
+      "reason": "名字池（51 条文本），不是实体"
+    },
+    {
+      "file": "data/follower_roles.json",
+      "table": "follower_roles",
+      "tier": "A",
+      "reason": "作为实体页的主表或附属字段表"
+    },
+    {
+      "file": "data/follower_traits.json",
+      "table": "follower_traits",
+      "tier": "A",
+      "reason": "作为实体页的主表或附属字段表"
+    },
+    {
+      "file": "data/ingredient_types.json",
+      "table": "ingredient_types",
+      "tier": "C",
+      "reason": "纯枚举（只有 data_id + enum_value），没有任何可展示文本"
+    },
+    {
+      "file": "data/items.json",
+      "table": "items",
+      "tier": "A",
+      "reason": "作为实体页的主表或附属字段表"
+    },
+    {
+      "file": "data/meals.json",
+      "table": "meals",
+      "tier": "A",
+      "reason": "作为实体页的主表或附属字段表"
+    },
+    {
+      "file": "data/objectives_text.json",
+      "table": "objectives_text",
+      "tier": "C",
+      "reason": "任务目标文本库，作为 quests 页素材"
+    },
+    {
+      "file": "data/objectives_types.json",
+      "table": "objectives_types",
+      "tier": "C",
+      "reason": "任务目标类型枚举，作为 quests 页素材"
+    },
+    {
+      "file": "data/progression_curves.json",
+      "table": "progression_curves",
+      "tier": "B",
+      "reason": "出数值/图表页，不出实体页"
+    },
+    {
+      "file": "data/quests.json",
+      "table": "quests",
+      "tier": "C",
+      "reason": "任务文本与索引，名称是目标模板，需先有叙事层才能上站"
+    },
+    {
+      "file": "data/quest_objectives.json",
+      "table": "quest_objectives",
+      "tier": "C",
+      "reason": "任务文本与索引，名称是目标模板，需先有叙事层才能上站"
+    },
+    {
+      "file": "data/quest_pools.json",
+      "table": "quest_pools",
+      "tier": "C",
+      "reason": "随机任务池的静态变量名，纯内部"
+    },
+    {
+      "file": "data/recipes.json",
+      "table": "recipes",
+      "tier": "C",
+      "reason": "配方明细，作为 meals 页的附属字段"
+    },
+    {
+      "file": "data/relics.json",
+      "table": "relics",
+      "tier": "A",
+      "reason": "作为实体页的主表或附属字段表"
+    },
+    {
+      "file": "data/rituals.json",
+      "table": "rituals",
+      "tier": "A",
+      "reason": "作为实体页的主表或附属字段表"
+    },
+    {
+      "file": "data/so_DestructableObjectAsset.json",
+      "table": "so_DestructableObjectAsset",
+      "tier": "C",
+      "reason": "原始 ScriptableObject 转储，字段是 Unity 序列化名，未整理"
+    },
+    {
+      "file": "data/so_FlockadeGamePieceConfiguration.json",
+      "table": "so_FlockadeGamePieceConfiguration",
+      "tier": "C",
+      "reason": "原始 ScriptableObject 转储，字段是 Unity 序列化名，未整理"
+    },
+    {
+      "file": "data/so_MapConfig.json",
+      "table": "so_MapConfig",
+      "tier": "C",
+      "reason": "原始 ScriptableObject 转储，字段是 Unity 序列化名，未整理"
+    },
+    {
+      "file": "data/so_NodeBlueprint.json",
+      "table": "so_NodeBlueprint",
+      "tier": "C",
+      "reason": "原始 ScriptableObject 转储，字段是 Unity 序列化名，未整理"
+    },
+    {
+      "file": "data/so_TutorialCategory.json",
+      "table": "so_TutorialCategory",
+      "tier": "C",
+      "reason": "原始 ScriptableObject 转储，字段是 Unity 序列化名，未整理"
+    },
+    {
+      "file": "data/so_UpgradeTreeConfiguration.json",
+      "table": "so_UpgradeTreeConfiguration",
+      "tier": "C",
+      "reason": "原始 ScriptableObject 转储，字段是 Unity 序列化名，未整理"
+    },
+    {
+      "file": "data/so_WeaponData.json",
+      "table": "so_WeaponData",
+      "tier": "C",
+      "reason": "原始 ScriptableObject 转储，字段是 Unity 序列化名，未整理"
+    },
+    {
+      "file": "data/structures.json",
+      "table": "structures",
+      "tier": "A",
+      "reason": "作为实体页的主表或附属字段表"
+    },
+    {
+      "file": "data/structures_config.json",
+      "table": "structures_config",
+      "tier": "C",
+      "reason": "prefab 配置，字段是工程参数，不是玩家可见信息"
+    },
+    {
+      "file": "data/structure_cost.json",
+      "table": "structure_cost",
+      "tier": "C",
+      "reason": "建筑造价明细，作为 structures 页的附属字段"
+    },
+    {
+      "file": "data/structure_icons.json",
+      "table": "structure_icons",
+      "tier": "C",
+      "reason": "图标/ID 映射表，属于解包中间产物"
+    },
+    {
+      "file": "data/structure_research_cost.json",
+      "table": "structure_research_cost",
+      "tier": "B",
+      "reason": "出数值/图表页，不出实体页"
+    },
+    {
+      "file": "data/tarot_cards.json",
+      "table": "tarot_cards",
+      "tier": "A",
+      "reason": "作为实体页的主表或附属字段表"
+    },
+    {
+      "file": "data/upgrade_types.json",
+      "table": "upgrade_types",
+      "tier": "C",
+      "reason": "347 行里 126 行无描述、101 个图标缺失；补齐描述后再定是否建「升级/技能」页"
+    },
+    {
+      "file": "data/weapons.json",
+      "table": "weapons",
+      "tier": "A",
+      "reason": "作为实体页的主表或附属字段表"
+    },
+    {
+      "file": "data/weapon_attachments.json",
+      "table": "weapon_attachments",
+      "tier": "C",
+      "reason": "武器附件数值，无名字无描述"
+    },
+    {
+      "file": "data/weapon_combos.json",
+      "table": "weapon_combos",
+      "tier": "A",
+      "reason": "作为实体页的主表或附属字段表"
+    },
+    {
+      "file": "data/weapon_damage.json",
+      "table": "weapon_damage",
+      "tier": "A",
+      "reason": "作为实体页的主表或附属字段表"
+    }
+  ]
+}

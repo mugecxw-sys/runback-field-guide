@@ -1,0 +1,1094 @@
+{
+  "kind": "fleece",
+  "version": "1.0.0",
+  "counts": {
+    "sourceRows": 34,
+    "auxRows": 0,
+    "entities": 31,
+    "unresolved": 0,
+    "skipped": 0,
+    "merged": 30
+  },
+  "rows": [
+    {
+      "slug": "fleece-of-the-lamb",
+      "id": "cult-of-the-lamb:fleece:fleece-of-the-lamb",
+      "name": "Fleece of the Lamb",
+      "source_tables": [
+        "fleece"
+      ],
+      "data_id": 0,
+      "origin_kind": null,
+      "zh": {
+        "name": "圣羊毛纺",
+        "description": "高贵的服装，适合一教之主穿着。没有特殊效果。",
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "fleece",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 0,
+        "enum_member": "Default",
+        "name_en": "Fleece of the Lamb",
+        "name_zh": "圣羊毛纺",
+        "desc_en": "A noble garb, fit for the leader of a Cult. <color=\"grey\"> <br> Provides no bonuses.",
+        "desc_zh": "高贵的服装，适合一教之主穿着。没有特殊效果。",
+        "icon_id": "Outfit_0",
+        "icon_source": "FleeceIconMapping",
+        "loc_key": "TarotCards/Fleece0/Name",
+        "note": null,
+        "loc_key_desc": "TarotCards/Fleece0/Description"
+      }
+    },
+    {
+      "slug": "golden-fleece",
+      "id": "cult-of-the-lamb:fleece:golden-fleece",
+      "name": "Golden Fleece",
+      "source_tables": [
+        "fleece"
+      ],
+      "data_id": 1,
+      "origin_kind": null,
+      "zh": {
+        "name": "金毛纺",
+        "description": "每次击杀敌人后增加对敌方造成的伤害值，受到攻击时重置。受到的伤害加倍。",
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "fleece",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 1,
+        "enum_member": "Gold",
+        "name_en": "Golden Fleece",
+        "name_zh": "金毛纺",
+        "desc_en": "Damage dealt increases after each kill, but resets when hit. Take double damage.",
+        "desc_zh": "每次击杀敌人后增加对敌方造成的伤害值，受到攻击时重置。受到的伤害加倍。",
+        "icon_id": "Outfit_1",
+        "icon_source": "FleeceIconMapping",
+        "loc_key": "TarotCards/Fleece1/Name",
+        "note": null,
+        "loc_key_desc": "TarotCards/Fleece1/Description"
+      }
+    },
+    {
+      "slug": "fleece-of-the-glass-cannon",
+      "id": "cult-of-the-lamb:fleece:fleece-of-the-glass-cannon",
+      "name": "Fleece of the Glass Cannon",
+      "source_tables": [
+        "fleece"
+      ],
+      "data_id": 2,
+      "origin_kind": null,
+      "zh": {
+        "name": "舍近求远毛纺",
+        "description": "咒术造成的伤害值加倍，消耗的热诚减半，但是近战武器的伤害值和生命值减半。",
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "fleece",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 2,
+        "enum_member": "Green",
+        "name_en": "Fleece of the Glass Cannon",
+        "name_zh": "舍近求远毛纺",
+        "desc_en": "Curses deal double damage and cost half the Fervour, but melee weapon damage and health are halved.",
+        "desc_zh": "咒术造成的伤害值加倍，消耗的热诚减半，但是近战武器的伤害值和生命值减半。",
+        "icon_id": "Outfit_2",
+        "icon_source": "FleeceIconMapping",
+        "loc_key": "TarotCards/Fleece2/Name",
+        "note": null,
+        "loc_key_desc": "TarotCards/Fleece2/Description"
+      }
+    },
+    {
+      "slug": "fleece-of-the-diseased-heart",
+      "id": "cult-of-the-lamb:fleece:fleece-of-the-diseased-heart",
+      "name": "Fleece of the Diseased Heart",
+      "source_tables": [
+        "fleece"
+      ],
+      "data_id": 3,
+      "origin_kind": null,
+      "zh": {
+        "name": "病缠黑心毛纺",
+        "description": "每抽一张塔罗牌就获得一颗病缠黑心，但受伤之后会中毒。\n病缠黑心的上限为一颗。",
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "fleece",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 3,
+        "enum_member": "Purple",
+        "name_en": "Fleece of the Diseased Heart",
+        "name_zh": "病缠黑心毛纺",
+        "desc_en": "Gain a Diseased Heart every time a Tarot Card is drawn, but become poisoned after taking damage. <br><br> Maximum of one Diseased Heart at a time.",
+        "desc_zh": "每抽一张塔罗牌就获得一颗病缠黑心，但受伤之后会中毒。<br><br>病缠黑心的上限为一颗。",
+        "icon_id": "Outfit_3",
+        "icon_source": "FleeceIconMapping",
+        "loc_key": "TarotCards/Fleece3/Name",
+        "note": null,
+        "loc_key_desc": "TarotCards/Fleece3/Description"
+      }
+    },
+    {
+      "slug": "fleece-of-the-fates",
+      "id": "cult-of-the-lamb:fleece:fleece-of-the-fates",
+      "name": "Fleece of the Fates",
+      "source_tables": [
+        "fleece"
+      ],
+      "data_id": 4,
+      "origin_kind": null,
+      "zh": {
+        "name": "命运毛纺",
+        "description": "每轮开始时抽 4 张塔罗牌，之后无法再抽塔罗牌。",
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "fleece",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 4,
+        "enum_member": "White",
+        "name_en": "Fleece of the Fates",
+        "name_zh": "命运毛纺",
+        "desc_en": "Draw 4 Tarot Cards at the start of a run, but none can be drawn after.",
+        "desc_zh": "每轮开始时抽 4 张塔罗牌，之后无法再抽塔罗牌。",
+        "icon_id": "Outfit_4",
+        "icon_source": "FleeceIconMapping",
+        "loc_key": "TarotCards/Fleece4/Name",
+        "note": null,
+        "loc_key_desc": "TarotCards/Fleece4/Description"
+      }
+    },
+    {
+      "slug": "fleece-of-fragile-fortitude",
+      "id": "cult-of-the-lamb:fleece:fleece-of-fragile-fortitude",
+      "name": "Fleece of Fragile Fortitude",
+      "source_tables": [
+        "fleece"
+      ],
+      "data_id": 5,
+      "origin_kind": null,
+      "zh": {
+        "name": "脆弱坚毅毛纺",
+        "description": "将所有心替换为 1.5 倍的蓝心。",
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "fleece",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 5,
+        "enum_member": "Blue",
+        "name_en": "Fleece of Fragile Fortitude",
+        "name_zh": "脆弱坚毅毛纺",
+        "desc_en": "All hearts will be replaced by 1.5x the amount of Blue Hearts.",
+        "desc_zh": "将所有心替换为 1.5 倍的蓝心。",
+        "icon_id": "Outfit_5",
+        "icon_source": "FleeceIconMapping",
+        "loc_key": "TarotCards/Fleece5/Name",
+        "note": null,
+        "loc_key_desc": "TarotCards/Fleece5/Description"
+      }
+    },
+    {
+      "slug": "fleece-of-a-cursed-crusade",
+      "id": "cult-of-the-lamb:fleece:fleece-of-a-cursed-crusade",
+      "name": "Fleece of a Cursed Crusade",
+      "source_tables": [
+        "fleece"
+      ],
+      "data_id": 6,
+      "origin_kind": null,
+      "zh": {
+        "name": "咒术圣战毛纺",
+        "description": "只能使用咒术。获得四张与咒术相关的塔罗牌。",
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "fleece",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 6,
+        "enum_member": "CurseInsteadOfWeapon",
+        "name_en": "Fleece of a Cursed Crusade",
+        "name_zh": "咒术圣战毛纺",
+        "desc_en": "Only Curses may be used. Receive four Curse related Tarot Cards.",
+        "desc_zh": "只能使用咒术。获得四张与咒术相关的塔罗牌。",
+        "icon_id": "Outfit_6",
+        "icon_source": "FleeceIconMapping",
+        "loc_key": "TarotCards/Fleece6/Name",
+        "note": null,
+        "loc_key_desc": "TarotCards/Fleece6/Description"
+      }
+    },
+    {
+      "slug": "fleece-of-the-berserker",
+      "id": "cult-of-the-lamb:fleece:fleece-of-the-berserker",
+      "name": "Fleece of the Berserker",
+      "source_tables": [
+        "fleece"
+      ],
+      "data_id": 7,
+      "origin_kind": null,
+      "zh": {
+        "name": "狂战士毛纺",
+        "description": "一击必杀。无法复活。武器伤害为10倍。",
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "fleece",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 7,
+        "enum_member": "OneHitKills",
+        "name_en": "Fleece of the Berserker",
+        "name_zh": "狂战士毛纺",
+        "desc_en": "One hit. No resurrections. Deal 10x weapon damage.",
+        "desc_zh": "一击必杀。无法复活。武器伤害为10倍。",
+        "icon_id": "Outfit_7",
+        "icon_source": "FleeceIconMapping",
+        "loc_key": "TarotCards/Fleece7/Name",
+        "note": null,
+        "loc_key_desc": "TarotCards/Fleece7/Description"
+      }
+    },
+    {
+      "slug": "fleece-of-fervours-favour",
+      "id": "cult-of-the-lamb:fleece:fleece-of-fervours-favour",
+      "name": "Fleece of Fervour's Favour",
+      "source_tables": [
+        "fleece"
+      ],
+      "data_id": 8,
+      "origin_kind": null,
+      "zh": {
+        "name": "热诚之恩毛纺",
+        "description": "不会出现红心，但可以使用热诚治疗，恢复生命值。",
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "fleece",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 8,
+        "enum_member": "HollowHeal",
+        "name_en": "Fleece of Fervour's Favour",
+        "name_zh": "热诚之恩毛纺",
+        "desc_en": "No hearts will spawn, but heal using Fervour to regenerate health.",
+        "desc_zh": "不会出现红心，但可以使用热诚治疗，恢复生命值。",
+        "icon_id": "Outfit_8",
+        "icon_source": "FleeceIconMapping",
+        "loc_key": "TarotCards/Fleece8/Name",
+        "note": null,
+        "loc_key_desc": "TarotCards/Fleece8/Description"
+      }
+    },
+    {
+      "slug": "fleece-of-the-hobbled-heels",
+      "id": "cult-of-the-lamb:fleece:fleece-of-the-hobbled-heels",
+      "name": "Fleece of the Hobbled Heels",
+      "source_tables": [
+        "fleece"
+      ],
+      "data_id": 9,
+      "origin_kind": null,
+      "zh": {
+        "name": "跛行之踵毛纺",
+        "description": "完成每个房间之后治疗一颗红心，增加移动速度与起始生命值。无法翻滚。",
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "fleece",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 9,
+        "enum_member": "NoRolling",
+        "name_en": "Fleece of the Hobbled Heels",
+        "name_zh": "跛行之踵毛纺",
+        "desc_en": "Heal a heart after completing each room, increased movement speed and starting health. You cannot roll.",
+        "desc_zh": "完成每个房间之后治疗一颗红心，增加移动速度与起始生命值。无法翻滚。",
+        "icon_id": "Outfit_9",
+        "icon_source": "FleeceIconMapping",
+        "loc_key": "TarotCards/Fleece9/Name",
+        "note": null,
+        "loc_key_desc": "TarotCards/Fleece9/Description"
+      }
+    },
+    {
+      "slug": "rataus-cloak",
+      "id": "cult-of-the-lamb:fleece:rataus-cloak",
+      "name": "Ratau’s Cloak",
+      "source_tables": [
+        "fleece"
+      ],
+      "data_id": 11,
+      "origin_kind": null,
+      "zh": {
+        "name": "拉陶的披风",
+        "description": "触感粗糙，带有独特气味。使用热诚，可在地牢中挖洞。",
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "fleece",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 11,
+        "enum_member": "RatauCloak",
+        "name_en": "Ratau’s Cloak",
+        "name_zh": "拉陶的披风",
+        "desc_en": "Scratchy, with a distinct smell. Burrow in dungeons using Fervour.",
+        "desc_zh": "触感粗糙，带有独特气味。使用热诚，可在地牢中挖洞。",
+        "icon_id": "Outfit_Ratau",
+        "icon_source": "FleeceIconMapping",
+        "loc_key": "TarotCards/Fleece11/Name",
+        "note": null,
+        "loc_key_desc": "TarotCards/Fleece11/Description"
+      }
+    },
+    {
+      "slug": "fleece-of-the-resolute",
+      "id": "cult-of-the-lamb:fleece:fleece-of-the-resolute",
+      "name": "Fleece of the Resolute",
+      "source_tables": [
+        "fleece"
+      ],
+      "data_id": 666,
+      "origin_kind": null,
+      "zh": {
+        "name": "坚毅者毛纺",
+        "description": "穿戴者愿意倾尽所有。\n没有特殊效果。",
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "fleece",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 666,
+        "enum_member": "Fleece666",
+        "name_en": "Fleece of the Resolute",
+        "name_zh": "坚毅者毛纺",
+        "desc_en": "Worn by one who was willing to give all. <color=\"grey\"> <br> Provides no bonuses.",
+        "desc_zh": "穿戴者愿意倾尽所有。<color=\"grey\"><br>没有特殊效果。",
+        "icon_id": "Outfit_Bishop",
+        "icon_source": "FleeceIconMapping",
+        "loc_key": "TarotCards/Fleece666/Name",
+        "note": null,
+        "loc_key_desc": "TarotCards/Fleece666/Description"
+      }
+    },
+    {
+      "slug": "fleece-of-the-innocent",
+      "id": "cult-of-the-lamb:fleece:fleece-of-the-innocent",
+      "name": "Fleece of the Innocent",
+      "source_tables": [
+        "fleece"
+      ],
+      "data_id": 667,
+      "origin_kind": null,
+      "zh": {
+        "name": "无辜者毛纺",
+        "description": "红色小兜帽。\n没有特殊效果。",
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "fleece",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 667,
+        "enum_member": "Fleece667",
+        "name_en": "Fleece of the Innocent",
+        "name_zh": "无辜者毛纺",
+        "desc_en": "A little red hood. <color=\"grey\"> <br> Provides no bonuses.",
+        "desc_zh": "红色小兜帽。<color=\"grey\"><br>没有特殊效果。",
+        "icon_id": "Outfit_Hood",
+        "icon_source": "FleeceIconMapping",
+        "loc_key": "TarotCards/Fleece667/Name",
+        "note": null,
+        "loc_key_desc": "TarotCards/Fleece667/Description"
+      }
+    },
+    {
+      "slug": "fleece-of-the-stargazer",
+      "id": "cult-of-the-lamb:fleece:fleece-of-the-stargazer",
+      "name": "Fleece of the Stargazer",
+      "source_tables": [
+        "fleece"
+      ],
+      "data_id": 668,
+      "origin_kind": null,
+      "zh": {
+        "name": "占星师毛纺",
+        "description": "在漆黑之夜闪烁。\n没有特殊效果。",
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "fleece",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 668,
+        "enum_member": "Fleece668",
+        "name_en": "Fleece of the Stargazer",
+        "name_zh": "占星师毛纺",
+        "desc_en": "Sparkles through the darkness of night. <color=\"grey\"> <br> Provides no bonuses.",
+        "desc_zh": "在漆黑之夜闪烁。<color=\"grey\"><br>没有特殊效果。",
+        "icon_id": "Outfit_Moon",
+        "icon_source": "FleeceIconMapping",
+        "loc_key": "TarotCards/Fleece668/Name",
+        "note": null,
+        "loc_key_desc": "TarotCards/Fleece668/Description"
+      }
+    },
+    {
+      "slug": "fleece-of-the-knight",
+      "id": "cult-of-the-lamb:fleece:fleece-of-the-knight",
+      "name": "Fleece of the Knight",
+      "source_tables": [
+        "fleece"
+      ],
+      "data_id": 669,
+      "origin_kind": null,
+      "zh": {
+        "name": "骑士毛纺",
+        "description": "来自遥远下界的骑士装",
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "fleece",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 669,
+        "enum_member": "Fleece669",
+        "name_en": "Fleece of the Knight",
+        "name_zh": "骑士毛纺",
+        "desc_en": "Garb of a knight from a kingdom far below",
+        "desc_zh": "来自遥远下界的骑士装",
+        "icon_id": "Outfit_Knight",
+        "icon_source": "FleeceIconMapping",
+        "loc_key": "TarotCards/Fleece669/Name",
+        "note": null,
+        "loc_key_desc": "TarotCards/Fleece669/Description"
+      }
+    },
+    {
+      "slug": "fleece-of-the-rancher",
+      "id": "cult-of-the-lamb:fleece:fleece-of-the-rancher",
+      "name": "Fleece of the Rancher",
+      "source_tables": [
+        "fleece"
+      ],
+      "data_id": 670,
+      "origin_kind": null,
+      "zh": {
+        "name": "牧工毛纺",
+        "description": "专为呵护漫步者设计的。\n没有特殊效果。",
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "fleece",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 670,
+        "enum_member": "Fleece670",
+        "name_en": "Fleece of the Rancher",
+        "name_zh": "牧工毛纺",
+        "desc_en": "Made to protect those who roam far. <color=\"grey\"> <br> Provides no bonuses.",
+        "desc_zh": "专为呵护漫步者设计的。<color=\"grey\"><br>没有特殊效果。",
+        "icon_id": "Outfit_Poncho",
+        "icon_source": "FleeceIconMapping",
+        "loc_key": "TarotCards/Fleece670/Name",
+        "note": null,
+        "loc_key_desc": "TarotCards/Fleece670/Description"
+      }
+    },
+    {
+      "slug": "fleece-of-the-harbinger",
+      "id": "cult-of-the-lamb:fleece:fleece-of-the-harbinger",
+      "name": "Fleece of the Harbinger",
+      "source_tables": [
+        "fleece"
+      ],
+      "data_id": 671,
+      "origin_kind": null,
+      "zh": {
+        "name": "预言者毛纺",
+        "description": "其前任主人对未来感到恐惧。\n没有特殊效果。",
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "fleece",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 671,
+        "enum_member": "Fleece671",
+        "name_en": "Fleece of the Harbinger",
+        "name_zh": "预言者毛纺",
+        "desc_en": "Once belonged to one who feared the future. <color=\"grey\"> <br> Provides no bonuses.",
+        "desc_zh": "其前任主人对未来感到恐惧。<color=\"grey\"><br>没有特殊效果。",
+        "icon_id": "Outfit_Reaper",
+        "icon_source": "FleeceIconMapping",
+        "loc_key": "TarotCards/Fleece671/Name",
+        "note": null,
+        "loc_key_desc": "TarotCards/Fleece671/Description"
+      }
+    },
+    {
+      "slug": "fleece-of-the-charred",
+      "id": "cult-of-the-lamb:fleece:fleece-of-the-charred",
+      "name": "Fleece of the Charred",
+      "source_tables": [
+        "fleece"
+      ],
+      "data_id": 672,
+      "origin_kind": null,
+      "zh": {
+        "name": "烧焦者毛纺",
+        "description": "经烈火淬炼，于灰烬中重生。\n没有特殊效果。",
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "fleece",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 672,
+        "enum_member": "Fleece672",
+        "name_en": "Fleece of the Charred",
+        "name_zh": "烧焦者毛纺",
+        "desc_en": "In fire forged and ash reborn. <color=\"grey\"> <br> Provides no bonuses.",
+        "desc_zh": "经烈火淬炼，于灰烬中重生。<color=\"grey\"><br>没有特殊效果。",
+        "icon_id": "Outfit_Stiched",
+        "icon_source": "FleeceIconMapping",
+        "loc_key": "TarotCards/Fleece672/Name",
+        "note": null,
+        "loc_key_desc": "TarotCards/Fleece672/Description"
+      }
+    },
+    {
+      "slug": "fleece-of-the-shrewd",
+      "id": "cult-of-the-lamb:fleece:fleece-of-the-shrewd",
+      "name": "Fleece of the Shrewd",
+      "source_tables": [
+        "fleece"
+      ],
+      "data_id": 673,
+      "origin_kind": null,
+      "zh": {
+        "name": "精明者毛纺",
+        "description": "与穿戴者的聪慧相得益彰。\n没有特殊效果。",
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "fleece",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 673,
+        "enum_member": "Fleece673",
+        "name_en": "Fleece of the Shrewd",
+        "name_zh": "精明者毛纺",
+        "desc_en": "Conveys the bright nature of the wearer. <color=\"grey\"> <br> Provides no bonuses.",
+        "desc_zh": "与穿戴者的聪慧相得益彰。<color=\"grey\"><br>没有特殊效果。",
+        "icon_id": "Outfit_Sun",
+        "icon_source": "FleeceIconMapping",
+        "loc_key": "TarotCards/Fleece673/Name",
+        "note": null,
+        "loc_key_desc": "TarotCards/Fleece673/Description"
+      }
+    },
+    {
+      "slug": "fleece-of-the-scholar",
+      "id": "cult-of-the-lamb:fleece:fleece-of-the-scholar",
+      "name": "Fleece of the Scholar",
+      "source_tables": [
+        "fleece"
+      ],
+      "data_id": 674,
+      "origin_kind": null,
+      "zh": {
+        "name": "学者毛纺",
+        "description": "致敬历史的记录者。\n没有特殊效果。",
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "fleece",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 674,
+        "enum_member": "Fleece674",
+        "name_en": "Fleece of the Scholar",
+        "name_zh": "学者毛纺",
+        "desc_en": "An homage to those who record history. <color=\"grey\"> <br> Provides no bonuses.",
+        "desc_zh": "致敬历史的记录者。<color=\"grey\"><br>没有特殊效果。",
+        "icon_id": "Outfit_Wanderer",
+        "icon_source": "FleeceIconMapping",
+        "loc_key": "TarotCards/Fleece674/Name",
+        "note": null,
+        "loc_key_desc": "TarotCards/Fleece674/Description"
+      }
+    },
+    {
+      "slug": "fleece-of-the-pretender",
+      "id": "cult-of-the-lamb:fleece:fleece-of-the-pretender",
+      "name": "Fleece of the Pretender",
+      "source_tables": [
+        "fleece"
+      ],
+      "data_id": 675,
+      "origin_kind": null,
+      "zh": {
+        "name": "伪装者毛纺",
+        "description": "毛茸茸的，还有点恶心。\n没有特殊效果。",
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "fleece",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 675,
+        "enum_member": "Fleece675",
+        "name_en": "Fleece of the Pretender",
+        "name_zh": "伪装者毛纺",
+        "desc_en": "Fluffy and kind of gross. <color=\"grey\"> <br> Provides no bonuses.",
+        "desc_zh": "毛茸茸的，还有点恶心。<color=\"grey\"><br>没有特殊效果。",
+        "icon_id": "Outfit_Moth",
+        "icon_source": "FleeceIconMapping",
+        "loc_key": "TarotCards/Fleece675/Name",
+        "note": null,
+        "loc_key_desc": "TarotCards/Fleece675/Description"
+      }
+    },
+    {
+      "slug": "cowboy",
+      "id": "cult-of-the-lamb:fleece:cowboy",
+      "name": "Cowboy",
+      "source_tables": [
+        "fleece"
+      ],
+      "data_id": 676,
+      "origin_kind": null,
+      "zh": {
+        "name": "牛仔",
+        "description": "咿哈！每次开始圣战时持有一把枪。",
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "fleece",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 676,
+        "enum_member": "Fleece676",
+        "name_en": "Cowboy",
+        "name_zh": "牛仔",
+        "desc_en": "Yee-haw! Always start with a <color=#FFD201>Blunderbuss</color>.",
+        "desc_zh": "咿哈！每次开始圣战时持有一把<color=#FFD201>枪</color>。",
+        "icon_id": "Outfit_Cowboy",
+        "icon_source": "FleeceIconMapping",
+        "loc_key": "TarotCards/Fleece676/Name",
+        "note": null,
+        "loc_key_desc": "TarotCards/Fleece676/Description"
+      }
+    },
+    {
+      "slug": "yngyas-fleece",
+      "id": "cult-of-the-lamb:fleece:yngyas-fleece",
+      "name": "Yngya's Fleece",
+      "source_tables": [
+        "fleece"
+      ],
+      "data_id": 678,
+      "origin_kind": null,
+      "zh": {
+        "name": "殷亚的毛纺",
+        "description": "进行圣战时召唤羔羊幽灵干扰敌人。",
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "fleece",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 678,
+        "enum_member": "Fleece678",
+        "name_en": "Yngya's Fleece",
+        "name_zh": "殷亚的毛纺",
+        "desc_en": "Summon lamb ghosts on crusade that distracts enemies.",
+        "desc_zh": "进行圣战时召唤羔羊幽灵干扰敌人。",
+        "icon_id": "Outfit_Yngya",
+        "icon_source": "FleeceIconMapping",
+        "loc_key": "TarotCards/Fleece678/Name",
+        "note": null,
+        "loc_key_desc": "TarotCards/Fleece678/Description"
+      }
+    },
+    {
+      "slug": "fleece-of-youth",
+      "id": "cult-of-the-lamb:fleece:fleece-of-youth",
+      "name": "Fleece of Youth",
+      "source_tables": [
+        "fleece"
+      ],
+      "data_id": 679,
+      "origin_kind": null,
+      "zh": {
+        "name": "青年毛纺",
+        "description": "让青年愉快穿衣。\n没有特殊效果。",
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "fleece",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 679,
+        "enum_member": "Fleece679",
+        "name_en": "Fleece of Youth",
+        "name_zh": "青年毛纺",
+        "desc_en": "Clothe the young in joy. <color=\"grey\"> <br> Provides no bonuses.",
+        "desc_zh": "让青年愉快穿衣。<color=\"grey\"><br>没有特殊效果。",
+        "icon_id": "Outfit_Twins",
+        "icon_source": "FleeceIconMapping",
+        "loc_key": "TarotCards/Fleece679/Name",
+        "note": null,
+        "loc_key_desc": "TarotCards/Fleece679/Description"
+      }
+    },
+    {
+      "slug": "fleece-of-the-warrior",
+      "id": "cult-of-the-lamb:fleece:fleece-of-the-warrior",
+      "name": "Fleece of the Warrior",
+      "source_tables": [
+        "fleece"
+      ],
+      "data_id": 681,
+      "origin_kind": null,
+      "zh": {
+        "name": "战士毛纺",
+        "description": "很沉，且磨损严重，历经多次战役。\n没有特殊效果。",
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "fleece",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 681,
+        "enum_member": "Fleece681",
+        "name_en": "Fleece of the Warrior",
+        "name_zh": "战士毛纺",
+        "desc_en": "Heavy and well worn. It has seen many battles.<color=\"grey\"> <br> Provides no bonuses.",
+        "desc_zh": "很沉，且磨损严重，历经多次战役。<color=\"grey\"><br>没有特殊效果。",
+        "icon_id": "Outfit_Soldier",
+        "icon_source": "FleeceIconMapping",
+        "loc_key": "TarotCards/Fleece681/Name",
+        "note": null,
+        "loc_key_desc": "TarotCards/Fleece681/Description"
+      }
+    },
+    {
+      "slug": "fleece-of-the-heretics",
+      "id": "cult-of-the-lamb:fleece:fleece-of-the-heretics",
+      "name": "Fleece of the Heretics",
+      "source_tables": [
+        "fleece"
+      ],
+      "data_id": 999,
+      "origin_kind": null,
+      "zh": {
+        "name": "异教徒毛纺",
+        "description": "低劣的服装，只有最不洁净的异教徒才会穿。没有特殊效果。",
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "fleece",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 999,
+        "enum_member": "Outfit_999",
+        "name_en": "Fleece of the Heretics",
+        "name_zh": "异教徒毛纺",
+        "desc_en": "An ignoble garb, worn by only the most unholy of heretics. <color=\"grey\"> <br> Provides no bonuses.",
+        "desc_zh": "低劣的服装，只有最不洁净的异教徒才会穿。没有特殊效果。",
+        "icon_id": "Outfit_999",
+        "icon_source": "FleeceIconMapping",
+        "loc_key": "TarotCards/Fleece999/Name",
+        "note": null,
+        "loc_key_desc": "TarotCards/Fleece999/Description"
+      }
+    },
+    {
+      "slug": "god-of-death-fleece",
+      "id": "cult-of-the-lamb:fleece:god-of-death-fleece",
+      "name": "God of Death Fleece",
+      "source_tables": [
+        "fleece"
+      ],
+      "data_id": 1000,
+      "origin_kind": null,
+      "zh": {
+        "name": "死亡之神毛纺",
+        "description": "复活时获得 2 颗病缠黑心。",
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "fleece",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 1000,
+        "enum_member": "GodOfDeath",
+        "name_en": "God of Death Fleece",
+        "name_zh": "死亡之神毛纺",
+        "desc_en": "When Resurrecting gain 2 Diseased Hearts.",
+        "desc_zh": "复活时获得 2 颗病缠黑心。",
+        "icon_id": "Outfit_1000",
+        "icon_source": "FleeceIconMapping",
+        "loc_key": "TarotCards/Fleece1000/Name",
+        "note": null,
+        "loc_key_desc": "TarotCards/Fleece1000/Description"
+      }
+    },
+    {
+      "slug": "fleece-of-the-natural",
+      "id": "cult-of-the-lamb:fleece:fleece-of-the-natural",
+      "name": "Fleece of the Natural",
+      "source_tables": [
+        "fleece"
+      ],
+      "data_id": 1001,
+      "origin_kind": null,
+      "zh": {
+        "name": "自然毛纺",
+        "description": "让圣羊自由赤裸吧！没有特殊效果。",
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "fleece",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 1001,
+        "enum_member": "Outfit_1001",
+        "name_en": "Fleece of the Natural",
+        "name_zh": "自然毛纺",
+        "desc_en": "Let the Lamb be free and naked! <color=\"grey\"> <br> Provides no bonuses.",
+        "desc_zh": "让圣羊自由赤裸吧！没有特殊效果。",
+        "icon_id": "Outfit_1001",
+        "icon_source": "FleeceIconMapping",
+        "loc_key": "TarotCards/Fleece1001/Name",
+        "note": null,
+        "loc_key_desc": "TarotCards/Fleece1001/Description"
+      }
+    },
+    {
+      "slug": "fleece-of-the-silken-touch",
+      "id": "cult-of-the-lamb:fleece:fleece-of-the-silken-touch",
+      "name": "Fleece of the Silken Touch",
+      "source_tables": [
+        "fleece"
+      ],
+      "data_id": 1002,
+      "origin_kind": null,
+      "zh": {
+        "name": "丝质触感毛纺",
+        "description": "优雅的教服，触感柔软。\n没有特殊效果。",
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "fleece",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 1002,
+        "enum_member": "Outfit_1002",
+        "name_en": "Fleece of the Silken Touch",
+        "name_zh": "丝质触感毛纺",
+        "desc_en": "An elegant robe, soft to the touch. <color=\"grey\"> <br> Provides no bonuses.",
+        "desc_zh": "优雅的教服，触感柔软。<color=\"grey\"><br>没有特殊效果。",
+        "icon_id": "Outfit_Pilgrim",
+        "icon_source": "FleeceIconMapping",
+        "loc_key": "TarotCards/Fleece1002/Name",
+        "note": null,
+        "loc_key_desc": "TarotCards/Fleece1002/Description"
+      }
+    },
+    {
+      "slug": "the-goat",
+      "id": "cult-of-the-lamb:fleece:the-goat",
+      "name": "The Goat",
+      "source_tables": [
+        "fleece"
+      ],
+      "data_id": 1003,
+      "origin_kind": null,
+      "zh": {
+        "name": "山羊",
+        "description": "扮演圣羊的邪恶搭档。\n没有特殊效果。",
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "fleece",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 1003,
+        "enum_member": "Goat",
+        "name_en": "The Goat",
+        "name_zh": "山羊",
+        "desc_en": "Play as the Lamb's wicked counterpart. <color=\"grey\"><br> Provides no bonuses.",
+        "desc_zh": "扮演圣羊的邪恶搭档。<color=\"grey\"><br>没有特殊效果。",
+        "icon_id": "Coop_Indicator_Goat",
+        "icon_source": "FleeceIconMapping",
+        "loc_key": "TarotCards/Fleece1003/Name",
+        "note": null,
+        "loc_key_desc": "TarotCards/Fleece1003/Description"
+      }
+    }
+  ]
+}

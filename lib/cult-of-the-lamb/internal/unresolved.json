@@ -1,0 +1,2037 @@
+{
+  "count": 288,
+  "rows": [
+    {
+      "kind": "items",
+      "table": "items",
+      "data_id": 0,
+      "enum_member": "NONE",
+      "reason": "no_localization_term"
+    },
+    {
+      "kind": "items",
+      "table": "items",
+      "data_id": 3,
+      "enum_member": "ROCK2",
+      "reason": "no_localization_term"
+    },
+    {
+      "kind": "items",
+      "table": "items",
+      "data_id": 4,
+      "enum_member": "ROCK3",
+      "reason": "no_localization_term"
+    },
+    {
+      "kind": "items",
+      "table": "items",
+      "data_id": 5,
+      "enum_member": "SEED_SWORD",
+      "reason": "no_localization_term"
+    },
+    {
+      "kind": "items",
+      "table": "items",
+      "data_id": 7,
+      "enum_member": "WHEAT",
+      "reason": "no_localization_term"
+    },
+    {
+      "kind": "items",
+      "table": "items",
+      "data_id": 11,
+      "enum_member": "VINES",
+      "reason": "no_localization_term"
+    },
+    {
+      "kind": "items",
+      "table": "items",
+      "data_id": 16,
+      "enum_member": "TIME_TOKEN",
+      "reason": "no_localization_term"
+    },
+    {
+      "kind": "items",
+      "table": "items",
+      "data_id": 17,
+      "enum_member": "GENERIC",
+      "reason": "no_localization_term"
+    },
+    {
+      "kind": "items",
+      "table": "items",
+      "data_id": 18,
+      "enum_member": "STAINED_GLASS",
+      "reason": "no_localization_term"
+    },
+    {
+      "kind": "items",
+      "table": "items",
+      "data_id": 19,
+      "enum_member": "FLOWERS",
+      "reason": "no_localization_term"
+    },
+    {
+      "kind": "items",
+      "table": "items",
+      "data_id": 23,
+      "enum_member": "BLUE_PRINT",
+      "reason": "no_localization_term"
+    },
+    {
+      "kind": "items",
+      "table": "items",
+      "data_id": 24,
+      "enum_member": "WEAPON_CARD",
+      "reason": "no_localization_term"
+    },
+    {
+      "kind": "items",
+      "table": "items",
+      "data_id": 25,
+      "enum_member": "CURSE_CARD",
+      "reason": "no_localization_term"
+    },
+    {
+      "kind": "items",
+      "table": "items",
+      "data_id": 27,
+      "enum_member": "SOUL_FRAGMENT",
+      "reason": "no_localization_term"
+    },
+    {
+      "kind": "items",
+      "table": "items",
+      "data_id": 30,
+      "enum_member": "BLACK_SOUL",
+      "reason": "no_localization_term"
+    },
+    {
+      "kind": "items",
+      "table": "items",
+      "data_id": 31,
+      "enum_member": "MUSHROOM_BIG",
+      "reason": "no_localization_term"
+    },
+    {
+      "kind": "items",
+      "table": "items",
+      "data_id": 36,
+      "enum_member": "THORNS",
+      "reason": "no_localization_term"
+    },
+    {
+      "kind": "items",
+      "table": "items",
+      "data_id": 37,
+      "enum_member": "KEY_PIECE",
+      "reason": "no_localization_term"
+    },
+    {
+      "kind": "items",
+      "table": "items",
+      "data_id": 38,
+      "enum_member": "KEY",
+      "reason": "no_localization_term"
+    },
+    {
+      "kind": "items",
+      "table": "items",
+      "data_id": 41,
+      "enum_member": "FOUND_ITEM_WEAPON",
+      "reason": "no_localization_term"
+    },
+    {
+      "kind": "items",
+      "table": "items",
+      "data_id": 42,
+      "enum_member": "FOUND_ITEM_CURSE",
+      "reason": "no_localization_term"
+    },
+    {
+      "kind": "items",
+      "table": "items",
+      "data_id": 54,
+      "enum_member": "PERMANENT_HALF_HEART",
+      "reason": "no_localization_term"
+    },
+    {
+      "kind": "items",
+      "table": "items",
+      "data_id": 61,
+      "enum_member": "MEAT_ROTTEN",
+      "reason": "no_localization_term"
+    },
+    {
+      "kind": "items",
+      "table": "items",
+      "data_id": 64,
+      "enum_member": "MEAL_ROTTEN",
+      "reason": "no_localization_term"
+    },
+    {
+      "kind": "items",
+      "table": "items",
+      "data_id": 66,
+      "enum_member": "SEEDS",
+      "reason": "no_localization_term"
+    },
+    {
+      "kind": "items",
+      "table": "items",
+      "data_id": 67,
+      "enum_member": "MEALS",
+      "reason": "no_localization_term"
+    },
+    {
+      "kind": "items",
+      "table": "items",
+      "data_id": 68,
+      "enum_member": "INGREDIENTS",
+      "reason": "no_localization_term"
+    },
+    {
+      "kind": "items",
+      "table": "items",
+      "data_id": 71,
+      "enum_member": "SEED_FLOWER_WHITE",
+      "reason": "no_localization_term"
+    },
+    {
+      "kind": "items",
+      "table": "items",
+      "data_id": 73,
+      "enum_member": "GRASS2",
+      "reason": "no_localization_term"
+    },
+    {
+      "kind": "items",
+      "table": "items",
+      "data_id": 74,
+      "enum_member": "GRASS3",
+      "reason": "no_localization_term"
+    },
+    {
+      "kind": "items",
+      "table": "items",
+      "data_id": 75,
+      "enum_member": "GRASS4",
+      "reason": "no_localization_term"
+    },
+    {
+      "kind": "items",
+      "table": "items",
+      "data_id": 76,
+      "enum_member": "GRASS5",
+      "reason": "no_localization_term"
+    },
+    {
+      "kind": "items",
+      "table": "items",
+      "data_id": 78,
+      "enum_member": "SEED_TREE",
+      "reason": "no_localization_term"
+    },
+    {
+      "kind": "items",
+      "table": "items",
+      "data_id": 79,
+      "enum_member": "MAP",
+      "reason": "no_localization_term"
+    },
+    {
+      "kind": "items",
+      "table": "items",
+      "data_id": 84,
+      "enum_member": "ROPE",
+      "reason": "no_localization_term"
+    },
+    {
+      "kind": "items",
+      "table": "items",
+      "data_id": 87,
+      "enum_member": "BLOOD_STONE",
+      "reason": "no_localization_term"
+    },
+    {
+      "kind": "items",
+      "table": "items",
+      "data_id": 88,
+      "enum_member": "TRINKET_CARD_UNLOCKED",
+      "reason": "no_localization_term"
+    },
+    {
+      "kind": "items",
+      "table": "items",
+      "data_id": 104,
+      "enum_member": "DISCIPLE_POINTS",
+      "reason": "no_localization_term"
+    },
+    {
+      "kind": "items",
+      "table": "items",
+      "data_id": 118,
+      "enum_member": "RELIC",
+      "reason": "no_localization_term"
+    },
+    {
+      "kind": "items",
+      "table": "items",
+      "data_id": 120,
+      "enum_member": "CRYSTAL_DOCTRINE_FRAGMENT",
+      "reason": "no_localization_term"
+    },
+    {
+      "kind": "items",
+      "table": "items",
+      "data_id": 129,
+      "enum_member": "WEBBER_SKULL",
+      "reason": "no_localization_term"
+    },
+    {
+      "kind": "items",
+      "table": "items",
+      "data_id": 135,
+      "enum_member": "FISH_COD",
+      "reason": "no_localization_term"
+    },
+    {
+      "kind": "items",
+      "table": "items",
+      "data_id": 136,
+      "enum_member": "FISH_PIKE",
+      "reason": "no_localization_term"
+    },
+    {
+      "kind": "items",
+      "table": "items",
+      "data_id": 137,
+      "enum_member": "FISH_CATFISH",
+      "reason": "no_localization_term"
+    },
+    {
+      "kind": "items",
+      "table": "items",
+      "data_id": 138,
+      "enum_member": "FOUND_ITEM_OUTFIT",
+      "reason": "no_localization_term"
+    },
+    {
+      "kind": "items",
+      "table": "items",
+      "data_id": 155,
+      "enum_member": "EGG_FOLLOWER",
+      "reason": "no_localization_term"
+    },
+    {
+      "kind": "items",
+      "table": "items",
+      "data_id": 157,
+      "enum_member": "UNUSED",
+      "reason": "no_localization_term"
+    },
+    {
+      "kind": "items",
+      "table": "items",
+      "data_id": 163,
+      "enum_member": "Necklace_Bell",
+      "reason": "no_localization_term"
+    },
+    {
+      "kind": "items",
+      "table": "items",
+      "data_id": 164,
+      "enum_member": "FOUND_ITEM_DECORATION_ALT",
+      "reason": "no_localization_term"
+    },
+    {
+      "kind": "items",
+      "table": "items",
+      "data_id": 185,
+      "enum_member": "DLC_NECKLACE",
+      "reason": "no_localization_term"
+    },
+    {
+      "kind": "items",
+      "table": "items",
+      "data_id": 204,
+      "enum_member": "BROKEN_WEAPON_BLUNDERBUSS",
+      "reason": "no_localization_term"
+    },
+    {
+      "kind": "items",
+      "table": "items",
+      "data_id": 214,
+      "enum_member": "REPAIRED_WEAPON_BLUNDERBUSS",
+      "reason": "no_localization_term"
+    },
+    {
+      "kind": "items",
+      "table": "items",
+      "data_id": 226,
+      "enum_member": "ANIMALS",
+      "reason": "no_localization_term"
+    },
+    {
+      "kind": "items",
+      "table": "items",
+      "data_id": 227,
+      "enum_member": "RATAU_STAFF",
+      "reason": "no_localization_term"
+    },
+    {
+      "kind": "items",
+      "table": "items",
+      "data_id": 229,
+      "enum_member": "FLOCKADE_PIECE",
+      "reason": "no_localization_term"
+    },
+    {
+      "kind": "items",
+      "table": "items",
+      "data_id": 234,
+      "enum_member": "SEED_FLOWER_PURPLE",
+      "reason": "no_localization_term"
+    },
+    {
+      "kind": "structures",
+      "table": "structures",
+      "data_id": 0,
+      "enum_member": "NONE",
+      "reason": "no_localization_term"
+    },
+    {
+      "kind": "structures",
+      "table": "structures",
+      "data_id": 1,
+      "enum_member": "BUILDER",
+      "reason": "no_localization_term"
+    },
+    {
+      "kind": "structures",
+      "table": "structures",
+      "data_id": 3,
+      "enum_member": "PORTAL",
+      "reason": "no_localization_term"
+    },
+    {
+      "kind": "structures",
+      "table": "structures",
+      "data_id": 4,
+      "enum_member": "SACRIFICIAL_TEMPLE",
+      "reason": "no_localization_term"
+    },
+    {
+      "kind": "structures",
+      "table": "structures",
+      "data_id": 5,
+      "enum_member": "WOOD_STORE",
+      "reason": "no_localization_term"
+    },
+    {
+      "kind": "structures",
+      "table": "structures",
+      "data_id": 6,
+      "enum_member": "BLACKSMITH",
+      "reason": "no_localization_term"
+    },
+    {
+      "kind": "structures",
+      "table": "structures",
+      "data_id": 7,
+      "enum_member": "TAVERN",
+      "reason": "no_localization_term"
+    },
+    {
+      "kind": "structures",
+      "table": "structures",
+      "data_id": 9,
+      "enum_member": "WHEAT_SILO",
+      "reason": "no_localization_term"
+    },
+    {
+      "kind": "structures",
+      "table": "structures",
+      "data_id": 11,
+      "enum_member": "COOKED_FOOD_SILO",
+      "reason": "no_localization_term"
+    },
+    {
+      "kind": "structures",
+      "table": "structures",
+      "data_id": 12,
+      "enum_member": "CROP",
+      "reason": "no_localization_term"
+    },
+    {
+      "kind": "structures",
+      "table": "structures",
+      "data_id": 13,
+      "enum_member": "NIGHTMARE_MACHINE",
+      "reason": "no_localization_term"
+    },
+    {
+      "kind": "structures",
+      "table": "structures",
+      "data_id": 14,
+      "enum_member": "MONSTER_HIVE",
+      "reason": "no_localization_term"
+    },
+    {
+      "kind": "structures",
+      "table": "structures",
+      "data_id": 15,
+      "enum_member": "DEFENCE_TOWER",
+      "reason": "no_localization_term"
+    },
+    {
+      "kind": "structures",
+      "table": "structures",
+      "data_id": 16,
+      "enum_member": "TREE",
+      "reason": "no_localization_term"
+    },
+    {
+      "kind": "structures",
+      "table": "structures",
+      "data_id": 17,
+      "enum_member": "BUSH",
+      "reason": "no_localization_term"
+    },
+    {
+      "kind": "structures",
+      "table": "structures",
+      "data_id": 18,
+      "enum_member": "GRASS",
+      "reason": "no_localization_term"
+    },
+    {
+      "kind": "structures",
+      "table": "structures",
+      "data_id": 19,
+      "enum_member": "FIRE",
+      "reason": "no_localization_term"
+    },
+    {
+      "kind": "structures",
+      "table": "structures",
+      "data_id": 20,
+      "enum_member": "ROCK",
+      "reason": "no_localization_term"
+    },
+    {
+      "kind": "structures",
+      "table": "structures",
+      "data_id": 21,
+      "enum_member": "FOLLOWER_RECRUIT",
+      "reason": "no_localization_term"
+    },
+    {
+      "kind": "structures",
+      "table": "structures",
+      "data_id": 22,
+      "enum_member": "SEED_FLOWER",
+      "reason": "no_localization_term"
+    },
+    {
+      "kind": "structures",
+      "table": "structures",
+      "data_id": 23,
+      "enum_member": "COTTON_BUSH",
+      "reason": "no_localization_term"
+    },
+    {
+      "kind": "structures",
+      "table": "structures",
+      "data_id": 24,
+      "enum_member": "HEALING_BATH",
+      "reason": "no_localization_term"
+    },
+    {
+      "kind": "structures",
+      "table": "structures",
+      "data_id": 25,
+      "enum_member": "FIRE_PIT",
+      "reason": "no_localization_term"
+    },
+    {
+      "kind": "structures",
+      "table": "structures",
+      "data_id": 26,
+      "enum_member": "BUILD_PLOT",
+      "reason": "no_localization_term"
+    },
+    {
+      "kind": "structures",
+      "table": "structures",
+      "data_id": 28,
+      "enum_member": "BARRACKS",
+      "reason": "no_localization_term"
+    },
+    {
+      "kind": "structures",
+      "table": "structures",
+      "data_id": 29,
+      "enum_member": "ASTROLOGIST",
+      "reason": "no_localization_term"
+    },
+    {
+      "kind": "structures",
+      "table": "structures",
+      "data_id": 30,
+      "enum_member": "STORAGE_PIT",
+      "reason": "no_localization_term"
+    },
+    {
+      "kind": "structures",
+      "table": "structures",
+      "data_id": 31,
+      "enum_member": "BUILD_SITE",
+      "reason": "no_localization_term"
+    },
+    {
+      "kind": "structures",
+      "table": "structures",
+      "data_id": 32,
+      "enum_member": "ALTAR",
+      "reason": "no_localization_term"
+    },
+    {
+      "kind": "structures",
+      "table": "structures",
+      "data_id": 33,
+      "enum_member": "PLACEMENT_REGION",
+      "reason": "no_localization_term"
+    },
+    {
+      "kind": "structures",
+      "table": "structures",
+      "data_id": 36,
+      "enum_member": "REPAIRABLE_HEARTS",
+      "reason": "no_localization_term"
+    },
+    {
+      "kind": "structures",
+      "table": "structures",
+      "data_id": 37,
+      "enum_member": "REPAIRABLE_ASTROLOGY",
+      "reason": "no_localization_term"
+    },
+    {
+      "kind": "structures",
+      "table": "structures",
+      "data_id": 38,
+      "enum_member": "REPAIRABLE_VOODOO",
+      "reason": "no_localization_term"
+    },
+    {
+      "kind": "structures",
+      "table": "structures",
+      "data_id": 39,
+      "enum_member": "REPAIRABLE_CURSES",
+      "reason": "no_localization_term"
+    },
+    {
+      "kind": "structures",
+      "table": "structures",
+      "data_id": 42,
+      "enum_member": "SHRINE_FUNDAMENTALIST",
+      "reason": "no_localization_term"
+    },
+    {
+      "kind": "structures",
+      "table": "structures",
+      "data_id": 43,
+      "enum_member": "SHRINE_MISFIT",
+      "reason": "no_localization_term"
+    },
+    {
+      "kind": "structures",
+      "table": "structures",
+      "data_id": 44,
+      "enum_member": "SHRINE_UTOPIANIST",
+      "reason": "no_localization_term"
+    },
+    {
+      "kind": "structures",
+      "table": "structures",
+      "data_id": 49,
+      "enum_member": "DEMOLISH_STRUCTURE",
+      "reason": "no_localization_term"
+    },
+    {
+      "kind": "structures",
+      "table": "structures",
+      "data_id": 50,
+      "enum_member": "MOVE_STRUCTURE",
+      "reason": "no_localization_term"
+    },
+    {
+      "kind": "structures",
+      "table": "structures",
+      "data_id": 51,
+      "enum_member": "FARM_PLOT_SOZO",
+      "reason": "no_localization_term"
+    },
+    {
+      "kind": "structures",
+      "table": "structures",
+      "data_id": 52,
+      "enum_member": "MEAL",
+      "reason": "no_localization_term"
+    },
+    {
+      "kind": "structures",
+      "table": "structures",
+      "data_id": 54,
+      "enum_member": "TAROT_BUILDING",
+      "reason": "no_localization_term"
+    },
+    {
+      "kind": "structures",
+      "table": "structures",
+      "data_id": 55,
+      "enum_member": "CULT_UPGRADE1",
+      "reason": "no_localization_term"
+    },
+    {
+      "kind": "structures",
+      "table": "structures",
+      "data_id": 57,
+      "enum_member": "CULT_UPGRADE2",
+      "reason": "no_localization_term"
+    },
+    {
+      "kind": "structures",
+      "table": "structures",
+      "data_id": 60,
+      "enum_member": "GRAVE2",
+      "reason": "no_localization_term"
+    },
+    {
+      "kind": "structures",
+      "table": "structures",
+      "data_id": 61,
+      "enum_member": "RUBBLE",
+      "reason": "no_localization_term"
+    },
+    {
+      "kind": "structures",
+      "table": "structures",
+      "data_id": 62,
+      "enum_member": "WEEDS",
+      "reason": "no_localization_term"
+    },
+    {
+      "kind": "structures",
+      "table": "structures",
+      "data_id": 65,
+      "enum_member": "RESEARCH_1",
+      "reason": "no_localization_term"
+    },
+    {
+      "kind": "structures",
+      "table": "structures",
+      "data_id": 66,
+      "enum_member": "RESEARCH_2",
+      "reason": "no_localization_term"
+    },
+    {
+      "kind": "structures",
+      "table": "structures",
+      "data_id": 67,
+      "enum_member": "ONE",
+      "reason": "no_localization_term"
+    },
+    {
+      "kind": "structures",
+      "table": "structures",
+      "data_id": 68,
+      "enum_member": "TWO",
+      "reason": "no_localization_term"
+    },
+    {
+      "kind": "structures",
+      "table": "structures",
+      "data_id": 69,
+      "enum_member": "THREE",
+      "reason": "no_localization_term"
+    },
+    {
+      "kind": "structures",
+      "table": "structures",
+      "data_id": 70,
+      "enum_member": "SACRIFICIAL_TEMPLE_2",
+      "reason": "no_localization_term"
+    },
+    {
+      "kind": "structures",
+      "table": "structures",
+      "data_id": 72,
+      "enum_member": "ALCHEMY_CAULDRON",
+      "reason": "no_localization_term"
+    },
+    {
+      "kind": "structures",
+      "table": "structures",
+      "data_id": 80,
+      "enum_member": "ENEMY_TRAP",
+      "reason": "no_localization_term"
+    },
+    {
+      "kind": "structures",
+      "table": "structures",
+      "data_id": 81,
+      "enum_member": "FISHING_HUT",
+      "reason": "no_localization_term"
+    },
+    {
+      "kind": "structures",
+      "table": "structures",
+      "data_id": 82,
+      "enum_member": "GHOST_CIRCLE",
+      "reason": "no_localization_term"
+    },
+    {
+      "kind": "structures",
+      "table": "structures",
+      "data_id": 83,
+      "enum_member": "HIPPY_TENT",
+      "reason": "no_localization_term"
+    },
+    {
+      "kind": "structures",
+      "table": "structures",
+      "data_id": 84,
+      "enum_member": "HUNTERS_HUT",
+      "reason": "no_localization_term"
+    },
+    {
+      "kind": "structures",
+      "table": "structures",
+      "data_id": 86,
+      "enum_member": "MEDITATION_MAT",
+      "reason": "no_localization_term"
+    },
+    {
+      "kind": "structures",
+      "table": "structures",
+      "data_id": 87,
+      "enum_member": "SCARIFICATIONIST",
+      "reason": "no_localization_term"
+    },
+    {
+      "kind": "structures",
+      "table": "structures",
+      "data_id": 88,
+      "enum_member": "SECURITY_TURRET",
+      "reason": "no_localization_term"
+    },
+    {
+      "kind": "structures",
+      "table": "structures",
+      "data_id": 89,
+      "enum_member": "SECURITY_TURRET_2",
+      "reason": "no_localization_term"
+    },
+    {
+      "kind": "structures",
+      "table": "structures",
+      "data_id": 90,
+      "enum_member": "WITCH_DOCTOR",
+      "reason": "no_localization_term"
+    },
+    {
+      "kind": "structures",
+      "table": "structures",
+      "data_id": 91,
+      "enum_member": "MAYPOLE",
+      "reason": "no_localization_term"
+    },
+    {
+      "kind": "structures",
+      "table": "structures",
+      "data_id": 92,
+      "enum_member": "FLOWER_GARDEN",
+      "reason": "no_localization_term"
+    },
+    {
+      "kind": "structures",
+      "table": "structures",
+      "data_id": 93,
+      "enum_member": "BERRY_BUSH",
+      "reason": "no_localization_term"
+    },
+    {
+      "kind": "structures",
+      "table": "structures",
+      "data_id": 94,
+      "enum_member": "SLEEPING_BAG",
+      "reason": "no_localization_term"
+    },
+    {
+      "kind": "structures",
+      "table": "structures",
+      "data_id": 95,
+      "enum_member": "BLOOD_STONE",
+      "reason": "no_localization_term"
+    },
+    {
+      "kind": "structures",
+      "table": "structures",
+      "data_id": 98,
+      "enum_member": "OUTPOST_SHRINE",
+      "reason": "no_localization_term"
+    },
+    {
+      "kind": "structures",
+      "table": "structures",
+      "data_id": 99,
+      "enum_member": "LUMBER_MINE",
+      "reason": "no_localization_term"
+    },
+    {
+      "kind": "structures",
+      "table": "structures",
+      "data_id": 101,
+      "enum_member": "BLOODMOON_OFFERING",
+      "reason": "no_localization_term"
+    },
+    {
+      "kind": "structures",
+      "table": "structures",
+      "data_id": 104,
+      "enum_member": "PUMPKIN_BUSH",
+      "reason": "no_localization_term"
+    },
+    {
+      "kind": "structures",
+      "table": "structures",
+      "data_id": 105,
+      "enum_member": "SACRIFICIAL_STONE",
+      "reason": "no_localization_term"
+    },
+    {
+      "kind": "structures",
+      "table": "structures",
+      "data_id": 107,
+      "enum_member": "DECORATION_FLOWER_BOX_2",
+      "reason": "no_localization_term"
+    },
+    {
+      "kind": "structures",
+      "table": "structures",
+      "data_id": 108,
+      "enum_member": "DECORATION_FLOWER_BOX_3",
+      "reason": "no_localization_term"
+    },
+    {
+      "kind": "structures",
+      "table": "structures",
+      "data_id": 114,
+      "enum_member": "TEMPLE_BASE",
+      "reason": "no_localization_term"
+    },
+    {
+      "kind": "structures",
+      "table": "structures",
+      "data_id": 116,
+      "enum_member": "TEMPLE_EXTENSION1",
+      "reason": "no_localization_term"
+    },
+    {
+      "kind": "structures",
+      "table": "structures",
+      "data_id": 117,
+      "enum_member": "TEMPLE_EXTENSION2",
+      "reason": "no_localization_term"
+    },
+    {
+      "kind": "structures",
+      "table": "structures",
+      "data_id": 118,
+      "enum_member": "BUILDSITE_BUILDINGPROJECT",
+      "reason": "no_localization_term"
+    },
+    {
+      "kind": "structures",
+      "table": "structures",
+      "data_id": 119,
+      "enum_member": "TEMPLE_BASE_EXTENSION1",
+      "reason": "no_localization_term"
+    },
+    {
+      "kind": "structures",
+      "table": "structures",
+      "data_id": 120,
+      "enum_member": "TEMPLE_BASE_EXTENSION2",
+      "reason": "no_localization_term"
+    },
+    {
+      "kind": "structures",
+      "table": "structures",
+      "data_id": 121,
+      "enum_member": "SHRINE_BLUEHEART",
+      "reason": "no_localization_term"
+    },
+    {
+      "kind": "structures",
+      "table": "structures",
+      "data_id": 122,
+      "enum_member": "SHRINE_REDHEART",
+      "reason": "no_localization_term"
+    },
+    {
+      "kind": "structures",
+      "table": "structures",
+      "data_id": 123,
+      "enum_member": "SHRINE_BLACKHEART",
+      "reason": "no_localization_term"
+    },
+    {
+      "kind": "structures",
+      "table": "structures",
+      "data_id": 124,
+      "enum_member": "SHRINE_TAROT",
+      "reason": "no_localization_term"
+    },
+    {
+      "kind": "structures",
+      "table": "structures",
+      "data_id": 125,
+      "enum_member": "SHRINE_DAMAGE",
+      "reason": "no_localization_term"
+    },
+    {
+      "kind": "structures",
+      "table": "structures",
+      "data_id": 127,
+      "enum_member": "COLLECTED_RESOURCES_CHEST",
+      "reason": "no_localization_term"
+    },
+    {
+      "kind": "structures",
+      "table": "structures",
+      "data_id": 128,
+      "enum_member": "SHRINE_BASE",
+      "reason": "no_localization_term"
+    },
+    {
+      "kind": "structures",
+      "table": "structures",
+      "data_id": 129,
+      "enum_member": "MEAL_MEAT",
+      "reason": "no_localization_term"
+    },
+    {
+      "kind": "structures",
+      "table": "structures",
+      "data_id": 130,
+      "enum_member": "MEAL_GREAT",
+      "reason": "no_localization_term"
+    },
+    {
+      "kind": "structures",
+      "table": "structures",
+      "data_id": 131,
+      "enum_member": "MEAL_GRASS",
+      "reason": "no_localization_term"
+    },
+    {
+      "kind": "structures",
+      "table": "structures",
+      "data_id": 132,
+      "enum_member": "MEAL_GOOD_FISH",
+      "reason": "no_localization_term"
+    },
+    {
+      "kind": "structures",
+      "table": "structures",
+      "data_id": 133,
+      "enum_member": "MEAL_FOLLOWER_MEAT",
+      "reason": "no_localization_term"
+    },
+    {
+      "kind": "structures",
+      "table": "structures",
+      "data_id": 135,
+      "enum_member": "APOTHECARY",
+      "reason": "no_localization_term"
+    },
+    {
+      "kind": "structures",
+      "table": "structures",
+      "data_id": 139,
+      "enum_member": "MUSHROOM_BUSH",
+      "reason": "no_localization_term"
+    },
+    {
+      "kind": "structures",
+      "table": "structures",
+      "data_id": 140,
+      "enum_member": "RED_FLOWER_BUSH",
+      "reason": "no_localization_term"
+    },
+    {
+      "kind": "structures",
+      "table": "structures",
+      "data_id": 141,
+      "enum_member": "WHITE_FLOWER_BUSH",
+      "reason": "no_localization_term"
+    },
+    {
+      "kind": "structures",
+      "table": "structures",
+      "data_id": 143,
+      "enum_member": "MEAL_MUSHROOMS",
+      "reason": "no_localization_term"
+    },
+    {
+      "kind": "structures",
+      "table": "structures",
+      "data_id": 145,
+      "enum_member": "MEAL_POOP",
+      "reason": "no_localization_term"
+    },
+    {
+      "kind": "structures",
+      "table": "structures",
+      "data_id": 146,
+      "enum_member": "MEAL_ROTTEN",
+      "reason": "no_localization_term"
+    },
+    {
+      "kind": "structures",
+      "table": "structures",
+      "data_id": 147,
+      "enum_member": "MISSION_SHRINE",
+      "reason": "no_localization_term"
+    },
+    {
+      "kind": "structures",
+      "table": "structures",
+      "data_id": 150,
+      "enum_member": "RESOURCE",
+      "reason": "no_localization_term"
+    },
+    {
+      "kind": "structures",
+      "table": "structures",
+      "data_id": 159,
+      "enum_member": "RUBBLE_BIG",
+      "reason": "no_localization_term"
+    },
+    {
+      "kind": "structures",
+      "table": "structures",
+      "data_id": 160,
+      "enum_member": "WATER_SMALL",
+      "reason": "no_localization_term"
+    },
+    {
+      "kind": "structures",
+      "table": "structures",
+      "data_id": 161,
+      "enum_member": "WATER_MEDIUM",
+      "reason": "no_localization_term"
+    },
+    {
+      "kind": "structures",
+      "table": "structures",
+      "data_id": 162,
+      "enum_member": "WATER_BIG",
+      "reason": "no_localization_term"
+    },
+    {
+      "kind": "structures",
+      "table": "structures",
+      "data_id": 163,
+      "enum_member": "RATAU_SHRINE",
+      "reason": "no_localization_term"
+    },
+    {
+      "kind": "structures",
+      "table": "structures",
+      "data_id": 164,
+      "enum_member": "GOLD_ORE",
+      "reason": "no_localization_term"
+    },
+    {
+      "kind": "structures",
+      "table": "structures",
+      "data_id": 172,
+      "enum_member": "FISHING_HUT_2",
+      "reason": "no_localization_term"
+    },
+    {
+      "kind": "structures",
+      "table": "structures",
+      "data_id": 177,
+      "enum_member": "TREE_HITTABLE",
+      "reason": "no_localization_term"
+    },
+    {
+      "kind": "structures",
+      "table": "structures",
+      "data_id": 178,
+      "enum_member": "STONE_HITTABLE",
+      "reason": "no_localization_term"
+    },
+    {
+      "kind": "structures",
+      "table": "structures",
+      "data_id": 179,
+      "enum_member": "BONES_HITTABLE",
+      "reason": "no_localization_term"
+    },
+    {
+      "kind": "structures",
+      "table": "structures",
+      "data_id": 180,
+      "enum_member": "POOP_HITTABLE",
+      "reason": "no_localization_term"
+    },
+    {
+      "kind": "structures",
+      "table": "structures",
+      "data_id": 215,
+      "enum_member": "EDIT_BUILDINGS",
+      "reason": "no_localization_term"
+    },
+    {
+      "kind": "structures",
+      "table": "structures",
+      "data_id": 246,
+      "enum_member": "MEAL_GREAT_FISH",
+      "reason": "no_localization_term"
+    },
+    {
+      "kind": "structures",
+      "table": "structures",
+      "data_id": 247,
+      "enum_member": "MEAL_BAD_FISH",
+      "reason": "no_localization_term"
+    },
+    {
+      "kind": "structures",
+      "table": "structures",
+      "data_id": 248,
+      "enum_member": "BEETROOT_BUSH",
+      "reason": "no_localization_term"
+    },
+    {
+      "kind": "structures",
+      "table": "structures",
+      "data_id": 249,
+      "enum_member": "CAULIFLOWER_BUSH",
+      "reason": "no_localization_term"
+    },
+    {
+      "kind": "structures",
+      "table": "structures",
+      "data_id": 250,
+      "enum_member": "BED_1_COLLAPSED",
+      "reason": "no_localization_term"
+    },
+    {
+      "kind": "structures",
+      "table": "structures",
+      "data_id": 251,
+      "enum_member": "BED_2_COLLAPSED",
+      "reason": "no_localization_term"
+    },
+    {
+      "kind": "structures",
+      "table": "structures",
+      "data_id": 254,
+      "enum_member": "MEAL_BERRIES",
+      "reason": "no_localization_term"
+    },
+    {
+      "kind": "structures",
+      "table": "structures",
+      "data_id": 255,
+      "enum_member": "MEAL_MEDIUM_VEG",
+      "reason": "no_localization_term"
+    },
+    {
+      "kind": "structures",
+      "table": "structures",
+      "data_id": 256,
+      "enum_member": "MEAL_BAD_MIXED",
+      "reason": "no_localization_term"
+    },
+    {
+      "kind": "structures",
+      "table": "structures",
+      "data_id": 257,
+      "enum_member": "MEAL_MEDIUM_MIXED",
+      "reason": "no_localization_term"
+    },
+    {
+      "kind": "structures",
+      "table": "structures",
+      "data_id": 258,
+      "enum_member": "MEAL_GREAT_MIXED",
+      "reason": "no_localization_term"
+    },
+    {
+      "kind": "structures",
+      "table": "structures",
+      "data_id": 259,
+      "enum_member": "MEAL_DEADLY",
+      "reason": "no_localization_term"
+    },
+    {
+      "kind": "structures",
+      "table": "structures",
+      "data_id": 260,
+      "enum_member": "MEAL_BAD_MEAT",
+      "reason": "no_localization_term"
+    },
+    {
+      "kind": "structures",
+      "table": "structures",
+      "data_id": 261,
+      "enum_member": "MEAL_GREAT_MEAT",
+      "reason": "no_localization_term"
+    },
+    {
+      "kind": "structures",
+      "table": "structures",
+      "data_id": 262,
+      "enum_member": "FISHING_SPOT",
+      "reason": "no_localization_term"
+    },
+    {
+      "kind": "structures",
+      "table": "structures",
+      "data_id": 267,
+      "enum_member": "MEAL_BURNED",
+      "reason": "no_localization_term"
+    },
+    {
+      "kind": "structures",
+      "table": "structures",
+      "data_id": 318,
+      "enum_member": "WEBBER_SKULL",
+      "reason": "no_localization_term"
+    },
+    {
+      "kind": "structures",
+      "table": "structures",
+      "data_id": 329,
+      "enum_member": "MEAL_EGG",
+      "reason": "no_localization_term"
+    },
+    {
+      "kind": "structures",
+      "table": "structures",
+      "data_id": 330,
+      "enum_member": "SHRINE_WEATHER_BLIZZARD",
+      "reason": "no_localization_term"
+    },
+    {
+      "kind": "structures",
+      "table": "structures",
+      "data_id": 331,
+      "enum_member": "SHRINE_WEATHER_HEATWAVE",
+      "reason": "no_localization_term"
+    },
+    {
+      "kind": "structures",
+      "table": "structures",
+      "data_id": 332,
+      "enum_member": "SHRINE_WEATHER_TYPHOON",
+      "reason": "no_localization_term"
+    },
+    {
+      "kind": "structures",
+      "table": "structures",
+      "data_id": 337,
+      "enum_member": "POOP_GOLD",
+      "reason": "no_localization_term"
+    },
+    {
+      "kind": "structures",
+      "table": "structures",
+      "data_id": 338,
+      "enum_member": "POOP_RAINBOW",
+      "reason": "no_localization_term"
+    },
+    {
+      "kind": "structures",
+      "table": "structures",
+      "data_id": 339,
+      "enum_member": "POOP_MASSIVE",
+      "reason": "no_localization_term"
+    },
+    {
+      "kind": "structures",
+      "table": "structures",
+      "data_id": 340,
+      "enum_member": "POOP_DEVOTION",
+      "reason": "no_localization_term"
+    },
+    {
+      "kind": "structures",
+      "table": "structures",
+      "data_id": 341,
+      "enum_member": "POOP_PET",
+      "reason": "no_localization_term"
+    },
+    {
+      "kind": "structures",
+      "table": "structures",
+      "data_id": 342,
+      "enum_member": "POOP_GLOW",
+      "reason": "no_localization_term"
+    },
+    {
+      "kind": "structures",
+      "table": "structures",
+      "data_id": 345,
+      "enum_member": "HOPS_BUSH",
+      "reason": "no_localization_term"
+    },
+    {
+      "kind": "structures",
+      "table": "structures",
+      "data_id": 346,
+      "enum_member": "GRAPES_BUSH",
+      "reason": "no_localization_term"
+    },
+    {
+      "kind": "structures",
+      "table": "structures",
+      "data_id": 347,
+      "enum_member": "EGG_FOLLOWER",
+      "reason": "no_localization_term"
+    },
+    {
+      "kind": "structures",
+      "table": "structures",
+      "data_id": 352,
+      "enum_member": "IGNORE_1",
+      "reason": "no_localization_term"
+    },
+    {
+      "kind": "structures",
+      "table": "structures",
+      "data_id": 353,
+      "enum_member": "IGNORE_2",
+      "reason": "no_localization_term"
+    },
+    {
+      "kind": "structures",
+      "table": "structures",
+      "data_id": 366,
+      "enum_member": "SOZO_BUSH",
+      "reason": "no_localization_term"
+    },
+    {
+      "kind": "structures",
+      "table": "structures",
+      "data_id": 367,
+      "enum_member": "DRINK_BEER",
+      "reason": "no_localization_term"
+    },
+    {
+      "kind": "structures",
+      "table": "structures",
+      "data_id": 368,
+      "enum_member": "DRINK_WINE",
+      "reason": "no_localization_term"
+    },
+    {
+      "kind": "structures",
+      "table": "structures",
+      "data_id": 369,
+      "enum_member": "DRINK_COCKTAIL",
+      "reason": "no_localization_term"
+    },
+    {
+      "kind": "structures",
+      "table": "structures",
+      "data_id": 370,
+      "enum_member": "DRINK_EGGNOG",
+      "reason": "no_localization_term"
+    },
+    {
+      "kind": "structures",
+      "table": "structures",
+      "data_id": 371,
+      "enum_member": "DRINK_MUSHROOMJUICE",
+      "reason": "no_localization_term"
+    },
+    {
+      "kind": "structures",
+      "table": "structures",
+      "data_id": 372,
+      "enum_member": "DRINK_POOPJUICE",
+      "reason": "no_localization_term"
+    },
+    {
+      "kind": "structures",
+      "table": "structures",
+      "data_id": 373,
+      "enum_member": "DRINK_GIN",
+      "reason": "no_localization_term"
+    },
+    {
+      "kind": "structures",
+      "table": "structures",
+      "data_id": 387,
+      "enum_member": "SNOW_FRUIT_BUSH",
+      "reason": "no_localization_term"
+    },
+    {
+      "kind": "structures",
+      "table": "structures",
+      "data_id": 388,
+      "enum_member": "MEAL_SPICY",
+      "reason": "no_localization_term"
+    },
+    {
+      "kind": "structures",
+      "table": "structures",
+      "data_id": 389,
+      "enum_member": "CHILLI_BUSH",
+      "reason": "no_localization_term"
+    },
+    {
+      "kind": "structures",
+      "table": "structures",
+      "data_id": 390,
+      "enum_member": "GRASS_BUSH",
+      "reason": "no_localization_term"
+    },
+    {
+      "kind": "structures",
+      "table": "structures",
+      "data_id": 391,
+      "enum_member": "ICE_BLOCK",
+      "reason": "no_localization_term"
+    },
+    {
+      "kind": "structures",
+      "table": "structures",
+      "data_id": 395,
+      "enum_member": "MEAL_SNOW_FRUIT",
+      "reason": "no_localization_term"
+    },
+    {
+      "kind": "structures",
+      "table": "structures",
+      "data_id": 400,
+      "enum_member": "SNOWMAN",
+      "reason": "no_localization_term"
+    },
+    {
+      "kind": "structures",
+      "table": "structures",
+      "data_id": 406,
+      "enum_member": "MAGMA_STONE_HITTABLE",
+      "reason": "no_localization_term"
+    },
+    {
+      "kind": "structures",
+      "table": "structures",
+      "data_id": 408,
+      "enum_member": "LIGHTNING_SHARD_HITTABLE",
+      "reason": "no_localization_term"
+    },
+    {
+      "kind": "structures",
+      "table": "structures",
+      "data_id": 414,
+      "enum_member": "TOXIC_WASTE",
+      "reason": "no_localization_term"
+    },
+    {
+      "kind": "structures",
+      "table": "structures",
+      "data_id": 419,
+      "enum_member": "POOP_ROTSTONE",
+      "reason": "no_localization_term"
+    },
+    {
+      "kind": "structures",
+      "table": "structures",
+      "data_id": 423,
+      "enum_member": "ICE_SCULPTURE",
+      "reason": "no_localization_term"
+    },
+    {
+      "kind": "structures",
+      "table": "structures",
+      "data_id": 424,
+      "enum_member": "DRINK_CHILLI",
+      "reason": "no_localization_term"
+    },
+    {
+      "kind": "structures",
+      "table": "structures",
+      "data_id": 425,
+      "enum_member": "DRINK_LIGHTNING",
+      "reason": "no_localization_term"
+    },
+    {
+      "kind": "structures",
+      "table": "structures",
+      "data_id": 426,
+      "enum_member": "DRINK_SIN",
+      "reason": "no_localization_term"
+    },
+    {
+      "kind": "structures",
+      "table": "structures",
+      "data_id": 427,
+      "enum_member": "DRINK_GRASS",
+      "reason": "no_localization_term"
+    },
+    {
+      "kind": "structures",
+      "table": "structures",
+      "data_id": 428,
+      "enum_member": "SNOW_DRIFT",
+      "reason": "no_localization_term"
+    },
+    {
+      "kind": "structures",
+      "table": "structures",
+      "data_id": 429,
+      "enum_member": "SNOW_BALL",
+      "reason": "no_localization_term"
+    },
+    {
+      "kind": "structures",
+      "table": "structures",
+      "data_id": 430,
+      "enum_member": "MEAL_MILK_BAD",
+      "reason": "no_localization_term"
+    },
+    {
+      "kind": "structures",
+      "table": "structures",
+      "data_id": 431,
+      "enum_member": "MEAL_MILK_GOOD",
+      "reason": "no_localization_term"
+    },
+    {
+      "kind": "structures",
+      "table": "structures",
+      "data_id": 432,
+      "enum_member": "MEAL_MILK_GREAT",
+      "reason": "no_localization_term"
+    },
+    {
+      "kind": "structures",
+      "table": "structures",
+      "data_id": 509,
+      "enum_member": "ICE_SCULPTURE_1",
+      "reason": "no_localization_term"
+    },
+    {
+      "kind": "structures",
+      "table": "structures",
+      "data_id": 510,
+      "enum_member": "ICE_SCULPTURE_2",
+      "reason": "no_localization_term"
+    },
+    {
+      "kind": "structures",
+      "table": "structures",
+      "data_id": 511,
+      "enum_member": "ICE_SCULPTURE_3",
+      "reason": "no_localization_term"
+    },
+    {
+      "kind": "structures",
+      "table": "structures",
+      "data_id": 512,
+      "enum_member": "DRINK_MILKSHAKE",
+      "reason": "no_localization_term"
+    },
+    {
+      "kind": "weapons",
+      "table": "weapons",
+      "data_id": "None",
+      "enum_member": null,
+      "reason": "no_equipment_type"
+    },
+    {
+      "kind": "weapons",
+      "table": "weapons",
+      "data_id": "None__Chain_KingJailer",
+      "enum_member": null,
+      "reason": "no_equipment_type"
+    },
+    {
+      "kind": "weapons",
+      "table": "weapons",
+      "data_id": "None__Chain_KingJailer NG+",
+      "enum_member": null,
+      "reason": "no_equipment_type"
+    },
+    {
+      "kind": "weapons",
+      "table": "weapons",
+      "data_id": "None__None",
+      "enum_member": null,
+      "reason": "no_equipment_type"
+    },
+    {
+      "kind": "curses",
+      "table": "curses",
+      "data_id": "EquipmentType.TENTACLE_TAROT_REF",
+      "enum_member": null,
+      "reason": "no_localization_term"
+    },
+    {
+      "kind": "curses",
+      "table": "curses",
+      "data_id": "EquipmentType.Teleport_Exploder",
+      "enum_member": null,
+      "reason": "no_localization_term"
+    },
+    {
+      "kind": "tarot",
+      "table": "tarot_cards",
+      "data_id": 22,
+      "enum_member": "Blunderbuss",
+      "reason": "no_localization_term"
+    },
+    {
+      "kind": "tarot",
+      "table": "tarot_cards",
+      "data_id": 25,
+      "enum_member": "Tripleshot",
+      "reason": "no_localization_term"
+    },
+    {
+      "kind": "tarot",
+      "table": "tarot_cards",
+      "data_id": 43,
+      "enum_member": "InvincibleWhileHealing",
+      "reason": "no_localization_term"
+    },
+    {
+      "kind": "tarot",
+      "table": "tarot_cards",
+      "data_id": 56,
+      "enum_member": "ImmuneToProjectiles",
+      "reason": "no_localization_term"
+    },
+    {
+      "kind": "tarot",
+      "table": "tarot_cards",
+      "data_id": 66,
+      "enum_member": "GoopDamage",
+      "reason": "no_localization_term"
+    },
+    {
+      "kind": "tarot",
+      "table": "tarot_cards",
+      "data_id": 67,
+      "enum_member": "DoubleCoins",
+      "reason": "no_localization_term"
+    },
+    {
+      "kind": "tarot",
+      "table": "tarot_cards",
+      "data_id": 104,
+      "enum_member": "Count",
+      "reason": "enum_sentinel"
+    },
+    {
+      "kind": "fleece",
+      "table": "fleece",
+      "data_id": 10,
+      "enum_member": "RelicInsteadOfCurse",
+      "reason": "no_localization_term"
+    },
+    {
+      "kind": "fleece",
+      "table": "fleece",
+      "data_id": 13,
+      "enum_member": "BlindFaith",
+      "reason": "no_localization_term"
+    },
+    {
+      "kind": "fleece",
+      "table": "fleece",
+      "data_id": 677,
+      "enum_member": "Fleece677",
+      "reason": "no_localization_term"
+    },
+    {
+      "kind": "doctrines",
+      "table": "doctrines",
+      "data_id": 0,
+      "enum_member": "None",
+      "reason": "enum_sentinel"
+    },
+    {
+      "kind": "doctrines",
+      "table": "doctrines",
+      "data_id": 1,
+      "enum_member": "Category_Afterlife",
+      "reason": "enum_category_placeholder"
+    },
+    {
+      "kind": "doctrines",
+      "table": "doctrines",
+      "data_id": 2,
+      "enum_member": "Category_Food",
+      "reason": "enum_category_placeholder"
+    },
+    {
+      "kind": "doctrines",
+      "table": "doctrines",
+      "data_id": 3,
+      "enum_member": "Category_LawAndOrder",
+      "reason": "enum_category_placeholder"
+    },
+    {
+      "kind": "doctrines",
+      "table": "doctrines",
+      "data_id": 4,
+      "enum_member": "Category_Possession",
+      "reason": "enum_category_placeholder"
+    },
+    {
+      "kind": "doctrines",
+      "table": "doctrines",
+      "data_id": 5,
+      "enum_member": "Category_WorkAndWorship",
+      "reason": "enum_category_placeholder"
+    },
+    {
+      "kind": "doctrines",
+      "table": "doctrines",
+      "data_id": 51,
+      "enum_member": "Special_Halloween",
+      "reason": "no_localization_term"
+    },
+    {
+      "kind": "doctrines",
+      "table": "doctrines",
+      "data_id": 52,
+      "enum_member": "Special_BecomeDisciple",
+      "reason": "no_localization_term"
+    },
+    {
+      "kind": "doctrines",
+      "table": "doctrines",
+      "data_id": 80,
+      "enum_member": "Count",
+      "reason": "enum_sentinel"
+    },
+    {
+      "kind": "rituals",
+      "table": "rituals",
+      "data_id": 148,
+      "enum_member": "Ritual_HeartsOfTheFaithful7",
+      "reason": "no_localization_term"
+    },
+    {
+      "kind": "rituals",
+      "table": "rituals",
+      "data_id": 149,
+      "enum_member": "Ritual_HeartsOfTheFaithful8",
+      "reason": "no_localization_term"
+    },
+    {
+      "kind": "rituals",
+      "table": "rituals",
+      "data_id": 150,
+      "enum_member": "Ritual_HeartsOfTheFaithful9",
+      "reason": "no_localization_term"
+    },
+    {
+      "kind": "rituals",
+      "table": "rituals",
+      "data_id": 151,
+      "enum_member": "Ritual_HeartsOfTheFaithful10",
+      "reason": "no_localization_term"
+    },
+    {
+      "kind": "rituals",
+      "table": "rituals",
+      "data_id": 152,
+      "enum_member": "Ritual_HeartsOfTheFaithful11",
+      "reason": "no_localization_term"
+    },
+    {
+      "kind": "rituals",
+      "table": "rituals",
+      "data_id": 153,
+      "enum_member": "Ritual_HeartsOfTheFaithful12",
+      "reason": "no_localization_term"
+    },
+    {
+      "kind": "rituals",
+      "table": "rituals",
+      "data_id": 229,
+      "enum_member": "Ritual_FirePit",
+      "reason": "no_localization_term"
+    },
+    {
+      "kind": "traits",
+      "table": "follower_traits",
+      "data_id": 0,
+      "enum_member": "None",
+      "reason": "enum_sentinel"
+    },
+    {
+      "kind": "traits",
+      "table": "follower_traits",
+      "data_id": 64,
+      "enum_member": "CriminalEvangelizing",
+      "reason": "no_localization_term"
+    },
+    {
+      "kind": "traits",
+      "table": "follower_traits",
+      "data_id": 76,
+      "enum_member": "MarriedDevoted",
+      "reason": "empty_slot"
+    },
+    {
+      "kind": "traits",
+      "table": "follower_traits",
+      "data_id": 85,
+      "enum_member": "Heliophile",
+      "reason": "no_localization_term"
+    },
+    {
+      "kind": "items",
+      "table": "items",
+      "slug": "red-heart",
+      "data_id": 12,
+      "name": "Red Heart",
+      "reason": "missing_description"
+    },
+    {
+      "kind": "items",
+      "table": "items",
+      "slug": "half-red-heart",
+      "data_id": 13,
+      "name": "Half Red Heart",
+      "reason": "missing_description"
+    },
+    {
+      "kind": "items",
+      "table": "items",
+      "slug": "blue-heart",
+      "data_id": 14,
+      "name": "Blue Heart",
+      "reason": "missing_description"
+    },
+    {
+      "kind": "items",
+      "table": "items",
+      "slug": "half-blue-heart",
+      "data_id": 15,
+      "name": "Half Blue Heart",
+      "reason": "missing_description"
+    },
+    {
+      "kind": "items",
+      "table": "items",
+      "slug": "tarot-card",
+      "data_id": 26,
+      "name": "Tarot Card",
+      "reason": "missing_description"
+    },
+    {
+      "kind": "items",
+      "table": "items",
+      "slug": "blueprint",
+      "data_id": 40,
+      "name": "Blueprint",
+      "reason": "missing_description"
+    },
+    {
+      "kind": "items",
+      "table": "items",
+      "slug": "follower-form",
+      "data_id": 52,
+      "name": "Follower Form",
+      "reason": "missing_description"
+    },
+    {
+      "kind": "items",
+      "table": "items",
+      "slug": "diseased-heart",
+      "data_id": 53,
+      "name": "Diseased Heart",
+      "reason": "missing_description"
+    },
+    {
+      "kind": "items",
+      "table": "items",
+      "slug": "followers",
+      "data_id": 85,
+      "name": "Followers",
+      "reason": "missing_description"
+    },
+    {
+      "kind": "items",
+      "table": "items",
+      "slug": "molten-heart",
+      "data_id": 174,
+      "name": "Molten Heart",
+      "reason": "missing_description"
+    },
+    {
+      "kind": "items",
+      "table": "items",
+      "slug": "frozen-heart",
+      "data_id": 175,
+      "name": "Frozen Heart",
+      "reason": "missing_description"
+    },
+    {
+      "kind": "structures",
+      "table": "structures",
+      "slug": "dead-follower",
+      "data_id": 47,
+      "name": "Dead Follower",
+      "reason": "missing_description"
+    },
+    {
+      "kind": "structures",
+      "table": "structures",
+      "slug": "vomit",
+      "data_id": 48,
+      "name": "Vomit",
+      "reason": "missing_description"
+    },
+    {
+      "kind": "structures",
+      "table": "structures",
+      "slug": "poop",
+      "data_id": 97,
+      "name": "Poop",
+      "reason": "missing_description"
+    },
+    {
+      "kind": "rituals",
+      "table": "rituals",
+      "slug": "rotburn-furnace",
+      "data_id": 311,
+      "name": "Rotburn Furnace",
+      "reason": "missing_description"
+    },
+    {
+      "kind": "traits",
+      "table": "follower_traits",
+      "slug": "bishop-of-0",
+      "data_id": 81,
+      "name": "Bishop of {0}",
+      "reason": "placeholder_in_name"
+    }
+  ]
+}

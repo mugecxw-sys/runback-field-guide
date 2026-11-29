@@ -1,0 +1,985 @@
+{
+  "game": "9-kings",
+  "kind": "kings",
+  "label": "Kings",
+  "version": "1.0.0",
+  "gameVersion": "0.7.22",
+  "verifiedAt": "2026-11-29",
+  "count": 7,
+  "statLabels": {
+    "deckCardCount": "Deck Cards",
+    "startingCardsCount": "Starting Cards",
+    "bossHp": "Boss HP",
+    "bossDamage": "Boss Damage"
+  },
+  "entities": [
+    {
+      "id": "9-kings:kings:king-of-blood",
+      "game": "9-kings",
+      "kind": "kings",
+      "slug": "king-of-blood",
+      "name": "King of Blood",
+      "description": "In a land forsakenth by breath of life, something else must rise. The King of Blood claimeth no crimson ichor of his own, yet those who meet his scythe have plenty to spare. The ground, aglow in scarlet and flame, seareth the wanderer’s soul. And lo! A wanderer he is no more—he is a thrall to the sanguine reign.",
+      "lore": "In a land forsakenth by breath of life, something else must rise. The King of Blood claimeth no crimson ichor of his own, yet those who meet his scythe have plenty to spare. The ground, aglow in scarlet and flame, seareth the wanderer’s soul. And lo! A wanderer he is no more—he is a thrall to the sanguine reign.",
+      "category": "Playable King",
+      "family": "King of Blood",
+      "stats": {
+        "deckCardCount": 9,
+        "startingCardsCount": 3,
+        "bossHp": 700,
+        "bossDamage": 25
+      },
+      "gameVersion": "0.7.22",
+      "verifiedAt": "2026-11-29",
+      "selectionTitle": "King of Blood",
+      "championTitle": "Champion of Blood",
+      "rebellionTitle": "Blood Rebellion",
+      "unlockCondition": "Kill 9999 enemy units in battle",
+      "icon": "/images/games/9-kings/kings/king-of-blood.webp",
+      "previewCard": "/images/games/9-kings/kings/king-of-blood-card.webp",
+      "castle": {
+        "name": "Pagoda",
+        "slug": "pagoda"
+      },
+      "boss": {
+        "name": "King of Blood (Boss)",
+        "description": "Final wave boss representing King of Blood.",
+        "rangeType": "Ranged",
+        "stats": {
+          "hp": 700,
+          "damage": 25,
+          "hitsPerSecond": 0.19,
+          "dps": 4.75,
+          "moveSpeed": 1.2
+        }
+      },
+      "startingCardSlots": {
+        "slot1": [
+          {
+            "name": "Pagoda",
+            "slug": "pagoda"
+          },
+          {
+            "name": "Mangler",
+            "slug": "mangler"
+          },
+          {
+            "name": "Cemetery",
+            "slug": "cemetery"
+          }
+        ],
+        "slot2": [
+          {
+            "name": "Demon's Altar",
+            "slug": "demons-altar"
+          },
+          {
+            "name": "Imp",
+            "slug": "imp"
+          },
+          {
+            "name": "Bomber",
+            "slug": "bomber"
+          }
+        ],
+        "slot3": [
+          {
+            "name": "Carnage",
+            "slug": "carnage"
+          },
+          {
+            "name": "Sacrifice",
+            "slug": "sacrifice"
+          },
+          {
+            "name": "Vampirism",
+            "slug": "vampirism"
+          }
+        ]
+      },
+      "deckPool": [
+        {
+          "name": "Pagoda",
+          "slug": "pagoda"
+        },
+        {
+          "name": "Bomber",
+          "slug": "bomber"
+        },
+        {
+          "name": "Imp",
+          "slug": "imp"
+        },
+        {
+          "name": "Carnage",
+          "slug": "carnage"
+        },
+        {
+          "name": "Sacrifice",
+          "slug": "sacrifice"
+        },
+        {
+          "name": "Vampirism",
+          "slug": "vampirism"
+        },
+        {
+          "name": "Mangler",
+          "slug": "mangler"
+        },
+        {
+          "name": "Cemetery",
+          "slug": "cemetery"
+        },
+        {
+          "name": "Demon's Altar",
+          "slug": "demons-altar"
+        }
+      ],
+      "enemyWaveUnits": [
+        {
+          "name": "Demon (Enemy)",
+          "rangeType": "Melee",
+          "stats": {
+            "hp": 26,
+            "damage": 9,
+            "hitsPerSecond": 0.2,
+            "dps": 1.8,
+            "moveSpeed": 0.8,
+            "critChancePercent": 5,
+            "critMultiplier": 2
+          }
+        },
+        {
+          "name": "Bomber (Enemy)",
+          "rangeType": "Melee",
+          "stats": {
+            "hp": 26,
+            "damage": 30,
+            "hitsPerSecond": 1,
+            "dps": 30,
+            "moveSpeed": 1.8
+          }
+        }
+      ],
+      "themeColors": {
+        "primary": "#C32828",
+        "troop": "#C32828",
+        "highlight": "#FF2525",
+        "accent": "#FA7060"
+      }
+    },
+    {
+      "id": "9-kings:kings:king-of-greed",
+      "game": "9-kings",
+      "kind": "kings",
+      "slug": "king-of-greed",
+      "name": "King of Greed",
+      "description": "The strife is thine, the spoil is his! The King of Greed, mightiest of takers, master of bonds, compounder of interest. Though he stand but five feet, his coffers reach beyond the heavens. The feeble vassal, lost in the desert’s grasp, may seek to ransom his soul, yet nay—forevermore shall he be in debt to the golden throne.",
+      "lore": "The strife is thine, the spoil is his! The King of Greed, mightiest of takers, master of bonds, compounder of interest. Though he stand but five feet, his coffers reach beyond the heavens. The feeble vassal, lost in the desert’s grasp, may seek to ransom his soul, yet nay—forevermore shall he be in debt to the golden throne.",
+      "category": "Playable King",
+      "family": "King of Greed",
+      "stats": {
+        "deckCardCount": 9,
+        "startingCardsCount": 3,
+        "bossHp": 700,
+        "bossDamage": 25
+      },
+      "gameVersion": "0.7.22",
+      "verifiedAt": "2026-11-29",
+      "selectionTitle": "King of Greed",
+      "championTitle": "Champion of Greed",
+      "rebellionTitle": "Greed Rebellion",
+      "unlockCondition": "Spend 999 gold",
+      "icon": "/images/games/9-kings/kings/king-of-greed.webp",
+      "previewCard": "/images/games/9-kings/kings/king-of-greed-card.webp",
+      "castle": {
+        "name": "Palace",
+        "slug": "palace"
+      },
+      "boss": {
+        "name": "King of Greed (Boss)",
+        "description": "Final wave boss representing King of Greed.",
+        "rangeType": "Ranged",
+        "stats": {
+          "hp": 700,
+          "damage": 25,
+          "hitsPerSecond": 0.45,
+          "dps": 11.25,
+          "moveSpeed": 1.2
+        }
+      },
+      "startingCardSlots": {
+        "slot1": [
+          {
+            "name": "Beacon",
+            "slug": "beacon"
+          },
+          {
+            "name": "Vault",
+            "slug": "vault"
+          },
+          {
+            "name": "Dispenser",
+            "slug": "dispenser"
+          },
+          {
+            "name": "Palace",
+            "slug": "palace"
+          }
+        ],
+        "slot2": [
+          {
+            "name": "Thief",
+            "slug": "thief"
+          },
+          {
+            "name": "Mercenary",
+            "slug": "mercenary"
+          }
+        ],
+        "slot3": [
+          {
+            "name": "Mortgage",
+            "slug": "mortgage"
+          },
+          {
+            "name": "Midas Touch",
+            "slug": "midas-touch"
+          },
+          {
+            "name": "Over-invest",
+            "slug": "over-invest"
+          }
+        ]
+      },
+      "deckPool": [
+        {
+          "name": "Palace",
+          "slug": "palace"
+        },
+        {
+          "name": "Beacon",
+          "slug": "beacon"
+        },
+        {
+          "name": "Vault",
+          "slug": "vault"
+        },
+        {
+          "name": "Dispenser",
+          "slug": "dispenser"
+        },
+        {
+          "name": "Midas Touch",
+          "slug": "midas-touch"
+        },
+        {
+          "name": "Mortgage",
+          "slug": "mortgage"
+        },
+        {
+          "name": "Over-invest",
+          "slug": "over-invest"
+        },
+        {
+          "name": "Mercenary",
+          "slug": "mercenary"
+        },
+        {
+          "name": "Thief",
+          "slug": "thief"
+        }
+      ],
+      "enemyWaveUnits": [],
+      "themeColors": {
+        "primary": "#F1BC23",
+        "troop": "#C59A1F",
+        "highlight": "#FF9110",
+        "accent": "#FFC65A"
+      }
+    },
+    {
+      "id": "9-kings:kings:king-of-nature",
+      "game": "9-kings",
+      "kind": "kings",
+      "slug": "king-of-nature",
+      "name": "King of Nature",
+      "description": "The boon of life was granted unto men by nature’s own hand, yet now doth the King of Nature reclaim his due. One may toil to thwart the roots from creeping far and wide, yet ’tis the mighty king who shall pluck these wretched men from the earth ere they taketh root.",
+      "lore": "The boon of life was granted unto men by nature’s own hand, yet now doth the King of Nature reclaim his due. One may toil to thwart the roots from creeping far and wide, yet ’tis the mighty king who shall pluck these wretched men from the earth ere they taketh root.",
+      "category": "Playable King",
+      "family": "King of Nature",
+      "stats": {
+        "deckCardCount": 9,
+        "startingCardsCount": 3,
+        "bossHp": 700,
+        "bossDamage": 3
+      },
+      "gameVersion": "0.7.22",
+      "verifiedAt": "2026-11-29",
+      "selectionTitle": "King of Nature",
+      "championTitle": "Champion of Nature",
+      "rebellionTitle": "Nature Rebellion",
+      "unlockCondition": "Train 999 units",
+      "icon": "/images/games/9-kings/kings/king-of-nature.webp",
+      "previewCard": "/images/games/9-kings/kings/king-of-nature-card.webp",
+      "castle": {
+        "name": "Treant",
+        "slug": "treant"
+      },
+      "boss": {
+        "name": "King of Nature (Boss)",
+        "description": "Final wave boss representing King of Nature.",
+        "rangeType": "Ranged",
+        "stats": {
+          "hp": 700,
+          "damage": 3,
+          "hitsPerSecond": 0.13,
+          "dps": 0.39,
+          "moveSpeed": 1.2
+        }
+      },
+      "startingCardSlots": {
+        "slot1": [
+          {
+            "name": "Mycelium",
+            "slug": "mycelium"
+          },
+          {
+            "name": "Orchard",
+            "slug": "orchard"
+          },
+          {
+            "name": "Forest",
+            "slug": "forest"
+          },
+          {
+            "name": "Treant",
+            "slug": "treant"
+          }
+        ],
+        "slot2": [
+          {
+            "name": "Elf",
+            "slug": "elf"
+          },
+          {
+            "name": "Boar",
+            "slug": "boar"
+          }
+        ],
+        "slot3": [
+          {
+            "name": "Procreate",
+            "slug": "procreate"
+          },
+          {
+            "name": "Clone",
+            "slug": "clone"
+          },
+          {
+            "name": "Poison Vial",
+            "slug": "poison-vial"
+          }
+        ]
+      },
+      "deckPool": [
+        {
+          "name": "Treant",
+          "slug": "treant"
+        },
+        {
+          "name": "Mycelium",
+          "slug": "mycelium"
+        },
+        {
+          "name": "Clone",
+          "slug": "clone"
+        },
+        {
+          "name": "Elf",
+          "slug": "elf"
+        },
+        {
+          "name": "Boar",
+          "slug": "boar"
+        },
+        {
+          "name": "Orchard",
+          "slug": "orchard"
+        },
+        {
+          "name": "Procreate",
+          "slug": "procreate"
+        },
+        {
+          "name": "Forest",
+          "slug": "forest"
+        },
+        {
+          "name": "Poison Vial",
+          "slug": "poison-vial"
+        }
+      ],
+      "enemyWaveUnits": [
+        {
+          "name": "Boar (Enemy)",
+          "rangeType": "Melee",
+          "stats": {
+            "hp": 32,
+            "damage": 4,
+            "hitsPerSecond": 0.67,
+            "dps": 2.68,
+            "moveSpeed": 1.7,
+            "critChancePercent": 5,
+            "critMultiplier": 2
+          }
+        },
+        {
+          "name": "Sporeling (Enemy)",
+          "rangeType": "Melee",
+          "stats": {
+            "hp": 5,
+            "damage": 1,
+            "hitsPerSecond": 0.71,
+            "dps": 0.71,
+            "moveSpeed": 1
+          }
+        }
+      ],
+      "themeColors": {
+        "primary": "#81D552",
+        "troop": "#41AB52",
+        "highlight": "#42A55B",
+        "accent": "#5CD179"
+      }
+    },
+    {
+      "id": "9-kings:kings:king-of-nothing",
+      "game": "9-kings",
+      "kind": "kings",
+      "slug": "king-of-nothing",
+      "name": "King of Nothing",
+      "description": "Behold thyself in the dread visage of the King of Naught! Yet what the void doth cradle lieth beyond the feeble ken of mortal vassals. Master of none, knight of whatsoever, champion of deeds ne’er wrought. In his green fields, though naught be gained, naught be lost.",
+      "lore": "Behold thyself in the dread visage of the King of Naught! Yet what the void doth cradle lieth beyond the feeble ken of mortal vassals. Master of none, knight of whatsoever, champion of deeds ne’er wrought. In his green fields, though naught be gained, naught be lost.",
+      "category": "Playable King",
+      "family": "King of Nothing",
+      "stats": {
+        "deckCardCount": 9,
+        "startingCardsCount": 3,
+        "bossHp": 700,
+        "bossDamage": 16
+      },
+      "gameVersion": "0.7.22",
+      "verifiedAt": "2026-11-29",
+      "selectionTitle": "King of Nothing",
+      "championTitle": "Champion of Nothing",
+      "rebellionTitle": "Nothing Rebellion",
+      "unlockCondition": "Unlocked by default",
+      "icon": "/images/games/9-kings/kings/king-of-nothing.webp",
+      "previewCard": "/images/games/9-kings/kings/king-of-nothing-card.webp",
+      "castle": {
+        "name": "Castle",
+        "slug": "castle"
+      },
+      "boss": {
+        "name": "King of Nothing (Boss)",
+        "description": "Final wave boss representing King of Nothing.",
+        "rangeType": "Ranged",
+        "stats": {
+          "hp": 700,
+          "damage": 16,
+          "hitsPerSecond": 0.2,
+          "dps": 3.2,
+          "moveSpeed": 1.2
+        }
+      },
+      "startingCardSlots": {
+        "slot1": [
+          {
+            "name": "Castle",
+            "slug": "castle"
+          },
+          {
+            "name": "Farm",
+            "slug": "farm"
+          },
+          {
+            "name": "Blacksmith",
+            "slug": "blacksmith"
+          }
+        ],
+        "slot2": [
+          {
+            "name": "Soldier",
+            "slug": "soldier"
+          },
+          {
+            "name": "Archer",
+            "slug": "archer"
+          },
+          {
+            "name": "Paladin",
+            "slug": "paladin"
+          }
+        ],
+        "slot3": [
+          {
+            "name": "Wildcard",
+            "slug": "wildcard"
+          },
+          {
+            "name": "Steel Coat",
+            "slug": "steel-coat"
+          },
+          {
+            "name": "Scout Tower",
+            "slug": "scout-tower"
+          }
+        ]
+      },
+      "deckPool": [
+        {
+          "name": "Castle",
+          "slug": "castle"
+        },
+        {
+          "name": "Soldier",
+          "slug": "soldier"
+        },
+        {
+          "name": "Paladin",
+          "slug": "paladin"
+        },
+        {
+          "name": "Archer",
+          "slug": "archer"
+        },
+        {
+          "name": "Scout Tower",
+          "slug": "scout-tower"
+        },
+        {
+          "name": "Farm",
+          "slug": "farm"
+        },
+        {
+          "name": "Wildcard",
+          "slug": "wildcard"
+        },
+        {
+          "name": "Blacksmith",
+          "slug": "blacksmith"
+        },
+        {
+          "name": "Steel Coat",
+          "slug": "steel-coat"
+        }
+      ],
+      "enemyWaveUnits": [],
+      "themeColors": {
+        "primary": "#62919C",
+        "troop": "#62919C",
+        "highlight": "#72BCA0",
+        "accent": "#7CDDFF"
+      }
+    },
+    {
+      "id": "9-kings:kings:king-of-progress",
+      "game": "9-kings",
+      "kind": "kings",
+      "slug": "king-of-progress",
+      "name": "King of Progress",
+      "description": "Build, grow, ascend—whatever be the cost! The King of Progress, be he man or be he something else, standeth unshaken in the wastelands of the East. Through limbs of iron and gaze untethered, he seeth naught but the path ahead. And only death itself may bring the march to halt.",
+      "lore": "Build, grow, ascend—whatever be the cost! The King of Progress, be he man or be he something else, standeth unshaken in the wastelands of the East. Through limbs of iron and gaze untethered, he seeth naught but the path ahead. And only death itself may bring the march to halt.",
+      "category": "Playable King",
+      "family": "King of Progress",
+      "stats": {
+        "deckCardCount": 9,
+        "startingCardsCount": 3,
+        "bossHp": 700,
+        "bossDamage": 6
+      },
+      "gameVersion": "0.7.22",
+      "verifiedAt": "2026-11-29",
+      "selectionTitle": "King of Progress",
+      "championTitle": "Champion of Progress",
+      "rebellionTitle": "Progress Rebellion",
+      "unlockCondition": "Level up 299 plots",
+      "icon": "/images/games/9-kings/kings/king-of-progress.webp",
+      "previewCard": "/images/games/9-kings/kings/king-of-progress-card.webp",
+      "castle": {
+        "name": "Mothership",
+        "slug": "mothership"
+      },
+      "boss": {
+        "name": "King of Progress (Boss)",
+        "description": "Final wave boss representing King of Progress.",
+        "rangeType": "Ranged",
+        "stats": {
+          "hp": 700,
+          "damage": 6,
+          "hitsPerSecond": 0.25,
+          "dps": 1.5,
+          "moveSpeed": 1,
+          "critChancePercent": 5,
+          "critMultiplier": 2
+        }
+      },
+      "startingCardSlots": {
+        "slot1": [
+          {
+            "name": "Mothership",
+            "slug": "mothership"
+          },
+          {
+            "name": "Concabulator",
+            "slug": "concabulator"
+          },
+          {
+            "name": "Converter",
+            "slug": "converter"
+          }
+        ],
+        "slot2": [
+          {
+            "name": "Executioner",
+            "slug": "executioner"
+          },
+          {
+            "name": "Lab Rat",
+            "slug": "lab-rat"
+          },
+          {
+            "name": "Defender",
+            "slug": "defender"
+          }
+        ],
+        "slot3": [
+          {
+            "name": "Overhaul",
+            "slug": "overhaul"
+          },
+          {
+            "name": "Precision",
+            "slug": "precision"
+          },
+          {
+            "name": "Reinforce",
+            "slug": "reinforce"
+          }
+        ]
+      },
+      "deckPool": [
+        {
+          "name": "Mothership",
+          "slug": "mothership"
+        },
+        {
+          "name": "Executioner",
+          "slug": "executioner"
+        },
+        {
+          "name": "Defender",
+          "slug": "defender"
+        },
+        {
+          "name": "Lab Rat",
+          "slug": "lab-rat"
+        },
+        {
+          "name": "Concabulator",
+          "slug": "concabulator"
+        },
+        {
+          "name": "Reinforce",
+          "slug": "reinforce"
+        },
+        {
+          "name": "Precision",
+          "slug": "precision"
+        },
+        {
+          "name": "Converter",
+          "slug": "converter"
+        },
+        {
+          "name": "Overhaul",
+          "slug": "overhaul"
+        }
+      ],
+      "enemyWaveUnits": [
+        {
+          "name": "Defender (Enemy)",
+          "rangeType": "Melee",
+          "stats": {
+            "hp": 25,
+            "damage": 0,
+            "hitsPerSecond": 1,
+            "dps": 0,
+            "moveSpeed": 1
+          }
+        }
+      ],
+      "themeColors": {
+        "primary": "#FF9B2F",
+        "troop": "#DBB268",
+        "highlight": "#DBB268",
+        "accent": "#F1BF65"
+      }
+    },
+    {
+      "id": "9-kings:kings:king-of-spells",
+      "game": "9-kings",
+      "kind": "kings",
+      "slug": "king-of-spells",
+      "name": "King of Spells",
+      "description": "Witless fool art thou who dost scorn the mystic arts! In the crystal lands of the west reigneth the King of Spells, his lilac skin agleam, his gaze as piercing as an enchanter’s blade. Here, dominion is won by sorcery alone. And when all things must wither, by spell and sigil shall the defilers meet their doom.",
+      "lore": "Witless fool art thou who dost scorn the mystic arts! In the crystal lands of the west reigneth the King of Spells, his lilac skin agleam, his gaze as piercing as an enchanter’s blade. Here, dominion is won by sorcery alone. And when all things must wither, by spell and sigil shall the defilers meet their doom.",
+      "category": "Playable King",
+      "family": "King of Spells",
+      "stats": {
+        "deckCardCount": 9,
+        "startingCardsCount": 3,
+        "bossHp": 700,
+        "bossDamage": 22
+      },
+      "gameVersion": "0.7.22",
+      "verifiedAt": "2026-11-29",
+      "selectionTitle": "King of Spells",
+      "championTitle": "Champion of Spells",
+      "rebellionTitle": "Spells Rebellion",
+      "unlockCondition": "Use 9 spells",
+      "icon": "/images/games/9-kings/kings/king-of-spells.webp",
+      "previewCard": "/images/games/9-kings/kings/king-of-spells-card.webp",
+      "castle": {
+        "name": "Citadel",
+        "slug": "citadel"
+      },
+      "boss": {
+        "name": "King of Spells (Boss)",
+        "description": "Final wave boss representing King of Spells.",
+        "rangeType": "Ranged",
+        "stats": {
+          "hp": 700,
+          "damage": 22,
+          "hitsPerSecond": 0.42,
+          "dps": 9.24,
+          "moveSpeed": 1.2
+        }
+      },
+      "startingCardSlots": {
+        "slot1": [
+          {
+            "name": "Library",
+            "slug": "library"
+          },
+          {
+            "name": "Citadel",
+            "slug": "citadel"
+          },
+          {
+            "name": "Spire",
+            "slug": "spire"
+          }
+        ],
+        "slot2": [
+          {
+            "name": "Wizard",
+            "slug": "wizard"
+          },
+          {
+            "name": "Warlock",
+            "slug": "warlock"
+          }
+        ],
+        "slot3": [
+          {
+            "name": "Static",
+            "slug": "static"
+          },
+          {
+            "name": "Offering",
+            "slug": "offering"
+          },
+          {
+            "name": "Combustion",
+            "slug": "combustion"
+          }
+        ]
+      },
+      "deckPool": [
+        {
+          "name": "Citadel",
+          "slug": "citadel"
+        },
+        {
+          "name": "Wizard",
+          "slug": "wizard"
+        },
+        {
+          "name": "Warlock",
+          "slug": "warlock"
+        },
+        {
+          "name": "Static",
+          "slug": "static"
+        },
+        {
+          "name": "Offering",
+          "slug": "offering"
+        },
+        {
+          "name": "Combustion",
+          "slug": "combustion"
+        },
+        {
+          "name": "Shaman",
+          "slug": "shaman"
+        },
+        {
+          "name": "Library",
+          "slug": "library"
+        },
+        {
+          "name": "Spire",
+          "slug": "spire"
+        }
+      ],
+      "enemyWaveUnits": [],
+      "themeColors": {
+        "primary": "#6462B4",
+        "troop": "#6462B4",
+        "highlight": "#8065C5",
+        "accent": "#BEA0FF"
+      }
+    },
+    {
+      "id": "9-kings:kings:king-of-stone",
+      "game": "9-kings",
+      "kind": "kings",
+      "slug": "king-of-stone",
+      "name": "King of Stone",
+      "description": "Son of the mountain—or mayhap the mountain itself—yieldeth to none. There is no life without raw earth. And where life doth not blossom, it shall be forged by the King of Stone. Bring forth all thy might to shatter the unyielding bastion that is his realm of gray, and thy battle shall be lost by a landslide.",
+      "lore": "Son of the mountain—or mayhap the mountain itself—yieldeth to none. There is no life without raw earth. And where life doth not blossom, it shall be forged by the King of Stone. Bring forth all thy might to shatter the unyielding bastion that is his realm of gray, and thy battle shall be lost by a landslide.",
+      "category": "Playable King",
+      "family": "King of Stone",
+      "stats": {
+        "deckCardCount": 9,
+        "startingCardsCount": 3,
+        "bossHp": 700,
+        "bossDamage": 8
+      },
+      "gameVersion": "0.7.22",
+      "verifiedAt": "2026-11-29",
+      "selectionTitle": "King of Stone",
+      "championTitle": "Champion of Stone",
+      "rebellionTitle": "Stone Rebellion",
+      "unlockCondition": "Build 99 buildings",
+      "icon": "/images/games/9-kings/kings/king-of-stone.webp",
+      "previewCard": "/images/games/9-kings/kings/king-of-stone-card.webp",
+      "castle": {
+        "name": "Stronghold",
+        "slug": "stronghold"
+      },
+      "boss": {
+        "name": "King of Stone (Boss)",
+        "description": "Final wave boss representing King of Stone.",
+        "rangeType": "Ranged",
+        "stats": {
+          "hp": 700,
+          "damage": 8,
+          "hitsPerSecond": 0.19,
+          "dps": 1.52,
+          "moveSpeed": 1.2
+        }
+      },
+      "startingCardSlots": {
+        "slot1": [
+          {
+            "name": "Earthworks",
+            "slug": "earthworks"
+          }
+        ],
+        "slot2": [
+          {
+            "name": "Trebuchet",
+            "slug": "trebuchet"
+          },
+          {
+            "name": "Ballista",
+            "slug": "ballista"
+          }
+        ],
+        "slot3": [
+          {
+            "name": "Quarry",
+            "slug": "quarry"
+          },
+          {
+            "name": "Cauldron",
+            "slug": "cauldron"
+          }
+        ]
+      },
+      "deckPool": [
+        {
+          "name": "Stronghold",
+          "slug": "stronghold"
+        },
+        {
+          "name": "Cauldron",
+          "slug": "cauldron"
+        },
+        {
+          "name": "Trebuchet",
+          "slug": "trebuchet"
+        },
+        {
+          "name": "Quarry",
+          "slug": "quarry"
+        },
+        {
+          "name": "Earthworks",
+          "slug": "earthworks"
+        },
+        {
+          "name": "Ballista",
+          "slug": "ballista"
+        },
+        {
+          "name": "Trapper",
+          "slug": "trapper"
+        },
+        {
+          "name": "Wallmaker",
+          "slug": "wallmaker"
+        },
+        {
+          "name": "Flametower",
+          "slug": "flametower"
+        }
+      ],
+      "enemyWaveUnits": [
+        {
+          "name": "Trapper (Enemy)",
+          "rangeType": "Melee",
+          "stats": {
+            "hp": 18,
+            "damage": 3,
+            "hitsPerSecond": 0.33,
+            "dps": 0.99,
+            "moveSpeed": 1.7,
+            "critChancePercent": 5,
+            "critMultiplier": 2
+          }
+        }
+      ],
+      "themeColors": {
+        "primary": "#BEABAB",
+        "troop": "#7D7373",
+        "highlight": "#958686",
+        "accent": "#B49B98"
+      }
+    }
+  ]
+}

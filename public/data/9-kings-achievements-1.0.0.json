@@ -1,0 +1,209 @@
+{
+  "game": "9-kings",
+  "kind": "achievements",
+  "label": "Achievements",
+  "version": "1.0.0",
+  "gameVersion": "0.7.22",
+  "verifiedAt": "2026-11-29",
+  "count": 13,
+  "statLabels": {
+    "order": "Order"
+  },
+  "entities": [
+    {
+      "id": "9-kings:achievements:his-winningness",
+      "game": "9-kings",
+      "kind": "achievements",
+      "slug": "his-winningness",
+      "name": "His Winningness",
+      "description": "Win one game.",
+      "category": "Achievement",
+      "family": "Progression",
+      "stats": {
+        "order": 1
+      },
+      "gameVersion": "0.7.22",
+      "verifiedAt": "2026-11-29"
+    },
+    {
+      "id": "9-kings:achievements:true-royalty",
+      "game": "9-kings",
+      "kind": "achievements",
+      "slug": "true-royalty",
+      "name": "True Royalty",
+      "description": "Beat the game on King difficulty.",
+      "category": "Achievement",
+      "family": "Progression",
+      "stats": {
+        "order": 2
+      },
+      "gameVersion": "0.7.22",
+      "verifiedAt": "2026-11-29"
+    },
+    {
+      "id": "9-kings:achievements:cheapskate",
+      "game": "9-kings",
+      "kind": "achievements",
+      "slug": "cheapskate",
+      "name": "Cheapskate",
+      "description": "Save 999+ gold in a single run.",
+      "category": "Achievement",
+      "family": "Progression",
+      "stats": {
+        "order": 3
+      },
+      "gameVersion": "0.7.22",
+      "verifiedAt": "2026-11-29"
+    },
+    {
+      "id": "9-kings:achievements:king-of-the-hill",
+      "game": "9-kings",
+      "kind": "achievements",
+      "slug": "king-of-the-hill",
+      "name": "King of the Hill",
+      "description": "Get your base to level 9.",
+      "category": "Achievement",
+      "family": "Progression",
+      "stats": {
+        "order": 4
+      },
+      "gameVersion": "0.7.22",
+      "verifiedAt": "2026-11-29"
+    },
+    {
+      "id": "9-kings:achievements:tower-defense",
+      "game": "9-kings",
+      "kind": "achievements",
+      "slug": "tower-defense",
+      "name": "Tower Defense",
+      "description": "Win a run without using troops.",
+      "category": "Achievement",
+      "family": "Progression",
+      "stats": {
+        "order": 5
+      },
+      "gameVersion": "0.7.22",
+      "verifiedAt": "2026-11-29"
+    },
+    {
+      "id": "9-kings:achievements:like-sardines",
+      "game": "9-kings",
+      "kind": "achievements",
+      "slug": "like-sardines",
+      "name": "Like Sardines",
+      "description": "Get 99 units in a plot.",
+      "category": "Achievement",
+      "family": "Progression",
+      "stats": {
+        "order": 6
+      },
+      "gameVersion": "0.7.22",
+      "verifiedAt": "2026-11-29"
+    },
+    {
+      "id": "9-kings:achievements:sir-spends-a-lot",
+      "game": "9-kings",
+      "kind": "achievements",
+      "slug": "sir-spends-a-lot",
+      "name": "Sir Spends-a-Lot",
+      "description": "Buy 9 cards in a single run.",
+      "category": "Achievement",
+      "family": "Progression",
+      "stats": {
+        "order": 7
+      },
+      "gameVersion": "0.7.22",
+      "verifiedAt": "2026-11-29"
+    },
+    {
+      "id": "9-kings:achievements:so-you-think-you-can-speedrun",
+      "game": "9-kings",
+      "kind": "achievements",
+      "slug": "so-you-think-you-can-speedrun",
+      "name": "So You Think You Can Speedrun",
+      "description": "Beat the game in under 9 minutes.",
+      "category": "Achievement",
+      "family": "Progression",
+      "stats": {
+        "order": 8
+      },
+      "gameVersion": "0.7.22",
+      "verifiedAt": "2026-11-29"
+    },
+    {
+      "id": "9-kings:achievements:beefed-up",
+      "game": "9-kings",
+      "kind": "achievements",
+      "slug": "beefed-up",
+      "name": "Beefed Up",
+      "description": "Have one plot deal 999999+ damage.",
+      "category": "Achievement",
+      "family": "Progression",
+      "stats": {
+        "order": 9
+      },
+      "gameVersion": "0.7.22",
+      "verifiedAt": "2026-11-29"
+    },
+    {
+      "id": "9-kings:achievements:crossboar",
+      "game": "9-kings",
+      "kind": "achievements",
+      "slug": "crossboar",
+      "name": "Crossboar",
+      "description": "Have a Ballista mount a Boar.",
+      "category": "Achievement",
+      "family": "Progression",
+      "stats": {
+        "order": 10
+      },
+      "gameVersion": "0.7.22",
+      "verifiedAt": "2026-11-29"
+    },
+    {
+      "id": "9-kings:achievements:alibaba",
+      "game": "9-kings",
+      "kind": "achievements",
+      "slug": "alibaba",
+      "name": "Alibaba",
+      "description": "Get 40 Thieves in a single plot.",
+      "category": "Achievement",
+      "family": "Progression",
+      "stats": {
+        "order": 11
+      },
+      "gameVersion": "0.7.22",
+      "verifiedAt": "2026-11-29"
+    },
+    {
+      "id": "9-kings:achievements:die-hard",
+      "game": "9-kings",
+      "kind": "achievements",
+      "slug": "die-hard",
+      "name": "Die Hard",
+      "description": "Survive until year 99.",
+      "category": "Achievement",
+      "family": "Progression",
+      "stats": {
+        "order": 12
+      },
+      "gameVersion": "0.7.22",
+      "verifiedAt": "2026-11-29"
+    },
+    {
+      "id": "9-kings:achievements:ratticus-the-first",
+      "game": "9-kings",
+      "kind": "achievements",
+      "slug": "ratticus-the-first",
+      "name": "Ratticus the First",
+      "description": "Get a Lab Rat to level 99.",
+      "category": "Achievement",
+      "family": "Progression",
+      "stats": {
+        "order": 13
+      },
+      "gameVersion": "0.7.22",
+      "verifiedAt": "2026-11-29"
+    }
+  ]
+}

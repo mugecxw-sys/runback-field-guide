@@ -1,0 +1,72 @@
+{
+  "game": "9-kings",
+  "version": "1.0.0",
+  "gameVersion": "0.7.22",
+  "verifiedAt": "2026-11-29",
+  "total": 199,
+  "boards": [
+    {
+      "kind": "cards",
+      "label": "Cards",
+      "count": 67,
+      "href": "/games/9-kings/cards",
+      "file": "9-kings-cards-1.0.0.json"
+    },
+    {
+      "kind": "kings",
+      "label": "Kings",
+      "count": 7,
+      "href": "/games/9-kings/kings",
+      "file": "9-kings-kings-1.0.0.json"
+    },
+    {
+      "kind": "perks",
+      "label": "Perks",
+      "count": 27,
+      "href": "/games/9-kings/perks",
+      "file": "9-kings-perks-1.0.0.json"
+    },
+    {
+      "kind": "decrees",
+      "label": "Royal Decrees",
+      "count": 46,
+      "href": "/games/9-kings/decrees",
+      "file": "9-kings-decrees-1.0.0.json"
+    },
+    {
+      "kind": "prophecies",
+      "label": "Prophecies & Blessings",
+      "count": 5,
+      "href": "/games/9-kings/prophecies",
+      "file": "9-kings-prophecies-1.0.0.json"
+    },
+    {
+      "kind": "merchants",
+      "label": "Merchant Shops",
+      "count": 3,
+      "href": "/games/9-kings/merchants",
+      "file": "9-kings-merchants-1.0.0.json"
+    },
+    {
+      "kind": "difficulties",
+      "label": "Difficulty Ranks",
+      "count": 25,
+      "href": "/games/9-kings/difficulties",
+      "file": "9-kings-difficulties-1.0.0.json"
+    },
+    {
+      "kind": "achievements",
+      "label": "Achievements",
+      "count": 13,
+      "href": "/games/9-kings/achievements",
+      "file": "9-kings-achievements-1.0.0.json"
+    },
+    {
+      "kind": "systems",
+      "label": "Core Game Systems",
+      "count": 6,
+      "href": "/games/9-kings/systems",
+      "file": "9-kings-systems-1.0.0.json"
+    }
+  ]
+}

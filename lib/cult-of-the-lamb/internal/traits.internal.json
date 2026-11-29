@@ -1,0 +1,4218 @@
+{
+  "kind": "traits",
+  "version": "1.0.0",
+  "counts": {
+    "sourceRows": 126,
+    "auxRows": 0,
+    "entities": 121,
+    "unresolved": 1,
+    "skipped": 0,
+    "merged": 120
+  },
+  "rows": [
+    {
+      "slug": "natural-skeptic",
+      "id": "cult-of-the-lamb:traits:natural-skeptic",
+      "name": "Natural Skeptic",
+      "source_tables": [
+        "follower_traits"
+      ],
+      "data_id": 1,
+      "origin_kind": null,
+      "zh": {
+        "name": "天性多疑",
+        "description": "[[icon:icon_FaithDown]]招募此教徒时立即失去 10 点信仰值",
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "follower_traits",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 1,
+        "enum_member": "NaturallySkeptical",
+        "name_en": "Natural Skeptic",
+        "name_zh": "天性多疑",
+        "desc_en": "<sprite name=\"icon_FaithDown\">On recruiting Follower immediately -10 Faith.",
+        "desc_zh": "<sprite name=\"icon_FaithDown\">招募此教徒时立即失去 10 点信仰值",
+        "lore_en": null,
+        "lore_zh": null,
+        "icon_id": "Icon_Trait_NaturallySkeptical",
+        "loc_key": "Traits/NaturallySkeptical"
+      }
+    },
+    {
+      "slug": "naturally-obedient",
+      "id": "cult-of-the-lamb:traits:naturally-obedient",
+      "name": "Naturally Obedient",
+      "source_tables": [
+        "follower_traits"
+      ],
+      "data_id": 2,
+      "origin_kind": null,
+      "zh": {
+        "name": "天性服从",
+        "description": "[[icon:icon_FaithUp]]招募此教徒时立即获得 10 点信仰值",
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "follower_traits",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 2,
+        "enum_member": "NaturallyObedient",
+        "name_en": "Naturally Obedient",
+        "name_zh": "天性服从",
+        "desc_en": "<sprite name=\"icon_FaithUp\">On recruiting this Follower immediately gain +10 Faith.",
+        "desc_zh": "<sprite name=\"icon_FaithUp\">招募此教徒时立即获得 10 点信仰值",
+        "lore_en": null,
+        "lore_zh": null,
+        "icon_id": "Icon_Trait_NaturallyObedient",
+        "loc_key": "Traits/NaturallyObedient"
+      }
+    },
+    {
+      "slug": "belief-in-afterlife",
+      "id": "cult-of-the-lamb:traits:belief-in-afterlife",
+      "name": "Belief in Afterlife",
+      "source_tables": [
+        "follower_traits"
+      ],
+      "data_id": 3,
+      "origin_kind": null,
+      "zh": {
+        "name": "死后世界信念",
+        "description": "[[icon:icon_FaithUp]]死亡并非终点。一名教徒死亡时，不再损失 20 点信仰值，改为损失 5 点。",
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "follower_traits",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 3,
+        "enum_member": "DesensitisedToDeath",
+        "name_en": "Belief in Afterlife",
+        "name_zh": "死后世界信念",
+        "desc_en": "Belief in Afterlife",
+        "desc_zh": "<sprite name=\"icon_FaithUp\">死亡并非终点。一名教徒死亡时，不再损失 20 点信仰值，改为损失 5 点。",
+        "lore_en": null,
+        "lore_zh": null,
+        "icon_id": "Icon_Trait_DesensitisedToDeath",
+        "loc_key": "Traits/DesensitisedToDeath"
+      }
+    },
+    {
+      "slug": "terrified-of-death",
+      "id": "cult-of-the-lamb:traits:terrified-of-death",
+      "name": "Terrified of Death",
+      "source_tables": [
+        "follower_traits"
+      ],
+      "data_id": 4,
+      "origin_kind": null,
+      "zh": {
+        "name": "惧怕死亡",
+        "description": "[[icon:icon_FaithDown]]其他教徒死亡时损失 5 点信仰值",
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "follower_traits",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 4,
+        "enum_member": "FearOfDeath",
+        "name_en": "Terrified of Death",
+        "name_zh": "惧怕死亡",
+        "desc_en": "<sprite name=\"icon_FaithDown\"> -5 Faith whenever another Follower dies.",
+        "desc_zh": "<sprite name=\"icon_FaithDown\">其他教徒死亡时损失 5 点信仰值",
+        "lore_en": null,
+        "lore_zh": null,
+        "icon_id": "Icon_Trait_FearOfDeath",
+        "loc_key": "Traits/FearOfDeath"
+      }
+    },
+    {
+      "slug": "cannibal",
+      "id": "cult-of-the-lamb:traits:cannibal",
+      "name": "Cannibal",
+      "source_tables": [
+        "follower_traits"
+      ],
+      "data_id": 5,
+      "origin_kind": null,
+      "zh": {
+        "name": "同类相食",
+        "description": "[[icon:icon_FaithUp]]教徒食用教徒之肉制成的餐点时信仰值 +5。",
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "follower_traits",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 5,
+        "enum_member": "Cannibal",
+        "name_en": "Cannibal",
+        "name_zh": "同类相食",
+        "desc_en": "<sprite name=\"icon_FaithUp\"> Gain +5 Faith when a Follower eats a meals made from Follower meat.",
+        "desc_zh": "<sprite name=\"icon_FaithUp\">教徒食用教徒之肉制成的餐点时信仰值 +5。",
+        "lore_en": null,
+        "lore_zh": null,
+        "icon_id": "Icon_Trait_Cannibal",
+        "loc_key": "Traits/Cannibal"
+      }
+    },
+    {
+      "slug": "grass-eater",
+      "id": "cult-of-the-lamb:traits:grass-eater",
+      "name": "Grass Eater",
+      "source_tables": [
+        "follower_traits"
+      ],
+      "data_id": 6,
+      "origin_kind": null,
+      "zh": {
+        "name": "草食者",
+        "description": "[[icon:icon_FaithUp]]教徒食用青草餐时不再损失信仰值",
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "follower_traits",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 6,
+        "enum_member": "GrassEater",
+        "name_en": "Grass Eater",
+        "name_zh": "草食者",
+        "desc_en": "<sprite name=\"icon_FaithUp\"> No longer lose Faith when a follower eats a Grass Meal.",
+        "desc_zh": "<sprite name=\"icon_FaithUp\">教徒食用青草餐时不再损失信仰值",
+        "lore_en": null,
+        "lore_zh": null,
+        "icon_id": "Icon_Trait_GrassEater",
+        "loc_key": "Traits/GrassEater"
+      }
+    },
+    {
+      "slug": "belief-in-original-sin",
+      "id": "cult-of-the-lamb:traits:belief-in-original-sin",
+      "name": "Belief in Original Sin",
+      "source_tables": [
+        "follower_traits"
+      ],
+      "data_id": 7,
+      "origin_kind": null,
+      "zh": {
+        "name": "原罪信念",
+        "description": "[[icon:icon_FaithUp]]人人生来有罪。囚禁并未反教的教徒时，损失信仰值的幅度降低。",
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "follower_traits",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 7,
+        "enum_member": "Disciplinarian",
+        "name_en": "Belief in Original Sin",
+        "name_zh": "原罪信念",
+        "desc_en": "<sprite name=\"icon_FaithUp\"> All are born guilty. Reduced Faith loss when putting a Follower in jail who is not dissenting.",
+        "desc_zh": "<sprite name=\"icon_FaithUp\">人人生来有罪。囚禁并未反教的教徒时，损失信仰值的幅度降低。",
+        "lore_en": null,
+        "lore_zh": null,
+        "icon_id": "Icon_Trait_Disciplinarian",
+        "loc_key": "Traits/Disciplinarian"
+      }
+    },
+    {
+      "slug": "absolution",
+      "id": "cult-of-the-lamb:traits:absolution",
+      "name": "Absolution",
+      "source_tables": [
+        "follower_traits"
+      ],
+      "data_id": 8,
+      "origin_kind": null,
+      "zh": {
+        "name": "赦罪",
+        "description": "[[icon:icon_FaithUp]]自由胜过一切。一天开始时如果没有教徒入狱，信仰值 +10。",
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "follower_traits",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 8,
+        "enum_member": "Libertarian",
+        "name_en": "Absolution",
+        "name_zh": "赦罪",
+        "desc_en": "<sprite name=\"icon_FaithUp\"> Freedom above all else. Every day that begins without anyone in prison, gain +10 Faith.",
+        "desc_zh": "<sprite name=\"icon_FaithUp\">自由胜过一切。一天开始时如果没有教徒入狱，信仰值 +10。",
+        "lore_en": null,
+        "lore_zh": null,
+        "icon_id": "Icon_Trait_Libertarian",
+        "loc_key": "Traits/Libertarian"
+      }
+    },
+    {
+      "slug": "belief-in-sacrifice",
+      "id": "cult-of-the-lamb:traits:belief-in-sacrifice",
+      "name": "Belief in Sacrifice",
+      "source_tables": [
+        "follower_traits"
+      ],
+      "data_id": 9,
+      "origin_kind": null,
+      "zh": {
+        "name": "信仰献祭",
+        "description": "[[icon:icon_FaithUp]]教徒被献祭时获得 20 点信仰值。",
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "follower_traits",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 9,
+        "enum_member": "SacrificeEnthusiast",
+        "name_en": "Belief in Sacrifice",
+        "name_zh": "信仰献祭",
+        "desc_en": "<sprite name=\"icon_FaithUp\">Gain +20 Faith when a Follower is sacrificed.",
+        "desc_zh": "<sprite name=\"icon_FaithUp\">教徒被献祭时获得 20 点信仰值。",
+        "lore_en": null,
+        "lore_zh": null,
+        "icon_id": "Icon_Trait_SacrificeEnthusiast",
+        "loc_key": "Traits/SacrificeEnthusiast"
+      }
+    },
+    {
+      "slug": "against-sacrifice",
+      "id": "cult-of-the-lamb:traits:against-sacrifice",
+      "name": "Against Sacrifice",
+      "source_tables": [
+        "follower_traits"
+      ],
+      "data_id": 10,
+      "origin_kind": null,
+      "zh": {
+        "name": "反对献祭",
+        "description": "[[icon:icon_FaithDown]]教徒被献祭时信仰值 -5。",
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "follower_traits",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 10,
+        "enum_member": "AgainstSacrifice",
+        "name_en": "Against Sacrifice",
+        "name_zh": "反对献祭",
+        "desc_en": "<sprite name=\"icon_FaithDown\"> -5 Faith when a Follower is Sacrificed.",
+        "desc_zh": "<sprite name=\"icon_FaithDown\">教徒被献祭时信仰值 -5。",
+        "lore_en": null,
+        "lore_zh": null,
+        "icon_id": "Icon_Trait_AgainstSacrifice",
+        "loc_key": "Traits/AgainstSacrifice"
+      }
+    },
+    {
+      "slug": "faithful",
+      "id": "cult-of-the-lamb:traits:faithful",
+      "name": "Faithful",
+      "source_tables": [
+        "follower_traits"
+      ],
+      "data_id": 11,
+      "origin_kind": null,
+      "zh": {
+        "name": "深信",
+        "description": "[[icon:icon_FaithUp]]产生虔诚度的速度增加 15%。",
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "follower_traits",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 11,
+        "enum_member": "Faithful",
+        "name_en": "Faithful",
+        "name_zh": "深信",
+        "desc_en": "<sprite name=\"icon_FaithUp\">Generates Devotion 15% faster.",
+        "desc_zh": "<sprite name=\"icon_FaithUp\">产生虔诚度的速度增加 15%。",
+        "lore_en": null,
+        "lore_zh": null,
+        "icon_id": "Icon_Trait_Faithful",
+        "loc_key": "Traits/Faithful"
+      }
+    },
+    {
+      "slug": "faithless",
+      "id": "cult-of-the-lamb:traits:faithless",
+      "name": "Faithless",
+      "source_tables": [
+        "follower_traits"
+      ],
+      "data_id": 12,
+      "origin_kind": null,
+      "zh": {
+        "name": "不信",
+        "description": "[[icon:icon_FaithDown]] 产生虔诚度的速度减少 15%。",
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "follower_traits",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 12,
+        "enum_member": "Faithless",
+        "name_en": "Faithless",
+        "name_zh": "不信",
+        "desc_en": "<sprite name=\"icon_FaithDown\">Generates Devotion <color=#FD1D03>15%</color> slower.",
+        "desc_zh": "<sprite name=\"icon_FaithDown\"> 产生虔诚度的速度减少 <color=#FD1D03>15%</color>。",
+        "lore_en": null,
+        "lore_zh": null,
+        "icon_id": "Icon_Trait_Faithless",
+        "loc_key": "Traits/Faithless"
+      }
+    },
+    {
+      "slug": "fear-of-the-sick",
+      "id": "cult-of-the-lamb:traits:fear-of-the-sick",
+      "name": "Fear of the Sick",
+      "source_tables": [
+        "follower_traits"
+      ],
+      "data_id": 13,
+      "origin_kind": null,
+      "zh": {
+        "name": "畏惧疾病",
+        "description": "[[icon:icon_FaithDown]]其他教会成员生病时信仰值 -5。",
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "follower_traits",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 13,
+        "enum_member": "FearOfSickPeople",
+        "name_en": "Fear of the Sick",
+        "name_zh": "畏惧疾病",
+        "desc_en": "<sprite name=\"icon_FaithDown\"> -5 Faith when another Cult member becomes sick.",
+        "desc_zh": "<sprite name=\"icon_FaithDown\">其他教会成员生病时信仰值 -5。",
+        "lore_en": null,
+        "lore_zh": null,
+        "icon_id": "Icon_Trait_FearOfSickPeople",
+        "loc_key": "Traits/FearOfSickPeople"
+      }
+    },
+    {
+      "slug": "believes-illness-is-divine-punishment",
+      "id": "cult-of-the-lamb:traits:believes-illness-is-divine-punishment",
+      "name": "Believes Illness is Divine Punishment",
+      "source_tables": [
+        "follower_traits"
+      ],
+      "data_id": 14,
+      "origin_kind": null,
+      "zh": {
+        "name": "相信疾病是神圣惩罚",
+        "description": "[[icon:icon_FaithUp]]其他教会成员生病时获得 5 点信仰值。",
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "follower_traits",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 14,
+        "enum_member": "LoveOfSickPeople",
+        "name_en": "Believes Illness is Divine Punishment",
+        "name_zh": "相信疾病是神圣惩罚",
+        "desc_en": "<sprite name=\"icon_FaithUp\"> Gain +5 Faith when another Cult member becomes ill.",
+        "desc_zh": "<sprite name=\"icon_FaithUp\">其他教会成员生病时获得 5 点信仰值。",
+        "lore_en": null,
+        "lore_zh": null,
+        "icon_id": "Icon_Trait_LoveOfSickPeople",
+        "loc_key": "Traits/LoveOfSickPeople"
+      }
+    },
+    {
+      "slug": "sickly",
+      "id": "cult-of-the-lamb:traits:sickly",
+      "name": "Sickly",
+      "source_tables": [
+        "follower_traits"
+      ],
+      "data_id": 15,
+      "origin_kind": null,
+      "zh": {
+        "name": "多病",
+        "description": "[[icon:icon_FaithDown]]生病和躺下休养时康复速度减少 15%",
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "follower_traits",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 15,
+        "enum_member": "Sickly",
+        "name_en": "Sickly",
+        "name_zh": "多病",
+        "desc_en": "<sprite name=\"icon_FaithDown\">Heals 15% slower when sick and in bed rest.",
+        "desc_zh": "<sprite name=\"icon_FaithDown\">生病和躺下休养时康复速度减少 15%",
+        "lore_en": null,
+        "lore_zh": null,
+        "icon_id": "Icon_Trait_Sickly",
+        "loc_key": "Traits/Sickly"
+      }
+    },
+    {
+      "slug": "strong-constitution",
+      "id": "cult-of-the-lamb:traits:strong-constitution",
+      "name": "Strong Constitution",
+      "source_tables": [
+        "follower_traits"
+      ],
+      "data_id": 16,
+      "origin_kind": null,
+      "zh": {
+        "name": "强健体魄",
+        "description": "[[icon:icon_FaithUp]]生病和躺下休养时康复速度增加 15%",
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "follower_traits",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 16,
+        "enum_member": "IronStomach",
+        "name_en": "Strong Constitution",
+        "name_zh": "强健体魄",
+        "desc_en": "<sprite name=\"icon_FaithUp\"> Heals 15% faster when sick and in bed rest.",
+        "desc_zh": "<sprite name=\"icon_FaithUp\">生病和躺下休养时康复速度增加 15%",
+        "lore_en": null,
+        "lore_zh": null,
+        "icon_id": "Icon_Trait_IronStomach",
+        "loc_key": "Traits/IronStomach"
+      }
+    },
+    {
+      "slug": "zealous",
+      "id": "cult-of-the-lamb:traits:zealous",
+      "name": "Zealous",
+      "source_tables": [
+        "follower_traits"
+      ],
+      "data_id": 17,
+      "origin_kind": null,
+      "zh": {
+        "name": "狂热",
+        "description": "[[icon:icon_FaithUp]]忽视反教者宣扬的内容。",
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "follower_traits",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 17,
+        "enum_member": "Zealous",
+        "name_en": "Zealous",
+        "name_zh": "狂热",
+        "desc_en": "<sprite name=\"icon_FaithUp\"> Ignores dissenters when they preach.",
+        "desc_zh": "<sprite name=\"icon_FaithUp\">忽视反教者宣扬的内容。",
+        "lore_en": null,
+        "lore_zh": null,
+        "icon_id": "Icon_Trait_Zealous",
+        "loc_key": "Traits/Zealous"
+      }
+    },
+    {
+      "slug": "materialistic",
+      "id": "cult-of-the-lamb:traits:materialistic",
+      "name": "Materialistic",
+      "source_tables": [
+        "follower_traits"
+      ],
+      "data_id": 18,
+      "origin_kind": null,
+      "zh": {
+        "name": "唯物论",
+        "description": "[[icon:icon_FaithUp]]建造更好的休息处时获得信仰值",
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "follower_traits",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 18,
+        "enum_member": "Materialistic",
+        "name_en": "Materialistic",
+        "name_zh": "唯物论",
+        "desc_en": "<sprite name=\"icon_FaithUp\">Gain Faith when building better sleeping quarters.",
+        "desc_zh": "<sprite name=\"icon_FaithUp\">建造更好的休息处时获得信仰值",
+        "lore_en": null,
+        "lore_zh": null,
+        "icon_id": "Icon_Trait_Materialistic",
+        "loc_key": "Traits/Materialistic"
+      }
+    },
+    {
+      "slug": "false-idols",
+      "id": "cult-of-the-lamb:traits:false-idols",
+      "name": "False Idols",
+      "source_tables": [
+        "follower_traits"
+      ],
+      "data_id": 19,
+      "origin_kind": null,
+      "zh": {
+        "name": "虚假偶像",
+        "description": "[[icon:icon_FaithUp]]第一次装饰一座建筑时获得 7 点信仰值。",
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "follower_traits",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 19,
+        "enum_member": "FalseIdols",
+        "name_en": "False Idols",
+        "name_zh": "虚假偶像",
+        "desc_en": "<sprite name=\"icon_FaithUp\"> Gain +7 Faith when a decoration is built",
+        "desc_zh": "<sprite name=\"icon_FaithUp\">第一次装饰一座建筑时获得 7 点信仰值。",
+        "lore_en": null,
+        "lore_zh": null,
+        "icon_id": "Icon_Trait_FalseIdols",
+        "loc_key": "Traits/FalseIdols"
+      }
+    },
+    {
+      "slug": "cynical",
+      "id": "cult-of-the-lamb:traits:cynical",
+      "name": "Cynical",
+      "source_tables": [
+        "follower_traits"
+      ],
+      "data_id": 20,
+      "origin_kind": null,
+      "zh": {
+        "name": "愤世",
+        "description": "[[icon:icon_FaithDown]] 升级的困难度增加 15%",
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "follower_traits",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 20,
+        "enum_member": "Cynical",
+        "name_en": "Cynical",
+        "name_zh": "愤世",
+        "desc_en": "<sprite name=\"icon_FaithDown\"> 15% harder to level up.",
+        "desc_zh": "<sprite name=\"icon_FaithDown\"> 升级的困难度增加 15%",
+        "lore_en": null,
+        "lore_zh": null,
+        "icon_id": "Icon_Trait_Cynical",
+        "loc_key": "Traits/Cynical"
+      }
+    },
+    {
+      "slug": "gullible",
+      "id": "cult-of-the-lamb:traits:gullible",
+      "name": "Gullible",
+      "source_tables": [
+        "follower_traits"
+      ],
+      "data_id": 21,
+      "origin_kind": null,
+      "zh": {
+        "name": "轻信",
+        "description": "[[icon:icon_FaithUp]] 升级的容易度增加 15%",
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "follower_traits",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 21,
+        "enum_member": "Gullible",
+        "name_en": "Gullible",
+        "name_zh": "轻信",
+        "desc_en": "<sprite name=\"icon_FaithUp\"> 15% easier to level up.",
+        "desc_zh": "<sprite name=\"icon_FaithUp\"> 升级的容易度增加 15%",
+        "lore_en": null,
+        "lore_zh": null,
+        "icon_id": "Icon_Trait_Gullible",
+        "loc_key": "Traits/Gullible"
+      }
+    },
+    {
+      "slug": "germaphobe",
+      "id": "cult-of-the-lamb:traits:germaphobe",
+      "name": "Germaphobe",
+      "source_tables": [
+        "follower_traits"
+      ],
+      "data_id": 22,
+      "origin_kind": null,
+      "zh": {
+        "name": "惧怕细菌",
+        "description": "[[icon:icon_FaithDown]]生病时损失 10 点信仰值",
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "follower_traits",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 22,
+        "enum_member": "Germophobe",
+        "name_en": "Germaphobe",
+        "name_zh": "惧怕细菌",
+        "desc_en": "<sprite name=\"icon_FaithDown\"> -10 Faith when falling ill.",
+        "desc_zh": "<sprite name=\"icon_FaithDown\">生病时损失 10 点信仰值",
+        "lore_en": null,
+        "lore_zh": null,
+        "icon_id": "Icon_Trait_Germophobe",
+        "loc_key": "Traits/Germophobe"
+      }
+    },
+    {
+      "slug": "coprophiliac",
+      "id": "cult-of-the-lamb:traits:coprophiliac",
+      "name": "Coprophiliac",
+      "source_tables": [
+        "follower_traits"
+      ],
+      "data_id": 23,
+      "origin_kind": null,
+      "zh": {
+        "name": "恋脏乱癖",
+        "description": "[[icon:icon_FaithUp]]生病时获得 10 点信仰值",
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "follower_traits",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 23,
+        "enum_member": "Coprophiliac",
+        "name_en": "Coprophiliac",
+        "name_zh": "恋脏乱癖",
+        "desc_en": "<sprite name=\"icon_FaithUp\"> Gain +10 Faith when falling ill.",
+        "desc_zh": "<sprite name=\"icon_FaithUp\">生病时获得 10 点信仰值",
+        "lore_en": null,
+        "lore_zh": null,
+        "icon_id": "Icon_Trait_Coprophiliac",
+        "loc_key": "Traits/Coprophiliac"
+      }
+    },
+    {
+      "slug": "industrious",
+      "id": "cult-of-the-lamb:traits:industrious",
+      "name": "Industrious",
+      "source_tables": [
+        "follower_traits"
+      ],
+      "data_id": 24,
+      "origin_kind": null,
+      "zh": {
+        "name": "勤奋",
+        "description": "[[icon:icon_FaithUp]] 工作速度增加 15%。",
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "follower_traits",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 24,
+        "enum_member": "Industrious",
+        "name_en": "Industrious",
+        "name_zh": "勤奋",
+        "desc_en": "<sprite name=\"icon_FaithUp\"> Increased work speed by 15%.",
+        "desc_zh": "<sprite name=\"icon_FaithUp\"> 工作速度增加 15%。",
+        "lore_en": null,
+        "lore_zh": null,
+        "icon_id": "Icon_Trait_Industrious",
+        "loc_key": "Traits/Industrious"
+      }
+    },
+    {
+      "slug": "sloth",
+      "id": "cult-of-the-lamb:traits:sloth",
+      "name": "Sloth",
+      "source_tables": [
+        "follower_traits"
+      ],
+      "data_id": 25,
+      "origin_kind": null,
+      "zh": {
+        "name": "怠惰",
+        "description": "[[icon:icon_FaithDown]]工作和产生虔诚度的速度减少 10%。",
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "follower_traits",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 25,
+        "enum_member": "Lazy",
+        "name_en": "Sloth",
+        "name_zh": "怠惰",
+        "desc_en": "<sprite name=\"icon_FaithDown\"> Work and devotion generation speed reduced by 10%.",
+        "desc_zh": "<sprite name=\"icon_FaithDown\">工作和产生虔诚度的速度减少 10%。",
+        "lore_en": null,
+        "lore_zh": null,
+        "icon_id": "Icon_Trait_Lazy",
+        "loc_key": "Traits/Lazy"
+      }
+    },
+    {
+      "slug": "devotee",
+      "id": "cult-of-the-lamb:traits:devotee",
+      "name": "Devotee",
+      "source_tables": [
+        "follower_traits"
+      ],
+      "data_id": 26,
+      "origin_kind": null,
+      "zh": {
+        "name": "虔诚教徒",
+        "description": "[[icon:icon_FaithUp]]你布道时获得更多信仰值",
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "follower_traits",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 26,
+        "enum_member": "SermonEnthusiast",
+        "name_en": "Devotee",
+        "name_zh": "虔诚教徒",
+        "desc_en": "<sprite name=\"icon_FaithUp\"> Gain more Faith when you give a sermon.",
+        "desc_zh": "<sprite name=\"icon_FaithUp\">你布道时获得更多信仰值",
+        "lore_en": null,
+        "lore_zh": null,
+        "icon_id": "Icon_Trait_SermonEnthusiast",
+        "loc_key": "Traits/SermonEnthusiast"
+      }
+    },
+    {
+      "slug": "sacral-architecture",
+      "id": "cult-of-the-lamb:traits:sacral-architecture",
+      "name": "Sacral Architecture",
+      "source_tables": [
+        "follower_traits"
+      ],
+      "data_id": 27,
+      "origin_kind": null,
+      "zh": {
+        "name": "圣礼建筑",
+        "description": "[[icon:icon_FaithUp]] 建造一座建筑时获得 5 点信仰值",
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "follower_traits",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 27,
+        "enum_member": "ConstructionEnthusiast",
+        "name_en": "Sacral Architecture",
+        "name_zh": "圣礼建筑",
+        "desc_en": "<sprite name=\"icon_FaithUp\"> Gain +5 Faith when a building is constructed.",
+        "desc_zh": "<sprite name=\"icon_FaithUp\"> 建造一座建筑时获得 5 点信仰值",
+        "lore_en": null,
+        "lore_zh": null,
+        "icon_id": "Icon_Trait_ConstructionEnthusiast",
+        "loc_key": "Traits/ConstructionEnthusiast"
+      }
+    },
+    {
+      "slug": "substances-encouraged",
+      "id": "cult-of-the-lamb:traits:substances-encouraged",
+      "name": "Substances Encouraged",
+      "source_tables": [
+        "follower_traits"
+      ],
+      "data_id": 28,
+      "origin_kind": null,
+      "zh": {
+        "name": "鼓励使用物质",
+        "description": "[[icon:icon_FaithUp]]举行洗脑仪式时，获得 20 点信仰值",
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "follower_traits",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 28,
+        "enum_member": "MushroomEncouraged",
+        "name_en": "Substances Encouraged",
+        "name_zh": "鼓励使用物质",
+        "desc_en": "<sprite name=\"icon_FaithUp\"> Gain +20 Faith when Brainwashing Ritual is performed.",
+        "desc_zh": "<sprite name=\"icon_FaithUp\">举行洗脑仪式时，获得 20 点信仰值",
+        "lore_en": null,
+        "lore_zh": null,
+        "icon_id": "Icon_Trait_MushroomEncouraged",
+        "loc_key": "Traits/MushroomEncouraged"
+      }
+    },
+    {
+      "slug": "prohibitionist",
+      "id": "cult-of-the-lamb:traits:prohibitionist",
+      "name": "Prohibitionist",
+      "source_tables": [
+        "follower_traits"
+      ],
+      "data_id": 29,
+      "origin_kind": null,
+      "zh": {
+        "name": "禁菇",
+        "description": "[[icon:icon_FaithUp]]工作速度与产生虔诚度的速度增加 10%，但是[[icon:icon_FaithDown]]教徒在洗脑仪式之后有 50% 的机率生病。",
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "follower_traits",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 29,
+        "enum_member": "MushroomBanned",
+        "name_en": "Prohibitionist",
+        "name_zh": "禁菇",
+        "desc_en": "<sprite name=\"icon_FaithUp\"> Work speed and devotion generation increased by 10% but <sprite name=\"icon_FaithDown\"> 50% chance of Followers becoming sick after the Brainwashing ritual.",
+        "desc_zh": "<sprite name=\"icon_FaithUp\">工作速度与产生虔诚度的速度增加 10%，但是<sprite name=\"icon_FaithDown\">教徒在洗脑仪式之后有 50% 的机率生病。",
+        "lore_en": null,
+        "lore_zh": null,
+        "icon_id": "Icon_Trait_MushroomBanned",
+        "loc_key": "Traits/MushroomBanned"
+      }
+    },
+    {
+      "slug": "respect-your-elders",
+      "id": "cult-of-the-lamb:traits:respect-your-elders",
+      "name": "Respect Your Elders",
+      "source_tables": [
+        "follower_traits"
+      ],
+      "data_id": 30,
+      "origin_kind": null,
+      "zh": {
+        "name": "敬老尊贤",
+        "description": "[[icon:icon_FaithUp]]教徒成为年长者时获得 5 点信仰值。",
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "follower_traits",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 30,
+        "enum_member": "LoveElderly",
+        "name_en": "Respect Your Elders",
+        "name_zh": "敬老尊贤",
+        "desc_en": "<sprite name=\"icon_FaithUp\"> Gain +5 Faith when a Follower becomes an elder.",
+        "desc_zh": "<sprite name=\"icon_FaithUp\">教徒成为年长者时获得 5 点信仰值。",
+        "lore_en": null,
+        "lore_zh": null,
+        "icon_id": "Icon_Trait_LoveElderly",
+        "loc_key": "Traits/LoveElderly"
+      }
+    },
+    {
+      "slug": "good-die-young",
+      "id": "cult-of-the-lamb:traits:good-die-young",
+      "name": "Good Die Young",
+      "source_tables": [
+        "follower_traits"
+      ],
+      "data_id": 31,
+      "origin_kind": null,
+      "zh": {
+        "name": "好人不长命",
+        "description": "献祭、杀害或吞噬年长教徒时，[[icon:icon_FaithUp]]获得 10 点信仰值。年长教徒自然死亡时则[[icon:icon_FaithDown]]失去 20 点信仰值",
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "follower_traits",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 31,
+        "enum_member": "HateElderly",
+        "name_en": "Good Die Young",
+        "name_zh": "好人不长命",
+        "desc_en": "<sprite name=\"icon_FaithUp\"> Gain +10 Faith if an elder is sacrificed, murdered or consumed, but <sprite name=\"icon_FaithDown\"> -20 Faith if an elder dies naturally.",
+        "desc_zh": "献祭、杀害或吞噬年长教徒时，<sprite name=\"icon_FaithUp\">获得 10 点信仰值。年长教徒自然死亡时则<sprite name=\"icon_FaithDown\">失去 20 点信仰值",
+        "lore_en": null,
+        "lore_zh": null,
+        "icon_id": "Icon_Trait_HateElderly",
+        "loc_key": "Traits/HateElderly"
+      }
+    },
+    {
+      "slug": "immortal",
+      "id": "cult-of-the-lamb:traits:immortal",
+      "name": "Immortal",
+      "source_tables": [
+        "follower_traits"
+      ],
+      "data_id": 32,
+      "origin_kind": null,
+      "zh": {
+        "name": "不老",
+        "description": "[[icon:icon_FaithUp]] 永远不会迈入老年。",
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "follower_traits",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 32,
+        "enum_member": "Immortal",
+        "name_en": "Immortal",
+        "name_zh": "不老",
+        "desc_en": "<sprite name=\"icon_FaithUp\"> Will never reach old age.",
+        "desc_zh": "<sprite name=\"icon_FaithUp\"> 永远不会迈入老年。",
+        "lore_en": null,
+        "lore_zh": null,
+        "icon_id": "Icon_Trait_Immortal",
+        "loc_key": "Traits/Immortal"
+      }
+    },
+    {
+      "slug": "dont-starve",
+      "id": "cult-of-the-lamb:traits:dont-starve",
+      "name": "Don't Starve",
+      "source_tables": [
+        "follower_traits"
+      ],
+      "data_id": 33,
+      "origin_kind": null,
+      "zh": {
+        "name": "不会挨饿",
+        "description": "再也不会挨饿。",
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "follower_traits",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 33,
+        "enum_member": "DontStarve",
+        "name_en": "Don't Starve",
+        "name_zh": "不会挨饿",
+        "desc_en": "Will never starve.",
+        "desc_zh": "再也不会挨饿。",
+        "lore_en": null,
+        "lore_zh": null,
+        "icon_id": "Icon_Trait_DontStarve",
+        "loc_key": "Traits/DontStarve"
+      }
+    },
+    {
+      "slug": "ex-cult-leader",
+      "id": "cult-of-the-lamb:traits:ex-cult-leader",
+      "name": "Ex-Cult Leader",
+      "source_tables": [
+        "follower_traits"
+      ],
+      "data_id": 34,
+      "origin_kind": null,
+      "zh": {
+        "name": "前邪教教主",
+        "description": "每天增加一名邻近教徒的忠诚度一次。",
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "follower_traits",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 34,
+        "enum_member": "ExCultLeader",
+        "name_en": "Ex-Cult Leader",
+        "name_zh": "前邪教教主",
+        "desc_en": "Raises the loyalty of a nearby Follower once a day.",
+        "desc_zh": "每天增加一名邻近教徒的忠诚度一次。",
+        "lore_en": null,
+        "lore_zh": null,
+        "icon_id": null,
+        "loc_key": "Traits/ExCultLeader",
+        "icon_missing_reason": "no_icon_tag_in_code",
+        "icon_note": "trait 图标在代码里是 TMP 内联标签常量（共 88 个 `public const string Trait_<M>`，值形如 '<sprite name=\"icon_Trait_<M>\">'）；全文件中没有任何提到 'ExCultLeader' 的 sprite 标签，说明该特质在游戏内本来就没有图标（不是解析失败）"
+      }
+    },
+    {
+      "slug": "disciple",
+      "id": "cult-of-the-lamb:traits:disciple",
+      "name": "Disciple",
+      "source_tables": [
+        "follower_traits"
+      ],
+      "data_id": 35,
+      "origin_kind": null,
+      "zh": {
+        "name": "门徒",
+        "description": "入室弟子之一。能再教育反教者及使用特殊圣坛。",
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "follower_traits",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 35,
+        "enum_member": "Disciple",
+        "name_en": "Disciple",
+        "name_zh": "门徒",
+        "desc_en": "A member of the Inner Circle. Can re-educate Dissenters and use special Shrines.",
+        "desc_zh": "入室弟子之一。能再教育反教者及使用特殊圣坛。",
+        "lore_en": null,
+        "lore_zh": null,
+        "icon_id": "Icon_Trait_Disciple",
+        "loc_key": "Traits/Disciple"
+      }
+    },
+    {
+      "slug": "jerk",
+      "id": "cult-of-the-lamb:traits:jerk",
+      "name": "Jerk",
+      "source_tables": [
+        "follower_traits"
+      ],
+      "data_id": 36,
+      "origin_kind": null,
+      "zh": {
+        "name": "麻烦人物",
+        "description": "[[icon:icon_FaithDown]] 爱惹麻烦。",
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "follower_traits",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 36,
+        "enum_member": "Bastard",
+        "name_en": "Jerk",
+        "name_zh": "麻烦人物",
+        "desc_en": "<sprite name=\"icon_FaithDown\">Likes to cause mischief.",
+        "desc_zh": "<sprite name=\"icon_FaithDown\"> 爱惹麻烦。",
+        "lore_en": null,
+        "lore_zh": null,
+        "icon_id": "Icon_Trait_Bastard",
+        "loc_key": "Traits/Bastard"
+      }
+    },
+    {
+      "slug": "coward",
+      "id": "cult-of-the-lamb:traits:coward",
+      "name": "Coward",
+      "source_tables": [
+        "follower_traits"
+      ],
+      "data_id": 37,
+      "origin_kind": null,
+      "zh": {
+        "name": "懦弱",
+        "description": "[[icon:icon_FaithDown]] 受惊吓后可能会逃走。",
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "follower_traits",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 37,
+        "enum_member": "Scared",
+        "name_en": "Coward",
+        "name_zh": "懦弱",
+        "desc_en": "<sprite name=\"icon_FaithDown\">Might run away if frightened.",
+        "desc_zh": "<sprite name=\"icon_FaithDown\"> 受惊吓后可能会逃走。",
+        "lore_en": null,
+        "lore_zh": null,
+        "icon_id": "Icon_Trait_Scared",
+        "loc_key": "Traits/Scared"
+      }
+    },
+    {
+      "slug": "hot-tempered",
+      "id": "cult-of-the-lamb:traits:hot-tempered",
+      "name": "Hot Tempered",
+      "source_tables": [
+        "follower_traits"
+      ],
+      "data_id": 38,
+      "origin_kind": null,
+      "zh": {
+        "name": "易怒",
+        "description": "[[icon:icon_FaithDown]] 可能和其他教徒打斗。",
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "follower_traits",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 38,
+        "enum_member": "Argumentative",
+        "name_en": "Hot Tempered",
+        "name_zh": "易怒",
+        "desc_en": "<sprite name=\"icon_FaithDown\">May start a fight with other Followers.",
+        "desc_zh": "<sprite name=\"icon_FaithDown\"> 可能和其他教徒打斗。",
+        "lore_en": null,
+        "lore_zh": null,
+        "icon_id": "Icon_Trait_Argumentative",
+        "loc_key": "Traits/Argumentative"
+      }
+    },
+    {
+      "slug": "royal-pooper",
+      "id": "cult-of-the-lamb:traits:royal-pooper",
+      "name": "Royal Pooper",
+      "source_tables": [
+        "follower_traits"
+      ],
+      "data_id": 39,
+      "origin_kind": null,
+      "zh": {
+        "name": "便便专家",
+        "description": "[[icon:icon_FaithUp]] 所有便便都是黄金便便。",
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "follower_traits",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 39,
+        "enum_member": "RoyalPooper",
+        "name_en": "Royal Pooper",
+        "name_zh": "便便专家",
+        "desc_en": "<sprite name=\"icon_FaithUp\"> All poops are golden.",
+        "desc_zh": "<sprite name=\"icon_FaithUp\"> 所有便便都是黄金便便。",
+        "lore_en": null,
+        "lore_zh": null,
+        "icon_id": "Icon_Trait_RoyalPooper",
+        "loc_key": "Traits/RoyalPooper"
+      }
+    },
+    {
+      "slug": "terrified",
+      "id": "cult-of-the-lamb:traits:terrified",
+      "name": "Terrified",
+      "source_tables": [
+        "follower_traits"
+      ],
+      "data_id": 40,
+      "origin_kind": null,
+      "zh": {
+        "name": "惊恐",
+        "description": "[[icon:icon_FaithDown]] 会坐在角落哭泣。",
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "follower_traits",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 40,
+        "enum_member": "Terrified",
+        "name_en": "Terrified",
+        "name_zh": "惊恐",
+        "desc_en": "<sprite name=\"icon_FaithDown\">Sits in the corner and cries.",
+        "desc_zh": "<sprite name=\"icon_FaithDown\"> 会坐在角落哭泣。",
+        "lore_en": null,
+        "lore_zh": null,
+        "icon_id": "Icon_Trait_Terrified",
+        "loc_key": "Traits/Terrified"
+      }
+    },
+    {
+      "slug": "celibate",
+      "id": "cult-of-the-lamb:traits:celibate",
+      "name": "Celibate",
+      "source_tables": [
+        "follower_traits"
+      ],
+      "data_id": 41,
+      "origin_kind": null,
+      "zh": {
+        "name": "反欲",
+        "description": "[[icon:icon_FaithDown]] 对其他教徒没那么……热情。",
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "follower_traits",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 41,
+        "enum_member": "Celibate",
+        "name_en": "Celibate",
+        "name_zh": "反欲",
+        "desc_en": "<sprite name=\"icon_FaithDown\"> Not very... affectionate towards other Followers.",
+        "desc_zh": "<sprite name=\"icon_FaithDown\"> 对其他教徒没那么……热情。",
+        "lore_en": null,
+        "lore_zh": null,
+        "icon_id": "Icon_Trait_Celibate",
+        "loc_key": "Traits/Celibate"
+      }
+    },
+    {
+      "slug": "lustful",
+      "id": "cult-of-the-lamb:traits:lustful",
+      "name": "Lustful",
+      "source_tables": [
+        "follower_traits"
+      ],
+      "data_id": 42,
+      "origin_kind": null,
+      "zh": {
+        "name": "色欲",
+        "description": "[[icon:icon_FaithUp]] 对其他教徒非常……热情。",
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "follower_traits",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 42,
+        "enum_member": "Lustful",
+        "name_en": "Lustful",
+        "name_zh": "色欲",
+        "desc_en": "<sprite name=\"icon_FaithUp\"> Very... affectionate towards other Followers.",
+        "desc_zh": "<sprite name=\"icon_FaithUp\"> 对其他教徒非常……热情。",
+        "lore_en": null,
+        "lore_zh": null,
+        "icon_id": "Icon_Trait_Lustful",
+        "loc_key": "Traits/Lustful"
+      }
+    },
+    {
+      "slug": "fashionable",
+      "id": "cult-of-the-lamb:traits:fashionable",
+      "name": "Fashionable",
+      "source_tables": [
+        "follower_traits"
+      ],
+      "data_id": 43,
+      "origin_kind": null,
+      "zh": {
+        "name": "向往时尚",
+        "description": "[[icon:icon_FaithUp]] 穿着独特服装时，产生虔诚度的速度增加 20%。",
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "follower_traits",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 43,
+        "enum_member": "Fashionable",
+        "name_en": "Fashionable",
+        "name_zh": "向往时尚",
+        "desc_en": "<sprite name=\"icon_FaithUp\"> Generates Devotion 20% faster when wearing a unique outfit.",
+        "desc_zh": "<sprite name=\"icon_FaithUp\"> 穿着独特服装时，产生虔诚度的速度增加 20%。",
+        "lore_en": null,
+        "lore_zh": null,
+        "icon_id": "Icon_Trait_Fashionable",
+        "loc_key": "Traits/Fashionable"
+      }
+    },
+    {
+      "slug": "doctrinal-extremist",
+      "id": "cult-of-the-lamb:traits:doctrinal-extremist",
+      "name": "Doctrinal Extremist",
+      "source_tables": [
+        "follower_traits"
+      ],
+      "data_id": 44,
+      "origin_kind": null,
+      "zh": {
+        "name": "教义极端分子",
+        "description": "告解室能选择不产生忠诚度，改为产生罪孽 [[icon:icon_SinDoctrine]]。",
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "follower_traits",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 44,
+        "enum_member": "DoctrinalExtremist",
+        "name_en": "Doctrinal Extremist",
+        "name_zh": "教义极端分子",
+        "desc_en": "Choose to generate <color=#FFD201>Sin</color> <sprite name=\"icon_SinDoctrine\"> from the <color=#FFD201>Confession Booth</color> instead of Loyalty.",
+        "desc_zh": "<color=#FFD201>告解室</color>能选择不产生忠诚度，改为产生<color=#FFD201>罪孽</color> <sprite name=\"icon_SinDoctrine\">。",
+        "lore_en": null,
+        "lore_zh": null,
+        "icon_id": "Icon_Trait_DoctrinalExtremist",
+        "loc_key": "Traits/DoctrinalExtremist"
+      }
+    },
+    {
+      "slug": "violent-extremist",
+      "id": "cult-of-the-lamb:traits:violent-extremist",
+      "name": "Violent Extremist",
+      "source_tables": [
+        "follower_traits"
+      ],
+      "data_id": 45,
+      "origin_kind": null,
+      "zh": {
+        "name": "暴力极端分子",
+        "description": "击倒小头目后有机率出现罪孽 [[icon:icon_SinDoctrine]] 奖励。",
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "follower_traits",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 45,
+        "enum_member": "ViolentExtremist",
+        "name_en": "Violent Extremist",
+        "name_zh": "暴力极端分子",
+        "desc_en": "Chance of <color=#FFD201>Sin</color> <sprite name=\"icon_SinDoctrine\"> appearing as a reward from mini-bosses.",
+        "desc_zh": "击倒小头目后有机率出现<color=#FFD201>罪孽</color> <sprite name=\"icon_SinDoctrine\"> 奖励。",
+        "lore_en": null,
+        "lore_zh": null,
+        "icon_id": "Icon_Trait_ViolentExtremist",
+        "loc_key": "Traits/ViolentExtremist"
+      }
+    },
+    {
+      "slug": "born-of-sin",
+      "id": "cult-of-the-lamb:traits:born-of-sin",
+      "name": "Born of Sin",
+      "source_tables": [
+        "follower_traits"
+      ],
+      "data_id": 46,
+      "origin_kind": null,
+      "zh": {
+        "name": "生来有罪",
+        "description": "教会内孵化出生的教徒拥有一些罪孽 [[icon:icon_SinDoctrine]]",
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "follower_traits",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 46,
+        "enum_member": "Fertility",
+        "name_en": "Born of Sin",
+        "name_zh": "生来有罪",
+        "desc_en": "Followers hatched in the Cult will be born with some <color=#FFD201>Sin</color> <sprite name=\"icon_SinDoctrine\">",
+        "desc_zh": "教会内孵化出生的教徒拥有一些<color=#FFD201>罪孽</color> <sprite name=\"icon_SinDoctrine\">",
+        "lore_en": null,
+        "lore_zh": null,
+        "icon_id": "Icon_Trait_Fertility",
+        "loc_key": "Traits/Fertility"
+      }
+    },
+    {
+      "slug": "blind-allegiance",
+      "id": "cult-of-the-lamb:traits:blind-allegiance",
+      "name": "Blind Allegiance",
+      "source_tables": [
+        "follower_traits"
+      ],
+      "data_id": 47,
+      "origin_kind": null,
+      "zh": {
+        "name": "盲目忠诚",
+        "description": "教会内孵化出生的教徒拥有较高的忠诚度等级。",
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "follower_traits",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 47,
+        "enum_member": "Allegiance",
+        "name_en": "Blind Allegiance",
+        "name_zh": "盲目忠诚",
+        "desc_en": "Followers hatched in the Cult will be born with a high <color=#FFD201>Loyalty</color> level.",
+        "desc_zh": "教会内孵化出生的教徒拥有较高的<color=#FFD201>忠诚度</color>等级。",
+        "lore_en": null,
+        "lore_zh": null,
+        "icon_id": "Icon_Trait_Allegiance",
+        "loc_key": "Traits/Allegiance"
+      }
+    },
+    {
+      "slug": "hedonist",
+      "id": "cult-of-the-lamb:traits:hedonist",
+      "name": "Hedonist",
+      "source_tables": [
+        "follower_traits"
+      ],
+      "data_id": 48,
+      "origin_kind": null,
+      "zh": {
+        "name": "唯乐是从",
+        "description": "生产力减少 10%，罪孽 [[icon:icon_SinDoctrine]] 产量增加 15%。",
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "follower_traits",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 48,
+        "enum_member": "Hedonism",
+        "name_en": "Hedonist",
+        "name_zh": "唯乐是从",
+        "desc_en": "Decreases productivity by 10% but increases <color=#FFD201>Sin</color> <sprite name=\"icon_SinDoctrine\">generation by 15%.",
+        "desc_zh": "生产力减少 10%，<color=#FFD201>罪孽</color> <sprite name=\"icon_SinDoctrine\"> 产量增加 15%。",
+        "lore_en": null,
+        "lore_zh": null,
+        "icon_id": "Icon_Trait_Hedonism",
+        "loc_key": "Traits/Hedonism"
+      }
+    },
+    {
+      "slug": "ascetic",
+      "id": "cult-of-the-lamb:traits:ascetic",
+      "name": "Ascetic",
+      "source_tables": [
+        "follower_traits"
+      ],
+      "data_id": 49,
+      "origin_kind": null,
+      "zh": {
+        "name": "恪守规律",
+        "description": "罪孽 [[icon:icon_SinDoctrine]] 产量减少 10%，生产力增加 15%。",
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "follower_traits",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 49,
+        "enum_member": "Asceticism",
+        "name_en": "Ascetic",
+        "name_zh": "恪守规律",
+        "desc_en": "Decreases <color=#FFD201>Sin</color> <sprite name=\"icon_SinDoctrine\">generation by 10% but increases productivity by 15%.",
+        "desc_zh": "<color=#FFD201>罪孽</color> <sprite name=\"icon_SinDoctrine\"> 产量减少 10%，生产力增加 15%。",
+        "lore_en": null,
+        "lore_zh": null,
+        "icon_id": "Icon_Trait_Asceticism",
+        "loc_key": "Traits/Asceticism"
+      }
+    },
+    {
+      "slug": "virtuous",
+      "id": "cult-of-the-lamb:traits:virtuous",
+      "name": "Virtuous",
+      "source_tables": [
+        "follower_traits"
+      ],
+      "data_id": 50,
+      "origin_kind": null,
+      "zh": {
+        "name": "品德高尚",
+        "description": "产生罪孽 [[icon:icon_SinDoctrine]] 的速度减少 20%。",
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "follower_traits",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 50,
+        "enum_member": "Virtuous",
+        "name_en": "Virtuous",
+        "name_zh": "品德高尚",
+        "desc_en": "Produces <color=#FFD201>Sin</color> <sprite name=\"icon_SinDoctrine\"> 20% slower.",
+        "desc_zh": "产生<color=#FFD201>罪孽</color> <sprite name=\"icon_SinDoctrine\"> 的速度减少 20%。",
+        "lore_en": null,
+        "lore_zh": null,
+        "icon_id": "Icon_Trait_Virtuous",
+        "loc_key": "Traits/Virtuous"
+      }
+    },
+    {
+      "slug": "unrepentant",
+      "id": "cult-of-the-lamb:traits:unrepentant",
+      "name": "Unrepentant",
+      "source_tables": [
+        "follower_traits"
+      ],
+      "data_id": 51,
+      "origin_kind": null,
+      "zh": {
+        "name": "不知悔悟",
+        "description": "产生罪孽 [[icon:icon_SinDoctrine]] 的速度增加 15%。",
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "follower_traits",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 51,
+        "enum_member": "Unrepentant",
+        "name_en": "Unrepentant",
+        "name_zh": "不知悔悟",
+        "desc_en": "Produces <color=#FFD201>Sin</color> <sprite name=\"icon_SinDoctrine\"> 15% faster.",
+        "desc_zh": "产生<color=#FFD201>罪孽</color> <sprite name=\"icon_SinDoctrine\"> 的速度增加 15%。",
+        "lore_en": null,
+        "lore_zh": null,
+        "icon_id": "Icon_Trait_Unrepentant",
+        "loc_key": "Traits/Unrepentant"
+      }
+    },
+    {
+      "slug": "snorer",
+      "id": "cult-of-the-lamb:traits:snorer",
+      "name": "Snorer",
+      "source_tables": [
+        "follower_traits"
+      ],
+      "data_id": 52,
+      "origin_kind": null,
+      "zh": {
+        "name": "打鼾",
+        "description": "打鼾声会吵醒附近的教徒。",
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "follower_traits",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 52,
+        "enum_member": "Snorer",
+        "name_en": "Snorer",
+        "name_zh": "打鼾",
+        "desc_en": "Will wake nearby Followers with their snoring.",
+        "desc_zh": "打鼾声会吵醒附近的教徒。",
+        "lore_en": null,
+        "lore_zh": null,
+        "icon_id": "Icon_Trait_Snorer",
+        "loc_key": "Traits/Snorer"
+      }
+    },
+    {
+      "slug": "pedigree-i",
+      "id": "cult-of-the-lamb:traits:pedigree-i",
+      "name": "Pedigree I",
+      "source_tables": [
+        "follower_traits"
+      ],
+      "data_id": 53,
+      "origin_kind": null,
+      "zh": {
+        "name": "血统 I",
+        "description": "这名教徒的曾孙辈将获得「天选之子」特质。",
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "follower_traits",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 53,
+        "enum_member": "PureBlood_1",
+        "name_en": "Pedigree I",
+        "name_zh": "血统 I",
+        "desc_en": "The great grandchild of this Follower will receive the 'Chosen Child' trait.",
+        "desc_zh": "这名教徒的曾孙辈将获得「天选之子」特质。",
+        "lore_en": null,
+        "lore_zh": null,
+        "icon_id": "Icon_Trait_PureBlood_1",
+        "loc_key": "Traits/PureBlood_1"
+      }
+    },
+    {
+      "slug": "pedigree-ii",
+      "id": "cult-of-the-lamb:traits:pedigree-ii",
+      "name": "Pedigree II",
+      "source_tables": [
+        "follower_traits"
+      ],
+      "data_id": 54,
+      "origin_kind": null,
+      "zh": {
+        "name": "血统 II",
+        "description": "这名教徒的孙辈将获得「天选之子」特质。",
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "follower_traits",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 54,
+        "enum_member": "PureBlood_2",
+        "name_en": "Pedigree II",
+        "name_zh": "血统 II",
+        "desc_en": "The grandchild of this Follower will receive the 'Chosen Child' trait.",
+        "desc_zh": "这名教徒的孙辈将获得「天选之子」特质。",
+        "lore_en": null,
+        "lore_zh": null,
+        "icon_id": "Icon_Trait_PureBlood_2",
+        "loc_key": "Traits/PureBlood_2"
+      }
+    },
+    {
+      "slug": "pedigree-iii",
+      "id": "cult-of-the-lamb:traits:pedigree-iii",
+      "name": "Pedigree III",
+      "source_tables": [
+        "follower_traits"
+      ],
+      "data_id": 55,
+      "origin_kind": null,
+      "zh": {
+        "name": "血统 III",
+        "description": "这名教徒的孩子将获得「天选之子」特质。",
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "follower_traits",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 55,
+        "enum_member": "PureBlood_3",
+        "name_en": "Pedigree III",
+        "name_zh": "血统 III",
+        "desc_en": "The child of this Follower will receive the 'Chosen Child' trait.",
+        "desc_zh": "这名教徒的孩子将获得「天选之子」特质。",
+        "lore_en": null,
+        "lore_zh": null,
+        "icon_id": "Icon_Trait_PureBlood_3",
+        "loc_key": "Traits/PureBlood_3"
+      }
+    },
+    {
+      "slug": "pedigree",
+      "id": "cult-of-the-lamb:traits:pedigree",
+      "name": "Pedigree",
+      "source_tables": [
+        "follower_traits"
+      ],
+      "data_id": 56,
+      "origin_kind": null,
+      "zh": {
+        "name": "血统",
+        "description": "天选之子的长辈。",
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "follower_traits",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 56,
+        "enum_member": "PureBlood",
+        "name_en": "Pedigree",
+        "name_zh": "血统",
+        "desc_en": "Ancestor of the Chosen Child.",
+        "desc_zh": "天选之子的长辈。",
+        "lore_en": null,
+        "lore_zh": null,
+        "icon_id": "Icon_Trait_PureBlood",
+        "loc_key": "Traits/PureBlood"
+      }
+    },
+    {
+      "slug": "chosen-child",
+      "id": "cult-of-the-lamb:traits:chosen-child",
+      "name": "Chosen Child",
+      "source_tables": [
+        "follower_traits"
+      ],
+      "data_id": 57,
+      "origin_kind": null,
+      "zh": {
+        "name": "天选之子",
+        "description": "血统最纯正的后裔。",
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "follower_traits",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 57,
+        "enum_member": "ChosenOne",
+        "name_en": "Chosen Child",
+        "name_zh": "天选之子",
+        "desc_en": "Descendant of the purest pedigree.",
+        "desc_zh": "血统最纯正的后裔。",
+        "lore_en": null,
+        "lore_zh": null,
+        "icon_id": "Icon_Trait_ChosenOne",
+        "loc_key": "Traits/ChosenOne"
+      }
+    },
+    {
+      "slug": "unlawful",
+      "id": "cult-of-the-lamb:traits:unlawful",
+      "name": "Unlawful",
+      "source_tables": [
+        "follower_traits"
+      ],
+      "data_id": 58,
+      "origin_kind": null,
+      "zh": {
+        "name": "不法之徒",
+        "description": "会逃狱和帮助其他人逃狱。",
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "follower_traits",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 58,
+        "enum_member": "Unlawful",
+        "name_en": "Unlawful",
+        "name_zh": "不法之徒",
+        "desc_en": "Will break themselves and others out of prison.",
+        "desc_zh": "会逃狱和帮助其他人逃狱。",
+        "lore_en": null,
+        "lore_zh": null,
+        "icon_id": "Icon_Trait_Unlawful",
+        "loc_key": "Traits/Unlawful"
+      }
+    },
+    {
+      "slug": "night-owl",
+      "id": "cult-of-the-lamb:traits:night-owl",
+      "name": "Night Owl",
+      "source_tables": [
+        "follower_traits"
+      ],
+      "data_id": 59,
+      "origin_kind": null,
+      "zh": {
+        "name": "昼伏夜出",
+        "description": "白天睡觉，夜晚工作。",
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "follower_traits",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 59,
+        "enum_member": "Insomniac",
+        "name_en": "Night Owl",
+        "name_zh": "昼伏夜出",
+        "desc_en": "Sleeps during the day and works at night.",
+        "desc_zh": "白天睡觉，夜晚工作。",
+        "lore_en": null,
+        "lore_zh": null,
+        "icon_id": "Icon_Trait_Insomniac",
+        "loc_key": "Traits/Insomniac"
+      }
+    },
+    {
+      "slug": "poet",
+      "id": "cult-of-the-lamb:traits:poet",
+      "name": "Poet",
+      "source_tables": [
+        "follower_traits"
+      ],
+      "data_id": 60,
+      "origin_kind": null,
+      "zh": {
+        "name": "诗人",
+        "description": "会写诗，不工作。",
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "follower_traits",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 60,
+        "enum_member": "Poet",
+        "name_en": "Poet",
+        "name_zh": "诗人",
+        "desc_en": "Writes poems instead of working.",
+        "desc_zh": "会写诗，不工作。",
+        "lore_en": null,
+        "lore_zh": null,
+        "icon_id": "Icon_Trait_Poet",
+        "loc_key": "Traits/Poet"
+      }
+    },
+    {
+      "slug": "scarred-criminal",
+      "id": "cult-of-the-lamb:traits:scarred-criminal",
+      "name": "Scarred Criminal",
+      "source_tables": [
+        "follower_traits"
+      ],
+      "data_id": 61,
+      "origin_kind": null,
+      "zh": {
+        "name": "受了创伤的罪犯",
+        "description": "受惊吓后可能会逃走。",
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "follower_traits",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 61,
+        "enum_member": "CriminalScarred",
+        "name_en": "Scarred Criminal",
+        "name_zh": "受了创伤的罪犯",
+        "desc_en": "Might run away if frightened.",
+        "desc_zh": "受惊吓后可能会逃走。",
+        "lore_en": null,
+        "lore_zh": null,
+        "icon_id": "Icon_Trait_CriminalScarred",
+        "loc_key": "Traits/CriminalScarred"
+      }
+    },
+    {
+      "slug": "reformed-criminal",
+      "id": "cult-of-the-lamb:traits:reformed-criminal",
+      "name": "Reformed Criminal",
+      "source_tables": [
+        "follower_traits"
+      ],
+      "data_id": 62,
+      "origin_kind": null,
+      "zh": {
+        "name": "改过自新的罪犯",
+        "description": "生产力增加 10%。",
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "follower_traits",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 62,
+        "enum_member": "CriminalReformed",
+        "name_en": "Reformed Criminal",
+        "name_zh": "改过自新的罪犯",
+        "desc_en": "Productivity is increased by 10%.",
+        "desc_zh": "生产力增加 10%。",
+        "lore_en": null,
+        "lore_zh": null,
+        "icon_id": "Icon_Trait_CriminalReformed",
+        "loc_key": "Traits/CriminalReformed"
+      }
+    },
+    {
+      "slug": "hardened-criminal",
+      "id": "cult-of-the-lamb:traits:hardened-criminal",
+      "name": "Hardened Criminal",
+      "source_tables": [
+        "follower_traits"
+      ],
+      "data_id": 63,
+      "origin_kind": null,
+      "zh": {
+        "name": "不知悔改的罪犯",
+        "description": "会从圣羊和其他教徒身上偷东西。",
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "follower_traits",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 63,
+        "enum_member": "CriminalHardened",
+        "name_en": "Hardened Criminal",
+        "name_zh": "不知悔改的罪犯",
+        "desc_en": "Will steal from the Lamb and other Followers.",
+        "desc_zh": "会从圣羊和其他教徒身上偷东西。",
+        "lore_en": null,
+        "lore_zh": null,
+        "icon_id": "Icon_Trait_CriminalHardened",
+        "loc_key": "Traits/CriminalHardened"
+      }
+    },
+    {
+      "slug": "inspired-by-mission",
+      "id": "cult-of-the-lamb:traits:inspired-by-mission",
+      "name": "Inspired by Mission",
+      "source_tables": [
+        "follower_traits"
+      ],
+      "data_id": 65,
+      "origin_kind": null,
+      "zh": {
+        "name": "传教后受到鼓舞",
+        "description": "与其他教徒互动时都将是正向互动。",
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "follower_traits",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 65,
+        "enum_member": "MissionaryInspired",
+        "name_en": "Inspired by Mission",
+        "name_zh": "传教后受到鼓舞",
+        "desc_en": "All interactions with other Followers will be positive.",
+        "desc_zh": "与其他教徒互动时都将是正向互动。",
+        "lore_en": null,
+        "lore_zh": null,
+        "icon_id": "Icon_Trait_MissionaryInspired",
+        "loc_key": "Traits/MissionaryInspired"
+      }
+    },
+    {
+      "slug": "excited-by-mission",
+      "id": "cult-of-the-lamb:traits:excited-by-mission",
+      "name": "Excited by Mission",
+      "source_tables": [
+        "follower_traits"
+      ],
+      "data_id": 66,
+      "origin_kind": null,
+      "zh": {
+        "name": "传教后觉得兴奋",
+        "description": "进入交配帐篷后成功的几率增加 20%。",
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "follower_traits",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 66,
+        "enum_member": "MissionaryExcited",
+        "name_en": "Excited by Mission",
+        "name_zh": "传教后觉得兴奋",
+        "desc_en": "20% more likely to be successful in the Mating Tent.",
+        "desc_zh": "进入交配帐篷后成功的几率增加 20%。",
+        "lore_en": null,
+        "lore_zh": null,
+        "icon_id": "Icon_Trait_MissionaryExcited",
+        "loc_key": "Traits/MissionaryExcited"
+      }
+    },
+    {
+      "slug": "disturbed-by-mission",
+      "id": "cult-of-the-lamb:traits:disturbed-by-mission",
+      "name": "Disturbed by Mission",
+      "source_tables": [
+        "follower_traits"
+      ],
+      "data_id": 67,
+      "origin_kind": null,
+      "zh": {
+        "name": "传教后觉得不安",
+        "description": "看见太多事物。需要特别治疗。",
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "follower_traits",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 67,
+        "enum_member": "MissionaryTerrified",
+        "name_en": "Disturbed by Mission",
+        "name_zh": "传教后觉得不安",
+        "desc_en": "Has seen too much. Will need to be specially healed.",
+        "desc_zh": "看见太多事物。需要特别治疗。",
+        "lore_en": null,
+        "lore_zh": null,
+        "icon_id": "Icon_Trait_MissionaryTerrified",
+        "loc_key": "Traits/MissionaryTerrified"
+      }
+    },
+    {
+      "slug": "drowsy",
+      "id": "cult-of-the-lamb:traits:drowsy",
+      "name": "Drowsy",
+      "source_tables": [
+        "follower_traits"
+      ],
+      "data_id": 68,
+      "origin_kind": null,
+      "zh": {
+        "name": "昏昏欲睡",
+        "description": "有 90% 的几率在接到工作后睡着。",
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "follower_traits",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 68,
+        "enum_member": "Drowsy",
+        "name_en": "Drowsy",
+        "name_zh": "昏昏欲睡",
+        "desc_en": "Has a 90% chance of falling asleep when given a task.",
+        "desc_zh": "有 90% 的几率在接到工作后睡着。",
+        "lore_en": null,
+        "lore_zh": null,
+        "icon_id": "Icon_Trait_Drowsy",
+        "loc_key": "Traits/Drowsy"
+      }
+    },
+    {
+      "slug": "pettable",
+      "id": "cult-of-the-lamb:traits:pettable",
+      "name": "Pettable",
+      "source_tables": [
+        "follower_traits"
+      ],
+      "data_id": 69,
+      "origin_kind": null,
+      "zh": {
+        "name": "宠物",
+        "description": "能当宠物摸。",
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "follower_traits",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 69,
+        "enum_member": "Pettable",
+        "name_en": "Pettable",
+        "name_zh": "宠物",
+        "desc_en": "Can be pet.",
+        "desc_zh": "能当宠物摸。",
+        "lore_en": null,
+        "lore_zh": null,
+        "icon_id": "Icon_Trait_Pettable",
+        "loc_key": "Traits/Pettable"
+      }
+    },
+    {
+      "slug": "happily-married",
+      "id": "cult-of-the-lamb:traits:happily-married",
+      "name": "Happily Married",
+      "source_tables": [
+        "follower_traits"
+      ],
+      "data_id": 70,
+      "origin_kind": null,
+      "zh": {
+        "name": "婚姻幸福",
+        "description": "生产力增加 20%。",
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "follower_traits",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 70,
+        "enum_member": "MarriedHappily",
+        "name_en": "Happily Married",
+        "name_zh": "婚姻幸福",
+        "desc_en": "Productivity is increased by 20%.",
+        "desc_zh": "生产力增加 20%。",
+        "lore_en": null,
+        "lore_zh": null,
+        "icon_id": "Icon_Trait_MarriedHappily",
+        "loc_key": "Traits/MarriedHappily"
+      }
+    },
+    {
+      "slug": "unhappily-married",
+      "id": "cult-of-the-lamb:traits:unhappily-married",
+      "name": "Unhappily Married",
+      "source_tables": [
+        "follower_traits"
+      ],
+      "data_id": 71,
+      "origin_kind": null,
+      "zh": {
+        "name": "婚姻不幸福",
+        "description": "生产力减少 20%。",
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "follower_traits",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 71,
+        "enum_member": "MarriedUnhappily",
+        "name_en": "Unhappily Married",
+        "name_zh": "婚姻不幸福",
+        "desc_en": "Productivity is decreased by 20%.",
+        "desc_zh": "生产力减少 20%。",
+        "lore_en": null,
+        "lore_zh": null,
+        "icon_id": "Icon_Trait_MarriedUnhappily",
+        "loc_key": "Traits/MarriedUnhappily"
+      }
+    },
+    {
+      "slug": "cursed",
+      "id": "cult-of-the-lamb:traits:cursed",
+      "name": "Cursed",
+      "source_tables": [
+        "follower_traits"
+      ],
+      "data_id": 72,
+      "origin_kind": null,
+      "zh": {
+        "name": "受到诅咒",
+        "description": "因复活而遭到诅咒，需要特别治疗。",
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "follower_traits",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 72,
+        "enum_member": "Zombie",
+        "name_en": "Cursed",
+        "name_zh": "受到诅咒",
+        "desc_en": "Corrupted by their resurrection. Will need to be specially healed.",
+        "desc_zh": "因复活而遭到诅咒，需要特别治疗。",
+        "lore_en": null,
+        "lore_zh": null,
+        "icon_id": "Icon_Trait_Zombie",
+        "loc_key": "Traits/Zombie"
+      }
+    },
+    {
+      "slug": "proud-parent",
+      "id": "cult-of-the-lamb:traits:proud-parent",
+      "name": "Proud Parent",
+      "source_tables": [
+        "follower_traits"
+      ],
+      "data_id": 73,
+      "origin_kind": null,
+      "zh": {
+        "name": "以孩子为荣",
+        "description": "爱护孩子，对于为圣羊增添一位教徒感到光荣。",
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "follower_traits",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 73,
+        "enum_member": "ProudParent",
+        "name_en": "Proud Parent",
+        "name_zh": "以孩子为荣",
+        "desc_en": "Affectionate to their child and proud to have made the Lamb a new Follower.",
+        "desc_zh": "爱护孩子，对于为圣羊增添一位教徒感到光荣。",
+        "lore_en": null,
+        "lore_zh": null,
+        "icon_id": "Icon_Trait_ProudParent",
+        "loc_key": "Traits/ProudParent"
+      }
+    },
+    {
+      "slug": "overwhelmed-parent",
+      "id": "cult-of-the-lamb:traits:overwhelmed-parent",
+      "name": "Overwhelmed Parent",
+      "source_tables": [
+        "follower_traits"
+      ],
+      "data_id": 74,
+      "origin_kind": null,
+      "zh": {
+        "name": "育儿负担沉重",
+        "description": "觉得疲惫，有可能与其他教徒负面互动。",
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "follower_traits",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 74,
+        "enum_member": "OverworkedParent",
+        "name_en": "Overwhelmed Parent",
+        "name_zh": "育儿负担沉重",
+        "desc_en": "Exhausted and likely to have negative interactions with other Followers.",
+        "desc_zh": "觉得疲惫，有可能与其他教徒负面互动。",
+        "lore_en": null,
+        "lore_zh": null,
+        "icon_id": "Icon_Trait_OverworkedParent",
+        "loc_key": "Traits/OverworkedParent"
+      }
+    },
+    {
+      "slug": "jealous-spouse",
+      "id": "cult-of-the-lamb:traits:jealous-spouse",
+      "name": "Jealous Spouse",
+      "source_tables": [
+        "follower_traits"
+      ],
+      "data_id": 75,
+      "origin_kind": null,
+      "zh": {
+        "name": "善妒配偶",
+        "description": "会与其他配偶发生打斗。",
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "follower_traits",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 75,
+        "enum_member": "MarriedJealous",
+        "name_en": "Jealous Spouse",
+        "name_zh": "善妒配偶",
+        "desc_en": "Will get into fights with other spouses.",
+        "desc_zh": "会与其他配偶发生打斗。",
+        "lore_en": null,
+        "lore_zh": null,
+        "icon_id": "Icon_Trait_MarriedJealous",
+        "loc_key": "Traits/MarriedJealous"
+      }
+    },
+    {
+      "slug": "lethally-jealous-spouse",
+      "id": "cult-of-the-lamb:traits:lethally-jealous-spouse",
+      "name": "Lethally Jealous Spouse",
+      "source_tables": [
+        "follower_traits"
+      ],
+      "data_id": 77,
+      "origin_kind": null,
+      "zh": {
+        "name": "极端善妒配偶",
+        "description": "打斗时杀害其他配偶的几率增加 25%。",
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "follower_traits",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 77,
+        "enum_member": "MarriedMurderouslyJealous",
+        "name_en": "Lethally Jealous Spouse",
+        "name_zh": "极端善妒配偶",
+        "desc_en": "25% more likely to murder other spouses in fights.",
+        "desc_zh": "打斗时杀害其他配偶的几率增加 25%。",
+        "lore_en": null,
+        "lore_zh": null,
+        "icon_id": "Icon_Trait_MarriedMurderouslyJealous",
+        "loc_key": "Traits/MarriedMurderouslyJealous"
+      }
+    },
+    {
+      "slug": "catatonic",
+      "id": "cult-of-the-lamb:traits:catatonic",
+      "name": "Catatonic",
+      "source_tables": [
+        "follower_traits"
+      ],
+      "data_id": 78,
+      "origin_kind": null,
+      "zh": {
+        "name": "紧张抑郁",
+        "description": "因复活而陷入困扰，需要特别治疗。",
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "follower_traits",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 78,
+        "enum_member": "ExistentialDread",
+        "name_en": "Catatonic",
+        "name_zh": "紧张抑郁",
+        "desc_en": "Confronted by their resurrection. Will need to be specially healed.",
+        "desc_zh": "因复活而陷入困扰，需要特别治疗。",
+        "lore_en": null,
+        "lore_zh": null,
+        "icon_id": "Icon_Trait_ExistentialDread",
+        "loc_key": "Traits/ExistentialDread"
+      }
+    },
+    {
+      "slug": "polyamorous",
+      "id": "cult-of-the-lamb:traits:polyamorous",
+      "name": "Polyamorous",
+      "source_tables": [
+        "follower_traits"
+      ],
+      "data_id": 79,
+      "origin_kind": null,
+      "zh": {
+        "name": "开放关系",
+        "description": "圣羊的配偶超过 1 位时，不会嫉妒。",
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "follower_traits",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 79,
+        "enum_member": "Polyamory",
+        "name_en": "Polyamorous",
+        "name_zh": "开放关系",
+        "desc_en": "Does not get jealous if the Lamb has more than 1 spouse.",
+        "desc_zh": "圣羊的配偶超过 1 位时，不会嫉妒。",
+        "lore_en": null,
+        "lore_zh": null,
+        "icon_id": "Icon_Trait_Polyamory",
+        "loc_key": "Traits/Polyamory"
+      }
+    },
+    {
+      "slug": "spy",
+      "id": "cult-of-the-lamb:traits:spy",
+      "name": "Spy",
+      "source_tables": [
+        "follower_traits"
+      ],
+      "data_id": 80,
+      "origin_kind": null,
+      "zh": {
+        "name": "间谍",
+        "description": "并未入教，会想办法偷取各种东西。",
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "follower_traits",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 80,
+        "enum_member": "Spy",
+        "name_en": "Spy",
+        "name_zh": "间谍",
+        "desc_en": "Has not been indoctrinated into the Cult. Will try and take what they can.",
+        "desc_zh": "并未入教，会想办法偷取各种东西。",
+        "lore_en": null,
+        "lore_zh": null,
+        "icon_id": "Icon_Trait_Spy",
+        "loc_key": "Traits/Spy"
+      }
+    },
+    {
+      "slug": "cold-blooded",
+      "id": "cult-of-the-lamb:traits:cold-blooded",
+      "name": "Cold Blooded",
+      "source_tables": [
+        "follower_traits"
+      ],
+      "data_id": 82,
+      "origin_kind": null,
+      "zh": {
+        "name": "冷血",
+        "description": "更容易受冻。",
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "follower_traits",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 82,
+        "enum_member": "ColdBlooded",
+        "name_en": "Cold Blooded",
+        "name_zh": "冷血",
+        "desc_en": "More likely to freeze.",
+        "desc_zh": "更容易受冻。",
+        "lore_en": null,
+        "lore_zh": null,
+        "icon_id": "Icon_Trait_ColdBlooded",
+        "loc_key": "Traits/ColdBlooded"
+      }
+    },
+    {
+      "slug": "warm-blooded",
+      "id": "cult-of-the-lamb:traits:warm-blooded",
+      "name": "Warm Blooded",
+      "source_tables": [
+        "follower_traits"
+      ],
+      "data_id": 83,
+      "origin_kind": null,
+      "zh": {
+        "name": "暖血",
+        "description": "不会受冻。",
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "follower_traits",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 83,
+        "enum_member": "WarmBlooded",
+        "name_en": "Warm Blooded",
+        "name_zh": "暖血",
+        "desc_en": "Will never freeze.",
+        "desc_zh": "不会受冻。",
+        "lore_en": null,
+        "lore_zh": null,
+        "icon_id": "Icon_Trait_WarmBlooded",
+        "loc_key": "Traits/WarmBlooded"
+      }
+    },
+    {
+      "slug": "chionophile",
+      "id": "cult-of-the-lamb:traits:chionophile",
+      "name": "Chionophile",
+      "source_tables": [
+        "follower_traits"
+      ],
+      "data_id": 84,
+      "origin_kind": null,
+      "zh": {
+        "name": "嗜雪",
+        "description": "受冻时，忠诚度 +100。",
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "follower_traits",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 84,
+        "enum_member": "Chionophile",
+        "name_en": "Chionophile",
+        "name_zh": "嗜雪",
+        "desc_en": "Will gain +100 Loyalty when freezing.",
+        "desc_zh": "受冻时，忠诚度 +100。",
+        "lore_en": null,
+        "lore_zh": null,
+        "icon_id": null,
+        "loc_key": "Traits/Chionophile",
+        "icon_missing_reason": "no_icon_tag_in_code",
+        "icon_note": "trait 图标在代码里是 TMP 内联标签常量（共 88 个 `public const string Trait_<M>`，值形如 '<sprite name=\"icon_Trait_<M>\">'）；全文件中没有任何提到 'Chionophile' 的 sprite 标签，说明该特质在游戏内本来就没有图标（不是解析失败）"
+      }
+    },
+    {
+      "slug": "winter-worshipper",
+      "id": "cult-of-the-lamb:traits:winter-worshipper",
+      "name": "Winter Worshipper",
+      "source_tables": [
+        "follower_traits"
+      ],
+      "data_id": 86,
+      "origin_kind": null,
+      "zh": {
+        "name": "冬日崇拜者",
+        "description": "[[icon:icon_FaithUp]]冬天开始时，忠诚度 +20。",
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "follower_traits",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 86,
+        "enum_member": "WinterExcited",
+        "name_en": "Winter Worshipper",
+        "name_zh": "冬日崇拜者",
+        "desc_en": "<sprite name=\"icon_FaithUp\"> Gains +20 <color=#FFD201>Loyalty</color> at the start of winter.",
+        "desc_zh": "<sprite name=\"icon_FaithUp\">冬天开始时，<color=#FFD201>忠诚度</color> +20。",
+        "lore_en": null,
+        "lore_zh": null,
+        "icon_id": "Icon_Trait_WinterExcited",
+        "loc_key": "Traits/WinterExcited"
+      }
+    },
+    {
+      "slug": "snowplower",
+      "id": "cult-of-the-lamb:traits:snowplower",
+      "name": "Snowplower",
+      "source_tables": [
+        "follower_traits"
+      ],
+      "data_id": 87,
+      "origin_kind": null,
+      "zh": {
+        "name": "雪耕者",
+        "description": "教徒在暴风雪期间仍然工作。",
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "follower_traits",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 87,
+        "enum_member": "WorkThroughBlizzard",
+        "name_en": "Snowplower",
+        "name_zh": "雪耕者",
+        "desc_en": "Followers will work during blizzards.",
+        "desc_zh": "教徒在暴风雪期间仍然工作。",
+        "lore_en": null,
+        "lore_zh": null,
+        "icon_id": "Icon_Trait_WorkThroughBlizzard",
+        "loc_key": "Traits/WorkThroughBlizzard"
+      }
+    },
+    {
+      "slug": "thick-skinned",
+      "id": "cult-of-the-lamb:traits:thick-skinned",
+      "name": "Thick Skinned",
+      "source_tables": [
+        "follower_traits"
+      ],
+      "data_id": 88,
+      "origin_kind": null,
+      "zh": {
+        "name": "皮糙",
+        "description": "暴风雪期间不会受冻。",
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "follower_traits",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 88,
+        "enum_member": "ColdEnthusiast",
+        "name_en": "Thick Skinned",
+        "name_zh": "皮糙",
+        "desc_en": "Will not freeze during blizzards.",
+        "desc_zh": "暴风雪期间不会受冻。",
+        "lore_en": null,
+        "lore_zh": null,
+        "icon_id": "Icon_Trait_ColdEnthusiast",
+        "loc_key": "Traits/ColdEnthusiast"
+      }
+    },
+    {
+      "slug": "rotten",
+      "id": "cult-of-the-lamb:traits:rotten",
+      "name": "Rotten",
+      "source_tables": [
+        "follower_traits"
+      ],
+      "data_id": 90,
+      "origin_kind": null,
+      "zh": {
+        "name": "腐烂",
+        "description": "不会感到饥饿，不会冻结、反抗，也不会生病。",
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "follower_traits",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 90,
+        "enum_member": "Mutated",
+        "name_en": "Rotten",
+        "name_zh": "腐烂",
+        "desc_en": "Does not starve, freeze, dissent or become ill.",
+        "desc_zh": "不会感到饥饿，不会冻结、反抗，也不会生病。",
+        "lore_en": null,
+        "lore_zh": null,
+        "icon_id": "Icon_Trait_Mutated",
+        "loc_key": "Traits/Mutated"
+      }
+    },
+    {
+      "slug": "unalterable",
+      "id": "cult-of-the-lamb:traits:unalterable",
+      "name": "Unalterable",
+      "source_tables": [
+        "follower_traits"
+      ],
+      "data_id": 91,
+      "origin_kind": null,
+      "zh": {
+        "name": "不变",
+        "description": "对腐蚀免疫。",
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "follower_traits",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 91,
+        "enum_member": "MutatedImmune",
+        "name_en": "Unalterable",
+        "name_zh": "不变",
+        "desc_en": "Immune to Rotting.",
+        "desc_zh": "对腐蚀免疫。",
+        "lore_en": null,
+        "lore_zh": null,
+        "icon_id": "Icon_Trait_MutatedImmune",
+        "loc_key": "Traits/MutatedImmune"
+      }
+    },
+    {
+      "slug": "slightly-rotten",
+      "id": "cult-of-the-lamb:traits:slightly-rotten",
+      "name": "Slightly Rotten",
+      "source_tables": [
+        "follower_traits"
+      ],
+      "data_id": 92,
+      "origin_kind": null,
+      "zh": {
+        "name": "轻微腐烂",
+        "description": "外表……有点奇怪，但不会传播腐烂。",
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "follower_traits",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 92,
+        "enum_member": "MutatedVisual",
+        "name_en": "Slightly Rotten",
+        "name_zh": "轻微腐烂",
+        "desc_en": "A bit... odd looking, but will not spread Rot.",
+        "desc_zh": "外表……有点奇怪，但不会传播腐烂。",
+        "lore_en": null,
+        "lore_zh": null,
+        "icon_id": "Icon_Trait_MutatedVisual",
+        "loc_key": "Traits/MutatedVisual"
+      }
+    },
+    {
+      "slug": "rotburn-pooper",
+      "id": "cult-of-the-lamb:traits:rotburn-pooper",
+      "name": "Rotburn Pooper",
+      "source_tables": [
+        "follower_traits"
+      ],
+      "data_id": 93,
+      "origin_kind": null,
+      "zh": {
+        "name": "腐烧便便家",
+        "description": "会拉出腐烧便便。",
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "follower_traits",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 93,
+        "enum_member": "RotstonePooper",
+        "name_en": "Rotburn Pooper",
+        "name_zh": "腐烧便便家",
+        "desc_en": "Poops Rotburn poops.",
+        "desc_zh": "会拉出腐烧便便。",
+        "lore_en": null,
+        "lore_zh": null,
+        "icon_id": "Icon_Trait_RotstonePooper",
+        "loc_key": "Traits/RotstonePooper"
+      }
+    },
+    {
+      "slug": "hibernation",
+      "id": "cult-of-the-lamb:traits:hibernation",
+      "name": "Hibernation",
+      "source_tables": [
+        "follower_traits"
+      ],
+      "data_id": 94,
+      "origin_kind": null,
+      "zh": {
+        "name": "冬眠",
+        "description": "冬天时会沉睡。",
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "follower_traits",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 94,
+        "enum_member": "Hibernation",
+        "name_en": "Hibernation",
+        "name_zh": "冬眠",
+        "desc_en": "Sleeps all winter.",
+        "desc_zh": "冬天时会沉睡。",
+        "lore_en": null,
+        "lore_zh": null,
+        "icon_id": "Icon_Trait_Hibernation",
+        "loc_key": "Traits/Hibernation"
+      }
+    },
+    {
+      "slug": "aestivation",
+      "id": "cult-of-the-lamb:traits:aestivation",
+      "name": "Aestivation",
+      "source_tables": [
+        "follower_traits"
+      ],
+      "data_id": 95,
+      "origin_kind": null,
+      "zh": {
+        "name": "夏眠",
+        "description": "夏天时会沉睡。",
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "follower_traits",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 95,
+        "enum_member": "Aestivation",
+        "name_en": "Aestivation",
+        "name_zh": "夏眠",
+        "desc_en": "Sleeps all summer.",
+        "desc_zh": "夏天时会沉睡。",
+        "lore_en": null,
+        "lore_zh": null,
+        "icon_id": "Icon_Trait_Aestivation",
+        "loc_key": "Traits/Aestivation"
+      }
+    },
+    {
+      "slug": "invigorated-by-cold",
+      "id": "cult-of-the-lamb:traits:invigorated-by-cold",
+      "name": "Invigorated by Cold",
+      "source_tables": [
+        "follower_traits"
+      ],
+      "data_id": 96,
+      "origin_kind": null,
+      "zh": {
+        "name": "喜寒",
+        "description": "冬天时，工作速度增加 30%；夏天时，工作速度降低 20%。",
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "follower_traits",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 96,
+        "enum_member": "WinterBody",
+        "name_en": "Invigorated by Cold",
+        "name_zh": "喜寒",
+        "desc_en": "Works 30% faster during winter but 20% slower during summer.",
+        "desc_zh": "冬天时，工作速度增加 30%；夏天时，工作速度降低 20%。",
+        "lore_en": null,
+        "lore_zh": null,
+        "icon_id": "Icon_Trait_WinterBody",
+        "loc_key": "Traits/WinterBody"
+      }
+    },
+    {
+      "slug": "animal-lover",
+      "id": "cult-of-the-lamb:traits:animal-lover",
+      "name": "Animal Lover",
+      "source_tables": [
+        "follower_traits"
+      ],
+      "data_id": 97,
+      "origin_kind": null,
+      "zh": {
+        "name": "动物爱好者",
+        "description": "喜欢牧场里的动物……非常喜欢……",
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "follower_traits",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 97,
+        "enum_member": "AnimalLover",
+        "name_en": "Animal Lover",
+        "name_zh": "动物爱好者",
+        "desc_en": "Loves animals in the Ranch",
+        "desc_zh": "喜欢牧场里的动物……非常喜欢……",
+        "lore_en": null,
+        "lore_zh": null,
+        "icon_id": "Icon_Trait_AnimalLover",
+        "loc_key": "Traits/AnimalLover"
+      }
+    },
+    {
+      "slug": "conductive",
+      "id": "cult-of-the-lamb:traits:conductive",
+      "name": "Conductive",
+      "source_tables": [
+        "follower_traits"
+      ],
+      "data_id": 98,
+      "origin_kind": null,
+      "zh": {
+        "name": "导电",
+        "description": "被闪电击中的几率更高，但被击中不会死亡。",
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "follower_traits",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 98,
+        "enum_member": "LightningEnthusiast",
+        "name_en": "Conductive",
+        "name_zh": "导电",
+        "desc_en": "Higher chance of being struck by lightning. Won't die when struck.",
+        "desc_zh": "被闪电击中的几率更高，但被击中不会死亡。",
+        "lore_en": null,
+        "lore_zh": null,
+        "icon_id": "Icon_Trait_LightningEnthusiast",
+        "loc_key": "Traits/LightningEnthusiast"
+      }
+    },
+    {
+      "slug": "hates-snowlambs",
+      "id": "cult-of-the-lamb:traits:hates-snowlambs",
+      "name": "Hates Snowlambs",
+      "source_tables": [
+        "follower_traits"
+      ],
+      "data_id": 99,
+      "origin_kind": null,
+      "zh": {
+        "name": "痛恨雪羊羔",
+        "description": "会攻击雪羊羔。",
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "follower_traits",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 99,
+        "enum_member": "HatesSnowmen",
+        "name_en": "Hates Snowlambs",
+        "name_zh": "痛恨雪羊羔",
+        "desc_en": "Will fight Snowlambs.",
+        "desc_zh": "会攻击雪羊羔。",
+        "lore_en": null,
+        "lore_zh": null,
+        "icon_id": "Icon_Trait_HatesSnowmen",
+        "loc_key": "Traits/HatesSnowmen"
+      }
+    },
+    {
+      "slug": "guard",
+      "id": "cult-of-the-lamb:traits:guard",
+      "name": "Guard",
+      "source_tables": [
+        "follower_traits"
+      ],
+      "data_id": 100,
+      "origin_kind": null,
+      "zh": {
+        "name": "守卫",
+        "description": "会把狼赶跑。",
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "follower_traits",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 100,
+        "enum_member": "WolfHater",
+        "name_en": "Guard",
+        "name_zh": "守卫",
+        "desc_en": "Chases wolves away.",
+        "desc_zh": "会把狼赶跑。",
+        "lore_en": null,
+        "lore_zh": null,
+        "icon_id": "Icon_Trait_WolfHater",
+        "loc_key": "Traits/WolfHater"
+      }
+    },
+    {
+      "slug": "happily-widowed",
+      "id": "cult-of-the-lamb:traits:happily-widowed",
+      "name": "Happily Widowed",
+      "source_tables": [
+        "follower_traits"
+      ],
+      "data_id": 101,
+      "origin_kind": null,
+      "zh": {
+        "name": "快乐丧偶",
+        "description": "罪孽额外增加 10%。",
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "follower_traits",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 101,
+        "enum_member": "HappilyWidowed",
+        "name_en": "Happily Widowed",
+        "name_zh": "快乐丧偶",
+        "desc_en": "Gains 10% more Sin.",
+        "desc_zh": "罪孽额外增加 10%。",
+        "lore_en": null,
+        "lore_zh": null,
+        "icon_id": "Icon_Trait_HappilyWidowed",
+        "loc_key": "Traits/HappilyWidowed"
+      }
+    },
+    {
+      "slug": "grieving-widow",
+      "id": "cult-of-the-lamb:traits:grieving-widow",
+      "name": "Grieving Widow",
+      "source_tables": [
+        "follower_traits"
+      ],
+      "data_id": 102,
+      "origin_kind": null,
+      "zh": {
+        "name": "悲痛丧偶",
+        "description": "罪孽额外减少 10%。",
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "follower_traits",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 102,
+        "enum_member": "GrievingWidow",
+        "name_en": "Grieving Widow",
+        "name_zh": "悲痛丧偶",
+        "desc_en": "Gains 10% less Sin.",
+        "desc_zh": "罪孽额外减少 10%。",
+        "lore_en": null,
+        "lore_zh": null,
+        "icon_id": "Icon_Trait_GrievingWidow",
+        "loc_key": "Traits/GrievingWidow"
+      }
+    },
+    {
+      "slug": "jilted-lover",
+      "id": "cult-of-the-lamb:traits:jilted-lover",
+      "name": "Jilted Lover",
+      "source_tables": [
+        "follower_traits"
+      ],
+      "data_id": 103,
+      "origin_kind": null,
+      "zh": {
+        "name": "怨偶",
+        "description": "离婚后变得易怒，不会听从命令。",
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "follower_traits",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 103,
+        "enum_member": "JiltedLover",
+        "name_en": "Jilted Lover",
+        "name_zh": "怨偶",
+        "desc_en": "Angry after the divorce. Will not be told what to do.",
+        "desc_zh": "离婚后变得易怒，不会听从命令。",
+        "lore_en": null,
+        "lore_zh": null,
+        "icon_id": "Icon_Trait_JiltedLover",
+        "loc_key": "Traits/JiltedLover"
+      }
+    },
+    {
+      "slug": "deep-sleeper",
+      "id": "cult-of-the-lamb:traits:deep-sleeper",
+      "name": "Deep Sleeper",
+      "source_tables": [
+        "follower_traits"
+      ],
+      "data_id": 104,
+      "origin_kind": null,
+      "zh": {
+        "name": "深度睡眠者",
+        "description": "几乎任何时候都可以一觉不醒，哪怕身旁有打鼾者。",
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "follower_traits",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 104,
+        "enum_member": "DeepSleeper",
+        "name_en": "Deep Sleeper",
+        "name_zh": "深度睡眠者",
+        "desc_en": "Will sleep through almost anything, even Snorers.",
+        "desc_zh": "几乎任何时候都可以一觉不醒，哪怕身旁有打鼾者。",
+        "lore_en": null,
+        "lore_zh": null,
+        "icon_id": "Icon_Trait_DeepSleeper",
+        "loc_key": "Traits/DeepSleeper"
+      }
+    },
+    {
+      "slug": "perfect-prisoner",
+      "id": "cult-of-the-lamb:traits:perfect-prisoner",
+      "name": "Perfect Prisoner",
+      "source_tables": [
+        "follower_traits"
+      ],
+      "data_id": 105,
+      "origin_kind": null,
+      "zh": {
+        "name": "模范囚犯",
+        "description": "待在监狱每天都会增加忠诚度。",
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "follower_traits",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 105,
+        "enum_member": "LockedLoyal",
+        "name_en": "Perfect Prisoner",
+        "name_zh": "模范囚犯",
+        "desc_en": "Gains Loyalty each day they are in Prison.",
+        "desc_zh": "待在监狱每天都会增加忠诚度。",
+        "lore_en": null,
+        "lore_zh": null,
+        "icon_id": "Icon_Trait_LockedLoyal",
+        "loc_key": "Traits/LockedLoyal"
+      }
+    },
+    {
+      "slug": "masochistic",
+      "id": "cult-of-the-lamb:traits:masochistic",
+      "name": "Masochistic",
+      "source_tables": [
+        "follower_traits"
+      ],
+      "data_id": 106,
+      "origin_kind": null,
+      "zh": {
+        "name": "受虐狂",
+        "description": "待在监狱每天都会增加罪孽。",
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "follower_traits",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 106,
+        "enum_member": "Masochistic",
+        "name_en": "Masochistic",
+        "name_zh": "受虐狂",
+        "desc_en": "Gains Sin each day they are in Prison.",
+        "desc_zh": "待在监狱每天都会增加罪孽。",
+        "lore_en": null,
+        "lore_zh": null,
+        "icon_id": "Icon_Trait_Masochistic",
+        "loc_key": "Traits/Masochistic"
+      }
+    },
+    {
+      "slug": "pure-of-heart",
+      "id": "cult-of-the-lamb:traits:pure-of-heart",
+      "name": "Pure of Heart",
+      "source_tables": [
+        "follower_traits"
+      ],
+      "data_id": 107,
+      "origin_kind": null,
+      "zh": {
+        "name": "纯洁之心",
+        "description": "较不容易被罪孽附身。",
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "follower_traits",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 107,
+        "enum_member": "SeenGod",
+        "name_en": "Pure of Heart",
+        "name_zh": "纯洁之心",
+        "desc_en": "Less likely to become possessed by Sin.",
+        "desc_zh": "较不容易被罪孽附身。",
+        "lore_en": null,
+        "lore_zh": null,
+        "icon_id": "Icon_Trait_SeenGod",
+        "loc_key": "Traits/SeenGod"
+      }
+    },
+    {
+      "slug": "pacifist",
+      "id": "cult-of-the-lamb:traits:pacifist",
+      "name": "Pacifist",
+      "source_tables": [
+        "follower_traits"
+      ],
+      "data_id": 108,
+      "origin_kind": null,
+      "zh": {
+        "name": "和平主义者",
+        "description": "不会和其他教徒打斗，会制止教徒打斗。",
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "follower_traits",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 108,
+        "enum_member": "Pacifist",
+        "name_en": "Pacifist",
+        "name_zh": "和平主义者",
+        "desc_en": "Does not fight with other Followers. Will break up Follower fights.",
+        "desc_zh": "不会和其他教徒打斗，会制止教徒打斗。",
+        "lore_en": null,
+        "lore_zh": null,
+        "icon_id": "Icon_Trait_Pacifist",
+        "loc_key": "Traits/Pacifist"
+      }
+    },
+    {
+      "slug": "heavyweight",
+      "id": "cult-of-the-lamb:traits:heavyweight",
+      "name": "Heavyweight",
+      "source_tables": [
+        "follower_traits"
+      ],
+      "data_id": 109,
+      "origin_kind": null,
+      "zh": {
+        "name": "重量级",
+        "description": "较不容易因为饮料神智不清。",
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "follower_traits",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 109,
+        "enum_member": "Heavyweight",
+        "name_en": "Heavyweight",
+        "name_zh": "重量级",
+        "desc_en": "Less likely to become Befuddled from drinks.",
+        "desc_zh": "较不容易因为饮料神智不清。",
+        "lore_en": null,
+        "lore_zh": null,
+        "icon_id": "Icon_Trait_Heavyweight",
+        "loc_key": "Traits/Heavyweight"
+      }
+    },
+    {
+      "slug": "lightweight",
+      "id": "cult-of-the-lamb:traits:lightweight",
+      "name": "Lightweight",
+      "source_tables": [
+        "follower_traits"
+      ],
+      "data_id": 110,
+      "origin_kind": null,
+      "zh": {
+        "name": "轻量级",
+        "description": "神智不清时，较容易失控闹事。",
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "follower_traits",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 110,
+        "enum_member": "Lightweight",
+        "name_en": "Lightweight",
+        "name_zh": "轻量级",
+        "desc_en": "More likely to engage in debaucherous behaviour when Befuddled.",
+        "desc_zh": "神智不清时，较容易失控闹事。",
+        "lore_en": null,
+        "lore_zh": null,
+        "icon_id": "Icon_Trait_Lightweight",
+        "loc_key": "Traits/Lightweight"
+      }
+    },
+    {
+      "slug": "sculptor",
+      "id": "cult-of-the-lamb:traits:sculptor",
+      "name": "Sculptor",
+      "source_tables": [
+        "follower_traits"
+      ],
+      "data_id": 111,
+      "origin_kind": null,
+      "zh": {
+        "name": "雕刻师",
+        "description": "冬天时会制作冰雕。",
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "follower_traits",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 111,
+        "enum_member": "IceSculpture",
+        "name_en": "Sculptor",
+        "name_zh": "雕刻师",
+        "desc_en": "Creates ice sculptures during winter.",
+        "desc_zh": "冬天时会制作冰雕。",
+        "lore_en": null,
+        "lore_zh": null,
+        "icon_id": "Icon_Trait_IceSculpture",
+        "loc_key": "Traits/IceSculpture"
+      }
+    },
+    {
+      "slug": "cremation-of-followers",
+      "id": "cult-of-the-lamb:traits:cremation-of-followers",
+      "name": "Cremation of Followers",
+      "source_tables": [
+        "follower_traits"
+      ],
+      "data_id": 112,
+      "origin_kind": null,
+      "zh": {
+        "name": "火化教徒",
+        "description": "可以将死亡的教徒放入腐烧火炉燃烧，增加供暖。",
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "follower_traits",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 112,
+        "enum_member": "FurnaceFollower",
+        "name_en": "Cremation of Followers",
+        "name_zh": "火化教徒",
+        "desc_en": "Dead Followers can be burned in the <color=#FFD201>Rotburn Furnace</color> for additional Warmth.",
+        "desc_zh": "可以将死亡的教徒放入<color=#FFD201>腐烧火炉</color>燃烧，增加供暖。",
+        "lore_en": null,
+        "lore_zh": null,
+        "icon_id": "Icon_Trait_FurnaceFollower",
+        "loc_key": "Traits/FurnaceFollower"
+      }
+    },
+    {
+      "slug": "cremation-of-animals",
+      "id": "cult-of-the-lamb:traits:cremation-of-animals",
+      "name": "Cremation of Animals",
+      "source_tables": [
+        "follower_traits"
+      ],
+      "data_id": 113,
+      "origin_kind": null,
+      "zh": {
+        "name": "火化动物",
+        "description": "可以将死亡的牧场动物放入腐烧火炉燃烧，增加供暖。",
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "follower_traits",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 113,
+        "enum_member": "FurnaceAnimal",
+        "name_en": "Cremation of Animals",
+        "name_zh": "火化动物",
+        "desc_en": "Ranch Animals can be burned in the <color=#FFD201>Rotburn Furnace</color> for additional Warmth.",
+        "desc_zh": "可以将死亡的牧场动物放入<color=#FFD201>腐烧火炉</color>燃烧，增加供暖。",
+        "lore_en": null,
+        "lore_zh": null,
+        "icon_id": "Icon_Trait_FurnaceAnimal",
+        "loc_key": "Traits/FurnaceAnimal"
+      }
+    },
+    {
+      "slug": "embrace-the-rot",
+      "id": "cult-of-the-lamb:traits:embrace-the-rot",
+      "name": "Embrace the Rot",
+      "source_tables": [
+        "follower_traits"
+      ],
+      "data_id": 114,
+      "origin_kind": null,
+      "zh": {
+        "name": "接纳腐烂",
+        "description": "腐烂教徒在圣教的每天，都可获得信仰值。腐烂教徒活得更久。",
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "follower_traits",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 114,
+        "enum_member": "EmbraceRot",
+        "name_en": "Embrace the Rot",
+        "name_zh": "接纳腐烂",
+        "desc_en": "Gain Faith for each day a <color=#FFD201>Rotten Follower</color> is in the Cult. Rotten Followers live longer.",
+        "desc_zh": "<color=#FFD201>腐烂教徒</color>在圣教的每天，都可获得信仰值。腐烂教徒活得更久。",
+        "lore_en": null,
+        "lore_zh": null,
+        "icon_id": "Icon_Trait_EmbraceRot",
+        "loc_key": "Traits/EmbraceRot"
+      }
+    },
+    {
+      "slug": "purge-the-rot",
+      "id": "cult-of-the-lamb:traits:purge-the-rot",
+      "name": "Purge the Rot",
+      "source_tables": [
+        "follower_traits"
+      ],
+      "data_id": 115,
+      "origin_kind": null,
+      "zh": {
+        "name": "清除腐烂",
+        "description": "腐烂教徒被杀时，获得信仰值。",
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "follower_traits",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 115,
+        "enum_member": "RejectRot",
+        "name_en": "Purge the Rot",
+        "name_zh": "清除腐烂",
+        "desc_en": "Gain Faith when a <color=#FFD201>Rotten Follower</color> is killed.",
+        "desc_zh": "<color=#FFD201>腐烂教徒</color>被杀时，获得信仰值。",
+        "lore_en": null,
+        "lore_zh": null,
+        "icon_id": "Icon_Trait_RejectRot",
+        "loc_key": "Traits/RejectRot"
+      }
+    },
+    {
+      "slug": "heal-the-decay",
+      "id": "cult-of-the-lamb:traits:heal-the-decay",
+      "name": "Heal the Decay",
+      "source_tables": [
+        "follower_traits"
+      ],
+      "data_id": 116,
+      "origin_kind": null,
+      "zh": {
+        "name": "治愈腐烂",
+        "description": "在治疗间为教徒移除腐烂特质。",
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "follower_traits",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 116,
+        "enum_member": "RemoveRot",
+        "name_en": "Heal the Decay",
+        "name_zh": "治愈腐烂",
+        "desc_en": "Remove the <color=#FFD201>Rotten</color> Trait from Followers at the <color=#FFD201>Healing Bay</color>.",
+        "desc_zh": "在<color=#FFD201>治疗间</color>为教徒移除<color=#FFD201>腐烂</color>特质。",
+        "lore_en": null,
+        "lore_zh": null,
+        "icon_id": "Icon_Trait_RemoveRot",
+        "loc_key": "Traits/RemoveRot"
+      }
+    },
+    {
+      "slug": "nudist",
+      "id": "cult-of-the-lamb:traits:nudist",
+      "name": "Nudist",
+      "source_tables": [
+        "follower_traits"
+      ],
+      "data_id": 117,
+      "origin_kind": null,
+      "zh": {
+        "name": "裸体主义者",
+        "description": "[[icon:icon_FaithUp]]裸体时产生忠诚度的速度提高 50%。",
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "follower_traits",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 117,
+        "enum_member": "Nudist",
+        "name_en": "Nudist",
+        "name_zh": "裸体主义者",
+        "desc_en": "<sprite name=\"icon_FaithUp\"> Generates Loyalty 50% faster when Naked.",
+        "desc_zh": "<sprite name=\"icon_FaithUp\">裸体时产生忠诚度的速度提高 50%。",
+        "lore_en": null,
+        "lore_zh": null,
+        "icon_id": "Icon_Trait_Nudist",
+        "loc_key": "Traits/Nudist"
+      }
+    },
+    {
+      "slug": "music-lover",
+      "id": "cult-of-the-lamb:traits:music-lover",
+      "name": "Music Lover",
+      "source_tables": [
+        "follower_traits"
+      ],
+      "data_id": 118,
+      "origin_kind": null,
+      "zh": {
+        "name": "音乐爱好者",
+        "description": "[[icon:icon_FaithUp]]使用击鼓圈圈时产生 2 倍罪孽。",
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "follower_traits",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 118,
+        "enum_member": "MusicLover",
+        "name_en": "Music Lover",
+        "name_zh": "音乐爱好者",
+        "desc_en": "<sprite name=\"icon_FaithUp\"> Generates 200% Sin when using the <color=#FFD201>Drum Circle</color>.",
+        "desc_zh": "<sprite name=\"icon_FaithUp\">使用<color=#FFD201>击鼓圈圈</color>时产生 2 倍罪孽。",
+        "lore_en": null,
+        "lore_zh": null,
+        "icon_id": "Icon_Trait_MusicLover",
+        "loc_key": "Traits/MusicLover"
+      }
+    },
+    {
+      "slug": "flautist",
+      "id": "cult-of-the-lamb:traits:flautist",
+      "name": "Flautist",
+      "source_tables": [
+        "follower_traits"
+      ],
+      "data_id": 119,
+      "origin_kind": null,
+      "zh": {
+        "name": "长笛手",
+        "description": "只吹长笛不工作。",
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "follower_traits",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 119,
+        "enum_member": "FluteLover",
+        "name_en": "Flautist",
+        "name_zh": "长笛手",
+        "desc_en": "Plays flute instead of working.",
+        "desc_zh": "只吹长笛不工作。",
+        "lore_en": null,
+        "lore_zh": null,
+        "icon_id": "Icon_Trait_FluteLover",
+        "loc_key": "Traits/FluteLover"
+      }
+    },
+    {
+      "slug": "blind",
+      "id": "cult-of-the-lamb:traits:blind",
+      "name": "Blind",
+      "source_tables": [
+        "follower_traits"
+      ],
+      "data_id": 120,
+      "origin_kind": null,
+      "zh": {
+        "name": "目盲",
+        "description": "会撞到其他教徒。",
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "follower_traits",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 120,
+        "enum_member": "Blind",
+        "name_en": "Blind",
+        "name_zh": "目盲",
+        "desc_en": "Will bump into other Followers.",
+        "desc_zh": "会撞到其他教徒。",
+        "lore_en": null,
+        "lore_zh": null,
+        "icon_id": "Icon_Trait_Blind",
+        "loc_key": "Traits/Blind"
+      }
+    },
+    {
+      "slug": "woolly",
+      "id": "cult-of-the-lamb:traits:woolly",
+      "name": "Woolly",
+      "source_tables": [
+        "follower_traits"
+      ],
+      "data_id": 121,
+      "origin_kind": null,
+      "zh": {
+        "name": "羊毛茸茸",
+        "description": "不会受冻。",
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "follower_traits",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 121,
+        "enum_member": "FreezeImmune",
+        "name_en": "Woolly",
+        "name_zh": "羊毛茸茸",
+        "desc_en": "Will never freeze.",
+        "desc_zh": "不会受冻。",
+        "lore_en": null,
+        "lore_zh": null,
+        "icon_id": "Icon_Trait_FreezeImmune",
+        "loc_key": "Traits/FreezeImmune"
+      }
+    },
+    {
+      "slug": "permafrost",
+      "id": "cult-of-the-lamb:traits:permafrost",
+      "name": "Permafrost",
+      "source_tables": [
+        "follower_traits"
+      ],
+      "data_id": 122,
+      "origin_kind": null,
+      "zh": {
+        "name": "永冻",
+        "description": "冬日结束后雪羊羔不会融化。",
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "follower_traits",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 122,
+        "enum_member": "InfusibleSnowman",
+        "name_en": "Permafrost",
+        "name_zh": "永冻",
+        "desc_en": "Snowlamb won't melt after winter ends.",
+        "desc_zh": "冬日结束后雪羊羔不会融化。",
+        "lore_en": null,
+        "lore_zh": null,
+        "icon_id": "Icon_Trait_InfusibleSnowman",
+        "loc_key": "Traits/InfusibleSnowman"
+      }
+    },
+    {
+      "slug": "worshipper-of-rot",
+      "id": "cult-of-the-lamb:traits:worshipper-of-rot",
+      "name": "Worshipper of Rot",
+      "source_tables": [
+        "follower_traits"
+      ],
+      "data_id": 123,
+      "origin_kind": null,
+      "zh": {
+        "name": "腐烂奉拜者",
+        "description": "升级时，提供腐烧而非虔诚度。",
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "follower_traits",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 123,
+        "enum_member": "BornToTheRot",
+        "name_en": "Worshipper of Rot",
+        "name_zh": "腐烂奉拜者",
+        "desc_en": "Gives <color=#FFD201>Rotburn</color> instead of Devotion when levelling up.",
+        "desc_zh": "升级时，提供<color=#FFD201>腐烧</color>而非虔诚度。",
+        "lore_en": null,
+        "lore_zh": null,
+        "icon_id": "Icon_Trait_BornToTheRot",
+        "loc_key": "Traits/BornToTheRot"
+      }
+    },
+    {
+      "slug": "perfect-snowlamb",
+      "id": "cult-of-the-lamb:traits:perfect-snowlamb",
+      "name": "Perfect Snowlamb",
+      "source_tables": [
+        "follower_traits"
+      ],
+      "data_id": 124,
+      "origin_kind": null,
+      "zh": {
+        "name": "完美雪羊羔",
+        "description": "完美之作！生产力显著提升。",
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "follower_traits",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 124,
+        "enum_member": "MasterfulSnowman",
+        "name_en": "Perfect Snowlamb",
+        "name_zh": "完美雪羊羔",
+        "desc_en": "Perfectly made! Productivity is significantly increased.",
+        "desc_zh": "完美之作！生产力显著提升。",
+        "lore_en": null,
+        "lore_zh": null,
+        "icon_id": "Icon_Trait_MasterfulSnowman",
+        "loc_key": "Traits/MasterfulSnowman"
+      }
+    },
+    {
+      "slug": "shoddy-snowlamb",
+      "id": "cult-of-the-lamb:traits:shoddy-snowlamb",
+      "name": "Shoddy Snowlamb",
+      "source_tables": [
+        "follower_traits"
+      ],
+      "data_id": 125,
+      "origin_kind": null,
+      "zh": {
+        "name": "劣质雪羊羔",
+        "description": "质量不良，生产力低下。",
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "follower_traits",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 125,
+        "enum_member": "ShoddySnowman",
+        "name_en": "Shoddy Snowlamb",
+        "name_zh": "劣质雪羊羔",
+        "desc_en": "Poorly made and less productive.",
+        "desc_zh": "质量不良，生产力低下。",
+        "lore_en": null,
+        "lore_zh": null,
+        "icon_id": "Icon_Trait_ShoddySnowman",
+        "loc_key": "Traits/ShoddySnowman"
+      }
+    }
+  ]
+}

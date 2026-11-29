@@ -1,0 +1,3270 @@
+{
+  "kind": "tarot",
+  "version": "1.0.0",
+  "counts": {
+    "sourceRows": 105,
+    "auxRows": 0,
+    "entities": 94,
+    "unresolved": 0,
+    "skipped": 4,
+    "merged": 88
+  },
+  "rows": [
+    {
+      "slug": "the-hearts-i",
+      "id": "cult-of-the-lamb:tarot:the-hearts-i",
+      "name": "The Hearts I",
+      "source_tables": [
+        "tarot_cards"
+      ],
+      "data_id": 0,
+      "origin_kind": null,
+      "zh": {
+        "name": "红心 I",
+        "description": "获得额外的[[icon:icon_HalfRedHeart]]",
+        "lore": "小幅治疗。"
+      },
+      "provenance": [
+        {
+          "table": "tarot_cards",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 0,
+        "enum_member": "Hearts1",
+        "name_en": "The Hearts I",
+        "name_zh": "红心 I",
+        "desc_en": "Gain an extra <sprite name=\"icon_HalfRedHeart\">",
+        "desc_zh": "获得额外的<sprite name=\"icon_HalfRedHeart\">",
+        "lore_en": "A minor remedy.",
+        "lore_zh": "小幅治疗。",
+        "icon_id": "Tarot_Card_Trinket_TheHearts1",
+        "loc_key": "TarotCards/Hearts1/Name",
+        "icon_source": "WeaponCard.atlas#images/Card_Trinket_TheHearts1",
+        "note": null
+      }
+    },
+    {
+      "slug": "the-hearts-ii",
+      "id": "cult-of-the-lamb:tarot:the-hearts-ii",
+      "name": "The Hearts II",
+      "source_tables": [
+        "tarot_cards"
+      ],
+      "data_id": 1,
+      "origin_kind": null,
+      "zh": {
+        "name": "红心 II",
+        "description": "获得额外的[[icon:icon_RedHeart]]",
+        "lore": "治疗。"
+      },
+      "provenance": [
+        {
+          "table": "tarot_cards",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 1,
+        "enum_member": "Hearts2",
+        "name_en": "The Hearts II",
+        "name_zh": "红心 II",
+        "desc_en": "Gain an extra <sprite name=\"icon_RedHeart\">",
+        "desc_zh": "获得额外的<sprite name=\"icon_RedHeart\">",
+        "lore_en": "A remedy.",
+        "lore_zh": "治疗。",
+        "icon_id": "Tarot_Card_Trinket_TheHearts2",
+        "loc_key": "TarotCards/Hearts2/Name",
+        "icon_source": "WeaponCard.atlas#images/Card_Trinket_TheHearts2",
+        "note": null
+      }
+    },
+    {
+      "slug": "the-hearts-iii",
+      "id": "cult-of-the-lamb:tarot:the-hearts-iii",
+      "name": "The Hearts III",
+      "source_tables": [
+        "tarot_cards"
+      ],
+      "data_id": 2,
+      "origin_kind": null,
+      "zh": {
+        "name": "红心 III",
+        "description": "获得二颗额外的[[icon:icon_RedHeart]]",
+        "lore": "大幅治疗。"
+      },
+      "provenance": [
+        {
+          "table": "tarot_cards",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 2,
+        "enum_member": "Hearts3",
+        "name_en": "The Hearts III",
+        "name_zh": "红心 III",
+        "desc_en": "Gain an extra two <sprite name=\"icon_RedHeart\">",
+        "desc_zh": "获得二颗额外的<sprite name=\"icon_RedHeart\">",
+        "lore_en": "A major remedy.",
+        "lore_zh": "大幅治疗。",
+        "icon_id": "Tarot_Card_Trinket_TheHearts3",
+        "loc_key": "TarotCards/Hearts3/Name",
+        "icon_source": "WeaponCard.atlas#images/Card_Trinket_TheHearts3",
+        "note": null
+      }
+    },
+    {
+      "slug": "the-lovers-i",
+      "id": "cult-of-the-lamb:tarot:the-lovers-i",
+      "name": "The Lovers I",
+      "source_tables": [
+        "tarot_cards"
+      ],
+      "data_id": 3,
+      "origin_kind": null,
+      "zh": {
+        "name": "爱侣 I",
+        "description": "[[icon:icon_BlueHeart]] +1",
+        "lore": "献出一颗心，立下一段誓。"
+      },
+      "provenance": [
+        {
+          "table": "tarot_cards",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 3,
+        "enum_member": "Lovers1",
+        "name_en": "The Lovers I",
+        "name_zh": "爱侣 I",
+        "desc_en": "<sprite name=\"icon_BlueHeart\"> +1",
+        "desc_zh": "<sprite name=\"icon_BlueHeart\"> +1",
+        "lore_en": "A heart offered, a vow made.",
+        "lore_zh": "献出一颗心，立下一段誓。",
+        "icon_id": "Tarot_Card_Trinket_TheLovers2",
+        "loc_key": "TarotCards/Lovers1/Name",
+        "icon_source": "WeaponCard.atlas#images/Card_Trinket_TheLovers2",
+        "note": "游戏原始数据把 TheLovers1/TheLovers2 的卡面对调：skin \"Trinkets/TheLovers1\" 引用了 images/Card_Trinket_TheLovers2"
+      }
+    },
+    {
+      "slug": "the-lovers-ii",
+      "id": "cult-of-the-lamb:tarot:the-lovers-ii",
+      "name": "The Lovers II",
+      "source_tables": [
+        "tarot_cards"
+      ],
+      "data_id": 4,
+      "origin_kind": null,
+      "zh": {
+        "name": "爱侣 II",
+        "description": "[[icon:icon_BlueHeart]] +2",
+        "lore": "忠诚要求牺牲。"
+      },
+      "provenance": [
+        {
+          "table": "tarot_cards",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 4,
+        "enum_member": "Lovers2",
+        "name_en": "The Lovers II",
+        "name_zh": "爱侣 II",
+        "desc_en": "<sprite name=\"icon_BlueHeart\"> +2",
+        "desc_zh": "<sprite name=\"icon_BlueHeart\"> +2",
+        "lore_en": "Fidelity demands sacrifice.",
+        "lore_zh": "忠诚要求牺牲。",
+        "icon_id": "Tarot_Card_Trinket_TheLovers1",
+        "loc_key": "TarotCards/Lovers2/Name",
+        "icon_source": "WeaponCard.atlas#images/Card_Trinket_TheLovers1",
+        "note": "游戏原始数据把 TheLovers1/TheLovers2 的卡面对调：skin \"Trinkets/TheLovers2\" 引用了 images/Card_Trinket_TheLovers1"
+      }
+    },
+    {
+      "slug": "all-seeing-sun",
+      "id": "cult-of-the-lamb:tarot:all-seeing-sun",
+      "name": "All Seeing Sun",
+      "source_tables": [
+        "tarot_cards"
+      ],
+      "data_id": 5,
+      "origin_kind": null,
+      "zh": {
+        "name": "全见之日",
+        "description": "白天时伤害值增加 20%。",
+        "lore": "午时夺命。"
+      },
+      "provenance": [
+        {
+          "table": "tarot_cards",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 5,
+        "enum_member": "Sun",
+        "name_en": "All Seeing Sun",
+        "name_zh": "全见之日",
+        "desc_en": "20% more damage during the day.",
+        "desc_zh": "白天时伤害值增加 20%。",
+        "lore_en": "Destruction wastes at noonday.",
+        "lore_zh": "午时夺命。",
+        "icon_id": "Tarot_Card_Trinket_Sun",
+        "loc_key": "TarotCards/Sun/Name",
+        "icon_source": "WeaponCard.atlas#images/Card_Trinket_Sun",
+        "note": null
+      }
+    },
+    {
+      "slug": "weeping-moon",
+      "id": "cult-of-the-lamb:tarot:weeping-moon",
+      "name": "Weeping Moon",
+      "source_tables": [
+        "tarot_cards"
+      ],
+      "data_id": 6,
+      "origin_kind": null,
+      "zh": {
+        "name": "哭泣之月",
+        "description": "夜晚时伤害值增加 30%。",
+        "lore": "别害怕夜晚的恐惧。"
+      },
+      "provenance": [
+        {
+          "table": "tarot_cards",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 6,
+        "enum_member": "Moon",
+        "name_en": "Weeping Moon",
+        "name_zh": "哭泣之月",
+        "desc_en": "30% more damage during the night.",
+        "desc_zh": "夜晚时伤害值增加 30%。",
+        "lore_en": "Fear not the terror of night.",
+        "lore_zh": "别害怕夜晚的恐惧。",
+        "icon_id": "Tarot_Card_Trinket_Moon",
+        "loc_key": "TarotCards/Moon/Name",
+        "icon_source": "WeaponCard.atlas#images/Card_Trinket_Moon",
+        "note": null
+      }
+    },
+    {
+      "slug": "gift-from-below",
+      "id": "cult-of-the-lamb:tarot:gift-from-below",
+      "name": "Gift From Below",
+      "source_tables": [
+        "tarot_cards"
+      ],
+      "data_id": 7,
+      "origin_kind": null,
+      "zh": {
+        "name": "下界之礼",
+        "description": "击杀一名敌人时有 10% 的机率获得[[icon:icon_BlueHeart]]。",
+        "lore": "你的杀意，应该获得慷慨回报。"
+      },
+      "provenance": [
+        {
+          "table": "tarot_cards",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 7,
+        "enum_member": "GiftFromBelow",
+        "name_en": "Gift From Below",
+        "name_zh": "下界之礼",
+        "desc_en": "10% chance of gaining <sprite name=\"icon_BlueHeart\"> when killing an enemy.",
+        "desc_zh": "击杀一名敌人时有 10% 的机率获得<sprite name=\"icon_BlueHeart\">。",
+        "lore_en": "A generous return for your offering.",
+        "lore_zh": "你的杀意，应该获得慷慨回报。",
+        "icon_id": "Tarot_Card_Trinket_GiftFromBelow",
+        "loc_key": "TarotCards/GiftFromBelow/Name",
+        "icon_source": "WeaponCard.atlas#images/Card_Trinket_GiftFromBelow",
+        "note": null
+      }
+    },
+    {
+      "slug": "the-arachnid",
+      "id": "cult-of-the-lamb:tarot:the-arachnid",
+      "name": "The Arachnid",
+      "source_tables": [
+        "tarot_cards"
+      ],
+      "data_id": 8,
+      "origin_kind": null,
+      "zh": {
+        "name": "毒蛛",
+        "description": "对击中的敌人造成有毒伤害。",
+        "lore": "恐惧之毒无药可医。"
+      },
+      "provenance": [
+        {
+          "table": "tarot_cards",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 8,
+        "enum_member": "Spider",
+        "name_en": "The Arachnid",
+        "name_zh": "毒蛛",
+        "desc_en": "Deals poison damage to enemies struck.",
+        "desc_zh": "对击中的敌人造成有毒伤害。",
+        "lore_en": "The venom of fear knows no cure.",
+        "lore_zh": "恐惧之毒无药可医。",
+        "icon_id": "Tarot_Card_Trinket_Spider",
+        "loc_key": "TarotCards/Spider/Name",
+        "icon_source": "WeaponCard.atlas#images/Card_Trinket_Spider",
+        "note": null
+      }
+    },
+    {
+      "slug": "diseased-heart",
+      "id": "cult-of-the-lamb:tarot:diseased-heart",
+      "name": "Diseased Heart",
+      "source_tables": [
+        "tarot_cards"
+      ],
+      "data_id": 9,
+      "origin_kind": null,
+      "zh": {
+        "name": "病缠黑心",
+        "description": "受到攻击时对画面上的一切造成伤害。",
+        "lore": "恶毒堕落的心。"
+      },
+      "provenance": [
+        {
+          "table": "tarot_cards",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 9,
+        "enum_member": "DiseasedHeart",
+        "name_en": "Diseased Heart",
+        "name_zh": "病缠黑心",
+        "desc_en": "Damages everything on screen when hit.",
+        "desc_zh": "受到攻击时对画面上的一切造成伤害。",
+        "lore_en": "A heart rife with vicious corruption.",
+        "lore_zh": "恶毒堕落的心。",
+        "icon_id": "Tarot_Card_Trinket_DiseasedHeart",
+        "loc_key": "TarotCards/DiseasedHeart/Name",
+        "icon_source": "WeaponCard.atlas#images/Card_Trinket_DiseasedHeart",
+        "note": null
+      }
+    },
+    {
+      "slug": "true-sight",
+      "id": "cult-of-the-lamb:tarot:true-sight",
+      "name": "True Sight",
+      "source_tables": [
+        "tarot_cards"
+      ],
+      "data_id": 10,
+      "origin_kind": null,
+      "zh": {
+        "name": "真知灼见",
+        "description": "有 10% 的机率造成暴击。",
+        "lore": "脆弱只会蛊惑剥削。"
+      },
+      "provenance": [
+        {
+          "table": "tarot_cards",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 10,
+        "enum_member": "EyeOfWeakness",
+        "name_en": "True Sight",
+        "name_zh": "真知灼见",
+        "desc_en": "10% chance to deal a critical hit.",
+        "desc_zh": "有 10% 的机率造成暴击。",
+        "lore_en": "Weakness begs exploitation.",
+        "lore_zh": "脆弱只会蛊惑剥削。",
+        "icon_id": "Tarot_Card_Trinket_EyeOfWeakness",
+        "loc_key": "TarotCards/EyeOfWeakness/Name",
+        "icon_source": "WeaponCard.atlas#images/Card_Trinket_EyeOfWeakness",
+        "note": null
+      }
+    },
+    {
+      "slug": "fervours-host",
+      "id": "cult-of-the-lamb:tarot:fervours-host",
+      "name": "Fervour's Host",
+      "source_tables": [
+        "tarot_cards"
+      ],
+      "data_id": 11,
+      "origin_kind": null,
+      "zh": {
+        "name": "热诚宿主",
+        "description": "进入新的战斗房间时，完全补充热诚。",
+        "lore": "进入入口后状态回满。"
+      },
+      "provenance": [
+        {
+          "table": "tarot_cards",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 11,
+        "enum_member": "Arrows",
+        "name_en": "Fervour's Host",
+        "name_zh": "热诚宿主",
+        "desc_en": "Fervour <sprite name=\"icon_blackSoul\"> replenishes fully when entering a new combat room.",
+        "desc_zh": "进入新的战斗房间时，完全补充热诚。",
+        "lore_en": "Cross the threshold and be renewed.",
+        "lore_zh": "进入入口后状态回满。",
+        "icon_id": "Tarot_GoopOnRoomChange",
+        "loc_key": "TarotCards/Arrows/Name",
+        "icon_source": "WeaponCard.atlas#images/GoopOnRoomChange",
+        "note": "skin \"Trinkets/Arrows\" 的 Card Front 图集路径为 images/GoopOnRoomChange（与 skin 名不一致，游戏原始数据如此）"
+      }
+    },
+    {
+      "slug": "deaths-door",
+      "id": "cult-of-the-lamb:tarot:deaths-door",
+      "name": "Death's Door",
+      "source_tables": [
+        "tarot_cards"
+      ],
+      "data_id": 12,
+      "origin_kind": null,
+      "zh": {
+        "name": "死神之门",
+        "description": "受到攻击并剩下 [[icon:icon_HalfRedHeart]] 时，对所有敌人造成 2 点伤害",
+        "lore": "自我献祭，反弹伤害。"
+      },
+      "provenance": [
+        {
+          "table": "tarot_cards",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 12,
+        "enum_member": "DeathsDoor",
+        "name_en": "Death's Door",
+        "name_zh": "死神之门",
+        "desc_en": "When hit down to <sprite name=\"icon_HalfRedHeart\">, all enemies will be dealt <color=#01D5A2>2</color> damage.",
+        "desc_zh": "受到攻击并剩下 <sprite name=\"icon_HalfRedHeart\"> 时，对所有敌人造成 <color=#01D5A2>2</color> 点伤害",
+        "lore_en": "Hope to be turned away.",
+        "lore_zh": "自我献祭，反弹伤害。",
+        "icon_id": "Tarot_Card_Trinket_DeathsDoor",
+        "loc_key": "TarotCards/DeathsDoor/Name",
+        "icon_source": "WeaponCard.atlas#images/Card_Trinket_DeathsDoor",
+        "note": null
+      }
+    },
+    {
+      "slug": "the-deal",
+      "id": "cult-of-the-lamb:tarot:the-deal",
+      "name": "The Deal",
+      "source_tables": [
+        "tarot_cards"
+      ],
+      "data_id": 13,
+      "origin_kind": null,
+      "zh": {
+        "name": "交易",
+        "description": "被杀死时，复活并获得 [[icon:icon_RedHeart]]。",
+        "lore": "交易已定，但代价为何？"
+      },
+      "provenance": [
+        {
+          "table": "tarot_cards",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 13,
+        "enum_member": "TheDeal",
+        "name_en": "The Deal",
+        "name_zh": "交易",
+        "desc_en": "When killed, resurrect with <sprite name=\"icon_RedHeart\">",
+        "desc_zh": "被杀死时，复活并获得 <sprite name=\"icon_RedHeart\">。",
+        "lore_en": "The deal is done, but at what cost?",
+        "lore_zh": "交易已定，但代价为何？",
+        "icon_id": "Tarot_Card_Trinket_TheDeal",
+        "loc_key": "TarotCards/TheDeal/Name",
+        "icon_source": "WeaponCard.atlas#images/Card_Trinket_TheDeal",
+        "note": null
+      }
+    },
+    {
+      "slug": "telescope",
+      "id": "cult-of-the-lamb:tarot:telescope",
+      "name": "Telescope",
+      "source_tables": [
+        "tarot_cards"
+      ],
+      "data_id": 14,
+      "origin_kind": null,
+      "zh": {
+        "name": "望远镜",
+        "description": "显示地图。",
+        "lore": "有朝一日你将对勘查如臂使指。"
+      },
+      "provenance": [
+        {
+          "table": "tarot_cards",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 14,
+        "enum_member": "Telescope",
+        "name_en": "Telescope",
+        "name_zh": "望远镜",
+        "desc_en": "Reveal the map.",
+        "desc_zh": "显示地图。",
+        "lore_en": "Survey what will one day be yours to conquer.",
+        "lore_zh": "有朝一日你将对勘查如臂使指。",
+        "icon_id": "Tarot_Card_Trinket_Telescope",
+        "loc_key": "TarotCards/Telescope/Name",
+        "icon_source": "WeaponCard.atlas#images/Card_Trinket_Telescope",
+        "note": null
+      }
+    },
+    {
+      "slug": "hands-of-rage",
+      "id": "cult-of-the-lamb:tarot:hands-of-rage",
+      "name": "Hands of Rage",
+      "source_tables": [
+        "tarot_cards"
+      ],
+      "data_id": 15,
+      "origin_kind": null,
+      "zh": {
+        "name": "狂怒之手",
+        "description": "挥舞武器时发射投射物\n冷却时间 10 秒。",
+        "lore": "无法压抑的盛怒。"
+      },
+      "provenance": [
+        {
+          "table": "tarot_cards",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 15,
+        "enum_member": "HandsOfRage",
+        "name_en": "Hands of Rage",
+        "name_zh": "狂怒之手",
+        "desc_en": "Fire a projectile when you swing your weapon. <br><color=#01D5A2>10s</color> cooldown.",
+        "desc_zh": "挥舞武器时发射投射物<br>冷却时间 <color=#01D5A2>10 秒</color>。",
+        "lore_en": "Such violent wrath cannot be contained.",
+        "lore_zh": "无法压抑的盛怒。",
+        "icon_id": "Tarot_Card_Trinket_HandsOfRage",
+        "loc_key": "TarotCards/HandsOfRage/Name",
+        "icon_source": "WeaponCard.atlas#images/Card_Trinket_HandsOfRage",
+        "note": null
+      }
+    },
+    {
+      "slug": "natures-boon",
+      "id": "cult-of-the-lamb:tarot:natures-boon",
+      "name": "Nature's Boon",
+      "source_tables": [
+        "tarot_cards"
+      ],
+      "data_id": 16,
+      "origin_kind": null,
+      "zh": {
+        "name": "自然的恩惠",
+        "description": "获得额外资源。",
+        "lore": "你的丰饶满溢。"
+      },
+      "provenance": [
+        {
+          "table": "tarot_cards",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 16,
+        "enum_member": "NaturesGift",
+        "name_en": "Nature's Boon",
+        "name_zh": "自然的恩惠",
+        "desc_en": "Harvest bonus resources.",
+        "desc_zh": "获得额外资源。",
+        "lore_en": "Your cornucopia runneth over.",
+        "lore_zh": "你的丰饶满溢。",
+        "icon_id": "Tarot_Card_Trinket_NaturesGift",
+        "loc_key": "TarotCards/NaturesGift/Name",
+        "icon_source": "WeaponCard.atlas#images/Card_Trinket_NaturesGift",
+        "note": null
+      }
+    },
+    {
+      "slug": "the-burning-dead",
+      "id": "cult-of-the-lamb:tarot:the-burning-dead",
+      "name": "The Burning Dead",
+      "source_tables": [
+        "tarot_cards"
+      ],
+      "data_id": 17,
+      "origin_kind": null,
+      "zh": {
+        "name": "燃烧的死者",
+        "description": "敌人尸体会爆炸，对其他敌人造成伤害。",
+        "lore": "死后亦应服侍。"
+      },
+      "provenance": [
+        {
+          "table": "tarot_cards",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 17,
+        "enum_member": "Skull",
+        "name_en": "The Burning Dead",
+        "name_zh": "燃烧的死者",
+        "desc_en": "Dead enemy bodies explode, damaging other enemies.",
+        "desc_zh": "敌人尸体会爆炸，对其他敌人造成伤害。",
+        "lore_en": "Service, even in death.",
+        "lore_zh": "死后亦应服侍。",
+        "icon_id": "Tarot_Card_Trinket_Skull",
+        "loc_key": "TarotCards/Skull/Name",
+        "icon_source": "WeaponCard.atlas#images/Card_Trinket_Skull",
+        "note": null
+      }
+    },
+    {
+      "slug": "ambrosia",
+      "id": "cult-of-the-lamb:tarot:ambrosia",
+      "name": "Ambrosia",
+      "source_tables": [
+        "tarot_cards"
+      ],
+      "data_id": 18,
+      "origin_kind": null,
+      "zh": {
+        "name": "神馔",
+        "description": "咒术攻击的伤害值增加至 1.25 倍",
+        "lore": "痛饮众神之酒。"
+      },
+      "provenance": [
+        {
+          "table": "tarot_cards",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 18,
+        "enum_member": "Potion",
+        "name_en": "Ambrosia",
+        "name_zh": "神馔",
+        "desc_en": "Increased Curse attack damage by <color=#01D5A2>1.25x",
+        "desc_zh": "咒术攻击的伤害值增加至 <color=#01D5A2>1.25 倍",
+        "lore_en": "Drink deep the liquor of Gods.",
+        "lore_zh": "痛饮众神之酒。",
+        "icon_id": "Tarot_Card_Trinket_Potion",
+        "loc_key": "TarotCards/Potion/Name",
+        "icon_source": "WeaponCard.atlas#images/Card_Trinket_Potion",
+        "note": null
+      }
+    },
+    {
+      "slug": "crusaders-blade",
+      "id": "cult-of-the-lamb:tarot:crusaders-blade",
+      "name": "Crusader's Blade",
+      "source_tables": [
+        "tarot_cards"
+      ],
+      "data_id": 19,
+      "origin_kind": null,
+      "zh": {
+        "name": "圣战士之刃",
+        "description": "功能平衡的刀刃，造成中量伤害。",
+        "lore": "流浪战士的忠实伙伴。"
+      },
+      "provenance": [
+        {
+          "table": "tarot_cards",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 19,
+        "enum_member": "Sword",
+        "name_en": "Crusader's Blade",
+        "name_zh": "圣战士之刃",
+        "desc_en": "A well-balanced blade dealing moderate damage.",
+        "desc_zh": "功能平衡的刀刃，造成中量伤害。",
+        "lore_en": "Stalwart companion to the wandering warrior.",
+        "lore_zh": "流浪战士的忠实伙伴。",
+        "icon_id": "Tarot_AmmoEfficient",
+        "loc_key": "TarotCards/Sword/Name",
+        "icon_source": "WeaponCard.atlas#images/AmmoEfficient",
+        "note": "skin \"Weapons/Sword\" 是 linkedmesh 的几何母版（mesh 类型），Card Front 路径为 images/AmmoEfficient（游戏原始数据如此）；图集区域 AmmoEfficient 同时被 AmmoEfficient 的 Card Front 引用（共用同一张图）"
+      }
+    },
+    {
+      "slug": "the-path",
+      "id": "cult-of-the-lamb:tarot:the-path",
+      "name": "The Path",
+      "source_tables": [
+        "tarot_cards"
+      ],
+      "data_id": 31,
+      "origin_kind": null,
+      "zh": {
+        "name": "道路",
+        "description": "移动速度增加至 1.25 倍",
+        "lore": "放逐恐惧！放逐疑虑！坚决前行。"
+      },
+      "provenance": [
+        {
+          "table": "tarot_cards",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 31,
+        "enum_member": "MovementSpeed",
+        "name_en": "The Path",
+        "name_zh": "道路",
+        "desc_en": "Increased movement speed by <color=#01D5A2>1.25x",
+        "desc_zh": "移动速度增加至 <color=#01D5A2>1.25 倍",
+        "lore_en": "Banish fear! Banish doubt! Move forth unhesitant.",
+        "lore_zh": "放逐恐惧！放逐疑虑！坚决前行。",
+        "icon_id": "Tarot_MovementSpeed",
+        "loc_key": "TarotCards/MovementSpeed/Name",
+        "icon_source": "WeaponCard.atlas#images/MovementSpeed",
+        "note": null
+      }
+    },
+    {
+      "slug": "divine-strength",
+      "id": "cult-of-the-lamb:tarot:divine-strength",
+      "name": "Divine Strength",
+      "source_tables": [
+        "tarot_cards"
+      ],
+      "data_id": 32,
+      "origin_kind": null,
+      "zh": {
+        "name": "神圣力量",
+        "description": "攻击速度增加至 1.25 倍",
+        "lore": "伟大众神的能量流经你体内。"
+      },
+      "provenance": [
+        {
+          "table": "tarot_cards",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 32,
+        "enum_member": "AttackRate",
+        "name_en": "Divine Strength",
+        "name_zh": "神圣力量",
+        "desc_en": "Attack rate increased by <color=#01D5A2>1.25x",
+        "desc_zh": "攻击速度增加至<color=#01D5A2> 1.25 倍",
+        "lore_en": "The vigour of the Great Ones course through you.",
+        "lore_zh": "伟大众神的能量流经你体内。",
+        "icon_id": "Tarot_MovementSpeed copy",
+        "loc_key": "TarotCards/AttackRate/Name",
+        "icon_source": "WeaponCard.atlas#images/MovementSpeed copy",
+        "note": "skin \"Trinkets/AttackRate\" 的 Card Front 图集路径为 images/MovementSpeed copy（与 skin 名不一致，游戏原始数据如此）"
+      }
+    },
+    {
+      "slug": "master-of-the-art",
+      "id": "cult-of-the-lamb:tarot:master-of-the-art",
+      "name": "Master of the Art",
+      "source_tables": [
+        "tarot_cards"
+      ],
+      "data_id": 33,
+      "origin_kind": null,
+      "zh": {
+        "name": "武艺宗师",
+        "description": "整体武器伤害增加至 1.2 倍",
+        "lore": "出击求快、狠、准。"
+      },
+      "provenance": [
+        {
+          "table": "tarot_cards",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 33,
+        "enum_member": "IncreasedDamage",
+        "name_en": "Master of the Art",
+        "name_zh": "武艺宗师",
+        "desc_en": "Overall weapon damage increased by <color=#01D5A2>1.2x",
+        "desc_zh": "整体武器伤害增加至 <color=#01D5A2>1.2 倍",
+        "lore_en": "Strike hard, strike fast, strike true.",
+        "lore_zh": "出击求快、狠、准。",
+        "icon_id": "Tarot_IncreasedDamage",
+        "loc_key": "TarotCards/IncreasedDamage/Name",
+        "icon_source": "WeaponCard.atlas#images/IncreasedDamage",
+        "note": null
+      }
+    },
+    {
+      "slug": "fervours-harvest",
+      "id": "cult-of-the-lamb:tarot:fervours-harvest",
+      "name": "Fervour's Harvest",
+      "source_tables": [
+        "tarot_cards"
+      ],
+      "data_id": 34,
+      "origin_kind": null,
+      "zh": {
+        "name": "热诚大丰收",
+        "description": "敌人将掉落 2 倍的热诚[[icon:icon_blackSoul]]",
+        "lore": "因为敌人的狂热而更加强大。"
+      },
+      "provenance": [
+        {
+          "table": "tarot_cards",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 34,
+        "enum_member": "IncreaseBlackSoulsDrop",
+        "name_en": "Fervour's Harvest",
+        "name_zh": "热诚大丰收",
+        "desc_en": "Enemies will drop <color=#01D5A2>2x</color> more Fervour <sprite name=\"icon_blackSoul\">",
+        "desc_zh": "敌人将掉落 <color=#01D5A2>2 倍</color>的热诚<sprite name=\"icon_blackSoul\">",
+        "lore_en": "Grow fat on the zeal of your foes.",
+        "lore_zh": "因为敌人的狂热而更加强大。",
+        "icon_id": "Tarot_IncreasedXP",
+        "loc_key": "TarotCards/IncreaseBlackSoulsDrop/Name",
+        "icon_source": "WeaponCard.atlas#images/IncreasedXP",
+        "note": "TarotCards.Skin(Card.IncreaseBlackSoulsDrop) 返回 \"Trinkets/IncreasedXP\"（skin 名与卡片名不同，游戏原始数据如此）"
+      }
+    },
+    {
+      "slug": "soul-snatcher",
+      "id": "cult-of-the-lamb:tarot:soul-snatcher",
+      "name": "Soul Snatcher",
+      "source_tables": [
+        "tarot_cards"
+      ],
+      "data_id": 35,
+      "origin_kind": null,
+      "zh": {
+        "name": "夺魂手",
+        "description": "击杀一名敌人时有 10% 的机率恢复生命值。",
+        "lore": "敌方损，我方得。"
+      },
+      "provenance": [
+        {
+          "table": "tarot_cards",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 35,
+        "enum_member": "HealChance",
+        "name_en": "Soul Snatcher",
+        "name_zh": "夺魂手",
+        "desc_en": "When killing an enemy, <color=#01D5A2>10%</color> chance of healing.",
+        "desc_zh": "击杀一名敌人时有 <color=#01D5A2>10%</color> 的机率恢复生命值。",
+        "lore_en": "One's loss is the gain of another.",
+        "lore_zh": "敌方损，我方得。",
+        "icon_id": "Tarot_HealChance",
+        "loc_key": "TarotCards/HealChance/Name",
+        "icon_source": "WeaponCard.atlas#images/HealChance",
+        "note": null
+      }
+    },
+    {
+      "slug": "shield-of-faith",
+      "id": "cult-of-the-lamb:tarot:shield-of-faith",
+      "name": "Shield of Faith",
+      "source_tables": [
+        "tarot_cards"
+      ],
+      "data_id": 36,
+      "origin_kind": null,
+      "zh": {
+        "name": "信仰之盾",
+        "description": "受到攻击时，有 10% 的机率使伤害无效。",
+        "lore": "在虔诚之中求得庇护。"
+      },
+      "provenance": [
+        {
+          "table": "tarot_cards",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 36,
+        "enum_member": "NegateDamageChance",
+        "name_en": "Shield of Faith",
+        "name_zh": "信仰之盾",
+        "desc_en": "When attacked, <color=#01D5A2>10%</color> chance of negating damage.",
+        "desc_zh": "受到攻击时，有 <color=#01D5A2>10%</color> 的机率使伤害无效。",
+        "lore_en": "Take refuge in your devotion.",
+        "lore_zh": "在虔诚之中求得庇护。",
+        "icon_id": "Tarot_NegateDamageChance",
+        "loc_key": "TarotCards/NegateDamageChance/Name",
+        "icon_source": "WeaponCard.atlas#images/NegateDamageChance",
+        "note": null
+      }
+    },
+    {
+      "slug": "the-bomb",
+      "id": "cult-of-the-lamb:tarot:the-bomb",
+      "name": "The Bomb",
+      "source_tables": [
+        "tarot_cards"
+      ],
+      "data_id": 37,
+      "origin_kind": null,
+      "zh": {
+        "name": "炸弹",
+        "description": "翻滚时放置一个爆裂物\n冷却时间 10 秒",
+        "lore": "所到之处，尽是杀戮。"
+      },
+      "provenance": [
+        {
+          "table": "tarot_cards",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 37,
+        "enum_member": "BombOnRoll",
+        "name_en": "The Bomb",
+        "name_zh": "炸弹",
+        "desc_en": "Drop an explosive when you roll. <br> <color=#01D5A2>10s</color> cooldown.",
+        "desc_zh": "翻滚时放置一个爆裂物<br>冷却时间 <color=#01D5A2>10 秒</color>",
+        "lore_en": "Leave carnage in your wake.",
+        "lore_zh": "所到之处，尽是杀戮。",
+        "icon_id": "Tarot_BombOnRoll",
+        "loc_key": "TarotCards/BombOnRoll/Name",
+        "icon_source": "WeaponCard.atlas#images/BombOnRoll",
+        "note": null
+      }
+    },
+    {
+      "slug": "ichor-earned",
+      "id": "cult-of-the-lamb:tarot:ichor-earned",
+      "name": "Ichor Earned",
+      "source_tables": [
+        "tarot_cards"
+      ],
+      "data_id": 38,
+      "origin_kind": null,
+      "zh": {
+        "name": "报以灵液",
+        "description": "被击中时掉落黑色神血。",
+        "lore": "谁胆敢取用众神的灵液？"
+      },
+      "provenance": [
+        {
+          "table": "tarot_cards",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 38,
+        "enum_member": "GoopOnDamaged",
+        "name_en": "Ichor Earned",
+        "name_zh": "报以灵液",
+        "desc_en": "Drop black Ichor on hit.",
+        "desc_zh": "被击中时掉落黑色神血。",
+        "lore_en": "Who dares draw the blood of Gods?",
+        "lore_zh": "谁胆敢取用众神的灵液？",
+        "icon_id": "Tarot_GoopOnDamaged",
+        "loc_key": "TarotCards/GoopOnDamaged/Name",
+        "icon_source": "WeaponCard.atlas#images/GoopOnDamaged",
+        "note": null
+      }
+    },
+    {
+      "slug": "ichor-lingered",
+      "id": "cult-of-the-lamb:tarot:ichor-lingered",
+      "name": "Ichor Lingered",
+      "source_tables": [
+        "tarot_cards"
+      ],
+      "data_id": 39,
+      "origin_kind": null,
+      "zh": {
+        "name": "灵液存续",
+        "description": "你翻滚时放置黑色神血\n冷却时间 10 秒。",
+        "lore": "敌人甚至不敢亵渎你的影子。"
+      },
+      "provenance": [
+        {
+          "table": "tarot_cards",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 39,
+        "enum_member": "GoopOnRoll",
+        "name_en": "Ichor Lingered",
+        "name_zh": "灵液存续",
+        "desc_en": "Drop black Ichor when you roll <br> <color=#01D5A2>10s</color> cooldown.",
+        "desc_zh": "你翻滚时放置黑色神血<br>冷却时间 <color=#01D5A2>10 秒</color>。",
+        "lore_en": "They dare not even step on your shadow.",
+        "lore_zh": "敌人甚至不敢亵渎你的影子。",
+        "icon_id": "Tarot_GoopOnRoll",
+        "loc_key": "TarotCards/GoopOnRoll/Name",
+        "icon_source": "WeaponCard.atlas#images/GoopOnRoll",
+        "note": null
+      }
+    },
+    {
+      "slug": "mithridatism",
+      "id": "cult-of-the-lamb:tarot:mithridatism",
+      "name": "Mithridatism",
+      "source_tables": [
+        "tarot_cards"
+      ],
+      "data_id": 40,
+      "origin_kind": null,
+      "zh": {
+        "name": "抗毒",
+        "description": "对毒免疫。",
+        "lore": "不再畏惧进入双唇的毒物。"
+      },
+      "provenance": [
+        {
+          "table": "tarot_cards",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 40,
+        "enum_member": "PoisonImmune",
+        "name_en": "Mithridatism",
+        "name_zh": "抗毒",
+        "desc_en": "Immune to poison.",
+        "desc_zh": "对毒免疫。",
+        "lore_en": "Fear naught that passes thine lips.",
+        "lore_zh": "不再畏惧进入双唇的毒物。",
+        "icon_id": "Tarot_PoisonImmune",
+        "loc_key": "TarotCards/PoisonImmune/Name",
+        "icon_source": "WeaponCard.atlas#images/PoisonImmune",
+        "note": null
+      }
+    },
+    {
+      "slug": "blazing-trail",
+      "id": "cult-of-the-lamb:tarot:blazing-trail",
+      "name": "Blazing Trail",
+      "source_tables": [
+        "tarot_cards"
+      ],
+      "data_id": 41,
+      "origin_kind": null,
+      "zh": {
+        "name": "开拓道路",
+        "description": "滚动击中敌人可造成伤害。",
+        "lore": "惩罚胆敢阻挠你去路者。"
+      },
+      "provenance": [
+        {
+          "table": "tarot_cards",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 41,
+        "enum_member": "DamageOnRoll",
+        "name_en": "Blazing Trail",
+        "name_zh": "开拓道路",
+        "desc_en": "Rolling into an enemy will damage them.",
+        "desc_zh": "滚动击中敌人可造成伤害。",
+        "lore_en": "Punish those who dare stand in your way.",
+        "lore_zh": "惩罚胆敢阻挠你去路者。",
+        "icon_id": "Tarot_DamageOnRoll",
+        "loc_key": "TarotCards/DamageOnRoll/Name",
+        "icon_source": "WeaponCard.atlas#images/DamageOnRoll",
+        "note": null
+      }
+    },
+    {
+      "slug": "fortunes-blessing",
+      "id": "cult-of-the-lamb:tarot:fortunes-blessing",
+      "name": "Fortune's Blessing",
+      "source_tables": [
+        "tarot_cards"
+      ],
+      "data_id": 42,
+      "origin_kind": null,
+      "zh": {
+        "name": "幸运女神的祝福",
+        "description": "恢复生命值时，恢复量加倍。",
+        "lore": "喔，获得祝福的役器啊，幸运女神赠礼于你。"
+      },
+      "provenance": [
+        {
+          "table": "tarot_cards",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 42,
+        "enum_member": "HealTwiceAmount",
+        "name_en": "Fortune's Blessing",
+        "name_zh": "幸运女神的祝福",
+        "desc_en": "Receive double the health when healing.",
+        "desc_zh": "恢复生命值时，恢复量加倍。",
+        "lore_en": "O, blessed vessel, Fortune bestows her gift unto thee.",
+        "lore_zh": "喔，获得祝福的役器啊，幸运女神赠礼于你。",
+        "icon_id": "Tarot_HealTwiceAmount",
+        "loc_key": "TarotCards/HealTwiceAmount/Name",
+        "icon_source": "WeaponCard.atlas#images/HealTwiceAmount",
+        "note": null
+      }
+    },
+    {
+      "slug": "divine-curse",
+      "id": "cult-of-the-lamb:tarot:divine-curse",
+      "name": "Divine Curse",
+      "source_tables": [
+        "tarot_cards"
+      ],
+      "data_id": 44,
+      "origin_kind": null,
+      "zh": {
+        "name": "神圣咒术",
+        "description": "咒术消耗的热诚[[icon:icon_blackSoul]]减少 25%",
+        "lore": "内在之井加深，力量成长。"
+      },
+      "provenance": [
+        {
+          "table": "tarot_cards",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 44,
+        "enum_member": "AmmoEfficient",
+        "name_en": "Divine Curse",
+        "name_zh": "神圣咒术",
+        "desc_en": "Curses consume <color=#01D5A2>25%</color> less Fervour <sprite name=\"icon_blackSoul\">",
+        "desc_zh": "咒术消耗的热诚<sprite name=\"icon_blackSoul\">减少<color=#01D5A2> 25%</color>",
+        "lore_en": "The well within deepens, the power grows.",
+        "lore_zh": "内在之井加深，力量成长。",
+        "icon_id": "Tarot_AmmoEfficient",
+        "loc_key": "TarotCards/AmmoEfficient/Name",
+        "icon_source": "WeaponCard.atlas#images/AmmoEfficient",
+        "note": "图集区域 AmmoEfficient 同时被 Sword 的 Card Front 引用（共用同一张图）"
+      }
+    },
+    {
+      "slug": "strength-from-within",
+      "id": "cult-of-the-lamb:tarot:strength-from-within",
+      "name": "Strength from Within",
+      "source_tables": [
+        "tarot_cards"
+      ],
+      "data_id": 45,
+      "origin_kind": null,
+      "zh": {
+        "name": "内在之力",
+        "description": "热诚[[icon:icon_blackSoul]]会随着时间缓慢恢复\n冷却时间 2.5 秒",
+        "lore": "反省自身的恶意企图。"
+      },
+      "provenance": [
+        {
+          "table": "tarot_cards",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 45,
+        "enum_member": "BlackSoulAutoRecharge",
+        "name_en": "Strength from Within",
+        "name_zh": "内在之力",
+        "desc_en": "Fervour <sprite name=\"icon_blackSoul\"> will slowly replenish over time <br> <color=#01D5A2>2.5s</color> cooldown",
+        "desc_zh": "热诚<sprite name=\"icon_blackSoul\">会随着时间缓慢恢复<br>冷却时间 <color=#01D5A2>2.5 秒</color>",
+        "lore_en": "Meditate on your malicious intent.",
+        "lore_zh": "反省自身的恶意企图。",
+        "icon_id": "Tarot_BlackSoulAutoRecharge",
+        "loc_key": "TarotCards/BlackSoulAutoRecharge/Name",
+        "icon_source": "WeaponCard.atlas#images/BlackSoulAutoRecharge",
+        "note": null
+      }
+    },
+    {
+      "slug": "strength-from-without",
+      "id": "cult-of-the-lamb:tarot:strength-from-without",
+      "name": "Strength from Without",
+      "source_tables": [
+        "tarot_cards"
+      ],
+      "data_id": 46,
+      "origin_kind": null,
+      "zh": {
+        "name": "外在之力",
+        "description": "受到攻击时获得 5 点热诚[[icon:icon_blackSoul]]",
+        "lore": "杀不死你的将使你更加强大。"
+      },
+      "provenance": [
+        {
+          "table": "tarot_cards",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 46,
+        "enum_member": "BlackSoulOnDamage",
+        "name_en": "Strength from Without",
+        "name_zh": "外在之力",
+        "desc_en": "Receive <color=#01D5A2>5</color> Fervour <sprite name=\"icon_blackSoul\"> when hit.",
+        "desc_zh": "受到攻击时获得 <color=#01D5A2>5</color> 点热诚<sprite name=\"icon_blackSoul\">",
+        "lore_en": "What doesn't kill you makes you stronger.",
+        "lore_zh": "杀不死你的将使你更加强大。",
+        "icon_id": "Tarot_BlackSoulOnDamage",
+        "loc_key": "TarotCards/BlackSoulOnDamage/Name",
+        "icon_source": "WeaponCard.atlas#images/BlackSoulOnDamage",
+        "note": null
+      }
+    },
+    {
+      "slug": "neptunes-curse",
+      "id": "cult-of-the-lamb:tarot:neptunes-curse",
+      "name": "Neptune’s Curse",
+      "source_tables": [
+        "tarot_cards"
+      ],
+      "data_id": 47,
+      "origin_kind": null,
+      "zh": {
+        "name": "海神咒术",
+        "description": "敌人有一定机率掉落鱼类。",
+        "lore": "让敌人葬身鱼腹。"
+      },
+      "provenance": [
+        {
+          "table": "tarot_cards",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 47,
+        "enum_member": "NeptunesCurse",
+        "name_en": "Neptune’s Curse",
+        "name_zh": "海神咒术",
+        "desc_en": "Enemies have a chance to drop a fish.",
+        "desc_zh": "敌人有一定机率掉落鱼类。",
+        "lore_en": "Send 'em to sleep with the fishes.",
+        "lore_zh": "让敌人葬身鱼腹。",
+        "icon_id": "Tarot_NeptunesCurse",
+        "loc_key": "TarotCards/NeptunesCurse/Name",
+        "icon_source": "WeaponCard.atlas#images/NeptunesCurse",
+        "note": null
+      }
+    },
+    {
+      "slug": "rabbits-foot",
+      "id": "cult-of-the-lamb:tarot:rabbits-foot",
+      "name": "Rabbits Foot",
+      "source_tables": [
+        "tarot_cards"
+      ],
+      "data_id": 48,
+      "origin_kind": null,
+      "zh": {
+        "name": "兔脚",
+        "description": "增加更丰厚宝箱的出现机率。",
+        "lore": "感觉带有好运……又柔又软。"
+      },
+      "provenance": [
+        {
+          "table": "tarot_cards",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 48,
+        "enum_member": "RabbitFoot",
+        "name_en": "Rabbits Foot",
+        "name_zh": "兔脚",
+        "desc_en": "Increases chance to spawn better chests.",
+        "desc_zh": "增加更丰厚宝箱的出现机率。",
+        "lore_en": "Feels lucky... and fluffy.",
+        "lore_zh": "感觉带有好运……又柔又软。",
+        "icon_id": "Tarot_RabbitsFoot",
+        "loc_key": "TarotCards/RabbitFoot/Name",
+        "icon_source": "WeaponCard.atlas#images/RabbitsFoot",
+        "note": "skin \"Trinkets/RabbitFoot\" 的 Card Front 图集路径为 images/RabbitsFoot（与 skin 名不一致，游戏原始数据如此）"
+      }
+    },
+    {
+      "slug": "sacred-treatment",
+      "id": "cult-of-the-lamb:tarot:sacred-treatment",
+      "name": "Sacred Treatment",
+      "source_tables": [
+        "tarot_cards"
+      ],
+      "data_id": 50,
+      "origin_kind": null,
+      "zh": {
+        "name": "神圣治疗",
+        "description": "消耗所有热诚，换得半颗红心。",
+        "lore": "仅少数人能展现如此力量。"
+      },
+      "provenance": [
+        {
+          "table": "tarot_cards",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 50,
+        "enum_member": "HoldToHeal",
+        "name_en": "Sacred Treatment",
+        "name_zh": "神圣治疗",
+        "desc_en": "Drain all Fervour in exchange for half a heart.",
+        "desc_zh": "消耗所有热诚，换得半颗红心。",
+        "lore_en": "Only few can yield such power.",
+        "lore_zh": "仅少数人能展现如此力量。",
+        "icon_id": "Tarot_Card_Trinket_HoldToHeal",
+        "loc_key": "TarotCards/HoldToHeal/Name",
+        "icon_source": "WeaponCard.atlas#images/Card_Trinket_HoldToHeal",
+        "note": null
+      }
+    },
+    {
+      "slug": "the-collector",
+      "id": "cult-of-the-lamb:tarot:the-collector",
+      "name": "The Collector",
+      "source_tables": [
+        "tarot_cards"
+      ],
+      "data_id": 51,
+      "origin_kind": null,
+      "zh": {
+        "name": "收藏家",
+        "description": "圣物出现的机率增加。",
+        "lore": "有什么古代神物还留存着？"
+      },
+      "provenance": [
+        {
+          "table": "tarot_cards",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 51,
+        "enum_member": "MoreRelics",
+        "name_en": "The Collector",
+        "name_zh": "收藏家",
+        "desc_en": "Higher chance of Relics spawning.",
+        "desc_zh": "圣物出现的机率增加。",
+        "lore_en": "What ancient artifacts still remain?",
+        "lore_zh": "有什么古代神物还留存着？",
+        "icon_id": "Tarot_MoreRelics",
+        "loc_key": "TarotCards/MoreRelics/Name",
+        "icon_source": "WeaponCard.atlas#images/MoreRelics",
+        "note": null
+      }
+    },
+    {
+      "slug": "kin-of-turua",
+      "id": "cult-of-the-lamb:tarot:kin-of-turua",
+      "name": "Kin of Turua",
+      "source_tables": [
+        "tarot_cards"
+      ],
+      "data_id": 52,
+      "origin_kind": null,
+      "zh": {
+        "name": "图卢阿之族",
+        "description": "受到攻击时，形成一只触手，对碰触到的敌人造成伤害。",
+        "lore": "一族之长会保护同族。"
+      },
+      "provenance": [
+        {
+          "table": "tarot_cards",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 52,
+        "enum_member": "TentacleOnDamaged",
+        "name_en": "Kin of Turua",
+        "name_zh": "图卢阿之族",
+        "desc_en": "When hit, spawn a tentacle that damages enemies on contact.",
+        "desc_zh": "受到攻击时，形成一只触手，对碰触到的敌人造成伤害。",
+        "lore_en": "A patriach protects his own.",
+        "lore_zh": "一族之长会保护同族。",
+        "icon_id": "Tarot_TentacleOnDamaged",
+        "loc_key": "TarotCards/TentacleOnDamaged/Name",
+        "icon_source": "WeaponCard.atlas#images/TentacleOnDamaged",
+        "note": "图集区域 TentacleOnDamaged 同时被 Tentacles 的 Card Front 引用（共用同一张图）"
+      }
+    },
+    {
+      "slug": "godly-moment",
+      "id": "cult-of-the-lamb:tarot:godly-moment",
+      "name": "Godly Moment",
+      "source_tables": [
+        "tarot_cards"
+      ],
+      "data_id": 53,
+      "origin_kind": null,
+      "zh": {
+        "name": "片刻神迹",
+        "description": "每个房间开始时，短暂无敌。",
+        "lore": "感受片刻的神圣。"
+      },
+      "provenance": [
+        {
+          "table": "tarot_cards",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 53,
+        "enum_member": "InvincibilityPerRoom",
+        "name_en": "Godly Moment",
+        "name_zh": "片刻神迹",
+        "desc_en": "Begin each room with a brief moment of invincibility.",
+        "desc_zh": "每个房间开始时，短暂无敌。",
+        "lore_en": "Taste, for a moment, sanctitude.",
+        "lore_zh": "感受片刻的神圣。",
+        "icon_id": "Tarot_InvincibilityPerRoom",
+        "loc_key": "TarotCards/InvincibilityPerRoom/Name",
+        "icon_source": "WeaponCard.atlas#images/InvincibilityPerRoom",
+        "note": "图集区域 InvincibilityPerRoom 同时被 InvincibleWhileHealing 的 Card Front 引用（共用同一张图）"
+      }
+    },
+    {
+      "slug": "retribution",
+      "id": "cult-of-the-lamb:tarot:retribution",
+      "name": "Retribution",
+      "source_tables": [
+        "tarot_cards"
+      ],
+      "data_id": 54,
+      "origin_kind": null,
+      "zh": {
+        "name": "报复",
+        "description": "受到攻击时，掉落一颗对敌人造成伤害的炸弹。",
+        "lore": "以眼还眼"
+      },
+      "provenance": [
+        {
+          "table": "tarot_cards",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 54,
+        "enum_member": "BombOnDamaged",
+        "name_en": "Retribution",
+        "name_zh": "报复",
+        "desc_en": "Drop a friendly bomb when hit.",
+        "desc_zh": "受到攻击时，掉落一颗对敌人造成伤害的炸弹。",
+        "lore_en": "An eye for an eye.",
+        "lore_zh": "以眼还眼",
+        "icon_id": "Tarot_BombOnDamaged",
+        "loc_key": "TarotCards/BombOnDamaged/Name",
+        "icon_source": "WeaponCard.atlas#images/BombOnDamaged",
+        "note": null
+      }
+    },
+    {
+      "slug": "the-intangible",
+      "id": "cult-of-the-lamb:tarot:the-intangible",
+      "name": "The Intangible",
+      "source_tables": [
+        "tarot_cards"
+      ],
+      "data_id": 55,
+      "origin_kind": null,
+      "zh": {
+        "name": "虚幻无形",
+        "description": "环境中的陷阱不会造成伤害。",
+        "lore": "尘世障碍皆是空。"
+      },
+      "provenance": [
+        {
+          "table": "tarot_cards",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 55,
+        "enum_member": "ImmuneToTraps",
+        "name_en": "The Intangible",
+        "name_zh": "虚幻无形",
+        "desc_en": "Environmental traps cause no damage.",
+        "desc_zh": "环境中的陷阱不会造成伤害。",
+        "lore_en": "Earthly barriers mean naught.",
+        "lore_zh": "尘世障碍皆是空。",
+        "icon_id": "Tarot_ImmuneToTraps",
+        "loc_key": "TarotCards/ImmuneToTraps/Name",
+        "icon_source": "WeaponCard.atlas#images/ImmuneToTraps",
+        "note": null
+      }
+    },
+    {
+      "slug": "wraiths-will",
+      "id": "cult-of-the-lamb:tarot:wraiths-will",
+      "name": "Wraith's Will",
+      "source_tables": [
+        "tarot_cards"
+      ],
+      "data_id": 57,
+      "origin_kind": null,
+      "zh": {
+        "name": "鬼魂的意志",
+        "description": "碰触可以破坏的岩石时加以摧毁。",
+        "lore": "在你之下的土地破裂。"
+      },
+      "provenance": [
+        {
+          "table": "tarot_cards",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 57,
+        "enum_member": "WalkThroughBlocks",
+        "name_en": "Wraith's Will",
+        "name_zh": "鬼魂的意志",
+        "desc_en": "Destroy breakable rocks on touch.",
+        "desc_zh": "碰触可以破坏的岩石时加以摧毁。",
+        "lore_en": "The earth fractures beneath you.",
+        "lore_zh": "在你之下的土地破裂。",
+        "icon_id": "Tarot_WalkThroughBlocks",
+        "loc_key": "TarotCards/WalkThroughBlocks/Name",
+        "icon_source": "WeaponCard.atlas#images/WalkThroughBlocks",
+        "note": null
+      }
+    },
+    {
+      "slug": "consecrated-oil-of-renewal",
+      "id": "cult-of-the-lamb:tarot:consecrated-oil-of-renewal",
+      "name": "Consecrated Oil of Renewal",
+      "source_tables": [
+        "tarot_cards"
+      ],
+      "data_id": 58,
+      "origin_kind": null,
+      "zh": {
+        "name": "圣化恢复油",
+        "description": "圣物蓄能速度增加至 1.25 倍。",
+        "lore": "涂油，焕然一新。"
+      },
+      "provenance": [
+        {
+          "table": "tarot_cards",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 58,
+        "enum_member": "DecreaseRelicCharge",
+        "name_en": "Consecrated Oil of Renewal",
+        "name_zh": "圣化恢复油",
+        "desc_en": "Relics charge <color=#01D5A2>1.25x</color> as fast.",
+        "desc_zh": "圣物蓄能速度增加至 <color=#01D5A2>1.25 倍</color>。",
+        "lore_en": "Annoint and be renewed.",
+        "lore_zh": "涂油，焕然一新。",
+        "icon_id": "Tarot_DecreaseRelicCharge",
+        "loc_key": "TarotCards/DecreaseRelicCharge/Name",
+        "icon_source": "WeaponCard.atlas#images/DecreaseRelicCharge",
+        "note": null
+      }
+    },
+    {
+      "slug": "the-reaching-tree",
+      "id": "cult-of-the-lamb:tarot:the-reaching-tree",
+      "name": "The Reaching Tree",
+      "source_tables": [
+        "tarot_cards"
+      ],
+      "data_id": 59,
+      "origin_kind": null,
+      "zh": {
+        "name": "延伸之树",
+        "description": "移至冒险地图上一排房间的其中一间。",
+        "lore": "树枝或树根刻画出一条条道路。"
+      },
+      "provenance": [
+        {
+          "table": "tarot_cards",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 59,
+        "enum_member": "AdventureMapFreedom",
+        "name_en": "The Reaching Tree",
+        "name_zh": "延伸之树",
+        "desc_en": "Travel to any chamber in a row of the adventure map.",
+        "desc_zh": "移至冒险地图上一排房间的其中一间。",
+        "lore_en": "Any path carved by branch or root.",
+        "lore_zh": "树枝或树根刻画出一条条道路。",
+        "icon_id": "Tarot_Tree",
+        "loc_key": "TarotCards/AdventureMapFreedom/Name",
+        "icon_source": "WeaponCard.atlas#images/Tree",
+        "note": "TarotCards.Skin(Card.AdventureMapFreedom) 返回 \"Trinkets/Tree\"（skin 名与卡片名不同，游戏原始数据如此）"
+      }
+    },
+    {
+      "slug": "spirit-salvager",
+      "id": "cult-of-the-lamb:tarot:spirit-salvager",
+      "name": "Spirit Salvager",
+      "source_tables": [
+        "tarot_cards"
+      ],
+      "data_id": 60,
+      "origin_kind": null,
+      "zh": {
+        "name": "灵魂挽救者",
+        "description": "回收任何武器或咒术，获得半颗蓝心 [[icon:icon_HalfBlueHeart]]",
+        "lore": "平息暴力，富强回归。"
+      },
+      "provenance": [
+        {
+          "table": "tarot_cards",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 60,
+        "enum_member": "Recycle",
+        "name_en": "Spirit Salvager",
+        "name_zh": "灵魂挽救者",
+        "desc_en": "Recycle any Weapon or Curse to gain half a Blue Heart <sprite name=\"icon_HalfBlueHeart\">",
+        "desc_zh": "回收任何武器或咒术，获得半颗蓝心 <sprite name=\"icon_HalfBlueHeart\">",
+        "lore_en": "Violence abated, enrichment returned.",
+        "lore_zh": "平息暴力，富强回归。",
+        "icon_id": "Tarot_Recycle",
+        "loc_key": "TarotCards/Recycle/Name",
+        "icon_source": "WeaponCard.atlas#images/Recycle",
+        "note": null
+      }
+    },
+    {
+      "slug": "blind-wrath",
+      "id": "cult-of-the-lamb:tarot:blind-wrath",
+      "name": "Blind Wrath",
+      "source_tables": [
+        "tarot_cards"
+      ],
+      "data_id": 61,
+      "origin_kind": null,
+      "zh": {
+        "name": "盲目盛怒",
+        "description": "受到攻击时，闪电会随机击中一个敌人。",
+        "lore": "痛苦招致惩罚。"
+      },
+      "provenance": [
+        {
+          "table": "tarot_cards",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 61,
+        "enum_member": "StrikeBack",
+        "name_en": "Blind Wrath",
+        "name_zh": "盲目盛怒",
+        "desc_en": "When hit, a random enemy will be struck by lightning.",
+        "desc_zh": "受到攻击时，闪电会随机击中一个敌人。",
+        "lore_en": "Pain prompts punishment.",
+        "lore_zh": "痛苦招致惩罚。",
+        "icon_id": "Tarot_StrikeBack",
+        "loc_key": "TarotCards/StrikeBack/Name",
+        "icon_source": "WeaponCard.atlas#images/StrikeBack",
+        "note": null
+      }
+    },
+    {
+      "slug": "the-vanquisher",
+      "id": "cult-of-the-lamb:tarot:the-vanquisher",
+      "name": "The Vanquisher",
+      "source_tables": [
+        "tarot_cards"
+      ],
+      "data_id": 62,
+      "origin_kind": null,
+      "zh": {
+        "name": "征服者",
+        "description": "击杀一名敌人后有 10% 的几率以闪电随机击中一名敌人。",
+        "lore": "无情围攻。"
+      },
+      "provenance": [
+        {
+          "table": "tarot_cards",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 62,
+        "enum_member": "SurpriseAttack",
+        "name_en": "The Vanquisher",
+        "name_zh": "征服者",
+        "desc_en": "When an enemy is killed, <color=#01D5A2>10%</color> chance of striking a random enemy with lightning.",
+        "desc_zh": "击杀一名敌人后有 <color=#01D5A2>10%</color> 的几率以闪电随机击中一名敌人。",
+        "lore_en": "A siege unrelenting.",
+        "lore_zh": "无情围攻。",
+        "icon_id": "Tarot_SurpriseAttack",
+        "loc_key": "TarotCards/SurpriseAttack/Name",
+        "icon_source": "WeaponCard.atlas#images/SurpriseAttack",
+        "note": null
+      }
+    },
+    {
+      "slug": "usurper-blessed",
+      "id": "cult-of-the-lamb:tarot:usurper-blessed",
+      "name": "Usurper Blessed",
+      "source_tables": [
+        "tarot_cards"
+      ],
+      "data_id": 63,
+      "origin_kind": null,
+      "zh": {
+        "name": "受祝福的篡位者",
+        "description": "进入头目所在房间时，完全恢复生命值。",
+        "lore": "听啊！时代的终结者，幸运女神之子！"
+      },
+      "provenance": [
+        {
+          "table": "tarot_cards",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 63,
+        "enum_member": "BossHeal",
+        "name_en": "Usurper Blessed",
+        "name_zh": "受祝福的篡位者",
+        "desc_en": "Heal fully when entering a boss room.",
+        "desc_zh": "进入头目所在房间时，完全恢复生命值。",
+        "lore_en": "Hark! Ender of eras, child of fortune!",
+        "lore_zh": "听啊！时代的终结者，幸运女神之子！",
+        "icon_id": "Tarot_BossHeal",
+        "loc_key": "TarotCards/BossHeal/Name",
+        "icon_source": "WeaponCard.atlas#images/BossHeal",
+        "note": null
+      }
+    },
+    {
+      "slug": "order-of-purity",
+      "id": "cult-of-the-lamb:tarot:order-of-purity",
+      "name": "Order of Purity",
+      "source_tables": [
+        "tarot_cards"
+      ],
+      "data_id": 64,
+      "origin_kind": null,
+      "zh": {
+        "name": "纯洁之令",
+        "description": "移除受诅咒圣物与塔罗牌的负面效果。",
+        "lore": "净化之词，以低声与高喊传达。"
+      },
+      "provenance": [
+        {
+          "table": "tarot_cards",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 64,
+        "enum_member": "NoCorruption",
+        "name_en": "Order of Purity",
+        "name_zh": "纯洁之令",
+        "desc_en": "Removes the negative effects from corrupted Relics and Tarot Cards.",
+        "desc_zh": "移除受诅咒圣物与塔罗牌的负面效果。",
+        "lore_en": "Words of cleansing, whispered and roared.",
+        "lore_zh": "净化之词，以低声与高喊传达。",
+        "icon_id": "Tarot_NoCorruption",
+        "loc_key": "TarotCards/NoCorruption/Name",
+        "icon_source": "WeaponCard.atlas#images/NoCorruption",
+        "note": null
+      }
+    },
+    {
+      "slug": "temptations-fate",
+      "id": "cult-of-the-lamb:tarot:temptations-fate",
+      "name": "Temptation's Fate",
+      "source_tables": [
+        "tarot_cards"
+      ],
+      "data_id": 65,
+      "origin_kind": null,
+      "zh": {
+        "name": "诱惑的命运",
+        "description": "敌人有 10% 的几率掉落罪孽 [[icon:icon_SinDoctrine]]",
+        "lore": "人皆有罪，无人无罪。"
+      },
+      "provenance": [
+        {
+          "table": "tarot_cards",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 65,
+        "enum_member": "Sin",
+        "name_en": "Temptation's Fate",
+        "name_zh": "诱惑的命运",
+        "desc_en": "<color=#01D5A2>10%</color> chance of enemies dropping Sin <sprite name=\"icon_SinDoctrine\">",
+        "desc_zh": "敌人有 <color=#01D5A2>10%</color> 的几率掉落罪孽 <sprite name=\"icon_SinDoctrine\">",
+        "lore_en": "None are without sin; no, not one.",
+        "lore_zh": "人皆有罪，无人无罪。",
+        "icon_id": "Tarot_Sin",
+        "loc_key": "TarotCards/Sin/Name",
+        "icon_source": "WeaponCard.atlas#images/Sin",
+        "note": null
+      }
+    },
+    {
+      "slug": "favourable-winds",
+      "id": "cult-of-the-lamb:tarot:favourable-winds",
+      "name": "Favourable Winds",
+      "source_tables": [
+        "tarot_cards"
+      ],
+      "data_id": 68,
+      "origin_kind": null,
+      "zh": {
+        "name": "一帆风顺",
+        "description": "在冒险地图上向前移动 (2) 排。",
+        "lore": "愿命运替你扬帆。"
+      },
+      "provenance": [
+        {
+          "table": "tarot_cards",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 68,
+        "enum_member": "ExtraMove",
+        "name_en": "Favourable Winds",
+        "name_zh": "一帆风顺",
+        "desc_en": "Move 2 rows forward on the adventure map.",
+        "desc_zh": "在冒险地图上向前移动 (2) 排。",
+        "lore_en": "May fate fill your sails.",
+        "lore_zh": "愿命运替你扬帆。",
+        "icon_id": "Tarot_Ship",
+        "loc_key": "TarotCards/ExtraMove/Name",
+        "icon_source": "WeaponCard.atlas#images/Ship",
+        "note": "TarotCards.Skin(Card.ExtraMove) 返回 \"Trinkets/Ship\"（skin 名与卡片名不同，游戏原始数据如此）"
+      }
+    },
+    {
+      "slug": "the-labyrinth",
+      "id": "cult-of-the-lamb:tarot:the-labyrinth",
+      "name": "The Labyrinth",
+      "source_tables": [
+        "tarot_cards"
+      ],
+      "data_id": 69,
+      "origin_kind": null,
+      "zh": {
+        "name": "迷宫",
+        "description": "选择一个房间使其随机改变，在冒险地图上的每一排仅限使用一次。",
+        "lore": "让时机引领你吧。"
+      },
+      "provenance": [
+        {
+          "table": "tarot_cards",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 69,
+        "enum_member": "ShuffleNode",
+        "name_en": "The Labyrinth",
+        "name_zh": "迷宫",
+        "desc_en": "Once per row on the adventure map, shuffle any chamber of your choosing.",
+        "desc_zh": "选择一个房间使其随机改变，在冒险地图上的每一排仅限使用一次。",
+        "lore_en": "Allow chance to be your guide.",
+        "lore_zh": "让时机引领你吧。",
+        "icon_id": "Tarot_Maze",
+        "loc_key": "TarotCards/ShuffleNode/Name",
+        "icon_source": "WeaponCard.atlas#images/Maze",
+        "note": "TarotCards.Skin(Card.ShuffleNode) 返回 \"Trinkets/Maze\"（skin 名与卡片名不同，游戏原始数据如此）"
+      }
+    },
+    {
+      "slug": "reckoning",
+      "id": "cult-of-the-lamb:tarot:reckoning",
+      "name": "Reckoning",
+      "source_tables": [
+        "tarot_cards"
+      ],
+      "data_id": 70,
+      "origin_kind": null,
+      "zh": {
+        "name": "算计",
+        "description": "{0}，{1}",
+        "lore": "风险会追随奖赏的步伐。"
+      },
+      "provenance": [
+        {
+          "table": "tarot_cards",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 70,
+        "enum_member": "CorruptedBombsAndHealth",
+        "name_en": "Reckoning",
+        "name_zh": "算计",
+        "desc_en": "{0}, {1}",
+        "desc_zh": "{0}，{1}",
+        "lore_en": "Risk pursues the heels of reward.",
+        "lore_zh": "风险会追随奖赏的步伐。",
+        "icon_id": "Tarot_corrupted_Corrupted_BombHealth",
+        "loc_key": "TarotCards/CorruptedBombsAndHealth/Name",
+        "icon_source": "WeaponCard.atlas#images/corrupted/Corrupted_BombHealth",
+        "note": "skin \"Trinkets/CorruptedBombsAndHealth\" 的 Card Front 图集路径为 images/corrupted/Corrupted_BombHealth（与 skin 名不一致，游戏原始数据如此）"
+      }
+    },
+    {
+      "slug": "mortal-oath",
+      "id": "cult-of-the-lamb:tarot:mortal-oath",
+      "name": "Mortal Oath",
+      "source_tables": [
+        "tarot_cards"
+      ],
+      "data_id": 71,
+      "origin_kind": null,
+      "zh": {
+        "name": "肉身誓言",
+        "description": "{0}，{1}",
+        "lore": "行于世俗之中。"
+      },
+      "provenance": [
+        {
+          "table": "tarot_cards",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 71,
+        "enum_member": "CorruptedHeavy",
+        "name_en": "Mortal Oath",
+        "name_zh": "肉身誓言",
+        "desc_en": "{0}, {1}",
+        "desc_zh": "{0}，{1}",
+        "lore_en": "Walk amongst the mundane.",
+        "lore_zh": "行于世俗之中。",
+        "icon_id": "Tarot_corrupted_Corrupted_heavy_",
+        "loc_key": "TarotCards/CorruptedHeavy/Name",
+        "icon_source": "WeaponCard.atlas#images/corrupted/Corrupted_heavy_",
+        "note": null
+      }
+    },
+    {
+      "slug": "blighted-core",
+      "id": "cult-of-the-lamb:tarot:blighted-core",
+      "name": "Blighted Core",
+      "source_tables": [
+        "tarot_cards"
+      ],
+      "data_id": 72,
+      "origin_kind": null,
+      "zh": {
+        "name": "病入核心",
+        "description": "{0}，{1}",
+        "lore": "人人皆感受到你的痛苦。"
+      },
+      "provenance": [
+        {
+          "table": "tarot_cards",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 72,
+        "enum_member": "CorruptedTradeOff",
+        "name_en": "Blighted Core",
+        "name_zh": "病入核心",
+        "desc_en": "{0}, {1}",
+        "desc_zh": "{0}，{1}",
+        "lore_en": "Your own pain, felt by all.",
+        "lore_zh": "人人皆感受到你的痛苦。",
+        "icon_id": "Tarot_corrupted_Corrupted_tradeOff",
+        "loc_key": "TarotCards/CorruptedTradeOff/Name",
+        "icon_source": "WeaponCard.atlas#images/corrupted/Corrupted_tradeOff",
+        "note": null
+      }
+    },
+    {
+      "slug": "the-loathed",
+      "id": "cult-of-the-lamb:tarot:the-loathed",
+      "name": "The Loathed",
+      "source_tables": [
+        "tarot_cards"
+      ],
+      "data_id": 73,
+      "origin_kind": null,
+      "zh": {
+        "name": "受憎恶者",
+        "description": "{0}，{1}",
+        "lore": "曾经有爱之处，憎恨最深。"
+      },
+      "provenance": [
+        {
+          "table": "tarot_cards",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 73,
+        "enum_member": "CorruptedBlackHeartForRelic",
+        "name_en": "The Loathed",
+        "name_zh": "受憎恶者",
+        "desc_en": "{0}, {1}",
+        "desc_zh": "{0}，{1}",
+        "lore_en": "Hate runs deepest where love once flowed.",
+        "lore_zh": "曾经有爱之处，憎恨最深。",
+        "icon_id": "Tarot_corrupted_Corrupted_blackheartRelics",
+        "loc_key": "TarotCards/CorruptedBlackHeartForRelic/Name",
+        "icon_source": "WeaponCard.atlas#images/corrupted/Corrupted_blackheartRelics",
+        "note": "skin \"Trinkets/CorruptedBlackHeartForRelic\" 的 Card Front 图集路径为 images/corrupted/Corrupted_blackheartRelics（与 skin 名不一致，游戏原始数据如此）"
+      }
+    },
+    {
+      "slug": "the-hoarder",
+      "id": "cult-of-the-lamb:tarot:the-hoarder",
+      "name": "The Hoarder",
+      "source_tables": [
+        "tarot_cards"
+      ],
+      "data_id": 74,
+      "origin_kind": null,
+      "zh": {
+        "name": "囤积成性",
+        "description": "{0}，{1}",
+        "lore": "别放手，别放手，别放手。"
+      },
+      "provenance": [
+        {
+          "table": "tarot_cards",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 74,
+        "enum_member": "CorruptedHealForRelic",
+        "name_en": "The Hoarder",
+        "name_zh": "囤积成性",
+        "desc_en": "{0}, {1}",
+        "desc_zh": "{0}，{1}",
+        "lore_en": "Hold on, hold on, hold on.",
+        "lore_zh": "别放手，别放手，别放手。",
+        "icon_id": "Tarot_corrupted_Corrupted_healForRelic",
+        "loc_key": "TarotCards/CorruptedHealForRelic/Name",
+        "icon_source": "WeaponCard.atlas#images/corrupted/Corrupted_healForRelic",
+        "note": null
+      }
+    },
+    {
+      "slug": "renegade-victorious",
+      "id": "cult-of-the-lamb:tarot:renegade-victorious",
+      "name": "Renegade Victorious",
+      "source_tables": [
+        "tarot_cards"
+      ],
+      "data_id": 75,
+      "origin_kind": null,
+      "zh": {
+        "name": "反叛者获胜",
+        "description": "{0}，{1}",
+        "lore": "此生被消灭者将在来生胜利。"
+      },
+      "provenance": [
+        {
+          "table": "tarot_cards",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 75,
+        "enum_member": "CorruptedFullCorruption",
+        "name_en": "Renegade Victorious",
+        "name_zh": "反叛者获胜",
+        "desc_en": "{0}, {1}",
+        "desc_zh": "{0}，{1}",
+        "lore_en": "Those vanquished in this life shall triumph in the next.",
+        "lore_zh": "此生被消灭者将在来生胜利。",
+        "icon_id": "Tarot_FullCorruption",
+        "loc_key": "TarotCards/CorruptedFullCorruption/Name",
+        "icon_source": "WeaponCard.atlas#images/FullCorruption",
+        "note": null
+      }
+    },
+    {
+      "slug": "poison-taster",
+      "id": "cult-of-the-lamb:tarot:poison-taster",
+      "name": "Poison Taster",
+      "source_tables": [
+        "tarot_cards"
+      ],
+      "data_id": 76,
+      "origin_kind": null,
+      "zh": {
+        "name": "试毒者",
+        "description": "{0}，{1}",
+        "lore": "生命皆有价。"
+      },
+      "provenance": [
+        {
+          "table": "tarot_cards",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 76,
+        "enum_member": "CorruptedPoisonCoins",
+        "name_en": "Poison Taster",
+        "name_zh": "试毒者",
+        "desc_en": "{0}, {1}",
+        "desc_zh": "{0}，{1}",
+        "lore_en": "Every life has a price.",
+        "lore_zh": "生命皆有价。",
+        "icon_id": "Tarot_PoisonCoins",
+        "loc_key": "TarotCards/CorruptedPoisonCoins/Name",
+        "icon_source": "WeaponCard.atlas#images/PoisonCoins",
+        "note": null
+      }
+    },
+    {
+      "slug": "sullied-oil",
+      "id": "cult-of-the-lamb:tarot:sullied-oil",
+      "name": "Sullied Oil",
+      "source_tables": [
+        "tarot_cards"
+      ],
+      "data_id": 77,
+      "origin_kind": null,
+      "zh": {
+        "name": "污油",
+        "description": "{0}，{1}",
+        "lore": "汲取自堕落之井。"
+      },
+      "provenance": [
+        {
+          "table": "tarot_cards",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 77,
+        "enum_member": "CorruptedRelicCharge",
+        "name_en": "Sullied Oil",
+        "name_zh": "污油",
+        "desc_en": "{0}, {1}",
+        "desc_zh": "{0}，{1}",
+        "lore_en": "Drawn from a well of corruption.",
+        "lore_zh": "汲取自堕落之井。",
+        "icon_id": "Tarot_RelicCharge",
+        "loc_key": "TarotCards/CorruptedRelicCharge/Name",
+        "icon_source": "WeaponCard.atlas#images/RelicCharge",
+        "note": null
+      }
+    },
+    {
+      "slug": "ichor-drained",
+      "id": "cult-of-the-lamb:tarot:ichor-drained",
+      "name": "Ichor Drained",
+      "source_tables": [
+        "tarot_cards"
+      ],
+      "data_id": 78,
+      "origin_kind": null,
+      "zh": {
+        "name": "神血四溢",
+        "description": "{0}，{1}",
+        "lore": "神血具有束缚之力。"
+      },
+      "provenance": [
+        {
+          "table": "tarot_cards",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 78,
+        "enum_member": "CorruptedGoopyTrail",
+        "name_en": "Ichor Drained",
+        "name_zh": "神血四溢",
+        "desc_en": "{0}, {1}",
+        "desc_zh": "{0}，{1}",
+        "lore_en": "Godly blood binds.",
+        "lore_zh": "神血具有束缚之力。",
+        "icon_id": "Tarot_GoopyTrail",
+        "loc_key": "TarotCards/CorruptedGoopyTrail/Name",
+        "icon_source": "WeaponCard.atlas#images/GoopyTrail",
+        "note": null
+      }
+    },
+    {
+      "slug": "the-comrades",
+      "id": "cult-of-the-lamb:tarot:the-comrades",
+      "name": "The Comrades",
+      "source_tables": [
+        "tarot_cards"
+      ],
+      "data_id": 79,
+      "origin_kind": null,
+      "zh": {
+        "name": "战友",
+        "description": "紧邻彼此战斗时，武器伤害为 2 倍。",
+        "lore": "并肩作战，共患难。"
+      },
+      "provenance": [
+        {
+          "table": "tarot_cards",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 79,
+        "enum_member": "CoopBetterTogether",
+        "name_en": "The Comrades",
+        "name_zh": "战友",
+        "desc_en": "When fighting close together, deal <color=#01D5A2>2x</color> Weapon damage.",
+        "desc_zh": "紧邻彼此战斗时，武器伤害为 <color=#01D5A2>2 倍</color>。",
+        "lore_en": "Shoulder to shoulder, back to back.",
+        "lore_zh": "并肩作战，共患难。",
+        "icon_id": "Tarot_coop_CoOp_BetterTogether",
+        "loc_key": "TarotCards/CoopBetterTogether/Name",
+        "icon_source": "WeaponCard.atlas#images/coop/CoOp_BetterTogether",
+        "note": null
+      }
+    },
+    {
+      "slug": "the-rivals",
+      "id": "cult-of-the-lamb:tarot:the-rivals",
+      "name": "The Rivals",
+      "source_tables": [
+        "tarot_cards"
+      ],
+      "data_id": 80,
+      "origin_kind": null,
+      "zh": {
+        "name": "敌手",
+        "description": "远离彼此战斗时，武器伤害为 2 倍。",
+        "lore": "竞争是最好的启发。"
+      },
+      "provenance": [
+        {
+          "table": "tarot_cards",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 80,
+        "enum_member": "CoopBetterApart",
+        "name_en": "The Rivals",
+        "name_zh": "敌手",
+        "desc_en": "When fighting far apart, deal <color=#01D5A2>2x</color> Weapon damage.",
+        "desc_zh": "远离彼此战斗时，武器伤害为 <color=#01D5A2>2 倍</color>。",
+        "lore_en": "Competition is the greatest inspiration.",
+        "lore_zh": "竞争是最好的启发。",
+        "icon_id": "Tarot_coop_CoOp_BetterApart",
+        "loc_key": "TarotCards/CoopBetterApart/Name",
+        "icon_source": "WeaponCard.atlas#images/coop/CoOp_BetterApart",
+        "note": null
+      }
+    },
+    {
+      "slug": "bonds-of-battle",
+      "id": "cult-of-the-lamb:tarot:bonds-of-battle",
+      "name": "Bonds of Battle",
+      "source_tables": [
+        "tarot_cards"
+      ],
+      "data_id": 81,
+      "origin_kind": null,
+      "zh": {
+        "name": "战斗羁绊",
+        "description": "两位玩家之间连结起一道光束，对碰到的敌人造成伤害。",
+        "lore": "无法切断的羁绊。"
+      },
+      "provenance": [
+        {
+          "table": "tarot_cards",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 81,
+        "enum_member": "CoopBonded",
+        "name_en": "Bonds of Battle",
+        "name_zh": "战斗羁绊",
+        "desc_en": "Both players are connected by a beam that damages enemies on touch.",
+        "desc_zh": "两位玩家之间连结起一道光束，对碰到的敌人造成伤害。",
+        "lore_en": "A connection that cannot be severed.",
+        "lore_zh": "无法切断的羁绊。",
+        "icon_id": "Tarot_coop_CoOp_Bonded",
+        "loc_key": "TarotCards/CoopBonded/Name",
+        "icon_source": "WeaponCard.atlas#images/coop/CoOp_Bonded",
+        "note": null
+      }
+    },
+    {
+      "slug": "the-synchronous",
+      "id": "cult-of-the-lamb:tarot:the-synchronous",
+      "name": "The Synchronous",
+      "source_tables": [
+        "tarot_cards"
+      ],
+      "data_id": 82,
+      "origin_kind": null,
+      "zh": {
+        "name": "步调相同",
+        "description": "两位玩家同时攻击时，可造成暴击。",
+        "lore": "心跳、呼吸、灵魂同步律动。"
+      },
+      "provenance": [
+        {
+          "table": "tarot_cards",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 82,
+        "enum_member": "CoopGoodTiming",
+        "name_en": "The Synchronous",
+        "name_zh": "步调相同",
+        "desc_en": "Deal critical hits when both players attack at the same time.",
+        "desc_zh": "两位玩家同时攻击时，可造成暴击。",
+        "lore_en": "Heart, breath, souls in rhythm.",
+        "lore_zh": "心跳、呼吸、灵魂同步律动。",
+        "icon_id": "Tarot_coop_CoOp_GoodTiming",
+        "loc_key": "TarotCards/CoopGoodTiming/Name",
+        "icon_source": "WeaponCard.atlas#images/coop/CoOp_GoodTiming",
+        "note": null
+      }
+    },
+    {
+      "slug": "flint-and-steel",
+      "id": "cult-of-the-lamb:tarot:flint-and-steel",
+      "name": "Flint and Steel",
+      "source_tables": [
+        "tarot_cards"
+      ],
+      "data_id": 83,
+      "origin_kind": null,
+      "zh": {
+        "name": "打火石",
+        "description": "翻滚穿越彼此时有 20% 的几率引发爆炸。",
+        "lore": "星火燎原。"
+      },
+      "provenance": [
+        {
+          "table": "tarot_cards",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 83,
+        "enum_member": "CoopExplosive",
+        "name_en": "Flint and Steel",
+        "name_zh": "打火石",
+        "desc_en": "Rolling through one another has a <color=#01D5A2>20%</color> chance to cause an explosion.",
+        "desc_zh": "翻滚穿越彼此时有 <color=#01D5A2>20%</color> 的几率引发爆炸。",
+        "lore_en": "From spark to flame.",
+        "lore_zh": "星火燎原。",
+        "icon_id": "Tarot_coop_CoOp_Explosive",
+        "loc_key": "TarotCards/CoopExplosive/Name",
+        "icon_source": "WeaponCard.atlas#images/coop/CoOp_Explosive",
+        "note": null
+      }
+    },
+    {
+      "slug": "frozen-heart",
+      "id": "cult-of-the-lamb:tarot:frozen-heart",
+      "name": "Frozen Heart",
+      "source_tables": [
+        "tarot_cards"
+      ],
+      "data_id": 84,
+      "origin_kind": null,
+      "zh": {
+        "name": "冰心",
+        "description": "获得 1 颗冰心 [[icon:icon_UIHeartIce]]",
+        "lore": "心跳冻结于此。"
+      },
+      "provenance": [
+        {
+          "table": "tarot_cards",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 84,
+        "enum_member": "FrostHeart",
+        "name_en": "Frozen Heart",
+        "name_zh": "冰心",
+        "desc_en": "Gain <color=#01D5A2>1</color> Frozen Heart <sprite name=\"icon_UIHeartIce\">",
+        "desc_zh": "获得 <color=#01D5A2>1</color> 颗冰心 <sprite name=\"icon_UIHeartIce\">",
+        "lore_en": "Held still between heartbeats.",
+        "lore_zh": "心跳冻结于此。",
+        "icon_id": "Tarot_DLC_DLC_FrozenHeart",
+        "loc_key": "TarotCards/FrostHeart/Name",
+        "icon_source": "WeaponCard.atlas#images/DLC/DLC_FrozenHeart",
+        "note": "skin \"Trinkets/DLC_FrostHeart\" 的 Card Front 图集路径为 images/DLC/DLC_FrozenHeart（与 skin 名不一致，游戏原始数据如此）"
+      }
+    },
+    {
+      "slug": "molten-heart",
+      "id": "cult-of-the-lamb:tarot:molten-heart",
+      "name": "Molten Heart",
+      "source_tables": [
+        "tarot_cards"
+      ],
+      "data_id": 85,
+      "origin_kind": null,
+      "zh": {
+        "name": "熔心",
+        "description": "获得 1 颗熔心 [[icon:icon_UIHeartFire]]",
+        "lore": "从里到外腐烂、灼烧。"
+      },
+      "provenance": [
+        {
+          "table": "tarot_cards",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 85,
+        "enum_member": "FlameHeart",
+        "name_en": "Molten Heart",
+        "name_zh": "熔心",
+        "desc_en": "Gain <color=#01D5A2>1</color> Molten Heart <sprite name=\"icon_UIHeartFire\">",
+        "desc_zh": "获得 <color=#01D5A2>1</color> 颗熔心 <sprite name=\"icon_UIHeartFire\">",
+        "lore_en": "To rot from the inside out, burns.",
+        "lore_zh": "从里到外腐烂、灼烧。",
+        "icon_id": "Tarot_DLC_DLC_MoltenHeart",
+        "loc_key": "TarotCards/FlameHeart/Name",
+        "icon_source": "WeaponCard.atlas#images/DLC/DLC_MoltenHeart",
+        "note": "skin \"Trinkets/DLC_FlameHeart\" 的 Card Front 图集路径为 images/DLC/DLC_MoltenHeart（与 skin 名不一致，游戏原始数据如此）"
+      }
+    },
+    {
+      "slug": "shearing-blade",
+      "id": "cult-of-the-lamb:tarot:shearing-blade",
+      "name": "Shearing Blade",
+      "source_tables": [
+        "tarot_cards"
+      ],
+      "data_id": 86,
+      "origin_kind": null,
+      "zh": {
+        "name": "剪毛刀",
+        "description": "被击中时，有 10% 的几率掉落羊毛。",
+        "lore": "利刃下，留疤也是齐整的。"
+      },
+      "provenance": [
+        {
+          "table": "tarot_cards",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 86,
+        "enum_member": "EasyMoney",
+        "name_en": "Shearing Blade",
+        "name_zh": "剪毛刀",
+        "desc_en": "<color=#01D5A2>10%</color> chance to drop Wool on hit.",
+        "desc_zh": "被击中时，有 <color=#01D5A2>10%</color> 的几率掉落羊毛。",
+        "lore_en": "Sharp blades leave clean scars.",
+        "lore_zh": "利刃下，留疤也是齐整的。",
+        "icon_id": "Tarot_DLC_DLC_EasyWool",
+        "loc_key": "TarotCards/EasyMoney/Name",
+        "icon_source": "WeaponCard.atlas#images/DLC/DLC_EasyWool",
+        "note": "skin \"Trinkets/DLC_EasyMoney\" 的 Card Front 图集路径为 images/DLC/DLC_EasyWool（与 skin 名不一致，游戏原始数据如此）"
+      }
+    },
+    {
+      "slug": "verglas-shard",
+      "id": "cult-of-the-lamb:tarot:verglas-shard",
+      "name": "Verglas Shard",
+      "source_tables": [
+        "tarot_cards"
+      ],
+      "data_id": 87,
+      "origin_kind": null,
+      "zh": {
+        "name": "雨淞碎片",
+        "description": "闪躲时，所过之处留下冰锥。",
+        "lore": "立即出现，但融化缓慢。"
+      },
+      "provenance": [
+        {
+          "table": "tarot_cards",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 87,
+        "enum_member": "HighRoller",
+        "name_en": "Verglas Shard",
+        "name_zh": "雨淞碎片",
+        "desc_en": "Leave a trail of icy spikes when dodging.",
+        "desc_zh": "闪躲时，所过之处留下冰锥。",
+        "lore_en": "Quick to rise, slow to melt.",
+        "lore_zh": "立即出现，但融化缓慢。",
+        "icon_id": "Tarot_DLC_DLC_HighRoller",
+        "loc_key": "TarotCards/HighRoller/Name",
+        "icon_source": "WeaponCard.atlas#images/DLC/DLC_HighRoller",
+        "note": null
+      }
+    },
+    {
+      "slug": "winter-welcomed",
+      "id": "cult-of-the-lamb:tarot:winter-welcomed",
+      "name": "Winter Welcomed",
+      "source_tables": [
+        "tarot_cards"
+      ],
+      "data_id": 88,
+      "origin_kind": null,
+      "zh": {
+        "name": "盛寒难却",
+        "description": "进入新房间时，敌人开始受冻。",
+        "lore": "寒冬就等在门外。"
+      },
+      "provenance": [
+        {
+          "table": "tarot_cards",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 88,
+        "enum_member": "FrostedEnemies",
+        "name_en": "Winter Welcomed",
+        "name_zh": "盛寒难却",
+        "desc_en": "When entering a new room, enemies start <color=#70F7FF>frozen</color>.",
+        "desc_zh": "进入新房间时，敌人开始<color=#70F7FF>受冻</color>。",
+        "lore_en": "At the threshold, Winter waits.",
+        "lore_zh": "寒冬就等在门外。",
+        "icon_id": "Tarot_DLC_DLC_FrostsBite",
+        "loc_key": "TarotCards/FrostedEnemies/Name",
+        "icon_source": "WeaponCard.atlas#images/DLC/DLC_FrostsBite",
+        "note": "TarotCards.Skin(Card.FrostedEnemies) 返回 \"Trinkets/DLC_FrostsBite\"（skin 名与卡片名不同，游戏原始数据如此）"
+      }
+    },
+    {
+      "slug": "endless-night",
+      "id": "cult-of-the-lamb:tarot:endless-night",
+      "name": "Endless Night",
+      "source_tables": [
+        "tarot_cards"
+      ],
+      "data_id": 89,
+      "origin_kind": null,
+      "zh": {
+        "name": "无尽长夜",
+        "description": "冰系咒术造成 3 倍的伤害。",
+        "lore": "光芒隐去，黑暗降临。"
+      },
+      "provenance": [
+        {
+          "table": "tarot_cards",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 89,
+        "enum_member": "CursedIce",
+        "name_en": "Endless Night",
+        "name_zh": "无尽长夜",
+        "desc_en": "Ice-related Curses deal 3x damage.",
+        "desc_zh": "冰系咒术造成 3 倍的伤害。",
+        "lore_en": "Light fades and darkness comes to call.",
+        "lore_zh": "光芒隐去，黑暗降临。",
+        "icon_id": "Tarot_DLC_DLC_WinterWelcomed",
+        "loc_key": "TarotCards/CursedIce/Name",
+        "icon_source": "WeaponCard.atlas#images/DLC/DLC_WinterWelcomed",
+        "note": "skin \"Trinkets/DLC_CursedIce\" 的 Card Front 图集路径为 images/DLC/DLC_WinterWelcomed（与 skin 名不一致，游戏原始数据如此）"
+      }
+    },
+    {
+      "slug": "frosts-bite",
+      "id": "cult-of-the-lamb:tarot:frosts-bite",
+      "name": "Frost's Bite",
+      "source_tables": [
+        "tarot_cards"
+      ],
+      "data_id": 90,
+      "origin_kind": null,
+      "zh": {
+        "name": "霜冻",
+        "description": "剩下 [[icon:icon_HalfRedHeart]] 时，摧毁此塔罗牌，获得 1 颗冰心 [[icon:icon_UIHeartIce]]",
+        "lore": "冰寒刺骨。"
+      },
+      "provenance": [
+        {
+          "table": "tarot_cards",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 90,
+        "enum_member": "LastChance",
+        "name_en": "Frost's Bite",
+        "name_zh": "霜冻",
+        "desc_en": "When down to <sprite name=\"icon_HalfRedHeart\"> destroy this Tarot Card and gain <color=#01D5A2>1</color> Frozen Heart <sprite name=\"icon_UIHeartIce\">",
+        "desc_zh": "剩下 <sprite name=\"icon_HalfRedHeart\"> 时，摧毁此塔罗牌，获得 <color=#01D5A2>1</color> 颗冰心 <sprite name=\"icon_UIHeartIce\">",
+        "lore_en": "A cold that gnaws.",
+        "lore_zh": "冰寒刺骨。",
+        "icon_id": "Tarot_DLC_DLC_LeapOfFaith",
+        "loc_key": "TarotCards/LastChance/Name",
+        "icon_source": "WeaponCard.atlas#images/DLC/DLC_LeapOfFaith",
+        "note": "skin \"Trinkets/DLC_LastChance\" 的 Card Front 图集路径为 images/DLC/DLC_LeapOfFaith（与 skin 名不一致，游戏原始数据如此）"
+      }
+    },
+    {
+      "slug": "the-joker",
+      "id": "cult-of-the-lamb:tarot:the-joker",
+      "name": "The Joker",
+      "source_tables": [
+        "tarot_cards"
+      ],
+      "data_id": 91,
+      "origin_kind": null,
+      "zh": {
+        "name": "愚者",
+        "description": "进入房间时，获得或失去 [[icon:icon_HalfRedHeart]]",
+        "lore": "非输即赢。"
+      },
+      "provenance": [
+        {
+          "table": "tarot_cards",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 91,
+        "enum_member": "Joker",
+        "name_en": "The Joker",
+        "name_zh": "愚者",
+        "desc_en": "Gain or lose <sprite name=\"icon_HalfRedHeart\"> when entering a room.",
+        "desc_zh": "进入房间时，获得或失去 <sprite name=\"icon_HalfRedHeart\">",
+        "lore_en": "A fickle win or fickle loss.",
+        "lore_zh": "非输即赢。",
+        "icon_id": "Tarot_DLC_DLC_Joker",
+        "loc_key": "TarotCards/Joker/Name",
+        "icon_source": "WeaponCard.atlas#images/DLC/DLC_Joker",
+        "note": null
+      }
+    },
+    {
+      "slug": "false-eyes",
+      "id": "cult-of-the-lamb:tarot:false-eyes",
+      "name": "False Eyes",
+      "source_tables": [
+        "tarot_cards"
+      ],
+      "data_id": 92,
+      "origin_kind": null,
+      "zh": {
+        "name": "虚假之眼",
+        "description": "有 20% 的几率使伤害无效并将伤害转至敌人。",
+        "lore": "诱敌深入，一举歼灭。"
+      },
+      "provenance": [
+        {
+          "table": "tarot_cards",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 92,
+        "enum_member": "MutatedNegateHit",
+        "name_en": "False Eyes",
+        "name_zh": "虚假之眼",
+        "desc_en": "<color=#01D5A2>20%</color> chance of negating damage and instead damaging the enemy.",
+        "desc_zh": "有 <color=#01D5A2>20%</color> 的几率使伤害无效并将伤害转至敌人。",
+        "lore_en": "Lure them in and strike.",
+        "lore_zh": "诱敌深入，一举歼灭。",
+        "icon_id": "Tarot_DLC_MutatedNegateHit",
+        "loc_key": "TarotCards/MutatedNegateHit/Name",
+        "icon_source": "WeaponCard.atlas#images/DLC/MutatedNegateHit",
+        "note": null
+      }
+    },
+    {
+      "slug": "lost-bones",
+      "id": "cult-of-the-lamb:tarot:lost-bones",
+      "name": "Lost Bones",
+      "source_tables": [
+        "tarot_cards"
+      ],
+      "data_id": 93,
+      "origin_kind": null,
+      "zh": {
+        "name": "失落之骨",
+        "description": "敌人死亡时，有几率掉落腐烧。",
+        "lore": "将残骸付之一炬。"
+      },
+      "provenance": [
+        {
+          "table": "tarot_cards",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 93,
+        "enum_member": "MutatedDropRotburn",
+        "name_en": "Lost Bones",
+        "name_zh": "失落之骨",
+        "desc_en": "Enemies have a chance of dropping Rotburn on death.",
+        "desc_zh": "敌人死亡时，有几率掉落腐烧。",
+        "lore_en": "Throw what remains to the fire.",
+        "lore_zh": "将残骸付之一炬。",
+        "icon_id": "Tarot_DLC_MutatedDropRotburn",
+        "loc_key": "TarotCards/MutatedDropRotburn/Name",
+        "icon_source": "WeaponCard.atlas#images/DLC/MutatedDropRotburn",
+        "note": null
+      }
+    },
+    {
+      "slug": "bared-teeth",
+      "id": "cult-of-the-lamb:tarot:bared-teeth",
+      "name": "Bared Teeth",
+      "source_tables": [
+        "tarot_cards"
+      ],
+      "data_id": 94,
+      "origin_kind": null,
+      "zh": {
+        "name": "龇牙",
+        "description": "被击中时，有 25% 的几率冻结时间。",
+        "lore": "咬紧牙关，世事万物、光阴潮汐，都为你而停。"
+      },
+      "provenance": [
+        {
+          "table": "tarot_cards",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 94,
+        "enum_member": "MutatedFreezeOnHit",
+        "name_en": "Bared Teeth",
+        "name_zh": "龇牙",
+        "desc_en": "<color=#01D5A2>25%</color> chance of freezing time when hit.",
+        "desc_zh": "被击中时，有 <color=#01D5A2>25%</color> 的几率冻结时间。",
+        "lore_en": "Grip life, time, and tide between thy teeth.",
+        "lore_zh": "咬紧牙关，世事万物、光阴潮汐，都为你而停。",
+        "icon_id": "Tarot_DLC_MutatedFreezeOnHit",
+        "loc_key": "TarotCards/MutatedFreezeOnHit/Name",
+        "icon_source": "WeaponCard.atlas#images/DLC/MutatedFreezeOnHit",
+        "note": null
+      }
+    },
+    {
+      "slug": "stolen-bile",
+      "id": "cult-of-the-lamb:tarot:stolen-bile",
+      "name": "Stolen Bile",
+      "source_tables": [
+        "tarot_cards"
+      ],
+      "data_id": 95,
+      "origin_kind": null,
+      "zh": {
+        "name": "偷来胆汁",
+        "description": "牺牲一名腐烂的教徒后以全量生命值复活。",
+        "lore": "生命之火于何处栖身？"
+      },
+      "provenance": [
+        {
+          "table": "tarot_cards",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 95,
+        "enum_member": "MutatedResurrectFullHealth",
+        "name_en": "Stolen Bile",
+        "name_zh": "偷来胆汁",
+        "desc_en": "Sacrifice a Rotten Follower when resurrecting yourself to return with full health.",
+        "desc_zh": "牺牲一名腐烂的教徒后以全量生命值复活。",
+        "lore_en": "Where does the fire of life reside within?",
+        "lore_zh": "生命之火于何处栖身？",
+        "icon_id": "Tarot_DLC_MutatedResurrectFullHealth",
+        "loc_key": "TarotCards/MutatedResurrectFullHealth/Name",
+        "icon_source": "WeaponCard.atlas#images/DLC/MutatedResurrectFullHealth",
+        "note": null
+      }
+    },
+    {
+      "slug": "unbent-spirit",
+      "id": "cult-of-the-lamb:tarot:unbent-spirit",
+      "name": "Unbent Spirit",
+      "source_tables": [
+        "tarot_cards"
+      ],
+      "data_id": 96,
+      "origin_kind": null,
+      "zh": {
+        "name": "不屈灵魂",
+        "description": "获得 1 分钟无敌状态。",
+        "lore": "肉体可灭，灵魂永续。"
+      },
+      "provenance": [
+        {
+          "table": "tarot_cards",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 96,
+        "enum_member": "MutatedInvincibility",
+        "name_en": "Unbent Spirit",
+        "name_zh": "不屈灵魂",
+        "desc_en": "Gain <color=#01D5A2>1</color> minute of invincibility.",
+        "desc_zh": "获得 <color=#01D5A2>1</color> 分钟无敌状态。",
+        "lore_en": "Flesh may yield, but spirit perseveres.",
+        "lore_zh": "肉体可灭，灵魂永续。",
+        "icon_id": "Tarot_DLC_MutatedInvincibility",
+        "loc_key": "TarotCards/MutatedInvincibility/Name",
+        "icon_source": "WeaponCard.atlas#images/DLC/MutatedInvincibility",
+        "note": null
+      }
+    },
+    {
+      "slug": "wayward-dreams",
+      "id": "cult-of-the-lamb:tarot:wayward-dreams",
+      "name": "Wayward Dreams",
+      "source_tables": [
+        "tarot_cards"
+      ],
+      "data_id": 97,
+      "origin_kind": null,
+      "zh": {
+        "name": "不羁之梦",
+        "description": "召唤 1 个腐烂恶魔。",
+        "lore": "夜晚的呐喊，也许在白日仅是耳语。"
+      },
+      "provenance": [
+        {
+          "table": "tarot_cards",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 97,
+        "enum_member": "MutatedSpawnRotDemons",
+        "name_en": "Wayward Dreams",
+        "name_zh": "不羁之梦",
+        "desc_en": "Summons <color=#01D5A2>1</color> Rot Demon.",
+        "desc_zh": "召唤 <color=#01D5A2>1</color> 个腐烂恶魔。",
+        "lore_en": "Screams by night may whisper by day.",
+        "lore_zh": "夜晚的呐喊，也许在白日仅是耳语。",
+        "icon_id": "Tarot_DLC_MutatedSpawnRotDemons",
+        "loc_key": "TarotCards/MutatedSpawnRotDemons/Name",
+        "icon_source": "WeaponCard.atlas#images/DLC/MutatedSpawnRotDemons",
+        "note": null
+      }
+    },
+    {
+      "slug": "the-faithless",
+      "id": "cult-of-the-lamb:tarot:the-faithless",
+      "name": "The Faithless",
+      "source_tables": [
+        "tarot_cards"
+      ],
+      "data_id": 98,
+      "origin_kind": null,
+      "zh": {
+        "name": "不信者",
+        "description": "热诚[[icon:icon_blackSoul]]为空时，造成暴击。",
+        "lore": "肉体的痛苦并不取决于信仰。"
+      },
+      "provenance": [
+        {
+          "table": "tarot_cards",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 98,
+        "enum_member": "EmptyFervourCritical",
+        "name_en": "The Faithless",
+        "name_zh": "不信者",
+        "desc_en": "Deal Critical hits when Fervour <sprite name=\"icon_blackSoul\"> is empty.",
+        "desc_zh": "热诚<sprite name=\"icon_blackSoul\">为空时，造成暴击。",
+        "lore_en": "Suffering of flesh depends not on faith.",
+        "lore_zh": "肉体的痛苦并不取决于信仰。",
+        "icon_id": "Tarot_DLC_DLC_EmptyFervourCritical",
+        "loc_key": "TarotCards/EmptyFervourCritical/Name",
+        "icon_source": "WeaponCard.atlas#images/DLC/DLC_EmptyFervourCritical",
+        "note": null
+      }
+    },
+    {
+      "slug": "as-above-so-below",
+      "id": "cult-of-the-lamb:tarot:as-above-so-below",
+      "name": "As Above, So Below",
+      "source_tables": [
+        "tarot_cards"
+      ],
+      "data_id": 99,
+      "origin_kind": null,
+      "zh": {
+        "name": "上界如是，下界亦然",
+        "description": "复活时，击杀头目以外的所有敌人。",
+        "lore": "虚空世界之镜像。"
+      },
+      "provenance": [
+        {
+          "table": "tarot_cards",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 99,
+        "enum_member": "KillEnemiesOnResurrect",
+        "name_en": "As Above, So Below",
+        "name_zh": "上界如是，下界亦然",
+        "desc_en": "Kill all non-boss enemies when you are resurrected.",
+        "desc_zh": "复活时，击杀头目以外的所有敌人。",
+        "lore_en": "The world mirrored in the ether.",
+        "lore_zh": "虚空世界之镜像。",
+        "icon_id": "Tarot_DLC_DLC_KillEnemiesOnResurrect",
+        "loc_key": "TarotCards/KillEnemiesOnResurrect/Name",
+        "icon_source": "WeaponCard.atlas#images/DLC/DLC_KillEnemiesOnResurrect",
+        "note": null
+      }
+    },
+    {
+      "slug": "the-alchemist",
+      "id": "cult-of-the-lamb:tarot:the-alchemist",
+      "name": "The Alchemist",
+      "source_tables": [
+        "tarot_cards"
+      ],
+      "data_id": 100,
+      "origin_kind": null,
+      "zh": {
+        "name": "炼金术士",
+        "description": "进入一个房间时，随机选择一名敌人变成动物。",
+        "lore": "变形大法。"
+      },
+      "provenance": [
+        {
+          "table": "tarot_cards",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 100,
+        "enum_member": "RoomEnterCritter",
+        "name_en": "The Alchemist",
+        "name_zh": "炼金术士",
+        "desc_en": "When entering a room, turn a random enemy into a critter.",
+        "desc_zh": "进入一个房间时，随机选择一名敌人变成动物。",
+        "lore_en": "Transmute from state to state.",
+        "lore_zh": "变形大法。",
+        "icon_id": "Tarot_DLC_DLC_RoomEnterCritter",
+        "loc_key": "TarotCards/RoomEnterCritter/Name",
+        "icon_source": "WeaponCard.atlas#images/DLC/DLC_RoomEnterCritter",
+        "note": null
+      }
+    },
+    {
+      "slug": "the-stray",
+      "id": "cult-of-the-lamb:tarot:the-stray",
+      "name": "The Stray",
+      "source_tables": [
+        "tarot_cards"
+      ],
+      "data_id": 101,
+      "origin_kind": null,
+      "zh": {
+        "name": "离群者",
+        "description": "被击中时，随机击杀一个头目以外的敌人。",
+        "lore": "离群者弱。"
+      },
+      "provenance": [
+        {
+          "table": "tarot_cards",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 101,
+        "enum_member": "HitKillEnemy",
+        "name_en": "The Stray",
+        "name_zh": "离群者",
+        "desc_en": "Kill a random non-boss enemy when hit.",
+        "desc_zh": "被击中时，随机击杀一个头目以外的敌人。",
+        "lore_en": "Weak are those who stray the pack.",
+        "lore_zh": "离群者弱。",
+        "icon_id": "Tarot_DLC_DLC_HitKillEnemy",
+        "loc_key": "TarotCards/HitKillEnemy/Name",
+        "icon_source": "WeaponCard.atlas#images/DLC/DLC_HitKillEnemy",
+        "note": null
+      }
+    },
+    {
+      "slug": "the-bellwether",
+      "id": "cult-of-the-lamb:tarot:the-bellwether",
+      "name": "The Bellwether",
+      "source_tables": [
+        "tarot_cards"
+      ],
+      "data_id": 102,
+      "origin_kind": null,
+      "zh": {
+        "name": "领头羊",
+        "description": "召唤一个幽魂干扰敌人。",
+        "lore": "一声令下，教众齐聚。"
+      },
+      "provenance": [
+        {
+          "table": "tarot_cards",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 102,
+        "enum_member": "SummonGhost",
+        "name_en": "The Bellwether",
+        "name_zh": "领头羊",
+        "desc_en": "Summon a ghost that distracts enemies.",
+        "desc_zh": "召唤一个幽魂干扰敌人。",
+        "lore_en": "The bell calls the flock together.",
+        "lore_zh": "一声令下，教众齐聚。",
+        "icon_id": "Tarot_DLC_DLC_SummonGhost",
+        "loc_key": "TarotCards/SummonGhost/Name",
+        "icon_source": "WeaponCard.atlas#images/DLC/DLC_SummonGhost",
+        "note": null
+      }
+    },
+    {
+      "slug": "solstice-night",
+      "id": "cult-of-the-lamb:tarot:solstice-night",
+      "name": "Solstice Night",
+      "source_tables": [
+        "tarot_cards"
+      ],
+      "data_id": 103,
+      "origin_kind": null,
+      "zh": {
+        "name": "至日之夜",
+        "description": "每抽一张塔罗牌，获得一颗冰心[[icon:icon_UIHeartIce]]。",
+        "lore": "漆黑寒凉，却是吉祥。"
+      },
+      "provenance": [
+        {
+          "table": "tarot_cards",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 103,
+        "enum_member": "HeartTarotDrawn",
+        "name_en": "Solstice Night",
+        "name_zh": "至日之夜",
+        "desc_en": "Gain a Frozen Heart <sprite name=\"icon_UIHeartIce\"> when a Tarot Card is drawn.",
+        "desc_zh": "每抽一张塔罗牌，获得一颗冰心<sprite name=\"icon_UIHeartIce\">。",
+        "lore_en": "How auspicious is the cold and dark.",
+        "lore_zh": "漆黑寒凉，却是吉祥。",
+        "icon_id": "Tarot_DLC_DLC_HeartTarotDrawn",
+        "loc_key": "TarotCards/HeartTarotDrawn/Name",
+        "icon_source": "WeaponCard.atlas#images/DLC/DLC_HeartTarotDrawn",
+        "note": null
+      }
+    }
+  ]
+}

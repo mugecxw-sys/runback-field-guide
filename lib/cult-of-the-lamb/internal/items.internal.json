@@ -1,0 +1,5823 @@
+{
+  "kind": "items",
+  "version": "1.0.0",
+  "counts": {
+    "sourceRows": 237,
+    "auxRows": 0,
+    "entities": 145,
+    "unresolved": 11,
+    "skipped": 25,
+    "merged": 145
+  },
+  "rows": [
+    {
+      "slug": "lumber",
+      "id": "cult-of-the-lamb:items:lumber",
+      "name": "Lumber",
+      "source_tables": [
+        "items"
+      ],
+      "data_id": 1,
+      "origin_kind": null,
+      "zh": {
+        "name": "木材",
+        "description": "用于建造建筑物的朴实材料。",
+        "lore": "木头纹理发出有如脉动的温和蓝光。"
+      },
+      "provenance": [
+        {
+          "table": "items",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 1,
+        "enum_member": "LOG",
+        "name_en": "Lumber",
+        "name_zh": "木材",
+        "desc_en": "A simple material used for building structures.",
+        "desc_zh": "用于建造建筑物的朴实材料。",
+        "lore_en": "A gentle blue glow pulses through the veins of this log.",
+        "lore_zh": "木头纹理发出有如脉动的温和蓝光。",
+        "icon_id": "Wood",
+        "loc_key": "Inventory/LOG",
+        "fuel_weight": 13,
+        "food_satiation": null,
+        "icon_source": "InventoryIconMapping._itemImages (PPtr->Sprite)",
+        "name_source": "Inventory",
+        "desc_source": "Inventory"
+      }
+    },
+    {
+      "slug": "stone",
+      "id": "cult-of-the-lamb:items:stone",
+      "name": "Stone",
+      "source_tables": [
+        "items"
+      ],
+      "data_id": 2,
+      "origin_kind": null,
+      "zh": {
+        "name": "石材",
+        "description": "有用的建材。",
+        "lore": "大地本身碎裂产生的古老碎石。"
+      },
+      "provenance": [
+        {
+          "table": "items",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 2,
+        "enum_member": "STONE",
+        "name_en": "Stone",
+        "name_zh": "石材",
+        "desc_en": "A useful building material.",
+        "desc_zh": "有用的建材。",
+        "lore_en": "Ancient splintered shards of the very earth itself.",
+        "lore_zh": "大地本身碎裂产生的古老碎石。",
+        "icon_id": "Stone",
+        "loc_key": "Inventory/STONE",
+        "fuel_weight": null,
+        "food_satiation": null,
+        "icon_source": "InventoryIconMapping._itemImages (PPtr->Sprite)",
+        "name_source": "Inventory",
+        "desc_source": "Inventory"
+      }
+    },
+    {
+      "slug": "meat",
+      "id": "cult-of-the-lamb:items:meat",
+      "name": "Meat",
+      "source_tables": [
+        "items"
+      ],
+      "data_id": 6,
+      "origin_kind": null,
+      "zh": {
+        "name": "肉",
+        "description": "有营养的食物，可大口咬下。",
+        "lore": "野兽的肉，味浓厚实，带血。"
+      },
+      "provenance": [
+        {
+          "table": "items",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 6,
+        "enum_member": "MEAT",
+        "name_en": "Meat",
+        "name_zh": "肉",
+        "desc_en": "A nourishing food to sink your teeth into.",
+        "desc_zh": "有营养的食物，可大口咬下。",
+        "lore_en": "The flesh of beasts, rich, thick and bloody.",
+        "lore_zh": "野兽的肉，味浓厚实，带血。",
+        "icon_id": "Food",
+        "loc_key": "Inventory/MEAT",
+        "fuel_weight": 1,
+        "food_satiation": null,
+        "icon_source": "InventoryIconMapping._itemImages (PPtr->Sprite)",
+        "name_source": "Inventory",
+        "desc_source": "Inventory"
+      }
+    },
+    {
+      "slug": "berry-bush-seed",
+      "id": "cult-of-the-lamb:items:berry-bush-seed",
+      "name": "Berry Bush Seed",
+      "source_tables": [
+        "items"
+      ],
+      "data_id": 8,
+      "origin_kind": null,
+      "zh": {
+        "name": "莓果树丛种子",
+        "description": "可种在农地里。",
+        "lore": "某些收获的开始。"
+      },
+      "provenance": [
+        {
+          "table": "items",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 8,
+        "enum_member": "SEED",
+        "name_en": "Berry Bush Seed",
+        "name_zh": "莓果树丛种子",
+        "desc_en": "Plant this in a <color=#FFD201>Farm Plot.</color>",
+        "desc_zh": "可种在<color=#FFD201>农地</color>里。",
+        "lore_en": "The beginnings of something.",
+        "lore_zh": "某些收获的开始。",
+        "icon_id": "Seed",
+        "loc_key": "Inventory/SEED",
+        "fuel_weight": null,
+        "food_satiation": null,
+        "icon_source": "InventoryIconMapping._itemImages (PPtr->Sprite)",
+        "name_source": "Inventory",
+        "desc_source": "Inventory"
+      }
+    },
+    {
+      "slug": "bone",
+      "id": "cult-of-the-lamb:items:bone",
+      "name": "Bone",
+      "source_tables": [
+        "items"
+      ],
+      "data_id": 9,
+      "origin_kind": null,
+      "zh": {
+        "name": "骨头",
+        "description": "举行秘密仪式的有用祭品。",
+        "lore": "胆敢反抗者的遗骸。"
+      },
+      "provenance": [
+        {
+          "table": "items",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 9,
+        "enum_member": "BONE",
+        "name_en": "Bone",
+        "name_zh": "骨头",
+        "desc_en": "A useful offering for clandestine rituals.",
+        "desc_zh": "举行秘密仪式的有用祭品。",
+        "lore_en": "The remnants of those who would oppose you.",
+        "lore_zh": "胆敢反抗者的遗骸。",
+        "icon_id": "VileBones",
+        "loc_key": "Inventory/BONE",
+        "fuel_weight": null,
+        "food_satiation": null,
+        "icon_source": "InventoryIconMapping._itemImages (PPtr->Sprite)",
+        "name_source": "Inventory",
+        "desc_source": "Inventory"
+      }
+    },
+    {
+      "slug": "devotion",
+      "id": "cult-of-the-lamb:items:devotion",
+      "name": "Devotion",
+      "source_tables": [
+        "items"
+      ],
+      "data_id": 10,
+      "origin_kind": null,
+      "zh": {
+        "name": "虔诚",
+        "description": "一教之主的货币。",
+        "lore": "你的教徒通过奉拜产生的能量。"
+      },
+      "provenance": [
+        {
+          "table": "items",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 10,
+        "enum_member": "SOUL",
+        "name_en": "Devotion",
+        "name_zh": "虔诚",
+        "desc_en": "The currency of Cult leaders.",
+        "desc_zh": "一教之主的货币。",
+        "lore_en": "Energy generated by the worshipping of your Followers.",
+        "lore_zh": "你的教徒通过奉拜产生的能量。",
+        "icon_id": "Soul_Icon",
+        "loc_key": "Inventory/SOUL",
+        "fuel_weight": null,
+        "food_satiation": null,
+        "icon_source": "InventoryIconMapping._itemImages (PPtr->Sprite)",
+        "name_source": "Inventory",
+        "desc_source": "Inventory"
+      }
+    },
+    {
+      "slug": "coin",
+      "id": "cult-of-the-lamb:items:coin",
+      "name": "Coin",
+      "source_tables": [
+        "items"
+      ],
+      "data_id": 20,
+      "origin_kind": null,
+      "zh": {
+        "name": "金币",
+        "description": "能用于各种事物上的货币。",
+        "lore": "追求金币的欲望常会吞噬一个人的心灵。"
+      },
+      "provenance": [
+        {
+          "table": "items",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 20,
+        "enum_member": "BLACK_GOLD",
+        "name_en": "Coin",
+        "name_zh": "金币",
+        "desc_en": "A currency used for all manner of things.",
+        "desc_zh": "能用于各种事物上的货币。",
+        "lore_en": "The lust for gold is oft all consuming of one's heart.",
+        "lore_zh": "追求金币的欲望常会吞噬一个人的心灵。",
+        "icon_id": "GoldCoin",
+        "loc_key": "Inventory/BLACK_GOLD",
+        "fuel_weight": null,
+        "food_satiation": null,
+        "icon_source": "InventoryIconMapping._itemImages (PPtr->Sprite)",
+        "name_source": "Inventory",
+        "desc_source": "Inventory"
+      }
+    },
+    {
+      "slug": "berry",
+      "id": "cult-of-the-lamb:items:berry",
+      "name": "Berry",
+      "source_tables": [
+        "items"
+      ],
+      "data_id": 21,
+      "origin_kind": null,
+      "zh": {
+        "name": "莓果",
+        "description": "烹煮餐点用的可口食材。",
+        "lore": "源自大自然赠礼的莓果，朴实多汁。"
+      },
+      "provenance": [
+        {
+          "table": "items",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 21,
+        "enum_member": "BERRY",
+        "name_en": "Berry",
+        "name_zh": "莓果",
+        "desc_en": "A tasty ingredient for cooking meals.",
+        "desc_zh": "烹煮餐点用的可口食材。",
+        "lore_en": "A simple, juicy berry sprung forth from nature's bounty.",
+        "lore_zh": "源自大自然赠礼的莓果，朴实多汁。",
+        "icon_id": "Berries",
+        "loc_key": "Inventory/BERRY",
+        "fuel_weight": 1,
+        "food_satiation": null,
+        "icon_source": "InventoryIconMapping._itemImages (PPtr->Sprite)",
+        "name_source": "Inventory",
+        "desc_source": "Inventory"
+      }
+    },
+    {
+      "slug": "heart-of-a-heretic",
+      "id": "cult-of-the-lamb:items:heart-of-a-heretic",
+      "name": "Heart of a Heretic",
+      "source_tables": [
+        "items"
+      ],
+      "data_id": 22,
+      "origin_kind": null,
+      "zh": {
+        "name": "异教徒之心",
+        "description": "能在圣殿祭坛解锁新圣冠能力的不洁之心。",
+        "lore": "以邪恶、无法渗透、无情的恐惧铸成的心脏。"
+      },
+      "provenance": [
+        {
+          "table": "items",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 22,
+        "enum_member": "MONSTER_HEART",
+        "name_en": "Heart of a Heretic",
+        "name_zh": "异教徒之心",
+        "desc_en": "Unholy hearts that can unlock new <color=#FFD201>Crown Abilities</color> from the Altar in your Temple.",
+        "desc_zh": "能在圣殿祭坛解锁新<color=#FFD201>圣冠能力</color>的不洁之心。",
+        "lore_en": "A heart cast in vile, impermeable, unrelenting terror.",
+        "lore_zh": "以邪恶、无法渗透、无情的恐惧铸成的心脏。",
+        "icon_id": "MonsterHeart",
+        "loc_key": "Inventory/MONSTER_HEART",
+        "fuel_weight": null,
+        "food_satiation": null,
+        "icon_source": "InventoryIconMapping._itemImages (PPtr->Sprite)",
+        "name_source": "Inventory",
+        "desc_source": "Inventory"
+      }
+    },
+    {
+      "slug": "salmon",
+      "id": "cult-of-the-lamb:items:salmon",
+      "name": "Salmon",
+      "source_tables": [
+        "items"
+      ],
+      "data_id": 28,
+      "origin_kind": null,
+      "zh": {
+        "name": "鲑鱼",
+        "description": "令人满足的主菜。",
+        "lore": "不畏艰难，逆流而上。"
+      },
+      "provenance": [
+        {
+          "table": "items",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 28,
+        "enum_member": "FISH",
+        "name_en": "Salmon",
+        "name_zh": "鲑鱼",
+        "desc_en": "A satisfactory main dish.",
+        "desc_zh": "令人满足的主菜。",
+        "lore_en": "Swims upstream against all odds.",
+        "lore_zh": "不畏艰难，逆流而上。",
+        "icon_id": "Fish",
+        "loc_key": "Inventory/FISH",
+        "fuel_weight": 1,
+        "food_satiation": null,
+        "icon_source": "InventoryIconMapping._itemImages (PPtr->Sprite)",
+        "name_source": "Inventory",
+        "desc_source": "Inventory"
+      }
+    },
+    {
+      "slug": "menticide-mushroom",
+      "id": "cult-of-the-lamb:items:menticide-mushroom",
+      "name": "Menticide Mushroom",
+      "source_tables": [
+        "items"
+      ],
+      "data_id": 29,
+      "origin_kind": null,
+      "zh": {
+        "name": "噬心蘑菇",
+        "description": "不知不觉中产生危害的菌类，带有使人中毒的麝香。",
+        "lore": "凋萎之中迸发出新生机。"
+      },
+      "provenance": [
+        {
+          "table": "items",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 29,
+        "enum_member": "MUSHROOM_SMALL",
+        "name_en": "Menticide Mushroom",
+        "name_zh": "噬心蘑菇",
+        "desc_en": "An insidious fungus, with an intoxicating musk.",
+        "desc_zh": "不知不觉中产生危害的菌类，带有使人中毒的麝香。",
+        "lore_en": "From decay springs something new.",
+        "lore_zh": "凋萎之中迸发出新生机。",
+        "icon_id": "Mushroom",
+        "loc_key": "Inventory/MUSHROOM_SMALL",
+        "fuel_weight": 1,
+        "food_satiation": 10,
+        "icon_source": "InventoryIconMapping._itemImages (PPtr->Sprite)",
+        "name_source": "Inventory",
+        "desc_source": "Inventory"
+      }
+    },
+    {
+      "slug": "minnow",
+      "id": "cult-of-the-lamb:items:minnow",
+      "name": "Minnow",
+      "source_tables": [
+        "items"
+      ],
+      "data_id": 33,
+      "origin_kind": null,
+      "zh": {
+        "name": "鲦鱼",
+        "description": "能为任何餐点锦上添花。",
+        "lore": "不值得炫耀的鱼。"
+      },
+      "provenance": [
+        {
+          "table": "items",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 33,
+        "enum_member": "FISH_SMALL",
+        "name_en": "Minnow",
+        "name_zh": "鲦鱼",
+        "desc_en": "A small addition to any meal.",
+        "desc_zh": "能为任何餐点锦上添花。",
+        "lore_en": "A catch not worth bragging about.",
+        "lore_zh": "不值得炫耀的鱼。",
+        "icon_id": "Fish Small",
+        "loc_key": "Inventory/FISH_SMALL",
+        "fuel_weight": 1,
+        "food_satiation": null,
+        "icon_source": "InventoryIconMapping._itemImages (PPtr->Sprite)",
+        "name_source": "Inventory",
+        "desc_source": "Inventory"
+      }
+    },
+    {
+      "slug": "tuna",
+      "id": "cult-of-the-lamb:items:tuna",
+      "name": "Tuna",
+      "source_tables": [
+        "items"
+      ],
+      "data_id": 34,
+      "origin_kind": null,
+      "zh": {
+        "name": "鲔鱼",
+        "description": "给虔诚教徒的珍馐。",
+        "lore": "值得炫耀的大鱼。"
+      },
+      "provenance": [
+        {
+          "table": "items",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 34,
+        "enum_member": "FISH_BIG",
+        "name_en": "Tuna",
+        "name_zh": "鲔鱼",
+        "desc_en": "A delicacy for dedicated Followers.",
+        "desc_zh": "给虔诚教徒的珍馐。",
+        "lore_en": "A catch worth bragging about.",
+        "lore_zh": "值得炫耀的大鱼。",
+        "icon_id": "Fish Big",
+        "loc_key": "Inventory/FISH_BIG",
+        "fuel_weight": 1,
+        "food_satiation": null,
+        "icon_source": "InventoryIconMapping._itemImages (PPtr->Sprite)",
+        "name_source": "Inventory",
+        "desc_source": "Inventory"
+      }
+    },
+    {
+      "slug": "grass",
+      "id": "cult-of-the-lamb:items:grass",
+      "name": "Grass",
+      "source_tables": [
+        "items"
+      ],
+      "data_id": 35,
+      "origin_kind": null,
+      "zh": {
+        "name": "青草",
+        "description": "用作燃料的朴实材料。",
+        "lore": "浓密纠缠，粗韧野性。"
+      },
+      "provenance": [
+        {
+          "table": "items",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 35,
+        "enum_member": "GRASS",
+        "name_en": "Grass",
+        "name_zh": "青草",
+        "desc_en": "A simple material used as fuel.",
+        "desc_zh": "用作燃料的朴实材料。",
+        "lore_en": "Thick and knotted, coarse and wild.",
+        "lore_zh": "浓密纠缠，粗韧野性。",
+        "icon_id": "Grass",
+        "loc_key": "Inventory/GRASS",
+        "fuel_weight": 3,
+        "food_satiation": null,
+        "icon_source": "InventoryIconMapping._itemImages (PPtr->Sprite)",
+        "name_source": "Inventory",
+        "desc_source": "Inventory"
+      }
+    },
+    {
+      "slug": "fertilizer",
+      "id": "cult-of-the-lamb:items:fertilizer",
+      "name": "Fertilizer",
+      "source_tables": [
+        "items"
+      ],
+      "data_id": 39,
+      "origin_kind": null,
+      "zh": {
+        "name": "肥料",
+        "description": "富含营养，可用于农地。",
+        "lore": "味道闻起来不太好……还温温的。"
+      },
+      "provenance": [
+        {
+          "table": "items",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 39,
+        "enum_member": "POOP",
+        "name_en": "Fertilizer",
+        "name_zh": "肥料",
+        "desc_en": "Rich in nutrients, useful on Farm Plots.",
+        "desc_zh": "富含营养，可用于农地。",
+        "lore_en": "Doesn't smell too good... still warm.",
+        "lore_zh": "味道闻起来不太好……还温温的。",
+        "icon_id": "Poop",
+        "loc_key": "Inventory/POOP",
+        "fuel_weight": null,
+        "food_satiation": null,
+        "icon_source": "InventoryIconMapping._itemImages (PPtr->Sprite)",
+        "name_source": "Inventory",
+        "desc_source": "Inventory"
+      }
+    },
+    {
+      "slug": "small-gift",
+      "id": "cult-of-the-lamb:items:small-gift",
+      "name": "Small Gift",
+      "source_tables": [
+        "items"
+      ],
+      "data_id": 43,
+      "origin_kind": null,
+      "zh": {
+        "name": "小型礼物",
+        "description": "增加教徒忠诚度的小型礼物。",
+        "lore": "你的慷慨还是有极限的。"
+      },
+      "provenance": [
+        {
+          "table": "items",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 43,
+        "enum_member": "GIFT_SMALL",
+        "name_en": "Small Gift",
+        "name_zh": "小型礼物",
+        "desc_en": "A small gift to raise the Loyalty of a Follower.",
+        "desc_zh": "增加教徒忠诚度的小型礼物。",
+        "lore_en": "Your generosity knows some bounds.",
+        "lore_zh": "你的慷慨还是有极限的。",
+        "icon_id": "GiftSmall",
+        "loc_key": "Inventory/GIFT_SMALL",
+        "fuel_weight": null,
+        "food_satiation": null,
+        "icon_source": "InventoryIconMapping._itemImages (PPtr->Sprite)",
+        "name_source": "Inventory",
+        "desc_source": "Inventory"
+      }
+    },
+    {
+      "slug": "big-gift",
+      "id": "cult-of-the-lamb:items:big-gift",
+      "name": "Big Gift",
+      "source_tables": [
+        "items"
+      ],
+      "data_id": 44,
+      "origin_kind": null,
+      "zh": {
+        "name": "大型礼物",
+        "description": "增加教徒忠诚度的礼物。",
+        "lore": "你的慷慨没有极限。"
+      },
+      "provenance": [
+        {
+          "table": "items",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 44,
+        "enum_member": "GIFT_MEDIUM",
+        "name_en": "Big Gift",
+        "name_zh": "大型礼物",
+        "desc_en": "A gift to raise the Loyalty of a Follower.",
+        "desc_zh": "增加教徒忠诚度的礼物。",
+        "lore_en": "Your generosity knows no bounds.",
+        "lore_zh": "你的慷慨没有极限。",
+        "icon_id": "GiftMedium",
+        "loc_key": "Inventory/GIFT_MEDIUM",
+        "fuel_weight": null,
+        "food_satiation": null,
+        "icon_source": "InventoryIconMapping._itemImages (PPtr->Sprite)",
+        "name_source": "Inventory",
+        "desc_source": "Inventory"
+      }
+    },
+    {
+      "slug": "flower-necklace",
+      "id": "cult-of-the-lamb:items:flower-necklace",
+      "name": "Flower Necklace",
+      "source_tables": [
+        "items"
+      ],
+      "data_id": 45,
+      "origin_kind": null,
+      "zh": {
+        "name": "花朵项链",
+        "description": "增加教徒产生虔诚度的速度",
+        "lore": "这朵花绽放永恒。"
+      },
+      "provenance": [
+        {
+          "table": "items",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 45,
+        "enum_member": "Necklace_1",
+        "name_en": "Flower Necklace",
+        "name_zh": "花朵项链",
+        "desc_en": "Follower will generate Devotion faster.",
+        "desc_zh": "增加教徒产生虔诚度的速度",
+        "lore_en": "This flower blooms eternal.",
+        "lore_zh": "这朵花绽放永恒。",
+        "icon_id": "Necklace_1",
+        "loc_key": "Inventory/Necklace_1",
+        "fuel_weight": null,
+        "food_satiation": null,
+        "name_source": "Inventory",
+        "desc_source": "Inventory"
+      }
+    },
+    {
+      "slug": "feather-necklace",
+      "id": "cult-of-the-lamb:items:feather-necklace",
+      "name": "Feather Necklace",
+      "source_tables": [
+        "items"
+      ],
+      "data_id": 46,
+      "origin_kind": null,
+      "zh": {
+        "name": "羽毛项链",
+        "description": "增加教徒的移动速度",
+        "lore": "灌输了鸟的活力。"
+      },
+      "provenance": [
+        {
+          "table": "items",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 46,
+        "enum_member": "Necklace_2",
+        "name_en": "Feather Necklace",
+        "name_zh": "羽毛项链",
+        "desc_en": "Follower will have increased movement speed.",
+        "desc_zh": "增加教徒的移动速度",
+        "lore_en": "Imbued with the vitality of a bird.",
+        "lore_zh": "灌输了鸟的活力。",
+        "icon_id": "Necklace_2",
+        "loc_key": "Inventory/Necklace_2",
+        "fuel_weight": null,
+        "food_satiation": null,
+        "name_source": "Inventory",
+        "desc_source": "Inventory"
+      }
+    },
+    {
+      "slug": "skull-necklace",
+      "id": "cult-of-the-lamb:items:skull-necklace",
+      "name": "Skull Necklace",
+      "source_tables": [
+        "items"
+      ],
+      "data_id": 47,
+      "origin_kind": null,
+      "zh": {
+        "name": "头骨项链",
+        "description": "教徒的寿命将异常增加，增长为预期寿命的二倍。",
+        "lore": "始终带着诡笑的头骨。"
+      },
+      "provenance": [
+        {
+          "table": "items",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 47,
+        "enum_member": "Necklace_3",
+        "name_en": "Skull Necklace",
+        "name_zh": "头骨项链",
+        "desc_en": "Follower will live an unnaturally long life, double what would usually be expected.",
+        "desc_zh": "教徒的寿命将异常增加，增长为预期寿命的二倍。",
+        "lore_en": "A skull will grin forevermore.",
+        "lore_zh": "始终带着诡笑的头骨。",
+        "icon_id": "Necklace_3",
+        "loc_key": "Inventory/Necklace_3",
+        "fuel_weight": null,
+        "food_satiation": null,
+        "name_source": "Inventory",
+        "desc_source": "Inventory"
+      }
+    },
+    {
+      "slug": "natures-necklace",
+      "id": "cult-of-the-lamb:items:natures-necklace",
+      "name": "Natures Necklace",
+      "source_tables": [
+        "items"
+      ],
+      "data_id": 48,
+      "origin_kind": null,
+      "zh": {
+        "name": "自然项链",
+        "description": "教徒将采到额外资源",
+        "lore": "配戴者见美景。"
+      },
+      "provenance": [
+        {
+          "table": "items",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 48,
+        "enum_member": "Necklace_4",
+        "name_en": "Natures Necklace",
+        "name_zh": "自然项链",
+        "desc_en": "Follower will harvest bonus resources.",
+        "desc_zh": "教徒将采到额外资源",
+        "lore_en": "Beauty is in the eye of the bearer.",
+        "lore_zh": "配戴者见美景。",
+        "icon_id": "Necklace_4",
+        "loc_key": "Inventory/Necklace_4",
+        "fuel_weight": null,
+        "food_satiation": null,
+        "name_source": "Inventory",
+        "desc_source": "Inventory"
+      }
+    },
+    {
+      "slug": "moon-necklace",
+      "id": "cult-of-the-lamb:items:moon-necklace",
+      "name": "Moon Necklace",
+      "source_tables": [
+        "items"
+      ],
+      "data_id": 49,
+      "origin_kind": null,
+      "zh": {
+        "name": "月之项链",
+        "description": "教徒永远不必睡觉",
+        "lore": "梦见我吧。"
+      },
+      "provenance": [
+        {
+          "table": "items",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 49,
+        "enum_member": "Necklace_5",
+        "name_en": "Moon Necklace",
+        "name_zh": "月之项链",
+        "desc_en": "Follower will never sleep.",
+        "desc_zh": "教徒永远不必睡觉",
+        "lore_en": "Dream of me.",
+        "lore_zh": "梦见我吧。",
+        "icon_id": "Necklace_5",
+        "loc_key": "Inventory/Necklace_5",
+        "fuel_weight": null,
+        "food_satiation": null,
+        "name_source": "Inventory",
+        "desc_source": "Inventory"
+      }
+    },
+    {
+      "slug": "pumpkin",
+      "id": "cult-of-the-lamb:items:pumpkin",
+      "name": "Pumpkin",
+      "source_tables": [
+        "items"
+      ],
+      "data_id": 50,
+      "origin_kind": null,
+      "zh": {
+        "name": "南瓜",
+        "description": "一种大型食材。",
+        "lore": "丰收的成果。"
+      },
+      "provenance": [
+        {
+          "table": "items",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 50,
+        "enum_member": "PUMPKIN",
+        "name_en": "Pumpkin",
+        "name_zh": "南瓜",
+        "desc_en": "A hearty ingredient.",
+        "desc_zh": "一种大型食材。",
+        "lore_en": "The fruits of a bountiful harvest.",
+        "lore_zh": "丰收的成果。",
+        "icon_id": "Pumpkin",
+        "loc_key": "Inventory/PUMPKIN",
+        "fuel_weight": 1,
+        "food_satiation": null,
+        "icon_source": "InventoryIconMapping._itemImages (PPtr->Sprite)",
+        "name_source": "Inventory",
+        "desc_source": "Inventory"
+      }
+    },
+    {
+      "slug": "pumpkin-seed",
+      "id": "cult-of-the-lamb:items:pumpkin-seed",
+      "name": "Pumpkin Seed",
+      "source_tables": [
+        "items"
+      ],
+      "data_id": 51,
+      "origin_kind": null,
+      "zh": {
+        "name": "南瓜种子",
+        "description": "可种在农地里。",
+        "lore": "丰收的起点。"
+      },
+      "provenance": [
+        {
+          "table": "items",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 51,
+        "enum_member": "SEED_PUMPKIN",
+        "name_en": "Pumpkin Seed",
+        "name_zh": "南瓜种子",
+        "desc_en": "Plant this in a <color=#FFD201>Farm Plot.</color>",
+        "desc_zh": "可种在<color=#FFD201>农地</color>里。",
+        "lore_en": "The start of a bountiful harvest.",
+        "lore_zh": "丰收的起点。",
+        "icon_id": "Seed Pumpkin",
+        "loc_key": "Inventory/SEED_PUMPKIN",
+        "fuel_weight": null,
+        "food_satiation": null,
+        "icon_source": "InventoryIconMapping._itemImages (PPtr->Sprite)",
+        "name_source": "Inventory",
+        "desc_source": "Inventory"
+      }
+    },
+    {
+      "slug": "camellia",
+      "id": "cult-of-the-lamb:items:camellia",
+      "name": "Camellia",
+      "source_tables": [
+        "items"
+      ],
+      "data_id": 55,
+      "origin_kind": null,
+      "zh": {
+        "name": "山茶花",
+        "description": "娇贵的花，可用于观赏和入药。",
+        "lore": "血液和最深层欲望的颜色。"
+      },
+      "provenance": [
+        {
+          "table": "items",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 55,
+        "enum_member": "FLOWER_RED",
+        "name_en": "Camellia",
+        "name_zh": "山茶花",
+        "desc_en": "A delicate flower useful for its beauty and medicinal benefits.",
+        "desc_zh": "娇贵的花，可用于观赏和入药。",
+        "lore_en": "The colour of blood and deepest desire.",
+        "lore_zh": "血液和最深层欲望的颜色。",
+        "icon_id": "FlowerBoxFlower_1_BottomAligned",
+        "loc_key": "Inventory/FLOWER_RED",
+        "fuel_weight": null,
+        "food_satiation": null,
+        "icon_source": "InventoryIconMapping._itemImages (PPtr->Sprite)",
+        "name_source": "Inventory",
+        "desc_source": "Inventory"
+      }
+    },
+    {
+      "slug": "snowdrop",
+      "id": "cult-of-the-lamb:items:snowdrop",
+      "name": "Snowdrop",
+      "source_tables": [
+        "items"
+      ],
+      "data_id": 56,
+      "origin_kind": null,
+      "zh": {
+        "name": "雪花莲",
+        "description": "纯洁之花，用途甚广。",
+        "lore": "像雪花一样苍白细腻。"
+      },
+      "provenance": [
+        {
+          "table": "items",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 56,
+        "enum_member": "FLOWER_WHITE",
+        "name_en": "Snowdrop",
+        "name_zh": "雪花莲",
+        "desc_en": "A flower of purity, with many uses.",
+        "desc_zh": "纯洁之花，用途甚广。",
+        "lore_en": "Pale and delicate as a snowflake.",
+        "lore_zh": "像雪花一样苍白细腻。",
+        "icon_id": "Flowers_Snow",
+        "loc_key": "Inventory/FLOWER_WHITE",
+        "fuel_weight": null,
+        "food_satiation": null,
+        "icon_source": "InventoryIconMapping._itemImages (PPtr->Sprite)",
+        "name_source": "Inventory",
+        "desc_source": "Inventory"
+      }
+    },
+    {
+      "slug": "follower-meat",
+      "id": "cult-of-the-lamb:items:follower-meat",
+      "name": "Follower Meat",
+      "source_tables": [
+        "items"
+      ],
+      "data_id": 62,
+      "origin_kind": null,
+      "zh": {
+        "name": "教徒之肉",
+        "description": "从生前追随你的教徒身上获得的肉。",
+        "lore": "教徒献出自己的灵魂，你取用其肉身。"
+      },
+      "provenance": [
+        {
+          "table": "items",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 62,
+        "enum_member": "FOLLOWER_MEAT",
+        "name_en": "Follower Meat",
+        "name_zh": "教徒之肉",
+        "desc_en": "The harvested meat of one who once followed you.",
+        "desc_zh": "从生前追随你的教徒身上获得的肉。",
+        "lore_en": "They gave their soul, you took their flesh.",
+        "lore_zh": "教徒献出自己的灵魂，你取用其肉身。",
+        "icon_id": "MeatLarge",
+        "loc_key": "Inventory/FOLLOWER_MEAT",
+        "fuel_weight": 1,
+        "food_satiation": null,
+        "icon_source": "InventoryIconMapping._itemImages (PPtr->Sprite)",
+        "name_source": "Inventory",
+        "desc_source": "Inventory"
+      }
+    },
+    {
+      "slug": "follower-meat-rotten",
+      "id": "cult-of-the-lamb:items:follower-meat-rotten",
+      "name": "Follower Meat Rotten",
+      "source_tables": [
+        "items"
+      ],
+      "data_id": 63,
+      "origin_kind": null,
+      "zh": {
+        "name": "教徒腐肉",
+        "description": "生前追随你的教徒身上的腐肉。",
+        "lore": "教徒献出自己的灵魂，你取用其肉身。"
+      },
+      "provenance": [
+        {
+          "table": "items",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 63,
+        "enum_member": "FOLLOWER_MEAT_ROTTEN",
+        "name_en": "Follower Meat Rotten",
+        "name_zh": "教徒腐肉",
+        "desc_en": "The rotten meat of one who once followed you.",
+        "desc_zh": "生前追随你的教徒身上的腐肉。",
+        "lore_en": "They gave their soul, you took their flesh.",
+        "lore_zh": "教徒献出自己的灵魂，你取用其肉身。",
+        "icon_id": "MeatLarge Rotten",
+        "loc_key": "Inventory/FOLLOWER_MEAT_ROTTEN",
+        "fuel_weight": 1,
+        "food_satiation": null,
+        "icon_source": "InventoryIconMapping._itemImages (PPtr->Sprite)",
+        "name_source": "Inventory",
+        "desc_source": "Inventory"
+      }
+    },
+    {
+      "slug": "menticide-mushroom-spore",
+      "id": "cult-of-the-lamb:items:menticide-mushroom-spore",
+      "name": "Menticide Mushroom Spore",
+      "source_tables": [
+        "items"
+      ],
+      "data_id": 70,
+      "origin_kind": null,
+      "zh": {
+        "name": "噬心蘑菇孢子",
+        "description": "可种在农地里。",
+        "lore": "不是植物也不是动物，菇肉却会令人中毒。"
+      },
+      "provenance": [
+        {
+          "table": "items",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 70,
+        "enum_member": "SEED_MUSHROOM",
+        "name_en": "Menticide Mushroom Spore",
+        "name_zh": "噬心蘑菇孢子",
+        "desc_en": "Plant this in a <color=#FFD201>Farm Plot.</color>",
+        "desc_zh": "可种在<color=#FFD201>农地</color>里。",
+        "lore_en": "Neither plant nor animal, but imbued with intoxicating flesh.",
+        "lore_zh": "不是植物也不是动物，菇肉却会令人中毒。",
+        "icon_id": "SeedMushroom",
+        "loc_key": "Inventory/SEED_MUSHROOM",
+        "fuel_weight": null,
+        "food_satiation": null,
+        "icon_source": "InventoryIconMapping._itemImages (PPtr->Sprite)",
+        "name_source": "Inventory",
+        "desc_source": "Inventory"
+      }
+    },
+    {
+      "slug": "camellia-seed",
+      "id": "cult-of-the-lamb:items:camellia-seed",
+      "name": "Camellia Seed",
+      "source_tables": [
+        "items"
+      ],
+      "data_id": 72,
+      "origin_kind": null,
+      "zh": {
+        "name": "山茶花种子",
+        "description": "可种在农地里。",
+        "lore": "有一天会开花的。"
+      },
+      "provenance": [
+        {
+          "table": "items",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 72,
+        "enum_member": "SEED_FLOWER_RED",
+        "name_en": "Camellia Seed",
+        "name_zh": "山茶花种子",
+        "desc_en": "Plant this in a <color=#FFD201>Farm Plot.</color>",
+        "desc_zh": "可种在<color=#FFD201>农地</color>里。",
+        "lore_en": "Will one day bloom.",
+        "lore_zh": "有一天会开花的。",
+        "icon_id": "SeedRedFlower",
+        "loc_key": "Inventory/SEED_FLOWER_RED",
+        "fuel_weight": null,
+        "food_satiation": null,
+        "icon_source": "InventoryIconMapping._itemImages (PPtr->Sprite)",
+        "name_source": "Inventory",
+        "desc_source": "Inventory"
+      }
+    },
+    {
+      "slug": "forget-me-not",
+      "id": "cult-of-the-lamb:items:forget-me-not",
+      "name": "Forget-Me-Not",
+      "source_tables": [
+        "items"
+      ],
+      "data_id": 77,
+      "origin_kind": null,
+      "zh": {
+        "name": "勿忘我",
+        "description": "一种生长在阴影中的花，用途甚广。",
+        "lore": "勿忘这里发生过的事。"
+      },
+      "provenance": [
+        {
+          "table": "items",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 77,
+        "enum_member": "FLOWER_PURPLE",
+        "name_en": "Forget-Me-Not",
+        "name_zh": "勿忘我",
+        "desc_en": "A flower that grows in shade, with many uses.",
+        "desc_zh": "一种生长在阴影中的花，用途甚广。",
+        "lore_en": "Forget not what has passed here.",
+        "lore_zh": "勿忘这里发生过的事。",
+        "icon_id": "Flowers_Purple",
+        "loc_key": "Inventory/FLOWER_PURPLE",
+        "fuel_weight": null,
+        "food_satiation": null,
+        "icon_source": "InventoryIconMapping._itemImages (PPtr->Sprite)",
+        "name_source": "Inventory",
+        "desc_source": "Inventory"
+      }
+    },
+    {
+      "slug": "wooden-planks",
+      "id": "cult-of-the-lamb:items:wooden-planks",
+      "name": "Wooden Planks",
+      "source_tables": [
+        "items"
+      ],
+      "data_id": 81,
+      "origin_kind": null,
+      "zh": {
+        "name": "木板",
+        "description": "用于建造稳固建筑物的材料。",
+        "lore": "我们让自然服从自己，以便追求秩序。"
+      },
+      "provenance": [
+        {
+          "table": "items",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 81,
+        "enum_member": "LOG_REFINED",
+        "name_en": "Wooden Planks",
+        "name_zh": "木板",
+        "desc_en": "A material used for building sturdy structures.",
+        "desc_zh": "用于建造稳固建筑物的材料。",
+        "lore_en": "So we bend nature to our will in pursuit of order.",
+        "lore_zh": "我们让自然服从自己，以便追求秩序。",
+        "icon_id": "LogRefined",
+        "loc_key": "Inventory/LOG_REFINED",
+        "fuel_weight": null,
+        "food_satiation": null,
+        "icon_source": "InventoryIconMapping._itemImages (PPtr->Sprite)",
+        "name_source": "Inventory",
+        "desc_source": "Inventory"
+      }
+    },
+    {
+      "slug": "stone-blocks",
+      "id": "cult-of-the-lamb:items:stone-blocks",
+      "name": "Stone Blocks",
+      "source_tables": [
+        "items"
+      ],
+      "data_id": 82,
+      "origin_kind": null,
+      "zh": {
+        "name": "石砖",
+        "description": "用于建造稳固建筑物的材料。",
+        "lore": "我们形塑大地盘石，建造城市。"
+      },
+      "provenance": [
+        {
+          "table": "items",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 82,
+        "enum_member": "STONE_REFINED",
+        "name_en": "Stone Blocks",
+        "name_zh": "石砖",
+        "desc_en": "A material used for building sturdy structures.",
+        "desc_zh": "用于建造稳固建筑物的材料。",
+        "lore_en": "We mould the very earth itself to build our city.",
+        "lore_zh": "我们形塑大地盘石，建造城市。",
+        "icon_id": "StoneRefined",
+        "loc_key": "Inventory/STONE_REFINED",
+        "fuel_weight": null,
+        "food_satiation": null,
+        "icon_source": "InventoryIconMapping._itemImages (PPtr->Sprite)",
+        "name_source": "Inventory",
+        "desc_source": "Inventory"
+      }
+    },
+    {
+      "slug": "gold-nugget",
+      "id": "cult-of-the-lamb:items:gold-nugget",
+      "name": "Gold Nugget",
+      "source_tables": [
+        "items"
+      ],
+      "data_id": 83,
+      "origin_kind": null,
+      "zh": {
+        "name": "金块",
+        "description": "可以圣化为金币的金块。",
+        "lore": "据说是某位古代女神的眼泪。"
+      },
+      "provenance": [
+        {
+          "table": "items",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 83,
+        "enum_member": "GOLD_NUGGET",
+        "name_en": "Gold Nugget",
+        "name_zh": "金块",
+        "desc_en": "A nugget of gold that can be refined into coin.",
+        "desc_zh": "可以圣化为金币的金块。",
+        "lore_en": "Said to be the tears of an ancient goddess.",
+        "lore_zh": "据说是某位古代女神的眼泪。",
+        "icon_id": "GoldNugget",
+        "loc_key": "Inventory/GOLD_NUGGET",
+        "fuel_weight": null,
+        "food_satiation": null,
+        "icon_source": "InventoryIconMapping._itemImages (PPtr->Sprite)",
+        "name_source": "Inventory",
+        "desc_source": "Inventory"
+      }
+    },
+    {
+      "slug": "gold-bars",
+      "id": "cult-of-the-lamb:items:gold-bars",
+      "name": "Gold Bars",
+      "source_tables": [
+        "items"
+      ],
+      "data_id": 86,
+      "origin_kind": null,
+      "zh": {
+        "name": "金条",
+        "description": "用于建造神圣建筑物的昂贵材料。",
+        "lore": "追逐这种华丽宝物的过程夺走了无数条生命。"
+      },
+      "provenance": [
+        {
+          "table": "items",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 86,
+        "enum_member": "GOLD_REFINED",
+        "name_en": "Gold Bars",
+        "name_zh": "金条",
+        "desc_en": "An expensive material used for building sacred structures.",
+        "desc_zh": "用于建造神圣建筑物的昂贵材料。",
+        "lore_en": "Countless souls have been lost in pursuit of this glittering treasure.",
+        "lore_zh": "追逐这种华丽宝物的过程夺走了无数条生命。",
+        "icon_id": "GoldRefined",
+        "loc_key": "Inventory/GOLD_REFINED",
+        "fuel_weight": 15,
+        "food_satiation": null,
+        "icon_source": "InventoryIconMapping._itemImages (PPtr->Sprite)",
+        "name_source": "Inventory",
+        "desc_source": "Inventory"
+      }
+    },
+    {
+      "slug": "crystal-shards",
+      "id": "cult-of-the-lamb:items:crystal-shards",
+      "name": "Crystal Shards",
+      "source_tables": [
+        "items"
+      ],
+      "data_id": 89,
+      "origin_kind": null,
+      "zh": {
+        "name": "水晶碎片",
+        "description": "用于建造漂亮装饰的材料。",
+        "lore": "散发出不祥灵气，像心脏般跳动着。"
+      },
+      "provenance": [
+        {
+          "table": "items",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 89,
+        "enum_member": "CRYSTAL",
+        "name_en": "Crystal Shards",
+        "name_zh": "水晶碎片",
+        "desc_en": "A material used for building pretty decorations.",
+        "desc_zh": "用于建造漂亮装饰的材料。",
+        "lore_en": "Emanates an ominous aura, beating as if it were a heart.",
+        "lore_zh": "散发出不祥灵气，像心脏般跳动着。",
+        "icon_id": "Crystal",
+        "loc_key": "Inventory/CRYSTAL",
+        "fuel_weight": null,
+        "food_satiation": null,
+        "icon_source": "InventoryIconMapping._itemImages (PPtr->Sprite)",
+        "name_source": "Inventory",
+        "desc_source": "Inventory"
+      }
+    },
+    {
+      "slug": "spider-silk",
+      "id": "cult-of-the-lamb:items:spider-silk",
+      "name": "Spider Silk",
+      "source_tables": [
+        "items"
+      ],
+      "data_id": 90,
+      "origin_kind": null,
+      "zh": {
+        "name": "蜘蛛丝",
+        "description": "纤细但强韧，从蜘蛛网上抽出，可用于建造装饰。",
+        "lore": "发出辉煌气质的微光。"
+      },
+      "provenance": [
+        {
+          "table": "items",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 90,
+        "enum_member": "SPIDER_WEB",
+        "name_en": "Spider Silk",
+        "name_zh": "蜘蛛丝",
+        "desc_en": "Delicate yet strong, pulled from the webs of spiders and used for building decorations.",
+        "desc_zh": "纤细但强韧，从蜘蛛网上抽出，可用于建造装饰。",
+        "lore_en": "It shimmers with a majestic quality.",
+        "lore_zh": "发出辉煌气质的微光。",
+        "icon_id": "SpiderWeb",
+        "loc_key": "Inventory/SPIDER_WEB",
+        "fuel_weight": null,
+        "food_satiation": null,
+        "icon_source": "InventoryIconMapping._itemImages (PPtr->Sprite)",
+        "name_source": "Inventory",
+        "desc_source": "Inventory"
+      }
+    },
+    {
+      "slug": "crab",
+      "id": "cult-of-the-lamb:items:crab",
+      "name": "Crab",
+      "source_tables": [
+        "items"
+      ],
+      "data_id": 91,
+      "origin_kind": null,
+      "zh": {
+        "name": "螃蟹",
+        "description": "小小的螯。",
+        "lore": "蟹爪锐利，外壳坚硬。"
+      },
+      "provenance": [
+        {
+          "table": "items",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 91,
+        "enum_member": "FISH_CRAB",
+        "name_en": "Crab",
+        "name_zh": "螃蟹",
+        "desc_en": "A wee nipper.",
+        "desc_zh": "小小的螯。",
+        "lore_en": "Sharp claw, strong shell.",
+        "lore_zh": "蟹爪锐利，外壳坚硬。",
+        "icon_id": "Fish_Crab",
+        "loc_key": "Inventory/FISH_CRAB",
+        "fuel_weight": 1,
+        "food_satiation": null,
+        "icon_source": "InventoryIconMapping._itemImages (PPtr->Sprite)",
+        "name_source": "Inventory",
+        "desc_source": "Inventory"
+      }
+    },
+    {
+      "slug": "lobster",
+      "id": "cult-of-the-lamb:items:lobster",
+      "name": "Lobster",
+      "source_tables": [
+        "items"
+      ],
+      "data_id": 92,
+      "origin_kind": null,
+      "zh": {
+        "name": "龙虾",
+        "description": "大大的螯。",
+        "lore": "给富人或表现良好者。"
+      },
+      "provenance": [
+        {
+          "table": "items",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 92,
+        "enum_member": "FISH_LOBSTER",
+        "name_en": "Lobster",
+        "name_zh": "龙虾",
+        "desc_en": "A big nipper.",
+        "desc_zh": "大大的螯。",
+        "lore_en": "For the wealthy or well behaved.",
+        "lore_zh": "给富人或表现良好者。",
+        "icon_id": "Fish_Lobster",
+        "loc_key": "Inventory/FISH_LOBSTER",
+        "fuel_weight": 1,
+        "food_satiation": null,
+        "icon_source": "InventoryIconMapping._itemImages (PPtr->Sprite)",
+        "name_source": "Inventory",
+        "desc_source": "Inventory"
+      }
+    },
+    {
+      "slug": "octopus",
+      "id": "cult-of-the-lamb:items:octopus",
+      "name": "Octopus",
+      "source_tables": [
+        "items"
+      ],
+      "data_id": 93,
+      "origin_kind": null,
+      "zh": {
+        "name": "章鱼",
+        "description": "有八只扭来扭去的脚。",
+        "lore": "这个生物看起来智商颇高……"
+      },
+      "provenance": [
+        {
+          "table": "items",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 93,
+        "enum_member": "FISH_OCTOPUS",
+        "name_en": "Octopus",
+        "name_zh": "章鱼",
+        "desc_en": "It has eight wiggling legs.",
+        "desc_zh": "有八只扭来扭去的脚。",
+        "lore_en": "This creature almost seems intelligent...",
+        "lore_zh": "这个生物看起来智商颇高……",
+        "icon_id": "Fish_Octopus",
+        "loc_key": "Inventory/FISH_OCTOPUS",
+        "fuel_weight": 1,
+        "food_satiation": null,
+        "icon_source": "InventoryIconMapping._itemImages (PPtr->Sprite)",
+        "name_source": "Inventory",
+        "desc_source": "Inventory"
+      }
+    },
+    {
+      "slug": "squid",
+      "id": "cult-of-the-lamb:items:squid",
+      "name": "Squid",
+      "source_tables": [
+        "items"
+      ],
+      "data_id": 94,
+      "origin_kind": null,
+      "zh": {
+        "name": "鱿鱼",
+        "description": "有八只扭来扭去的卷须。",
+        "lore": "缩小版的海怪。"
+      },
+      "provenance": [
+        {
+          "table": "items",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 94,
+        "enum_member": "FISH_SQUID",
+        "name_en": "Squid",
+        "name_zh": "鱿鱼",
+        "desc_en": "It has eight wiggling tendrils.",
+        "desc_zh": "有八只扭来扭去的卷须。",
+        "lore_en": "A kraken in miniature.",
+        "lore_zh": "缩小版的海怪。",
+        "icon_id": "Fish_Squid",
+        "loc_key": "Inventory/FISH_SQUID",
+        "fuel_weight": 1,
+        "food_satiation": null,
+        "icon_source": "InventoryIconMapping._itemImages (PPtr->Sprite)",
+        "name_source": "Inventory",
+        "desc_source": "Inventory"
+      }
+    },
+    {
+      "slug": "swordfish",
+      "id": "cult-of-the-lamb:items:swordfish",
+      "name": "Swordfish",
+      "source_tables": [
+        "items"
+      ],
+      "data_id": 95,
+      "origin_kind": null,
+      "zh": {
+        "name": "剑鱼",
+        "description": "令人为之惊叹的渔获。",
+        "lore": "持剑！"
+      },
+      "provenance": [
+        {
+          "table": "items",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 95,
+        "enum_member": "FISH_SWORDFISH",
+        "name_en": "Swordfish",
+        "name_zh": "剑鱼",
+        "desc_en": "A truly remarkable catch.",
+        "desc_zh": "令人为之惊叹的渔获。",
+        "lore_en": "En guard!",
+        "lore_zh": "持剑！",
+        "icon_id": "Fish_Swordfish",
+        "loc_key": "Inventory/FISH_SWORDFISH",
+        "fuel_weight": 1,
+        "food_satiation": null,
+        "icon_source": "InventoryIconMapping._itemImages (PPtr->Sprite)",
+        "name_source": "Inventory",
+        "desc_source": "Inventory"
+      }
+    },
+    {
+      "slug": "blowfish",
+      "id": "cult-of-the-lamb:items:blowfish",
+      "name": "Blowfish",
+      "source_tables": [
+        "items"
+      ],
+      "data_id": 96,
+      "origin_kind": null,
+      "zh": {
+        "name": "鲀",
+        "description": "可口又危险。",
+        "lore": "鼓起来时烹煮能让份量加倍！"
+      },
+      "provenance": [
+        {
+          "table": "items",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 96,
+        "enum_member": "FISH_BLOWFISH",
+        "name_en": "Blowfish",
+        "name_zh": "鲀",
+        "desc_en": "Both delicate and dangerous.",
+        "desc_zh": "可口又危险。",
+        "lore_en": "Cook when inflated for double the food!",
+        "lore_zh": "鼓起来时烹煮能让份量加倍！",
+        "icon_id": "Fish_Blowfish",
+        "loc_key": "Inventory/FISH_BLOWFISH",
+        "fuel_weight": 1,
+        "food_satiation": null,
+        "icon_source": "InventoryIconMapping._itemImages (PPtr->Sprite)",
+        "name_source": "Inventory",
+        "desc_source": "Inventory"
+      }
+    },
+    {
+      "slug": "beetroot",
+      "id": "cult-of-the-lamb:items:beetroot",
+      "name": "Beetroot",
+      "source_tables": [
+        "items"
+      ],
+      "data_id": 97,
+      "origin_kind": null,
+      "zh": {
+        "name": "甜菜根",
+        "description": "烹饪食材，开胃又使人有精神。",
+        "lore": "莫名像一块肉……"
+      },
+      "provenance": [
+        {
+          "table": "items",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 97,
+        "enum_member": "BEETROOT",
+        "name_en": "Beetroot",
+        "name_zh": "甜菜根",
+        "desc_en": "Appetizing and invigorating ingredient for cooking.",
+        "desc_zh": "烹饪食材，开胃又使人有精神。",
+        "lore_en": "Strangely flesh-like...",
+        "lore_zh": "莫名像一块肉……",
+        "icon_id": "Beetroot",
+        "loc_key": "Inventory/BEETROOT",
+        "fuel_weight": 1,
+        "food_satiation": null,
+        "icon_source": "InventoryIconMapping._itemImages (PPtr->Sprite)",
+        "name_source": "Inventory",
+        "desc_source": "Inventory"
+      }
+    },
+    {
+      "slug": "beetroot-seeds",
+      "id": "cult-of-the-lamb:items:beetroot-seeds",
+      "name": "Beetroot Seeds",
+      "source_tables": [
+        "items"
+      ],
+      "data_id": 98,
+      "origin_kind": null,
+      "zh": {
+        "name": "甜菜根种子",
+        "description": "可种在农地里。",
+        "lore": "丰收的起点。"
+      },
+      "provenance": [
+        {
+          "table": "items",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 98,
+        "enum_member": "SEED_BEETROOT",
+        "name_en": "Beetroot Seeds",
+        "name_zh": "甜菜根种子",
+        "desc_en": "Plant this in a <color=#FFD201>Farm Plot.</color>",
+        "desc_zh": "可种在<color=#FFD201>农地</color>里。",
+        "lore_en": "The start of a bountiful harvest.",
+        "lore_zh": "丰收的起点。",
+        "icon_id": "Seed Beetroot",
+        "loc_key": "Inventory/SEED_BEETROOT",
+        "fuel_weight": null,
+        "food_satiation": null,
+        "icon_source": "InventoryIconMapping._itemImages (PPtr->Sprite)",
+        "name_source": "Inventory",
+        "desc_source": "Inventory"
+      }
+    },
+    {
+      "slug": "eye-of-the-witness",
+      "id": "cult-of-the-lamb:items:eye-of-the-witness",
+      "name": "Eye of the Witness",
+      "source_tables": [
+        "items"
+      ],
+      "data_id": 101,
+      "origin_kind": null,
+      "zh": {
+        "name": "见证者之眼",
+        "description": "可拿给普霖波换取奖励。",
+        "lore": "见证随时光消逝以及尚未降临之罪。"
+      },
+      "provenance": [
+        {
+          "table": "items",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 101,
+        "enum_member": "BEHOLDER_EYE",
+        "name_en": "Eye of the Witness",
+        "name_zh": "见证者之眼",
+        "desc_en": "Take this to <color=yellow>Plimbo</color> for a reward.",
+        "desc_zh": "可拿给<color=yellow>普霖波</color>换取奖励。",
+        "lore_en": "Seer of sins both faded in time, yet still to pass.",
+        "lore_zh": "见证随时光消逝以及尚未降临之罪。",
+        "icon_id": "BeholderEye",
+        "loc_key": "Inventory/BEHOLDER_EYE",
+        "fuel_weight": null,
+        "food_satiation": null,
+        "icon_source": "InventoryIconMapping._itemImages (PPtr->Sprite)",
+        "name_source": "Inventory",
+        "desc_source": "Inventory"
+      }
+    },
+    {
+      "slug": "cauliflower",
+      "id": "cult-of-the-lamb:items:cauliflower",
+      "name": "Cauliflower",
+      "source_tables": [
+        "items"
+      ],
+      "data_id": 102,
+      "origin_kind": null,
+      "zh": {
+        "name": "花菜",
+        "description": "美味又健康的料理食材。",
+        "lore": "外形像大脑，味道像纸。"
+      },
+      "provenance": [
+        {
+          "table": "items",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 102,
+        "enum_member": "CAULIFLOWER",
+        "name_en": "Cauliflower",
+        "name_zh": "花菜",
+        "desc_en": "Delicious and healthy ingredient for cooking.",
+        "desc_zh": "美味又健康的料理食材。",
+        "lore_en": "Looks like brains, tastes like paper.",
+        "lore_zh": "外形像大脑，味道像纸。",
+        "icon_id": "Cauliflower",
+        "loc_key": "Inventory/CAULIFLOWER",
+        "fuel_weight": 1,
+        "food_satiation": null,
+        "icon_source": "InventoryIconMapping._itemImages (PPtr->Sprite)",
+        "name_source": "Inventory",
+        "desc_source": "Inventory"
+      }
+    },
+    {
+      "slug": "cauliflower-seed",
+      "id": "cult-of-the-lamb:items:cauliflower-seed",
+      "name": "Cauliflower Seed",
+      "source_tables": [
+        "items"
+      ],
+      "data_id": 103,
+      "origin_kind": null,
+      "zh": {
+        "name": "花菜种子",
+        "description": "可种在农地里。",
+        "lore": "丰收的起点。"
+      },
+      "provenance": [
+        {
+          "table": "items",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 103,
+        "enum_member": "SEED_CAULIFLOWER",
+        "name_en": "Cauliflower Seed",
+        "name_zh": "花菜种子",
+        "desc_en": "Plant this in a <color=#FFD201>Farm Plot.</color>",
+        "desc_zh": "可种在<color=#FFD201>农地</color>里。",
+        "lore_en": "The start of a bountiful harvest.",
+        "lore_zh": "丰收的起点。",
+        "icon_id": "Seed Cauliflower",
+        "loc_key": "Inventory/SEED_CAULIFLOWER",
+        "fuel_weight": null,
+        "food_satiation": null,
+        "icon_source": "InventoryIconMapping._itemImages (PPtr->Sprite)",
+        "name_source": "Inventory",
+        "desc_source": "Inventory"
+      }
+    },
+    {
+      "slug": "morsel",
+      "id": "cult-of-the-lamb:items:morsel",
+      "name": "Morsel",
+      "source_tables": [
+        "items"
+      ],
+      "data_id": 105,
+      "origin_kind": null,
+      "zh": {
+        "name": "丁点儿肉",
+        "description": "一块干瘪的肉",
+        "lore": "软骨跟骨头上的一点点肉"
+      },
+      "provenance": [
+        {
+          "table": "items",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 105,
+        "enum_member": "MEAT_MORSEL",
+        "name_en": "Morsel",
+        "name_zh": "丁点儿肉",
+        "desc_en": "A scrawny piece of meat.",
+        "desc_zh": "一块干瘪的肉",
+        "lore_en": "Barely more than gristle and bone.",
+        "lore_zh": "软骨跟骨头上的一点点肉",
+        "icon_id": "Meat_Morsel",
+        "loc_key": "Inventory/MEAT_MORSEL",
+        "fuel_weight": null,
+        "food_satiation": null,
+        "icon_source": "InventoryIconMapping._itemImages (PPtr->Sprite)",
+        "name_source": "Inventory",
+        "desc_source": "Inventory"
+      }
+    },
+    {
+      "slug": "holy-talisman",
+      "id": "cult-of-the-lamb:items:holy-talisman",
+      "name": "Holy Talisman",
+      "source_tables": [
+        "items"
+      ],
+      "data_id": 114,
+      "origin_kind": null,
+      "zh": {
+        "name": "神圣护身符",
+        "description": "能在圣殿祭坛解锁新毛纺的神秘古物。",
+        "lore": "碎到四分五裂的护身符希望能再次完整。"
+      },
+      "provenance": [
+        {
+          "table": "items",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 114,
+        "enum_member": "TALISMAN",
+        "name_en": "Holy Talisman",
+        "name_zh": "神圣护身符",
+        "desc_en": "Mystical relics that can unlock new <color=#FFD201>Fleeces</color> from the Altar in your Temple.",
+        "desc_zh": "能在圣殿祭坛解锁新<color=#FFD201>毛纺</color>的神秘古物。",
+        "lore_en": "Scattered to the four winds, the talisman yearns to be whole once more.",
+        "lore_zh": "碎到四分五裂的护身符希望能再次完整。",
+        "icon_id": "TunicTalisman_Small",
+        "loc_key": "Inventory/TALISMAN",
+        "fuel_weight": null,
+        "food_satiation": null,
+        "icon_source": "InventoryIconMapping._itemImages (PPtr->Sprite)",
+        "name_source": "Inventory",
+        "desc_source": "Inventory"
+      }
+    },
+    {
+      "slug": "commandment-stone-fragment",
+      "id": "cult-of-the-lamb:items:commandment-stone-fragment",
+      "name": "Commandment Stone Fragment",
+      "source_tables": [
+        "items"
+      ],
+      "data_id": 116,
+      "origin_kind": null,
+      "zh": {
+        "name": "戒律石碎块",
+        "description": "可以用来在圣殿祭坛颁布新教条的戒律石。",
+        "lore": "赞叹伟大的圣羊，圣羊之言即为律法。"
+      },
+      "provenance": [
+        {
+          "table": "items",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 116,
+        "enum_member": "DOCTRINE_STONE",
+        "name_en": "Commandment Stone Fragment",
+        "name_zh": "戒律石碎块",
+        "desc_en": "Commandment Stones that can be used to declare new <color=#FFD201>Doctrines</cult> from the Altar in your Temple.",
+        "desc_zh": "可以用来在圣殿祭坛颁布新<color=#FFD201>教条</cult>的戒律石。",
+        "lore_en": "Praise be the mighty Lamb, for your word is law.",
+        "lore_zh": "赞叹伟大的圣羊，圣羊之言即为律法。",
+        "icon_id": "DoctrineStone_1",
+        "loc_key": "Inventory/DOCTRINE_STONE",
+        "fuel_weight": null,
+        "food_satiation": null,
+        "icon_source": "InventoryIconMapping._itemImages (PPtr->Sprite)",
+        "name_source": "Inventory",
+        "desc_source": "Inventory"
+      }
+    },
+    {
+      "slug": "shell",
+      "id": "cult-of-the-lamb:items:shell",
+      "name": "Shell",
+      "source_tables": [
+        "items"
+      ],
+      "data_id": 117,
+      "origin_kind": null,
+      "zh": {
+        "name": "壳",
+        "description": "看起来曾经是某种圣坛的一部分……",
+        "lore": "昔日的高贵护甲，如今成了弃置残骸。"
+      },
+      "provenance": [
+        {
+          "table": "items",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 117,
+        "enum_member": "SHELL",
+        "name_en": "Shell",
+        "name_zh": "壳",
+        "desc_en": "It looks like it was once part of a shrine of some kind...",
+        "desc_zh": "看起来曾经是某种圣坛的一部分……",
+        "lore_en": "Once noble armor, now discarded debris.",
+        "lore_zh": "昔日的高贵护甲，如今成了弃置残骸。",
+        "icon_id": "Shell",
+        "loc_key": "Inventory/SHELL",
+        "fuel_weight": null,
+        "food_satiation": null,
+        "icon_source": "InventoryIconMapping._itemImages (PPtr->Sprite)",
+        "name_source": "Inventory",
+        "desc_source": "Inventory"
+      }
+    },
+    {
+      "slug": "god-tear",
+      "id": "cult-of-the-lamb:items:god-tear",
+      "name": "God Tear",
+      "source_tables": [
+        "items"
+      ],
+      "data_id": 119,
+      "origin_kind": null,
+      "zh": {
+        "name": "神之泪",
+        "description": "某一位太古众神的眼泪结晶。",
+        "lore": "是什么事使一位神哭泣？"
+      },
+      "provenance": [
+        {
+          "table": "items",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 119,
+        "enum_member": "GOD_TEAR",
+        "name_en": "God Tear",
+        "name_zh": "神之泪",
+        "desc_en": "A crystalised tear from one of the First Gods.",
+        "desc_zh": "某一位太古众神的眼泪结晶。",
+        "lore_en": "What may cause a God to weep?",
+        "lore_zh": "是什么事使一位神哭泣？",
+        "icon_id": "GodTear",
+        "loc_key": "Inventory/GOD_TEAR",
+        "fuel_weight": null,
+        "food_satiation": null,
+        "icon_source": "InventoryIconMapping._itemImages (PPtr->Sprite)",
+        "name_source": "Inventory",
+        "desc_source": "Inventory"
+      }
+    },
+    {
+      "slug": "forgotten-commandment-stone",
+      "id": "cult-of-the-lamb:items:forgotten-commandment-stone",
+      "name": "Forgotten Commandment Stone",
+      "source_tables": [
+        "items"
+      ],
+      "data_id": 121,
+      "origin_kind": null,
+      "zh": {
+        "name": "忘却戒律石",
+        "description": "解锁未选择教条的石头。",
+        "lore": "神难道无法拥有一切？"
+      },
+      "provenance": [
+        {
+          "table": "items",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 121,
+        "enum_member": "CRYSTAL_DOCTRINE_STONE",
+        "name_en": "Forgotten Commandment Stone",
+        "name_zh": "忘却戒律石",
+        "desc_en": "Stone used for unlocking unused Doctrines.",
+        "desc_zh": "解锁未选择教条的石头。",
+        "lore_en": "May a God not have it all?",
+        "lore_zh": "神难道无法拥有一切？",
+        "icon_id": "CrystalDoctrineStone",
+        "loc_key": "Inventory/CRYSTAL_DOCTRINE_STONE",
+        "fuel_weight": null,
+        "food_satiation": null,
+        "icon_source": "InventoryIconMapping._itemImages (PPtr->Sprite)",
+        "name_source": "Inventory",
+        "desc_source": "Inventory"
+      }
+    },
+    {
+      "slug": "loyalty-necklace",
+      "id": "cult-of-the-lamb:items:loyalty-necklace",
+      "name": "Loyalty Necklace",
+      "source_tables": [
+        "items"
+      ],
+      "data_id": 122,
+      "origin_kind": null,
+      "zh": {
+        "name": "忠诚项链",
+        "description": "教徒永远不会反教。",
+        "lore": "盲目的信仰平静但真切。"
+      },
+      "provenance": [
+        {
+          "table": "items",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 122,
+        "enum_member": "Necklace_Loyalty",
+        "name_en": "Loyalty Necklace",
+        "name_zh": "忠诚项链",
+        "desc_en": "Follower will never Dissent.",
+        "desc_zh": "教徒永远不会反教。",
+        "lore_en": "Blind faith is still yet true.",
+        "lore_zh": "盲目的信仰平静但真切。",
+        "icon_id": "Necklace_9",
+        "loc_key": "Inventory/Necklace_Loyalty",
+        "fuel_weight": null,
+        "food_satiation": null,
+        "icon_source": "InventoryIconMapping._itemImages (PPtr->Sprite)",
+        "name_source": "Inventory",
+        "desc_source": "Inventory"
+      }
+    },
+    {
+      "slug": "demonic-necklace",
+      "id": "cult-of-the-lamb:items:demonic-necklace",
+      "name": "Demonic Necklace",
+      "source_tables": [
+        "items"
+      ],
+      "data_id": 123,
+      "origin_kind": null,
+      "zh": {
+        "name": "恶魔项链",
+        "description": "教徒的恶魔等级增加。",
+        "lore": "时常心怀憎恨。"
+      },
+      "provenance": [
+        {
+          "table": "items",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 123,
+        "enum_member": "Necklace_Demonic",
+        "name_en": "Demonic Necklace",
+        "name_zh": "恶魔项链",
+        "desc_en": "Follower has increased demon level.",
+        "desc_zh": "教徒的恶魔等级增加。",
+        "lore_en": "Hold thy hatred close to heart.",
+        "lore_zh": "时常心怀憎恨。",
+        "icon_id": "Necklace_7",
+        "loc_key": "Inventory/Necklace_Demonic",
+        "fuel_weight": null,
+        "food_satiation": null,
+        "icon_source": "InventoryIconMapping._itemImages (PPtr->Sprite)",
+        "name_source": "Inventory",
+        "desc_source": "Inventory"
+      }
+    },
+    {
+      "slug": "dark-necklace",
+      "id": "cult-of-the-lamb:items:dark-necklace",
+      "name": "Dark Necklace",
+      "source_tables": [
+        "items"
+      ],
+      "data_id": 124,
+      "origin_kind": null,
+      "zh": {
+        "name": "黑暗项链",
+        "description": "没有明确效果……不过通常得有所牺牲才能获得知识。",
+        "lore": "创造出自毁灭乃是自然的法则。"
+      },
+      "provenance": [
+        {
+          "table": "items",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 124,
+        "enum_member": "Necklace_Dark",
+        "name_en": "Dark Necklace",
+        "name_zh": "黑暗项链",
+        "desc_en": "No known effect... though knowledge is oft gained through sacrifice.",
+        "desc_zh": "没有明确效果……不过通常得有所牺牲才能获得知识。",
+        "lore_en": "Nature’s law demands creation spring from destruction.",
+        "lore_zh": "创造出自毁灭乃是自然的法则。",
+        "icon_id": "Necklace_11",
+        "loc_key": "Inventory/Necklace_Dark",
+        "fuel_weight": null,
+        "food_satiation": null,
+        "icon_source": "InventoryIconMapping._itemImages (PPtr->Sprite)",
+        "name_source": "Inventory",
+        "desc_source": "Inventory"
+      }
+    },
+    {
+      "slug": "light-necklace",
+      "id": "cult-of-the-lamb:items:light-necklace",
+      "name": "Light Necklace",
+      "source_tables": [
+        "items"
+      ],
+      "data_id": 125,
+      "origin_kind": null,
+      "zh": {
+        "name": "光明项链",
+        "description": "没有明确效果……不过通常得有所牺牲才能获得知识。",
+        "lore": "有舍才有得。"
+      },
+      "provenance": [
+        {
+          "table": "items",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 125,
+        "enum_member": "Necklace_Light",
+        "name_en": "Light Necklace",
+        "name_zh": "光明项链",
+        "desc_en": "No known effect... though knowledge is oft gained through sacrifice.",
+        "desc_zh": "没有明确效果……不过通常得有所牺牲才能获得知识。",
+        "lore_en": "In order to gain, one must first give.",
+        "lore_zh": "有舍才有得。",
+        "icon_id": "Necklace_10",
+        "loc_key": "Inventory/Necklace_Light",
+        "fuel_weight": null,
+        "food_satiation": null,
+        "icon_source": "InventoryIconMapping._itemImages (PPtr->Sprite)",
+        "name_source": "Inventory",
+        "desc_source": "Inventory"
+      }
+    },
+    {
+      "slug": "missionary-necklace",
+      "id": "cult-of-the-lamb:items:missionary-necklace",
+      "name": "Missionary Necklace",
+      "source_tables": [
+        "items"
+      ],
+      "data_id": 126,
+      "origin_kind": null,
+      "zh": {
+        "name": "传教项链",
+        "description": "增加教徒传教成功的机率。",
+        "lore": "守护灵魂，引领信徒回家。"
+      },
+      "provenance": [
+        {
+          "table": "items",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 126,
+        "enum_member": "Necklace_Missionary",
+        "name_en": "Missionary Necklace",
+        "name_zh": "传教项链",
+        "desc_en": "Follower chances of a successful missionary increased.",
+        "desc_zh": "增加教徒传教成功的机率。",
+        "lore_en": "Guard this soul, and guide them home.",
+        "lore_zh": "守护灵魂，引领信徒回家。",
+        "icon_id": "Necklace_8",
+        "loc_key": "Inventory/Necklace_Missionary",
+        "fuel_weight": null,
+        "food_satiation": null,
+        "icon_source": "InventoryIconMapping._itemImages (PPtr->Sprite)",
+        "name_source": "Inventory",
+        "desc_source": "Inventory"
+      }
+    },
+    {
+      "slug": "gold-skull-necklace",
+      "id": "cult-of-the-lamb:items:gold-skull-necklace",
+      "name": "Gold Skull Necklace",
+      "source_tables": [
+        "items"
+      ],
+      "data_id": 127,
+      "origin_kind": null,
+      "zh": {
+        "name": "金头骨项链",
+        "description": "教徒获得不老特质。",
+        "lore": "以黄金浇铸，不受岁月摧残。"
+      },
+      "provenance": [
+        {
+          "table": "items",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 127,
+        "enum_member": "Necklace_Gold_Skull",
+        "name_en": "Gold Skull Necklace",
+        "name_zh": "金头骨项链",
+        "desc_en": "Follower gains the Immortal trait.",
+        "desc_zh": "教徒获得不老特质。",
+        "lore_en": "Cast in gold, time shall not touch ye.",
+        "lore_zh": "以黄金浇铸，不受岁月摧残。",
+        "icon_id": "Necklace_6",
+        "loc_key": "Inventory/Necklace_Gold_Skull",
+        "fuel_weight": null,
+        "food_satiation": null,
+        "icon_source": "InventoryIconMapping._itemImages (PPtr->Sprite)",
+        "name_source": "Inventory",
+        "desc_source": "Inventory"
+      }
+    },
+    {
+      "slug": "god-tear-fragment",
+      "id": "cult-of-the-lamb:items:god-tear-fragment",
+      "name": "God Tear Fragment",
+      "source_tables": [
+        "items"
+      ],
+      "data_id": 128,
+      "origin_kind": null,
+      "zh": {
+        "name": "神之泪碎块",
+        "description": "传说中的神之泪碎块。",
+        "lore": "摸起来冷冰冰的，使人满怀忧郁。"
+      },
+      "provenance": [
+        {
+          "table": "items",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 128,
+        "enum_member": "GOD_TEAR_FRAGMENT",
+        "name_en": "God Tear Fragment",
+        "name_zh": "神之泪碎块",
+        "desc_en": "A fragment of the fabled God Tear.",
+        "desc_zh": "传说中的神之泪碎块。",
+        "lore_en": "Cold to touch, and fills one with melancholy.",
+        "lore_zh": "摸起来冷冰冰的，使人满怀忧郁。",
+        "icon_id": "GodTearShard",
+        "loc_key": "Inventory/GOD_TEAR_FRAGMENT",
+        "fuel_weight": null,
+        "food_satiation": null,
+        "icon_source": "InventoryIconMapping._itemImages (PPtr->Sprite)",
+        "name_source": "Inventory",
+        "desc_source": "Inventory"
+      }
+    },
+    {
+      "slug": "snow-chunk",
+      "id": "cult-of-the-lamb:items:snow-chunk",
+      "name": "Snow Chunk",
+      "source_tables": [
+        "items"
+      ],
+      "data_id": 130,
+      "origin_kind": null,
+      "zh": {
+        "name": null,
+        "description": null,
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "items",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 130,
+        "enum_member": "SNOW_CHUNK",
+        "name_en": "Snow Chunk",
+        "name_zh": null,
+        "desc_en": "A round ball of snow",
+        "desc_zh": null,
+        "lore_en": "Fallen from the sky, sparkly white",
+        "lore_zh": null,
+        "icon_id": "SnowChunk",
+        "loc_key": "Inventory/SNOW_CHUNK",
+        "fuel_weight": null,
+        "food_satiation": null,
+        "icon_source": "InventoryIconMapping._itemImages (PPtr->Sprite)",
+        "name_source": "Inventory",
+        "desc_source": "Inventory",
+        "name_zh_note": "term \"Inventory/SNOW_CHUNK\" 存在且 en 槽='Snow Chunk'，但 zh-CN 槽为空字符串（未翻译），故 name_zh 为 null"
+      }
+    },
+    {
+      "slug": "charcoal",
+      "id": "cult-of-the-lamb:items:charcoal",
+      "name": "Charcoal",
+      "source_tables": [
+        "items"
+      ],
+      "data_id": 131,
+      "origin_kind": null,
+      "zh": {
+        "name": null,
+        "description": null,
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "items",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 131,
+        "enum_member": "CHARCOAL",
+        "name_en": "Charcoal",
+        "name_zh": null,
+        "desc_en": "Forged from fire, useless as a rock",
+        "desc_zh": null,
+        "lore_en": "All that remains of a once mighty flame.",
+        "lore_zh": null,
+        "icon_id": "Charcoal",
+        "loc_key": "Inventory/CHARCOAL",
+        "fuel_weight": null,
+        "food_satiation": null,
+        "icon_source": "InventoryIconMapping._itemImages (PPtr->Sprite)",
+        "name_source": "Inventory",
+        "desc_source": "Inventory",
+        "name_zh_note": "term \"Inventory/CHARCOAL\" 存在且 en 槽='Charcoal'，但 zh-CN 槽为空字符串（未翻译），故 name_zh 为 null"
+      }
+    },
+    {
+      "slug": "silk-thread",
+      "id": "cult-of-the-lamb:items:silk-thread",
+      "name": "Silk Thread",
+      "source_tables": [
+        "items"
+      ],
+      "data_id": 132,
+      "origin_kind": null,
+      "zh": {
+        "name": "丝线",
+        "description": "能制作衣物的精美丝线。",
+        "lore": "由某种虫制作，优雅细致。"
+      },
+      "provenance": [
+        {
+          "table": "items",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 132,
+        "enum_member": "SILK_THREAD",
+        "name_en": "Silk Thread",
+        "name_zh": "丝线",
+        "desc_en": "A fine thread for crafting clothes.",
+        "desc_zh": "能制作衣物的精美丝线。",
+        "lore_en": "Elegant and refined, made by a bug.",
+        "lore_zh": "由某种虫制作，优雅细致。",
+        "icon_id": "Silk",
+        "loc_key": "Inventory/SILK_THREAD",
+        "fuel_weight": null,
+        "food_satiation": null,
+        "icon_source": "InventoryIconMapping._itemImages (PPtr->Sprite)",
+        "name_source": "Inventory",
+        "desc_source": "Inventory"
+      }
+    },
+    {
+      "slug": "cotton",
+      "id": "cult-of-the-lamb:items:cotton",
+      "name": "Cotton",
+      "source_tables": [
+        "items"
+      ],
+      "data_id": 133,
+      "origin_kind": null,
+      "zh": {
+        "name": "棉花",
+        "description": "能制作衣物的柔软布料。",
+        "lore": "在大地上生长，温暖大地的居民。"
+      },
+      "provenance": [
+        {
+          "table": "items",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 133,
+        "enum_member": "COTTON",
+        "name_en": "Cotton",
+        "name_zh": "棉花",
+        "desc_en": "A soft fabric for crafting clothes.",
+        "desc_zh": "能制作衣物的柔软布料。",
+        "lore_en": "Grown from the earth to warm her inhabitants.",
+        "lore_zh": "在大地上生长，温暖大地的居民。",
+        "icon_id": "Cotton",
+        "loc_key": "Inventory/COTTON",
+        "fuel_weight": null,
+        "food_satiation": null,
+        "icon_source": "InventoryIconMapping._itemImages (PPtr->Sprite)",
+        "name_source": "Inventory",
+        "desc_source": "Inventory"
+      }
+    },
+    {
+      "slug": "charged-shard",
+      "id": "cult-of-the-lamb:items:charged-shard",
+      "name": "Charged Shard",
+      "source_tables": [
+        "items"
+      ],
+      "data_id": 139,
+      "origin_kind": null,
+      "zh": {
+        "name": "蓄能碎片",
+        "description": "劈啪作响的闪电碎片，从空中捕获。",
+        "lore": "燃烧的低温能量，捕获后被储存起来。"
+      },
+      "provenance": [
+        {
+          "table": "items",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 139,
+        "enum_member": "LIGHTNING_SHARD",
+        "name_en": "Charged Shard",
+        "name_zh": "蓄能碎片",
+        "desc_en": "A crackling shard of lightning caught from the sky.",
+        "desc_zh": "劈啪作响的闪电碎片，从空中捕获。",
+        "lore_en": "Burning cold energy, caught and stored.",
+        "lore_zh": "燃烧的低温能量，捕获后被储存起来。",
+        "icon_id": "LightningShard",
+        "loc_key": "Inventory/LIGHTNING_SHARD",
+        "fuel_weight": 5,
+        "food_satiation": null,
+        "icon_source": "InventoryIconMapping._itemImages (PPtr->Sprite)",
+        "name_source": "Inventory",
+        "desc_source": "Inventory"
+      }
+    },
+    {
+      "slug": "cotton-seed",
+      "id": "cult-of-the-lamb:items:cotton-seed",
+      "name": "Cotton Seed",
+      "source_tables": [
+        "items"
+      ],
+      "data_id": 140,
+      "origin_kind": null,
+      "zh": {
+        "name": "棉花种子",
+        "description": "可种在农地里。",
+        "lore": "从土里萌芽的柔软云团。"
+      },
+      "provenance": [
+        {
+          "table": "items",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 140,
+        "enum_member": "SEED_COTTON",
+        "name_en": "Cotton Seed",
+        "name_zh": "棉花种子",
+        "desc_en": "Plant this in a <color=#FFD201>Farm Plot.</color>",
+        "desc_zh": "可种在<color=#FFD201>农地</color>里。",
+        "lore_en": "Soft clouds, sprouting from the dirt.",
+        "lore_zh": "从土里萌芽的柔软云团。",
+        "icon_id": "SeedCotton",
+        "loc_key": "Inventory/SEED_COTTON",
+        "fuel_weight": null,
+        "food_satiation": null,
+        "icon_source": "InventoryIconMapping._itemImages (PPtr->Sprite)",
+        "name_source": "Inventory",
+        "desc_source": "Inventory"
+      }
+    },
+    {
+      "slug": "ancient-tablet",
+      "id": "cult-of-the-lamb:items:ancient-tablet",
+      "name": "Ancient Tablet",
+      "source_tables": [
+        "items"
+      ],
+      "data_id": 141,
+      "origin_kind": null,
+      "zh": {
+        "name": "古老石板",
+        "description": "遥远时代留下的记录。",
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "items",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 141,
+        "enum_member": "LORE_STONE",
+        "name_en": "Ancient Tablet",
+        "name_zh": "古老石板",
+        "desc_en": "Writings from a time long passed.",
+        "desc_zh": "遥远时代留下的记录。",
+        "lore_en": null,
+        "lore_zh": null,
+        "icon_id": "LoreStoneLamb",
+        "loc_key": "Inventory/LORE_STONE",
+        "fuel_weight": null,
+        "food_satiation": null,
+        "icon_source": "InventoryIconMapping._itemImages (PPtr->Sprite)",
+        "name_source": "Inventory",
+        "desc_source": "Inventory"
+      }
+    },
+    {
+      "slug": "golden-fertiliser",
+      "id": "cult-of-the-lamb:items:golden-fertiliser",
+      "name": "Golden Fertiliser",
+      "source_tables": [
+        "items"
+      ],
+      "data_id": 142,
+      "origin_kind": null,
+      "zh": {
+        "name": "黄金肥料",
+        "description": "施肥后，收成作物时将产生黄金。",
+        "lore": "闻起来没那么臭的肥料。"
+      },
+      "provenance": [
+        {
+          "table": "items",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 142,
+        "enum_member": "POOP_GOLD",
+        "name_en": "Golden Fertiliser",
+        "name_zh": "黄金肥料",
+        "desc_en": "Crops grown with this will produce gold when harvested.",
+        "desc_zh": "施肥后，收成作物时将产生黄金。",
+        "lore_en": "Doesn't smell so bad for Fertiliser.",
+        "lore_zh": "闻起来没那么臭的肥料。",
+        "icon_id": "Poop_Gold",
+        "loc_key": "Inventory/POOP_GOLD",
+        "fuel_weight": null,
+        "food_satiation": null,
+        "icon_source": "InventoryIconMapping._itemImages (PPtr->Sprite)",
+        "name_source": "Inventory",
+        "desc_source": "Inventory"
+      }
+    },
+    {
+      "slug": "rainbow-fertiliser",
+      "id": "cult-of-the-lamb:items:rainbow-fertiliser",
+      "name": "Rainbow Fertiliser",
+      "source_tables": [
+        "items"
+      ],
+      "data_id": 143,
+      "origin_kind": null,
+      "zh": {
+        "name": "彩虹肥料",
+        "description": "施肥后，作物立即生长完毕。",
+        "lore": "吃什么食物才会排出这种东西……？"
+      },
+      "provenance": [
+        {
+          "table": "items",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 143,
+        "enum_member": "POOP_RAINBOW",
+        "name_en": "Rainbow Fertiliser",
+        "name_zh": "彩虹肥料",
+        "desc_en": "Crops grown with this will grow instantly.",
+        "desc_zh": "施肥后，作物立即生长完毕。",
+        "lore_en": "What has this creature been eating...?",
+        "lore_zh": "吃什么食物才会排出这种东西……？",
+        "icon_id": "Poop_Rainbow",
+        "loc_key": "Inventory/POOP_RAINBOW",
+        "fuel_weight": null,
+        "food_satiation": null,
+        "icon_source": "InventoryIconMapping._itemImages (PPtr->Sprite)",
+        "name_source": "Inventory",
+        "desc_source": "Inventory"
+      }
+    },
+    {
+      "slug": "glowing-fertiliser",
+      "id": "cult-of-the-lamb:items:glowing-fertiliser",
+      "name": "Glowing Fertiliser",
+      "source_tables": [
+        "items"
+      ],
+      "data_id": 144,
+      "origin_kind": null,
+      "zh": {
+        "name": "发光肥料",
+        "description": "施肥后，作物夜间会引来萤火虫。",
+        "lore": "最神奇的便便。"
+      },
+      "provenance": [
+        {
+          "table": "items",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 144,
+        "enum_member": "POOP_GLOW",
+        "name_en": "Glowing Fertiliser",
+        "name_zh": "发光肥料",
+        "desc_en": "Crops grown with this attracts fireflies at night.",
+        "desc_zh": "施肥后，作物夜间会引来萤火虫。",
+        "lore_en": "The most magical of poops.",
+        "lore_zh": "最神奇的便便。",
+        "icon_id": "Poop_Glow",
+        "loc_key": "Inventory/POOP_GLOW",
+        "fuel_weight": null,
+        "food_satiation": null,
+        "icon_source": "InventoryIconMapping._itemImages (PPtr->Sprite)",
+        "name_source": "Inventory",
+        "desc_source": "Inventory"
+      }
+    },
+    {
+      "slug": "brog-brew",
+      "id": "cult-of-the-lamb:items:brog-brew",
+      "name": "Brog Brew",
+      "source_tables": [
+        "items"
+      ],
+      "data_id": 145,
+      "origin_kind": null,
+      "zh": {
+        "name": "嘉佳酿",
+        "description": "一天辛劳后的最佳饮料。",
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "items",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 145,
+        "enum_member": "DRINK_BEER",
+        "name_en": "Brog Brew",
+        "name_zh": "嘉佳酿",
+        "desc_en": "Perfect after a long day.",
+        "desc_zh": "一天辛劳后的最佳饮料。",
+        "lore_en": null,
+        "lore_zh": null,
+        "icon_id": "Drink_Beer",
+        "loc_key": "CookingData/DRINK_BEER/Name",
+        "fuel_weight": null,
+        "food_satiation": 0,
+        "icon_source": "InventoryIconMapping._itemImages (PPtr->Sprite)",
+        "name_source": "CookingData",
+        "desc_source": "CookingData"
+      }
+    },
+    {
+      "slug": "grape-nectar",
+      "id": "cult-of-the-lamb:items:grape-nectar",
+      "name": "Grape Nectar",
+      "source_tables": [
+        "items"
+      ],
+      "data_id": 146,
+      "origin_kind": null,
+      "zh": {
+        "name": "葡萄琼浆",
+        "description": "适合举杯敬伟大教主。",
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "items",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 146,
+        "enum_member": "DRINK_WINE",
+        "name_en": "Grape Nectar",
+        "name_zh": "葡萄琼浆",
+        "desc_en": "Perfect for toasting a great Leader.",
+        "desc_zh": "适合举杯敬伟大教主。",
+        "lore_en": null,
+        "lore_zh": null,
+        "icon_id": "Drink_Wine",
+        "loc_key": "CookingData/DRINK_WINE/Name",
+        "fuel_weight": null,
+        "food_satiation": 0,
+        "icon_source": "InventoryIconMapping._itemImages (PPtr->Sprite)",
+        "name_source": "CookingData",
+        "desc_source": "CookingData"
+      }
+    },
+    {
+      "slug": "fruit-elixir",
+      "id": "cult-of-the-lamb:items:fruit-elixir",
+      "name": "Fruit Elixir",
+      "source_tables": [
+        "items"
+      ],
+      "data_id": 147,
+      "origin_kind": null,
+      "zh": {
+        "name": "水果灵饮",
+        "description": "果香、清新、迷人。",
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "items",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 147,
+        "enum_member": "DRINK_COCKTAIL",
+        "name_en": "Fruit Elixir",
+        "name_zh": "水果灵饮",
+        "desc_en": "Fruity, fresh and fabulous.",
+        "desc_zh": "果香、清新、迷人。",
+        "lore_en": null,
+        "lore_zh": null,
+        "icon_id": "Drink_Cocktail",
+        "loc_key": "CookingData/DRINK_COCKTAIL/Name",
+        "fuel_weight": null,
+        "food_satiation": 0,
+        "icon_source": "InventoryIconMapping._itemImages (PPtr->Sprite)",
+        "name_source": "CookingData",
+        "desc_source": "CookingData"
+      }
+    },
+    {
+      "slug": "eggnog",
+      "id": "cult-of-the-lamb:items:eggnog",
+      "name": "Eggnog",
+      "source_tables": [
+        "items"
+      ],
+      "data_id": 148,
+      "origin_kind": null,
+      "zh": {
+        "name": "蛋奶酒",
+        "description": "奶香浓郁的佳节饮料。",
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "items",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 148,
+        "enum_member": "DRINK_EGGNOG",
+        "name_en": "Eggnog",
+        "name_zh": "蛋奶酒",
+        "desc_en": "A creamy and festive beverage.",
+        "desc_zh": "奶香浓郁的佳节饮料。",
+        "lore_en": null,
+        "lore_zh": null,
+        "icon_id": "Drink_Eggnog",
+        "loc_key": "CookingData/DRINK_EGGNOG/Name",
+        "fuel_weight": null,
+        "food_satiation": 0,
+        "icon_source": "InventoryIconMapping._itemImages (PPtr->Sprite)",
+        "name_source": "CookingData",
+        "desc_source": "CookingData"
+      }
+    },
+    {
+      "slug": "poop-juice",
+      "id": "cult-of-the-lamb:items:poop-juice",
+      "name": "Poop Juice",
+      "source_tables": [
+        "items"
+      ],
+      "data_id": 149,
+      "origin_kind": null,
+      "zh": {
+        "name": "便便汁",
+        "description": "有嚼劲的渣块打成汁。",
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "items",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 149,
+        "enum_member": "DRINK_POOP_JUICE",
+        "name_en": "Poop Juice",
+        "name_zh": "便便汁",
+        "desc_en": "Chewy chunks blended into juice.",
+        "desc_zh": "有嚼劲的渣块打成汁。",
+        "lore_en": null,
+        "lore_zh": null,
+        "icon_id": "Drink_Poop_Juice",
+        "loc_key": "CookingData/DRINK_POOP_JUICE/Name",
+        "fuel_weight": null,
+        "food_satiation": 0,
+        "icon_source": "InventoryIconMapping._itemImages (PPtr->Sprite)",
+        "name_source": "CookingData",
+        "desc_source": "CookingData"
+      }
+    },
+    {
+      "slug": "hops",
+      "id": "cult-of-the-lamb:items:hops",
+      "name": "Hops",
+      "source_tables": [
+        "items"
+      ],
+      "data_id": 150,
+      "origin_kind": null,
+      "zh": {
+        "name": "啤酒花",
+        "description": "用于制作饮料。",
+        "lore": "喜欢饮酒放松者的珍视之物。"
+      },
+      "provenance": [
+        {
+          "table": "items",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 150,
+        "enum_member": "HOPS",
+        "name_en": "Hops",
+        "name_zh": "啤酒花",
+        "desc_en": "Used to make drinks.",
+        "desc_zh": "用于制作饮料。",
+        "lore_en": "Treasured by those who like to get loose.",
+        "lore_zh": "喜欢饮酒放松者的珍视之物。",
+        "icon_id": "Hops",
+        "loc_key": "Inventory/HOPS",
+        "fuel_weight": null,
+        "food_satiation": null,
+        "icon_source": "InventoryIconMapping._itemImages (PPtr->Sprite)",
+        "name_source": "Inventory",
+        "desc_source": "Inventory"
+      }
+    },
+    {
+      "slug": "grapes",
+      "id": "cult-of-the-lamb:items:grapes",
+      "name": "Grapes",
+      "source_tables": [
+        "items"
+      ],
+      "data_id": 151,
+      "origin_kind": null,
+      "zh": {
+        "name": "葡萄",
+        "description": "用于制作饮料。",
+        "lore": "多叶葡萄藤向天空蜿蜒生长。"
+      },
+      "provenance": [
+        {
+          "table": "items",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 151,
+        "enum_member": "GRAPES",
+        "name_en": "Grapes",
+        "name_zh": "葡萄",
+        "desc_en": "Used to make drinks.",
+        "desc_zh": "用于制作饮料。",
+        "lore_en": "Leafy vines winding toward the sky.",
+        "lore_zh": "多叶葡萄藤向天空蜿蜒生长。",
+        "icon_id": "Grapes",
+        "loc_key": "Inventory/GRAPES",
+        "fuel_weight": null,
+        "food_satiation": null,
+        "icon_source": "InventoryIconMapping._itemImages (PPtr->Sprite)",
+        "name_source": "Inventory",
+        "desc_source": "Inventory"
+      }
+    },
+    {
+      "slug": "hop-seeds",
+      "id": "cult-of-the-lamb:items:hop-seeds",
+      "name": "Hop Seeds",
+      "source_tables": [
+        "items"
+      ],
+      "data_id": 152,
+      "origin_kind": null,
+      "zh": {
+        "name": "啤酒花种子",
+        "description": "可种在农地里。",
+        "lore": "丰收的起点。"
+      },
+      "provenance": [
+        {
+          "table": "items",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 152,
+        "enum_member": "SEED_HOPS",
+        "name_en": "Hop Seeds",
+        "name_zh": "啤酒花种子",
+        "desc_en": "Plant this in a <color=#FFD201>Farm Plot.</color>",
+        "desc_zh": "可种在<color=#FFD201>农地</color>里。",
+        "lore_en": "The start of a bountiful harvest.",
+        "lore_zh": "丰收的起点。",
+        "icon_id": "SeedHops",
+        "loc_key": "Inventory/SEED_HOPS",
+        "fuel_weight": null,
+        "food_satiation": null,
+        "icon_source": "InventoryIconMapping._itemImages (PPtr->Sprite)",
+        "name_source": "Inventory",
+        "desc_source": "Inventory"
+      }
+    },
+    {
+      "slug": "grape-seeds",
+      "id": "cult-of-the-lamb:items:grape-seeds",
+      "name": "Grape Seeds",
+      "source_tables": [
+        "items"
+      ],
+      "data_id": 153,
+      "origin_kind": null,
+      "zh": {
+        "name": "葡萄种子",
+        "description": "可种在农地里。",
+        "lore": "丰收的起点。"
+      },
+      "provenance": [
+        {
+          "table": "items",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 153,
+        "enum_member": "SEED_GRAPES",
+        "name_en": "Grape Seeds",
+        "name_zh": "葡萄种子",
+        "desc_en": "Plant this in a <color=#FFD201>Farm Plot.</color>",
+        "desc_zh": "可种在<color=#FFD201>农地</color>里。",
+        "lore_en": "The start of a bountiful harvest.",
+        "lore_zh": "丰收的起点。",
+        "icon_id": "SeedGrapes",
+        "loc_key": "Inventory/SEED_GRAPES",
+        "fuel_weight": null,
+        "food_satiation": null,
+        "icon_source": "InventoryIconMapping._itemImages (PPtr->Sprite)",
+        "name_source": "Inventory",
+        "desc_source": "Inventory"
+      }
+    },
+    {
+      "slug": "sin",
+      "id": "cult-of-the-lamb:items:sin",
+      "name": "Sin",
+      "source_tables": [
+        "items"
+      ],
+      "data_id": 154,
+      "origin_kind": null,
+      "zh": {
+        "name": "罪孽",
+        "description": "教众不纯洁的具体化之物。已获赦免，带有悔悟，任你处置。",
+        "lore": "教信徒罪孽，再兜售救赎。"
+      },
+      "provenance": [
+        {
+          "table": "items",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 154,
+        "enum_member": "PLEASURE_POINT",
+        "name_en": "Sin",
+        "name_zh": "罪孽",
+        "desc_en": "The manifestation of your flock's impurity. Absolved, repentant and at your disposal.",
+        "desc_zh": "教众不纯洁的具体化之物。已获赦免，带有悔悟，任你处置。",
+        "lore_en": "Teach them to sin, then sell them salvation.",
+        "lore_zh": "教信徒罪孽，再兜售救赎。",
+        "icon_id": "Sin",
+        "loc_key": "Inventory/PLEASURE_POINT",
+        "fuel_weight": null,
+        "food_satiation": null,
+        "icon_source": "InventoryIconMapping._itemImages (PPtr->Sprite)",
+        "name_source": "Inventory",
+        "desc_source": "Inventory"
+      }
+    },
+    {
+      "slug": "juniper-drink",
+      "id": "cult-of-the-lamb:items:juniper-drink",
+      "name": "Juniper Drink",
+      "source_tables": [
+        "items"
+      ],
+      "data_id": 156,
+      "origin_kind": null,
+      "zh": {
+        "name": "杜松子饮",
+        "description": "适合借酒浇愁。",
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "items",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 156,
+        "enum_member": "DRINK_GIN",
+        "name_en": "Juniper Drink",
+        "name_zh": "杜松子饮",
+        "desc_en": "For drowning sorrows.",
+        "desc_zh": "适合借酒浇愁。",
+        "lore_en": null,
+        "lore_zh": null,
+        "icon_id": "Drink_Gin",
+        "loc_key": "CookingData/DRINK_GIN/Name",
+        "fuel_weight": null,
+        "food_satiation": 0,
+        "icon_source": "InventoryIconMapping._itemImages (PPtr->Sprite)",
+        "name_source": "CookingData",
+        "desc_source": "CookingData"
+      }
+    },
+    {
+      "slug": "shroom-shake",
+      "id": "cult-of-the-lamb:items:shroom-shake",
+      "name": "Shroom Shake",
+      "source_tables": [
+        "items"
+      ],
+      "data_id": 158,
+      "origin_kind": null,
+      "zh": {
+        "name": "菇菇昔",
+        "description": "以蘑菇块摇制而成。",
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "items",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 158,
+        "enum_member": "DRINK_MUSHROOM_JUICE",
+        "name_en": "Shroom Shake",
+        "name_zh": "菇菇昔",
+        "desc_en": "Mushroom chunks in a shake.",
+        "desc_zh": "以蘑菇块摇制而成。",
+        "lore_en": null,
+        "lore_zh": null,
+        "icon_id": "Drink_Mushroom",
+        "loc_key": "CookingData/DRINK_MUSHROOM_JUICE/Name",
+        "fuel_weight": null,
+        "food_satiation": 0,
+        "icon_source": "InventoryIconMapping._itemImages (PPtr->Sprite)",
+        "name_source": "CookingData",
+        "desc_source": "CookingData"
+      }
+    },
+    {
+      "slug": "yolk",
+      "id": "cult-of-the-lamb:items:yolk",
+      "name": "Yolk",
+      "source_tables": [
+        "items"
+      ],
+      "data_id": 159,
+      "origin_kind": null,
+      "zh": {
+        "name": "蛋黄",
+        "description": "不是死掉的教徒……",
+        "lore": "最适合结束禁食后食用。"
+      },
+      "provenance": [
+        {
+          "table": "items",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 159,
+        "enum_member": "YOLK",
+        "name_en": "Yolk",
+        "name_zh": "蛋黄",
+        "desc_en": "Not a dead Follower...",
+        "desc_zh": "不是死掉的教徒……",
+        "lore_en": "Perfect to break fast with.",
+        "lore_zh": "最适合结束禁食后食用。",
+        "icon_id": "icon_Yolk",
+        "loc_key": "Inventory/YOLK",
+        "fuel_weight": null,
+        "food_satiation": null,
+        "icon_source": "InventoryIconMapping._itemImages (PPtr->Sprite)",
+        "name_source": "Inventory",
+        "desc_source": "Inventory"
+      }
+    },
+    {
+      "slug": "seed-of-sozo",
+      "id": "cult-of-the-lamb:items:seed-of-sozo",
+      "name": "Seed of Sozo",
+      "source_tables": [
+        "items"
+      ],
+      "data_id": 160,
+      "origin_kind": null,
+      "zh": {
+        "name": "索佐的种子",
+        "description": "可种在农地里。",
+        "lore": "散发出异常的感觉。"
+      },
+      "provenance": [
+        {
+          "table": "items",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 160,
+        "enum_member": "SEED_SOZO",
+        "name_en": "Seed of Sozo",
+        "name_zh": "索佐的种子",
+        "desc_en": "Plant this in a <color=#FFD201>Farm Plot.</color>",
+        "desc_zh": "可种在<color=#FFD201>农地</color>里。",
+        "lore_en": "An unusual aura emanates from it.",
+        "lore_zh": "散发出异常的感觉。",
+        "icon_id": "Sozo Shroom",
+        "loc_key": "Inventory/SEED_SOZO",
+        "fuel_weight": null,
+        "food_satiation": null,
+        "icon_source": "InventoryIconMapping._itemImages (PPtr->Sprite)",
+        "name_source": "Inventory",
+        "desc_source": "Inventory"
+      }
+    },
+    {
+      "slug": "devoted-fertiliser",
+      "id": "cult-of-the-lamb:items:devoted-fertiliser",
+      "name": "Devoted Fertiliser",
+      "source_tables": [
+        "items"
+      ],
+      "data_id": 162,
+      "origin_kind": null,
+      "zh": {
+        "name": "虔诚肥料",
+        "description": "施肥后，作物生长完毕时将产生虔诚度。",
+        "lore": "能散发力量的便便。"
+      },
+      "provenance": [
+        {
+          "table": "items",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 162,
+        "enum_member": "POOP_DEVOTION",
+        "name_en": "Devoted Fertiliser",
+        "name_zh": "虔诚肥料",
+        "desc_en": "Crops grown with this will generate <color=#FFD201>Devotion</color> when fully grown.",
+        "desc_zh": "施肥后，作物生长完毕时将产生<color=#FFD201>虔诚度</color>。",
+        "lore_en": "A poop made to sparkle.",
+        "lore_zh": "能散发力量的便便。",
+        "icon_id": "Poop_Devotion",
+        "loc_key": "Inventory/POOP_DEVOTION",
+        "fuel_weight": null,
+        "food_satiation": null,
+        "icon_source": "InventoryIconMapping._itemImages (PPtr->Sprite)",
+        "name_source": "Inventory",
+        "desc_source": "Inventory"
+      }
+    },
+    {
+      "slug": "wool",
+      "id": "cult-of-the-lamb:items:wool",
+      "name": "Wool",
+      "source_tables": [
+        "items"
+      ],
+      "data_id": 165,
+      "origin_kind": null,
+      "zh": {
+        "name": "羊毛",
+        "description": "适合天冷时为教徒保暖。",
+        "lore": "轻柔蓬松，几乎就像雪一样。"
+      },
+      "provenance": [
+        {
+          "table": "items",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 165,
+        "enum_member": "WOOL",
+        "name_en": "Wool",
+        "name_zh": "羊毛",
+        "desc_en": "Good for keeping Followers warm when it's cold.",
+        "desc_zh": "适合天冷时为教徒保暖。",
+        "lore_en": "Soft and fluffy, almost like snow.",
+        "lore_zh": "轻柔蓬松，几乎就像雪一样。",
+        "icon_id": "Wool",
+        "loc_key": "Inventory/WOOL",
+        "fuel_weight": null,
+        "food_satiation": null,
+        "icon_source": "InventoryIconMapping._itemImages (PPtr->Sprite)",
+        "name_source": "Inventory",
+        "desc_source": "Inventory"
+      }
+    },
+    {
+      "slug": "snow-fruit-seed",
+      "id": "cult-of-the-lamb:items:snow-fruit-seed",
+      "name": "Snow Fruit Seed",
+      "source_tables": [
+        "items"
+      ],
+      "data_id": 166,
+      "origin_kind": null,
+      "zh": {
+        "name": "雪果种子",
+        "description": "可种在农地里。只在冬天生长。",
+        "lore": "丰收的起点。"
+      },
+      "provenance": [
+        {
+          "table": "items",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 166,
+        "enum_member": "SEED_SNOW_FRUIT",
+        "name_en": "Snow Fruit Seed",
+        "name_zh": "雪果种子",
+        "desc_en": "Plant this in a <color=#FFD201>Farm Plot.</color> Will only grow in <color=#70F7FF>Winter</color>.",
+        "desc_zh": "可种在<color=#FFD201>农地</color>里。只在<color=#70F7FF>冬天</color>生长。",
+        "lore_en": "The start of a bountiful harvest.",
+        "lore_zh": "丰收的起点。",
+        "icon_id": "SnowFruit Seed",
+        "loc_key": "Inventory/SEED_SNOW_FRUIT",
+        "fuel_weight": null,
+        "food_satiation": null,
+        "icon_source": "InventoryIconMapping._itemImages (PPtr->Sprite)",
+        "name_source": "Inventory",
+        "desc_source": "Inventory"
+      }
+    },
+    {
+      "slug": "snow-fruit",
+      "id": "cult-of-the-lamb:items:snow-fruit",
+      "name": "Snow Fruit",
+      "source_tables": [
+        "items"
+      ],
+      "data_id": 167,
+      "origin_kind": null,
+      "zh": {
+        "name": "雪果",
+        "description": "闪闪发光的果实，只在最严寒的气候生长。",
+        "lore": "味道又甜又苦。"
+      },
+      "provenance": [
+        {
+          "table": "items",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 167,
+        "enum_member": "SNOW_FRUIT",
+        "name_en": "Snow Fruit",
+        "name_zh": "雪果",
+        "desc_en": "A glittering fruit that grows even in the coldest of climates.",
+        "desc_zh": "闪闪发光的果实，只在最严寒的气候生长。",
+        "lore_en": "Tastes both sweet and bitter.",
+        "lore_zh": "味道又甜又苦。",
+        "icon_id": "SnowFruit",
+        "loc_key": "Inventory/SNOW_FRUIT",
+        "fuel_weight": null,
+        "food_satiation": null,
+        "icon_source": "InventoryIconMapping._itemImages (PPtr->Sprite)",
+        "name_source": "Inventory",
+        "desc_source": "Inventory"
+      }
+    },
+    {
+      "slug": "chilli",
+      "id": "cult-of-the-lamb:items:chilli",
+      "name": "Chilli",
+      "source_tables": [
+        "items"
+      ],
+      "data_id": 168,
+      "origin_kind": null,
+      "zh": {
+        "name": "辣椒",
+        "description": "够辣，不论天有多冷都让身子热起来。",
+        "lore": "呛辣多汁，彷佛里面有小火焰。"
+      },
+      "provenance": [
+        {
+          "table": "items",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 168,
+        "enum_member": "CHILLI",
+        "name_en": "Chilli",
+        "name_zh": "辣椒",
+        "desc_en": "Spicy enough to warm you up no matter how cold it is.",
+        "desc_zh": "够辣，不论天有多冷都让身子热起来。",
+        "lore_en": "Juicy flesh with a small fire inside.",
+        "lore_zh": "呛辣多汁，彷佛里面有小火焰。",
+        "icon_id": "Chilli",
+        "loc_key": "Inventory/CHILLI",
+        "fuel_weight": 1,
+        "food_satiation": null,
+        "icon_source": "InventoryIconMapping._itemImages (PPtr->Sprite)",
+        "name_source": "Inventory",
+        "desc_source": "Inventory"
+      }
+    },
+    {
+      "slug": "chilli-seed",
+      "id": "cult-of-the-lamb:items:chilli-seed",
+      "name": "Chilli Seed",
+      "source_tables": [
+        "items"
+      ],
+      "data_id": 169,
+      "origin_kind": null,
+      "zh": {
+        "name": "辣椒种子",
+        "description": "可种在农地里。",
+        "lore": "丰收的起点。"
+      },
+      "provenance": [
+        {
+          "table": "items",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 169,
+        "enum_member": "SEED_CHILLI",
+        "name_en": "Chilli Seed",
+        "name_zh": "辣椒种子",
+        "desc_en": "Plant this in a <color=#FFD201>Farm Plot.</color>",
+        "desc_zh": "可种在<color=#FFD201>农地</color>里。",
+        "lore_en": "The start of a bountiful harvest.",
+        "lore_zh": "丰收的起点。",
+        "icon_id": "Seed Chilli",
+        "loc_key": "Inventory/SEED_CHILLI",
+        "fuel_weight": null,
+        "food_satiation": null,
+        "icon_source": "InventoryIconMapping._itemImages (PPtr->Sprite)",
+        "name_source": "Inventory",
+        "desc_source": "Inventory"
+      }
+    },
+    {
+      "slug": "yakish",
+      "id": "cult-of-the-lamb:items:yakish",
+      "name": "Yakish",
+      "source_tables": [
+        "items"
+      ],
+      "data_id": 170,
+      "origin_kind": null,
+      "zh": {
+        "name": "怪牦牛",
+        "description": "牧场的古怪生物。",
+        "lore": "全身是毛，外观奇特但美味十足。"
+      },
+      "provenance": [
+        {
+          "table": "items",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 170,
+        "enum_member": "ANIMAL_GOAT",
+        "name_en": "Yakish",
+        "name_zh": "怪牦牛",
+        "desc_en": "A freakish creature for you to Ranch.",
+        "desc_zh": "牧场的古怪生物。",
+        "lore_en": "Woollen, weird and delicious.",
+        "lore_zh": "全身是毛，外观奇特但美味十足。",
+        "icon_id": "Ranch_Goat",
+        "loc_key": "Inventory/ANIMAL_GOAT",
+        "fuel_weight": null,
+        "food_satiation": null,
+        "icon_source": "InventoryIconMapping._itemImages (PPtr->Sprite)",
+        "name_source": "Inventory",
+        "desc_source": "Inventory"
+      }
+    },
+    {
+      "slug": "rotburn",
+      "id": "cult-of-the-lamb:items:rotburn",
+      "name": "Rotburn",
+      "source_tables": [
+        "items"
+      ],
+      "data_id": 172,
+      "origin_kind": null,
+      "zh": {
+        "name": "腐烧",
+        "description": "在大地之母腹中钙化腐烂形成。",
+        "lore": "在静止状态中腐烂，但仍十分烫手。"
+      },
+      "provenance": [
+        {
+          "table": "items",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 172,
+        "enum_member": "MAGMA_STONE",
+        "name_en": "Rotburn",
+        "name_zh": "腐烧",
+        "desc_en": "Calcified rot from the belly of the earth.",
+        "desc_zh": "在大地之母腹中钙化腐烂形成。",
+        "lore_en": "Decay at standstill, yet hot to touch.",
+        "lore_zh": "在静止状态中腐烂，但仍十分烫手。",
+        "icon_id": "RotStone",
+        "loc_key": "Inventory/MAGMA_STONE",
+        "fuel_weight": 14700,
+        "food_satiation": null,
+        "icon_source": "InventoryIconMapping._itemImages (PPtr->Sprite)",
+        "name_source": "Inventory",
+        "desc_source": "Inventory"
+      }
+    },
+    {
+      "slug": "charged-rotburn",
+      "id": "cult-of-the-lamb:items:charged-rotburn",
+      "name": "Charged Rotburn",
+      "source_tables": [
+        "items"
+      ],
+      "data_id": 173,
+      "origin_kind": null,
+      "zh": {
+        "name": "蓄能腐烧",
+        "description": "腐烂与新生交融。",
+        "lore": "相反的力量相互纠缠。"
+      },
+      "provenance": [
+        {
+          "table": "items",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 173,
+        "enum_member": "ELECTRIFIED_MAGMA",
+        "name_en": "Charged Rotburn",
+        "name_zh": "蓄能腐烧",
+        "desc_en": "Decay and renewal bound together.",
+        "desc_zh": "腐烂与新生交融。",
+        "lore_en": "Opposing forces entwined.",
+        "lore_zh": "相反的力量相互纠缠。",
+        "icon_id": "ElectrifiedMagma",
+        "loc_key": "Inventory/ELECTRIFIED_MAGMA",
+        "fuel_weight": null,
+        "food_satiation": null,
+        "icon_source": "InventoryIconMapping._itemImages (PPtr->Sprite)",
+        "name_source": "Inventory",
+        "desc_source": "Inventory"
+      }
+    },
+    {
+      "slug": "turtleish",
+      "id": "cult-of-the-lamb:items:turtleish",
+      "name": "Turtleish",
+      "source_tables": [
+        "items"
+      ],
+      "data_id": 176,
+      "origin_kind": null,
+      "zh": {
+        "name": "怪乌龟",
+        "description": "牧场的古怪生物。",
+        "lore": "缓慢但稳定，不在乎是否能赢得赛跑。"
+      },
+      "provenance": [
+        {
+          "table": "items",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 176,
+        "enum_member": "ANIMAL_TURTLE",
+        "name_en": "Turtleish",
+        "name_zh": "怪乌龟",
+        "desc_en": "A freakish creature for you to Ranch.",
+        "desc_zh": "牧场的古怪生物。",
+        "lore_en": "Slow and steady, but doesn't care for winning races.",
+        "lore_zh": "缓慢但稳定，不在乎是否能赢得赛跑。",
+        "icon_id": "Ranch_Turtle",
+        "loc_key": "Inventory/ANIMAL_TURTLE",
+        "fuel_weight": null,
+        "food_satiation": null,
+        "icon_source": "InventoryIconMapping._itemImages (PPtr->Sprite)",
+        "name_source": "Inventory",
+        "desc_source": "Inventory"
+      }
+    },
+    {
+      "slug": "crabish",
+      "id": "cult-of-the-lamb:items:crabish",
+      "name": "Crabish",
+      "source_tables": [
+        "items"
+      ],
+      "data_id": 177,
+      "origin_kind": null,
+      "zh": {
+        "name": "怪螃蟹",
+        "description": "牧场的古怪生物。",
+        "lore": "具备硬壳，有点喜怒无常。"
+      },
+      "provenance": [
+        {
+          "table": "items",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 177,
+        "enum_member": "ANIMAL_CRAB",
+        "name_en": "Crabish",
+        "name_zh": "怪螃蟹",
+        "desc_en": "A freakish creature for you to Ranch.",
+        "desc_zh": "牧场的古怪生物。",
+        "lore_en": "Hard-shelled and a little moody.",
+        "lore_zh": "具备硬壳，有点喜怒无常。",
+        "icon_id": "Ranch_Crab",
+        "loc_key": "Inventory/ANIMAL_CRAB",
+        "fuel_weight": null,
+        "food_satiation": null,
+        "icon_source": "InventoryIconMapping._itemImages (PPtr->Sprite)",
+        "name_source": "Inventory",
+        "desc_source": "Inventory"
+      }
+    },
+    {
+      "slug": "spiderish",
+      "id": "cult-of-the-lamb:items:spiderish",
+      "name": "Spiderish",
+      "source_tables": [
+        "items"
+      ],
+      "data_id": 178,
+      "origin_kind": null,
+      "zh": {
+        "name": "怪蜘蛛",
+        "description": "牧场的古怪生物。",
+        "lore": "邪恶的纺丝者。"
+      },
+      "provenance": [
+        {
+          "table": "items",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 178,
+        "enum_member": "ANIMAL_SPIDER",
+        "name_en": "Spiderish",
+        "name_zh": "怪蜘蛛",
+        "desc_en": "A freakish creature for you to Ranch.",
+        "desc_zh": "牧场的古怪生物。",
+        "lore_en": "A sinister silk-spinner.",
+        "lore_zh": "邪恶的纺丝者。",
+        "icon_id": "Ranch_Spider",
+        "loc_key": "Inventory/ANIMAL_SPIDER",
+        "fuel_weight": null,
+        "food_satiation": null,
+        "icon_source": "InventoryIconMapping._itemImages (PPtr->Sprite)",
+        "name_source": "Inventory",
+        "desc_source": "Inventory"
+      }
+    },
+    {
+      "slug": "snailish",
+      "id": "cult-of-the-lamb:items:snailish",
+      "name": "Snailish",
+      "source_tables": [
+        "items"
+      ],
+      "data_id": 179,
+      "origin_kind": null,
+      "zh": {
+        "name": "怪蜗牛",
+        "description": "牧场的古怪生物。",
+        "lore": "某些人将其视为珍馐。"
+      },
+      "provenance": [
+        {
+          "table": "items",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 179,
+        "enum_member": "ANIMAL_SNAIL",
+        "name_en": "Snailish",
+        "name_zh": "怪蜗牛",
+        "desc_en": "A freakish creature for you to Ranch.",
+        "desc_zh": "牧场的古怪生物。",
+        "lore_en": "Considered by some to be a delicacy.",
+        "lore_zh": "某些人将其视为珍馐。",
+        "icon_id": "Ranch_Snail",
+        "loc_key": "Inventory/ANIMAL_SNAIL",
+        "fuel_weight": null,
+        "food_satiation": null,
+        "icon_source": "InventoryIconMapping._itemImages (PPtr->Sprite)",
+        "name_source": "Inventory",
+        "desc_source": "Inventory"
+      }
+    },
+    {
+      "slug": "regrowth-necklace",
+      "id": "cult-of-the-lamb:items:regrowth-necklace",
+      "name": "Regrowth Necklace",
+      "source_tables": [
+        "items"
+      ],
+      "data_id": 180,
+      "origin_kind": null,
+      "zh": {
+        "name": "重生项链",
+        "description": "教徒会抵御一次自然死亡。项链生效后损毁。",
+        "lore": "寒冬已逝，生机重现。"
+      },
+      "provenance": [
+        {
+          "table": "items",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 180,
+        "enum_member": "Necklace_Deaths_Door",
+        "name_en": "Regrowth Necklace",
+        "name_zh": "重生项链",
+        "desc_en": "Follower will survive a natural death. Necklace will be destroyed after.",
+        "desc_zh": "教徒会抵御一次自然死亡。项链生效后损毁。",
+        "lore_en": "Life regrows once winter withers.",
+        "lore_zh": "寒冬已逝，生机重现。",
+        "icon_id": "Necklace_13",
+        "loc_key": "Inventory/Necklace_Deaths_Door",
+        "fuel_weight": null,
+        "food_satiation": null,
+        "icon_source": "InventoryIconMapping._itemImages (PPtr->Sprite)",
+        "name_source": "Inventory",
+        "desc_source": "Inventory"
+      }
+    },
+    {
+      "slug": "winter-necklace",
+      "id": "cult-of-the-lamb:items:winter-necklace",
+      "name": "Winter Necklace",
+      "source_tables": [
+        "items"
+      ],
+      "data_id": 181,
+      "origin_kind": null,
+      "zh": {
+        "name": "寒冬项链",
+        "description": "冬天时，教徒工作速度增加 50%。",
+        "lore": "没有什么比寒冷更能让人打起精神。"
+      },
+      "provenance": [
+        {
+          "table": "items",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 181,
+        "enum_member": "Necklace_Winter",
+        "name_en": "Winter Necklace",
+        "name_zh": "寒冬项链",
+        "desc_en": "Follower works 50% faster during Winter.",
+        "desc_zh": "冬天时，教徒工作速度增加 50%。",
+        "lore_en": "Nothing invigorates quite like the cold.",
+        "lore_zh": "没有什么比寒冷更能让人打起精神。",
+        "icon_id": "Necklace_14",
+        "loc_key": "Inventory/Necklace_Winter",
+        "fuel_weight": null,
+        "food_satiation": null,
+        "icon_source": "InventoryIconMapping._itemImages (PPtr->Sprite)",
+        "name_source": "Inventory",
+        "desc_source": "Inventory"
+      }
+    },
+    {
+      "slug": "warming-necklace",
+      "id": "cult-of-the-lamb:items:warming-necklace",
+      "name": "Warming Necklace",
+      "source_tables": [
+        "items"
+      ],
+      "data_id": 182,
+      "origin_kind": null,
+      "zh": {
+        "name": "温暖项链",
+        "description": "教徒不会受冻。",
+        "lore": "令人想起温暖的拥抱。"
+      },
+      "provenance": [
+        {
+          "table": "items",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 182,
+        "enum_member": "Necklace_Frozen",
+        "name_en": "Warming Necklace",
+        "name_zh": "温暖项链",
+        "desc_en": "Follower will not freeze.",
+        "desc_zh": "教徒不会受冻。",
+        "lore_en": "Calls to mind a warm embrace.",
+        "lore_zh": "令人想起温暖的拥抱。",
+        "icon_id": "Necklace_15",
+        "loc_key": "Inventory/Necklace_Frozen",
+        "fuel_weight": null,
+        "food_satiation": null,
+        "icon_source": "InventoryIconMapping._itemImages (PPtr->Sprite)",
+        "name_source": "Inventory",
+        "desc_source": "Inventory"
+      }
+    },
+    {
+      "slug": "abnormal-necklace",
+      "id": "cult-of-the-lamb:items:abnormal-necklace",
+      "name": "Abnormal Necklace",
+      "source_tables": [
+        "items"
+      ],
+      "data_id": 183,
+      "origin_kind": null,
+      "zh": {
+        "name": "奇葩项链",
+        "description": "真是奇怪的项链……",
+        "lore": "与众不同究竟是一种祝福，还是诅咒？"
+      },
+      "provenance": [
+        {
+          "table": "items",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 183,
+        "enum_member": "Necklace_Weird",
+        "name_en": "Abnormal Necklace",
+        "name_zh": "奇葩项链",
+        "desc_en": "What a strange necklace...",
+        "desc_zh": "真是奇怪的项链……",
+        "lore_en": "Is it a blessing to part from the norm, or a curse?",
+        "lore_zh": "与众不同究竟是一种祝福，还是诅咒？",
+        "icon_id": "Necklace_16",
+        "loc_key": "Inventory/Necklace_Weird",
+        "fuel_weight": null,
+        "food_satiation": null,
+        "icon_source": "InventoryIconMapping._itemImages (PPtr->Sprite)",
+        "name_source": "Inventory",
+        "desc_source": "Inventory"
+      }
+    },
+    {
+      "slug": "unlucky-necklace",
+      "id": "cult-of-the-lamb:items:unlucky-necklace",
+      "name": "Unlucky Necklace",
+      "source_tables": [
+        "items"
+      ],
+      "data_id": 184,
+      "origin_kind": null,
+      "zh": {
+        "name": "不幸项链",
+        "description": "教徒会率先遭受低信仰值、生病或饥饿侵扰。",
+        "lore": "厄运的聚集信号。"
+      },
+      "provenance": [
+        {
+          "table": "items",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 184,
+        "enum_member": "Necklace_Targeted",
+        "name_en": "Unlucky Necklace",
+        "name_zh": "不幸项链",
+        "desc_en": "Follower will be the first victim of low Faith, Illness or Hunger.",
+        "desc_zh": "教徒会率先遭受低信仰值、生病或饥饿侵扰。",
+        "lore_en": "A beacon of ill-fortune.",
+        "lore_zh": "厄运的聚集信号。",
+        "icon_id": "Necklace_17",
+        "loc_key": "Inventory/Necklace_Targeted",
+        "fuel_weight": null,
+        "food_satiation": null,
+        "icon_source": "InventoryIconMapping._itemImages (PPtr->Sprite)",
+        "name_source": "Inventory",
+        "desc_source": "Inventory"
+      }
+    },
+    {
+      "slug": "rotgrit",
+      "id": "cult-of-the-lamb:items:rotgrit",
+      "name": "Rotgrit",
+      "source_tables": [
+        "items"
+      ],
+      "data_id": 186,
+      "origin_kind": null,
+      "zh": {
+        "name": "腐灰",
+        "description": "燃烧腐烧的副产物。",
+        "lore": "沙砾状，有硫磺味，尝起来像血……"
+      },
+      "provenance": [
+        {
+          "table": "items",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 186,
+        "enum_member": "SOOT",
+        "name_en": "Rotgrit",
+        "name_zh": "腐灰",
+        "desc_en": "The byproduct of burning Rotburn.",
+        "desc_zh": "燃烧腐烧的副产物。",
+        "lore_en": "Gritty, sulfuric and tasting of blood...",
+        "lore_zh": "沙砾状，有硫磺味，尝起来像血……",
+        "icon_id": "Soot",
+        "loc_key": "Inventory/SOOT",
+        "fuel_weight": null,
+        "food_satiation": null,
+        "icon_source": "InventoryIconMapping._itemImages (PPtr->Sprite)",
+        "name_source": "Inventory",
+        "desc_source": "Inventory"
+      }
+    },
+    {
+      "slug": "rotburn-fertiliser",
+      "id": "cult-of-the-lamb:items:rotburn-fertiliser",
+      "name": "Rotburn Fertiliser",
+      "source_tables": [
+        "items"
+      ],
+      "data_id": 187,
+      "origin_kind": null,
+      "zh": {
+        "name": "腐烧肥料",
+        "description": "施肥后，作物可在冬天继续生长。",
+        "lore": "要拉出这玩意儿一定很痛……"
+      },
+      "provenance": [
+        {
+          "table": "items",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 187,
+        "enum_member": "POOP_ROTSTONE",
+        "name_en": "Rotburn Fertiliser",
+        "name_zh": "腐烧肥料",
+        "desc_en": "Crops grown with this will continue growing during Winter.",
+        "desc_zh": "施肥后，作物可在冬天继续生长。",
+        "lore_en": "It must have hurt...",
+        "lore_zh": "要拉出这玩意儿一定很痛……",
+        "icon_id": "Poop_Rot",
+        "loc_key": "Inventory/POOP_ROTSTONE",
+        "fuel_weight": null,
+        "food_satiation": null,
+        "icon_source": "InventoryIconMapping._itemImages (PPtr->Sprite)",
+        "name_source": "Inventory",
+        "desc_source": "Inventory"
+      }
+    },
+    {
+      "slug": "cowish",
+      "id": "cult-of-the-lamb:items:cowish",
+      "name": "Cowish",
+      "source_tables": [
+        "items"
+      ],
+      "data_id": 188,
+      "origin_kind": null,
+      "zh": {
+        "name": "怪牛",
+        "description": "牧场的古怪生物。",
+        "lore": "热门肉品。"
+      },
+      "provenance": [
+        {
+          "table": "items",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 188,
+        "enum_member": "ANIMAL_COW",
+        "name_en": "Cowish",
+        "name_zh": "怪牛",
+        "desc_en": "A freakish creature for you to Ranch.",
+        "desc_zh": "牧场的古怪生物。",
+        "lore_en": "A popular cut of meat.",
+        "lore_zh": "热门肉品。",
+        "icon_id": "Ranch_Cow",
+        "loc_key": "Inventory/ANIMAL_COW",
+        "fuel_weight": null,
+        "food_satiation": null,
+        "icon_source": "InventoryIconMapping._itemImages (PPtr->Sprite)",
+        "name_source": "Inventory",
+        "desc_source": "Inventory"
+      }
+    },
+    {
+      "slug": "llamaish",
+      "id": "cult-of-the-lamb:items:llamaish",
+      "name": "Llamaish",
+      "source_tables": [
+        "items"
+      ],
+      "data_id": 189,
+      "origin_kind": null,
+      "zh": {
+        "name": "怪羊驼",
+        "description": "牧场的古怪生物。",
+        "lore": "脖子很长，毛发蓬松，态度友善。"
+      },
+      "provenance": [
+        {
+          "table": "items",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 189,
+        "enum_member": "ANIMAL_LLAMA",
+        "name_en": "Llamaish",
+        "name_zh": "怪羊驼",
+        "desc_en": "A freakish creature for you to Ranch.",
+        "desc_zh": "牧场的古怪生物。",
+        "lore_en": "Long-necked, fluffy and friendly.",
+        "lore_zh": "脖子很长，毛发蓬松，态度友善。",
+        "icon_id": "Ranch_Llama",
+        "loc_key": "Inventory/ANIMAL_LLAMA",
+        "fuel_weight": null,
+        "food_satiation": null,
+        "icon_source": "InventoryIconMapping._itemImages (PPtr->Sprite)",
+        "name_source": "Inventory",
+        "desc_source": "Inventory"
+      }
+    },
+    {
+      "slug": "spiced-brew",
+      "id": "cult-of-the-lamb:items:spiced-brew",
+      "name": "Spiced Brew",
+      "source_tables": [
+        "items"
+      ],
+      "data_id": 190,
+      "origin_kind": null,
+      "zh": {
+        "name": "辛辣酿",
+        "description": "一路从喉咙烧到胃。",
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "items",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 190,
+        "enum_member": "DRINK_CHILLI",
+        "name_en": "Spiced Brew",
+        "name_zh": "辛辣酿",
+        "desc_en": "Burns on the way down.",
+        "desc_zh": "一路从喉咙烧到胃。",
+        "lore_en": null,
+        "lore_zh": null,
+        "icon_id": "Drink_Spicy",
+        "loc_key": "CookingData/DRINK_CHILLI/Name",
+        "fuel_weight": null,
+        "food_satiation": 0,
+        "icon_source": "InventoryIconMapping._itemImages (PPtr->Sprite)",
+        "name_source": "CookingData",
+        "desc_source": "CookingData"
+      }
+    },
+    {
+      "slug": "spark-squash",
+      "id": "cult-of-the-lamb:items:spark-squash",
+      "name": "Spark Squash",
+      "source_tables": [
+        "items"
+      ],
+      "data_id": 191,
+      "origin_kind": null,
+      "zh": {
+        "name": "电光饮",
+        "description": "电力四射。",
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "items",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 191,
+        "enum_member": "DRINK_LIGHTNING",
+        "name_en": "Spark Squash",
+        "name_zh": "电光饮",
+        "desc_en": "Effervescent and electric.",
+        "desc_zh": "电力四射。",
+        "lore_en": null,
+        "lore_zh": null,
+        "icon_id": "Drink_Charged",
+        "loc_key": "CookingData/DRINK_LIGHTNING/Name",
+        "fuel_weight": null,
+        "food_satiation": 0,
+        "icon_source": "InventoryIconMapping._itemImages (PPtr->Sprite)",
+        "name_source": "CookingData",
+        "desc_source": "CookingData"
+      }
+    },
+    {
+      "slug": "sin-shot",
+      "id": "cult-of-the-lamb:items:sin-shot",
+      "name": "Sin Shot",
+      "source_tables": [
+        "items"
+      ],
+      "data_id": 192,
+      "origin_kind": null,
+      "zh": {
+        "name": "罪孽酒",
+        "description": "此生无悔。",
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "items",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 192,
+        "enum_member": "DRINK_SIN",
+        "name_en": "Sin Shot",
+        "name_zh": "罪孽酒",
+        "desc_en": "Regret nothing.",
+        "desc_zh": "此生无悔。",
+        "lore_en": null,
+        "lore_zh": null,
+        "icon_id": "Drink_Sin",
+        "loc_key": "CookingData/DRINK_SIN/Name",
+        "fuel_weight": null,
+        "food_satiation": 100,
+        "icon_source": "InventoryIconMapping._itemImages (PPtr->Sprite)",
+        "name_source": "CookingData",
+        "desc_source": "CookingData"
+      }
+    },
+    {
+      "slug": "organic-smoothie",
+      "id": "cult-of-the-lamb:items:organic-smoothie",
+      "name": "Organic Smoothie",
+      "source_tables": [
+        "items"
+      ],
+      "data_id": 193,
+      "origin_kind": null,
+      "zh": {
+        "name": "有机奶昔",
+        "description": "草味汤力水。",
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "items",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 193,
+        "enum_member": "DRINK_GRASS",
+        "name_en": "Organic Smoothie",
+        "name_zh": "有机奶昔",
+        "desc_en": "A turf-tasting tonic.",
+        "desc_zh": "草味汤力水。",
+        "lore_en": null,
+        "lore_zh": null,
+        "icon_id": "Drink_Smoothie",
+        "loc_key": "CookingData/DRINK_GRASS/Name",
+        "fuel_weight": null,
+        "food_satiation": 0,
+        "icon_source": "InventoryIconMapping._itemImages (PPtr->Sprite)",
+        "name_source": "CookingData",
+        "desc_source": "CookingData"
+      }
+    },
+    {
+      "slug": "sacred-flame",
+      "id": "cult-of-the-lamb:items:sacred-flame",
+      "name": "Sacred Flame",
+      "source_tables": [
+        "items"
+      ],
+      "data_id": 194,
+      "origin_kind": null,
+      "zh": {
+        "name": null,
+        "description": null,
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "items",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 194,
+        "enum_member": "FORGE_FLAME",
+        "name_en": "Sacred Flame",
+        "name_zh": null,
+        "desc_en": "The gentle, hopeful light of dawn.",
+        "desc_zh": null,
+        "lore_en": "Bring this to <color=#FFD201>Rami</color> in <color=#FFD201>Woolhaven</color>.",
+        "lore_zh": null,
+        "icon_id": "SacredFlame",
+        "loc_key": "Inventory/FORGE_FLAME",
+        "fuel_weight": null,
+        "food_satiation": null,
+        "icon_source": "InventoryIconMapping._itemImages (PPtr->Sprite)",
+        "name_source": "Inventory",
+        "desc_source": "Inventory",
+        "name_zh_note": "term \"Inventory/FORGE_FLAME\" 存在且 en 槽='Sacred Flame'，但 zh-CN 槽为空字符串（未翻译），故 name_zh 为 null"
+      }
+    },
+    {
+      "slug": "rusted-hammer",
+      "id": "cult-of-the-lamb:items:rusted-hammer",
+      "name": "Rusted Hammer",
+      "source_tables": [
+        "items"
+      ],
+      "data_id": 195,
+      "origin_kind": null,
+      "zh": {
+        "name": null,
+        "description": null,
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "items",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 195,
+        "enum_member": "BROKEN_WEAPON_HAMMER",
+        "name_en": "<color=#FFD201>Rusted</color> Hammer",
+        "name_zh": null,
+        "desc_en": "This weapon is broken, and will need to be repaired.",
+        "desc_zh": null,
+        "lore_en": "The grip is moulded to a much larger fist…",
+        "lore_zh": null,
+        "icon_id": "Icon_Weapon_Hammer_Legendary",
+        "loc_key": "Inventory/BROKEN_WEAPON_HAMMER",
+        "fuel_weight": null,
+        "food_satiation": null,
+        "icon_source": "InventoryIconMapping._itemImages (PPtr->Sprite)",
+        "name_source": "Inventory",
+        "desc_source": "Inventory",
+        "name_zh_note": "term \"Inventory/BROKEN_WEAPON_HAMMER\" 存在且 en 槽='<color=#FFD201>Rusted</color> Hammer'，但 zh-CN 槽为空字符串（未翻译），故 name_zh 为 null"
+      }
+    },
+    {
+      "slug": "snapped-sword",
+      "id": "cult-of-the-lamb:items:snapped-sword",
+      "name": "Snapped Sword",
+      "source_tables": [
+        "items"
+      ],
+      "data_id": 196,
+      "origin_kind": null,
+      "zh": {
+        "name": null,
+        "description": null,
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "items",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 196,
+        "enum_member": "BROKEN_WEAPON_SWORD",
+        "name_en": "<color=#FFD201>Snapped</color> Sword",
+        "name_zh": null,
+        "desc_en": "This weapon is broken, and will need to be repaired.",
+        "desc_zh": null,
+        "lore_en": "Cleaved in two.",
+        "lore_zh": null,
+        "icon_id": "Icon_Weapon_Sword_Legendary",
+        "loc_key": "Inventory/BROKEN_WEAPON_SWORD",
+        "fuel_weight": null,
+        "food_satiation": null,
+        "icon_source": "InventoryIconMapping._itemImages (PPtr->Sprite)",
+        "name_source": "Inventory",
+        "desc_source": "Inventory",
+        "name_zh_note": "term \"Inventory/BROKEN_WEAPON_SWORD\" 存在且 en 槽='<color=#FFD201>Snapped</color> Sword'，但 zh-CN 槽为空字符串（未翻译），故 name_zh 为 null"
+      }
+    },
+    {
+      "slug": "milk",
+      "id": "cult-of-the-lamb:items:milk",
+      "name": "Milk",
+      "source_tables": [
+        "items"
+      ],
+      "data_id": 197,
+      "origin_kind": null,
+      "zh": {
+        "name": "牛奶",
+        "description": "富有营养，还留有些许温度。",
+        "lore": "曾被认为是带来祝福的圣液。"
+      },
+      "provenance": [
+        {
+          "table": "items",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 197,
+        "enum_member": "MILK",
+        "name_en": "Milk",
+        "name_zh": "牛奶",
+        "desc_en": "Nourishing and still slightly warm.",
+        "desc_zh": "富有营养，还留有些许温度。",
+        "lore_en": "Once thought sacred, a blessing in liquid form.",
+        "lore_zh": "曾被认为是带来祝福的圣液。",
+        "icon_id": "Milk",
+        "loc_key": "Inventory/MILK",
+        "fuel_weight": null,
+        "food_satiation": null,
+        "icon_source": "InventoryIconMapping._itemImages (PPtr->Sprite)",
+        "name_source": "Inventory",
+        "desc_source": "Inventory"
+      }
+    },
+    {
+      "slug": "blunt-dagger",
+      "id": "cult-of-the-lamb:items:blunt-dagger",
+      "name": "Blunt Dagger",
+      "source_tables": [
+        "items"
+      ],
+      "data_id": 201,
+      "origin_kind": null,
+      "zh": {
+        "name": null,
+        "description": null,
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "items",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 201,
+        "enum_member": "BROKEN_WEAPON_DAGGER",
+        "name_en": "<color=#FFD201>Blunt</color> Dagger",
+        "name_zh": null,
+        "desc_en": "This weapon is broken, and will need to be repaired.",
+        "desc_zh": null,
+        "lore_en": "Barely more than an ornament.",
+        "lore_zh": null,
+        "icon_id": "Icon_Weapon_Dagger_Legendary",
+        "loc_key": "Inventory/BROKEN_WEAPON_DAGGER",
+        "fuel_weight": null,
+        "food_satiation": null,
+        "icon_source": "InventoryIconMapping._itemImages (PPtr->Sprite)",
+        "name_source": "Inventory",
+        "desc_source": "Inventory",
+        "name_zh_note": "term \"Inventory/BROKEN_WEAPON_DAGGER\" 存在且 en 槽='<color=#FFD201>Blunt</color> Dagger'，但 zh-CN 槽为空字符串（未翻译），故 name_zh 为 null"
+      }
+    },
+    {
+      "slug": "stiffened-gauntlets",
+      "id": "cult-of-the-lamb:items:stiffened-gauntlets",
+      "name": "Stiffened Gauntlets",
+      "source_tables": [
+        "items"
+      ],
+      "data_id": 202,
+      "origin_kind": null,
+      "zh": {
+        "name": null,
+        "description": null,
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "items",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 202,
+        "enum_member": "BROKEN_WEAPON_GAUNTLETS",
+        "name_en": "<color=#FFD201>Stiffened</color> Gauntlets",
+        "name_zh": null,
+        "desc_en": "This weapon is broken, and will need to be repaired.",
+        "desc_zh": null,
+        "lore_en": "Frozen inflexibly.",
+        "lore_zh": null,
+        "icon_id": "Icon_Weapon_Guantlet_Legendary",
+        "loc_key": "Inventory/BROKEN_WEAPON_GAUNTLETS",
+        "fuel_weight": null,
+        "food_satiation": null,
+        "icon_source": "InventoryIconMapping._itemImages (PPtr->Sprite)",
+        "name_source": "Inventory",
+        "desc_source": "Inventory",
+        "name_zh_note": "term \"Inventory/BROKEN_WEAPON_GAUNTLETS\" 存在且 en 槽='<color=#FFD201>Stiffened</color> Gauntlets'，但 zh-CN 槽为空字符串（未翻译），故 name_zh 为 null"
+      }
+    },
+    {
+      "slug": "lambs-slaughter",
+      "id": "cult-of-the-lamb:items:lambs-slaughter",
+      "name": "Lambs’ Slaughter",
+      "source_tables": [
+        "items"
+      ],
+      "data_id": 203,
+      "origin_kind": null,
+      "zh": {
+        "name": null,
+        "description": null,
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "items",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 203,
+        "enum_member": "BROKEN_WEAPON_AXE",
+        "name_en": "Lambs’ Slaughter",
+        "name_zh": null,
+        "desc_en": "An axe of legendary bloodthirst.",
+        "desc_zh": null,
+        "lore_en": "The ultimate weapon of sacrifice.",
+        "lore_zh": null,
+        "icon_id": "Icon_Weapon_Axe_Executioner",
+        "loc_key": "Inventory/BROKEN_WEAPON_AXE",
+        "fuel_weight": null,
+        "food_satiation": null,
+        "icon_source": "InventoryIconMapping._itemImages (PPtr->Sprite)",
+        "name_source": "Inventory",
+        "desc_source": "Inventory",
+        "name_zh_note": "term \"Inventory/BROKEN_WEAPON_AXE\" 存在且 en 槽='Lambs’ Slaughter'，但 zh-CN 槽为空字符串（未翻译），故 name_zh 为 null"
+      }
+    },
+    {
+      "slug": "shattered-flail",
+      "id": "cult-of-the-lamb:items:shattered-flail",
+      "name": "Shattered Flail",
+      "source_tables": [
+        "items"
+      ],
+      "data_id": 205,
+      "origin_kind": null,
+      "zh": {
+        "name": null,
+        "description": null,
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "items",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 205,
+        "enum_member": "BROKEN_WEAPON_CHAIN",
+        "name_en": "<color=#FFD201>Shattered</color> Flail",
+        "name_zh": null,
+        "desc_en": "This weapon is broken, and will need to be repaired.",
+        "desc_zh": null,
+        "lore_en": "It almost crumbles to the touch.",
+        "lore_zh": null,
+        "icon_id": "Icon_Weapon_Chain_Legendary",
+        "loc_key": "Inventory/BROKEN_WEAPON_CHAIN",
+        "fuel_weight": null,
+        "food_satiation": null,
+        "icon_source": "InventoryIconMapping._itemImages (PPtr->Sprite)",
+        "name_source": "Inventory",
+        "desc_source": "Inventory",
+        "name_zh_note": "term \"Inventory/BROKEN_WEAPON_CHAIN\" 存在且 en 槽='<color=#FFD201>Shattered</color> Flail'，但 zh-CN 槽为空字符串（未翻译），故 name_zh 为 null"
+      }
+    },
+    {
+      "slug": "illegible-letter",
+      "id": "cult-of-the-lamb:items:illegible-letter",
+      "name": "Illegible Letter",
+      "source_tables": [
+        "items"
+      ],
+      "data_id": 206,
+      "origin_kind": null,
+      "zh": {
+        "name": "字迹不清的信",
+        "description": "将这封信交给腐烂之地的卡律布迪斯。",
+        "lore": "这字写得像狗啃的。"
+      },
+      "provenance": [
+        {
+          "table": "items",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 206,
+        "enum_member": "ILLEGIBLE_LETTER_SCYLLA",
+        "name_en": "Illegible Letter",
+        "name_zh": "字迹不清的信",
+        "desc_en": "Deliver this to <color=#FFD201>Charybdis</color> in <color=#FFD201>The Rot</color>.",
+        "desc_zh": "将这封信交给<color=#FFD201>腐烂之地</color>的<color=#FFD201>卡律布迪斯</color>。",
+        "lore_en": "The writing looks like a dog’s breakfast.",
+        "lore_zh": "这字写得像狗啃的。",
+        "icon_id": "Letter_Ice",
+        "loc_key": "Inventory/ILLEGIBLE_LETTER_SCYLLA",
+        "fuel_weight": null,
+        "food_satiation": null,
+        "icon_source": "InventoryIconMapping._itemImages (PPtr->Sprite)",
+        "name_source": "Inventory",
+        "desc_source": "Inventory"
+      }
+    },
+    {
+      "slug": "illegible-letter-2",
+      "id": "cult-of-the-lamb:items:illegible-letter-2",
+      "name": "Illegible Letter",
+      "source_tables": [
+        "items"
+      ],
+      "data_id": 207,
+      "origin_kind": null,
+      "zh": {
+        "name": "字迹不清的信",
+        "description": "将这封信交给羊堕雪山的斯库拉.",
+        "lore": "这字写得像狗啃的。"
+      },
+      "provenance": [
+        {
+          "table": "items",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 207,
+        "enum_member": "ILLEGIBLE_LETTER_CHARYBDIS",
+        "name_en": "Illegible Letter",
+        "name_zh": "字迹不清的信",
+        "desc_en": "Deliver this to <color=#FFD201>Scylla</color> in <color=#FFD201>Ewefall</color>.",
+        "desc_zh": "将这封信交给<color=#FFD201>羊堕雪山</color>的<color=#FFD201>斯库拉</color>.",
+        "lore_en": "The writing looks like a dog’s breakfast.",
+        "lore_zh": "这字写得像狗啃的。",
+        "icon_id": "Letter_Fire",
+        "loc_key": "Inventory/ILLEGIBLE_LETTER_CHARYBDIS",
+        "fuel_weight": null,
+        "food_satiation": null,
+        "icon_source": "InventoryIconMapping._itemImages (PPtr->Sprite)",
+        "name_source": "Inventory",
+        "desc_source": "Inventory"
+      }
+    },
+    {
+      "slug": "fishing-rod",
+      "id": "cult-of-the-lamb:items:fishing-rod",
+      "name": "Fishing Rod",
+      "source_tables": [
+        "items"
+      ],
+      "data_id": 208,
+      "origin_kind": null,
+      "zh": {
+        "name": "鱼竿",
+        "description": "将这封信交给羊堕雪山的斯库拉。",
+        "lore": "很实用，钓得不仅是鱼。"
+      },
+      "provenance": [
+        {
+          "table": "items",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 208,
+        "enum_member": "FISHING_ROD",
+        "name_en": "Fishing Rod",
+        "name_zh": "鱼竿",
+        "desc_en": "Deliver this to <color=#FFD201>Scylla</color> in <color=#FFD201>Ewefall</color>.",
+        "desc_zh": "将这封信交给<color=#FFD201>羊堕雪山</color>的<color=#FFD201>斯库拉</color>。",
+        "lore_en": "Useful for fishing up more than just fish.",
+        "lore_zh": "很实用，钓得不仅是鱼。",
+        "icon_id": "FishingRod",
+        "loc_key": "Inventory/FISHING_ROD",
+        "fuel_weight": null,
+        "food_satiation": null,
+        "icon_source": "InventoryIconMapping._itemImages (PPtr->Sprite)",
+        "name_source": "Inventory",
+        "desc_source": "Inventory"
+      }
+    },
+    {
+      "slug": "lost-souls",
+      "id": "cult-of-the-lamb:items:lost-souls",
+      "name": "Lost Souls",
+      "source_tables": [
+        "items"
+      ],
+      "data_id": 209,
+      "origin_kind": null,
+      "zh": {
+        "name": "失落之灵",
+        "description": "被宰杀的圣羊之灵魂。",
+        "lore": "你族群剩余的同类都受到大山的吸引……"
+      },
+      "provenance": [
+        {
+          "table": "items",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 209,
+        "enum_member": "YNGYA_GHOST",
+        "name_en": "Lost Souls",
+        "name_zh": "失落之灵",
+        "desc_en": "The spirits of slaughtered lambs.",
+        "desc_zh": "被宰杀的圣羊之灵魂。",
+        "lore_en": "All that remains of your kind, drawn to the mountain...",
+        "lore_zh": "你族群剩余的同类都受到大山的吸引……",
+        "icon_id": "YngyaGhost",
+        "loc_key": "Inventory/YNGYA_GHOST",
+        "fuel_weight": null,
+        "food_satiation": null,
+        "icon_source": "InventoryIconMapping._itemImages (PPtr->Sprite)",
+        "name_source": "Inventory",
+        "desc_source": "Inventory"
+      }
+    },
+    {
+      "slug": "scourge-of-svargod",
+      "id": "cult-of-the-lamb:items:scourge-of-svargod",
+      "name": "Scourge of Svargod",
+      "source_tables": [
+        "items"
+      ],
+      "data_id": 210,
+      "origin_kind": null,
+      "zh": {
+        "name": null,
+        "description": null,
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "items",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 210,
+        "enum_member": "REPAIRED_WEAPON_HAMMER",
+        "name_en": "Scourge of Svargod",
+        "name_zh": null,
+        "desc_en": "This weapon will not reach its full potential until it is brought to <color=#FFD201>Kudaai</color>.",
+        "desc_zh": null,
+        "lore_en": "The grip is moulded to a much larger fist…",
+        "lore_zh": null,
+        "icon_id": "Icon_Weapon_Hammer_Legendary",
+        "loc_key": "Inventory/REPAIRED_WEAPON_HAMMER",
+        "fuel_weight": null,
+        "food_satiation": null,
+        "icon_source": "InventoryIconMapping._itemImages (PPtr->Sprite)",
+        "name_source": "Inventory",
+        "desc_source": "Inventory",
+        "name_zh_note": "term \"Inventory/REPAIRED_WEAPON_HAMMER\" 存在且 en 槽='Scourge of Svargod'，但 zh-CN 槽为空字符串（未翻译），故 name_zh 为 null"
+      }
+    },
+    {
+      "slug": "golden-end",
+      "id": "cult-of-the-lamb:items:golden-end",
+      "name": "Golden End",
+      "source_tables": [
+        "items"
+      ],
+      "data_id": 211,
+      "origin_kind": null,
+      "zh": {
+        "name": null,
+        "description": null,
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "items",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 211,
+        "enum_member": "REPAIRED_WEAPON_SWORD",
+        "name_en": "Golden End",
+        "name_zh": null,
+        "desc_en": "This weapon will not reach its full potential until it is brought to <color=#FFD201>Kudaai</color>.",
+        "desc_zh": null,
+        "lore_en": "Light as wood, strong as steel.",
+        "lore_zh": null,
+        "icon_id": "Icon_Weapon_Sword_Legendary",
+        "loc_key": "Inventory/REPAIRED_WEAPON_SWORD",
+        "fuel_weight": null,
+        "food_satiation": null,
+        "icon_source": "InventoryIconMapping._itemImages (PPtr->Sprite)",
+        "name_source": "Inventory",
+        "desc_source": "Inventory",
+        "name_zh_note": "term \"Inventory/REPAIRED_WEAPON_SWORD\" 存在且 en 槽='Golden End'，但 zh-CN 槽为空字符串（未翻译），故 name_zh 为 null"
+      }
+    },
+    {
+      "slug": "ruin-of-nirah",
+      "id": "cult-of-the-lamb:items:ruin-of-nirah",
+      "name": "Ruin of Nirah",
+      "source_tables": [
+        "items"
+      ],
+      "data_id": 212,
+      "origin_kind": null,
+      "zh": {
+        "name": null,
+        "description": null,
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "items",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 212,
+        "enum_member": "REPAIRED_WEAPON_DAGGER",
+        "name_en": "Ruin of Nirah",
+        "name_zh": null,
+        "desc_en": "This weapon will not reach its full potential until it is brought to <color=#FFD201>Kudaai</color>.",
+        "desc_zh": null,
+        "lore_en": "Slight enough to conceal, sharp enough to kill.",
+        "lore_zh": null,
+        "icon_id": "Icon_Weapon_Dagger_Legendary",
+        "loc_key": "Inventory/REPAIRED_WEAPON_DAGGER",
+        "fuel_weight": null,
+        "food_satiation": null,
+        "icon_source": "InventoryIconMapping._itemImages (PPtr->Sprite)",
+        "name_source": "Inventory",
+        "desc_source": "Inventory",
+        "name_zh_note": "term \"Inventory/REPAIRED_WEAPON_DAGGER\" 存在且 en 槽='Ruin of Nirah'，但 zh-CN 槽为空字符串（未翻译），故 name_zh 为 null"
+      }
+    },
+    {
+      "slug": "claws-of-the-wolf",
+      "id": "cult-of-the-lamb:items:claws-of-the-wolf",
+      "name": "Claws of the Wolf",
+      "source_tables": [
+        "items"
+      ],
+      "data_id": 213,
+      "origin_kind": null,
+      "zh": {
+        "name": null,
+        "description": null,
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "items",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 213,
+        "enum_member": "REPAIRED_WEAPON_GAUNTLETS",
+        "name_en": "Claws of the Wolf",
+        "name_zh": null,
+        "desc_en": "This weapon will not reach its full potential until it is brought to <color=#FFD201>Kudaai</color>.",
+        "desc_zh": null,
+        "lore_en": "Seeped in Godly rot and gore.",
+        "lore_zh": null,
+        "icon_id": "Icon_Weapon_Guantlet_Legendary",
+        "loc_key": "Inventory/REPAIRED_WEAPON_GAUNTLETS",
+        "fuel_weight": null,
+        "food_satiation": null,
+        "icon_source": "InventoryIconMapping._itemImages (PPtr->Sprite)",
+        "name_source": "Inventory",
+        "desc_source": "Inventory",
+        "name_zh_note": "term \"Inventory/REPAIRED_WEAPON_GAUNTLETS\" 存在且 en 槽='Claws of the Wolf'，但 zh-CN 槽为空字符串（未翻译），故 name_zh 为 null"
+      }
+    },
+    {
+      "slug": "yngyas-torment",
+      "id": "cult-of-the-lamb:items:yngyas-torment",
+      "name": "Yngya's Torment",
+      "source_tables": [
+        "items"
+      ],
+      "data_id": 215,
+      "origin_kind": null,
+      "zh": {
+        "name": null,
+        "description": null,
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "items",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 215,
+        "enum_member": "REPAIRED_WEAPON_CHAIN",
+        "name_en": "Yngya's Torment",
+        "name_zh": null,
+        "desc_en": "This weapon will not reach its full potential until it is brought to <color=#FFD201>Kudaai</color>.",
+        "desc_zh": null,
+        "lore_en": "Once to shelter, now to slaughter.",
+        "lore_zh": null,
+        "icon_id": "Icon_Weapon_Chain_Legendary",
+        "loc_key": "Inventory/REPAIRED_WEAPON_CHAIN",
+        "fuel_weight": null,
+        "food_satiation": null,
+        "icon_source": "InventoryIconMapping._itemImages (PPtr->Sprite)",
+        "name_source": "Inventory",
+        "desc_source": "Inventory",
+        "name_zh_note": "term \"Inventory/REPAIRED_WEAPON_CHAIN\" 存在且 en 槽=\"Yngya's Torment\"，但 zh-CN 槽为空字符串（未翻译），故 name_zh 为 null"
+      }
+    },
+    {
+      "slug": "wool-of-the-rancher",
+      "id": "cult-of-the-lamb:items:wool-of-the-rancher",
+      "name": "Wool of the Rancher",
+      "source_tables": [
+        "items"
+      ],
+      "data_id": 216,
+      "origin_kind": null,
+      "zh": {
+        "name": "牧工羊毛",
+        "description": "将这件东西带到羊绒仙境。",
+        "lore": "灵魂于羊毛中得到庇护。"
+      },
+      "provenance": [
+        {
+          "table": "items",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 216,
+        "enum_member": "SPECIAL_WOOL_RANCHER",
+        "name_en": "Wool of the Rancher",
+        "name_zh": "牧工羊毛",
+        "desc_en": "Return this to <color=#FFD201>Woolhaven</color>.",
+        "desc_zh": "将这件东西带到<color=#FFD201>羊绒仙境</color>。",
+        "lore_en": "In wool do souls take shelter.",
+        "lore_zh": "灵魂于羊毛中得到庇护。",
+        "icon_id": "Wool_Rancher",
+        "loc_key": "Inventory/SPECIAL_WOOL_RANCHER",
+        "fuel_weight": null,
+        "food_satiation": null,
+        "icon_source": "InventoryIconMapping._itemImages (PPtr->Sprite)",
+        "name_source": "Inventory",
+        "desc_source": "Inventory"
+      }
+    },
+    {
+      "slug": "wool-of-the-scholar",
+      "id": "cult-of-the-lamb:items:wool-of-the-scholar",
+      "name": "Wool of the Scholar",
+      "source_tables": [
+        "items"
+      ],
+      "data_id": 217,
+      "origin_kind": null,
+      "zh": {
+        "name": "学者羊毛",
+        "description": "将这件东西带到羊绒仙境。",
+        "lore": "灵魂于羊毛中得到庇护。"
+      },
+      "provenance": [
+        {
+          "table": "items",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 217,
+        "enum_member": "SPECIAL_WOOL_LAMBWAR",
+        "name_en": "Wool of the Scholar",
+        "name_zh": "学者羊毛",
+        "desc_en": "Return this to <color=#FFD201>Woolhaven</color>.",
+        "desc_zh": "将这件东西带到<color=#FFD201>羊绒仙境</color>。",
+        "lore_en": "In wool do souls take shelter.",
+        "lore_zh": "灵魂于羊毛中得到庇护。",
+        "icon_id": "Wool_LambWar",
+        "loc_key": "Inventory/SPECIAL_WOOL_LAMBWAR",
+        "fuel_weight": null,
+        "food_satiation": null,
+        "icon_source": "InventoryIconMapping._itemImages (PPtr->Sprite)",
+        "name_source": "Inventory",
+        "desc_source": "Inventory"
+      }
+    },
+    {
+      "slug": "wool-of-the-charred",
+      "id": "cult-of-the-lamb:items:wool-of-the-charred",
+      "name": "Wool of the Charred",
+      "source_tables": [
+        "items"
+      ],
+      "data_id": 218,
+      "origin_kind": null,
+      "zh": {
+        "name": "烧焦者羊毛",
+        "description": "将这件东西带到羊绒仙境。",
+        "lore": "灵魂于羊毛中得到庇护。"
+      },
+      "provenance": [
+        {
+          "table": "items",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 218,
+        "enum_member": "SPECIAL_WOOL_BLACKSMITH",
+        "name_en": "Wool of the Charred",
+        "name_zh": "烧焦者羊毛",
+        "desc_en": "Return this to <color=#FFD201>Woolhaven</color>.",
+        "desc_zh": "将这件东西带到<color=#FFD201>羊绒仙境</color>。",
+        "lore_en": "In wool do souls take shelter.",
+        "lore_zh": "灵魂于羊毛中得到庇护。",
+        "icon_id": "Wool_Blacksmith",
+        "loc_key": "Inventory/SPECIAL_WOOL_BLACKSMITH",
+        "fuel_weight": null,
+        "food_satiation": null,
+        "icon_source": "InventoryIconMapping._itemImages (PPtr->Sprite)",
+        "name_source": "Inventory",
+        "desc_source": "Inventory"
+      }
+    },
+    {
+      "slug": "wool-of-the-stargazer",
+      "id": "cult-of-the-lamb:items:wool-of-the-stargazer",
+      "name": "Wool of the Stargazer",
+      "source_tables": [
+        "items"
+      ],
+      "data_id": 219,
+      "origin_kind": null,
+      "zh": {
+        "name": "占星师羊毛",
+        "description": "将这件东西带到羊绒仙境。",
+        "lore": "灵魂于羊毛中得到庇护。"
+      },
+      "provenance": [
+        {
+          "table": "items",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 219,
+        "enum_member": "SPECIAL_WOOL_TAROT",
+        "name_en": "Wool of the Stargazer",
+        "name_zh": "占星师羊毛",
+        "desc_en": "Return this to <color=#FFD201>Woolhaven</color>.",
+        "desc_zh": "将这件东西带到<color=#FFD201>羊绒仙境</color>。",
+        "lore_en": "In wool do souls take shelter.",
+        "lore_zh": "灵魂于羊毛中得到庇护。",
+        "icon_id": "Wool_Tarots",
+        "loc_key": "Inventory/SPECIAL_WOOL_TAROT",
+        "fuel_weight": null,
+        "food_satiation": null,
+        "icon_source": "InventoryIconMapping._itemImages (PPtr->Sprite)",
+        "name_source": "Inventory",
+        "desc_source": "Inventory"
+      }
+    },
+    {
+      "slug": "wool-of-the-shrewd",
+      "id": "cult-of-the-lamb:items:wool-of-the-shrewd",
+      "name": "Wool of the Shrewd",
+      "source_tables": [
+        "items"
+      ],
+      "data_id": 220,
+      "origin_kind": null,
+      "zh": {
+        "name": "精明者羊毛",
+        "description": "将这件东西带到羊绒仙境。",
+        "lore": "灵魂于羊毛中得到庇护。"
+      },
+      "provenance": [
+        {
+          "table": "items",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 220,
+        "enum_member": "SPECIAL_WOOL_DECORATION",
+        "name_en": "Wool of the Shrewd",
+        "name_zh": "精明者羊毛",
+        "desc_en": "Return this to <color=#FFD201>Woolhaven</color>.",
+        "desc_zh": "将这件东西带到<color=#FFD201>羊绒仙境</color>。",
+        "lore_en": "In wool do souls take shelter.",
+        "lore_zh": "灵魂于羊毛中得到庇护。",
+        "icon_id": "Wool_Decorations",
+        "loc_key": "Inventory/SPECIAL_WOOL_DECORATION",
+        "fuel_weight": null,
+        "food_satiation": null,
+        "icon_source": "InventoryIconMapping._itemImages (PPtr->Sprite)",
+        "name_source": "Inventory",
+        "desc_source": "Inventory"
+      }
+    },
+    {
+      "slug": "wool-of-the-resolute",
+      "id": "cult-of-the-lamb:items:wool-of-the-resolute",
+      "name": "Wool of the Resolute",
+      "source_tables": [
+        "items"
+      ],
+      "data_id": 221,
+      "origin_kind": null,
+      "zh": {
+        "name": "坚毅者羊毛",
+        "description": "将这件东西带到羊绒仙境。",
+        "lore": "灵魂于羊毛中得到庇护。"
+      },
+      "provenance": [
+        {
+          "table": "items",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 221,
+        "enum_member": "SPECIAL_WOOL_6",
+        "name_en": "Wool of the Resolute",
+        "name_zh": "坚毅者羊毛",
+        "desc_en": "Return this to <color=#FFD201>Woolhaven</color>.",
+        "desc_zh": "将这件东西带到<color=#FFD201>羊绒仙境</color>。",
+        "lore_en": "In wool do souls take shelter.",
+        "lore_zh": "灵魂于羊毛中得到庇护。",
+        "icon_id": "Wool_Priest",
+        "loc_key": "Inventory/SPECIAL_WOOL_6",
+        "fuel_weight": null,
+        "food_satiation": null,
+        "icon_source": "InventoryIconMapping._itemImages (PPtr->Sprite)",
+        "name_source": "Inventory",
+        "desc_source": "Inventory"
+      }
+    },
+    {
+      "slug": "wool-of-the-warrior",
+      "id": "cult-of-the-lamb:items:wool-of-the-warrior",
+      "name": "Wool of the Warrior",
+      "source_tables": [
+        "items"
+      ],
+      "data_id": 222,
+      "origin_kind": null,
+      "zh": {
+        "name": "战士羊毛",
+        "description": "将这件东西带到羊绒仙境。",
+        "lore": "灵魂于羊毛中得到庇护。"
+      },
+      "provenance": [
+        {
+          "table": "items",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 222,
+        "enum_member": "SPECIAL_WOOL_7",
+        "name_en": "Wool of the Warrior",
+        "name_zh": "战士羊毛",
+        "desc_en": "Return this to <color=#FFD201>Woolhaven</color>.",
+        "desc_zh": "将这件东西带到<color=#FFD201>羊绒仙境</color>。",
+        "lore_en": "In wool do souls take shelter.",
+        "lore_zh": "灵魂于羊毛中得到庇护。",
+        "icon_id": "Wool_Warrior",
+        "loc_key": "Inventory/SPECIAL_WOOL_7",
+        "fuel_weight": null,
+        "food_satiation": null,
+        "icon_source": "InventoryIconMapping._itemImages (PPtr->Sprite)",
+        "name_source": "Inventory",
+        "desc_source": "Inventory"
+      }
+    },
+    {
+      "slug": "wool-of-the-harbinger",
+      "id": "cult-of-the-lamb:items:wool-of-the-harbinger",
+      "name": "Wool of the Harbinger",
+      "source_tables": [
+        "items"
+      ],
+      "data_id": 223,
+      "origin_kind": null,
+      "zh": {
+        "name": "预言者羊毛",
+        "description": "将这件东西带到羊绒仙境。",
+        "lore": "灵魂于羊毛中得到庇护。"
+      },
+      "provenance": [
+        {
+          "table": "items",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 223,
+        "enum_member": "SPECIAL_WOOL_8",
+        "name_en": "Wool of the Harbinger",
+        "name_zh": "预言者羊毛",
+        "desc_en": "Return this to <color=#FFD201>Woolhaven</color>.",
+        "desc_zh": "将这件东西带到<color=#FFD201>羊绒仙境</color>。",
+        "lore_en": "In wool do souls take shelter.",
+        "lore_zh": "灵魂于羊毛中得到庇护。",
+        "icon_id": "Wool_Bones",
+        "loc_key": "Inventory/SPECIAL_WOOL_8",
+        "fuel_weight": null,
+        "food_satiation": null,
+        "icon_source": "InventoryIconMapping._itemImages (PPtr->Sprite)",
+        "name_source": "Inventory",
+        "desc_source": "Inventory"
+      }
+    },
+    {
+      "slug": "wool-of-the-pretender",
+      "id": "cult-of-the-lamb:items:wool-of-the-pretender",
+      "name": "Wool of the Pretender",
+      "source_tables": [
+        "items"
+      ],
+      "data_id": 224,
+      "origin_kind": null,
+      "zh": {
+        "name": "伪装者羊毛",
+        "description": "将这件东西带到羊绒仙境。",
+        "lore": "灵魂于羊毛中得到庇护。"
+      },
+      "provenance": [
+        {
+          "table": "items",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 224,
+        "enum_member": "SPECIAL_WOOL_9",
+        "name_en": "Wool of the Pretender",
+        "name_zh": "伪装者羊毛",
+        "desc_en": "Return this to <color=#FFD201>Woolhaven</color>.",
+        "desc_zh": "将这件东西带到<color=#FFD201>羊绒仙境</color>。",
+        "lore_en": "In wool do souls take shelter.",
+        "lore_zh": "灵魂于羊毛中得到庇护。",
+        "icon_id": "Wool_Moth",
+        "loc_key": "Inventory/SPECIAL_WOOL_9",
+        "fuel_weight": null,
+        "food_satiation": null,
+        "icon_source": "InventoryIconMapping._itemImages (PPtr->Sprite)",
+        "name_source": "Inventory",
+        "desc_source": "Inventory"
+      }
+    },
+    {
+      "slug": "wool-of-the-innocent",
+      "id": "cult-of-the-lamb:items:wool-of-the-innocent",
+      "name": "Wool of the Innocent",
+      "source_tables": [
+        "items"
+      ],
+      "data_id": 225,
+      "origin_kind": null,
+      "zh": {
+        "name": "无辜者羊毛",
+        "description": "将这件东西带到羊绒仙境。",
+        "lore": "灵魂于羊毛中得到庇护。"
+      },
+      "provenance": [
+        {
+          "table": "items",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 225,
+        "enum_member": "SPECIAL_WOOL_10",
+        "name_en": "Wool of the Innocent",
+        "name_zh": "无辜者羊毛",
+        "desc_en": "Return this to <color=#FFD201>Woolhaven</color>.",
+        "desc_zh": "将这件东西带到<color=#FFD201>羊绒仙境</color>。",
+        "lore_en": "In wool do souls take shelter.",
+        "lore_zh": "灵魂于羊毛中得到庇护。",
+        "icon_id": "Wool_Innocent",
+        "loc_key": "Inventory/SPECIAL_WOOL_10",
+        "fuel_weight": null,
+        "food_satiation": null,
+        "icon_source": "InventoryIconMapping._itemImages (PPtr->Sprite)",
+        "name_source": "Inventory",
+        "desc_source": "Inventory"
+      }
+    },
+    {
+      "slug": "bop",
+      "id": "cult-of-the-lamb:items:bop",
+      "name": "Bop",
+      "source_tables": [
+        "items"
+      ],
+      "data_id": 228,
+      "origin_kind": null,
+      "zh": {
+        "name": "巴普",
+        "description": "带着巴普去见山上的贝瑞丝。",
+        "lore": "一个朋友。"
+      },
+      "provenance": [
+        {
+          "table": "items",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 228,
+        "enum_member": "BOP",
+        "name_en": "Bop",
+        "name_zh": "巴普",
+        "desc_en": "Bring <color=#FFD201>Bop</color> to <color=#FFD201>Berith</color> on the mountain.",
+        "desc_zh": "带着<color=#FFD201>巴普</color>去见山上的<color=#FFD201>贝瑞丝</color>。",
+        "lore_en": "A friend.",
+        "lore_zh": "一个朋友。",
+        "icon_id": "Bop",
+        "loc_key": "Inventory/BOP",
+        "fuel_weight": null,
+        "food_satiation": null,
+        "icon_source": "InventoryIconMapping._itemImages (PPtr->Sprite)",
+        "name_source": "Inventory",
+        "desc_source": "Inventory"
+      }
+    },
+    {
+      "slug": "cursed-yewbark",
+      "id": "cult-of-the-lamb:items:cursed-yewbark",
+      "name": "Cursed Yewbark",
+      "source_tables": [
+        "items"
+      ],
+      "data_id": 230,
+      "origin_kind": null,
+      "zh": {
+        "name": "受诅咒的紫杉",
+        "description": "扭曲打结的粗砺木头。",
+        "lore": "阳光消失前，曾长得很高。"
+      },
+      "provenance": [
+        {
+          "table": "items",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 230,
+        "enum_member": "YEW_CURSED",
+        "name_en": "Cursed Yewbark",
+        "name_zh": "受诅咒的紫杉",
+        "desc_en": "Rough wood, twisted with knots.",
+        "desc_zh": "扭曲打结的粗砺木头。",
+        "lore_en": "Once grew tall, 'til sunlight withdrew.",
+        "lore_zh": "阳光消失前，曾长得很高。",
+        "icon_id": "YewCursed",
+        "loc_key": "Inventory/YEW_CURSED",
+        "fuel_weight": null,
+        "food_satiation": null,
+        "icon_source": "InventoryIconMapping._itemImages (PPtr->Sprite)",
+        "name_source": "Inventory",
+        "desc_source": "Inventory"
+      }
+    },
+    {
+      "slug": "pure-yewbark",
+      "id": "cult-of-the-lamb:items:pure-yewbark",
+      "name": "Pure Yewbark",
+      "source_tables": [
+        "items"
+      ],
+      "data_id": 231,
+      "origin_kind": null,
+      "zh": {
+        "name": "圣洁紫杉",
+        "description": "坚硬材料，可用于建造。",
+        "lore": "夏日之诺沉睡其中。"
+      },
+      "provenance": [
+        {
+          "table": "items",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 231,
+        "enum_member": "YEW_HOLY",
+        "name_en": "Pure Yewbark",
+        "name_zh": "圣洁紫杉",
+        "desc_en": "A sturdy material for building.",
+        "desc_zh": "坚硬材料，可用于建造。",
+        "lore_en": "The promise of summer sleeps within.",
+        "lore_zh": "夏日之诺沉睡其中。",
+        "icon_id": "YewHoly",
+        "loc_key": "Inventory/YEW_HOLY",
+        "fuel_weight": null,
+        "food_satiation": null,
+        "icon_source": "InventoryIconMapping._itemImages (PPtr->Sprite)",
+        "name_source": "Inventory",
+        "desc_source": "Inventory"
+      }
+    },
+    {
+      "slug": "rotten-eye-of-the-witness",
+      "id": "cult-of-the-lamb:items:rotten-eye-of-the-witness",
+      "name": "Rotten Eye of the Witness",
+      "source_tables": [
+        "items"
+      ],
+      "data_id": 232,
+      "origin_kind": null,
+      "zh": {
+        "name": "腐烂见证者之眼",
+        "description": "可拿给普霖波换取奖励。",
+        "lore": "见证随时光消逝以及尚未降临之罪。"
+      },
+      "provenance": [
+        {
+          "table": "items",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 232,
+        "enum_member": "BEHOLDER_EYE_ROT",
+        "name_en": "Rotten Eye of the Witness",
+        "name_zh": "腐烂见证者之眼",
+        "desc_en": "Take this to <color=yellow>Plimbo</color> for a reward.",
+        "desc_zh": "可拿给<color=yellow>普霖波</color>换取奖励。",
+        "lore_en": "Seer of sins both faded in time, yet still to pass.",
+        "lore_zh": "见证随时光消逝以及尚未降临之罪。",
+        "icon_id": "Rotted Witness Eye",
+        "loc_key": "Inventory/BEHOLDER_EYE_ROT",
+        "fuel_weight": null,
+        "food_satiation": null,
+        "icon_source": "InventoryIconMapping._itemImages (PPtr->Sprite)",
+        "name_source": "Inventory",
+        "desc_source": "Inventory"
+      }
+    },
+    {
+      "slug": "legendary-weapon-fragment",
+      "id": "cult-of-the-lamb:items:legendary-weapon-fragment",
+      "name": "Legendary Weapon Fragment",
+      "source_tables": [
+        "items"
+      ],
+      "data_id": 233,
+      "origin_kind": null,
+      "zh": {
+        "name": "传奇武器碎片",
+        "description": "将这件东西带给羊绒仙境的拉米进行修复。",
+        "lore": "即便碎了，仍可从中听见强大力量的低语……"
+      },
+      "provenance": [
+        {
+          "table": "items",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 233,
+        "enum_member": "LEGENDARY_WEAPON_FRAGMENT",
+        "name_en": "Legendary Weapon Fragment",
+        "name_zh": "传奇武器碎片",
+        "desc_en": "Bring this to <color=#FFD201>Rami</color> in Woolhaven for repair.",
+        "desc_zh": "将这件东西带给羊绒仙境的<color=#FFD201>拉米</color>进行修复。",
+        "lore_en": "Though broken, great power whispers within...",
+        "lore_zh": "即便碎了，仍可从中听见强大力量的低语……",
+        "icon_id": "LegendaryWeaponFragment",
+        "loc_key": "Inventory/LEGENDARY_WEAPON_FRAGMENT",
+        "fuel_weight": null,
+        "food_satiation": null,
+        "icon_source": "InventoryIconMapping._itemImages (PPtr->Sprite)",
+        "name_source": "Inventory",
+        "desc_source": "Inventory"
+      }
+    },
+    {
+      "slug": "wool-of-the-knight",
+      "id": "cult-of-the-lamb:items:wool-of-the-knight",
+      "name": "Wool of the Knight",
+      "source_tables": [
+        "items"
+      ],
+      "data_id": 235,
+      "origin_kind": null,
+      "zh": {
+        "name": "骑士羊毛",
+        "description": "将这件东西带到羊绒仙境。",
+        "lore": "灵魂于羊毛中得到庇护。"
+      },
+      "provenance": [
+        {
+          "table": "items",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 235,
+        "enum_member": "SPECIAL_WOOL_11",
+        "name_en": "Wool of the Knight",
+        "name_zh": "骑士羊毛",
+        "desc_en": "Return this to <color=#FFD201>Woolhaven</color>.",
+        "desc_zh": "将这件东西带到<color=#FFD201>羊绒仙境</color>。",
+        "lore_en": "In wool do souls take shelter.",
+        "lore_zh": "灵魂于羊毛中得到庇护。",
+        "icon_id": "Wool_HollowKnight",
+        "loc_key": "Inventory/SPECIAL_WOOL_11",
+        "fuel_weight": null,
+        "food_satiation": null,
+        "icon_source": "InventoryIconMapping._itemImages (PPtr->Sprite)",
+        "name_source": "Inventory",
+        "desc_source": "Inventory"
+      }
+    },
+    {
+      "slug": "milkshake",
+      "id": "cult-of-the-lamb:items:milkshake",
+      "name": "Milkshake",
+      "source_tables": [
+        "items"
+      ],
+      "data_id": 236,
+      "origin_kind": null,
+      "zh": {
+        "name": "奶昔",
+        "description": "摇出来的。",
+        "lore": null
+      },
+      "provenance": [
+        {
+          "table": "items",
+          "source_file": null,
+          "source_line": null,
+          "source_path_id": null
+        }
+      ],
+      "raw": {
+        "data_id": 236,
+        "enum_member": "DRINK_MILKSHAKE",
+        "name_en": "Milkshake",
+        "name_zh": "奶昔",
+        "desc_en": "The result of shaking milk.",
+        "desc_zh": "摇出来的。",
+        "lore_en": null,
+        "lore_zh": null,
+        "icon_id": "Drink_Milkshake",
+        "loc_key": "CookingData/DRINK_MILKSHAKE/Name",
+        "fuel_weight": null,
+        "food_satiation": null,
+        "icon_source": "InventoryIconMapping._itemImages (PPtr->Sprite)",
+        "name_source": "CookingData",
+        "desc_source": "CookingData"
+      }
+    }
+  ]
+}

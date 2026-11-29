@@ -1,0 +1,679 @@
+{
+  "count": 66,
+  "rows": [
+    {
+      "kind": "weapons",
+      "slug": "crusaders-blade",
+      "auxTable": "equipment",
+      "field": "icon_id",
+      "kept": "Weapon_Sword",
+      "dropped": "Icon_Weapon_Sword",
+      "keptFrom": "main",
+      "droppedFrom": "aux"
+    },
+    {
+      "kind": "weapons",
+      "slug": "bane-sword",
+      "auxTable": "equipment",
+      "field": "icon_id",
+      "kept": "Weapon_Sword_Poison",
+      "dropped": "Icon_Weapon_Sword_Poison",
+      "keptFrom": "main",
+      "droppedFrom": "aux"
+    },
+    {
+      "kind": "weapons",
+      "slug": "merciless-sword",
+      "auxTable": "equipment",
+      "field": "icon_id",
+      "kept": "Weapon_Sword_Critical",
+      "dropped": "Icon_Weapon_Sword_Critical",
+      "keptFrom": "main",
+      "droppedFrom": "aux"
+    },
+    {
+      "kind": "weapons",
+      "slug": "vampiric-sword",
+      "auxTable": "equipment",
+      "field": "icon_id",
+      "kept": "Weapon_Sword_Healing",
+      "dropped": "Icon_Weapon_Sword_Healing",
+      "keptFrom": "main",
+      "droppedFrom": "aux"
+    },
+    {
+      "kind": "weapons",
+      "slug": "zealous-sword",
+      "auxTable": "equipment",
+      "field": "icon_id",
+      "kept": "Weapon_Sword_Fervor",
+      "dropped": "Icon_Weapon_Sword",
+      "keptFrom": "main",
+      "droppedFrom": "aux"
+    },
+    {
+      "kind": "weapons",
+      "slug": "godly-sword",
+      "auxTable": "equipment",
+      "field": "icon_id",
+      "kept": "Weapon_Sword_Godly",
+      "dropped": "Icon_Weapon_Sword_Godly",
+      "keptFrom": "main",
+      "droppedFrom": "aux"
+    },
+    {
+      "kind": "weapons",
+      "slug": "necromantic-sword",
+      "auxTable": "equipment",
+      "field": "icon_id",
+      "kept": "Weapon_Sword_Necromancy",
+      "dropped": "Icon_Weapon_Sword",
+      "keptFrom": "main",
+      "droppedFrom": "aux"
+    },
+    {
+      "kind": "weapons",
+      "slug": "golden-end",
+      "auxTable": "equipment",
+      "field": "icon_id",
+      "kept": "Weapon_Sword_Legendary",
+      "dropped": "Icon_Weapon_Sword_Legendary",
+      "keptFrom": "main",
+      "droppedFrom": "aux"
+    },
+    {
+      "kind": "weapons",
+      "slug": "rataus-staff",
+      "auxTable": "equipment",
+      "field": "icon_id",
+      "kept": "Weapon_RatauStaff",
+      "dropped": "Icon_Weapon_Sword",
+      "keptFrom": "main",
+      "droppedFrom": "aux"
+    },
+    {
+      "kind": "weapons",
+      "slug": "apostates-cleaver",
+      "auxTable": "equipment",
+      "field": "icon_id",
+      "kept": "Weapon_Axe",
+      "dropped": "Icon_Weapon_Axe",
+      "keptFrom": "main",
+      "droppedFrom": "aux"
+    },
+    {
+      "kind": "weapons",
+      "slug": "bane-axe",
+      "auxTable": "equipment",
+      "field": "icon_id",
+      "kept": "Weapon_Axe_Poison",
+      "dropped": "Icon_Weapon_Axe_Poison",
+      "keptFrom": "main",
+      "droppedFrom": "aux"
+    },
+    {
+      "kind": "weapons",
+      "slug": "merciless-axe",
+      "auxTable": "equipment",
+      "field": "icon_id",
+      "kept": "Weapon_Axe_Critical",
+      "dropped": "Icon_Weapon_Axe_Critical",
+      "keptFrom": "main",
+      "droppedFrom": "aux"
+    },
+    {
+      "kind": "weapons",
+      "slug": "vampiric-axe",
+      "auxTable": "equipment",
+      "field": "icon_id",
+      "kept": "Weapon_Axe_Healing",
+      "dropped": "Icon_Weapon_Axe_Healing",
+      "keptFrom": "main",
+      "droppedFrom": "aux"
+    },
+    {
+      "kind": "weapons",
+      "slug": "zealous-axe",
+      "auxTable": "equipment",
+      "field": "icon_id",
+      "kept": "Weapon_Axe_Fervor",
+      "dropped": "Icon_Weapon_Axe",
+      "keptFrom": "main",
+      "droppedFrom": "aux"
+    },
+    {
+      "kind": "weapons",
+      "slug": "godly-axe",
+      "auxTable": "equipment",
+      "field": "icon_id",
+      "kept": "Weapon_Axe_Godly",
+      "dropped": "Icon_Weapon_Axe_Godly",
+      "keptFrom": "main",
+      "droppedFrom": "aux"
+    },
+    {
+      "kind": "weapons",
+      "slug": "necromantic-axe",
+      "auxTable": "equipment",
+      "field": "icon_id",
+      "kept": "Weapon_Axe_Necromancy",
+      "dropped": "Icon_Weapon_Axe",
+      "keptFrom": "main",
+      "droppedFrom": "aux"
+    },
+    {
+      "kind": "weapons",
+      "slug": "lambs-slaughter",
+      "auxTable": "equipment",
+      "field": "icon_id",
+      "kept": "Weapon_Axe_Executioner",
+      "dropped": "Icon_Weapon_Axe",
+      "keptFrom": "main",
+      "droppedFrom": "aux"
+    },
+    {
+      "kind": "weapons",
+      "slug": "warmakers-hammer",
+      "auxTable": "equipment",
+      "field": "icon_id",
+      "kept": "Weapon_Hammer",
+      "dropped": "Icon_Weapon_Hammer",
+      "keptFrom": "main",
+      "droppedFrom": "aux"
+    },
+    {
+      "kind": "weapons",
+      "slug": "bane-hammer",
+      "auxTable": "equipment",
+      "field": "icon_id",
+      "kept": "Weapon_Hammer_Poison",
+      "dropped": "Icon_Weapon_Hammer_Poison",
+      "keptFrom": "main",
+      "droppedFrom": "aux"
+    },
+    {
+      "kind": "weapons",
+      "slug": "merciless-hammer",
+      "auxTable": "equipment",
+      "field": "icon_id",
+      "kept": "Weapon_Hammer_Critical",
+      "dropped": "Icon_Weapon_Hammer_Critical",
+      "keptFrom": "main",
+      "droppedFrom": "aux"
+    },
+    {
+      "kind": "weapons",
+      "slug": "vampiric-hammer",
+      "auxTable": "equipment",
+      "field": "icon_id",
+      "kept": "Weapon_Hammer_Healing",
+      "dropped": "Icon_Weapon_Hammer_Healing",
+      "keptFrom": "main",
+      "droppedFrom": "aux"
+    },
+    {
+      "kind": "weapons",
+      "slug": "zealous-hammer",
+      "auxTable": "equipment",
+      "field": "icon_id",
+      "kept": "Weapon_Hammer_Fervor",
+      "dropped": "Icon_Weapon_Hammer",
+      "keptFrom": "main",
+      "droppedFrom": "aux"
+    },
+    {
+      "kind": "weapons",
+      "slug": "godly-hammer",
+      "auxTable": "equipment",
+      "field": "icon_id",
+      "kept": "Weapon_Hammer_Godly",
+      "dropped": "Icon_Weapon_Hammer_Godly",
+      "keptFrom": "main",
+      "droppedFrom": "aux"
+    },
+    {
+      "kind": "weapons",
+      "slug": "necromantic-hammer",
+      "auxTable": "equipment",
+      "field": "icon_id",
+      "kept": "Weapon_Hammer_Necromancy",
+      "dropped": "Icon_Weapon_Hammer",
+      "keptFrom": "main",
+      "droppedFrom": "aux"
+    },
+    {
+      "kind": "weapons",
+      "slug": "scourge-of-svarog",
+      "auxTable": "equipment",
+      "field": "icon_id",
+      "kept": "Weapon_Hammer_Legendary",
+      "dropped": "Icon_Weapon_Hammer_Legendary",
+      "keptFrom": "main",
+      "droppedFrom": "aux"
+    },
+    {
+      "kind": "weapons",
+      "slug": "traitors-razor",
+      "auxTable": "equipment",
+      "field": "icon_id",
+      "kept": "Weapon_Dagger",
+      "dropped": "Icon_Weapon_Dagger",
+      "keptFrom": "main",
+      "droppedFrom": "aux"
+    },
+    {
+      "kind": "weapons",
+      "slug": "bane-dagger",
+      "auxTable": "equipment",
+      "field": "icon_id",
+      "kept": "Weapon_Dagger_Poison",
+      "dropped": "Icon_Weapon_Dagger_Poison",
+      "keptFrom": "main",
+      "droppedFrom": "aux"
+    },
+    {
+      "kind": "weapons",
+      "slug": "merciless-dagger",
+      "auxTable": "equipment",
+      "field": "icon_id",
+      "kept": "Weapon_Dagger_Critical",
+      "dropped": "Icon_Weapon_Dagger_Critical",
+      "keptFrom": "main",
+      "droppedFrom": "aux"
+    },
+    {
+      "kind": "weapons",
+      "slug": "vampiric-dagger",
+      "auxTable": "equipment",
+      "field": "icon_id",
+      "kept": "Weapon_Dagger_Healing",
+      "dropped": "Icon_Weapon_Dagger_Healing",
+      "keptFrom": "main",
+      "droppedFrom": "aux"
+    },
+    {
+      "kind": "weapons",
+      "slug": "zealous-dagger",
+      "auxTable": "equipment",
+      "field": "icon_id",
+      "kept": "Weapon_Dagger_Fervor",
+      "dropped": "Icon_Weapon_Dagger",
+      "keptFrom": "main",
+      "droppedFrom": "aux"
+    },
+    {
+      "kind": "weapons",
+      "slug": "godly-dagger",
+      "auxTable": "equipment",
+      "field": "icon_id",
+      "kept": "Weapon_Dagger_Godly",
+      "dropped": "Icon_Weapon_Dagger_Godly",
+      "keptFrom": "main",
+      "droppedFrom": "aux"
+    },
+    {
+      "kind": "weapons",
+      "slug": "necromantic-dagger",
+      "auxTable": "equipment",
+      "field": "icon_id",
+      "kept": "Weapon_Dagger_Necromancy",
+      "dropped": "Icon_Weapon_Dagger",
+      "keptFrom": "main",
+      "droppedFrom": "aux"
+    },
+    {
+      "kind": "weapons",
+      "slug": "ruin-of-nirah",
+      "auxTable": "equipment",
+      "field": "icon_id",
+      "kept": "Weapon_Dagger_Legendary",
+      "dropped": "Icon_Weapon_Dagger_Legendary",
+      "keptFrom": "main",
+      "droppedFrom": "aux"
+    },
+    {
+      "kind": "weapons",
+      "slug": "zealous-gauntlet",
+      "auxTable": "equipment",
+      "field": "icon_id",
+      "kept": "Weapon_Gauntlet_Fervor",
+      "dropped": "Weapon_Gauntlet",
+      "keptFrom": "main",
+      "droppedFrom": "aux"
+    },
+    {
+      "kind": "weapons",
+      "slug": "necromantic-gauntlet",
+      "auxTable": "equipment",
+      "field": "icon_id",
+      "kept": "Weapon_Gauntlet_Necromancy",
+      "dropped": "Weapon_Gauntlet",
+      "keptFrom": "main",
+      "droppedFrom": "aux"
+    },
+    {
+      "kind": "weapons",
+      "slug": "mayhems-cannon",
+      "auxTable": "equipment",
+      "field": "icon_id",
+      "kept": "Weapon_Blunderbuss",
+      "dropped": "Icon_Weapon_Blunderbuss",
+      "keptFrom": "main",
+      "droppedFrom": "aux"
+    },
+    {
+      "kind": "weapons",
+      "slug": "bane-blunderbuss",
+      "auxTable": "equipment",
+      "field": "icon_id",
+      "kept": "Weapon_Blunderbuss_Poison",
+      "dropped": "Icon_Weapon_Blunderbuss_Poison",
+      "keptFrom": "main",
+      "droppedFrom": "aux"
+    },
+    {
+      "kind": "weapons",
+      "slug": "merciless-blunderbuss",
+      "auxTable": "equipment",
+      "field": "icon_id",
+      "kept": "Weapon_Blunderbuss_Critical",
+      "dropped": "Icon_Weapon_Blunderbuss_Critical",
+      "keptFrom": "main",
+      "droppedFrom": "aux"
+    },
+    {
+      "kind": "weapons",
+      "slug": "vampiric-blunderbuss",
+      "auxTable": "equipment",
+      "field": "icon_id",
+      "kept": "Weapon_Blunderbuss_Healing",
+      "dropped": "Icon_Weapon_Blunderbuss_Healing",
+      "keptFrom": "main",
+      "droppedFrom": "aux"
+    },
+    {
+      "kind": "weapons",
+      "slug": "zealous-blunderbuss",
+      "auxTable": "equipment",
+      "field": "icon_id",
+      "kept": "Weapon_Blunderbuss_Fervor",
+      "dropped": "Icon_Weapon_Blunderbuss",
+      "keptFrom": "main",
+      "droppedFrom": "aux"
+    },
+    {
+      "kind": "weapons",
+      "slug": "godly-blunderbuss",
+      "auxTable": "equipment",
+      "field": "icon_id",
+      "kept": "Weapon_Blunderbuss_Godly",
+      "dropped": "Icon_Weapon_Blunderbuss_Godly",
+      "keptFrom": "main",
+      "droppedFrom": "aux"
+    },
+    {
+      "kind": "weapons",
+      "slug": "necromantic-blunderbuss",
+      "auxTable": "equipment",
+      "field": "icon_id",
+      "kept": "Weapon_Blunderbuss_Necromancy",
+      "dropped": "Icon_Weapon_Blunderbuss",
+      "keptFrom": "main",
+      "droppedFrom": "aux"
+    },
+    {
+      "kind": "weapons",
+      "slug": "fate-of-plimbo-the-first",
+      "auxTable": "equipment",
+      "field": "icon_id",
+      "kept": "Weapon_Blunderbuss_Legendary",
+      "dropped": "Icon_Weapon_Blunderbuss_Legendary",
+      "keptFrom": "main",
+      "droppedFrom": "aux"
+    },
+    {
+      "kind": "weapons",
+      "slug": "convictions-guard",
+      "auxTable": "equipment",
+      "field": "icon_id",
+      "kept": "Weapon_Shield",
+      "dropped": "Icon_Weapon_Shield",
+      "keptFrom": "main",
+      "droppedFrom": "aux"
+    },
+    {
+      "kind": "weapons",
+      "slug": "bane-shield",
+      "auxTable": "equipment",
+      "field": "icon_id",
+      "kept": "Weapon_Shield_Poison",
+      "dropped": "Icon_Weapon_Shield_Poison",
+      "keptFrom": "main",
+      "droppedFrom": "aux"
+    },
+    {
+      "kind": "weapons",
+      "slug": "merciless-shield",
+      "auxTable": "equipment",
+      "field": "icon_id",
+      "kept": "Weapon_Shield_Critical",
+      "dropped": "Icon_Weapon_Shield_Critical",
+      "keptFrom": "main",
+      "droppedFrom": "aux"
+    },
+    {
+      "kind": "weapons",
+      "slug": "vampiric-shield",
+      "auxTable": "equipment",
+      "field": "icon_id",
+      "kept": "Weapon_Shield_Healing",
+      "dropped": "Icon_Weapon_Shield_Healing",
+      "keptFrom": "main",
+      "droppedFrom": "aux"
+    },
+    {
+      "kind": "weapons",
+      "slug": "zealous-shield",
+      "auxTable": "equipment",
+      "field": "icon_id",
+      "kept": "Weapon_Shield_Fervor",
+      "dropped": "Icon_Weapon_Shield",
+      "keptFrom": "main",
+      "droppedFrom": "aux"
+    },
+    {
+      "kind": "weapons",
+      "slug": "godly-shield",
+      "auxTable": "equipment",
+      "field": "icon_id",
+      "kept": "Weapon_Shield_Godly",
+      "dropped": "Icon_Weapon_Shield_Godly",
+      "keptFrom": "main",
+      "droppedFrom": "aux"
+    },
+    {
+      "kind": "weapons",
+      "slug": "necromantic-shield",
+      "auxTable": "equipment",
+      "field": "icon_id",
+      "kept": "Weapon_Shield_Necromancy",
+      "dropped": "Icon_Weapon_Shield",
+      "keptFrom": "main",
+      "droppedFrom": "aux"
+    },
+    {
+      "kind": "weapons",
+      "slug": "battlers-bludgeon",
+      "auxTable": "equipment",
+      "field": "icon_id",
+      "kept": "Weapon_Chain",
+      "dropped": "Icon_Weapon_Chain",
+      "keptFrom": "main",
+      "droppedFrom": "aux"
+    },
+    {
+      "kind": "weapons",
+      "slug": "bane-flail",
+      "auxTable": "equipment",
+      "field": "icon_id",
+      "kept": "Weapon_Chain_Poison",
+      "dropped": "Icon_Weapon_Chain_Poison",
+      "keptFrom": "main",
+      "droppedFrom": "aux"
+    },
+    {
+      "kind": "weapons",
+      "slug": "merciless-flail",
+      "auxTable": "equipment",
+      "field": "icon_id",
+      "kept": "Weapon_Chain_Critical",
+      "dropped": "Icon_Weapon_Chain_Critical",
+      "keptFrom": "main",
+      "droppedFrom": "aux"
+    },
+    {
+      "kind": "weapons",
+      "slug": "vampiric-flail",
+      "auxTable": "equipment",
+      "field": "icon_id",
+      "kept": "Weapon_Chain_Healing",
+      "dropped": "Icon_Weapon_Chain_Healing",
+      "keptFrom": "main",
+      "droppedFrom": "aux"
+    },
+    {
+      "kind": "weapons",
+      "slug": "zealous-flail",
+      "auxTable": "equipment",
+      "field": "icon_id",
+      "kept": "Weapon_Chain_Fervor",
+      "dropped": "Icon_Weapon_Chain",
+      "keptFrom": "main",
+      "droppedFrom": "aux"
+    },
+    {
+      "kind": "weapons",
+      "slug": "godly-flail",
+      "auxTable": "equipment",
+      "field": "icon_id",
+      "kept": "Weapon_Chain_Godly",
+      "dropped": "Icon_Weapon_Chain_Godly",
+      "keptFrom": "main",
+      "droppedFrom": "aux"
+    },
+    {
+      "kind": "weapons",
+      "slug": "necromantic-flail",
+      "auxTable": "equipment",
+      "field": "icon_id",
+      "kept": "Weapon_Chain_Necromancy",
+      "dropped": "Icon_Weapon_Chain",
+      "keptFrom": "main",
+      "droppedFrom": "aux"
+    },
+    {
+      "kind": "weapons",
+      "slug": "yngyas-torment",
+      "auxTable": "equipment",
+      "field": "icon_id",
+      "kept": "Weapon_Chain_Legendary",
+      "dropped": "Icon_Weapon_Chain_Legendary",
+      "keptFrom": "main",
+      "droppedFrom": "aux"
+    },
+    {
+      "kind": "weapons",
+      "slug": "battlers-bludgeon",
+      "auxTable": "weapon_damage",
+      "field": "speed",
+      "kept": 1,
+      "dropped": 0.5,
+      "keptFrom": "main",
+      "droppedFrom": "aux"
+    },
+    {
+      "kind": "weapons",
+      "slug": "battlers-bludgeon",
+      "auxTable": "weapon_damage",
+      "field": "combo_count",
+      "kept": 3,
+      "dropped": 2,
+      "keptFrom": "main",
+      "droppedFrom": "aux"
+    },
+    {
+      "kind": "weapons",
+      "slug": "battlers-bludgeon",
+      "auxTable": "weapon_damage",
+      "field": "combo_damages",
+      "kept": [
+        1.25,
+        1.25,
+        4
+      ],
+      "dropped": [
+        1,
+        1
+      ],
+      "keptFrom": "main",
+      "droppedFrom": "aux"
+    },
+    {
+      "kind": "weapons",
+      "slug": "battlers-bludgeon",
+      "auxTable": "weapon_damage",
+      "field": "combo_range_radii",
+      "kept": [
+        1,
+        1,
+        1
+      ],
+      "dropped": [
+        1,
+        1
+      ],
+      "keptFrom": "main",
+      "droppedFrom": "aux"
+    },
+    {
+      "kind": "weapons",
+      "slug": "battlers-bludgeon",
+      "auxTable": "weapon_damage",
+      "field": "damage_min",
+      "kept": 1.25,
+      "dropped": 1,
+      "keptFrom": "main",
+      "droppedFrom": "aux"
+    },
+    {
+      "kind": "weapons",
+      "slug": "battlers-bludgeon",
+      "auxTable": "weapon_damage",
+      "field": "damage_max",
+      "kept": 4,
+      "dropped": 1,
+      "keptFrom": "main",
+      "droppedFrom": "aux"
+    },
+    {
+      "kind": "weapons",
+      "slug": "battlers-bludgeon",
+      "auxTable": "weapon_damage",
+      "field": "damage_total",
+      "kept": 6.5,
+      "dropped": 2,
+      "keptFrom": "main",
+      "droppedFrom": "aux"
+    },
+    {
+      "kind": "weapons",
+      "slug": "battlers-bludgeon",
+      "auxTable": "weapon_damage",
+      "field": "damage_avg",
+      "kept": 2.166667,
+      "dropped": 1,
+      "keptFrom": "main",
+      "droppedFrom": "aux"
+    }
+  ]
+}

@@ -1,0 +1,322 @@
+{
+  "game": "9-kings",
+  "kind": "systems",
+  "label": "Core Game Systems",
+  "version": "1.0.0",
+  "gameVersion": "0.7.22",
+  "verifiedAt": "2026-11-29",
+  "count": 6,
+  "statLabels": {
+    "maxAlliedUnits": "Max Allied Units",
+    "allyHpCap": "Ally HP Cap",
+    "allyDamageCap": "Ally Damage Cap",
+    "troopHitsPerSecondCap": "Troop Hits/Sec Cap",
+    "towerHitsPerSecondCap": "Tower Hits/Sec Cap",
+    "walkSpeedCap": "Move Speed Cap",
+    "critChanceCapPercent": "Crit Chance Cap %",
+    "critMultiplierCap": "Crit Multiplier Cap",
+    "staticCap": "Static Cap",
+    "steelCoatCap": "Steel Coat Cap",
+    "carnageCap": "Carnage Cap",
+    "combustionCap": "Combustion Cap",
+    "venomCap": "Venom Cap",
+    "midasTouchCap": "Midas Touch Cap",
+    "trapsCap": "Traps Cap",
+    "sporelingsCap": "Sporelings Cap",
+    "libraryCopyCap": "Library Copy Cap",
+    "goldPerYear": "Gold / Year",
+    "pitDiscardGold": "Discard Pit Gold",
+    "diplomatGold": "Diplomat Tribute Gold",
+    "normalSpeedMultiplier": "1x Speed",
+    "fastSpeedMultiplier": "Fast Speed",
+    "superFastSpeedMultiplier": "Super Fast Speed",
+    "victoryYear": "Victory Year",
+    "prophetYear": "Prophet Year",
+    "blessingYear": "Blessing Year",
+    "warDiplomatYear": "War Diplomat Year",
+    "peaceDiplomatYear": "Peace Diplomat Year",
+    "endlessCycleYears": "Endless Cycle (Years)",
+    "enemyHpMultiplierPerYear": "Endless HP Mult/Year",
+    "enemyDamageMultiplierPerYear": "Endless Dmg Mult/Year",
+    "enemyAttackDelayMultiplierPerYear": "Endless Delay Mult/Year",
+    "enemyMoveSpeedPercentPerYear": "Endless Speed +%/Year",
+    "endlessWarDiplomatOffset": "Endless War Year Offset",
+    "endlessPolicyOffset": "Endless Council Offset",
+    "endlessMerchantOffset": "Endless Merchant Offset",
+    "endlessPeaceDiplomatOffset": "Endless Peace Offset",
+    "maxTrackedLevel": "Tracked Levels",
+    "totalCumulativeXp": "Total Cumulative XP"
+  },
+  "entities": [
+    {
+      "id": "9-kings:systems:combat-and-stat-caps",
+      "game": "9-kings",
+      "kind": "systems",
+      "slug": "combat-and-stat-caps",
+      "name": "Combat & Stat Caps",
+      "description": "Global runtime ceilings enforced during battles and Endless runs.",
+      "category": "Combat Rules",
+      "family": "Core Rules",
+      "stats": {
+        "maxAlliedUnits": 499,
+        "allyHpCap": 999999,
+        "allyDamageCap": 99999,
+        "troopHitsPerSecondCap": 20,
+        "towerHitsPerSecondCap": 200,
+        "walkSpeedCap": 14,
+        "critChanceCapPercent": 100,
+        "critMultiplierCap": 9
+      },
+      "gameVersion": "0.7.22",
+      "verifiedAt": "2026-11-29"
+    },
+    {
+      "id": "9-kings:systems:status-and-plot-caps",
+      "game": "9-kings",
+      "kind": "systems",
+      "slug": "status-and-plot-caps",
+      "name": "Status & Plot Limits",
+      "description": "Maximum stack and deployable counts across spells, traits, and battlefield entities.",
+      "category": "Combat Rules",
+      "family": "Core Rules",
+      "stats": {
+        "staticCap": 20,
+        "steelCoatCap": 29,
+        "carnageCap": 39,
+        "combustionCap": 39,
+        "venomCap": 59,
+        "midasTouchCap": 50,
+        "trapsCap": 500,
+        "sporelingsCap": 1000,
+        "libraryCopyCap": 3
+      },
+      "gameVersion": "0.7.22",
+      "verifiedAt": "2026-11-29"
+    },
+    {
+      "id": "9-kings:systems:kingdom-economy-and-speeds",
+      "game": "9-kings",
+      "kind": "systems",
+      "slug": "kingdom-economy-and-speeds",
+      "name": "Economy, Rarity Weights & Speeds",
+      "description": "Baseline yearly income, discard pit value, shop reroll rates, card rarity weights, and battle speed multipliers.",
+      "category": "Economy & Pacing",
+      "family": "Core Rules",
+      "stats": {
+        "goldPerYear": 9,
+        "pitDiscardGold": 9,
+        "diplomatGold": 30,
+        "normalSpeedMultiplier": 1,
+        "fastSpeedMultiplier": 1.6,
+        "superFastSpeedMultiplier": 2.2
+      },
+      "gameVersion": "0.7.22",
+      "verifiedAt": "2026-11-29",
+      "rarityWeights": [
+        {
+          "rarity": "Common",
+          "weight": 100
+        },
+        {
+          "rarity": "Rare",
+          "weight": 40
+        },
+        {
+          "rarity": "Legendary",
+          "weight": 15
+        }
+      ]
+    },
+    {
+      "id": "9-kings:systems:campaign-calendar-timeline",
+      "game": "9-kings",
+      "kind": "systems",
+      "slug": "campaign-calendar-timeline",
+      "name": "Campaign Calendar & Year Schedule",
+      "description": "Fixed year timeline from Year 1 through Year 33 Victory, plus the repeating 11-year Endless Chaos cycle.",
+      "category": "Progression Timeline",
+      "family": "Core Rules",
+      "stats": {
+        "victoryYear": 33,
+        "prophetYear": 7,
+        "blessingYear": 17,
+        "warDiplomatYear": 9,
+        "peaceDiplomatYear": 23,
+        "endlessCycleYears": 11
+      },
+      "gameVersion": "0.7.22",
+      "verifiedAt": "2026-11-29",
+      "calendarEvents": [
+        {
+          "event": "Battle Year",
+          "years": [],
+          "note": "Standard battle wave"
+        },
+        {
+          "event": "Merchant Visit",
+          "years": [
+            11,
+            25,
+            31
+          ],
+          "note": "Endless cycle offset 7"
+        },
+        {
+          "event": "Royal Council",
+          "years": [
+            5,
+            14,
+            21,
+            29
+          ],
+          "note": "Endless cycle offset 4"
+        },
+        {
+          "event": "Diplomat",
+          "years": [
+            9,
+            23
+          ],
+          "note": "War=9, Peace=23"
+        },
+        {
+          "event": "Prophet / Blessing",
+          "years": [
+            7,
+            17
+          ],
+          "note": "Prophet=7, Resolution=17"
+        },
+        {
+          "event": "Land Expansion",
+          "years": [
+            12,
+            19,
+            27
+          ],
+          "note": "Land plot expansion waves"
+        },
+        {
+          "event": "Final Boss (Victory Year)",
+          "years": [
+            33
+          ],
+          "note": "Final Boss wave"
+        },
+        {
+          "event": "Chaos / Endless Mode",
+          "years": [],
+          "note": "Endless mode / Chaos icon"
+        }
+      ],
+      "eventYears": {
+        "royalCouncil": [
+          5,
+          14,
+          21,
+          29
+        ],
+        "merchant": [
+          11,
+          25,
+          31
+        ],
+        "landExpansion": [
+          12,
+          19,
+          27
+        ],
+        "prophet": 7,
+        "blessing": 17,
+        "warDiplomat": 9,
+        "peaceDiplomat": 23,
+        "victory": 33
+      }
+    },
+    {
+      "id": "9-kings:systems:endless-chaos-scaling",
+      "game": "9-kings",
+      "kind": "systems",
+      "slug": "endless-chaos-scaling",
+      "name": "Endless Chaos Scaling",
+      "description": "Every year in Endless Mode (beyond Year 33), enemies gain compounded HP, attack damage, and attack speed.",
+      "category": "Endless Mode",
+      "family": "Core Rules",
+      "stats": {
+        "enemyHpMultiplierPerYear": 2.3,
+        "enemyDamageMultiplierPerYear": 2.2,
+        "enemyAttackDelayMultiplierPerYear": 0.96,
+        "enemyMoveSpeedPercentPerYear": 0.01,
+        "endlessWarDiplomatOffset": 2,
+        "endlessPolicyOffset": 4,
+        "endlessMerchantOffset": 7,
+        "endlessPeaceDiplomatOffset": 9
+      },
+      "gameVersion": "0.7.22",
+      "verifiedAt": "2026-11-29"
+    },
+    {
+      "id": "9-kings:systems:king-xp-progression",
+      "game": "9-kings",
+      "kind": "systems",
+      "slug": "king-xp-progression",
+      "name": "King XP Progression (Levels 1–9)",
+      "description": "Meta-progression experience thresholds required per King level to unlock Perk points.",
+      "category": "Meta Progression",
+      "family": "Core Rules",
+      "stats": {
+        "maxTrackedLevel": 9,
+        "totalCumulativeXp": 9000
+      },
+      "gameVersion": "0.7.22",
+      "verifiedAt": "2026-11-29",
+      "xpTable": [
+        {
+          "level": 1,
+          "xpToComplete": 200,
+          "cumulativeXp": 200
+        },
+        {
+          "level": 2,
+          "xpToComplete": 400,
+          "cumulativeXp": 600
+        },
+        {
+          "level": 3,
+          "xpToComplete": 600,
+          "cumulativeXp": 1200
+        },
+        {
+          "level": 4,
+          "xpToComplete": 800,
+          "cumulativeXp": 2000
+        },
+        {
+          "level": 5,
+          "xpToComplete": 1000,
+          "cumulativeXp": 3000
+        },
+        {
+          "level": 6,
+          "xpToComplete": 1200,
+          "cumulativeXp": 4200
+        },
+        {
+          "level": 7,
+          "xpToComplete": 1400,
+          "cumulativeXp": 5600
+        },
+        {
+          "level": 8,
+          "xpToComplete": 1600,
+          "cumulativeXp": 7200
+        },
+        {
+          "level": 9,
+          "xpToComplete": 1800,
+          "cumulativeXp": 9000
+        }
+      ]
+    }
+  ]
+}
