@@ -10,7 +10,7 @@
 - 一次批准 ≠ 永久批准；每次以当轮指令为准。不确定就先问。
 - 改 URL 必须同步 `next.config.ts` 的 redirects，否则线上 404 会被搜索引擎记住很久。
 - **素材铁律**：**图片和视频一律放 Cloudflare R2（`media.roguelikegame.org`），GitHub 只放代码和数据。** `public/images`、`public/videos` 已进 `.gitignore`；新素材放本地同名目录后跑 `npm run media:upload`。**禁止把任何媒体文件提交进 git**（否则线上断图 + 仓库永久变大）。
-- **多会话协作（最多 3 个 agent 并行）**：开工前先 `git fetch origin && git status -sb`，落后就 `git pull --rebase origin main`；**禁止 `git init` 重建历史、禁止 `git push --force`**。远端 `main` 是唯一真源，本地若已分叉，先同步再提交。
+- **多会话协作（最多 3 个 agent 并行）**：本机**已有唯一工作区 `C:\Users\46067\Desktop\Runback`，不要另起 clone、不要把仓库复制到别处**；新会话把工作目录设为该路径，直接在里面改。开工前先 `git fetch origin && git status -sb`，落后就 `git pull --rebase origin main`；**禁止 `git init` 重建历史、禁止 `git push --force`**。远端 `main` 是唯一真源，本地若已分叉，先同步再提交。
 
 ## 1. 这是什么
 
