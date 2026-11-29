@@ -110,16 +110,8 @@ export const repoEnrichment: Record<string, Enrichment[]> = {
       paragraphs: [
         'Check the loaded objects against the platform boundary, then move away before the machinery resolves. Use the current in-game signal rather than copying a countdown from an older guide.',
       ],
-      image: {
-        src: 'https://media.dotesports.com/wp-content/uploads/2025/02/R.E.P.O.-extraction-zone.jpg',
-        width: 1200,
-        height: 675,
-        alt: 'A loaded cart on the extraction platform with the completion indicator above it.',
-        caption:
-          'Extraction-platform reference. Screenshot by Dot Esports; the original guide was published in 2025, so UI details may differ.',
-      },
       source: {
-        label: 'Dot Esports: extraction reference and screenshot credit',
+        label: 'Dot Esports: extraction reference',
         href: 'https://dotesports.com/indies/news/how-to-extract-in-r-e-p-o',
       },
     },

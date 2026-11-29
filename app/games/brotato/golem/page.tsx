@@ -2,6 +2,7 @@ import type { Metadata } from 'next';
 import type { ReactNode } from 'react';
 import golemMarkdown from '../golem.md?raw';
 import { siteUrl } from '@/lib/repo-guide-pages';
+import { SiteFooterLinks } from '@/components/site-footer-links';
 
 const href = '/games/brotato/golem';
 const h1 = 'Brotato Golem Guide: Build, Weapons, Stats and Strategy';
@@ -122,5 +123,6 @@ export default function GolemGuide() {
     <p className="mt-4 text-xs text-[var(--muted)]">By RUNBACK · Published <time dateTime={publishedAt}>2026-09-18</time></p>
     <aside className="mt-5 rounded-xl border border-[var(--neutral-edge)]/15 bg-[var(--surface-raised)] p-5 text-sm leading-7 text-[var(--body)]">This Danger 0 Rock-start run reached Wave 12 without clearing. Wave 3 and Wave 8 are snapshots, not Wave 12 final stats. Golem&apos;s below-50%-HP passive activated naturally and felt slight in this run.</aside>
     <MarkdownBody />
+    <SiteFooterLinks />
   </article></main>;
 }

@@ -2,6 +2,7 @@ import type { Metadata } from 'next';
 import { notFound, redirect } from 'next/navigation';
 import { HubEntryPage } from '@/components/game-hub-v1/hub-pages';
 import { findHubEntry, hubHref, isHubResourceSection } from '@/lib/game-hub-v1/config';
+import { isWarhammerEntryIndexable } from '@/lib/game-hub-v1/warhammer-release';
 import retiredMusic from '@/data/warhammer-survivors/wiki-retired-music-redirects.json';
 import wikiEntryAliases from '@/data/warhammer-survivors/wiki-entry-slug-aliases.json';
 import { game } from '../../game';
@@ -32,7 +33,8 @@ async function readEntry(params: Props['params']) {
 }
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
-  const { entry, section } = await readEntry(params);
+  const { entry, group, section } = await readEntry(params);
+  const indexable = section === 'wiki' ? isWarhammerEntryIndexable(group.slug, entry) : false;
   return {
     title:
       entry.title +
@@ -41,6 +43,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
       (game.demo || entry.demo ? ' Demo' : '') +
       ' | RUNBACK',
     description: entry.summary || game.description,
+    robots: indexable ? { index: true, follow: true } : { index: false, follow: true },
     alternates: { canonical: `https://roguelikegame.org/games/warhammer-survivors/${section}/${entry.slug}` },
   };
 }

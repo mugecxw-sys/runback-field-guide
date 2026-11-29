@@ -19,8 +19,8 @@ import { chapterOneGuide } from '@/lib/sephiria-chapter-one-guide';
 import { chapterTwoGuide } from '@/lib/sephiria-chapter-two-guide';
 import { chapterThreeGuide } from '@/lib/sephiria-chapter-three-guide';
 import { chapterFourGuide } from '@/lib/sephiria-chapter-four-guide';
-import { cultOfTheLambBoards, findCultOfTheLambEntity } from '@/lib/cult-of-the-lamb-databases';
-import { cultOfTheLambFeaturedSlugs } from '@/lib/cult-of-the-lamb-featured';
+import { cultOfTheLambBoards } from '@/lib/cult-of-the-lamb-databases';
+import { toPlainText } from '@/lib/cult-of-the-lamb-text';
 import {
   nineKingsBoards,
   nineKingsDatabaseDate,
@@ -64,26 +64,43 @@ const sephiriaBuildPages = listedWeaponBuildGroups.flatMap((group) => [
 
 const sephiriaBuildFundamentalsPage = { href: '/games/sephiria/builds/fundamentals', lastModified: '2026-11-13T00:00:00.000Z' };
 
-// Cult of the Lamb 数据库：13 个板块全收，实体页每板块只收 3 个代表作。
-// 其余 1000+ 实体页描述过短，先靠内链被爬，等收录稳定再决定是否扩量。
+// Cult of the Lamb 数据库：按统一收录门槛（count >= 100 或正文 >= 80 词）收录聚合板块页；
+// 短描述单条实体详情页已设 noindex，不进 sitemap，避免触发低价值内容判定。
 const cultOfTheLambDatabaseLastModified = '2026-11-22T00:00:00.000Z';
-const cultOfTheLambDatabasePages = cultOfTheLambBoards.flatMap((board) => [
-  {
-    url: `${siteUrl}/games/cult-of-the-lamb/${board.kind}`,
-    lastModified: cultOfTheLambDatabaseLastModified,
-    changeFrequency: 'monthly' as const,
-    priority: 0.8,
-  },
-  ...(cultOfTheLambFeaturedSlugs[board.kind] ?? [])
-    .map((slug) => findCultOfTheLambEntity(board.kind, slug))
-    .filter((entity): entity is NonNullable<typeof entity> => Boolean(entity))
-    .map((entity) => ({
-      url: `${siteUrl}/games/cult-of-the-lamb/${board.kind}/${entity.slug}`,
+const cultOfTheLambDatabasePages = [
+  ...cultOfTheLambBoards
+    .filter(
+      (board) =>
+        evaluateKindIndexability({
+          count: board.count,
+          entities: board.entities.map(() => ({ body: undefined })),
+        }).indexable,
+    )
+    .map((board) => ({
+      url: `${siteUrl}/games/cult-of-the-lamb/${board.kind}`,
       lastModified: cultOfTheLambDatabaseLastModified,
       changeFrequency: 'monthly' as const,
-      priority: 0.7,
+      priority: 0.8,
     })),
-]);
+  ...cultOfTheLambBoards.flatMap((board) =>
+    board.entities
+      .filter((entity) => {
+        const prose = [
+          toPlainText(entity.description),
+          entity.lore ? toPlainText(entity.lore) : '',
+        ]
+          .filter(Boolean)
+          .join(' ');
+        return evaluateEntityIndexability({ body: prose, kindCount: board.count }).indexable;
+      })
+      .map((entity) => ({
+        url: `${siteUrl}/games/cult-of-the-lamb/${board.kind}/${entity.slug}`,
+        lastModified: cultOfTheLambDatabaseLastModified,
+        changeFrequency: 'monthly' as const,
+        priority: 0.7,
+      })),
+  ),
+];
 
 const nineKingsLastModified = `${nineKingsDatabaseDate}T00:00:00.000Z`;
 const nineKingsHubSeo = evaluateGameHubIndexability({
@@ -222,7 +239,13 @@ export default function sitemap(): MetadataRoute.Sitemap {
     },
     {
       url: `${siteUrl}/privacy`,
-      lastModified: guidePublishedAt,
+      lastModified: '2026-11-29T00:00:00.000Z',
+      changeFrequency: 'yearly',
+      priority: 0.2,
+    },
+    {
+      url: `${siteUrl}/terms`,
+      lastModified: '2026-11-29T00:00:00.000Z',
       changeFrequency: 'yearly',
       priority: 0.2,
     },

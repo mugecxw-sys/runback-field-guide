@@ -2,6 +2,7 @@ import type { Metadata } from 'next';
 import type { ReactNode } from 'react';
 import armsDealerMarkdown from '../arms-dealer.md?raw';
 import { siteUrl } from '@/lib/repo-guide-pages';
+import { SiteFooterLinks } from '@/components/site-footer-links';
 
 const href = '/games/brotato/arms-dealer';
 const title = 'Brotato Arms Dealer Build: Shop Strategy, Economy and How to Play';
@@ -124,5 +125,6 @@ export default function ArmsDealerGuide() {
     <p className="mt-4 text-xs text-[var(--muted)]">By RUNBACK · Published <time dateTime={publishedAt}>2026-09-17</time></p>
     <aside className="mt-5 rounded-xl border border-[var(--neutral-edge)]/15 bg-[var(--surface-raised)] p-5 text-sm leading-7 text-[var(--body)]">This Danger 0 melee-leaning run failed around Wave 12. Its snapshots show part of the run, not a full clear or a universal build recipe.</aside>
     <MarkdownBody />
+    <SiteFooterLinks />
   </article></main>;
 }

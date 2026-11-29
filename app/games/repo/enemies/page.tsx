@@ -2,6 +2,7 @@ import type { Metadata } from 'next';
 import { EnemyIndex } from '@/components/enemy-index';
 import { repoEnemies } from '@/lib/repo-enemies';
 import { siteUrl } from '@/lib/repo-guide-pages';
+import { SiteFooterLinks } from '@/components/site-footer-links';
 export const metadata: Metadata = {
   title: 'R.E.P.O. Enemy Field Index | RUNBACK',
   description:
@@ -92,6 +93,7 @@ export default function Enemies() {
       <a href="/games/repo" className="my-10 block text-[var(--orange-hover)]">
         All R.E.P.O. guides →
       </a>
+      <SiteFooterLinks />
     </main>
   );
 }

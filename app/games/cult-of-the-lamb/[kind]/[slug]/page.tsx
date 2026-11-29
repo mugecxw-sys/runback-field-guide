@@ -14,6 +14,11 @@ import {
 import { siteUrl } from '@/lib/repo-guide-pages';
 import { toPlainText } from '@/lib/cult-of-the-lamb-text';
 import {
+  countWords,
+  evaluateEntityIndexability,
+  MIN_INDEXABLE_BODY_WORDS,
+} from '@/lib/seo-thresholds';
+import {
   cultOfTheLambEntitySchema,
   cultOfTheLambFamilySchema,
   jsonLdString,
@@ -60,9 +65,15 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     const title = `${family.label} — ${board.label} — Cult of the Lamb`;
     const description = `All ${family.entities.length} ${family.label} tiers in Cult of the Lamb, with the base values for each upgrade step.`;
     const url = `${siteUrl}/games/cult-of-the-lamb/${kind}/${family.slug}`;
+    const familyText = [
+      description,
+      ...family.entities.map((tier) => `${tier.name} ${toPlainText(tier.description)}`),
+    ].join(' ');
+    const indexable = countWords(familyText) >= MIN_INDEXABLE_BODY_WORDS;
     return {
       title: `${title} | RUNBACK`,
       description,
+      robots: indexable ? { index: true, follow: true } : { index: false, follow: true },
       alternates: { canonical: url },
       openGraph: { title, description, type: 'website', url },
       twitter: { card: 'summary', title, description },
@@ -75,11 +86,14 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const title = `${entity.name} — ${board.label} — Cult of the Lamb`;
   // meta 里不能带 [[icon:...]]，否则搜索结果摘要会把它印出来
   const plain = toPlainText(entity.description);
+  const prose = [plain, entity.lore ? toPlainText(entity.lore) : ''].filter(Boolean).join(' ');
+  const seo = evaluateEntityIndexability({ body: prose, kindCount: board.count });
   const description = plain.length > 155 ? `${plain.slice(0, 152)}…` : plain;
   const url = `${siteUrl}/games/cult-of-the-lamb/${kind}/${slug}`;
   return {
     title: `${title} | RUNBACK`,
     description,
+    robots: seo.indexable ? { index: true, follow: true } : { index: false, follow: true },
     alternates: { canonical: url },
     openGraph: { title, description, type: 'article', url },
     twitter: { card: 'summary', title, description },

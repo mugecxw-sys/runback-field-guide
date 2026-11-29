@@ -11,7 +11,6 @@ export const sephiriaWikiConfig: GameWikiConfig = {
   gameName: 'Sephiria',
   hubHref: '/games/sephiria',
   version: `Game version ${sephiriaCurrentGameVersion}`,
-  showAboutLink: false,
   relatedLabel: 'Related pages',
   navigationSections: [
     { label: 'START', links: [{ href: '/games/sephiria', label: 'Overview' }] },

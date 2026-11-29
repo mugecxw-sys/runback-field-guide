@@ -5,20 +5,24 @@ import { repoEnemies, type RepoEnemy } from '@/lib/repo-enemies';
 function Dossier({ enemy }: { enemy: RepoEnemy }) {
   return (
     <div className="hidden group-open:block md:!block">
-      <img
-        src={enemy.image}
-        alt={enemy.name + ' reference'}
-        width={640}
-        height={360}
-        loading="lazy"
-        decoding="async"
-        referrerPolicy="no-referrer"
-        className="aspect-video w-full object-cover"
-      />
       <div className="p-5">
-        <h2 className="text-2xl font-semibold">{enemy.name}</h2>
+        <div className="flex flex-wrap items-baseline justify-between gap-2 border-b border-[var(--neutral-edge)]/10 pb-3">
+          <div>
+            <h2 className="text-2xl font-semibold">{enemy.name}</h2>
+            {enemy.alias !== enemy.name && (
+              <p className="mt-1 text-xs text-[var(--muted)]">Also called: {enemy.alias}</p>
+            )}
+          </div>
+          <div className="flex items-center gap-2 font-mono text-xs">
+            <span className="rounded border border-[var(--neutral-edge)]/20 px-2 py-0.5">{enemy.tier}</span>
+            <span className="rounded border border-[var(--orange)]/30 bg-[var(--orange)]/[0.08] px-2 py-0.5 text-[var(--orange-hover)]">
+              Threat {enemy.threat}/5
+            </span>
+          </div>
+        </div>
         <dl className="mt-4 space-y-3">
           {[
+            ['Trigger', enemy.trigger],
             ['Recognition', enemy.tell],
             ['Behavior', enemy.behavior],
             ['First response', enemy.counter],
@@ -40,7 +44,7 @@ function Dossier({ enemy }: { enemy: RepoEnemy }) {
           rel="noreferrer"
           className="mt-4 block text-sm text-[var(--orange-hover)] underline"
         >
-          Image and research credit ↗
+          Research reference ↗
         </a>
       </div>
     </div>

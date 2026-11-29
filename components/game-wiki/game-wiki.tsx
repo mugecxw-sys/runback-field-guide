@@ -1,6 +1,7 @@
 import type { ReactNode } from 'react';
 import Image from 'next/image';
 import { GameDisclosure } from '@/components/game-disclosure';
+import { SiteFooterLinks } from '@/components/site-footer-links';
 
 export type GameWikiLink = {
   href: string;
@@ -210,6 +211,7 @@ export function GameShell({ config, activeHref, children, breadcrumb, rightRail 
           <GameWikiMobileNav config={config} activeHref={activeHref} />
           <div className="mb-5">{breadcrumb ?? defaultBreadcrumb}</div>
           {children}
+          <SiteFooterLinks />
         </div>
         {rightRail != null && (
           <aside className="hidden xl:block">

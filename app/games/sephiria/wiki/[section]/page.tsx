@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import type { ReactNode } from 'react';
 import { notFound } from 'next/navigation';
 import { GameWikiArticleLayout } from '@/components/game-wiki/game-wiki';
 import { SephiriaWeaponTree } from '@/components/game-wiki/sephiria-weapon-tree';
@@ -16,6 +17,10 @@ import {
   sephiriaWeapons,
   sephiriaWikiPages,
 } from '@/lib/sephiria-wiki-data';
+import { chapterOneGuide } from '@/lib/sephiria-chapter-one-guide';
+import { chapterTwoGuide } from '@/lib/sephiria-chapter-two-guide';
+import { chapterThreeGuide } from '@/lib/sephiria-chapter-three-guide';
+import { chapterFourGuide } from '@/lib/sephiria-chapter-four-guide';
 import { siteUrl } from '@/lib/repo-guide-pages';
 
 type Props = { params: Promise<{ section: string }> };
@@ -53,7 +58,7 @@ function Subheading({ children }: { children: string }) {
   return <h2 id={h2Id(children)} className="mt-7 border-t border-[var(--gold-border)]/25 pt-6 font-serif text-2xl font-semibold text-[var(--heading)]">{children}</h2>;
 }
 
-function Paragraph({ children }: { children: string }) {
+function Paragraph({ children }: { children: ReactNode }) {
   return <p className="mt-3 max-w-3xl text-sm leading-6 text-[var(--secondary)]">{children}</p>;
 }
 
@@ -80,25 +85,69 @@ function SystemPage({ section }: { section: string }) {
   </>;
   if (section === 'mystic-pot') return <>
     <Subheading>Conversion Rules</Subheading>
+    <Paragraph>The Mystic Pot lets you trade unwanted Artifacts during a run instead of leaving dead weight in your inventory or Side Bag. It supports two exchange modes depending on how many Artifacts you feed into it:</Paragraph>
     <div className="mt-4 grid gap-3 sm:grid-cols-2"><div className="border border-[var(--gold-border)]/25 bg-[var(--surface)] p-5"><p className="font-semibold text-[var(--heading)]">1 Artifact</p><p className="mt-2 text-sm leading-6 text-[var(--secondary)]">→ Different Artifact of the same rarity</p></div><div className="border border-[var(--gold-border)]/25 bg-[var(--surface)] p-5"><p className="font-semibold text-[var(--heading)]">2 Artifacts</p><p className="mt-2 text-sm leading-6 text-[var(--secondary)]">→ 1 Artifact of higher rarity</p></div></div>
-    <Subheading>After Use</Subheading><Paragraph>The Mystic Pot appears broken after all uses are consumed.</Paragraph>
+    <Subheading>How to Use It Effectively</Subheading>
+    <Paragraph>Single-Artifact swaps are useful when you already hold the rarity tier you want—such as Common, Advanced, Rare, or Legendary—but the rolled Artifact does not match your weapon branch or combo tags. Two-Artifact trades consolidate spare drops into a higher-rarity piece while freeing a bag slot for Tablets or core Artifacts.</Paragraph>
+    <Subheading>After Use</Subheading>
+    <Paragraph>The Mystic Pot appears visibly broken once all of its uses in that encounter are consumed, signaling that no further Artifact conversions can be performed there. Browse the <a href="/games/sephiria/wiki/artifacts" className="text-[var(--orange-hover)] underline underline-offset-4">Artifacts index</a> and <a href="/games/sephiria/wiki/items" className="text-[var(--orange-hover)] underline underline-offset-4">Items database</a> to compare rarity pools before trading.</Paragraph>
   </>;
   if (section === 'side-bag') return <>
-    <Subheading>Storage</Subheading><Paragraph>The Side Bag stores spare items. Items inside the Side Bag are inactive.</Paragraph>
-    <Subheading>Unlock</Subheading><Paragraph>The Side Bag is unlocked through Destiny Inscription.</Paragraph>
+    <Subheading>Storage</Subheading>
+    <Paragraph>The Side Bag provides reserve storage outside your active six-column main inventory grid. Items placed inside the Side Bag are completely inactive: they do not grant stats, trigger Artifact effects, contribute to combo thresholds, or receive Tablet adjacency bonuses until you move them back into an active bag slot.</Paragraph>
+    <Subheading>When to Park Items in the Side Bag</Subheading>
+    <Paragraph>Because Sephiria builds revolve around grid geometry and Tablet patterns, holding situational or future-combo Artifacts in the Side Bag keeps your active layout clean. You can stash extra Artifacts for a later <a href="/games/sephiria/wiki/mystic-pot" className="text-[var(--orange-hover)] underline underline-offset-4">Mystic Pot</a> trade or hold combo pieces until supporting Tablets arrive. Use the <a href="/games/sephiria/tools/bag-planner" className="text-[var(--orange-hover)] underline underline-offset-4">Bag &amp; Tablet Planner</a> to map active slots before rearranging your bag.</Paragraph>
+    <Subheading>Unlock</Subheading>
+    <Paragraph>The Side Bag is unlocked permanently through the <a href="/games/sephiria/wiki/destiny-inscription" className="text-[var(--orange-hover)] underline underline-offset-4">Destiny Inscription</a> progression system.</Paragraph>
   </>;
   if (section === 'destiny-inscription') return <>
-    <Subheading>Overview</Subheading><Paragraph>Destiny Inscription is a progression system.</Paragraph>
-    <Subheading>Connection</Subheading><Paragraph>The Side Bag can be unlocked through Destiny Inscription.</Paragraph>
+    <Subheading>Overview</Subheading>
+    <Paragraph>Destiny Inscription is Sephiria&apos;s permanent meta-progression unlock system between runs. Rather than starting with every weapon and inventory feature open immediately, key equipment branches and bag utilities are gated behind Destiny Inscription milestones and quests.</Paragraph>
+    <Subheading>Confirmed Unlocks</Subheading>
+    <Paragraph>Verified progression records in the current build connect Destiny Inscription directly to the following unlocks:</Paragraph>
+    <ul className="mt-3 list-disc space-y-2 pl-5 text-sm leading-6 text-[var(--text)]">
+      {sephiriaWeapons.filter((weapon) => weapon.unlockCurrent).map((weapon) => (
+        <li key={weapon.id}><strong>{weapon.name}:</strong> {weapon.unlockCurrent} ({weapon.weaponRole})</li>
+      ))}
+      <li><strong>Side Bag:</strong> Unlocked through Destiny Inscription to store inactive reserve items outside the main bag grid.</li>
+    </ul>
+    <Subheading>Connection</Subheading>
+    <Paragraph>See the <a href="/games/sephiria/wiki/weapons" className="text-[var(--orange-hover)] underline underline-offset-4">Weapons reference</a> for each unlocked weapon&apos;s Special Attack mechanics and upgrade branches, and the <a href="/games/sephiria/wiki/side-bag" className="text-[var(--orange-hover)] underline underline-offset-4">Side Bag page</a> for inactive storage rules.</Paragraph>
   </>;
   if (section === 'training-grounds') return <>
-    <Subheading>Access</Subheading><Paragraph>Enter the Training Grounds through its entrance to test unlocked items and equipment.</Paragraph>
-    <Subheading>Testing Items</Subheading><Paragraph>Open the inventory to take out and test items that have already been unlocked.</Paragraph>
+    <Subheading>Access</Subheading>
+    <Paragraph>Enter the Training Grounds through its hub entrance between runs to test unlocked items, weapons, and equipment setups in a controlled environment without risking an active chapter attempt.</Paragraph>
+    <Subheading>Testing Items</Subheading>
+    <Paragraph>Inside the Training Grounds, open your inventory to pull out and equip items that have already been unlocked on your save file. Items you have not unlocked yet will not be available to spawn, so progression unlocks directly expand what you can lab.</Paragraph>
+    <Subheading>Planning Setups</Subheading>
+    <Paragraph>Pairing the Training Grounds with the <a href="/games/sephiria/tools/bag-planner" className="text-[var(--orange-hover)] underline underline-offset-4">Bag &amp; Tablet Planner</a> and <a href="/games/sephiria/builds/fundamentals" className="text-[var(--orange-hover)] underline underline-offset-4">Build Fundamentals</a> makes it much easier to verify how Tablet directional bonuses, Artifact restrictions, and weapon Special Attacks behave in practice.</Paragraph>
   </>;
-  if (section === 'chapters') return <>
-    <Subheading>Chapter Count</Subheading><Paragraph>Total Chapters: 6.</Paragraph>
-    <Subheading>Chapter 6</Subheading><Paragraph>Chapter 6 is the final story chapter. It includes 2 bosses, 1 miniboss, 3 BGM tracks, 3 achievements and the ending.</Paragraph>
-  </>;
+  if (section === 'chapters') {
+    const chapterGuides = [chapterOneGuide, chapterTwoGuide, chapterThreeGuide, chapterFourGuide];
+    return <>
+      <Subheading>Chapter Count</Subheading>
+      <Paragraph>Sephiria&apos;s campaign spans 6 story chapters in total. Each chapter advances run objectives, boss encounters, and progression systems across multi-floor stages.</Paragraph>
+      <Subheading>Chapter Walkthroughs</Subheading>
+      <Paragraph>RUNBACK maintains step-by-step walkthroughs for the first four campaign chapters, including recorded clears, boss patterns, and quest objectives:</Paragraph>
+      <ul className="mt-3 space-y-2 pl-5 list-disc text-sm leading-6 text-[var(--text)]">
+        {chapterGuides.map((guide) => (
+          <li key={guide.href}><a href={guide.href} className="font-semibold text-[var(--orange-hover)] underline underline-offset-4">{guide.title}</a> — {guide.description}</li>
+        ))}
+      </ul>
+      <Subheading>Bosses by Chapter</Subheading>
+      <Paragraph>Named bosses documented across chapters in the <a href="/games/sephiria/wiki/bosses" className="text-[var(--orange-hover)] underline underline-offset-4">Bosses reference</a> include:</Paragraph>
+      <ul className="mt-3 space-y-2 pl-5 list-disc text-sm leading-6 text-[var(--text)]">
+        {[1, 2, 3, 4, 5, 6].map((chapterNum) => {
+          const matching = sephiriaBosses.filter((boss) => boss.bossChapters?.includes(chapterNum));
+          return matching.length > 0 ? (
+            <li key={chapterNum}><strong>Chapter {chapterNum}:</strong> {matching.map((boss) => boss.name).join(', ')}</li>
+          ) : null;
+        })}
+      </ul>
+      <Subheading>Chapter 6</Subheading>
+      <Paragraph>Chapter 6 is the final story chapter. It includes 2 bosses, 1 miniboss, 3 BGM tracks, 3 achievements, and the story ending.</Paragraph>
+    </>;
+  }
   return null;
 }
 
@@ -138,11 +187,11 @@ function tocFor(section: string) {
   if (databaseTitles[section]) return [databaseTitles[section]];
   if (section === 'hard-mode') return ['Hard Mode Overview', 'Named Elements'];
   if (section === 'grimoires') return ['Grimoire Reference', 'Grimoire System', 'Related Records'];
-  if (section === 'mystic-pot') return ['Conversion Rules', 'After Use'];
-  if (section === 'side-bag') return ['Storage', 'Unlock'];
-  if (section === 'destiny-inscription') return ['Overview', 'Connection'];
-  if (section === 'training-grounds') return ['Access', 'Testing Items'];
-  if (section === 'chapters') return ['Chapter Count', 'Chapter 6'];
+  if (section === 'mystic-pot') return ['Conversion Rules', 'How to Use It Effectively', 'After Use'];
+  if (section === 'side-bag') return ['Storage', 'When to Park Items in the Side Bag', 'Unlock'];
+  if (section === 'destiny-inscription') return ['Overview', 'Confirmed Unlocks', 'Connection'];
+  if (section === 'training-grounds') return ['Access', 'Testing Items', 'Planning Setups'];
+  if (section === 'chapters') return ['Chapter Count', 'Chapter Walkthroughs', 'Bosses by Chapter', 'Chapter 6'];
   return [];
 }
 

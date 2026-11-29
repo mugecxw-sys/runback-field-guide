@@ -100,6 +100,7 @@ export function GameHub({
           <a href="/editorial">Editorial policy</a>
           <a href="/contact">Contact</a>
           <a href="/privacy">Privacy</a>
+          <a href="/terms">Terms</a>
         </footer>
       </div>
     </main>

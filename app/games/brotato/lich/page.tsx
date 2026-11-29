@@ -2,6 +2,7 @@ import type { Metadata } from 'next';
 import type { ReactNode } from 'react';
 import lichMarkdown from '../lich.md?raw';
 import { siteUrl } from '@/lib/repo-guide-pages';
+import { SiteFooterLinks } from '@/components/site-footer-links';
 
 const href = '/games/brotato/lich';
 const h1 = 'Brotato Lich Guide: Healing Build, Weapons and Stats';
@@ -120,5 +121,6 @@ export default function LichGuide() {
     <h1 className="mt-6 text-3xl font-semibold leading-tight sm:text-4xl">{h1}</h1>
     <p className="mt-4 text-xs text-[var(--muted)]">By RUNBACK · Published <time dateTime={publishedAt}>2026-09-18</time></p>
     <MarkdownBody />
+    <SiteFooterLinks />
   </article></main>;
 }

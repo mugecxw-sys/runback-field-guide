@@ -1,6 +1,29 @@
-import { hubHref } from './config';
+import { hubHref, type HubEntry } from './config';
 import { warhammerSurvivorsHub as game } from './warhammer-survivors';
 import { warhammerWikiCategories, warhammerWikiHref } from './warhammer-wiki-categories';
+import { countWords, MIN_INDEXABLE_BODY_WORDS } from '../seo-thresholds';
+
+const THIN_WARHAMMER_GROUPS = new Set(['enemies', 'evolutions', 'enhancements']);
+
+export function isWarhammerEntryIndexable(groupSlug: string, entry: HubEntry): boolean {
+  if (THIN_WARHAMMER_GROUPS.has(groupSlug)) return false;
+  const attrText = Object.values(entry.attributes ?? {}).flat().join(' ');
+  const sectionText = (entry.detailSections ?? [])
+    .map((section) =>
+      [
+        section.title,
+        section.description,
+        ...(section.rows ?? []).map((row) => Object.values(row).join(' ')),
+      ]
+        .filter(Boolean)
+        .join(' '),
+    )
+    .join(' ');
+  const text = [entry.title, entry.summary, entry.detail, attrText, sectionText]
+    .filter(Boolean)
+    .join(' ');
+  return countWords(text) >= MIN_INDEXABLE_BODY_WORDS;
+}
 
 const groups = game.sections.wiki?.groups ?? [];
 const categoryByGroup = new Map<string, string>(
@@ -32,12 +55,12 @@ export const warhammerSearchRecords = [
   }))),
 ];
 
-// Compact entries resolve to their category page. Only actual detail pages
-// belong in the sitemap; samples, aliases, Music and empty sections stay out.
+// Compact entries resolve to their category page. Only substantial detail pages
+// belong in the sitemap; thin programmatic entries, samples, aliases, Music and empty sections stay out.
 export const warhammerReleasePaths = [...new Set([
   hubHref(game.slug), hubHref(game.slug, 'wiki'),
   ...warhammerWikiCategories.map((category) => warhammerWikiHref(category.slug)),
   ...groups.flatMap((group) => group.entries
-    .filter((entry) => (entry.entryDisplay ?? group.entryDisplay) !== 'compact')
+    .filter((entry) => (entry.entryDisplay ?? group.entryDisplay) !== 'compact' && isWarhammerEntryIndexable(group.slug, entry))
     .map((entry) => hubHref(game.slug, 'wiki', entry.slug))),
 ])];

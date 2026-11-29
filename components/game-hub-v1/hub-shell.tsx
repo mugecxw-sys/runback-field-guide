@@ -8,6 +8,7 @@ import {
   Swords,
 } from 'lucide-react';
 import type { ReactNode } from 'react';
+import { SiteFooterLinks } from '@/components/site-footer-links';
 import {
   hubHref,
   hubSections,
@@ -121,6 +122,7 @@ export function HubShell({
             )}
           </nav>
           {children}
+          <SiteFooterLinks />
         </div>
       </div>
     </main>

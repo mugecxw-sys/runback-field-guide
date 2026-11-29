@@ -6,6 +6,7 @@ import { SiteHeader } from '@/components/site-header';
 import { themeBootstrap } from '@/lib/theme';
 
 const googleAnalyticsId = 'G-WV8NR26RYN';
+const googleAdSenseClient = 'ca-pub-8314050776909018';
 const geistSans = Geist({ variable: '--font-geist-sans', subsets: ['latin'] });
 const geistMono = Geist_Mono({
   variable: '--font-geist-mono',
@@ -28,6 +29,9 @@ export const metadata: Metadata = {
     title: 'RUNBACK | Roguelike Field Guides',
     description: 'Find the route. Make the run count.',
   },
+  other: {
+    'google-adsense-account': googleAdSenseClient,
+  },
 };
 
 export default function RootLayout({
@@ -39,6 +43,11 @@ export default function RootLayout({
         <script dangerouslySetInnerHTML={{ __html: themeBootstrap }} />
         <script
           async
+          src={`https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${googleAdSenseClient}`}
+          crossOrigin="anonymous"
+        />
+        <script
+          async
           src={`https://www.googletagmanager.com/gtag/js?id=${googleAnalyticsId}`}
         />
         <script
@@ -48,6 +57,7 @@ export default function RootLayout({
         />
       </head>
       <body
+        suppressHydrationWarning
         className={`${geistSans.variable} ${geistMono.variable} antialiased`}
       >
         <SiteHeader />

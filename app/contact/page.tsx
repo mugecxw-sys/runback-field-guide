@@ -146,6 +146,7 @@ export default function ContactPage() {
           </a>
           <a href="/contact" className="text-[var(--orange-text)] hover:text-[var(--text-white)]">Contact</a>
           <a href="/privacy" className="text-[var(--orange-text)] hover:text-[var(--text-white)]">Privacy</a>
+          <a href="/terms" className="text-[var(--orange-text)] hover:text-[var(--text-white)]">Terms</a>
         </footer>
       </div>
     </main>

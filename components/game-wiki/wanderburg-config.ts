@@ -26,10 +26,6 @@ export const wanderburgWikiConfig: GameWikiConfig = {
         { href: '/games/wanderburg/wiki/vehicles', label: 'Vehicles' },
       ],
     },
-    {
-      label: 'TOOLS',
-      links: [{ href: '/games/wanderburg/mods', label: 'Mods' }],
-    },
   ],
   officialHref: 'https://store.steampowered.com/app/3624140/Wanderburg/',
 };

@@ -1,6 +1,7 @@
 import type { Metadata } from 'next';
 import mageMarkdown from './brotato-mage-final.md?raw';
 import { siteUrl } from '@/lib/repo-guide-pages';
+import { SiteFooterLinks } from '@/components/site-footer-links';
 
 const href = '/games/brotato/mage';
 const title = 'Brotato Mage Taser Build and How to Play Mage';
@@ -177,6 +178,7 @@ export default function MageGuide() {
           The run observations below come from one Danger 0 attempt. Mage and Taser mechanics are described separately from that run.
         </aside>
         <MarkdownBody />
+        <SiteFooterLinks />
       </article>
     </main>
   );

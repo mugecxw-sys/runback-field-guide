@@ -106,7 +106,7 @@ export function HomepagePrototype({ featured, latest }: { featured: HomeGuide[];
           </div>
         </section>
       </main>
-      <footer className={styles.footer}><div className={styles.footerInner}><div><RunbackLogo /><p>Focused roguelike guides, builds, and reference pages.</p></div><nav aria-label="Footer navigation"><a href="/about">About</a><a href="/contact">Contact</a><a href="/privacy">Privacy</a></nav></div></footer>
+      <footer className={styles.footer}><div className={styles.footerInner}><div><RunbackLogo /><p>Focused roguelike guides, builds, and reference pages.</p></div><nav aria-label="Footer navigation"><a href="/about">About</a><a href="/editorial">Editorial policy</a><a href="/contact">Contact</a><a href="/privacy">Privacy</a><a href="/terms">Terms</a></nav></div></footer>
     </div>
   );
 }

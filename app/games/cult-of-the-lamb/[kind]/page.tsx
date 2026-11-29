@@ -15,6 +15,7 @@ import {
 import { toPlainText } from '@/lib/cult-of-the-lamb-text';
 import { cultOfTheLambBoardSchema, jsonLdString } from '@/lib/cult-of-the-lamb-schema';
 import { siteUrl } from '@/lib/repo-guide-pages';
+import { evaluateKindIndexability } from '@/lib/seo-thresholds';
 
 type Props = { params: Promise<{ kind: string }> };
 
@@ -53,9 +54,14 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     const title = `${board.label} — Cult of the Lamb`;
     const description = `All ${board.count} ${board.label.toLowerCase()} in Cult of the Lamb with their in-game descriptions, from build ${board.gameVersion}.`;
     const url = `${siteUrl}/games/${GAME_SLUG}/${board.kind}`;
+    const seo = evaluateKindIndexability({
+      count: board.count,
+      entities: board.entities.map(() => ({ body: undefined })),
+    });
     return {
       title: `${title} | RUNBACK`,
       description,
+      robots: seo.indexable ? { index: true, follow: true } : { index: false, follow: true },
       alternates: { canonical: url },
       openGraph: { title, description, type: 'website', url },
       twitter: { card: 'summary', title, description },
