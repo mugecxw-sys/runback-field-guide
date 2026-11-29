@@ -9,6 +9,7 @@
 - 禁止在未获明确同意时：`git add/commit/push/branch/reset/clean`、安装依赖、启动或重启服务、部署、改配置、改数据。
 - 一次批准 ≠ 永久批准；每次以当轮指令为准。不确定就先问。
 - 改 URL 必须同步 `next.config.ts` 的 redirects，否则线上 404 会被搜索引擎记住很久。
+- **多会话协作（最多 3 个 agent 并行）**：开工前先 `git fetch origin && git status -sb`，落后就 `git pull --rebase origin main`；**禁止 `git init` 重建历史、禁止 `git push --force`**。远端 `main` 是唯一真源，本地若已分叉，先同步再提交。
 
 ## 1. 这是什么
 
