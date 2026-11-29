@@ -17,13 +17,15 @@
 
 > **做 UI 之前先读 [`docs/ui-brief.md`](docs/ui-brief.md)**：里面是硬约束（三栏骨架不可改）、已否决方向、任务顺序和验收标准。UI 与数据/框架是两条线，不要混在一个会话里做。
 
-**游戏库是数据驱动的**：`lib/game-catalog.ts` 里的 `gameLibraries` 是唯一真相（含 `slug` / `status` / `guideCount` / `categories` / `sourceHref`），首页与 `/games/<slug>` 都从它渲染。当前 12 个游戏（线上实测）：
+**游戏库是数据驱动的**：`lib/game-catalog.ts` 里的 `gameLibraries` 是唯一真相（含 `slug` / `status` / `guideCount` / `categories` / `sourceHref`），首页与 `/games/<slug>` 都从它渲染。当前 14 个游戏：
 
-`brotato` · `wanderburg` · `repo` · `cult-of-the-lamb` · `deep-rock-galactic` · `gamble-with-your-friends` · `hades-ii` · `lost-castle-2` · `risk-of-rain-2` · `sephiria` · `yet-another-zombie-survivors` · `void-breaker`
+`9-kings` · `warhammer-survivors` · `cult-of-the-lamb` · `sephiria` · `void-breaker` · `wanderburg` · `brotato` · `repo` · `hades-ii` · `risk-of-rain-2` · `deep-rock-galactic` · `lost-castle-2` · `yet-another-zombie-survivors` · `gamble-with-your-friends`
 
 有独立页面目录的只有 4 个（`sephiria` 体量最大、`void-breaker` 有内部数据层、`repo` 是主线、`brotato` 有角色页）；其余游戏走 `app/games/[game]/[slug]` 动态路由 + `lib/game-articles.json` 数据。**新增游戏时先改 catalog，再补数据，最后才考虑独立目录。**
 
 > **新增游戏照 [`docs/game-template.md`](docs/game-template.md) 的模板走**：外壳与契约在 `components/game-wiki/`（`GameShell` / `GameHub` / `GameWikiConfig`），新游戏只写一份 `{game}-config.ts` + 一份 `{game}-hub.tsx` + 数据 JSON/图标清单，外壳不重写。
+
+> **做新游戏或推上线，必须按 [`docs/game-launch-checklist.md`](docs/game-launch-checklist.md) 走**。特别注意：`public/images` 与 `public/videos` **不进 git**，线上由 Cloudflare R2 提供，新素材必须跑 `npm run media:upload`，否则线上断图且构建不报错。
 
 ## 2. 技术栈（实测自 package.json，勿凭印象改）
 
@@ -67,20 +69,25 @@ templates/           页面/文章模板
 
 ## 5. 资产与部署约束
 
-- 仓库曾达 ~503 MB，其中 `public/videos` 约 374 MB、`public/images` 约 123 MB。**视频计划迁到 R2 / 外部托管**（用户决定中，未完成）；本地开发可用 `git sparse-checkout` 跳过视频。
+- **媒体在 Cloudflare R2**（`media.roguelikegame.org`）：`public/images`、`public/videos` 已进 `.gitignore`，**不进仓库**；线上由 `next.config.ts` 的 `/images/*`、`/videos/*` 302 指过去。本地放同名目录，改完跑 `npm run media:upload`（增量）。
+- R2 对象带 `Cache-Control: max-age=3600`：覆盖同名文件后最多 1 小时才生效，需要立刻更新就换文件名。
 - Cloudflare 静态资源限制：**单文件 ≤ 25 MiB、文件数 ≤ 20,000**（部署前以官方配额为准）。大文件不要直接塞 `public/`。
-- 部署：`vinext build` 产出 `dist/`，再由 Cloudflare 侧（Git 集成或 `wrangler deploy`）发布。**具体方式待用户确认，不要自行部署。**
+- 部署：**Cloudflare 连了 GitHub，push 到 `main` 即自动构建并部署**。不要手动 `wrangler deploy`；推之前本地 `npm run build` 必须通过。回滚在 Cloudflare → Deployments 选上一个成功版本。
 
 ## 6. 常用命令
 
 ```bash
 npm install                    # Node >= 22.13
-npm run dev                    # 本地开发
+npm run dev                    # 本地开发（vinext；本机会因 rolldown 加载 tailwind 原生模块失败）
+npm run dev:native             # 本地开发备用：vite --configLoader native（localhost:3100）
 npm run build                  # 生产构建（prebuild 会自动跑 build 预设校验）
 npm run start                  # wrangler dev --config dist/server/wrangler.json
 npm run lint                   # oxlint
 npm run format                 # oxfmt
+npm run validate:data          # 数据契约校验
 npm run validate:sephiria-build-layouts
+npm run media:preview          # 预览待上传媒体
+npm run media:upload           # 上传媒体到 R2（增量）
 ```
 
 ## 7. 已知环境坑（Windows，实测）
@@ -88,7 +95,7 @@ npm run validate:sephiria-build-layouts
 - 本机 Git 用系统 schannel 会握手失败（`SEC_E_NO_CREDENTIALS`）：本仓库本地 config 已设 `http.sslBackend=openssl`；换机器需要重设，或用 `git -c http.sslBackend=openssl ...`。
 - 本机 **没有配置 git 身份**（`user.name` / `user.email` 为空），提交前必须先配，否则 commit 直接失败。
 - `gh` 未登录、无 `GH_TOKEN`：当前只能匿名读取 GitHub，不能 push。
-- 本工作区是 shallow + partial + sparse 克隆：只有 `main` 的最近一次提交，且**排除了 `public/videos`**。补全视频：`git sparse-checkout set --no-cone '/*'`。
+- 本工作区是 shallow 克隆。媒体不在仓库里，本地需要时从 R2 或备份目录获取。
 
 ## 8. 改动的验收标准（做完要能自证）
 
