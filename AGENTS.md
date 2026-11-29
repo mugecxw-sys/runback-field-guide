@@ -97,6 +97,8 @@ npm run media:upload           # 上传媒体到 R2（增量）
 - 本机 **没有配置 git 身份**（`user.name` / `user.email` 为空），提交前必须先配，否则 commit 直接失败。
 - `gh` 未登录、无 `GH_TOKEN`：当前只能匿名读取 GitHub，不能 push。
 - 本工作区是 shallow 克隆。媒体不在仓库里，本地需要时从 R2 或备份目录获取。
+- **仓库体积约 520 MB，但当前文件只有 12.5 MB / 554 个**：差额是历史里的旧媒体（`.mp4` 约 390MB、`.png` 约 115MB，其中含 2026-11-21 历史重置造成的重复副本）。媒体已出库，**仓库不再增长**。
+- **不要为此重写历史**：Cloudflare Workers Builds 用 shallow clone，构建只取当前树，不受历史体积影响；只有新机器首次 clone 才需要拉全量，届时用 `git clone --depth 1`。真要减体积只有「迁移到新仓库」一条低风险路；`git filter-repo` / orphan 强推需临时关闭 `main` 分支保护，不推荐。
 
 ## 8. 改动的验收标准（做完要能自证）
 
