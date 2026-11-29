@@ -109,6 +109,7 @@ npm run dev:native        # http://localhost:3100
 部署方式已定：**Cloudflare 连了 GitHub，push 到 `main` 就自动构建并部署，不需要手动 `wrangler deploy`。**
 
 - [ ] 本地 `npm run build` 先通过（Cloudflare 上构建失败时，本地通常也能复现）
+- [ ] **确认没有媒体文件进入 git**：`git status --short` 里不应出现 `.mp4` / `.png` / `.jpg` / `.webp`（媒体只走 R2）
 - [ ] `git add -A` && `git commit`（信息写清楚加了哪个游戏）
 - [ ] `git push` 到 `main`
 - [ ] 去 Cloudflare 控制台 → **Workers & Pages** → 该项目 → **Deployments**，确认最新一次构建状态是成功

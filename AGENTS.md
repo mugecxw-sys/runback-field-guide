@@ -9,6 +9,7 @@
 - 禁止在未获明确同意时：`git add/commit/push/branch/reset/clean`、安装依赖、启动或重启服务、部署、改配置、改数据。
 - 一次批准 ≠ 永久批准；每次以当轮指令为准。不确定就先问。
 - 改 URL 必须同步 `next.config.ts` 的 redirects，否则线上 404 会被搜索引擎记住很久。
+- **素材铁律**：**图片和视频一律放 Cloudflare R2（`media.roguelikegame.org`），GitHub 只放代码和数据。** `public/images`、`public/videos` 已进 `.gitignore`；新素材放本地同名目录后跑 `npm run media:upload`。**禁止把任何媒体文件提交进 git**（否则线上断图 + 仓库永久变大）。
 - **多会话协作（最多 3 个 agent 并行）**：开工前先 `git fetch origin && git status -sb`，落后就 `git pull --rebase origin main`；**禁止 `git init` 重建历史、禁止 `git push --force`**。远端 `main` 是唯一真源，本地若已分叉，先同步再提交。
 
 ## 1. 这是什么
@@ -98,7 +99,8 @@ npm run media:upload           # 上传媒体到 R2（增量）
 - `gh` 未登录、无 `GH_TOKEN`：当前只能匿名读取 GitHub，不能 push。
 - 本工作区是 shallow 克隆。媒体不在仓库里，本地需要时从 R2 或备份目录获取。
 - **仓库体积约 520 MB，但当前文件只有 12.5 MB / 554 个**：差额是历史里的旧媒体（`.mp4` 约 390MB、`.png` 约 115MB，其中含 2026-11-21 历史重置造成的重复副本）。媒体已出库，**仓库不再增长**。
-- **不要为此重写历史**：Cloudflare Workers Builds 用 shallow clone，构建只取当前树，不受历史体积影响；只有新机器首次 clone 才需要拉全量，届时用 `git clone --depth 1`。真要减体积只有「迁移到新仓库」一条低风险路；`git filter-repo` / orphan 强推需临时关闭 `main` 分支保护，不推荐。
+- **不要为此重写历史**：Cloudflare Workers Builds 用 shallow clone，构建只取当前树，不受历史体积影响；只有新机器首次 clone 才需要拉全量，届时用 `git clone --depth 1`。真要减体积只有「迁移到新仓库」一条低风险路（见下方三步）；`git filter-repo` / orphan 强推需临时关闭 `main` 分支保护，不推荐。
+- **仓库涨到 1GB 以上时，迁移到新仓库的三步**：① 新建空仓库；② 在当前工作区 `git remote add new <新地址>` 后 `git push new main`（只带当前树，约 15MB）；③ Cloudflare → 项目 → Settings → Build → 改连新仓库并重新部署，旧仓库保留只读。**不需要 clone 旧历史**。
 
 ## 8. 改动的验收标准（做完要能自证）
 
