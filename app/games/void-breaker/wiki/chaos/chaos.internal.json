@@ -508,12 +508,12 @@
   },
   "images": {
     "12_images/ui/Icons/T_UI_Icon_AnomalyFault.png": {
-      "src": "/games/void-breaker/chaos/T_UI_Icon_AnomalyFault.png",
+      "src": "/games/void-breaker/chaos/T_UI_Icon_AnomalyFault.webp",
       "width": 512,
       "height": 512
     },
     "12_images/ui/Icons/T_UI_Icon_AnomalySpike.png": {
-      "src": "/games/void-breaker/chaos/T_UI_Icon_AnomalySpike.png",
+      "src": "/games/void-breaker/chaos/T_UI_Icon_AnomalySpike.webp",
       "width": 512,
       "height": 512
     },
@@ -523,62 +523,62 @@
       "height": 512
     },
     "12_images/ui/Icons/T_UI_CreditSuspension.png": {
-      "src": "/games/void-breaker/chaos/T_UI_CreditSuspension.png",
+      "src": "/games/void-breaker/chaos/T_UI_CreditSuspension.webp",
       "width": 512,
       "height": 512
     },
     "12_images/ui/Icons/T_UI_Icon_DeathLock.png": {
-      "src": "/games/void-breaker/chaos/T_UI_Icon_DeathLock.png",
+      "src": "/games/void-breaker/chaos/T_UI_Icon_DeathLock.webp",
       "width": 512,
       "height": 512
     },
     "12_images/ui/Icons/T_UI_Icon_Combat.png": {
-      "src": "/games/void-breaker/chaos/T_UI_Icon_Combat.png",
+      "src": "/games/void-breaker/chaos/T_UI_Icon_Combat.webp",
       "width": 128,
       "height": 128
     },
     "12_images/ui/Icons/T_UI_Icon_Elite.png": {
-      "src": "/games/void-breaker/chaos/T_UI_Icon_Elite.png",
+      "src": "/games/void-breaker/chaos/T_UI_Icon_Elite.webp",
       "width": 128,
       "height": 128
     },
     "12_images/ui/Icons/T_UI_Icon_Recovery.png": {
-      "src": "/games/void-breaker/chaos/T_UI_Icon_Recovery.png",
+      "src": "/games/void-breaker/chaos/T_UI_Icon_Recovery.webp",
       "width": 256,
       "height": 256
     },
     "12_images/ui/Icons/T_UI_Difficulty_Insanity.png": {
-      "src": "/games/void-breaker/chaos/T_UI_Difficulty_Insanity.png",
+      "src": "/games/void-breaker/chaos/T_UI_Difficulty_Insanity.webp",
       "width": 1024,
       "height": 1024
     },
     "12_images/ui/Icons/T_UI_Icon_Inflation.png": {
-      "src": "/games/void-breaker/chaos/T_UI_Icon_Inflation.png",
+      "src": "/games/void-breaker/chaos/T_UI_Icon_Inflation.webp",
       "width": 512,
       "height": 512
     },
     "12_images/ui/Icons/T_UI_Icon_Lifeline.png": {
-      "src": "/games/void-breaker/chaos/T_UI_Icon_Lifeline.png",
+      "src": "/games/void-breaker/chaos/T_UI_Icon_Lifeline.webp",
       "width": 512,
       "height": 512
     },
     "12_images/ui/Icons/T_UI_Icon_Reinforcemenets.png": {
-      "src": "/games/void-breaker/chaos/T_UI_Icon_Reinforcemenets.png",
+      "src": "/games/void-breaker/chaos/T_UI_Icon_Reinforcemenets.webp",
       "width": 512,
       "height": 512
     },
     "12_images/ui/Icons/T_UI_Icon_SphereResonator.png": {
-      "src": "/games/void-breaker/chaos/T_UI_Icon_SphereResonator.png",
+      "src": "/games/void-breaker/chaos/T_UI_Icon_SphereResonator.webp",
       "width": 256,
       "height": 256
     },
     "12_images/ui/Icons/T_UI_Icon_SilentNight.png": {
-      "src": "/games/void-breaker/chaos/T_UI_Icon_SilentNight.png",
+      "src": "/games/void-breaker/chaos/T_UI_Icon_SilentNight.webp",
       "width": 256,
       "height": 256
     },
     "12_images/ui/Icons/T_UI_Icon_SlimPickings.png": {
-      "src": "/games/void-breaker/chaos/T_UI_Icon_SlimPickings.png",
+      "src": "/games/void-breaker/chaos/T_UI_Icon_SlimPickings.webp",
       "width": 512,
       "height": 512
     },
@@ -588,12 +588,12 @@
       "height": 128
     },
     "12_images/ui/Icons/T_UI_Icon_UnluckyDay.png": {
-      "src": "/games/void-breaker/chaos/T_UI_Icon_UnluckyDay.png",
+      "src": "/games/void-breaker/chaos/T_UI_Icon_UnluckyDay.webp",
       "width": 512,
       "height": 512
     },
     "12_images/ui/Icons/T_UI_Icon_Vulnerable.png": {
-      "src": "/games/void-breaker/chaos/T_UI_Icon_Vulnerable.png",
+      "src": "/games/void-breaker/chaos/T_UI_Icon_Vulnerable.webp",
       "width": 512,
       "height": 512
     }
@@ -658,7 +658,7 @@
       "rawField": "thumbnail_image",
       "rawValue": "12_images/ui/Icons/T_UI_Icon_AnomalyFault.png",
       "displayValue": {
-        "src": "/games/void-breaker/chaos/T_UI_Icon_AnomalyFault.png",
+        "src": "/games/void-breaker/chaos/T_UI_Icon_AnomalyFault.webp",
         "width": 512,
         "height": 512
       },
@@ -740,7 +740,7 @@
       "rawField": "thumbnail_image",
       "rawValue": "12_images/ui/Icons/T_UI_Icon_AnomalySpike.png",
       "displayValue": {
-        "src": "/games/void-breaker/chaos/T_UI_Icon_AnomalySpike.png",
+        "src": "/games/void-breaker/chaos/T_UI_Icon_AnomalySpike.webp",
         "width": 512,
         "height": 512
       },
@@ -917,7 +917,7 @@
       "rawField": "thumbnail_image",
       "rawValue": "12_images/ui/Icons/T_UI_CreditSuspension.png",
       "displayValue": {
-        "src": "/games/void-breaker/chaos/T_UI_CreditSuspension.png",
+        "src": "/games/void-breaker/chaos/T_UI_CreditSuspension.webp",
         "width": 512,
         "height": 512
       },
@@ -999,7 +999,7 @@
       "rawField": "thumbnail_image",
       "rawValue": "12_images/ui/Icons/T_UI_Icon_DeathLock.png",
       "displayValue": {
-        "src": "/games/void-breaker/chaos/T_UI_Icon_DeathLock.png",
+        "src": "/games/void-breaker/chaos/T_UI_Icon_DeathLock.webp",
         "width": 512,
         "height": 512
       },
@@ -1081,7 +1081,7 @@
       "rawField": "thumbnail_image",
       "rawValue": "12_images/ui/Icons/T_UI_Icon_Combat.png",
       "displayValue": {
-        "src": "/games/void-breaker/chaos/T_UI_Icon_Combat.png",
+        "src": "/games/void-breaker/chaos/T_UI_Icon_Combat.webp",
         "width": 128,
         "height": 128
       },
@@ -1163,7 +1163,7 @@
       "rawField": "thumbnail_image",
       "rawValue": "12_images/ui/Icons/T_UI_Icon_Elite.png",
       "displayValue": {
-        "src": "/games/void-breaker/chaos/T_UI_Icon_Elite.png",
+        "src": "/games/void-breaker/chaos/T_UI_Icon_Elite.webp",
         "width": 128,
         "height": 128
       },
@@ -1245,7 +1245,7 @@
       "rawField": "thumbnail_image",
       "rawValue": "12_images/ui/Icons/T_UI_Icon_Recovery.png",
       "displayValue": {
-        "src": "/games/void-breaker/chaos/T_UI_Icon_Recovery.png",
+        "src": "/games/void-breaker/chaos/T_UI_Icon_Recovery.webp",
         "width": 256,
         "height": 256
       },
@@ -1327,7 +1327,7 @@
       "rawField": "thumbnail_image",
       "rawValue": "12_images/ui/Icons/T_UI_Difficulty_Insanity.png",
       "displayValue": {
-        "src": "/games/void-breaker/chaos/T_UI_Difficulty_Insanity.png",
+        "src": "/games/void-breaker/chaos/T_UI_Difficulty_Insanity.webp",
         "width": 1024,
         "height": 1024
       },
@@ -1409,7 +1409,7 @@
       "rawField": "thumbnail_image",
       "rawValue": "12_images/ui/Icons/T_UI_Icon_Inflation.png",
       "displayValue": {
-        "src": "/games/void-breaker/chaos/T_UI_Icon_Inflation.png",
+        "src": "/games/void-breaker/chaos/T_UI_Icon_Inflation.webp",
         "width": 512,
         "height": 512
       },
@@ -1491,7 +1491,7 @@
       "rawField": "thumbnail_image",
       "rawValue": "12_images/ui/Icons/T_UI_Icon_Lifeline.png",
       "displayValue": {
-        "src": "/games/void-breaker/chaos/T_UI_Icon_Lifeline.png",
+        "src": "/games/void-breaker/chaos/T_UI_Icon_Lifeline.webp",
         "width": 512,
         "height": 512
       },
@@ -1573,7 +1573,7 @@
       "rawField": "thumbnail_image",
       "rawValue": "12_images/ui/Icons/T_UI_Icon_Reinforcemenets.png",
       "displayValue": {
-        "src": "/games/void-breaker/chaos/T_UI_Icon_Reinforcemenets.png",
+        "src": "/games/void-breaker/chaos/T_UI_Icon_Reinforcemenets.webp",
         "width": 512,
         "height": 512
       },
@@ -1655,7 +1655,7 @@
       "rawField": "thumbnail_image",
       "rawValue": "12_images/ui/Icons/T_UI_Icon_SphereResonator.png",
       "displayValue": {
-        "src": "/games/void-breaker/chaos/T_UI_Icon_SphereResonator.png",
+        "src": "/games/void-breaker/chaos/T_UI_Icon_SphereResonator.webp",
         "width": 256,
         "height": 256
       },
@@ -1750,7 +1750,7 @@
       "rawField": "thumbnail_image",
       "rawValue": "12_images/ui/Icons/T_UI_Icon_SilentNight.png",
       "displayValue": {
-        "src": "/games/void-breaker/chaos/T_UI_Icon_SilentNight.png",
+        "src": "/games/void-breaker/chaos/T_UI_Icon_SilentNight.webp",
         "width": 256,
         "height": 256
       },
@@ -1832,7 +1832,7 @@
       "rawField": "thumbnail_image",
       "rawValue": "12_images/ui/Icons/T_UI_Icon_SlimPickings.png",
       "displayValue": {
-        "src": "/games/void-breaker/chaos/T_UI_Icon_SlimPickings.png",
+        "src": "/games/void-breaker/chaos/T_UI_Icon_SlimPickings.webp",
         "width": 512,
         "height": 512
       },
@@ -2061,7 +2061,7 @@
       "rawField": "thumbnail_image",
       "rawValue": "12_images/ui/Icons/T_UI_Icon_UnluckyDay.png",
       "displayValue": {
-        "src": "/games/void-breaker/chaos/T_UI_Icon_UnluckyDay.png",
+        "src": "/games/void-breaker/chaos/T_UI_Icon_UnluckyDay.webp",
         "width": 512,
         "height": 512
       },
@@ -2143,7 +2143,7 @@
       "rawField": "thumbnail_image",
       "rawValue": "12_images/ui/Icons/T_UI_Icon_Vulnerable.png",
       "displayValue": {
-        "src": "/games/void-breaker/chaos/T_UI_Icon_Vulnerable.png",
+        "src": "/games/void-breaker/chaos/T_UI_Icon_Vulnerable.webp",
         "width": 512,
         "height": 512
       },
