@@ -155,6 +155,9 @@ async function upload(item) {
       const res = await fetch(req.url, { method: 'PUT', headers: req.headers, body });
       if (res.ok) return { ok: true };
       const text = (await res.text()).slice(0, 200);
+      if (res.status === 401 || res.status === 403) {
+        return { ok: false, msg: `${res.status} R2 密钥已失效或被撤销：请到 Cloudflare → R2 → Manage R2 API Tokens 新建 Account API Token（Object Read & Write，限 runback-media），把 Access Key ID / Secret 写进 .dsh-secrets/r2.env（见 docs/game-launch-checklist.md §9）` };
+      }
       if (attempt === 1) return { ok: false, msg: `${res.status} ${text}` };
     } catch (e) {
       if (attempt === 1) return { ok: false, msg: String(e).slice(0, 160) };

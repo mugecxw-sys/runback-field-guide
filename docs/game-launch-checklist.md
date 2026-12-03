@@ -132,3 +132,34 @@ npm run dev:native        # http://localhost:3100
 | catalog 放错位置 | 首页看不到新游戏 | 放数组最前面 |
 | 实体数不足就切 LIVE | 整站质量分被拉低 | 守 ≥100 实体 / ≥5 攻略 |
 | 改了 URL 没补 redirect | 404 且被搜索记住 | 同步 `next.config.ts` |
+
+---
+
+## 9. R2 密钥失效怎么办
+
+现象：`npm run media:upload` 报 `401` 或 `403`，脚本提示「R2 密钥已失效或被撤销」；列表请求同样 401。
+
+原因：`.dsh-secrets/r2.env` 里的 Access Key ID / Secret 被删除或轮换（删 Cloudflare 令牌时最容易误删）。
+
+修复：
+
+1. Cloudflare → **R2** → 右上 **Manage R2 API Tokens** → **Create API Token**
+2. 类型选 **Account API token**（不是 User API token）
+3. Permissions：**Object Read & Write**；桶范围只勾 `runback-media`
+4. Client IP Address Filtering **留空**（家宽 IP 会变，填了会随机 401）
+5. 创建后复制 **Access Key ID** 与 **Secret Access Key**
+6. 写入 `.dsh-secrets/r2.env`：
+
+```
+CF_ACCOUNT_ID=<32位>
+R2_BUCKET=runback-media
+R2_ACCESS_KEY_ID=<32位>
+R2_SECRET_ACCESS_KEY=<64位>
+MEDIA_HOST=https://media.roguelikegame.org
+```
+
+7. 验证：`npm run media:preview` 应能正常列出待传文件（不报 401）
+8. 补传：`npm run media:upload`
+
+> 这两串密钥是上传的唯一入口，建议同时存一份到密码管理器。
+> 注意：图片/视频**不在 git 里**，`git push` 永远不会把它们带到 R2，必须走 `media:upload`。
