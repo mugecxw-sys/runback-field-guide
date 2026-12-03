@@ -84,7 +84,6 @@ export function ArticleView({
       .filter((s) => s.heading !== 'Quick Facts')
       .map((s, i) => ({ id: 'detail-' + i, label: s.heading })),
     { id: 'mistakes', label: 'Common mistakes' },
-    { id: 'sources', label: 'Sources' },
     { id: 'related', label: 'Related guides' },
   ];
   const schema = {
@@ -314,21 +313,6 @@ export function ArticleView({
         <section className="mt-8 rounded-xl border border-[var(--success)]/25 p-5">
           <h2 className="font-semibold text-[var(--success-text)]">Version and scope</h2>
           <p className="mt-3 leading-7">{render(a.versionNote)}</p>
-        </section>
-        <section id="sources" className="mt-10 border-t border-[var(--neutral-edge)]/10 pt-6">
-          <h2 className="text-xl font-semibold">Sources and further reading</h2>
-          <ul className="mt-4 space-y-3">
-            {a.sources.map((s) => (
-              <li key={s.href}>
-                <a
-                  href={s.href}
-                  className="break-words text-sm text-[var(--orange-hover)] underline underline-offset-4"
-                >
-                  {s.label} ↗
-                </a>
-              </li>
-            ))}
-          </ul>
         </section>
         <nav
           id="related"
