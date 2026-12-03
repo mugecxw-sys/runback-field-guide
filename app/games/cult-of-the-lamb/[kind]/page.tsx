@@ -6,6 +6,7 @@ import { cultOfTheLambWikiConfig } from '@/components/game-wiki/cult-of-the-lamb
 import { CultOfTheLambDatabaseGrid, type DatabaseCard } from '@/components/game-wiki/cult-of-the-lamb-database-grid';
 import { CultOfTheLambFamilyTabs, type FamilyTab } from '@/components/game-wiki/cult-of-the-lamb-family-tabs';
 import { findLibrary } from '@/lib/game-articles';
+import { cultOfTheLambEnrichment } from '@/lib/guide-enrichment';
 import {
   cultOfTheLambBoards,
   cultOfTheLambIconSlugs,
@@ -138,7 +139,7 @@ export default async function CultOfTheLambSegmentPage({ params }: Props) {
         date={article.publishedAt}
         modified={article.updatedAt}
         related={related}
-        extra={[]}
+        extra={cultOfTheLambEnrichment[article.slug] ?? []}
         articleType={articleType(article.category)}
       />
     );

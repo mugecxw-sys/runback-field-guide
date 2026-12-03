@@ -506,6 +506,42 @@
             "label": "cult-of-the-lamb.fandom.com — Yngya"
           }
         ]
+      },
+      {
+        "id": "P0-11",
+        "slug": "complete-progression-guide-divine-inspiration-doctrines-resources-followers",
+        "title": "Complete progression guide: Divine Inspiration, Doctrines, resources & follower optimization",
+        "category": "Start",
+        "publishedAt": "2026-12-03T00:00:00.000Z",
+        "answer": "Unlock the next Divine Inspiration tier the moment it opens, pair Offering Statues with automated farming and sanitation to eliminate base chores, and funnel your late-game cult into the Sermon → Devotion → Coin loop. Cap crusade resurrection sacrifices at Level 3, cap pre-max-Sermon sacrifices at Level 5, and use the Prison to freeze high-value Followers in time.",
+        "steps": [
+          "Unlock the next Divine Inspiration tier immediately: each tier requires a minimum number of unlocks in the previous tier. The moment the next tier opens, unlock it, grab the highest-impact nodes first, and circle back for lower-priority earlier nodes later.",
+          "Plan around the late-game Coin loop: once your Sermon upgrades are maxed out, daily Sermons convert into Devotion plus bonus hearts. Once every Divine Inspiration node is unlocked, all Devotion converts 1:1 into Coins, and surplus Commandment Stones convert into Inspiration first.",
+          "Treat Worship separately from Work: praying at the Shrine or Tabernacle is classified separately from labor. Work-speed buffs do not speed up Devotion generation, and Devotion buffs do not interfere with labor.",
+          "Shift from manual gathering to passive supply: a cluster of Offering Statues covers most Lumber, Stone, refined materials, and Meat in the mid-to-late game, while Missionary expeditions become your single most reliable source of Bones once you stop running frequent Crusades.",
+          "Automate sanitation and farming by Tier III–IV: combine Janitor Station, Outhouse, and Fertiliser Silo in Tier III, then unlock Grand Shelter and Farmer Station II in Tier IV so Followers never collapse beds and harvest crops into storage automatically.",
+          "Optimize Follower lifecycles around exact breakpoints: cap Crusade resurrection sacrifices at Level 3 (2.5 Red Hearts max), cap pre-max-Sermon sacrifices at Level 5 (100% Sermon progress), keep Missionary and Demon candidates under Age 45, and lock elite Followers in Prisons to freeze aging and block Bishop story abductions."
+        ],
+        "mistakes": "Delaying a newly opened Divine Inspiration tier to finish low-priority Tier I–II nodes, sacrificing Level 4+ Followers solely for Crusade resurrection or Level 6+ Followers before maxing Sermons, spending Anura's Menticide Mushroom carelessly (Menticide Mushroom Spore cannot be bought at the seed shop), and leaving favorite high-level Followers unjailed during Bishop story Crusades.",
+        "versionNote": "Aligned with Cult of the Lamb game version 1.5.26.1059 and RUNBACK's verified Cult of the Lamb database (public/data/cult-of-the-lamb-*.json). Structure, Doctrine, Ritual, Item, and Fleece names match the extracted English in-game names.",
+        "sources": [
+          {
+            "href": "https://store.steampowered.com/app/1313140/Cult_of_the_Lamb/",
+            "label": "Steam — Cult of the Lamb"
+          },
+          {
+            "href": "https://cult-of-the-lamb.fandom.com/wiki/Divine_Inspiration",
+            "label": "cult-of-the-lamb.fandom.com — Divine Inspiration"
+          },
+          {
+            "href": "https://cult-of-the-lamb.fandom.com/wiki/Doctrines",
+            "label": "cult-of-the-lamb.fandom.com — Doctrines"
+          },
+          {
+            "href": "https://cult-of-the-lamb.fandom.com/wiki/Rituals",
+            "label": "cult-of-the-lamb.fandom.com — Rituals"
+          }
+        ]
       }
     ]
   },
