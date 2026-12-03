@@ -542,6 +542,42 @@
             "label": "cult-of-the-lamb.fandom.com — Rituals"
           }
         ]
+      },
+      {
+        "id": "P0-12",
+        "slug": "how-to-farm-faith-fast-rituals-doctrines-cult-setup",
+        "title": "How to farm Faith fast: best rituals, doctrines & cult setup",
+        "category": "Rituals",
+        "publishedAt": "2026-12-03T01:00:00.000Z",
+        "answer": "Farming Faith quickly comes down to three pillars: cycling low-cost rituals, prioritizing Faith-oriented Doctrines, and keeping your Followers fed, clean, and loyal. For the most reliable, low-maintenance Faith loop, combine Bonfire Ritual, Funeral, and Ascend Follower Ritual, and pair them with the Belief in Absolution Trait (plus Belief in Sacrifice Trait if you plan to sacrifice Followers).",
+        "steps": [
+          "Rotate Bonfire Ritual as your early-game staple: available by default for 25 Bone and 10 Lumber on a 7-day base cooldown (halved with the Shrine Ritual Cooldown Reduction upgrade), it grants +30 Faith (and in the Woolhaven DLC, Bonfire Ritual II also locks Cult Warmth at full for 1 day).",
+          "Turn deaths and aging into Faith with Funeral and Ascend Follower Ritual: unlock Funeral (Afterlife Tier II, 75 Bone and 5 Camellia, 1-day cooldown) for +20 Faith on buried Followers, and Ascend Follower Ritual (Law & Order Tier I, 1 Follower and 75 Bone, 5-day cooldown) for +15 Faith plus global Loyalty without leaving a corpse behind.",
+          "Pair Sacrifice of the Flesh with Belief in Sacrifice Trait: by default, Sacrifice of the Flesh (1 Follower and 75 Bone, 7-day cooldown) costs -10 Faith, but Afterlife Tier I Belief in Sacrifice Trait flips it into +20 Faith while advancing Crown weapon and curse upgrades.",
+          "Stack passive Faith Doctrines: take Law & Order Tier IV Belief in Absolution Trait (+10 Faith at the start of every day as long as Prison is empty), Possessions Tier II Sacral Architecture Trait (+5 Faith whenever a new building finishes construction, easily triggered with cheap Farm Plots, Body Pits, or Graves), and Afterlife Tier III Respect Your Elders Trait (+5 Faith per elderly Follower).",
+          "Maintain 10–15 Followers and clean base conditions: keep Hunger full, clean up waste promptly, cure sick Followers, and give daily Blessings or Inspires so higher Loyalty boosts Devotion and Sacrifice/Missionary returns without straining food production.",
+          "Clear problematic Followers without blocking dawn Faith and stockpile Bones: remove Dissenters or low-Loyalty Followers with Ascend Follower Ritual or Sacrifice of the Flesh rather than leaving them in Prison overnight when relying on Belief in Absolution, and prioritize Bone rooms in Crusades (plus Missionary runs later) so your ritual rotation never stalls."
+        ],
+        "mistakes": "Letting Cult Faith stay low until Followers turn into Dissenters who drain more Faith and steal Coins when leaving, leaving a Follower in Prison overnight while relying on Belief in Absolution Trait, triggering all Faith rituals at once instead of staggering cooldowns, or running out of Bone and Lumber reserves.",
+        "versionNote": "Aligned with Cult of the Lamb game version 1.5.26.1059 in RUNBACK's verified database (public/data/cult-of-the-lamb-rituals-1.0.0.json and cult-of-the-lamb-doctrines-1.0.0.json). Bonfire Ritual II's warmth lock applies to the Woolhaven DLC.",
+        "sources": [
+          {
+            "href": "https://store.steampowered.com/app/1313140/Cult_of_the_Lamb/",
+            "label": "Steam — Cult of the Lamb"
+          },
+          {
+            "href": "https://cult-of-the-lamb.fandom.com/wiki/Faith",
+            "label": "cult-of-the-lamb.fandom.com — Faith"
+          },
+          {
+            "href": "https://cult-of-the-lamb.fandom.com/wiki/Rituals",
+            "label": "cult-of-the-lamb.fandom.com — Rituals"
+          },
+          {
+            "href": "https://cult-of-the-lamb.fandom.com/wiki/Doctrines",
+            "label": "cult-of-the-lamb.fandom.com — Doctrines"
+          }
+        ]
       }
     ]
   },

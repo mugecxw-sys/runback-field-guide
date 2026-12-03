@@ -668,4 +668,115 @@ export const cultOfTheLambEnrichment: Record<string, Enrichment[]> = {
       ],
     },
   ],
+  'how-to-farm-faith-fast-rituals-doctrines-cult-setup': [
+    {
+      heading: 'Quick Facts',
+      columns: ['Pillar', 'Recommended Setup'],
+      rows: [
+        [
+          'Core Ritual Loop',
+          'Bonfire Ritual (+30 Faith) + Funeral (+20 Faith) + Ascend Follower Ritual (+15 Faith & global Loyalty).',
+        ],
+        [
+          'Optional Sacrifice Loop',
+          'Sacrifice of the Flesh paired with Belief in Sacrifice Trait (turns -10 Faith into +20 Faith).',
+        ],
+        [
+          'Daily Passive Faith',
+          'Belief in Absolution Trait (+10 Faith every morning when nobody is in Prison).',
+        ],
+        [
+          'On-Demand Top-Off',
+          'Sacral Architecture Trait (+5 Faith per finished building, e.g. cheap Farm Plots, Body Pits, or Graves).',
+        ],
+        [
+          'Ideal Cult Population',
+          '10–15 Followers (balances steady Devotion and sacrifice supply against food pressure).',
+        ],
+      ],
+      paragraphs: [],
+    },
+    {
+      heading: 'Best Rituals for Farming Faith',
+      paragraphs: [
+        'Stagger these four rituals by cooldown so you always have a Faith recovery button available without draining your Bone reserves.',
+      ],
+      columns: ['Ritual', 'Unlock', 'Cost', 'Effect & Cooldown', 'Why Use It'],
+      rows: [
+        [
+          'Bonfire Ritual',
+          'Starter Ritual (default)',
+          '25 Bone, 10 Lumber',
+          '+30 Faith (7-day base cooldown, halved with Ritual Cooldown Reduction; Woolhaven Bonfire Ritual II also locks Warmth at full for 1 day)',
+          'Cheap, accessible from the start, and one of your strongest early-game Faith recovery tools.',
+        ],
+        [
+          'Funeral',
+          'Afterlife Tier II (mutually exclusive with Ritual of Resurrection)',
+          '75 Bone, 5 Camellia',
+          '+20 Faith (1-day cooldown; perform on a Follower buried in a Body Pit or Crypt for more than 1 day; grave also generates Devotion)',
+          'Turns Follower deaths into a repeatable Faith gain instead of a lingering morale penalty.',
+        ],
+        [
+          'Ascend Follower Ritual',
+          'Law & Order Tier I (mutually exclusive with Murder Follower)',
+          '1 Follower, 75 Bone',
+          '+15 Faith + global Loyalty (5-day base cooldown; leaves no corpse)',
+          'Ideal for retiring low-value or aging Followers while boosting your entire cult Loyalty at the same time.',
+        ],
+        [
+          'Sacrifice of the Flesh',
+          'Darkwood story progression',
+          '1 Follower, 75 Bone',
+          '-10 Faith base, or +20 Faith with Belief in Sacrifice Trait (7-day base cooldown; advances Crown upgrades)',
+          'Great for culling unwanted or low-Loyalty Followers once Belief in Sacrifice is active.',
+        ],
+      ],
+    },
+    {
+      heading: 'Best Doctrine & Trait Synergies',
+      paragraphs: [
+        'Stacking Faith-oriented Doctrines turns routine Cult maintenance—empty Prisons, construction, aging, and sacrifices—into automatic Faith income.',
+      ],
+      columns: ['Doctrine & Tier', 'Trait / Unlock', 'Effect & Tactical Role'],
+      rows: [
+        [
+          'Afterlife (Tier I)',
+          'Belief in Sacrifice Trait',
+          'Grants +20 Faith whenever a Cult member is sacrificed, flipping Sacrifice of the Flesh into a net Faith gain and adding extra value to Ascend Follower Ritual.',
+        ],
+        [
+          'Law & Order (Tier IV)',
+          'Belief in Absolution Trait',
+          'Grants +10 Faith at the start of every day as long as nobody is in Prison. Keep your Prison empty at dawn for steady passive Faith.',
+        ],
+        [
+          'Possessions (Tier II)',
+          'Sacral Architecture Trait',
+          'Grants +5 Faith whenever a new building finishes construction. Cheap structures such as Farm Plots, Body Pits, or Graves let you top off Faith quickly.',
+        ],
+        [
+          'Afterlife (Tier III)',
+          'Respect Your Elders Trait',
+          'Grants +5 Faith for every elderly Follower in your Cult, turning aging members into a small Faith buffer instead of a liability.',
+        ],
+      ],
+    },
+    {
+      heading: 'Follower Management Tips',
+      paragraphs: [
+        'Maintain High Loyalty & Base Conditions: Keep Hunger full, clean up waste promptly, cure sick Followers, and give daily Blessings or Inspires. Higher Loyalty accelerates Devotion generation and improves Sacrifice and Missionary returns, while clean, well-fed Followers prevent sudden Faith drops.',
+        'Keep Population Around 10–15 Followers: Too many Followers strain food production and cause cascading Hunger and Faith penalties; too few slows down Devotion and makes sacrificing Followers harder to sustain.',
+        'Clear Out Problematic Followers: If a Follower becomes a Dissenter or sits at very low Loyalty, remove them with Ascend Follower Ritual or Sacrifice of the Flesh (with Belief in Sacrifice) rather than leaving them in Prison overnight if you rely on Belief in Absolution.',
+      ],
+    },
+    {
+      heading: 'Key Things to Watch Out For',
+      paragraphs: [
+        'Stagger Your Ritual Cooldowns: Rotate Bonfire Ritual (7-day base cooldown), Ascend Follower Ritual (5-day base cooldown), Sacrifice of the Flesh (7-day base cooldown), and Funeral (1-day cooldown) so you never get caught without a Faith button during an emergency.',
+        'Stockpile Bone & Lumber: Bone fuels every core ritual in this loop. Prioritize Bone rooms during Crusades (and Missionary Bone runs later on) so your rotation never stalls.',
+        'Do Not Let Faith Stay Low: When Cult Faith drops too low, Followers turn into Dissenters who drain even more Faith and eventually leave the cult while stealing a chunk of your Coins. Use a ritual or Sermon immediately when Faith dips into the danger zone.',
+      ],
+    },
+  ],
 };

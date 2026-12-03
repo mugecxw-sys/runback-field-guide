@@ -76,7 +76,7 @@ export const gameLibraries: GameLibrary[] = [
     version: 'Source-backed guides · December 2026',
     description: 'Build a reliable cult loop across followers, rituals, resources, and Woolhaven.',
     status: 'LIVE',
-    guideCount: 11,
+    guideCount: 12,
     categories: ['Start', 'Followers', 'Woolhaven', 'Rituals', 'Base', 'Resources', 'Troubleshooting'],
     sourceHref: 'https://store.steampowered.com/app/1313140/Cult_of_the_Lamb/',
   },
