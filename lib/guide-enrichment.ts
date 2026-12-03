@@ -779,4 +779,111 @@ export const cultOfTheLambEnrichment: Record<string, Enrichment[]> = {
       ],
     },
   ],
+  'early-game-stalls-devotion-bosses-resources-faq': [
+    {
+      heading: 'Quick Facts',
+      columns: ['Early-Game Stall', 'Verified Fix'],
+      rows: [
+        [
+          'Opening Base Order',
+          'Build Sleeping Bags and Cooking Fire before rapid recruiting; build Temple after your first Crusade for daily Sermons (+10 Faith).',
+        ],
+        [
+          'Devotion Acceleration',
+          'Unlock Shrine upgrades, Tabernacle, and Offering Statue early; pair Faithful Followers / Faithful Trait (+15% Devotion) with Ritual of Enlightenment (+20% Devotion for 3 days).',
+        ],
+        [
+          'Boss Survivability',
+          'Stack Vampiric weapons, healing Tarot Cards (Soul Snatcher, Fortune\'s Blessing), or The Deal; unlock Resurrection Crown Ability at the Temple Altar with Heart of a Heretic.',
+        ],
+        [
+          'Lumber & Stone Shortages',
+          'Pick Crusade material nodes, build Lumberyard, Stone Mine, and multiple Offering Statues, and run Missionary expeditions.',
+        ],
+        [
+          'Natural Burial Clarification',
+          'Afterlife Doctrine Return to the Earth (Natural Burial) converts corpses into Fertiliser for Farm Plots—not Lumber or Stone.',
+        ],
+      ],
+      paragraphs: [],
+    },
+    {
+      heading: 'The Core Loop: Why Players Stall Mid-Game',
+      paragraphs: [
+        'Cult of the Lamb binds roguelike dungeon crawling and cult management into one shared economy. Crusades supply the Resources, Followers, Bones, Commandment Stones, and Bishop progression required to expand your base and declare new Doctrines.',
+        'In return, Cult Management generates Devotion at your Shrine to unlock Divine Inspiration buildings, plus daily Sermons and Demonic Summoning buffs that directly increase your combat power. Staying at base forever starves you of Bones, seeds, and recruits; chaining Crusades without tending your base collapses Faith, creates Dissenters, and leaves you under-upgraded for Bishop fights.',
+      ],
+    },
+    {
+      heading: 'Devotion, Faith & Doctrine Priorities',
+      paragraphs: [
+        'Survival comes before rapid expansion: place Sleeping Bags for every Follower and build a Cooking Fire first so nobody starves or collapses from exhaustion. Deliver one Sermon per day (+10 Faith and Crown upgrade progress), Bless or Inspire Followers to build Loyalty, and balance Shrine worshippers against resource station workers based on your immediate bottleneck.',
+        'If Faith drops low and a Follower turns into a Dissenter, lock them in Prison to re-educate them—or remove low-value Followers cleanly with Ascend Follower Ritual or Sacrifice of the Flesh (ideally paired with Belief in Sacrifice Trait).',
+      ],
+      columns: ['Doctrine / Unlock', 'Tree & Tier', 'Verified Effect & Best Use'],
+      rows: [
+        [
+          'Extort Tithes',
+          'Possessions Tier I',
+          'Collect Coins from a Follower once per day for steady early-game spending.',
+        ],
+        [
+          'Devotee Trait',
+          'Possessions Tier II',
+          'Grants bonus Faith when delivering a Sermon—pair with daily Sermons to stabilize Cult morale.',
+        ],
+        [
+          'Ritual of Enlightenment',
+          'Work & Worship Tier II',
+          'Increases Devotion generation speed at your Shrine by +20% for 3 days.',
+        ],
+        [
+          'Faithful Trait',
+          'Work & Worship Tier III',
+          'All Cult members generate Devotion +15% faster.',
+        ],
+        [
+          'Belief in Sacrifice Trait',
+          'Afterlife Tier I',
+          'Grants +20 Faith whenever a Follower is sacrificed, turning Sacrifice of the Flesh into a positive Faith loop.',
+        ],
+      ],
+    },
+    {
+      heading: 'Boss & Crusade Synergies: Weapons, Curses & Tarot Cards',
+      paragraphs: [
+        'Because Weapons, Curses, Relics, and Tarot Cards are randomized on each Crusade, adapting to strong synergies beats forcing one rigid loadout. Against heavy-hitting Bishops like Heket (Anura) and Shamura (Silk Cradle), dodge through attacks instead of finishing full melee combos—take 1–2 safe hits per opening, weave in Curses while repositioning, and save your Relic active for high-pressure phases or add clears.',
+      ],
+      columns: ['Playstyle / Goal', 'Key Weapons, Curses or Cards', 'Exact Effect / Synergy'],
+      rows: [
+        [
+          'Melee Sustain',
+          'Vampiric Sword / Vampiric Axe + Soul Snatcher + Fortune\'s Blessing',
+          'Vampiric weapons heal directly; Soul Snatcher gives a 10% chance to heal on kill, and Fortune\'s Blessing doubles healing received.',
+        ],
+        [
+          'Melee DPS',
+          'Master of the Art + Divine Strength',
+          '1.2x overall weapon damage paired with 1.25x attack rate.',
+        ],
+        [
+          'Ranged / Curse Loop',
+          'Ambrosia + Fervour\'s Harvest + Fervour\'s Host + Blunderbuss',
+          '1.25x Curse damage, 2x enemy Fervour drops, full Fervour refill on entering every combat room, plus Sins of the Flesh Blunderbuss burst.',
+        ],
+        [
+          'Revive Insurance',
+          'The Deal + Resurrection Crown Ability',
+          'The Deal resurrects you once with 1 Red Heart; the Resurrection Crown Ability (unlocked at the Temple Altar using Heart of a Heretic) sacrifices a Follower to revive mid-Crusade.',
+        ],
+      ],
+    },
+    {
+      heading: 'Fixing Lumber & Stone Shortages (Automation & Natural Burial)',
+      paragraphs: [
+        'Manual chopping and mining cannot keep up once mid-game buildings unlock. Pick Lumber or Stone rooms on Crusade branches whenever a base upgrade is blocked, unlock Lumberyard and Stone Mine via Divine Inspiration for daily Follower gathering, and place multiple Offering Statues for passive deliveries of Lumber, Stone, Wooden Planks, Stone Blocks, and food.',
+        'Once your Missionary is built, send high-level Followers out specifically for Lumber, Stone, or Bones. Also note that the Afterlife Tier IV Doctrine Return to the Earth (Natural Burial) converts corpses into Fertiliser for your Farm Plots—not Lumber or Stone.',
+      ],
+    },
+  ],
 };

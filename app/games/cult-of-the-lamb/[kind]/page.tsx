@@ -34,7 +34,8 @@ function findArticle(slug: string) {
   return library && article ? { library, article } : null;
 }
 
-function articleType(category: string) {
+function articleType(category: string, slug = '') {
+  if (/faq/i.test(category) || /faq/i.test(slug)) return 'faq' as const;
   if (/boss/i.test(category)) return 'boss' as const;
   if (/build/i.test(category)) return 'build' as const;
   if (/location|collectible|route/i.test(category)) return 'location' as const;
@@ -140,7 +141,7 @@ export default async function CultOfTheLambSegmentPage({ params }: Props) {
         modified={article.updatedAt}
         related={related}
         extra={cultOfTheLambEnrichment[article.slug] ?? []}
-        articleType={articleType(article.category)}
+        articleType={articleType(article.category, article.slug)}
       />
     );
   }

@@ -578,6 +578,40 @@
             "label": "cult-of-the-lamb.fandom.com — Doctrines"
           }
         ]
+      },
+      {
+        "id": "P0-13",
+        "slug": "early-game-stalls-devotion-bosses-resources-faq",
+        "title": "Progression & FAQ guide: fixing early-game stalls, Devotion, bosses & resources",
+        "category": "Troubleshooting",
+        "publishedAt": "2026-12-03T02:00:00.000Z",
+        "answer": "Cult of the Lamb binds Crusade combat and Cult management into one feedback loop. Prioritize Sleeping Bags, Cooking Fire, Temple, and Shrine Devotion before rapid recruitment; pair Faithful Followers and Ritual of Enlightenment for Devotion; build around randomized Weapons, Curses, and Tarot Card synergies for Bishop fights; and automate Lumber and Stone early via Lumberyards, Stone Mines, Offering Statues, and the Missionary.",
+        "steps": [
+          "Why do players stall mid-game in Cult of the Lamb? Crusades and Cult management feed each other directly. Staying at base stalls Bone, seed, Commandment Stone, and recruit progression, while chaining Crusades without tending base Faith causes Followers to become Dissenters and leaves you under-upgraded for Bishop fights.",
+          "How do I farm Devotion steadily without losing Followers? Build Sleeping Bags and a Cooking Fire before recruiting aggressively, then construct your Temple after your first Crusade for daily Sermons (+10 Faith and Crown progress). Unlock Shrine capacity, Tabernacle, and Offering Statue early via Divine Inspiration, pair Faithful Followers (or Work & Worship Tier III Faithful Trait) with Ritual of Enlightenment (Work & Worship Tier II) for faster Devotion, and resolve Dissenters via Prison re-education, Ascend Follower Ritual, or Sacrifice of the Flesh.",
+          "Stuck on Crusade bosses? Build around randomized Weapons, Curses, and Tarot Cards rather than forcing one setup. For melee sustain, look for Vampiric weapons (Vampiric Sword, Vampiric Axe) and healing Tarot Cards like Soul Snatcher (10% healing chance on kill) and Fortune's Blessing (double healing) alongside Master of the Art (1.2x weapon damage) and Divine Strength (1.25x attack rate). For ranged or Curse play, pair Ambrosia (1.25x Curse damage), Fervour's Harvest (2x Fervour drops), and Fervour's Host (full Fervour per combat room), or unlock Blunderbuss variants. Watch for The Deal Tarot Card or unlock the Resurrection Crown Ability at the Temple Altar with Heart of a Heretic, and dodge through Heket and Shamura combos instead of over-committing.",
+          "Always short on Lumber and Stone? Stop relying solely on manual chopping and mining. Prioritize Lumber and Stone rooms on Crusade branches when a base upgrade is blocked, unlock Lumberyard, Stone Mine, and multiple Offering Statues via Divine Inspiration for passive deliveries, and send high-level Followers on Missionary expeditions for Lumber, Stone, or Bones. Note that Return to the Earth (Natural Burial) converts corpses into Fertiliser for Farm Plots—not Lumber or Stone."
+        ],
+        "mistakes": "Recruiting Followers faster than Sleeping Bags and the Cooking Fire can support, staying at base without pushing Crusades for Bones and Commandment Stones, mistaking Devotee Trait (bonus Faith on Sermons) for a Devotion speed trait, or expecting Natural Burial to produce Lumber or Stone instead of Fertiliser.",
+        "versionNote": "Aligned with Cult of the Lamb game version 1.5.26.1059 in RUNBACK's verified database (public/data/cult-of-the-lamb-doctrines-1.0.0.json, tarot-1.0.0.json, weapons-1.0.0.json, structures-1.0.0.json, and items-1.0.0.json). Blunderbuss weapons require Sins of the Flesh progression.",
+        "sources": [
+          {
+            "href": "https://store.steampowered.com/app/1313140/Cult_of_the_Lamb/",
+            "label": "Steam — Cult of the Lamb"
+          },
+          {
+            "href": "https://cult-of-the-lamb.fandom.com/wiki/Divine_Inspiration",
+            "label": "cult-of-the-lamb.fandom.com — Divine Inspiration"
+          },
+          {
+            "href": "https://cult-of-the-lamb.fandom.com/wiki/Tarot_Cards",
+            "label": "cult-of-the-lamb.fandom.com — Tarot Cards"
+          },
+          {
+            "href": "https://cult-of-the-lamb.fandom.com/wiki/Doctrines",
+            "label": "cult-of-the-lamb.fandom.com — Doctrines"
+          }
+        ]
       }
     ]
   },
