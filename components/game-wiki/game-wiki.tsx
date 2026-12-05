@@ -1,5 +1,6 @@
-import type { ReactNode } from 'react';
+import { Fragment, type ReactNode } from 'react';
 import Image from 'next/image';
+import { ChevronDown } from 'lucide-react';
 import { GameDisclosure } from '@/components/game-disclosure';
 import { SiteFooterLinks } from '@/components/site-footer-links';
 
@@ -9,7 +10,41 @@ export type GameWikiLink = {
   description?: string;
   count?: string;
   backgroundImage?: string;
+  subLinks?: { href: string; label: string }[];
 };
+
+type NavigationLink = GameWikiLink & { nested: boolean };
+
+function NavigationLinks({ links, renderLink, collapsibleSubLinks, activeHref }: {
+  links: GameWikiLink[];
+  renderLink: (item: NavigationLink) => ReactNode;
+  collapsibleSubLinks?: boolean;
+  activeHref: string;
+}) {
+  return links.map((item) => {
+    const parent = renderLink({ ...item, nested: false });
+    const children = item.subLinks?.map((child) => renderLink({ ...child, nested: true }));
+
+    if (collapsibleSubLinks && children?.length) {
+      return (
+        <div key={item.href} className="relative [&_a]:block [&>a]:pr-11">
+          {parent}
+          <details className="group" open={item.href === activeHref || item.subLinks?.some(({ href }) => href === activeHref)}>
+            <summary
+              aria-label={`${item.label} submenu`}
+              className="absolute right-0 top-0 grid h-9 w-11 cursor-pointer list-none place-items-center text-[var(--secondary)] hover:text-[var(--heading)] focus-visible:outline focus-visible:outline-2 focus-visible:outline-[var(--orange-text)] [&::-webkit-details-marker]:hidden"
+            >
+              <ChevronDown size={15} aria-hidden="true" className="group-open:rotate-180" />
+            </summary>
+            <div>{children}</div>
+          </details>
+        </div>
+      );
+    }
+
+    return <Fragment key={item.href}>{parent}{children}</Fragment>;
+  });
+}
 
 export type GameWikiNavigationSection = {
   label: string;
@@ -24,6 +59,8 @@ export type GameWikiConfig = {
   navigationSections: GameWikiNavigationSection[];
   officialHref?: string;
   showAboutLink?: boolean;
+  singleColumnMobileNav?: boolean;
+  collapsibleSubLinks?: boolean;
   relatedLabel?: string;
 };
 
@@ -60,13 +97,14 @@ function NavigationGroups({ groups, activeHref }: { groups: NonNullable<GameWiki
 }
 
 export function GameWikiSidebar({ config, activeHref }: { config: GameWikiConfig; activeHref: string }) {
-  const link = (item: GameWikiLink) => {
+  const link = (item: NavigationLink) => {
     const active = item.href === activeHref;
     return (
       <a
         key={item.href}
         href={item.href}
         aria-current={active ? 'page' : undefined}
+        style={item.nested ? { marginLeft: '0.75rem' } : undefined}
         className={`block border-l-2 px-3 py-2 text-sm transition-colors focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--orange-text)] ${
           active
             ? 'border-[var(--orange)] bg-[var(--orange)]/10 font-semibold text-[var(--heading)]'
@@ -81,12 +119,19 @@ export function GameWikiSidebar({ config, activeHref }: { config: GameWikiConfig
     <nav aria-label={`${config.gameName} navigation`} className="text-[var(--text)]">
       <p className="font-serif text-lg font-semibold tracking-wide text-[var(--heading)]">{config.gameName}</p>
       <p className="mt-1 text-xs text-[var(--gold-muted)]">{config.version}</p>
-      {config.navigationSections.map((section) => (
-        <details key={section.label} open data-navigation-section={section.label}>
-          <summary className="mb-2 mt-6 cursor-pointer text-[11px] font-bold tracking-[0.18em] text-[var(--gold)]">{section.label}</summary>
-          {section.groups ? <NavigationGroups groups={section.groups} activeHref={activeHref} /> : <div>{section.links.map(link)}</div>}
-        </details>
-      ))}
+      {config.navigationSections.map((section) => {
+        const links = section.groups
+          ? <NavigationGroups groups={section.groups} activeHref={activeHref} />
+          : <div><NavigationLinks links={section.links} renderLink={link} collapsibleSubLinks={config.collapsibleSubLinks} activeHref={activeHref} /></div>;
+        return section.label ? (
+          <details key={section.label} open data-navigation-section={section.label}>
+            <summary className="mb-2 mt-6 cursor-pointer text-[11px] font-bold tracking-[0.18em] text-[var(--gold)]">{section.label}</summary>
+            {links}
+          </details>
+        ) : (
+          <div key={section.links[0]?.href} className="mt-5" data-navigation-section="primary">{links}</div>
+        );
+      })}
       {(config.officialHref || config.showAboutLink !== false) && <SectionLabel>MORE</SectionLabel>}
       {config.officialHref && (
         <a
@@ -114,17 +159,18 @@ export function GameWikiMobileNav({ config, activeHref }: { config: GameWikiConf
         <span>{config.gameName}</span>
         <span className="text-xs font-medium tracking-wide text-[var(--gold-label)]">Browse {config.gameName}</span>
       </summary>
-      <nav aria-label={`${config.gameName} navigation`} className="grid border-t border-[var(--neutral-edge)]/10 p-2 sm:grid-cols-2">
-        {grouped ? config.navigationSections.map((section) => <div key={section.label} data-navigation-section={section.label} className="sm:col-span-2"><SectionLabel>{section.label}</SectionLabel>{section.groups ? <NavigationGroups groups={section.groups} activeHref={activeHref} /> : section.links.map((item) => <a key={item.href} href={item.href} aria-current={item.href === activeHref ? 'page' : undefined} className="block px-3 py-2 text-sm text-[var(--secondary)] hover:text-[var(--heading)] focus-visible:outline focus-visible:outline-2 focus-visible:outline-[var(--orange-text)]">{item.label}</a>)}</div>) : links.map((item) => (
+      <nav aria-label={`${config.gameName} navigation`} className={`grid border-t border-[var(--neutral-edge)]/10 p-2 ${config.singleColumnMobileNav ? '' : 'sm:grid-cols-2'}`}>
+        {grouped ? config.navigationSections.map((section) => <div key={section.label} data-navigation-section={section.label} className="sm:col-span-2"><SectionLabel>{section.label}</SectionLabel>{section.groups ? <NavigationGroups groups={section.groups} activeHref={activeHref} /> : section.links.map((item) => <a key={item.href} href={item.href} aria-current={item.href === activeHref ? 'page' : undefined} className="block px-3 py-2 text-sm text-[var(--secondary)] hover:text-[var(--heading)] focus-visible:outline focus-visible:outline-2 focus-visible:outline-[var(--orange-text)]">{item.label}</a>)}</div>) : <NavigationLinks links={links} collapsibleSubLinks={config.collapsibleSubLinks} activeHref={activeHref} renderLink={(item) => (
           <a
             key={item.href}
             href={item.href}
             aria-current={item.href === activeHref ? 'page' : undefined}
+            style={item.nested ? { paddingLeft: '1.5rem', gridColumn: '1 / -1' } : undefined}
             className={`px-3 py-2 text-sm focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--orange-text)] ${item.href === activeHref ? 'bg-[var(--orange)]/10 font-semibold text-[var(--heading)]' : 'text-[var(--secondary)] hover:bg-[var(--neutral-wash)]/[0.04] hover:text-[var(--heading)]'}`}
           >
             {item.label}
           </a>
-        ))}
+        )} />}
       </nav>
     </details>
   );
@@ -223,9 +269,9 @@ export function GameShell({ config, activeHref, children, breadcrumb, rightRail 
   );
 }
 
-export function GameWikiShell({ config, activeHref, children }: { config: GameWikiConfig; activeHref: string; children: ReactNode }) {
+export function GameWikiShell({ config, activeHref, children, breadcrumb }: { config: GameWikiConfig; activeHref: string; children: ReactNode; breadcrumb?: ReactNode }) {
   return (
-    <GameShell config={config} activeHref={activeHref} rightRail={<><AdSlot variant="box" /><ContactRail /></>}>
+    <GameShell config={config} activeHref={activeHref} breadcrumb={breadcrumb} rightRail={<><AdSlot variant="box" /><ContactRail /></>}>
       {children}
     </GameShell>
   );

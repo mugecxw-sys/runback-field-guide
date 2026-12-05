@@ -1,0 +1,244 @@
+{
+  "game": "dungeonbound",
+  "kind": "encounters",
+  "label": "Encounters",
+  "version": "1.0.0",
+  "gameVersion": "1.0.25",
+  "verifiedAt": "2026-12-04",
+  "count": 6,
+  "statLabels": {},
+  "sourceFiles": [
+    "data/encounters.json"
+  ],
+  "role": "content",
+  "entities": [
+    {
+      "id": "dungeonbound:encounters:single-basic-2-encounter",
+      "game": "dungeonbound",
+      "kind": "encounters",
+      "slug": "single-basic-2-encounter",
+      "name": "single_basic_2_encounter",
+      "gameVersion": "1.0.25",
+      "verifiedAt": "2026-12-04",
+      "provenance": {
+        "file": "data/encounters.json",
+        "row": ".godot/exported/133200997/export-198bc8965656138947f8c2a15e258410-single_basic_2_encounter.res"
+      },
+      "sourceData": {
+        "data_id": "single_basic_2_encounter",
+        "name_en": null,
+        "name_zh": null,
+        "icon_id": null,
+        "script": "res://scripts/resources/encounter.gd",
+        "enemies": [
+          {
+            "__object__": "external_index",
+            "index": 2
+          }
+        ],
+        "reward_amount": 5,
+        "champion": null,
+        "metadata/_custom_type_script": "uid://fwec5ns12v04",
+        "value_parsed": null,
+        "unit": null,
+        "scale": 1,
+        "source_file": "res://resources/encounters/level_1/single_basic_2_encounter.tres",
+        "source_locator": ".godot/exported/133200997/export-198bc8965656138947f8c2a15e258410-single_basic_2_encounter.res",
+        "version": "1.0.25",
+        "note": "encounter composition resources; no icon field on this resource; icon_id is null; encounter composition resource; enemies referenced as res:// paths"
+      }
+    },
+    {
+      "id": "dungeonbound:encounters:single-basic-duel-zombie-encounter",
+      "game": "dungeonbound",
+      "kind": "encounters",
+      "slug": "single-basic-duel-zombie-encounter",
+      "name": "single_basic_duel_zombie_encounter",
+      "gameVersion": "1.0.25",
+      "verifiedAt": "2026-12-04",
+      "provenance": {
+        "file": "data/encounters.json",
+        "row": ".godot/exported/133200997/export-f280b0ab18531bc3b61aaa8560711aef-single_basic_duel_zombie_encounter.res"
+      },
+      "sourceData": {
+        "data_id": "single_basic_duel_zombie_encounter",
+        "name_en": null,
+        "name_zh": null,
+        "icon_id": null,
+        "script": "res://scripts/resources/encounter.gd",
+        "enemies": [
+          {
+            "__object__": "external_index",
+            "index": 2
+          },
+          {
+            "__object__": "external_index",
+            "index": 3
+          }
+        ],
+        "reward_amount": 5,
+        "champion": null,
+        "metadata/_custom_type_script": "uid://fwec5ns12v04",
+        "value_parsed": null,
+        "unit": null,
+        "scale": 1,
+        "source_file": "res://resources/encounters/level_1/single_basic_duel_zombie_encounter.tres",
+        "source_locator": ".godot/exported/133200997/export-f280b0ab18531bc3b61aaa8560711aef-single_basic_duel_zombie_encounter.res",
+        "version": "1.0.25",
+        "note": "encounter composition resources; no icon field on this resource; icon_id is null; encounter composition resource; enemies referenced as res:// paths"
+      }
+    },
+    {
+      "id": "dungeonbound:encounters:single-basic-encounter",
+      "game": "dungeonbound",
+      "kind": "encounters",
+      "slug": "single-basic-encounter",
+      "name": "single_basic_encounter",
+      "gameVersion": "1.0.25",
+      "verifiedAt": "2026-12-04",
+      "provenance": {
+        "file": "data/encounters.json",
+        "row": ".godot/exported/133200997/export-8653f19fd3b44af8b4d34e38e071a64f-single_basic_encounter.res"
+      },
+      "sourceData": {
+        "data_id": "single_basic_encounter",
+        "name_en": null,
+        "name_zh": null,
+        "icon_id": null,
+        "script": "res://scripts/resources/encounter.gd",
+        "enemies": [
+          {
+            "__object__": "external_index",
+            "index": 2
+          }
+        ],
+        "reward_amount": 5,
+        "champion": null,
+        "metadata/_custom_type_script": "uid://fwec5ns12v04",
+        "value_parsed": null,
+        "unit": null,
+        "scale": 1,
+        "source_file": "res://resources/encounters/level_1/single_basic_encounter.tres",
+        "source_locator": ".godot/exported/133200997/export-8653f19fd3b44af8b4d34e38e071a64f-single_basic_encounter.res",
+        "version": "1.0.25",
+        "note": "encounter composition resources; no icon field on this resource; icon_id is null; encounter composition resource; enemies referenced as res:// paths"
+      }
+    },
+    {
+      "id": "dungeonbound:encounters:single-basic-group-encounter",
+      "game": "dungeonbound",
+      "kind": "encounters",
+      "slug": "single-basic-group-encounter",
+      "name": "single_basic_group_encounter",
+      "gameVersion": "1.0.25",
+      "verifiedAt": "2026-12-04",
+      "provenance": {
+        "file": "data/encounters.json",
+        "row": ".godot/exported/133200997/export-0e88d03eab1b66b7922f451e17e5049b-single_basic_group_encounter.res"
+      },
+      "sourceData": {
+        "data_id": "single_basic_group_encounter",
+        "name_en": null,
+        "name_zh": null,
+        "icon_id": null,
+        "script": "res://scripts/resources/encounter.gd",
+        "enemies": [
+          {
+            "__object__": "external_index",
+            "index": 2
+          },
+          {
+            "__object__": "external_index",
+            "index": 2
+          }
+        ],
+        "rarity": 1,
+        "reward_amount": 5,
+        "champion": null,
+        "metadata/_custom_type_script": "uid://fwec5ns12v04",
+        "value_parsed": null,
+        "unit": null,
+        "scale": 1,
+        "source_file": "res://resources/encounters/level_1/single_basic_group_encounter.tres",
+        "source_locator": ".godot/exported/133200997/export-0e88d03eab1b66b7922f451e17e5049b-single_basic_group_encounter.res",
+        "version": "1.0.25",
+        "note": "encounter composition resources; no icon field on this resource; icon_id is null; encounter composition resource; enemies referenced as res:// paths"
+      },
+      "rarity": 1
+    },
+    {
+      "id": "dungeonbound:encounters:single-basic-med-encounter",
+      "game": "dungeonbound",
+      "kind": "encounters",
+      "slug": "single-basic-med-encounter",
+      "name": "single_basic_med_encounter",
+      "gameVersion": "1.0.25",
+      "verifiedAt": "2026-12-04",
+      "provenance": {
+        "file": "data/encounters.json",
+        "row": ".godot/exported/133200997/export-f669c73fefe2422c6d1b098e008b0e4b-single_basic_med_encounter.res"
+      },
+      "sourceData": {
+        "data_id": "single_basic_med_encounter",
+        "name_en": null,
+        "name_zh": null,
+        "icon_id": null,
+        "script": "res://scripts/resources/encounter.gd",
+        "enemies": [
+          {
+            "__object__": "external_index",
+            "index": 2
+          }
+        ],
+        "rarity": 1,
+        "reward_amount": 5,
+        "champion": null,
+        "metadata/_custom_type_script": "uid://fwec5ns12v04",
+        "value_parsed": null,
+        "unit": null,
+        "scale": 1,
+        "source_file": "res://resources/encounters/level_1/single_basic_med_encounter.tres",
+        "source_locator": ".godot/exported/133200997/export-f669c73fefe2422c6d1b098e008b0e4b-single_basic_med_encounter.res",
+        "version": "1.0.25",
+        "note": "encounter composition resources; no icon field on this resource; icon_id is null; encounter composition resource; enemies referenced as res:// paths"
+      },
+      "rarity": 1
+    },
+    {
+      "id": "dungeonbound:encounters:single-basic-zombie-encounter",
+      "game": "dungeonbound",
+      "kind": "encounters",
+      "slug": "single-basic-zombie-encounter",
+      "name": "single_basic_zombie_encounter",
+      "gameVersion": "1.0.25",
+      "verifiedAt": "2026-12-04",
+      "provenance": {
+        "file": "data/encounters.json",
+        "row": ".godot/exported/133200997/export-0f8ea5bf6c4da745812a97a7c38e24a8-single_basic_zombie_encounter.res"
+      },
+      "sourceData": {
+        "data_id": "single_basic_zombie_encounter",
+        "name_en": null,
+        "name_zh": null,
+        "icon_id": null,
+        "script": "res://scripts/resources/encounter.gd",
+        "enemies": [
+          {
+            "__object__": "external_index",
+            "index": 2
+          }
+        ],
+        "reward_amount": 5,
+        "champion": null,
+        "metadata/_custom_type_script": "uid://fwec5ns12v04",
+        "value_parsed": null,
+        "unit": null,
+        "scale": 1,
+        "source_file": "res://resources/encounters/level_1/single_basic_zombie_encounter.tres",
+        "source_locator": ".godot/exported/133200997/export-0f8ea5bf6c4da745812a97a7c38e24a8-single_basic_zombie_encounter.res",
+        "version": "1.0.25",
+        "note": "encounter composition resources; no icon field on this resource; icon_id is null; encounter composition resource; enemies referenced as res:// paths"
+      }
+    }
+  ]
+}

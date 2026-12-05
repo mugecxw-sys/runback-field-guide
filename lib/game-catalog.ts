@@ -15,6 +15,18 @@ export type GameLibrary = {
 
 export const gameLibraries: GameLibrary[] = [
   {
+    slug: 'dungeonbound',
+    title: 'Dungeonbound',
+    type: 'Inventory roguelike autobattler',
+    version: 'Patch 1.0.25',
+    description: 'Arrange gear on your inventory grid, fuse equipment at the forge, and build around your hero.',
+    status: 'LIVE',
+    guideCount: 0,
+    contentLabel: 'Wiki reference',
+    categories: ['Items', 'Forge', 'Heroes', 'Enemies'],
+    sourceHref: 'https://store.steampowered.com/app/5200620/Dungeonbound/',
+  },
+  {
     slug: '9-kings',
     title: '9 Kings',
     type: 'Kingdom Roguelike',

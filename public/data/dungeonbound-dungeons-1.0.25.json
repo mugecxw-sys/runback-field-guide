@@ -1,0 +1,433 @@
+{
+  "game": "dungeonbound",
+  "kind": "dungeons",
+  "label": "Dungeons",
+  "version": "1.0.0",
+  "gameVersion": "1.0.25",
+  "verifiedAt": "2026-12-04",
+  "count": 8,
+  "statLabels": {},
+  "sourceFiles": [
+    "data/dungeons.json"
+  ],
+  "role": "content",
+  "entities": [
+    {
+      "id": "dungeonbound:dungeons:dungeon-1",
+      "game": "dungeonbound",
+      "kind": "dungeons",
+      "slug": "dungeon-1",
+      "name": "The Mudking Warrens",
+      "gameVersion": "1.0.25",
+      "verifiedAt": "2026-12-04",
+      "provenance": {
+        "file": "data/dungeons.json",
+        "row": "line 408"
+      },
+      "sourceData": {
+        "data_id": "dungeon_1",
+        "name_en": "The Mudking Warrens",
+        "floor_count": 5,
+        "min_squad": 1,
+        "max_squad": 2,
+        "min_waves": 3,
+        "max_waves": 4,
+        "theme": "goblinoid",
+        "stat_scale_base": 1.0,
+        "icon_path": "res://sprites/dungeons/wall_cracked.png",
+        "exclusive_item_ids": [
+          "ogrebone_club",
+          "mudking_warcrown"
+        ],
+        "elite_atk_ease": [
+          0.5,
+          0.7
+        ],
+        "squad_ease": [
+          1.0,
+          1.0,
+          0.9
+        ],
+        "magic_guest_ids": [
+          "Onmyouji",
+          "Arc mage",
+          "Float Eye"
+        ],
+        "magic_guest_chance": 0.6,
+        "magic_guest_from_floor": 5,
+        "description": "Kobolds, orcs and brutefolk. An easy first hunt through the mud.",
+        "source_file": "res://game/autoload/dungeon_db.gd",
+        "source_locator": "line 408",
+        "version": "1.0.25",
+        "note": "fields not assigned in code, engine default is used: hp_scale_base, atk_scale, stat_scale_per_floor, xp_scale",
+        "name_zh": "泥王巢穴",
+        "description_zh": "狗头人、兽人和蛮族。泥泞中轻松的首次狩猎。"
+      },
+      "nameZh": "泥王巢穴",
+      "description": "Kobolds, orcs and brutefolk. An easy first hunt through the mud.",
+      "descriptionZh": "狗头人、兽人和蛮族。泥泞中轻松的首次狩猎。"
+    },
+    {
+      "id": "dungeonbound:dungeons:dungeon-2",
+      "game": "dungeonbound",
+      "kind": "dungeons",
+      "slug": "dungeon-2",
+      "name": "The Bonevault Crypts",
+      "gameVersion": "1.0.25",
+      "verifiedAt": "2026-12-04",
+      "provenance": {
+        "file": "data/dungeons.json",
+        "row": "line 418"
+      },
+      "sourceData": {
+        "data_id": "dungeon_2",
+        "name_en": "The Bonevault Crypts",
+        "floor_count": 5,
+        "min_squad": 2,
+        "max_squad": 3,
+        "min_waves": 3,
+        "max_waves": 4,
+        "theme": "undead",
+        "stat_scale_base": 1.2,
+        "icon_path": "res://sprites/dungeons/bones.png",
+        "exclusive_item_ids": [
+          "dirgebound_codex",
+          "reapers_scythe",
+          "gravechill_band"
+        ],
+        "xp_scale": 2.0,
+        "hp_scale_base": 2.64,
+        "atk_scale": 1.3,
+        "magic_guest_ids": [
+          "Onmyouji"
+        ],
+        "magic_guest_chance": 0.35,
+        "description": "The restless dead walk here. Expect curses, cold, and things that will not stay down.",
+        "source_file": "res://game/autoload/dungeon_db.gd",
+        "source_locator": "line 418",
+        "version": "1.0.25",
+        "note": "fields not assigned in code, engine default is used: stat_scale_per_floor",
+        "name_zh": "骨窟地穴",
+        "description_zh": "不安的亡者在此游荡。小心诅咒、寒冷，以及杀不死的东西。"
+      },
+      "nameZh": "骨窟地穴",
+      "description": "The restless dead walk here. Expect curses, cold, and things that will not stay down.",
+      "descriptionZh": "不安的亡者在此游荡。小心诅咒、寒冷，以及杀不死的东西。"
+    },
+    {
+      "id": "dungeonbound:dungeons:dungeon-3",
+      "game": "dungeonbound",
+      "kind": "dungeons",
+      "slug": "dungeon-3",
+      "name": "The Chittering Deep",
+      "gameVersion": "1.0.25",
+      "verifiedAt": "2026-12-04",
+      "provenance": {
+        "file": "data/dungeons.json",
+        "row": "line 428"
+      },
+      "sourceData": {
+        "data_id": "dungeon_3",
+        "name_en": "The Chittering Deep",
+        "floor_count": 6,
+        "min_squad": 2,
+        "max_squad": 3,
+        "min_waves": 3,
+        "max_waves": 4,
+        "theme": "beast",
+        "stat_scale_base": 2.1,
+        "icon_path": "res://sprites/dungeons/brambles.png",
+        "exclusive_item_ids": [
+          "wyrmspite_fang",
+          "alpha_pelt"
+        ],
+        "hp_scale_base": 3.63,
+        "xp_scale": 3.5,
+        "magic_guest_ids": [
+          "Lich",
+          "Efreet",
+          "Undead Pope",
+          "Arc mage"
+        ],
+        "magic_guest_chance": 0.25,
+        "atk_scale": 1.55,
+        "stat_scale_per_floor": 0.2,
+        "description": "Beasts and chittering things with deep health pools. Bring sustained damage.",
+        "source_file": "res://game/autoload/dungeon_db.gd",
+        "source_locator": "line 428",
+        "version": "1.0.25",
+        "note": "",
+        "name_zh": "窸窣深渊",
+        "description_zh": "野兽与窸窣作响的生物，生命值极厚。请带上持续伤害。"
+      },
+      "nameZh": "窸窣深渊",
+      "description": "Beasts and chittering things with deep health pools. Bring sustained damage.",
+      "descriptionZh": "野兽与窸窣作响的生物，生命值极厚。请带上持续伤害。"
+    },
+    {
+      "id": "dungeonbound:dungeons:dungeon-4",
+      "game": "dungeonbound",
+      "kind": "dungeons",
+      "slug": "dungeon-4",
+      "name": "The Infernal Court",
+      "gameVersion": "1.0.25",
+      "verifiedAt": "2026-12-04",
+      "provenance": {
+        "file": "data/dungeons.json",
+        "row": "line 439"
+      },
+      "sourceData": {
+        "data_id": "dungeon_4",
+        "name_en": "The Infernal Court",
+        "floor_count": 6,
+        "min_squad": 2,
+        "max_squad": 3,
+        "min_waves": 3,
+        "max_waves": 4,
+        "theme": "demon",
+        "stat_scale_base": 3.2,
+        "icon_path": "res://sprites/dungeons/flame.png",
+        "exclusive_item_ids": [
+          "sanctified_tower_shield",
+          "hellbrand_saber"
+        ],
+        "hp_scale_base": 5.214,
+        "xp_scale": 5.5,
+        "magic_guest_ids": [
+          "Efreet",
+          "Samael",
+          "The Black Hand"
+        ],
+        "magic_guest_chance": 0.4,
+        "atk_scale": 2.2,
+        "stat_scale_per_floor": 0.2,
+        "description": "Demons and the occult. They hit hard, crit often, and burn everything.",
+        "source_file": "res://game/autoload/dungeon_db.gd",
+        "source_locator": "line 439",
+        "version": "1.0.25",
+        "note": "",
+        "name_zh": "炼狱宫廷",
+        "description_zh": "恶魔与邪术。它们攻击凶猛，频繁暴击，焚烧一切。"
+      },
+      "nameZh": "炼狱宫廷",
+      "description": "Demons and the occult. They hit hard, crit often, and burn everything.",
+      "descriptionZh": "恶魔与邪术。它们攻击凶猛，频繁暴击，焚烧一切。"
+    },
+    {
+      "id": "dungeonbound:dungeons:daily",
+      "game": "dungeonbound",
+      "kind": "dungeons",
+      "slug": "daily",
+      "name": "The Endless Delve",
+      "gameVersion": "1.0.25",
+      "verifiedAt": "2026-12-04",
+      "provenance": {
+        "file": "data/dungeons.json",
+        "row": "line 450"
+      },
+      "sourceData": {
+        "data_id": "daily",
+        "name_en": "The Endless Delve",
+        "floor_count": 999,
+        "min_squad": 1,
+        "max_squad": 3,
+        "min_waves": 3,
+        "max_waves": 4,
+        "theme": "",
+        "stat_scale_base": 1.0,
+        "stat_scale_per_floor": 0.12,
+        "hp_scale_base": 1.1,
+        "climb_power": true,
+        "daily_only": true,
+        "description": "The daily gauntlet. It does not end; you do.",
+        "source_file": "res://game/autoload/dungeon_db.gd",
+        "source_locator": "line 450",
+        "version": "1.0.25",
+        "note": "fields not assigned in code, engine default is used: atk_scale, xp_scale",
+        "name_zh": "无尽深掘",
+        "description_zh": "每日试炼。它不会结束，倒下的是你。"
+      },
+      "nameZh": "无尽深掘",
+      "description": "The daily gauntlet. It does not end; you do.",
+      "descriptionZh": "每日试炼。它不会结束，倒下的是你。"
+    },
+    {
+      "id": "dungeonbound:dungeons:dungeon-5",
+      "game": "dungeonbound",
+      "kind": "dungeons",
+      "slug": "dungeon-5",
+      "name": "The Wyrmroost",
+      "gameVersion": "1.0.25",
+      "verifiedAt": "2026-12-04",
+      "provenance": {
+        "file": "data/dungeons.json",
+        "row": "line 458"
+      },
+      "sourceData": {
+        "data_id": "dungeon_5",
+        "name_en": "The Wyrmroost",
+        "floor_count": 7,
+        "min_squad": 2,
+        "max_squad": 4,
+        "min_waves": 3,
+        "max_waves": 4,
+        "theme": "dragon",
+        "stat_scale_base": 3.8,
+        "icon_path": "res://sprites/hexagone.png",
+        "exclusive_item_ids": [
+          "winterbrand",
+          "granite_warlance",
+          "dragonscale_aegis"
+        ],
+        "hp_scale_base": 6.6000000000000005,
+        "atk_scale": 3.0,
+        "xp_scale": 9.0,
+        "description": "Dragonkind hoard the deepest halls. The final test.",
+        "source_file": "res://game/autoload/dungeon_db.gd",
+        "source_locator": "line 458",
+        "version": "1.0.25",
+        "note": "fields not assigned in code, engine default is used: stat_scale_per_floor",
+        "name_zh": "龙巢",
+        "description_zh": "龙族囤积着最深的殿堂。最终试炼。"
+      },
+      "nameZh": "龙巢",
+      "description": "Dragonkind hoard the deepest halls. The final test.",
+      "descriptionZh": "龙族囤积着最深的殿堂。最终试炼。"
+    },
+    {
+      "id": "dungeonbound:dungeons:dungeon-6",
+      "game": "dungeonbound",
+      "kind": "dungeons",
+      "slug": "dungeon-6",
+      "name": "The Void Realm",
+      "gameVersion": "1.0.25",
+      "verifiedAt": "2026-12-04",
+      "provenance": {
+        "file": "data/dungeons.json",
+        "row": "line 466"
+      },
+      "sourceData": {
+        "data_id": "dungeon_6",
+        "name_en": "The Void Realm",
+        "floor_count": 999,
+        "min_squad": 2,
+        "max_squad": 3,
+        "min_waves": 3,
+        "max_waves": 4,
+        "theme": "",
+        "endless": true,
+        "stat_scale_base": 6.0,
+        "stat_scale_per_floor": 0.2,
+        "hp_scale_base": 2.75,
+        "xp_scale": 20.0,
+        "fog_color": "Color(0.38, 0.26, 0.55)",
+        "ambient_color": "Color(0.62, 0.42, 0.95)",
+        "icon_path": "res://sprites/space.png",
+        "description": "Every horror of the deep, sharpened past the Wyrmroost and sharpening with every floor. It does not end.",
+        "source_file": "res://game/autoload/dungeon_db.gd",
+        "source_locator": "line 466",
+        "version": "1.0.25",
+        "note": "fields not assigned in code, engine default is used: atk_scale",
+        "name_zh": "虚空领域",
+        "description_zh": "深渊中的一切恐怖，比龙巢更凶残，且每层都在变强。它永无尽头。"
+      },
+      "nameZh": "虚空领域",
+      "description": "Every horror of the deep, sharpened past the Wyrmroost and sharpening with every floor. It does not end.",
+      "descriptionZh": "深渊中的一切恐怖，比龙巢更凶残，且每层都在变强。它永无尽头。"
+    },
+    {
+      "id": "dungeonbound:dungeons:dungeon-hollow",
+      "game": "dungeonbound",
+      "kind": "dungeons",
+      "slug": "dungeon-hollow",
+      "name": "The Hollow Patch",
+      "gameVersion": "1.0.25",
+      "verifiedAt": "2026-12-04",
+      "provenance": {
+        "file": "data/dungeons.json",
+        "row": "line 478"
+      },
+      "sourceData": {
+        "data_id": "dungeon_hollow",
+        "name_en": "The Hollow Patch",
+        "floor_count": 8,
+        "min_squad": 1,
+        "max_squad": 3,
+        "min_waves": 3,
+        "max_waves": 4,
+        "only_character": "pumpkin",
+        "enemy_ids": [
+          "Smoke Ghost C",
+          "SkeletonEtherial F",
+          "Scarecrow B",
+          "Little Witch",
+          "Samantha C",
+          "Namtar A",
+          "Devilkin Brute D",
+          "Paladin Cursed A",
+          "Jack o Lantern",
+          "Sargatanas G",
+          "Lord Chaos C",
+          "Inquisitor A",
+          "Chernovog A",
+          "Cenobite A",
+          "Carrier F",
+          "Annihilator A",
+          "Baal A",
+          "Raw Head Rex",
+          "Red Drifter",
+          "Vampire Lady",
+          "Slave Vampire",
+          "Vampire Bulb B",
+          "Ekimmu",
+          "Vampire King",
+          "Vampire Lady Gabriella"
+        ],
+        "boss_floors": {
+          "2": "Valefor D",
+          "4": "Succubus Queen A",
+          "6": "Giant Mummy F",
+          "8": "Arch Demon Scepter"
+        },
+        "stat_scale_base": 1.0,
+        "stat_scale_per_floor": 0.3,
+        "hp_scale_base": 1.2,
+        "xp_scale": 2.0,
+        "elite_atk_ease": [
+          0.5,
+          0.7
+        ],
+        "squad_ease": [
+          1.0,
+          1.0,
+          0.9
+        ],
+        "fog_color": "Color(0.42, 0.26, 0.58)",
+        "ambient_color": "Color(1.0, 0.55, 0.2)",
+        "wall_tint": "Color(0.55, 0.5, 0.72)",
+        "floor_tint": "Color(0.55, 0.62, 0.5)",
+        "torch_colors": [
+          "Color(0.72, 0.32, 1.0)",
+          "Color(1.0, 0.5, 0.08)"
+        ],
+        "corridor_props": [
+          "res://sprites/props/pumpkin.png",
+          "res://sprites/props/cobweb.png"
+        ],
+        "icon_path": "res://sprites/enemies/Jack o Lantern.png",
+        "description": "A pumpkin patch gone wrong. Lanterns grin, ghosts wail and four demon lords wait on its floors.",
+        "source_file": "res://game/autoload/dungeon_db.gd",
+        "source_locator": "line 478",
+        "version": "1.0.25",
+        "note": "fields not assigned in code, engine default is used: atk_scale",
+        "name_zh": "空心南瓜田",
+        "description_zh": "一片出了岔子的南瓜田。灯笼狞笑，幽灵哀嚎，四位恶魔领主在各层等候。"
+      },
+      "nameZh": "空心南瓜田",
+      "iconId": "res://sprites/enemies/Jack o Lantern.png",
+      "icon": "/images/games/dungeonbound/icons/sprites__enemies__Jack__o__Lantern.webp",
+      "description": "A pumpkin patch gone wrong. Lanterns grin, ghosts wail and four demon lords wait on its floors.",
+      "descriptionZh": "一片出了岔子的南瓜田。灯笼狞笑，幽灵哀嚎，四位恶魔领主在各层等候。"
+    }
+  ]
+}

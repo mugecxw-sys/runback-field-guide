@@ -27,6 +27,11 @@ import {
   nineKingsIndex,
 } from '@/lib/9-kings-databases';
 import {
+  dungeonbound,
+  dungeonboundPaths,
+  dungeonboundVisibleWikiCategories,
+} from '@/components/game-wiki/dungeonbound-config';
+import {
   evaluateEntityIndexability,
   evaluateGameHubIndexability,
   evaluateKindIndexability,
@@ -144,6 +149,44 @@ const nineKingsSitemapPages = [
     ),
 ];
 
+const dungeonboundLastModified = '2026-12-05T00:00:00.000Z';
+const dungeonboundEntityCount = dungeonboundVisibleWikiCategories.reduce(
+  (sum, category) => sum + category.count,
+  0,
+);
+const dungeonboundHubSeo = evaluateGameHubIndexability({
+  status: dungeonbound.status,
+  entityCount: dungeonboundEntityCount,
+  guideCount: dungeonbound.guideCount,
+});
+const dungeonboundSitemapPages = dungeonboundHubSeo.indexable
+  ? [
+      {
+        url: `${siteUrl}${dungeonboundPaths.overview}`,
+        lastModified: dungeonboundLastModified,
+        changeFrequency: 'monthly' as const,
+        priority: 0.9,
+      },
+      {
+        url: `${siteUrl}${dungeonboundPaths.wiki}`,
+        lastModified: dungeonboundLastModified,
+        changeFrequency: 'monthly' as const,
+        priority: 0.85,
+      },
+      ...dungeonboundVisibleWikiCategories
+        .filter(
+          (category) =>
+            evaluateKindIndexability({ count: category.count, entities: [] }).indexable,
+        )
+        .map((category) => ({
+          url: `${siteUrl}${category.href}`,
+          lastModified: dungeonboundLastModified,
+          changeFrequency: 'monthly' as const,
+          priority: 0.8,
+        })),
+    ]
+  : [];
+
 export default function sitemap(): MetadataRoute.Sitemap {
   return [
     ...voidBreakerReleasePaths.map((pathname) => ({
@@ -195,6 +238,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     })),
     ...cultOfTheLambDatabasePages,
     ...nineKingsSitemapPages,
+    ...dungeonboundSitemapPages,
     {
       url: `${siteUrl}/games/cult-of-the-lamb/systems`,
       lastModified: '2026-11-28T00:00:00.000Z',

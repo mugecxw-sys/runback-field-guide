@@ -1,0 +1,197 @@
+{
+  "game": "dungeonbound",
+  "kind": "champions",
+  "label": "Champions",
+  "version": "1.0.0",
+  "gameVersion": "1.0.25",
+  "verifiedAt": "2026-12-04",
+  "count": 6,
+  "statLabels": {},
+  "sourceFiles": [
+    "data/champions.json"
+  ],
+  "role": "content",
+  "entities": [
+    {
+      "id": "dungeonbound:champions:black-knight-champion",
+      "game": "dungeonbound",
+      "kind": "champions",
+      "slug": "black-knight-champion",
+      "name": "Black_Knight_Champion",
+      "gameVersion": "1.0.25",
+      "verifiedAt": "2026-12-04",
+      "provenance": {
+        "file": "data/champions.json",
+        "row": ".godot/exported/133200997/export-05f74ce91bbdf84f80b65dacbb913f3f-Black_Knight_Champion.res"
+      },
+      "sourceData": {
+        "data_id": "Black_Knight_Champion",
+        "name_en": null,
+        "name_zh": null,
+        "icon_id": null,
+        "script": "res://scripts/resources/stats.gd",
+        "max_health": 50,
+        "armor": 10,
+        "thorns": 3,
+        "value_parsed": null,
+        "unit": null,
+        "scale": 1,
+        "source_file": "res://resources/champions/Black_Knight_Champion.tres",
+        "source_locator": ".godot/exported/133200997/export-05f74ce91bbdf84f80b65dacbb913f3f-Black_Knight_Champion.res",
+        "version": "1.0.25",
+        "note": "boss/champion resources; no icon field on this resource; icon_id is null; sprite/rig resource without a display_name property; data_id is the resource file name"
+      }
+    },
+    {
+      "id": "dungeonbound:champions:man-at-arms-champion",
+      "game": "dungeonbound",
+      "kind": "champions",
+      "slug": "man-at-arms-champion",
+      "name": "Man_at_Arms_Champion",
+      "gameVersion": "1.0.25",
+      "verifiedAt": "2026-12-04",
+      "provenance": {
+        "file": "data/champions.json",
+        "row": ".godot/exported/133200997/export-18dffbe1bfde67b7c6d70c0c2a686da8-Man_at_Arms_Champion.res"
+      },
+      "sourceData": {
+        "data_id": "Man_at_Arms_Champion",
+        "name_en": null,
+        "name_zh": null,
+        "icon_id": null,
+        "script": "res://scripts/resources/stats.gd",
+        "max_health": 50,
+        "strength": 4,
+        "armor": 5,
+        "value_parsed": null,
+        "unit": null,
+        "scale": 1,
+        "source_file": "res://resources/champions/Man_at_Arms_Champion.tres",
+        "source_locator": ".godot/exported/133200997/export-18dffbe1bfde67b7c6d70c0c2a686da8-Man_at_Arms_Champion.res",
+        "version": "1.0.25",
+        "note": "boss/champion resources; no icon field on this resource; icon_id is null; sprite/rig resource without a display_name property; data_id is the resource file name"
+      }
+    },
+    {
+      "id": "dungeonbound:champions:paladin-champion",
+      "game": "dungeonbound",
+      "kind": "champions",
+      "slug": "paladin-champion",
+      "name": "Paladin_Champion",
+      "gameVersion": "1.0.25",
+      "verifiedAt": "2026-12-04",
+      "provenance": {
+        "file": "data/champions.json",
+        "row": ".godot/exported/133200997/export-f569cadfbe14bde495d5a41dd22b2afb-Paladin_Champion.res"
+      },
+      "sourceData": {
+        "data_id": "Paladin_Champion",
+        "name_en": null,
+        "name_zh": null,
+        "icon_id": null,
+        "script": "res://scripts/resources/stats.gd",
+        "max_health": 55,
+        "armor": 5,
+        "heal_amount": 16,
+        "guard": 15,
+        "value_parsed": null,
+        "unit": null,
+        "scale": 1,
+        "source_file": "res://resources/champions/Paladin_Champion.tres",
+        "source_locator": ".godot/exported/133200997/export-f569cadfbe14bde495d5a41dd22b2afb-Paladin_Champion.res",
+        "version": "1.0.25",
+        "note": "boss/champion resources; no icon field on this resource; icon_id is null; sprite/rig resource without a display_name property; data_id is the resource file name"
+      }
+    },
+    {
+      "id": "dungeonbound:champions:solar-knight-champion",
+      "game": "dungeonbound",
+      "kind": "champions",
+      "slug": "solar-knight-champion",
+      "name": "Solar_Knight_Champion",
+      "gameVersion": "1.0.25",
+      "verifiedAt": "2026-12-04",
+      "provenance": {
+        "file": "data/champions.json",
+        "row": ".godot/exported/133200997/export-3d7c7f523b69462728cdc6f1524f340a-Solar_Knight_Champion.res"
+      },
+      "sourceData": {
+        "data_id": "Solar_Knight_Champion",
+        "name_en": null,
+        "name_zh": null,
+        "icon_id": null,
+        "script": "res://scripts/resources/stats.gd",
+        "max_health": 70,
+        "armor": 4,
+        "heal_amount": 14,
+        "value_parsed": null,
+        "unit": null,
+        "scale": 1,
+        "source_file": "res://resources/champions/Solar_Knight_Champion.tres",
+        "source_locator": ".godot/exported/133200997/export-3d7c7f523b69462728cdc6f1524f340a-Solar_Knight_Champion.res",
+        "version": "1.0.25",
+        "note": "boss/champion resources; no icon field on this resource; icon_id is null; sprite/rig resource without a display_name property; data_id is the resource file name"
+      }
+    },
+    {
+      "id": "dungeonbound:champions:temple-knight-champion",
+      "game": "dungeonbound",
+      "kind": "champions",
+      "slug": "temple-knight-champion",
+      "name": "Temple_Knight_Champion",
+      "gameVersion": "1.0.25",
+      "verifiedAt": "2026-12-04",
+      "provenance": {
+        "file": "data/champions.json",
+        "row": ".godot/exported/133200997/export-7e8c8d5a314351ffb9092fa740162933-Temple_Knight_Champion.res"
+      },
+      "sourceData": {
+        "data_id": "Temple_Knight_Champion",
+        "name_en": null,
+        "name_zh": null,
+        "icon_id": null,
+        "script": "res://scripts/resources/stats.gd",
+        "max_health": 45,
+        "armor": 20,
+        "value_parsed": null,
+        "unit": null,
+        "scale": 1,
+        "source_file": "res://resources/champions/Temple_Knight_Champion.tres",
+        "source_locator": ".godot/exported/133200997/export-7e8c8d5a314351ffb9092fa740162933-Temple_Knight_Champion.res",
+        "version": "1.0.25",
+        "note": "boss/champion resources; no icon field on this resource; icon_id is null; sprite/rig resource without a display_name property; data_id is the resource file name"
+      }
+    },
+    {
+      "id": "dungeonbound:champions:the-boxer-champion",
+      "game": "dungeonbound",
+      "kind": "champions",
+      "slug": "the-boxer-champion",
+      "name": "The_Boxer_Champion",
+      "gameVersion": "1.0.25",
+      "verifiedAt": "2026-12-04",
+      "provenance": {
+        "file": "data/champions.json",
+        "row": ".godot/exported/133200997/export-4fed0beb017a83dc28b6c10cfc95e44f-The_Boxer_Champion.res"
+      },
+      "sourceData": {
+        "data_id": "The_Boxer_Champion",
+        "name_en": null,
+        "name_zh": null,
+        "icon_id": null,
+        "script": "res://scripts/resources/stats.gd",
+        "max_health": 50,
+        "dodge": 20,
+        "swiftness": 70,
+        "counterattack": 10,
+        "value_parsed": null,
+        "unit": null,
+        "scale": 1,
+        "source_file": "res://resources/champions/The_Boxer_Champion.tres",
+        "source_locator": ".godot/exported/133200997/export-4fed0beb017a83dc28b6c10cfc95e44f-The_Boxer_Champion.res",
+        "version": "1.0.25",
+        "note": "boss/champion resources; no icon field on this resource; icon_id is null; sprite/rig resource without a display_name property; data_id is the resource file name"
+      }
+    }
+  ]
+}

@@ -1,0 +1,389 @@
+{
+  "game": "dungeonbound",
+  "kind": "acts",
+  "label": "Acts",
+  "version": "1.0.0",
+  "gameVersion": "1.0.25",
+  "verifiedAt": "2026-12-04",
+  "count": 5,
+  "statLabels": {},
+  "sourceFiles": [
+    "data/acts.json"
+  ],
+  "role": "content",
+  "entities": [
+    {
+      "id": "dungeonbound:acts:act1",
+      "game": "dungeonbound",
+      "kind": "acts",
+      "slug": "act1",
+      "name": "The Forest",
+      "gameVersion": "1.0.25",
+      "verifiedAt": "2026-12-04",
+      "provenance": {
+        "file": "data/acts.json",
+        "row": "array index 0"
+      },
+      "sourceData": {
+        "data_id": "act1",
+        "name_en": "The Forest",
+        "name_zh": "森林",
+        "icon_id": null,
+        "number": 1,
+        "id": "act1",
+        "name": "The Forest",
+        "subtitle": "The journey begins",
+        "intro_cinematic": "act1_intro",
+        "pack": "act1_forest",
+        "campaign_dungeon": "dungeon_1",
+        "look": "dungeon_1",
+        "biome": "forest",
+        "themes": [
+          "undead",
+          "beast"
+        ],
+        "enemies": [
+          "Ananta",
+          "Constrictor",
+          "Forest Hydra",
+          "Thief",
+          "Pan F",
+          "Orc Lord",
+          "Forest Red Ogre",
+          "Forest Salamander",
+          "Forest Sargatanas",
+          "Scorpion",
+          "Forest Sobek",
+          "Forest Tentacle Priest",
+          "Obsidian Lord",
+          "Goblin Merchant A",
+          "Fungus",
+          "Doom Egg",
+          "Moloch",
+          "Forest Winter Wolf",
+          "Byakko Slim",
+          "Circe",
+          "Greater Sylph",
+          "Haniel",
+          "Kaizoku",
+          "Orc Chief",
+          "Orc Scale",
+          "Shamaness",
+          "Tiny Ninja",
+          "Tiny Female",
+          "Wind Force",
+          "Blue Ogre"
+        ],
+        "boss": "Hydra",
+        "affinity": [
+          "earth",
+          "beast"
+        ],
+        "characters": [
+          "rogue"
+        ],
+        "value_parsed": 1,
+        "unit": "index",
+        "scale": 1,
+        "source_file": "res://game/data/acts.json",
+        "source_locator": "array index 0",
+        "version": "1.0.25",
+        "note": "enemies/boss/characters reference other tables by id"
+      },
+      "nameZh": "森林"
+    },
+    {
+      "id": "dungeonbound:acts:act2",
+      "game": "dungeonbound",
+      "kind": "acts",
+      "slug": "act2",
+      "name": "The Castle",
+      "gameVersion": "1.0.25",
+      "verifiedAt": "2026-12-04",
+      "provenance": {
+        "file": "data/acts.json",
+        "row": "array index 1"
+      },
+      "sourceData": {
+        "data_id": "act2",
+        "name_en": "The Castle",
+        "name_zh": "城堡",
+        "icon_id": null,
+        "number": 2,
+        "id": "act2",
+        "name": "The Castle",
+        "subtitle": "Enter the enemy's domain",
+        "intro_cinematic": "act2_intro",
+        "pack": "act2_castle",
+        "campaign_dungeon": "dungeon_2",
+        "look": "dungeon_3",
+        "biome": "castle",
+        "themes": [
+          "undead"
+        ],
+        "boss": "Flame Knight",
+        "affinity": [
+          "metal",
+          "holy"
+        ],
+        "characters": [
+          "mage",
+          "monk"
+        ],
+        "enemies": [
+          "Paladin Cursed A",
+          "Silent Knight",
+          "Guard",
+          "Altair Man",
+          "Bugler",
+          "Catcher",
+          "Goblin Tall",
+          "Iron Golem",
+          "Juggler",
+          "Man at Arms",
+          "Executioner",
+          "Monk",
+          "Relics Knight",
+          "Goblin",
+          "Goblin Command",
+          "Shadow Knight",
+          "Siegfreed",
+          "Swordman",
+          "Umaaji Senshi"
+        ],
+        "value_parsed": 2,
+        "unit": "index",
+        "scale": 1,
+        "source_file": "res://game/data/acts.json",
+        "source_locator": "array index 1",
+        "version": "1.0.25",
+        "note": "enemies/boss/characters reference other tables by id"
+      },
+      "nameZh": "城堡"
+    },
+    {
+      "id": "dungeonbound:acts:act3",
+      "game": "dungeonbound",
+      "kind": "acts",
+      "slug": "act3",
+      "name": "The Crypt",
+      "gameVersion": "1.0.25",
+      "verifiedAt": "2026-12-04",
+      "provenance": {
+        "file": "data/acts.json",
+        "row": "array index 2"
+      },
+      "sourceData": {
+        "data_id": "act3",
+        "name_en": "The Crypt",
+        "name_zh": "地穴",
+        "icon_id": null,
+        "number": 3,
+        "id": "act3",
+        "name": "The Crypt",
+        "subtitle": "Discover the deeper threat",
+        "intro_cinematic": "act3_intro",
+        "pack": "act3_crypt",
+        "campaign_dungeon": "dungeon_3",
+        "look": "dungeon_2",
+        "biome": "crypt",
+        "themes": [
+          "undead"
+        ],
+        "boss": "Makken",
+        "affinity": [
+          "vampiric",
+          "frost"
+        ],
+        "characters": [
+          "archer"
+        ],
+        "enemies": [
+          "Carrier A",
+          "Chupacabras",
+          "Dekran",
+          "Hidden",
+          "Seiren A",
+          "Skeleton",
+          "Skull Goyle",
+          "Slave Vampire",
+          "Slave Vampire Servant",
+          "Undead Knight",
+          "Vampire Lady",
+          "Vampire Lady Gabriella",
+          "Wraith",
+          "Zombie",
+          "Ghoul",
+          "Disciple",
+          "Durahan",
+          "Dark Knight3",
+          "Bloody Bone",
+          "Bone Golem",
+          "Arch Demon Sceptered",
+          "Zebra Giant",
+          "King Troll",
+          "Skeleton Midas",
+          "Ulrich",
+          "Undead Gladiator",
+          "Bone Wizard",
+          "Chernovog",
+          "Skeleton Etherial",
+          "Smoke Ghost",
+          "Namtar"
+        ],
+        "value_parsed": 3,
+        "unit": "index",
+        "scale": 1,
+        "source_file": "res://game/data/acts.json",
+        "source_locator": "array index 2",
+        "version": "1.0.25",
+        "note": "enemies/boss/characters reference other tables by id"
+      },
+      "nameZh": "地穴"
+    },
+    {
+      "id": "dungeonbound:acts:act4",
+      "game": "dungeonbound",
+      "kind": "acts",
+      "slug": "act4",
+      "name": "The Demon Realm",
+      "gameVersion": "1.0.25",
+      "verifiedAt": "2026-12-04",
+      "provenance": {
+        "file": "data/acts.json",
+        "row": "array index 3"
+      },
+      "sourceData": {
+        "data_id": "act4",
+        "name_en": "The Demon Realm",
+        "name_zh": "恶魔领域",
+        "icon_id": null,
+        "number": 4,
+        "id": "act4",
+        "name": "The Demon Realm",
+        "subtitle": "Reach the heart of the castle",
+        "intro_cinematic": "act4_intro",
+        "pack": "act4_demon",
+        "campaign_dungeon": "dungeon_4",
+        "look": "dungeon_4",
+        "biome": "demon",
+        "themes": [
+          "demon",
+          "dragon"
+        ],
+        "boss": "Golden Dragon",
+        "affinity": [
+          "fire",
+          "demon"
+        ],
+        "characters": [
+          "brewer"
+        ],
+        "enemies": [
+          "Devilkin",
+          "Greater Devil A",
+          "Hell Tamer D",
+          "Imp A",
+          "Storm Rider",
+          "Succubus",
+          "Wyvern",
+          "The Black Hand",
+          "Zebra Demon B",
+          "Fire Demon A",
+          "Flare Brass",
+          "Fire Dragon",
+          "Incinerator",
+          "Water Holger",
+          "Greater Hag",
+          "Devilkin Brute"
+        ],
+        "value_parsed": 4,
+        "unit": "index",
+        "scale": 1,
+        "source_file": "res://game/data/acts.json",
+        "source_locator": "array index 3",
+        "version": "1.0.25",
+        "note": "enemies/boss/characters reference other tables by id"
+      },
+      "nameZh": "恶魔领域"
+    },
+    {
+      "id": "dungeonbound:acts:act5",
+      "game": "dungeonbound",
+      "kind": "acts",
+      "slug": "act5",
+      "name": "The Dungeon",
+      "gameVersion": "1.0.25",
+      "verifiedAt": "2026-12-04",
+      "provenance": {
+        "file": "data/acts.json",
+        "row": "array index 4"
+      },
+      "sourceData": {
+        "data_id": "act5",
+        "name_en": "The Dungeon",
+        "name_zh": "地牢",
+        "icon_id": null,
+        "number": 5,
+        "id": "act5",
+        "name": "The Dungeon",
+        "subtitle": "Rescue the Princess",
+        "intro_cinematic": "act5_intro",
+        "pack": "act5_dungeon",
+        "campaign_dungeon": "dungeon_5",
+        "look": "dungeon_5",
+        "biome": "dungeon",
+        "themes": [
+          "demon",
+          "goblinoid"
+        ],
+        "boss": "The King",
+        "guard": {
+          "floor": 4,
+          "enemy": "Atlas"
+        },
+        "affinity": [
+          "arcane",
+          "lightning"
+        ],
+        "characters": [
+          "crusader"
+        ],
+        "enemies": [
+          "Monk",
+          "Diamond Drake 2",
+          "Gargoyle",
+          "Forest Griffin",
+          "Depraved Priest",
+          "Dragoon",
+          "General",
+          "Mirror Knight",
+          "Saint Bernard",
+          "Snuffy",
+          "Solar Knight",
+          "Sansara",
+          "Raven",
+          "Oriental Priest",
+          "Magician Red",
+          "Lord Librasulus",
+          "High Priestess",
+          "Freyja",
+          "Mifune",
+          "Gignos Mage",
+          "Yoshitsune",
+          "Golden Eagle",
+          "Yomotsu Ikusa",
+          "Viking"
+        ],
+        "value_parsed": 5,
+        "unit": "index",
+        "scale": 1,
+        "source_file": "res://game/data/acts.json",
+        "source_locator": "array index 4",
+        "version": "1.0.25",
+        "note": "enemies/boss/characters reference other tables by id"
+      },
+      "nameZh": "地牢"
+    }
+  ]
+}
