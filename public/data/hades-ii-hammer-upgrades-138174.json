@@ -1,0 +1,1113 @@
+{
+  "game": "hades-ii",
+  "version": "138174",
+  "category": "hammer-upgrades",
+  "label": "Daedalus Hammer Upgrades",
+  "count": 92,
+  "entities": [
+    {
+      "slug": "aetheric-moonburst",
+      "name": "Aetheric Moonburst",
+      "icon": "/images/games/hades-ii/icons/Hammer_Staff_36.webp",
+      "badge": "Hammer",
+      "subtitle": "Witch's Staff",
+      "summary": "Damage Bonus: +50% · Magick Refund: 20.",
+      "tags": [
+        "Witch's Staff"
+      ],
+      "filterGroup": "Witch's Staff"
+    },
+    {
+      "slug": "awakened-rockets",
+      "name": "Awakened Rockets",
+      "icon": "/images/games/hades-ii/icons/Hammer_Suit_20.webp",
+      "badge": "Hammer",
+      "subtitle": "Black Coat",
+      "summary": "Magick Cost: 10.",
+      "tags": [
+        "Black Coat"
+      ],
+      "filterGroup": "Black Coat"
+    },
+    {
+      "slug": "banshee-brand",
+      "name": "Banshee Brand",
+      "icon": "/images/games/hades-ii/icons/Hammer_Daggers_44.webp",
+      "badge": "Hammer",
+      "subtitle": "Sister Blades",
+      "summary": "Daedalus Hammer upgrade for Sister Blades.",
+      "tags": [
+        "Sister Blades"
+      ],
+      "filterGroup": "Sister Blades"
+    },
+    {
+      "slug": "bolstered-array",
+      "name": "Bolstered Array",
+      "icon": "/images/games/hades-ii/icons/Hammer_Lob_02.webp",
+      "badge": "Hammer",
+      "subtitle": "Argent Skull",
+      "summary": "Ammo Increase: 2.",
+      "tags": [
+        "Argent Skull"
+      ],
+      "filterGroup": "Argent Skull"
+    },
+    {
+      "slug": "boosted-ignition",
+      "name": "Boosted Ignition",
+      "icon": "/images/games/hades-ii/icons/Hammer_Lob_11.webp",
+      "badge": "Hammer",
+      "subtitle": "Argent Skull",
+      "summary": "Damage Bonus: +15 · Speed Bonus: +300%.",
+      "tags": [
+        "Argent Skull"
+      ],
+      "filterGroup": "Argent Skull"
+    },
+    {
+      "slug": "chakra-collider",
+      "name": "Chakra Collider",
+      "icon": "/images/games/hades-ii/icons/Hammer_Suit_17.webp",
+      "badge": "Hammer",
+      "subtitle": "Black Coat",
+      "summary": "Damage Bonus: +150%.",
+      "tags": [
+        "Black Coat"
+      ],
+      "filterGroup": "Black Coat"
+    },
+    {
+      "slug": "clean-coil",
+      "name": "Clean Coil",
+      "icon": "/images/games/hades-ii/icons/Hammer_Torch_36.webp",
+      "badge": "Hammer",
+      "subtitle": "Umbral Flames",
+      "summary": "Speed Bonus: +20% · Magick Discount: -10.",
+      "tags": [
+        "Umbral Flames"
+      ],
+      "filterGroup": "Umbral Flames"
+    },
+    {
+      "slug": "colossus-driver",
+      "name": "Colossus Driver",
+      "icon": "/images/games/hades-ii/icons/Hammer_Lob_12.webp",
+      "badge": "Hammer",
+      "subtitle": "Argent Skull",
+      "summary": "Sturdy Modifier: 30% · Damage Bonus: 30.",
+      "tags": [
+        "Argent Skull"
+      ],
+      "filterGroup": "Argent Skull"
+    },
+    {
+      "slug": "colossus-slash",
+      "name": "Colossus Slash",
+      "icon": "/images/games/hades-ii/icons/Hammer_Axe_38.webp",
+      "badge": "Hammer",
+      "subtitle": "Moonstone Axe",
+      "summary": "Damage Bonus: 10 · Sturdy Modifier: 20%.",
+      "tags": [
+        "Moonstone Axe"
+      ],
+      "filterGroup": "Moonstone Axe"
+    },
+    {
+      "slug": "counter-barrage",
+      "name": "Counter Barrage",
+      "icon": "/images/games/hades-ii/icons/Hammer_Suit_13.webp",
+      "badge": "Hammer",
+      "subtitle": "Black Coat",
+      "summary": "Count: 5 · Cooldown: 3s.",
+      "tags": [
+        "Black Coat"
+      ],
+      "filterGroup": "Black Coat"
+    },
+    {
+      "slug": "counter-supreme",
+      "name": "Counter Supreme",
+      "icon": "/images/games/hades-ii/icons/Hammer_Suit_19.webp",
+      "badge": "Hammer",
+      "subtitle": "Black Coat",
+      "summary": "Stacks: 3.",
+      "tags": [
+        "Black Coat"
+      ],
+      "filterGroup": "Black Coat"
+    },
+    {
+      "slug": "cross-cataclysm",
+      "name": "Cross Cataclysm",
+      "icon": "/images/games/hades-ii/icons/Hammer_Staff_30.webp",
+      "badge": "Hammer",
+      "subtitle": "Witch's Staff",
+      "summary": "Damage Bonus: +50%.",
+      "tags": [
+        "Witch's Staff"
+      ],
+      "filterGroup": "Witch's Staff"
+    },
+    {
+      "slug": "dancing-knives",
+      "name": "Dancing Knives",
+      "icon": "/images/games/hades-ii/icons/Hammer_Daggers_35.webp",
+      "badge": "Hammer",
+      "subtitle": "Sister Blades",
+      "summary": "Damage Bonus: +15% · Num Jumps: 2.",
+      "tags": [
+        "Sister Blades"
+      ],
+      "filterGroup": "Sister Blades"
+    },
+    {
+      "slug": "dashing-heave",
+      "name": "Dashing Heave",
+      "icon": "/images/games/hades-ii/icons/Hammer_Axe_32.webp",
+      "badge": "Hammer",
+      "subtitle": "Moonstone Axe",
+      "summary": "Hit Count: 2.",
+      "tags": [
+        "Moonstone Axe"
+      ],
+      "filterGroup": "Moonstone Axe"
+    },
+    {
+      "slug": "demonic-cell",
+      "name": "Demonic Cell",
+      "icon": "/images/games/hades-ii/icons/Hammer_Torch_43.webp",
+      "badge": "Hammer",
+      "subtitle": "Umbral Flames",
+      "summary": "Damage: 5.",
+      "tags": [
+        "Umbral Flames"
+      ],
+      "filterGroup": "Umbral Flames"
+    },
+    {
+      "slug": "dividing-blaze",
+      "name": "Dividing Blaze",
+      "icon": "/images/games/hades-ii/icons/Hammer_Torch_38.webp",
+      "badge": "Hammer",
+      "subtitle": "Umbral Flames",
+      "summary": "Spawn Count: 2.",
+      "tags": [
+        "Umbral Flames"
+      ],
+      "filterGroup": "Umbral Flames"
+    },
+    {
+      "slug": "dual-moonshot",
+      "name": "Dual Moonshot",
+      "icon": "/images/games/hades-ii/icons/Hammer_Staff_38.webp",
+      "badge": "Hammer",
+      "subtitle": "Witch's Staff",
+      "summary": "Projectiles: 2 · Range: 40%.",
+      "tags": [
+        "Witch's Staff"
+      ],
+      "filterGroup": "Witch's Staff"
+    },
+    {
+      "slug": "elephant-rockets",
+      "name": "Elephant Rockets",
+      "icon": "/images/games/hades-ii/icons/Hammer_Suit_18.webp",
+      "badge": "Hammer",
+      "subtitle": "Black Coat",
+      "summary": "Increase: 30.",
+      "tags": [
+        "Black Coat"
+      ],
+      "filterGroup": "Black Coat"
+    },
+    {
+      "slug": "enduring-coil",
+      "name": "Enduring Coil",
+      "icon": "/images/games/hades-ii/icons/Hammer_Torch_34.webp",
+      "badge": "Hammer",
+      "subtitle": "Umbral Flames",
+      "summary": "Daedalus Hammer upgrade for Umbral Flames.",
+      "tags": [
+        "Umbral Flames"
+      ],
+      "filterGroup": "Umbral Flames"
+    },
+    {
+      "slug": "executioner-s-chop",
+      "name": "Executioner's Chop",
+      "icon": "/images/games/hades-ii/icons/Hammer_Axe_34.webp",
+      "badge": "Hammer",
+      "subtitle": "Moonstone Axe",
+      "summary": "Hit Count: 2 · Magick: 20.",
+      "tags": [
+        "Moonstone Axe"
+      ],
+      "filterGroup": "Moonstone Axe"
+    },
+    {
+      "slug": "exhaust-riser",
+      "name": "Exhaust Riser",
+      "icon": "/images/games/hades-ii/icons/Hammer_Suit_09.webp",
+      "badge": "Hammer",
+      "subtitle": "Black Coat",
+      "summary": "Strike Bonus: 3.",
+      "tags": [
+        "Black Coat"
+      ],
+      "filterGroup": "Black Coat"
+    },
+    {
+      "slug": "extending-wallop",
+      "name": "Extending Wallop",
+      "icon": "/images/games/hades-ii/icons/Hammer_Staff_34.webp",
+      "badge": "Hammer",
+      "subtitle": "Witch's Staff",
+      "summary": "Damage Bonus: +100%.",
+      "tags": [
+        "Witch's Staff"
+      ],
+      "filterGroup": "Witch's Staff"
+    },
+    {
+      "slug": "fetching-array",
+      "name": "Fetching Array",
+      "icon": "/images/games/hades-ii/icons/Hammer_Lob_01.webp",
+      "badge": "Hammer",
+      "subtitle": "Argent Skull",
+      "summary": "Speed: +100%.",
+      "tags": [
+        "Argent Skull"
+      ],
+      "filterGroup": "Argent Skull"
+    },
+    {
+      "slug": "final-slice",
+      "name": "Final Slice",
+      "icon": "/images/games/hades-ii/icons/Hammer_Daggers_27.webp",
+      "badge": "Hammer",
+      "subtitle": "Sister Blades",
+      "summary": "Damage Bonus: +300%.",
+      "tags": [
+        "Sister Blades"
+      ],
+      "filterGroup": "Sister Blades"
+    },
+    {
+      "slug": "furious-blaze",
+      "name": "Furious Blaze",
+      "icon": "/images/games/hades-ii/icons/Hammer_Torch_27.webp",
+      "badge": "Hammer",
+      "subtitle": "Umbral Flames",
+      "summary": "Daedalus Hammer upgrade for Umbral Flames.",
+      "tags": [
+        "Umbral Flames"
+      ],
+      "filterGroup": "Umbral Flames"
+    },
+    {
+      "slug": "furious-rockets",
+      "name": "Furious Rockets",
+      "icon": "/images/games/hades-ii/icons/Hammer_Suit_11.webp",
+      "badge": "Hammer",
+      "subtitle": "Black Coat",
+      "summary": "Rocket Speed: +80%.",
+      "tags": [
+        "Black Coat"
+      ],
+      "filterGroup": "Black Coat"
+    },
+    {
+      "slug": "furious-whirlwind",
+      "name": "Furious Whirlwind",
+      "icon": "/images/games/hades-ii/icons/Hammer_Axe_37.webp",
+      "badge": "Hammer",
+      "subtitle": "Moonstone Axe",
+      "summary": "Spin Time: 50%.",
+      "tags": [
+        "Moonstone Axe"
+      ],
+      "filterGroup": "Moonstone Axe"
+    },
+    {
+      "slug": "garmr-gaze",
+      "name": "Garmr Gaze",
+      "icon": "/images/games/hades-ii/icons/Hammer_Lob_21.webp",
+      "badge": "Hammer",
+      "subtitle": "Argent Skull",
+      "summary": "Increase: +25%.",
+      "tags": [
+        "Argent Skull"
+      ],
+      "filterGroup": "Argent Skull"
+    },
+    {
+      "slug": "giga-cleaver",
+      "name": "Giga Cleaver",
+      "icon": "/images/games/hades-ii/icons/Hammer_Axe_36.webp",
+      "badge": "Hammer",
+      "subtitle": "Moonstone Axe",
+      "summary": "Count: 1.",
+      "tags": [
+        "Moonstone Axe"
+      ],
+      "filterGroup": "Moonstone Axe"
+    },
+    {
+      "slug": "giga-moonburst",
+      "name": "Giga Moonburst",
+      "icon": "/images/games/hades-ii/icons/Hammer_Staff_37.webp",
+      "badge": "Hammer",
+      "subtitle": "Witch's Staff",
+      "summary": "Damage Bonus: +300% · Magick Cost: +40.",
+      "tags": [
+        "Witch's Staff"
+      ],
+      "filterGroup": "Witch's Staff"
+    },
+    {
+      "slug": "heaven-splitter",
+      "name": "Heaven Splitter",
+      "icon": "/images/games/hades-ii/icons/Hammer_Axe_45.webp",
+      "badge": "Hammer",
+      "subtitle": "Moonstone Axe",
+      "summary": "Daedalus Hammer upgrade for Moonstone Axe.",
+      "tags": [
+        "Moonstone Axe"
+      ],
+      "filterGroup": "Moonstone Axe"
+    },
+    {
+      "slug": "helheim-charge",
+      "name": "Helheim Charge",
+      "icon": "/images/games/hades-ii/icons/Hammer_Lob_22.webp",
+      "badge": "Hammer",
+      "subtitle": "Argent Skull",
+      "summary": "Daedalus Hammer upgrade for Argent Skull.",
+      "tags": [
+        "Argent Skull"
+      ],
+      "filterGroup": "Argent Skull"
+    },
+    {
+      "slug": "hell-splitter",
+      "name": "Hell Splitter",
+      "icon": "/images/games/hades-ii/icons/Hammer_Axe_39.webp",
+      "badge": "Hammer",
+      "subtitle": "Moonstone Axe",
+      "summary": "Daedalus Hammer upgrade for Moonstone Axe.",
+      "tags": [
+        "Moonstone Axe"
+      ],
+      "filterGroup": "Moonstone Axe"
+    },
+    {
+      "slug": "hidden-helix",
+      "name": "Hidden Helix",
+      "icon": "/images/games/hades-ii/icons/Hammer_Torch_30.webp",
+      "badge": "Hammer",
+      "subtitle": "Umbral Flames",
+      "summary": "Count: 1.",
+      "tags": [
+        "Umbral Flames"
+      ],
+      "filterGroup": "Umbral Flames"
+    },
+    {
+      "slug": "hidden-knives",
+      "name": "Hidden Knives",
+      "icon": "/images/games/hades-ii/icons/Hammer_Daggers_34.webp",
+      "badge": "Hammer",
+      "subtitle": "Sister Blades",
+      "summary": "Amount: 3 · Damage Bonus: +20%.",
+      "tags": [
+        "Sister Blades"
+      ],
+      "filterGroup": "Sister Blades"
+    },
+    {
+      "slug": "inverted-blaze",
+      "name": "Inverted Blaze",
+      "icon": "/images/games/hades-ii/icons/Hammer_Torch_29.webp",
+      "badge": "Hammer",
+      "subtitle": "Umbral Flames",
+      "summary": "Daedalus Hammer upgrade for Umbral Flames.",
+      "tags": [
+        "Umbral Flames"
+      ],
+      "filterGroup": "Umbral Flames"
+    },
+    {
+      "slug": "iron-core",
+      "name": "Iron Core",
+      "icon": "/images/games/hades-ii/icons/Hammer_Axe_44.webp",
+      "badge": "Hammer",
+      "subtitle": "Moonstone Axe",
+      "summary": "Frenzy Life Steal Amount: 1 · Frenzy Duration: 8s · Speed: +65%.",
+      "tags": [
+        "Moonstone Axe"
+      ],
+      "filterGroup": "Moonstone Axe"
+    },
+    {
+      "slug": "launcher-frame",
+      "name": "Launcher Frame",
+      "icon": "/images/games/hades-ii/icons/Hammer_Suit_12.webp",
+      "badge": "Hammer",
+      "subtitle": "Black Coat",
+      "summary": "Daedalus Hammer upgrade for Black Coat.",
+      "tags": [
+        "Black Coat"
+      ],
+      "filterGroup": "Black Coat"
+    },
+    {
+      "slug": "leaden-blaze",
+      "name": "Leaden Blaze",
+      "icon": "/images/games/hades-ii/icons/Hammer_Torch_37.webp",
+      "badge": "Hammer",
+      "subtitle": "Umbral Flames",
+      "summary": "Damage Addition: 10.",
+      "tags": [
+        "Umbral Flames"
+      ],
+      "filterGroup": "Umbral Flames"
+    },
+    {
+      "slug": "leering-glance",
+      "name": "Leering Glance",
+      "icon": "/images/games/hades-ii/icons/Hammer_Lob_18.webp",
+      "badge": "Hammer",
+      "subtitle": "Argent Skull",
+      "summary": "Increase: 15%.",
+      "tags": [
+        "Argent Skull"
+      ],
+      "filterGroup": "Argent Skull"
+    },
+    {
+      "slug": "looming-ignition",
+      "name": "Looming Ignition",
+      "icon": "/images/games/hades-ii/icons/Hammer_Lob_03.webp",
+      "badge": "Hammer",
+      "subtitle": "Argent Skull",
+      "summary": "Damage Bonus: +50%.",
+      "tags": [
+        "Argent Skull"
+      ],
+      "filterGroup": "Argent Skull"
+    },
+    {
+      "slug": "mega-blaze",
+      "name": "Mega Blaze",
+      "icon": "/images/games/hades-ii/icons/Hammer_Torch_32.webp",
+      "badge": "Hammer",
+      "subtitle": "Umbral Flames",
+      "summary": "Damage Bonus: +30% · Range Increase: +20%.",
+      "tags": [
+        "Umbral Flames"
+      ],
+      "filterGroup": "Umbral Flames"
+    },
+    {
+      "slug": "mega-driver",
+      "name": "Mega Driver",
+      "icon": "/images/games/hades-ii/icons/Hammer_Lob_05.webp",
+      "badge": "Hammer",
+      "subtitle": "Argent Skull",
+      "summary": "Damage Bonus: +50%.",
+      "tags": [
+        "Argent Skull"
+      ],
+      "filterGroup": "Argent Skull"
+    },
+    {
+      "slug": "melting-break",
+      "name": "Melting Break",
+      "icon": "/images/games/hades-ii/icons/Hammer_Lob_08.webp",
+      "badge": "Hammer",
+      "subtitle": "Argent Skull",
+      "summary": "Armor Damage Increase: 600.",
+      "tags": [
+        "Argent Skull"
+      ],
+      "filterGroup": "Argent Skull"
+    },
+    {
+      "slug": "melting-cross",
+      "name": "Melting Cross",
+      "icon": "/images/games/hades-ii/icons/Hammer_Suit_04.webp",
+      "badge": "Hammer",
+      "subtitle": "Black Coat",
+      "summary": "Damage Bonus: 250.",
+      "tags": [
+        "Black Coat"
+      ],
+      "filterGroup": "Black Coat"
+    },
+    {
+      "slug": "melting-helix",
+      "name": "Melting Helix",
+      "icon": "/images/games/hades-ii/icons/Hammer_Torch_35.webp",
+      "badge": "Hammer",
+      "subtitle": "Umbral Flames",
+      "summary": "Damage Bonus: +100.",
+      "tags": [
+        "Umbral Flames"
+      ],
+      "filterGroup": "Umbral Flames"
+    },
+    {
+      "slug": "melting-shredder",
+      "name": "Melting Shredder",
+      "icon": "/images/games/hades-ii/icons/Hammer_Axe_27.webp",
+      "badge": "Hammer",
+      "subtitle": "Moonstone Axe",
+      "summary": "Armor Damage Increase: 300.",
+      "tags": [
+        "Moonstone Axe"
+      ],
+      "filterGroup": "Moonstone Axe"
+    },
+    {
+      "slug": "melting-sickle",
+      "name": "Melting Sickle",
+      "icon": "/images/games/hades-ii/icons/Hammer_Daggers_33.webp",
+      "badge": "Hammer",
+      "subtitle": "Sister Blades",
+      "summary": "Armor Damage Increase: 500.",
+      "tags": [
+        "Sister Blades"
+      ],
+      "filterGroup": "Sister Blades"
+    },
+    {
+      "slug": "melting-swipe",
+      "name": "Melting Swipe",
+      "icon": "/images/games/hades-ii/icons/Hammer_Staff_28.webp",
+      "badge": "Hammer",
+      "subtitle": "Witch's Staff",
+      "summary": "Damage Bonus: 900.",
+      "tags": [
+        "Witch's Staff"
+      ],
+      "filterGroup": "Witch's Staff"
+    },
+    {
+      "slug": "mirrored-ankh",
+      "name": "Mirrored Ankh",
+      "icon": "/images/games/hades-ii/icons/Hammer_Staff_44.webp",
+      "badge": "Hammer",
+      "subtitle": "Witch's Staff",
+      "summary": "Daedalus Hammer upgrade for Witch's Staff.",
+      "tags": [
+        "Witch's Staff"
+      ],
+      "filterGroup": "Witch's Staff"
+    },
+    {
+      "slug": "mirrored-thrasher",
+      "name": "Mirrored Thrasher",
+      "icon": "/images/games/hades-ii/icons/Hammer_Staff_35.webp",
+      "badge": "Hammer",
+      "subtitle": "Witch's Staff",
+      "summary": "Waves: 2 · Magick: 5.",
+      "tags": [
+        "Witch's Staff"
+      ],
+      "filterGroup": "Witch's Staff"
+    },
+    {
+      "slug": "mooncrest-riser",
+      "name": "Mooncrest Riser",
+      "icon": "/images/games/hades-ii/icons/Hammer_Suit_21.webp",
+      "badge": "Hammer",
+      "subtitle": "Black Coat",
+      "summary": "Bonus: +40%.",
+      "tags": [
+        "Black Coat"
+      ],
+      "filterGroup": "Black Coat"
+    },
+    {
+      "slug": "phantom-brand",
+      "name": "Phantom Brand",
+      "icon": "/images/games/hades-ii/icons/Hammer_Daggers_43.webp",
+      "badge": "Hammer",
+      "subtitle": "Sister Blades",
+      "summary": "Daedalus Hammer upgrade for Sister Blades.",
+      "tags": [
+        "Sister Blades"
+      ],
+      "filterGroup": "Sister Blades"
+    },
+    {
+      "slug": "pharaoh-etchings",
+      "name": "Pharaoh Etchings",
+      "icon": "/images/games/hades-ii/icons/Hammer_Staff_46.webp",
+      "badge": "Hammer",
+      "subtitle": "Witch's Staff",
+      "summary": "Damage Bonus: 50%.",
+      "tags": [
+        "Witch's Staff"
+      ],
+      "filterGroup": "Witch's Staff"
+    },
+    {
+      "slug": "possessed-array",
+      "name": "Possessed Array",
+      "icon": "/images/games/hades-ii/icons/Hammer_Lob_06.webp",
+      "badge": "Hammer",
+      "subtitle": "Argent Skull",
+      "summary": "Magick Cost: 25.",
+      "tags": [
+        "Argent Skull"
+      ],
+      "filterGroup": "Argent Skull"
+    },
+    {
+      "slug": "psychic-whirlwind",
+      "name": "Psychic Whirlwind",
+      "icon": "/images/games/hades-ii/icons/Hammer_Axe_33.webp",
+      "badge": "Hammer",
+      "subtitle": "Moonstone Axe",
+      "summary": "Daedalus Hammer upgrade for Moonstone Axe.",
+      "tags": [
+        "Moonstone Axe"
+      ],
+      "filterGroup": "Moonstone Axe"
+    },
+    {
+      "slug": "rapid-driver",
+      "name": "Rapid Driver",
+      "icon": "/images/games/hades-ii/icons/Hammer_Lob_09.webp",
+      "badge": "Hammer",
+      "subtitle": "Argent Skull",
+      "summary": "Speed Bonus: +35%.",
+      "tags": [
+        "Argent Skull"
+      ],
+      "filterGroup": "Argent Skull"
+    },
+    {
+      "slug": "rapid-frame",
+      "name": "Rapid Frame",
+      "icon": "/images/games/hades-ii/icons/Hammer_Suit_05.webp",
+      "badge": "Hammer",
+      "subtitle": "Black Coat",
+      "summary": "Daedalus Hammer upgrade for Black Coat.",
+      "tags": [
+        "Black Coat"
+      ],
+      "filterGroup": "Black Coat"
+    },
+    {
+      "slug": "rapid-hack",
+      "name": "Rapid Hack",
+      "icon": "/images/games/hades-ii/icons/Hammer_Axe_28.webp",
+      "badge": "Hammer",
+      "subtitle": "Moonstone Axe",
+      "summary": "Daedalus Hammer upgrade for Moonstone Axe.",
+      "tags": [
+        "Moonstone Axe"
+      ],
+      "filterGroup": "Moonstone Axe"
+    },
+    {
+      "slug": "rapid-moonshot",
+      "name": "Rapid Moonshot",
+      "icon": "/images/games/hades-ii/icons/Hammer_Staff_32.webp",
+      "badge": "Hammer",
+      "subtitle": "Witch's Staff",
+      "summary": "Speed: +25%.",
+      "tags": [
+        "Witch's Staff"
+      ],
+      "filterGroup": "Witch's Staff"
+    },
+    {
+      "slug": "rapid-onslaught",
+      "name": "Rapid Onslaught",
+      "icon": "/images/games/hades-ii/icons/Hammer_Daggers_32.webp",
+      "badge": "Hammer",
+      "subtitle": "Sister Blades",
+      "summary": "Daedalus Hammer upgrade for Sister Blades.",
+      "tags": [
+        "Sister Blades"
+      ],
+      "filterGroup": "Sister Blades"
+    },
+    {
+      "slug": "rapid-thrasher",
+      "name": "Rapid Thrasher",
+      "icon": "/images/games/hades-ii/icons/Hammer_Staff_27.webp",
+      "badge": "Hammer",
+      "subtitle": "Witch's Staff",
+      "summary": "Daedalus Hammer upgrade for Witch's Staff.",
+      "tags": [
+        "Witch's Staff"
+      ],
+      "filterGroup": "Witch's Staff"
+    },
+    {
+      "slug": "reaper-frame",
+      "name": "Reaper Frame",
+      "icon": "/images/games/hades-ii/icons/Hammer_Suit_06.webp",
+      "badge": "Hammer",
+      "subtitle": "Black Coat",
+      "summary": "Damage Bonus: +10 · Size: 40%.",
+      "tags": [
+        "Black Coat"
+      ],
+      "filterGroup": "Black Coat"
+    },
+    {
+      "slug": "reaper-knives",
+      "name": "Reaper Knives",
+      "icon": "/images/games/hades-ii/icons/Hammer_Daggers_37.webp",
+      "badge": "Hammer",
+      "subtitle": "Sister Blades",
+      "summary": "Damage Bonus: 15.",
+      "tags": [
+        "Sister Blades"
+      ],
+      "filterGroup": "Sister Blades"
+    },
+    {
+      "slug": "ripper-rockets",
+      "name": "Ripper Rockets",
+      "icon": "/images/games/hades-ii/icons/Hammer_Suit_15.webp",
+      "badge": "Hammer",
+      "subtitle": "Black Coat",
+      "summary": "Damage: 5 · Max Damage: 25 · Damage Window: 1.",
+      "tags": [
+        "Black Coat"
+      ],
+      "filterGroup": "Black Coat"
+    },
+    {
+      "slug": "rising-helix",
+      "name": "Rising Helix",
+      "icon": "/images/games/hades-ii/icons/Hammer_Torch_31.webp",
+      "badge": "Hammer",
+      "subtitle": "Umbral Flames",
+      "summary": "Damage Bonus: +25%.",
+      "tags": [
+        "Umbral Flames"
+      ],
+      "filterGroup": "Umbral Flames"
+    },
+    {
+      "slug": "runic-driver",
+      "name": "Runic Driver",
+      "icon": "/images/games/hades-ii/icons/Hammer_Lob_20.webp",
+      "badge": "Hammer",
+      "subtitle": "Argent Skull",
+      "summary": "Increase: 15%.",
+      "tags": [
+        "Argent Skull"
+      ],
+      "filterGroup": "Argent Skull"
+    },
+    {
+      "slug": "scarab-etchings",
+      "name": "Scarab Etchings",
+      "icon": "/images/games/hades-ii/icons/Hammer_Staff_45.webp",
+      "badge": "Hammer",
+      "subtitle": "Witch's Staff",
+      "summary": "Damage Bonus: 50.",
+      "tags": [
+        "Witch's Staff"
+      ],
+      "filterGroup": "Witch's Staff"
+    },
+    {
+      "slug": "seething-marauder",
+      "name": "Seething Marauder",
+      "icon": "/images/games/hades-ii/icons/Hammer_Axe_35.webp",
+      "badge": "Hammer",
+      "subtitle": "Moonstone Axe",
+      "summary": "Daedalus Hammer upgrade for Moonstone Axe.",
+      "tags": [
+        "Moonstone Axe"
+      ],
+      "filterGroup": "Moonstone Axe"
+    },
+    {
+      "slug": "shimmering-moonshot",
+      "name": "Shimmering Moonshot",
+      "icon": "/images/games/hades-ii/icons/Hammer_Staff_33.webp",
+      "badge": "Hammer",
+      "subtitle": "Witch's Staff",
+      "summary": "Jump Count: 2 · Jump Damage: 10%.",
+      "tags": [
+        "Witch's Staff"
+      ],
+      "filterGroup": "Witch's Staff"
+    },
+    {
+      "slug": "shimmering-rockets",
+      "name": "Shimmering Rockets",
+      "icon": "/images/games/hades-ii/icons/Hammer_Suit_10.webp",
+      "badge": "Hammer",
+      "subtitle": "Black Coat",
+      "summary": "Daedalus Hammer upgrade for Black Coat.",
+      "tags": [
+        "Black Coat"
+      ],
+      "filterGroup": "Black Coat"
+    },
+    {
+      "slug": "siege-frame",
+      "name": "Siege Frame",
+      "icon": "/images/games/hades-ii/icons/Hammer_Suit_07.webp",
+      "badge": "Hammer",
+      "subtitle": "Black Coat",
+      "summary": "Damage Bonus: +30%.",
+      "tags": [
+        "Black Coat"
+      ],
+      "filterGroup": "Black Coat"
+    },
+    {
+      "slug": "siege-shredder",
+      "name": "Siege Shredder",
+      "icon": "/images/games/hades-ii/icons/Hammer_Axe_29.webp",
+      "badge": "Hammer",
+      "subtitle": "Moonstone Axe",
+      "summary": "Damage: +150%.",
+      "tags": [
+        "Moonstone Axe"
+      ],
+      "filterGroup": "Moonstone Axe"
+    },
+    {
+      "slug": "sinister-pinion",
+      "name": "Sinister Pinion",
+      "icon": "/images/games/hades-ii/icons/Hammer_Daggers_45.webp",
+      "badge": "Hammer",
+      "subtitle": "Sister Blades",
+      "summary": "Daedalus Hammer upgrade for Sister Blades.",
+      "tags": [
+        "Sister Blades"
+      ],
+      "filterGroup": "Sister Blades"
+    },
+    {
+      "slug": "skulking-onslaught",
+      "name": "Skulking Onslaught",
+      "icon": "/images/games/hades-ii/icons/Hammer_Daggers_28.webp",
+      "badge": "Hammer",
+      "subtitle": "Sister Blades",
+      "summary": "Damage Bonus: +150%.",
+      "tags": [
+        "Sister Blades"
+      ],
+      "filterGroup": "Sister Blades"
+    },
+    {
+      "slug": "soulfilled-ankh",
+      "name": "Soulfilled Ankh",
+      "icon": "/images/games/hades-ii/icons/Hammer_Staff_43.webp",
+      "badge": "Hammer",
+      "subtitle": "Witch's Staff",
+      "summary": "Damage Bonus: 5.",
+      "tags": [
+        "Witch's Staff"
+      ],
+      "filterGroup": "Witch's Staff"
+    },
+    {
+      "slug": "sudden-burst",
+      "name": "Sudden Burst",
+      "icon": "/images/games/hades-ii/icons/Hammer_Torch_28.webp",
+      "badge": "Hammer",
+      "subtitle": "Umbral Flames",
+      "summary": "Discount: -1 · Charge Speed: +50%.",
+      "tags": [
+        "Umbral Flames"
+      ],
+      "filterGroup": "Umbral Flames"
+    },
+    {
+      "slug": "sudden-cleaver",
+      "name": "Sudden Cleaver",
+      "icon": "/images/games/hades-ii/icons/Hammer_Axe_30.webp",
+      "badge": "Hammer",
+      "subtitle": "Moonstone Axe",
+      "summary": "Daedalus Hammer upgrade for Moonstone Axe.",
+      "tags": [
+        "Moonstone Axe"
+      ],
+      "filterGroup": "Moonstone Axe"
+    },
+    {
+      "slug": "sudden-flurry",
+      "name": "Sudden Flurry",
+      "icon": "/images/games/hades-ii/icons/Hammer_Daggers_30.webp",
+      "badge": "Hammer",
+      "subtitle": "Sister Blades",
+      "summary": "Charge Speed: +40%.",
+      "tags": [
+        "Sister Blades"
+      ],
+      "filterGroup": "Sister Blades"
+    },
+    {
+      "slug": "sudden-salvo",
+      "name": "Sudden Salvo",
+      "icon": "/images/games/hades-ii/icons/Hammer_Suit_14.webp",
+      "badge": "Hammer",
+      "subtitle": "Black Coat",
+      "summary": "Discount: -20%.",
+      "tags": [
+        "Black Coat"
+      ],
+      "filterGroup": "Black Coat"
+    },
+    {
+      "slug": "sureshot-flurry",
+      "name": "Sureshot Flurry",
+      "icon": "/images/games/hades-ii/icons/Hammer_Daggers_36.webp",
+      "badge": "Hammer",
+      "subtitle": "Sister Blades",
+      "summary": "Daedalus Hammer upgrade for Sister Blades.",
+      "tags": [
+        "Sister Blades"
+      ],
+      "filterGroup": "Sister Blades"
+    },
+    {
+      "slug": "sweeping-ambush",
+      "name": "Sweeping Ambush",
+      "icon": "/images/games/hades-ii/icons/Hammer_Daggers_29.webp",
+      "badge": "Hammer",
+      "subtitle": "Sister Blades",
+      "summary": "Magick: 20 · Damage Bonus: +400%.",
+      "tags": [
+        "Sister Blades"
+      ],
+      "filterGroup": "Sister Blades"
+    },
+    {
+      "slug": "trick-knives",
+      "name": "Trick Knives",
+      "icon": "/images/games/hades-ii/icons/Hammer_Daggers_41.webp",
+      "badge": "Hammer",
+      "subtitle": "Sister Blades",
+      "summary": "Count: 3.",
+      "tags": [
+        "Sister Blades"
+      ],
+      "filterGroup": "Sister Blades"
+    },
+    {
+      "slug": "twisting-crash",
+      "name": "Twisting Crash",
+      "icon": "/images/games/hades-ii/icons/Hammer_Lob_04.webp",
+      "badge": "Hammer",
+      "subtitle": "Argent Skull",
+      "summary": "Daedalus Hammer upgrade for Argent Skull.",
+      "tags": [
+        "Argent Skull"
+      ],
+      "filterGroup": "Argent Skull"
+    },
+    {
+      "slug": "vampiric-cataclysm",
+      "name": "Vampiric Cataclysm",
+      "icon": "/images/games/hades-ii/icons/Hammer_Staff_31.webp",
+      "badge": "Hammer",
+      "subtitle": "Witch's Staff",
+      "summary": "Life Restored: 5.",
+      "tags": [
+        "Witch's Staff"
+      ],
+      "filterGroup": "Witch's Staff"
+    },
+    {
+      "slug": "venerated-relic",
+      "name": "Venerated Relic",
+      "icon": "/images/games/hades-ii/icons/Hammer_Lob_17.webp",
+      "badge": "Hammer",
+      "subtitle": "Argent Skull",
+      "summary": "Duration Increase: +3.",
+      "tags": [
+        "Argent Skull"
+      ],
+      "filterGroup": "Argent Skull"
+    },
+    {
+      "slug": "volatile-array",
+      "name": "Volatile Array",
+      "icon": "/images/games/hades-ii/icons/Hammer_Lob_07.webp",
+      "badge": "Hammer",
+      "subtitle": "Argent Skull",
+      "summary": "Damage: 50%.",
+      "tags": [
+        "Argent Skull"
+      ],
+      "filterGroup": "Argent Skull"
+    },
+    {
+      "slug": "whirling-helix",
+      "name": "Whirling Helix",
+      "icon": "/images/games/hades-ii/icons/Hammer_Torch_33.webp",
+      "badge": "Hammer",
+      "subtitle": "Umbral Flames",
+      "summary": "Daedalus Hammer upgrade for Umbral Flames.",
+      "tags": [
+        "Umbral Flames"
+      ],
+      "filterGroup": "Umbral Flames"
+    },
+    {
+      "slug": "wicked-onslaught",
+      "name": "Wicked Onslaught",
+      "icon": "/images/games/hades-ii/icons/Hammer_Daggers_31.webp",
+      "badge": "Hammer",
+      "subtitle": "Sister Blades",
+      "summary": "Daedalus Hammer upgrade for Sister Blades.",
+      "tags": [
+        "Sister Blades"
+      ],
+      "filterGroup": "Sister Blades"
+    },
+    {
+      "slug": "wicked-thrasher",
+      "name": "Wicked Thrasher",
+      "icon": "/images/games/hades-ii/icons/Hammer_Staff_29.webp",
+      "badge": "Hammer",
+      "subtitle": "Witch's Staff",
+      "summary": "Daedalus Hammer upgrade for Witch's Staff.",
+      "tags": [
+        "Witch's Staff"
+      ],
+      "filterGroup": "Witch's Staff"
+    },
+    {
+      "slug": "wide-grin",
+      "name": "Wide Grin",
+      "icon": "/images/games/hades-ii/icons/Hammer_Lob_10.webp",
+      "badge": "Hammer",
+      "subtitle": "Argent Skull",
+      "summary": "Daedalus Hammer upgrade for Argent Skull.",
+      "tags": [
+        "Argent Skull"
+      ],
+      "filterGroup": "Argent Skull"
+    },
+    {
+      "slug": "world-collider",
+      "name": "World Collider",
+      "icon": "/images/games/hades-ii/icons/Hammer_Suit_08.webp",
+      "badge": "Hammer",
+      "subtitle": "Black Coat",
+      "summary": "Damage Bonus: 100.",
+      "tags": [
+        "Black Coat"
+      ],
+      "filterGroup": "Black Coat"
+    }
+  ]
+}

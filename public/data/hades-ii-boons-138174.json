@@ -1,0 +1,3664 @@
+{
+  "game": "hades-ii",
+  "version": "138174",
+  "category": "boons",
+  "label": "Boons",
+  "count": 242,
+  "entities": [
+    {
+      "slug": "flutter-strike",
+      "name": "Flutter Strike",
+      "icon": "/images/games/hades-ii/icons/Boon_Aphrodite_27.webp",
+      "badge": "Attack",
+      "subtitle": "Aphrodite · Core Attack",
+      "summary": "Close-Up Damage: +80% / +100% / +120% / +140% (Common–Heroic).",
+      "tags": [
+        "Water",
+        "Attack"
+      ],
+      "filterGroup": "Core Boon",
+      "sources": [
+        "Aphrodite"
+      ]
+    },
+    {
+      "slug": "flutter-flourish",
+      "name": "Flutter Flourish",
+      "icon": "/images/games/hades-ii/icons/Boon_Aphrodite_30.webp",
+      "badge": "Special",
+      "subtitle": "Aphrodite · Core Special",
+      "summary": "Close-Up Damage: +100% / +150% / +200% / +250% (Common–Heroic).",
+      "tags": [
+        "Water",
+        "Special"
+      ],
+      "filterGroup": "Core Boon",
+      "sources": [
+        "Aphrodite"
+      ]
+    },
+    {
+      "slug": "rapture-ring",
+      "name": "Rapture Ring",
+      "icon": "/images/games/hades-ii/icons/Boon_Aphrodite_29.webp",
+      "badge": "Cast",
+      "subtitle": "Aphrodite · Core Cast",
+      "summary": "Weak Duration: 1s · Weak Damage Reduction: 30%.",
+      "tags": [
+        "Air",
+        "Cast"
+      ],
+      "filterGroup": "Core Boon",
+      "sources": [
+        "Aphrodite"
+      ]
+    },
+    {
+      "slug": "passion-rush",
+      "name": "Passion Rush",
+      "icon": "/images/games/hades-ii/icons/Boon_Aphrodite_28.webp",
+      "badge": "Sprint",
+      "subtitle": "Aphrodite · Core Sprint",
+      "summary": "Weak Duration: 1s · Weak Damage Reduction: 30%.",
+      "tags": [
+        "Air",
+        "Sprint"
+      ],
+      "filterGroup": "Core Boon",
+      "sources": [
+        "Aphrodite"
+      ]
+    },
+    {
+      "slug": "glamour-gain",
+      "name": "Glamour Gain",
+      "icon": "/images/games/hades-ii/icons/Boon_Aphrodite_42.webp",
+      "badge": "Magick Gain",
+      "subtitle": "Aphrodite · Core Magick Gain",
+      "summary": "Magick Restoration: 6 / 8 / 10 / 12 (Common–Heroic) · Weak Duration: 1s · Weak Damage Reduction: 30%.",
+      "tags": [
+        "Air",
+        "Magick Gain"
+      ],
+      "filterGroup": "Core Boon",
+      "sources": [
+        "Aphrodite"
+      ]
+    },
+    {
+      "slug": "nova-strike",
+      "name": "Nova Strike",
+      "icon": "/images/games/hades-ii/icons/Boon_Apollo_27.webp",
+      "badge": "Attack",
+      "subtitle": "Apollo · Core Attack",
+      "summary": "Attack Damage: +40% / +60% / +80% / +100% (Common–Heroic) · Area Size: +20%.",
+      "tags": [
+        "Air",
+        "Attack"
+      ],
+      "filterGroup": "Core Boon",
+      "sources": [
+        "Apollo"
+      ]
+    },
+    {
+      "slug": "nova-flourish",
+      "name": "Nova Flourish",
+      "icon": "/images/games/hades-ii/icons/Boon_Apollo_30.webp",
+      "badge": "Special",
+      "subtitle": "Apollo · Core Special",
+      "summary": "Special Damage: +60% / +80% / +100% / +120% (Common–Heroic) · Area Size: +60%.",
+      "tags": [
+        "Air",
+        "Special"
+      ],
+      "filterGroup": "Core Boon",
+      "sources": [
+        "Apollo"
+      ]
+    },
+    {
+      "slug": "solar-ring",
+      "name": "Solar Ring",
+      "icon": "/images/games/hades-ii/icons/Boon_Apollo_29.webp",
+      "badge": "Cast",
+      "subtitle": "Apollo · Core Cast",
+      "summary": "Daze Chance: 20% · Daze Duration: 9s.",
+      "tags": [
+        "Fire",
+        "Cast"
+      ],
+      "filterGroup": "Core Boon",
+      "sources": [
+        "Apollo"
+      ]
+    },
+    {
+      "slug": "blinding-rush",
+      "name": "Blinding Rush",
+      "icon": "/images/games/hades-ii/icons/Boon_Apollo_28.webp",
+      "badge": "Sprint",
+      "subtitle": "Apollo · Core Sprint",
+      "summary": "Daze Chance: 20% · Daze Duration: 9s.",
+      "tags": [
+        "Fire",
+        "Sprint"
+      ],
+      "filterGroup": "Core Boon",
+      "sources": [
+        "Apollo"
+      ]
+    },
+    {
+      "slug": "lucid-gain",
+      "name": "Lucid Gain",
+      "icon": "/images/games/hades-ii/icons/Boon_Apollo_35.webp",
+      "badge": "Magick Gain",
+      "subtitle": "Apollo · Core Magick Gain",
+      "summary": "Magick Restored: 40 / 60 / 80 / 100 (Common–Heroic).",
+      "tags": [
+        "Air",
+        "Magick Gain"
+      ],
+      "filterGroup": "Core Boon",
+      "sources": [
+        "Apollo"
+      ]
+    },
+    {
+      "slug": "vicious-strike",
+      "name": "Vicious Strike",
+      "icon": "/images/games/hades-ii/icons/Boon_Ares_27.webp",
+      "badge": "Attack",
+      "subtitle": "Ares · Core Attack",
+      "summary": "Attack Damage: +20% / +30% / +40% / +50% (Common–Heroic) · Wounds Duration: 3s · Wounds Power Bonus: 50.",
+      "tags": [
+        "Earth",
+        "Attack"
+      ],
+      "filterGroup": "Core Boon",
+      "sources": [
+        "Ares"
+      ]
+    },
+    {
+      "slug": "vicious-flourish",
+      "name": "Vicious Flourish",
+      "icon": "/images/games/hades-ii/icons/Boon_Ares_30.webp",
+      "badge": "Special",
+      "subtitle": "Ares · Core Special",
+      "summary": "Special Damage: +30% / +40% / +50% / +60% (Common–Heroic) · Wounds Duration: 3s · Wounds Power Bonus: 50.",
+      "tags": [
+        "Earth",
+        "Special"
+      ],
+      "filterGroup": "Core Boon",
+      "sources": [
+        "Ares"
+      ]
+    },
+    {
+      "slug": "sword-ring",
+      "name": "Sword Ring",
+      "icon": "/images/games/hades-ii/icons/Boon_Ares_29.webp",
+      "badge": "Cast",
+      "subtitle": "Ares · Core Cast",
+      "summary": "Tracked stat: Blade Damage.",
+      "tags": [
+        "Earth",
+        "Cast"
+      ],
+      "filterGroup": "Core Boon",
+      "sources": [
+        "Ares"
+      ]
+    },
+    {
+      "slug": "stabbing-rush",
+      "name": "Stabbing Rush",
+      "icon": "/images/games/hades-ii/icons/Boon_Ares_28.webp",
+      "badge": "Sprint",
+      "subtitle": "Ares · Core Sprint",
+      "summary": "Tracked stat: Blades Damage.",
+      "tags": [
+        "Earth",
+        "Sprint"
+      ],
+      "filterGroup": "Core Boon",
+      "sources": [
+        "Ares"
+      ]
+    },
+    {
+      "slug": "grisly-gain",
+      "name": "Grisly Gain",
+      "icon": "/images/games/hades-ii/icons/Boon_Ares_31.webp",
+      "badge": "Magick Gain",
+      "subtitle": "Ares · Core Magick Gain",
+      "summary": "Magick Restored per Plasma: 15 / 20 / 25 / 30 (Common–Heroic).",
+      "tags": [
+        "Earth",
+        "Magick Gain"
+      ],
+      "filterGroup": "Core Boon",
+      "sources": [
+        "Ares"
+      ]
+    },
+    {
+      "slug": "ice-strike",
+      "name": "Ice Strike",
+      "icon": "/images/games/hades-ii/icons/Boon_Demeter_27.webp",
+      "badge": "Attack",
+      "subtitle": "Demeter · Core Attack",
+      "summary": "Attack Damage: +30% / +45% / +60% / +75% (Common–Heroic) · Freeze Duration: 10s · Freeze Duration: 2s.",
+      "tags": [
+        "Water",
+        "Attack"
+      ],
+      "filterGroup": "Core Boon",
+      "sources": [
+        "Demeter"
+      ]
+    },
+    {
+      "slug": "ice-flourish",
+      "name": "Ice Flourish",
+      "icon": "/images/games/hades-ii/icons/Boon_Demeter_30.webp",
+      "badge": "Special",
+      "subtitle": "Demeter · Core Special",
+      "summary": "Special Damage: +40% / +60% / +80% / +100% (Common–Heroic) · Freeze Duration: 10s · Freeze Duration: 2s.",
+      "tags": [
+        "Water",
+        "Special"
+      ],
+      "filterGroup": "Core Boon",
+      "sources": [
+        "Demeter"
+      ]
+    },
+    {
+      "slug": "arctic-ring",
+      "name": "Arctic Ring",
+      "icon": "/images/games/hades-ii/icons/Boon_Demeter_29.webp",
+      "badge": "Cast",
+      "subtitle": "Demeter · Core Cast",
+      "summary": "Detonation Delay: 0.5s · Freeze Duration: 10s · Freeze Duration: 2s.",
+      "tags": [
+        "Water",
+        "Cast"
+      ],
+      "filterGroup": "Core Boon",
+      "sources": [
+        "Demeter"
+      ]
+    },
+    {
+      "slug": "frigid-rush",
+      "name": "Frigid Rush",
+      "icon": "/images/games/hades-ii/icons/Boon_Demeter_28.webp",
+      "badge": "Sprint",
+      "subtitle": "Demeter · Core Sprint",
+      "summary": "Chill Amount: 20% · Freeze Duration: 3s.",
+      "tags": [
+        "Water",
+        "Sprint"
+      ],
+      "filterGroup": "Core Boon",
+      "sources": [
+        "Demeter"
+      ]
+    },
+    {
+      "slug": "tranquil-gain",
+      "name": "Tranquil Gain",
+      "icon": "/images/games/hades-ii/icons/Boon_Demeter_31.webp",
+      "badge": "Magick Gain",
+      "subtitle": "Demeter · Core Magick Gain",
+      "summary": "Magick Restoration: 50% / 75% / 100% / 125% (Common–Heroic) · Move Penalty Duration: 0.5s.",
+      "tags": [
+        "Earth",
+        "Magick Gain"
+      ],
+      "filterGroup": "Core Boon",
+      "sources": [
+        "Demeter"
+      ]
+    },
+    {
+      "slug": "volcanic-strike",
+      "name": "Volcanic Strike",
+      "icon": "/images/games/hades-ii/icons/Boon_Hephaestus_27.webp",
+      "badge": "Attack",
+      "subtitle": "Hephaestus · Core Attack",
+      "summary": "Blast Recharge Time: 12s / 10s / 8s / 6s (Common–Heroic).",
+      "tags": [
+        "Fire",
+        "Attack"
+      ],
+      "filterGroup": "Core Boon",
+      "sources": [
+        "Hephaestus"
+      ]
+    },
+    {
+      "slug": "volcanic-flourish",
+      "name": "Volcanic Flourish",
+      "icon": "/images/games/hades-ii/icons/Boon_Hephaestus_30.webp",
+      "badge": "Special",
+      "subtitle": "Hephaestus · Core Special",
+      "summary": "Blast Recharge Time: 14s / 12s / 10s / 8s (Common–Heroic).",
+      "tags": [
+        "Fire",
+        "Special"
+      ],
+      "filterGroup": "Core Boon",
+      "sources": [
+        "Hephaestus"
+      ]
+    },
+    {
+      "slug": "anvil-ring",
+      "name": "Anvil Ring",
+      "icon": "/images/games/hades-ii/icons/Boon_Hephaestus_29.webp",
+      "badge": "Cast",
+      "subtitle": "Hephaestus · Core Cast",
+      "summary": "Detonation Delay: 1s · Detonations: 3.",
+      "tags": [
+        "Earth",
+        "Cast"
+      ],
+      "filterGroup": "Core Boon",
+      "sources": [
+        "Hephaestus"
+      ]
+    },
+    {
+      "slug": "smithy-rush",
+      "name": "Smithy Rush",
+      "icon": "/images/games/hades-ii/icons/Boon_Hephaestus_28.webp",
+      "badge": "Sprint",
+      "subtitle": "Hephaestus · Core Sprint",
+      "summary": "Blast Recharge Time: 10s / 9s / 8s / 7s (Common–Heroic).",
+      "tags": [
+        "Fire",
+        "Sprint"
+      ],
+      "filterGroup": "Core Boon",
+      "sources": [
+        "Hephaestus"
+      ]
+    },
+    {
+      "slug": "tough-gain",
+      "name": "Tough Gain",
+      "icon": "/images/games/hades-ii/icons/Boon_Hephaestus_31.webp",
+      "badge": "Magick Gain",
+      "subtitle": "Hephaestus · Core Magick Gain",
+      "summary": "Damage per Hit: 1 / 2 / 3 / 4 (Common–Heroic) · Magick: 150.",
+      "tags": [
+        "Earth",
+        "Magick Gain"
+      ],
+      "filterGroup": "Core Boon",
+      "sources": [
+        "Hephaestus"
+      ]
+    },
+    {
+      "slug": "sworn-strike",
+      "name": "Sworn Strike",
+      "icon": "/images/games/hades-ii/icons/Boon_Hera_27.webp",
+      "badge": "Attack",
+      "subtitle": "Hera · Core Attack",
+      "summary": "Attack Damage: +50% / +60% / +70% / +80% (Common–Heroic) · Hitch Duration: 8s · Hitch Shared Damage: 30%.",
+      "tags": [
+        "Earth",
+        "Attack"
+      ],
+      "filterGroup": "Core Boon",
+      "sources": [
+        "Hera"
+      ]
+    },
+    {
+      "slug": "sworn-flourish",
+      "name": "Sworn Flourish",
+      "icon": "/images/games/hades-ii/icons/Boon_Hera_30.webp",
+      "badge": "Special",
+      "subtitle": "Hera · Core Special",
+      "summary": "Special Damage: +60% / +70% / +80% / +90% (Common–Heroic) · Hitch Duration: 8s · Hitch Shared Damage: 30%.",
+      "tags": [
+        "Earth",
+        "Special"
+      ],
+      "filterGroup": "Core Boon",
+      "sources": [
+        "Hera"
+      ]
+    },
+    {
+      "slug": "engagement-ring",
+      "name": "Engagement Ring",
+      "icon": "/images/games/hades-ii/icons/Boon_Hera_29.webp",
+      "badge": "Cast",
+      "subtitle": "Hera · Core Cast",
+      "summary": "Hitch Duration: 8s · Hitch Shared Damage: 30%.",
+      "tags": [
+        "Air",
+        "Cast"
+      ],
+      "filterGroup": "Core Boon",
+      "sources": [
+        "Hera"
+      ]
+    },
+    {
+      "slug": "nexus-rush",
+      "name": "Nexus Rush",
+      "icon": "/images/games/hades-ii/icons/Boon_Hera_28.webp",
+      "badge": "Sprint",
+      "subtitle": "Hera · Core Sprint",
+      "summary": "Hitch Duration: 8s · Damage with Hitch: 30%.",
+      "tags": [
+        "Fire",
+        "Sprint"
+      ],
+      "filterGroup": "Core Boon",
+      "sources": [
+        "Hera"
+      ]
+    },
+    {
+      "slug": "born-gain",
+      "name": "Born Gain",
+      "icon": "/images/games/hades-ii/icons/Boon_Hera_32.webp",
+      "badge": "Magick Gain",
+      "subtitle": "Hera · Core Magick Gain",
+      "summary": "Magick Primed: 20 / 18 / 16 / 14 (Common–Heroic) · Threshold: 5.",
+      "tags": [
+        "Water",
+        "Magick Gain"
+      ],
+      "filterGroup": "Core Boon",
+      "sources": [
+        "Hera"
+      ]
+    },
+    {
+      "slug": "flame-strike",
+      "name": "Flame Strike",
+      "icon": "/images/games/hades-ii/icons/Boon_Hestia_27.webp",
+      "badge": "Attack",
+      "subtitle": "Hestia · Core Attack",
+      "summary": "Scorch Damage: 30 / 45 / 60 / 75 (Common–Heroic) · Scorch DPS: 100.",
+      "tags": [
+        "Fire",
+        "Attack"
+      ],
+      "filterGroup": "Core Boon",
+      "sources": [
+        "Hestia"
+      ]
+    },
+    {
+      "slug": "flame-flourish",
+      "name": "Flame Flourish",
+      "icon": "/images/games/hades-ii/icons/Boon_Hestia_30.webp",
+      "badge": "Special",
+      "subtitle": "Hestia · Core Special",
+      "summary": "Scorch Damage: 35 / 45 / 55 / 65 (Common–Heroic) · Scorch DPS: 100.",
+      "tags": [
+        "Fire",
+        "Special"
+      ],
+      "filterGroup": "Core Boon",
+      "sources": [
+        "Hestia"
+      ]
+    },
+    {
+      "slug": "smolder-ring",
+      "name": "Smolder Ring",
+      "icon": "/images/games/hades-ii/icons/Boon_Hestia_29.webp",
+      "badge": "Cast",
+      "subtitle": "Hestia · Core Cast",
+      "summary": "Scorch Damage: 40 / 60 / 80 / 100 (Common–Heroic) · Application Interval: 1s · Scorch DPS: 100.",
+      "tags": [
+        "Fire",
+        "Cast"
+      ],
+      "filterGroup": "Core Boon",
+      "sources": [
+        "Hestia"
+      ]
+    },
+    {
+      "slug": "heat-rush",
+      "name": "Heat Rush",
+      "icon": "/images/games/hades-ii/icons/Boon_Hestia_28.webp",
+      "badge": "Sprint",
+      "subtitle": "Hestia · Core Sprint",
+      "summary": "Damage Taken: 1.",
+      "tags": [
+        "Fire",
+        "Sprint"
+      ],
+      "filterGroup": "Core Boon",
+      "sources": [
+        "Hestia"
+      ]
+    },
+    {
+      "slug": "cardio-gain",
+      "name": "Cardio Gain",
+      "icon": "/images/games/hades-ii/icons/Boon_Hestia_31.webp",
+      "badge": "Magick Gain",
+      "subtitle": "Hestia · Core Magick Gain",
+      "summary": "Magick Restored per Strike: 4 / 6 / 8 / 10 (Common–Heroic).",
+      "tags": [
+        "Fire",
+        "Magick Gain"
+      ],
+      "filterGroup": "Core Boon",
+      "sources": [
+        "Hestia"
+      ]
+    },
+    {
+      "slug": "wave-strike",
+      "name": "Wave Strike",
+      "icon": "/images/games/hades-ii/icons/Boon_Poseidon_27.webp",
+      "badge": "Attack",
+      "subtitle": "Poseidon · Core Attack",
+      "summary": "Tracked stat: Splash Damage.",
+      "tags": [
+        "Water",
+        "Attack"
+      ],
+      "filterGroup": "Core Boon",
+      "sources": [
+        "Poseidon"
+      ]
+    },
+    {
+      "slug": "wave-flourish",
+      "name": "Wave Flourish",
+      "icon": "/images/games/hades-ii/icons/Boon_Poseidon_30.webp",
+      "badge": "Special",
+      "subtitle": "Poseidon · Core Special",
+      "summary": "Tracked stat: Splash Damage.",
+      "tags": [
+        "Water",
+        "Special"
+      ],
+      "filterGroup": "Core Boon",
+      "sources": [
+        "Poseidon"
+      ]
+    },
+    {
+      "slug": "tidal-ring",
+      "name": "Tidal Ring",
+      "icon": "/images/games/hades-ii/icons/Boon_Poseidon_29.webp",
+      "badge": "Cast",
+      "subtitle": "Poseidon · Core Cast",
+      "summary": "Knockback Amplify Duration: 3s.",
+      "tags": [
+        "Water",
+        "Cast"
+      ],
+      "filterGroup": "Core Boon",
+      "sources": [
+        "Poseidon"
+      ]
+    },
+    {
+      "slug": "breaker-rush",
+      "name": "Breaker Rush",
+      "icon": "/images/games/hades-ii/icons/Boon_Poseidon_28.webp",
+      "badge": "Sprint",
+      "subtitle": "Poseidon · Core Sprint",
+      "summary": "Magick Cost: 5.",
+      "tags": [
+        "Water",
+        "Sprint"
+      ],
+      "filterGroup": "Core Boon",
+      "sources": [
+        "Poseidon"
+      ]
+    },
+    {
+      "slug": "flood-gain",
+      "name": "Flood Gain",
+      "icon": "/images/games/hades-ii/icons/Boon_Poseidon_31.webp",
+      "badge": "Magick Gain",
+      "subtitle": "Poseidon · Core Magick Gain",
+      "summary": "Magick Flood Duration: 4s / 5s / 6s / 7s (Common–Heroic) · Ex Damage Multiplier: +50%.",
+      "tags": [
+        "Water",
+        "Magick Gain"
+      ],
+      "filterGroup": "Core Boon",
+      "sources": [
+        "Poseidon"
+      ]
+    },
+    {
+      "slug": "heaven-strike",
+      "name": "Heaven Strike",
+      "icon": "/images/games/hades-ii/icons/Boon_Zeus_27.webp",
+      "badge": "Attack",
+      "subtitle": "Zeus · Core Attack",
+      "summary": "Blitz Duration: 4s · Blitz Threshold: 120.",
+      "tags": [
+        "Air",
+        "Attack"
+      ],
+      "filterGroup": "Core Boon",
+      "sources": [
+        "Zeus"
+      ]
+    },
+    {
+      "slug": "heaven-flourish",
+      "name": "Heaven Flourish",
+      "icon": "/images/games/hades-ii/icons/Boon_Zeus_30.webp",
+      "badge": "Special",
+      "subtitle": "Zeus · Core Special",
+      "summary": "Blitz Duration: 4s · Blitz Threshold: 120.",
+      "tags": [
+        "Air",
+        "Special"
+      ],
+      "filterGroup": "Core Boon",
+      "sources": [
+        "Zeus"
+      ]
+    },
+    {
+      "slug": "storm-ring",
+      "name": "Storm Ring",
+      "icon": "/images/games/hades-ii/icons/Boon_Zeus_29.webp",
+      "badge": "Cast",
+      "subtitle": "Zeus · Core Cast",
+      "summary": "Bolt Damage: 0.3s.",
+      "tags": [
+        "Air",
+        "Cast"
+      ],
+      "filterGroup": "Core Boon",
+      "sources": [
+        "Zeus"
+      ]
+    },
+    {
+      "slug": "thunder-rush",
+      "name": "Thunder Rush",
+      "icon": "/images/games/hades-ii/icons/Boon_Zeus_28.webp",
+      "badge": "Sprint",
+      "subtitle": "Zeus · Core Sprint",
+      "summary": "Detonation Delay: 0.3s.",
+      "tags": [
+        "Air",
+        "Sprint"
+      ],
+      "filterGroup": "Core Boon",
+      "sources": [
+        "Zeus"
+      ]
+    },
+    {
+      "slug": "ionic-gain",
+      "name": "Ionic Gain",
+      "icon": "/images/games/hades-ii/icons/Boon_Zeus_34.webp",
+      "badge": "Magick Gain",
+      "subtitle": "Zeus · Core Magick Gain",
+      "summary": "Tracked stat: Reappearance Time.",
+      "tags": [
+        "Air",
+        "Magick Gain"
+      ],
+      "filterGroup": "Core Boon",
+      "sources": [
+        "Zeus"
+      ]
+    },
+    {
+      "slug": "addled",
+      "name": "Addled",
+      "icon": "/images/games/hades-ii/icons/Boon_Chaos_37.webp",
+      "badge": "Chaos Curse",
+      "subtitle": "Chaos · Chaos Curse",
+      "summary": "Damage: 3–6.",
+      "tags": [],
+      "filterGroup": "Chaos Curse",
+      "sources": [
+        "Chaos"
+      ]
+    },
+    {
+      "slug": "affluence",
+      "name": "Affluence",
+      "icon": "/images/games/hades-ii/icons/Boon_Chaos_49.webp",
+      "badge": "Chaos Blessing",
+      "subtitle": "Chaos · Chaos Blessing",
+      "summary": "Money Reward Increase: +40%–60%.",
+      "tags": [],
+      "filterGroup": "Chaos Blessing",
+      "sources": [
+        "Chaos"
+      ]
+    },
+    {
+      "slug": "air-quality",
+      "name": "Air Quality",
+      "icon": "/images/games/hades-ii/icons/Boon_Zeus_31.webp",
+      "badge": "Boon",
+      "subtitle": "Zeus · Boon",
+      "summary": "Min Damage per Hit: 50.",
+      "tags": [],
+      "filterGroup": "Boon",
+      "sources": [
+        "Zeus"
+      ]
+    },
+    {
+      "slug": "all-together",
+      "name": "All Together",
+      "icon": "/images/games/hades-ii/icons/Boon_Hera_40.webp",
+      "badge": "Legendary",
+      "subtitle": "Hera · Legendary",
+      "summary": "Tracked stat: Essences Gained per Element.",
+      "tags": [
+        "Aether",
+        "Earth",
+        "Air",
+        "Fire",
+        "Water"
+      ],
+      "filterGroup": "Legendary",
+      "sources": [
+        "Hera"
+      ]
+    },
+    {
+      "slug": "arc-flash",
+      "name": "Arc Flash",
+      "icon": "/images/games/hades-ii/icons/Boon_Zeus_38.webp",
+      "badge": "Boon",
+      "subtitle": "Zeus · Boon",
+      "summary": "Omega-Blitz Bonus Damage: +30% / +40% / +50% / +60% (Common–Heroic) · Blitz Duration: 4s · Blitz Threshold: 120.",
+      "tags": [
+        "Air"
+      ],
+      "filterGroup": "Boon",
+      "sources": [
+        "Zeus"
+      ]
+    },
+    {
+      "slug": "arctic-gale",
+      "name": "Arctic Gale",
+      "icon": "/images/games/hades-ii/icons/Boon_Demeter_32.webp",
+      "badge": "Boon",
+      "subtitle": "Demeter · Boon",
+      "summary": "Chill Amount: 20% · Freeze Duration: 3s.",
+      "tags": [
+        "Water"
+      ],
+      "filterGroup": "Boon",
+      "sources": [
+        "Demeter"
+      ]
+    },
+    {
+      "slug": "arterial-spray",
+      "name": "Arterial Spray",
+      "icon": "/images/games/hades-ii/icons/Boon_Ares_46.webp",
+      "badge": "Duo",
+      "subtitle": "Ares & Poseidon · Duo",
+      "summary": "Tracked stat: Double Splash Chance.",
+      "tags": [
+        "Aether"
+      ],
+      "filterGroup": "Duo",
+      "sources": [
+        "Ares",
+        "Poseidon"
+      ]
+    },
+    {
+      "slug": "atrophic",
+      "name": "Atrophic",
+      "icon": "/images/games/hades-ii/icons/Boon_Chaos_27.webp",
+      "badge": "Chaos Curse",
+      "subtitle": "Chaos · Chaos Curse",
+      "summary": "Temporary Chaos drawback paired with a Chaos blessing.",
+      "tags": [],
+      "filterGroup": "Chaos Curse",
+      "sources": [
+        "Chaos"
+      ]
+    },
+    {
+      "slug": "back-burner",
+      "name": "Back Burner",
+      "icon": "/images/games/hades-ii/icons/Boon_Apollo_37.webp",
+      "badge": "Boon",
+      "subtitle": "Apollo · Boon",
+      "summary": "Backstab Damage: +50% / +75% / +100% / +125% (Common–Heroic) · Daze Duration: 9s · Daze Chance: 20%.",
+      "tags": [
+        "Fire"
+      ],
+      "filterGroup": "Boon",
+      "sources": [
+        "Apollo"
+      ]
+    },
+    {
+      "slug": "barren",
+      "name": "Barren",
+      "icon": "/images/games/hades-ii/icons/Boon_Chaos_43.webp",
+      "badge": "Chaos Curse",
+      "subtitle": "Chaos · Chaos Curse",
+      "summary": "Temporary Chaos drawback paired with a Chaos blessing.",
+      "tags": [],
+      "filterGroup": "Chaos Curse",
+      "sources": [
+        "Chaos"
+      ]
+    },
+    {
+      "slug": "beach-ball",
+      "name": "Beach Ball",
+      "icon": "/images/games/hades-ii/icons/Boon_Poseidon_45.webp",
+      "badge": "Duo",
+      "subtitle": "Apollo & Poseidon · Duo",
+      "summary": "Time: 2s.",
+      "tags": [
+        "Aether"
+      ],
+      "filterGroup": "Duo",
+      "sources": [
+        "Apollo",
+        "Poseidon"
+      ]
+    },
+    {
+      "slug": "blood-spree",
+      "name": "Blood Spree",
+      "icon": "/images/games/hades-ii/icons/Boon_Ares_38.webp",
+      "badge": "Boon",
+      "subtitle": "Ares · Boon",
+      "summary": "Requirement: 40.",
+      "tags": [
+        "Earth"
+      ],
+      "filterGroup": "Boon",
+      "sources": [
+        "Ares"
+      ]
+    },
+    {
+      "slug": "bottomless-drink",
+      "name": "Bottomless Drink",
+      "icon": "/images/games/hades-ii/icons/Boon_Dionysus_33.webp",
+      "badge": "Boon",
+      "subtitle": "Dionysus · Boon",
+      "summary": "Damage: 100. Offered during special encounters.",
+      "tags": [
+        "Water",
+        "Encounter Offer"
+      ],
+      "filterGroup": "Boon",
+      "sources": [
+        "Dionysus"
+      ]
+    },
+    {
+      "slug": "bounce-back",
+      "name": "Bounce Back",
+      "icon": "/images/games/hades-ii/icons/Boon_Dionysus_28.webp",
+      "badge": "Boon",
+      "subtitle": "Dionysus · Boon",
+      "summary": "Tracked stat: Lost Life Restored. Offered during special encounters.",
+      "tags": [
+        "Water",
+        "Encounter Offer"
+      ],
+      "filterGroup": "Boon",
+      "sources": [
+        "Dionysus"
+      ]
+    },
+    {
+      "slug": "brave-face",
+      "name": "Brave Face",
+      "icon": "/images/games/hades-ii/icons/Boon_Hephaestus_41.webp",
+      "badge": "Duo",
+      "subtitle": "Hephaestus & Hera · Duo",
+      "summary": "Magick Cost per Damage Point: 10 · Damage Blocked: 30%.",
+      "tags": [
+        "Aether"
+      ],
+      "filterGroup": "Duo",
+      "sources": [
+        "Hephaestus",
+        "Hera"
+      ]
+    },
+    {
+      "slug": "bridal-glow",
+      "name": "Bridal Glow",
+      "icon": "/images/games/hades-ii/icons/Boon_Hera_36.webp",
+      "badge": "Boon",
+      "subtitle": "Hera · Boon",
+      "summary": "Bonus Lv.: +1 / +2 / +3 / +4 (Common–Heroic).",
+      "tags": [
+        "Water"
+      ],
+      "filterGroup": "Boon",
+      "sources": [
+        "Hera"
+      ]
+    },
+    {
+      "slug": "broken-resolve",
+      "name": "Broken Resolve",
+      "icon": "/images/games/hades-ii/icons/Boon_Aphrodite_36.webp",
+      "badge": "Boon",
+      "subtitle": "Aphrodite · Boon",
+      "summary": "Weak Damage Reduction: 10% / 12% / 14% / 16% (Common–Heroic) · Weak Duration: 1s · Weak Damage Reduction: 30%.",
+      "tags": [
+        "Water"
+      ],
+      "filterGroup": "Boon",
+      "sources": [
+        "Aphrodite"
+      ]
+    },
+    {
+      "slug": "buried-treasure",
+      "name": "Buried Treasure",
+      "icon": "/images/games/hades-ii/icons/Boon_Poseidon_36.webp",
+      "badge": "Boon",
+      "subtitle": "Poseidon · Boon",
+      "summary": "Reward Value: +50% / +75% / +100% / +125% (Common–Heroic).",
+      "tags": [
+        "Water"
+      ],
+      "filterGroup": "Boon",
+      "sources": [
+        "Poseidon"
+      ]
+    },
+    {
+      "slug": "burning-desire",
+      "name": "Burning Desire",
+      "icon": "/images/games/hades-ii/icons/Boon_Hestia_45.webp",
+      "badge": "Duo",
+      "subtitle": "Aphrodite & Hestia · Duo",
+      "summary": "Weak Duration: 1s · Weak Damage Reduction: 30% · Scorch DPS: 100.",
+      "tags": [
+        "Aether"
+      ],
+      "filterGroup": "Duo",
+      "sources": [
+        "Aphrodite",
+        "Hestia"
+      ]
+    },
+    {
+      "slug": "carnal-pleasure",
+      "name": "Carnal Pleasure",
+      "icon": "/images/games/hades-ii/icons/Boon_Ares_49.webp",
+      "badge": "Duo",
+      "subtitle": "Aphrodite & Ares · Duo",
+      "summary": "Tracked stat: Chance of Heartthrob.",
+      "tags": [
+        "Aether"
+      ],
+      "filterGroup": "Duo",
+      "sources": [
+        "Aphrodite",
+        "Ares"
+      ]
+    },
+    {
+      "slug": "caustic",
+      "name": "Caustic",
+      "icon": "/images/games/hades-ii/icons/Boon_Chaos_33.webp",
+      "badge": "Chaos Curse",
+      "subtitle": "Chaos · Chaos Curse",
+      "summary": "Temporary Chaos drawback paired with a Chaos blessing.",
+      "tags": [],
+      "filterGroup": "Chaos Curse",
+      "sources": [
+        "Chaos"
+      ]
+    },
+    {
+      "slug": "celerity",
+      "name": "Celerity",
+      "icon": "/images/games/hades-ii/icons/Boon_Chaos_55.webp",
+      "badge": "Chaos Blessing",
+      "subtitle": "Chaos · Chaos Blessing",
+      "summary": "Chaos blessing granted after clearing a Chaos curse.",
+      "tags": [],
+      "filterGroup": "Chaos Blessing",
+      "sources": [
+        "Chaos"
+      ]
+    },
+    {
+      "slug": "chain-reaction",
+      "name": "Chain Reaction",
+      "icon": "/images/games/hades-ii/icons/Boon_Hestia_44.webp",
+      "badge": "Duo",
+      "subtitle": "Hephaestus & Hestia · Duo",
+      "summary": "Double Blast Timing: 2s.",
+      "tags": [
+        "Aether"
+      ],
+      "filterGroup": "Duo",
+      "sources": [
+        "Hephaestus",
+        "Hestia"
+      ]
+    },
+    {
+      "slug": "chant",
+      "name": "Chant",
+      "icon": "/images/games/hades-ii/icons/Boon_Chaos_58.webp",
+      "badge": "Chaos Blessing",
+      "subtitle": "Chaos · Chaos Blessing",
+      "summary": "Total Damage Bonus: +30% · Damage Bonus: +30%.",
+      "tags": [],
+      "filterGroup": "Chaos Blessing",
+      "sources": [
+        "Chaos"
+      ]
+    },
+    {
+      "slug": "chasm",
+      "name": "Chasm",
+      "icon": "/images/games/hades-ii/icons/Boon_Chaos_46.webp",
+      "badge": "Chaos Blessing",
+      "subtitle": "Chaos · Chaos Blessing",
+      "summary": "Damage Bonus: +20%–50%.",
+      "tags": [],
+      "filterGroup": "Chaos Blessing",
+      "sources": [
+        "Chaos"
+      ]
+    },
+    {
+      "slug": "cherished-heirloom",
+      "name": "Cherished Heirloom",
+      "icon": "/images/games/hades-ii/icons/Boon_Demeter_41.webp",
+      "badge": "Duo",
+      "subtitle": "Demeter & Hera · Duo",
+      "summary": "Bonus Keepsake Ranks: +1.",
+      "tags": [
+        "Aether"
+      ],
+      "filterGroup": "Duo",
+      "sources": [
+        "Demeter",
+        "Hera"
+      ]
+    },
+    {
+      "slug": "cinerary-circle",
+      "name": "Cinerary Circle",
+      "icon": "/images/games/hades-ii/icons/Boon_Hades_07.webp",
+      "badge": "Boon",
+      "subtitle": "Hades · Boon",
+      "summary": "Magick: 60. Offered during special encounters.",
+      "tags": [
+        "Encounter Offer"
+      ],
+      "filterGroup": "Boon",
+      "sources": [
+        "Hades"
+      ]
+    },
+    {
+      "slug": "coffin-nail",
+      "name": "Coffin Nail",
+      "icon": "/images/games/hades-ii/icons/Boon_Ares_45.webp",
+      "badge": "Duo",
+      "subtitle": "Ares & Hephaestus · Duo",
+      "summary": "Blade Bonus Damage: +25.",
+      "tags": [
+        "Aether"
+      ],
+      "filterGroup": "Duo",
+      "sources": [
+        "Ares",
+        "Hephaestus"
+      ]
+    },
+    {
+      "slug": "cold-storage",
+      "name": "Cold Storage",
+      "icon": "/images/games/hades-ii/icons/Boon_Demeter_39.webp",
+      "badge": "Boon",
+      "subtitle": "Demeter · Boon",
+      "summary": "Freeze Duration: +2 / +3 / +4 / +5 (Common–Heroic) · Freeze Duration: 10s · Freeze Duration: 2s.",
+      "tags": [
+        "Water"
+      ],
+      "filterGroup": "Boon",
+      "sources": [
+        "Demeter"
+      ]
+    },
+    {
+      "slug": "controlled-burn",
+      "name": "Controlled Burn",
+      "icon": "/images/games/hades-ii/icons/Boon_Hestia_34.webp",
+      "badge": "Boon",
+      "subtitle": "Hestia · Boon",
+      "summary": "Magick Cost: 10.",
+      "tags": [
+        "Fire"
+      ],
+      "filterGroup": "Boon",
+      "sources": [
+        "Hestia"
+      ]
+    },
+    {
+      "slug": "creation",
+      "name": "Creation",
+      "icon": "/images/games/hades-ii/icons/Boon_Chaos_53.webp",
+      "badge": "Chaos Blessing",
+      "subtitle": "Chaos · Chaos Blessing",
+      "summary": "Element Count: 1.",
+      "tags": [],
+      "filterGroup": "Chaos Blessing",
+      "sources": [
+        "Chaos"
+      ]
+    },
+    {
+      "slug": "cryo-pounder",
+      "name": "Cryo Pounder",
+      "icon": "/images/games/hades-ii/icons/Boon_Demeter_43.webp",
+      "badge": "Duo",
+      "subtitle": "Demeter & Hephaestus · Duo",
+      "summary": "Bonus Blast Damage: +50% · Freeze Duration: 10s · Freeze Duration: 2s.",
+      "tags": [
+        "Aether"
+      ],
+      "filterGroup": "Duo",
+      "sources": [
+        "Demeter",
+        "Hephaestus"
+      ]
+    },
+    {
+      "slug": "cut-above",
+      "name": "Cut Above",
+      "icon": "/images/games/hades-ii/icons/Boon_Ares_35.webp",
+      "badge": "Boon",
+      "subtitle": "Ares · Boon",
+      "summary": "Extra Magick Cost: +5.",
+      "tags": [
+        "Earth"
+      ],
+      "filterGroup": "Boon",
+      "sources": [
+        "Ares"
+      ]
+    },
+    {
+      "slug": "cutting-edge",
+      "name": "Cutting Edge",
+      "icon": "/images/games/hades-ii/icons/Boon_Ares_47.webp",
+      "badge": "Duo",
+      "subtitle": "Apollo & Ares · Duo",
+      "summary": "Blade Area of Effect: +50%.",
+      "tags": [
+        "Aether"
+      ],
+      "filterGroup": "Duo",
+      "sources": [
+        "Apollo",
+        "Ares"
+      ]
+    },
+    {
+      "slug": "dazzling-display",
+      "name": "Dazzling Display",
+      "icon": "/images/games/hades-ii/icons/Boon_Apollo_39.webp",
+      "badge": "Boon",
+      "subtitle": "Apollo · Boon",
+      "summary": "Daze Duration: 9s · Daze Chance: 20%.",
+      "tags": [
+        "Fire"
+      ],
+      "filterGroup": "Boon",
+      "sources": [
+        "Apollo"
+      ]
+    },
+    {
+      "slug": "death-warrant",
+      "name": "Death Warrant",
+      "icon": "/images/games/hades-ii/icons/Boon_Artemis_33.webp",
+      "badge": "Boon",
+      "subtitle": "Artemis · Boon",
+      "summary": "Mark Duration: 6s. Offered during special encounters.",
+      "tags": [
+        "Earth",
+        "Encounter Offer"
+      ],
+      "filterGroup": "Boon",
+      "sources": [
+        "Artemis"
+      ]
+    },
+    {
+      "slug": "deep-dissent",
+      "name": "Deep Dissent",
+      "icon": "/images/games/hades-ii/icons/Boon_Hades_02.webp",
+      "badge": "Boon",
+      "subtitle": "Hades · Boon",
+      "summary": "Debuff: -50% / -55% / -60% / -65% (Common–Heroic). Offered during special encounters.",
+      "tags": [
+        "Encounter Offer"
+      ],
+      "filterGroup": "Boon",
+      "sources": [
+        "Hades"
+      ]
+    },
+    {
+      "slug": "defensive-posture",
+      "name": "Defensive Posture",
+      "icon": "/images/games/hades-ii/icons/Boon_Athena_32.webp",
+      "badge": "Boon",
+      "subtitle": "Athena · Boon",
+      "summary": "Duration: 2s. Offered during special encounters.",
+      "tags": [
+        "Fire",
+        "Encounter Offer"
+      ],
+      "filterGroup": "Boon",
+      "sources": [
+        "Athena"
+      ]
+    },
+    {
+      "slug": "defiance",
+      "name": "Defiance",
+      "icon": "/images/games/hades-ii/icons/Boon_Chaos_59.webp",
+      "badge": "Chaos Blessing",
+      "subtitle": "Chaos · Chaos Blessing",
+      "summary": "Defiance Heal: 40%.",
+      "tags": [],
+      "filterGroup": "Chaos Blessing",
+      "sources": [
+        "Chaos"
+      ]
+    },
+    {
+      "slug": "discovery",
+      "name": "Discovery",
+      "icon": "/images/games/hades-ii/icons/Boon_Chaos_57.webp",
+      "badge": "Chaos Blessing",
+      "subtitle": "Chaos · Chaos Blessing",
+      "summary": "Chaos blessing granted after clearing a Chaos curse.",
+      "tags": [],
+      "filterGroup": "Chaos Blessing",
+      "sources": [
+        "Chaos"
+      ]
+    },
+    {
+      "slug": "divine-dash",
+      "name": "Divine Dash",
+      "icon": "/images/games/hades-ii/icons/Boon_Athena_31.webp",
+      "badge": "Boon",
+      "subtitle": "Athena · Boon",
+      "summary": "Tracked stat: Dash Damage. Offered during special encounters.",
+      "tags": [
+        "Fire",
+        "Encounter Offer"
+      ],
+      "filterGroup": "Boon",
+      "sources": [
+        "Athena"
+      ]
+    },
+    {
+      "slug": "divine-vengeance",
+      "name": "Divine Vengeance",
+      "icon": "/images/games/hades-ii/icons/Boon_Zeus_33.webp",
+      "badge": "Boon",
+      "subtitle": "Zeus · Boon",
+      "summary": "Bolt Damage: 2 / 3 / 4 / 5 (Common–Heroic).",
+      "tags": [
+        "Air"
+      ],
+      "filterGroup": "Boon",
+      "sources": [
+        "Zeus"
+      ]
+    },
+    {
+      "slug": "double-strike",
+      "name": "Double Strike",
+      "icon": "/images/games/hades-ii/icons/Boon_Zeus_37.webp",
+      "badge": "Boon",
+      "subtitle": "Zeus · Boon",
+      "summary": "Tracked stat: Bonus Bolt Chance.",
+      "tags": [
+        "Air"
+      ],
+      "filterGroup": "Boon",
+      "sources": [
+        "Zeus"
+      ]
+    },
+    {
+      "slug": "drunken-stupor",
+      "name": "Drunken Stupor",
+      "icon": "/images/games/hades-ii/icons/Boon_Dionysus_30.webp",
+      "badge": "Boon",
+      "subtitle": "Dionysus · Boon",
+      "summary": "Hangover Damage: 50 / 75 / 100 / 125 (Common–Heroic) · Damage Over Time Fuse: 0.5s · Damage Over Time Duration: 4s. Offered during special encounters.",
+      "tags": [
+        "Water",
+        "Encounter Offer"
+      ],
+      "filterGroup": "Boon",
+      "sources": [
+        "Dionysus"
+      ]
+    },
+    {
+      "slug": "dying-wish",
+      "name": "Dying Wish",
+      "icon": "/images/games/hades-ii/icons/Boon_Hera_35.webp",
+      "badge": "Boon",
+      "subtitle": "Hera · Boon",
+      "summary": "Death Blast Damage: 40 / 60 / 80 / 100 (Common–Heroic) · Hitch Duration: 8s · Hitch Shared Damage: 30%.",
+      "tags": [
+        "Air"
+      ],
+      "filterGroup": "Boon",
+      "sources": [
+        "Hera"
+      ]
+    },
+    {
+      "slug": "easy-shot",
+      "name": "Easy Shot",
+      "icon": "/images/games/hades-ii/icons/Boon_Artemis_31.webp",
+      "badge": "Boon",
+      "subtitle": "Artemis · Boon",
+      "summary": "Cap: 5. Offered during special encounters.",
+      "tags": [
+        "Air",
+        "Encounter Offer"
+      ],
+      "filterGroup": "Boon",
+      "sources": [
+        "Artemis"
+      ]
+    },
+    {
+      "slug": "ecstatic-obsession",
+      "name": "Ecstatic Obsession",
+      "icon": "/images/games/hades-ii/icons/Boon_Aphrodite_41.webp",
+      "badge": "Duo",
+      "subtitle": "Aphrodite & Hera · Duo",
+      "summary": "Min Foes for Auto-Charm: 2.",
+      "tags": [
+        "Aether"
+      ],
+      "filterGroup": "Duo",
+      "sources": [
+        "Aphrodite",
+        "Hera"
+      ]
+    },
+    {
+      "slug": "electric-overload",
+      "name": "Electric Overload",
+      "icon": "/images/games/hades-ii/icons/Boon_Zeus_40.webp",
+      "badge": "Boon",
+      "subtitle": "Zeus · Boon",
+      "summary": "Chain-Lightning Damage: +20% / +25% / +30% / +35% (Common–Heroic) · Bounces: 3 · Blitz Duration: 4s · Blitz Threshold: 120.",
+      "tags": [
+        "Air"
+      ],
+      "filterGroup": "Boon",
+      "sources": [
+        "Zeus"
+      ]
+    },
+    {
+      "slug": "enshrouded",
+      "name": "Enshrouded",
+      "icon": "/images/games/hades-ii/icons/Boon_Chaos_29.webp",
+      "badge": "Chaos Curse",
+      "subtitle": "Chaos · Chaos Curse",
+      "summary": "Temporary Chaos drawback paired with a Chaos blessing.",
+      "tags": [],
+      "filterGroup": "Chaos Curse",
+      "sources": [
+        "Chaos"
+      ]
+    },
+    {
+      "slug": "exceptional-talent",
+      "name": "Exceptional Talent",
+      "icon": "/images/games/hades-ii/icons/Boon_Apollo_40.webp",
+      "badge": "Legendary",
+      "subtitle": "Apollo · Legendary",
+      "summary": "Omega Move Cost: +30.",
+      "tags": [
+        "Fire"
+      ],
+      "filterGroup": "Legendary",
+      "sources": [
+        "Apollo"
+      ]
+    },
+    {
+      "slug": "excruciating",
+      "name": "Excruciating",
+      "icon": "/images/games/hades-ii/icons/Boon_Chaos_30.webp",
+      "badge": "Chaos Curse",
+      "subtitle": "Chaos · Chaos Curse",
+      "summary": "Damage Curse: +20%–50%.",
+      "tags": [],
+      "filterGroup": "Chaos Curse",
+      "sources": [
+        "Chaos"
+      ]
+    },
+    {
+      "slug": "expiring",
+      "name": "Expiring",
+      "icon": "/images/games/hades-ii/icons/Boon_Chaos_42.webp",
+      "badge": "Chaos Curse",
+      "subtitle": "Chaos · Chaos Curse",
+      "summary": "Duration: 120s · Damage: 500.",
+      "tags": [],
+      "filterGroup": "Chaos Curse",
+      "sources": [
+        "Chaos"
+      ]
+    },
+    {
+      "slug": "extended-family",
+      "name": "Extended Family",
+      "icon": "/images/games/hades-ii/icons/Boon_Hera_33.webp",
+      "badge": "Boon",
+      "subtitle": "Hera · Boon",
+      "summary": "Bonus Effect Damage per God(dess): +3% / +4% / +5% / +6% (Common–Heroic).",
+      "tags": [
+        "Fire"
+      ],
+      "filterGroup": "Boon",
+      "sources": [
+        "Hera"
+      ]
+    },
+    {
+      "slug": "extra-dose",
+      "name": "Extra Dose",
+      "icon": "/images/games/hades-ii/icons/Boon_Apollo_45.webp",
+      "badge": "Boon",
+      "subtitle": "Apollo · Boon",
+      "summary": "Tracked stat: Double Strike Chance.",
+      "tags": [
+        "Air"
+      ],
+      "filterGroup": "Boon",
+      "sources": [
+        "Apollo"
+      ]
+    },
+    {
+      "slug": "favor",
+      "name": "Favor",
+      "icon": "/images/games/hades-ii/icons/Boon_Chaos_48.webp",
+      "badge": "Chaos Blessing",
+      "subtitle": "Chaos · Chaos Blessing",
+      "summary": "Bonus Chance: 40%–50%.",
+      "tags": [],
+      "filterGroup": "Chaos Blessing",
+      "sources": [
+        "Chaos"
+      ]
+    },
+    {
+      "slug": "fine-line",
+      "name": "Fine Line",
+      "icon": "/images/games/hades-ii/icons/Boon_Hera_31.webp",
+      "badge": "Boon",
+      "subtitle": "Hera · Boon",
+      "summary": "Extra Magick Cost: +15.",
+      "tags": [
+        "Earth"
+      ],
+      "filterGroup": "Boon",
+      "sources": [
+        "Hera"
+      ]
+    },
+    {
+      "slug": "fire-away",
+      "name": "Fire Away",
+      "icon": "/images/games/hades-ii/icons/Boon_Hestia_33.webp",
+      "badge": "Legendary",
+      "subtitle": "Hestia · Legendary",
+      "summary": "Scorch Damage: 400 · Cooldown: 3s · Scorch DPS: 100.",
+      "tags": [
+        "Fire"
+      ],
+      "filterGroup": "Legendary",
+      "sources": [
+        "Hestia"
+      ]
+    },
+    {
+      "slug": "fixated",
+      "name": "Fixated",
+      "icon": "/images/games/hades-ii/icons/Boon_Chaos_39.webp",
+      "badge": "Chaos Curse",
+      "subtitle": "Chaos · Chaos Curse",
+      "summary": "Temporary Chaos drawback paired with a Chaos blessing.",
+      "tags": [],
+      "filterGroup": "Chaos Curse",
+      "sources": [
+        "Chaos"
+      ]
+    },
+    {
+      "slug": "flash-fry",
+      "name": "Flash Fry",
+      "icon": "/images/games/hades-ii/icons/Boon_Hestia_39.webp",
+      "badge": "Boon",
+      "subtitle": "Hestia · Boon",
+      "summary": "Scorch DPS: 100.",
+      "tags": [
+        "Fire"
+      ],
+      "filterGroup": "Boon",
+      "sources": [
+        "Hestia"
+      ]
+    },
+    {
+      "slug": "flayed",
+      "name": "Flayed",
+      "icon": "/images/games/hades-ii/icons/Boon_Chaos_32.webp",
+      "badge": "Chaos Curse",
+      "subtitle": "Chaos · Chaos Curse",
+      "summary": "Damage: 3–6.",
+      "tags": [],
+      "filterGroup": "Chaos Curse",
+      "sources": [
+        "Chaos"
+      ]
+    },
+    {
+      "slug": "flourish",
+      "name": "Flourish",
+      "icon": "/images/games/hades-ii/icons/Boon_Chaos_45.webp",
+      "badge": "Chaos Blessing",
+      "subtitle": "Chaos · Chaos Blessing",
+      "summary": "Damage Bonus: +30%–60%.",
+      "tags": [],
+      "filterGroup": "Chaos Blessing",
+      "sources": [
+        "Chaos"
+      ]
+    },
+    {
+      "slug": "fourth-degree",
+      "name": "Fourth Degree",
+      "icon": "/images/games/hades-ii/icons/Boon_Ares_48.webp",
+      "badge": "Duo",
+      "subtitle": "Ares & Hestia · Duo",
+      "summary": "Fireball Wounds Bonus Power: +250 · Wounds Duration: 3s · Wounds Power Bonus: 50.",
+      "tags": [
+        "Aether"
+      ],
+      "filterGroup": "Duo",
+      "sources": [
+        "Ares",
+        "Hestia"
+      ]
+    },
+    {
+      "slug": "freezer-burn",
+      "name": "Freezer Burn",
+      "icon": "/images/games/hades-ii/icons/Boon_Hestia_43.webp",
+      "badge": "Duo",
+      "subtitle": "Demeter & Hestia · Duo",
+      "summary": "Damage from Scorch: 200% · Scorch DPS: 100 · Freeze Duration: 10s · Freeze Duration: 2s.",
+      "tags": [
+        "Aether"
+      ],
+      "filterGroup": "Duo",
+      "sources": [
+        "Demeter",
+        "Hestia"
+      ]
+    },
+    {
+      "slug": "frosty-veneer",
+      "name": "Frosty Veneer",
+      "icon": "/images/games/hades-ii/icons/Boon_Demeter_37.webp",
+      "badge": "Boon",
+      "subtitle": "Demeter · Boon",
+      "summary": "Heavy Damage Reduction: 20 · Reduction: 10.",
+      "tags": [],
+      "filterGroup": "Boon",
+      "sources": [
+        "Demeter"
+      ]
+    },
+    {
+      "slug": "furnace-blast",
+      "name": "Furnace Blast",
+      "icon": "/images/games/hades-ii/icons/Boon_Hephaestus_35.webp",
+      "badge": "Boon",
+      "subtitle": "Hephaestus · Boon",
+      "summary": "Glow Bonus Damage: +15% / +20% / +25% / +30% (Common–Heroic) · Delayed Knockback Duration: 5s.",
+      "tags": [
+        "Fire"
+      ],
+      "filterGroup": "Boon",
+      "sources": [
+        "Hephaestus"
+      ]
+    },
+    {
+      "slug": "gagged",
+      "name": "Gagged",
+      "icon": "/images/games/hades-ii/icons/Boon_Chaos_35.webp",
+      "badge": "Chaos Curse",
+      "subtitle": "Chaos · Chaos Curse",
+      "summary": "Damage: 5–8.",
+      "tags": [],
+      "filterGroup": "Chaos Curse",
+      "sources": [
+        "Chaos"
+      ]
+    },
+    {
+      "slug": "geyser-spout",
+      "name": "Geyser Spout",
+      "icon": "/images/games/hades-ii/icons/Boon_Poseidon_46.webp",
+      "badge": "Boon",
+      "subtitle": "Poseidon · Boon",
+      "summary": "Tracked stat: Omega Cast Power.",
+      "tags": [
+        "Water"
+      ],
+      "filterGroup": "Boon",
+      "sources": [
+        "Poseidon"
+      ]
+    },
+    {
+      "slug": "gigaros-dash",
+      "name": "Gigaros Dash",
+      "icon": "/images/games/hades-ii/icons/Boon_Hades_09.webp",
+      "badge": "Boon",
+      "subtitle": "Hades · Boon",
+      "summary": "Hades Multiplier: +30% · Hades Duration: 10s. Offered during special encounters.",
+      "tags": [
+        "Encounter Offer"
+      ],
+      "filterGroup": "Boon",
+      "sources": [
+        "Hades"
+      ]
+    },
+    {
+      "slug": "glorious-disaster",
+      "name": "Glorious Disaster",
+      "icon": "/images/games/hades-ii/icons/Boon_Zeus_41.webp",
+      "badge": "Duo",
+      "subtitle": "Apollo & Zeus · Duo",
+      "summary": "Magick Cost: 30.",
+      "tags": [
+        "Aether"
+      ],
+      "filterGroup": "Duo",
+      "sources": [
+        "Apollo",
+        "Zeus"
+      ]
+    },
+    {
+      "slug": "glowing-coal",
+      "name": "Glowing Coal",
+      "icon": "/images/games/hades-ii/icons/Boon_Hestia_47.webp",
+      "badge": "Boon",
+      "subtitle": "Hestia · Boon",
+      "summary": "Tracked stat: Fireball Blast Damage.",
+      "tags": [
+        "Fire"
+      ],
+      "filterGroup": "Boon",
+      "sources": [
+        "Hestia"
+      ]
+    },
+    {
+      "slug": "grand-caldera",
+      "name": "Grand Caldera",
+      "icon": "/images/games/hades-ii/icons/Boon_Hephaestus_37.webp",
+      "badge": "Boon",
+      "subtitle": "Hephaestus · Boon",
+      "summary": "Blast Bonus Damage: +75 / +100 / +125 / +150 (Common–Heroic) · Ao EChange: +50%.",
+      "tags": [
+        "Fire"
+      ],
+      "filterGroup": "Boon",
+      "sources": [
+        "Hephaestus"
+      ]
+    },
+    {
+      "slug": "grievous-blow",
+      "name": "Grievous Blow",
+      "icon": "/images/games/hades-ii/icons/Boon_Ares_34.webp",
+      "badge": "Boon",
+      "subtitle": "Ares · Boon",
+      "summary": "Wounds Duration: 3s · Wounds Power Bonus: 50.",
+      "tags": [
+        "Earth"
+      ],
+      "filterGroup": "Boon",
+      "sources": [
+        "Ares"
+      ]
+    },
+    {
+      "slug": "hail-storm",
+      "name": "Hail Storm",
+      "icon": "/images/games/hades-ii/icons/Boon_Zeus_42.webp",
+      "badge": "Duo",
+      "subtitle": "Demeter & Zeus · Duo",
+      "summary": "Interval: 0.5s · Freeze Duration: 10s · Freeze Duration: 2s.",
+      "tags": [
+        "Aether"
+      ],
+      "filterGroup": "Duo",
+      "sources": [
+        "Demeter",
+        "Zeus"
+      ]
+    },
+    {
+      "slug": "happy-haze",
+      "name": "Happy Haze",
+      "icon": "/images/games/hades-ii/icons/Boon_Dionysus_31.webp",
+      "badge": "Boon",
+      "subtitle": "Dionysus · Boon",
+      "summary": "In-Fog Bonus Damage: +30% / +40% / +50% / +60% (Common–Heroic). Offered during special encounters.",
+      "tags": [
+        "Water",
+        "Encounter Offer"
+      ],
+      "filterGroup": "Boon",
+      "sources": [
+        "Dionysus"
+      ]
+    },
+    {
+      "slug": "hard-target",
+      "name": "Hard Target",
+      "icon": "/images/games/hades-ii/icons/Boon_Hermes_41.webp",
+      "badge": "Boon",
+      "subtitle": "Hermes · Boon",
+      "summary": "Foe Projectile Speed: +30% / +40% / +50% / +60% (Common–Heroic).",
+      "tags": [
+        "Air"
+      ],
+      "filterGroup": "Boon",
+      "sources": [
+        "Hermes"
+      ]
+    },
+    {
+      "slug": "hasty-retreat",
+      "name": "Hasty Retreat",
+      "icon": "/images/games/hades-ii/icons/Boon_Hermes_37.webp",
+      "badge": "Boon",
+      "subtitle": "Hermes · Boon",
+      "summary": "Dodge Bonus: 0.5% / 0.8% / 1% / 1.2% (Common–Heroic).",
+      "tags": [
+        "Air"
+      ],
+      "filterGroup": "Boon",
+      "sources": [
+        "Hermes"
+      ]
+    },
+    {
+      "slug": "healthy-rebound",
+      "name": "Healthy Rebound",
+      "icon": "/images/games/hades-ii/icons/Boon_Aphrodite_34.webp",
+      "badge": "Boon",
+      "subtitle": "Aphrodite · Boon",
+      "summary": "Min Life for Full Recovery: 80% / 70% / 60% / 50% (Common–Heroic).",
+      "tags": [
+        "Water"
+      ],
+      "filterGroup": "Boon",
+      "sources": [
+        "Aphrodite"
+      ]
+    },
+    {
+      "slug": "heart-breaker",
+      "name": "Heart Breaker",
+      "icon": "/images/games/hades-ii/icons/Boon_Aphrodite_37.webp",
+      "badge": "Boon",
+      "subtitle": "Aphrodite · Boon",
+      "summary": "Magick: 40.",
+      "tags": [
+        "Water"
+      ],
+      "filterGroup": "Boon",
+      "sources": [
+        "Aphrodite"
+      ]
+    },
+    {
+      "slug": "hearty-appetite",
+      "name": "Hearty Appetite",
+      "icon": "/images/games/hades-ii/icons/Boon_Demeter_42.webp",
+      "badge": "Duo",
+      "subtitle": "Aphrodite & Demeter · Duo",
+      "summary": "Percent Increase: 10%.",
+      "tags": [
+        "Aether"
+      ],
+      "filterGroup": "Duo",
+      "sources": [
+        "Aphrodite",
+        "Demeter"
+      ]
+    },
+    {
+      "slug": "heavy-metal",
+      "name": "Heavy Metal",
+      "icon": "/images/games/hades-ii/icons/Boon_Hephaestus_38.webp",
+      "badge": "Boon",
+      "subtitle": "Hephaestus · Boon",
+      "summary": "Armor Gained: 50 / 75 / 100 / 125 (Common–Heroic) · Bonus: 20%.",
+      "tags": [
+        "Earth"
+      ],
+      "filterGroup": "Boon",
+      "sources": [
+        "Hephaestus"
+      ]
+    },
+    {
+      "slug": "heinous-affront",
+      "name": "Heinous Affront",
+      "icon": "/images/games/hades-ii/icons/Boon_Ares_43.webp",
+      "badge": "Duo",
+      "subtitle": "Ares & Zeus · Duo",
+      "summary": "Wounds Duration: 3s · Wounds Power Bonus: 50.",
+      "tags": [
+        "Aether"
+      ],
+      "filterGroup": "Duo",
+      "sources": [
+        "Ares",
+        "Zeus"
+      ]
+    },
+    {
+      "slug": "hereditary-bane",
+      "name": "Hereditary Bane",
+      "icon": "/images/games/hades-ii/icons/Boon_Hera_38.webp",
+      "badge": "Boon",
+      "subtitle": "Hera · Boon",
+      "summary": "Duration: 5s · Hitch Damage: 10% / 15% / 20% / 25% (Common–Heroic) · Hitch Duration: 8s · Hitch Shared Damage: 30%.",
+      "tags": [
+        "Water"
+      ],
+      "filterGroup": "Boon",
+      "sources": [
+        "Hera"
+      ]
+    },
+    {
+      "slug": "high-surf",
+      "name": "High Surf",
+      "icon": "/images/games/hades-ii/icons/Boon_Poseidon_32.webp",
+      "badge": "Boon",
+      "subtitle": "Poseidon · Boon",
+      "summary": "Cost: 30.",
+      "tags": [
+        "Water"
+      ],
+      "filterGroup": "Boon",
+      "sources": [
+        "Poseidon"
+      ]
+    },
+    {
+      "slug": "highly-flammable",
+      "name": "Highly Flammable",
+      "icon": "/images/games/hades-ii/icons/Boon_Hestia_35.webp",
+      "badge": "Boon",
+      "subtitle": "Hestia · Boon",
+      "summary": "First-Time Scorch Damage: +80 / +120 / +160 / +200 (Common–Heroic) · Scorch DPS: 100.",
+      "tags": [
+        "Fire"
+      ],
+      "filterGroup": "Boon",
+      "sources": [
+        "Hestia"
+      ]
+    },
+    {
+      "slug": "hostile-environment",
+      "name": "Hostile Environment",
+      "icon": "/images/games/hades-ii/icons/Boon_Ares_42.webp",
+      "badge": "Duo",
+      "subtitle": "Ares & Demeter · Duo",
+      "summary": "Omega Cast Damage: +100%.",
+      "tags": [
+        "Aether"
+      ],
+      "filterGroup": "Duo",
+      "sources": [
+        "Ares",
+        "Demeter"
+      ]
+    },
+    {
+      "slug": "hot-pot",
+      "name": "Hot Pot",
+      "icon": "/images/games/hades-ii/icons/Boon_Hestia_37.webp",
+      "badge": "Boon",
+      "subtitle": "Hestia · Boon",
+      "summary": "Scorch DPS: 100.",
+      "tags": [
+        "Fire"
+      ],
+      "filterGroup": "Boon",
+      "sources": [
+        "Hestia"
+      ]
+    },
+    {
+      "slug": "howling-soul",
+      "name": "Howling Soul",
+      "icon": "/images/games/hades-ii/icons/Boon_Hades_01.webp",
+      "badge": "Boon",
+      "subtitle": "Hades · Boon",
+      "summary": "Tracked stat: Direct-Hit Damage. Offered during special encounters.",
+      "tags": [
+        "Encounter Offer"
+      ],
+      "filterGroup": "Boon",
+      "sources": [
+        "Hades"
+      ]
+    },
+    {
+      "slug": "hydraulic-might",
+      "name": "Hydraulic Might",
+      "icon": "/images/games/hades-ii/icons/Boon_Poseidon_39.webp",
+      "badge": "Boon",
+      "subtitle": "Poseidon · Boon",
+      "summary": "Initial Damage Bonus: +100% / +125% / +150% / +175% (Common–Heroic) · Duration: 10s.",
+      "tags": [
+        "Water"
+      ],
+      "filterGroup": "Boon",
+      "sources": [
+        "Poseidon"
+      ]
+    },
+    {
+      "slug": "incandescent-aura",
+      "name": "Incandescent Aura",
+      "icon": "/images/games/hades-ii/icons/Boon_Hestia_41.webp",
+      "badge": "Duo",
+      "subtitle": "Hera & Hestia · Duo",
+      "summary": "Damage from Magick Restored: 500% · Interval: 0.2s · Hitch Duration: 8s · Hitch Shared Damage: 30%.",
+      "tags": [
+        "Aether"
+      ],
+      "filterGroup": "Duo",
+      "sources": [
+        "Hera",
+        "Hestia"
+      ]
+    },
+    {
+      "slug": "island-getaway",
+      "name": "Island Getaway",
+      "icon": "/images/games/hades-ii/icons/Boon_Poseidon_41.webp",
+      "badge": "Duo",
+      "subtitle": "Aphrodite & Poseidon · Duo",
+      "summary": "Damage Resistance: 15%.",
+      "tags": [
+        "Aether"
+      ],
+      "filterGroup": "Duo",
+      "sources": [
+        "Aphrodite",
+        "Poseidon"
+      ]
+    },
+    {
+      "slug": "killer-current",
+      "name": "Killer Current",
+      "icon": "/images/games/hades-ii/icons/Boon_Zeus_44.webp",
+      "badge": "Duo",
+      "subtitle": "Poseidon & Zeus · Duo",
+      "summary": "Bonus Lightning Damage: +30% · Knockback Amplify Duration: 3s.",
+      "tags": [
+        "Aether"
+      ],
+      "filterGroup": "Duo",
+      "sources": [
+        "Poseidon",
+        "Zeus"
+      ]
+    },
+    {
+      "slug": "killing-stroke",
+      "name": "Killing Stroke",
+      "icon": "/images/games/hades-ii/icons/Boon_Artemis_34.webp",
+      "badge": "Boon",
+      "subtitle": "Artemis · Boon",
+      "summary": "Cost: 40. Offered during special encounters.",
+      "tags": [
+        "Air",
+        "Encounter Offer"
+      ],
+      "filterGroup": "Boon",
+      "sources": [
+        "Artemis"
+      ]
+    },
+    {
+      "slug": "king-tide",
+      "name": "King Tide",
+      "icon": "/images/games/hades-ii/icons/Boon_Poseidon_40.webp",
+      "badge": "Legendary",
+      "subtitle": "Poseidon · Legendary",
+      "summary": "Splash Damage vs. Guardians: +200%.",
+      "tags": [
+        "Water"
+      ],
+      "filterGroup": "Legendary",
+      "sources": [
+        "Poseidon"
+      ]
+    },
+    {
+      "slug": "king-s-ransom",
+      "name": "King's Ransom",
+      "icon": "/images/games/hades-ii/icons/Boon_Zeus_47.webp",
+      "badge": "Duo",
+      "subtitle": "Zeus & Hera · Duo",
+      "summary": "Amount: 4.",
+      "tags": [
+        "Aether"
+      ],
+      "filterGroup": "Duo",
+      "sources": [
+        "Zeus",
+        "Hera"
+      ]
+    },
+    {
+      "slug": "last-gasp",
+      "name": "Last Gasp",
+      "icon": "/images/games/hades-ii/icons/Boon_Hades_03.webp",
+      "badge": "Boon",
+      "subtitle": "Hades · Boon",
+      "summary": "Damage per Death Defiance: 10% / 15% / 20% / 25% (Common–Heroic) · Defiance Heal: 40%. Offered during special encounters.",
+      "tags": [
+        "Encounter Offer"
+      ],
+      "filterGroup": "Boon",
+      "sources": [
+        "Hades"
+      ]
+    },
+    {
+      "slug": "lethal-snare",
+      "name": "Lethal Snare",
+      "icon": "/images/games/hades-ii/icons/Boon_Artemis_30.webp",
+      "badge": "Boon",
+      "subtitle": "Artemis · Boon",
+      "summary": "Tracked stat: Critical Chance. Offered during special encounters.",
+      "tags": [
+        "Earth",
+        "Encounter Offer"
+      ],
+      "filterGroup": "Boon",
+      "sources": [
+        "Artemis"
+      ]
+    },
+    {
+      "slug": "life-tax",
+      "name": "Life Tax",
+      "icon": "/images/games/hades-ii/icons/Boon_Hades_05.webp",
+      "badge": "Boon",
+      "subtitle": "Hades · Boon",
+      "summary": "Max Total Life Restored: 1% · Starting Limit: 150. Offered during special encounters.",
+      "tags": [
+        "Encounter Offer"
+      ],
+      "filterGroup": "Boon",
+      "sources": [
+        "Hades"
+      ]
+    },
+    {
+      "slug": "light-smite",
+      "name": "Light Smite",
+      "icon": "/images/games/hades-ii/icons/Boon_Apollo_33.webp",
+      "badge": "Boon",
+      "subtitle": "Apollo · Boon",
+      "summary": "Daze Duration: 9s · Daze Chance: 20%.",
+      "tags": [
+        "Fire"
+      ],
+      "filterGroup": "Boon",
+      "sources": [
+        "Apollo"
+      ]
+    },
+    {
+      "slug": "lightning-lance",
+      "name": "Lightning Lance",
+      "icon": "/images/games/hades-ii/icons/Boon_Zeus_48.webp",
+      "badge": "Boon",
+      "subtitle": "Zeus · Boon",
+      "summary": "Tracked stat: Bolt Damage.",
+      "tags": [
+        "Air"
+      ],
+      "filterGroup": "Boon",
+      "sources": [
+        "Zeus"
+      ]
+    },
+    {
+      "slug": "local-climate",
+      "name": "Local Climate",
+      "icon": "/images/games/hades-ii/icons/Boon_Demeter_35.webp",
+      "badge": "Boon",
+      "subtitle": "Demeter · Boon",
+      "summary": "Omega Cast Bonus Damage: +20% / +30% / +40% / +50% (Common–Heroic).",
+      "tags": [
+        "Earth"
+      ],
+      "filterGroup": "Boon",
+      "sources": [
+        "Demeter"
+      ]
+    },
+    {
+      "slug": "love-handles",
+      "name": "Love Handles",
+      "icon": "/images/games/hades-ii/icons/Boon_Hephaestus_42.webp",
+      "badge": "Duo",
+      "subtitle": "Aphrodite & Hephaestus · Duo",
+      "summary": "Tracked stat: Heartthrob Blast Damage.",
+      "tags": [
+        "Aether"
+      ],
+      "filterGroup": "Duo",
+      "sources": [
+        "Aphrodite",
+        "Hephaestus"
+      ]
+    },
+    {
+      "slug": "maimed",
+      "name": "Maimed",
+      "icon": "/images/games/hades-ii/icons/Boon_Chaos_31.webp",
+      "badge": "Chaos Curse",
+      "subtitle": "Chaos · Chaos Curse",
+      "summary": "Damage: 3–6.",
+      "tags": [],
+      "filterGroup": "Chaos Curse",
+      "sources": [
+        "Chaos"
+      ]
+    },
+    {
+      "slug": "martial-art",
+      "name": "Martial Art",
+      "icon": "/images/games/hades-ii/icons/Boon_Hephaestus_34.webp",
+      "badge": "Boon",
+      "subtitle": "Hephaestus · Boon",
+      "summary": "Total Damage Bonus: +5% · Damage per Earth Boon: +5%.",
+      "tags": [],
+      "filterGroup": "Boon",
+      "sources": [
+        "Hephaestus"
+      ]
+    },
+    {
+      "slug": "master-conductor",
+      "name": "Master Conductor",
+      "icon": "/images/games/hades-ii/icons/Boon_Zeus_45.webp",
+      "badge": "Duo",
+      "subtitle": "Hephaestus & Zeus · Duo",
+      "summary": "Damage per Bounce: 15%.",
+      "tags": [
+        "Aether"
+      ],
+      "filterGroup": "Duo",
+      "sources": [
+        "Hephaestus",
+        "Zeus"
+      ]
+    },
+    {
+      "slug": "mean-streak",
+      "name": "Mean Streak",
+      "icon": "/images/games/hades-ii/icons/Boon_Hermes_36.webp",
+      "badge": "Boon",
+      "subtitle": "Hermes · Boon",
+      "summary": "Bonus Damage per Slain Foe: 1% / 1.5% / 2% / 2.5% (Common–Heroic) · Duration: 45s.",
+      "tags": [
+        "Air"
+      ],
+      "filterGroup": "Boon",
+      "sources": [
+        "Hermes"
+      ]
+    },
+    {
+      "slug": "meat-grinder",
+      "name": "Meat Grinder",
+      "icon": "/images/games/hades-ii/icons/Boon_Ares_32.webp",
+      "badge": "Boon",
+      "subtitle": "Ares · Boon",
+      "summary": "Tracked stat: Rift Damage.",
+      "tags": [
+        "Earth"
+      ],
+      "filterGroup": "Boon",
+      "sources": [
+        "Ares"
+      ]
+    },
+    {
+      "slug": "mental-block",
+      "name": "Mental Block",
+      "icon": "/images/games/hades-ii/icons/Boon_Athena_30.webp",
+      "badge": "Boon",
+      "subtitle": "Athena · Boon",
+      "summary": "Tracked stat: Cast Damage. Offered during special encounters.",
+      "tags": [
+        "Fire",
+        "Encounter Offer"
+      ],
+      "filterGroup": "Boon",
+      "sources": [
+        "Athena"
+      ]
+    },
+    {
+      "slug": "mind",
+      "name": "Mind",
+      "icon": "/images/games/hades-ii/icons/Boon_Chaos_50.webp",
+      "badge": "Chaos Blessing",
+      "subtitle": "Chaos · Chaos Blessing",
+      "summary": "Chaos blessing granted after clearing a Chaos curse.",
+      "tags": [],
+      "filterGroup": "Chaos Blessing",
+      "sources": [
+        "Chaos"
+      ]
+    },
+    {
+      "slug": "molten-touch",
+      "name": "Molten Touch",
+      "icon": "/images/games/hades-ii/icons/Boon_Hephaestus_39.webp",
+      "badge": "Boon",
+      "subtitle": "Hephaestus · Boon",
+      "summary": "Damage vs. Armor: +40% / +60% / +80% / +100% (Common–Heroic).",
+      "tags": [
+        "Fire"
+      ],
+      "filterGroup": "Boon",
+      "sources": [
+        "Hephaestus"
+      ]
+    },
+    {
+      "slug": "mutual-destruction",
+      "name": "Mutual Destruction",
+      "icon": "/images/games/hades-ii/icons/Boon_Ares_36.webp",
+      "badge": "Boon",
+      "subtitle": "Ares · Boon",
+      "summary": "Tracked stat: Chance per Missing Life Point.",
+      "tags": [
+        "Earth"
+      ],
+      "filterGroup": "Boon",
+      "sources": [
+        "Ares"
+      ]
+    },
+    {
+      "slug": "natural-selection",
+      "name": "Natural Selection",
+      "icon": "/images/games/hades-ii/icons/Boon_Poseidon_42.webp",
+      "badge": "Duo",
+      "subtitle": "Demeter & Poseidon · Duo",
+      "summary": "Total Bonus Lv. for Main Boon(s): 8.",
+      "tags": [
+        "Aether"
+      ],
+      "filterGroup": "Duo",
+      "sources": [
+        "Demeter",
+        "Poseidon"
+      ]
+    },
+    {
+      "slug": "nervous-wreck",
+      "name": "Nervous Wreck",
+      "icon": "/images/games/hades-ii/icons/Boon_Aphrodite_31.webp",
+      "badge": "Legendary",
+      "subtitle": "Aphrodite · Legendary",
+      "summary": "Weak Duration: 1s · Weak Damage Reduction: 30% · Count: 3.",
+      "tags": [
+        "Air"
+      ],
+      "filterGroup": "Legendary",
+      "sources": [
+        "Aphrodite"
+      ]
+    },
+    {
+      "slug": "neurotic",
+      "name": "Neurotic",
+      "icon": "/images/games/hades-ii/icons/Boon_Chaos_38.webp",
+      "badge": "Chaos Curse",
+      "subtitle": "Chaos · Chaos Curse",
+      "summary": "Drain: 10–20.",
+      "tags": [],
+      "filterGroup": "Chaos Curse",
+      "sources": [
+        "Chaos"
+      ]
+    },
+    {
+      "slug": "nimble-limbs",
+      "name": "Nimble Limbs",
+      "icon": "/images/games/hades-ii/icons/Boon_Hermes_40.webp",
+      "badge": "Boon",
+      "subtitle": "Hermes · Boon",
+      "summary": "Tracked stat: Strike Speed.",
+      "tags": [
+        "Earth"
+      ],
+      "filterGroup": "Boon",
+      "sources": [
+        "Hermes"
+      ]
+    },
+    {
+      "slug": "nitro-boost",
+      "name": "Nitro Boost",
+      "icon": "/images/games/hades-ii/icons/Boon_Hermes_42.webp",
+      "badge": "Boon",
+      "subtitle": "Hermes · Boon",
+      "summary": "Hits Blocked per Encounter: 1 / 2 / 3 / 4 (Common–Heroic).",
+      "tags": [
+        "Fire"
+      ],
+      "filterGroup": "Boon",
+      "sources": [
+        "Hermes"
+      ]
+    },
+    {
+      "slug": "ocean-swell",
+      "name": "Ocean Swell",
+      "icon": "/images/games/hades-ii/icons/Boon_Poseidon_38.webp",
+      "badge": "Boon",
+      "subtitle": "Poseidon · Boon",
+      "summary": "Extra Magick Cost: +5.",
+      "tags": [
+        "Water"
+      ],
+      "filterGroup": "Boon",
+      "sources": [
+        "Poseidon"
+      ]
+    },
+    {
+      "slug": "old-grudge",
+      "name": "Old Grudge",
+      "icon": "/images/games/hades-ii/icons/Boon_Hades_06.webp",
+      "badge": "Boon",
+      "subtitle": "Hades · Boon",
+      "summary": "Damage: 20% / 30% / 40% / 50% (Common–Heroic). Offered during special encounters.",
+      "tags": [
+        "Encounter Offer"
+      ],
+      "filterGroup": "Boon",
+      "sources": [
+        "Hades"
+      ]
+    },
+    {
+      "slug": "ordinary",
+      "name": "Ordinary",
+      "icon": "/images/games/hades-ii/icons/Boon_Chaos_36.webp",
+      "badge": "Chaos Curse",
+      "subtitle": "Chaos · Chaos Curse",
+      "summary": "Uses: 2–3.",
+      "tags": [],
+      "filterGroup": "Chaos Curse",
+      "sources": [
+        "Chaos"
+      ]
+    },
+    {
+      "slug": "paid-dues",
+      "name": "Paid Dues",
+      "icon": "/images/games/hades-ii/icons/Boon_Hermes_39.webp",
+      "badge": "Legendary",
+      "subtitle": "Hermes · Legendary",
+      "summary": "Cost per Damage Point: 3.",
+      "tags": [
+        "Air"
+      ],
+      "filterGroup": "Legendary",
+      "sources": [
+        "Hermes"
+      ]
+    },
+    {
+      "slug": "paralyzing",
+      "name": "Paralyzing",
+      "icon": "/images/games/hades-ii/icons/Boon_Chaos_41.webp",
+      "badge": "Chaos Curse",
+      "subtitle": "Chaos · Chaos Curse",
+      "summary": "Duration: 0.5s–1.4s.",
+      "tags": [],
+      "filterGroup": "Chaos Curse",
+      "sources": [
+        "Chaos"
+      ]
+    },
+    {
+      "slug": "pauper-s",
+      "name": "Pauper's",
+      "icon": "/images/games/hades-ii/icons/Boon_Chaos_28.webp",
+      "badge": "Chaos Curse",
+      "subtitle": "Chaos · Chaos Curse",
+      "summary": "Temporary Chaos drawback paired with a Chaos blessing.",
+      "tags": [],
+      "filterGroup": "Chaos Curse",
+      "sources": [
+        "Chaos"
+      ]
+    },
+    {
+      "slug": "perfect-image",
+      "name": "Perfect Image",
+      "icon": "/images/games/hades-ii/icons/Boon_Apollo_36.webp",
+      "badge": "Boon",
+      "subtitle": "Apollo · Boon",
+      "summary": "No-Hit Bonus Damage: +10% / +15% / +20% / +25% (Common–Heroic) · Cooldown: 15s.",
+      "tags": [
+        "Air"
+      ],
+      "filterGroup": "Boon",
+      "sources": [
+        "Apollo"
+      ]
+    },
+    {
+      "slug": "personal-loan",
+      "name": "Personal Loan",
+      "icon": "/images/games/hades-ii/icons/Boon_Dionysus_34.webp",
+      "badge": "Boon",
+      "subtitle": "Dionysus · Boon",
+      "summary": "Bonus Gold Earned, Soon: 300 / 400 / 500 / 600 (Common–Heroic) · Gold: 0. Offered during special encounters.",
+      "tags": [
+        "Water",
+        "Encounter Offer"
+      ],
+      "filterGroup": "Boon",
+      "sources": [
+        "Dionysus"
+      ]
+    },
+    {
+      "slug": "phalanx-shot",
+      "name": "Phalanx Shot",
+      "icon": "/images/games/hades-ii/icons/Boon_Athena_27.webp",
+      "badge": "Boon",
+      "subtitle": "Athena · Boon",
+      "summary": "Tracked stat: Projectile Damage. Offered during special encounters.",
+      "tags": [
+        "Fire",
+        "Encounter Offer"
+      ],
+      "filterGroup": "Boon",
+      "sources": [
+        "Athena"
+      ]
+    },
+    {
+      "slug": "plentiful-forage",
+      "name": "Plentiful Forage",
+      "icon": "/images/games/hades-ii/icons/Boon_Demeter_34.webp",
+      "badge": "Boon",
+      "subtitle": "Demeter · Boon",
+      "summary": "Tracked stat: Life Restored from Gathering.",
+      "tags": [
+        "Earth"
+      ],
+      "filterGroup": "Boon",
+      "sources": [
+        "Demeter"
+      ]
+    },
+    {
+      "slug": "power-surge",
+      "name": "Power Surge",
+      "icon": "/images/games/hades-ii/icons/Boon_Zeus_36.webp",
+      "badge": "Boon",
+      "subtitle": "Zeus · Boon",
+      "summary": "Detonation Delay: 0.2s.",
+      "tags": [
+        "Air"
+      ],
+      "filterGroup": "Boon",
+      "sources": [
+        "Zeus"
+      ]
+    },
+    {
+      "slug": "premium-service",
+      "name": "Premium Service",
+      "icon": "/images/games/hades-ii/icons/Boon_Hephaestus_40.webp",
+      "badge": "Legendary",
+      "subtitle": "Hephaestus · Legendary",
+      "summary": "Aspect Bonus Ranks: +1.",
+      "tags": [
+        "Earth"
+      ],
+      "filterGroup": "Legendary",
+      "sources": [
+        "Hephaestus"
+      ]
+    },
+    {
+      "slug": "pressure-points",
+      "name": "Pressure Points",
+      "icon": "/images/games/hades-ii/icons/Boon_Artemis_27.webp",
+      "badge": "Boon",
+      "subtitle": "Artemis · Boon",
+      "summary": "Tracked stat: Critical Chance. Offered during special encounters.",
+      "tags": [
+        "Earth",
+        "Encounter Offer"
+      ],
+      "filterGroup": "Boon",
+      "sources": [
+        "Artemis"
+      ]
+    },
+    {
+      "slug": "profuse-bleeding",
+      "name": "Profuse Bleeding",
+      "icon": "/images/games/hades-ii/icons/Boon_Ares_33.webp",
+      "badge": "Boon",
+      "subtitle": "Ares · Boon",
+      "summary": "Wounds Duration: 3s · Wounds Power Bonus: 50.",
+      "tags": [
+        "Earth"
+      ],
+      "filterGroup": "Boon",
+      "sources": [
+        "Ares"
+      ]
+    },
+    {
+      "slug": "prominence-flare",
+      "name": "Prominence Flare",
+      "icon": "/images/games/hades-ii/icons/Boon_Apollo_31.webp",
+      "badge": "Boon",
+      "subtitle": "Apollo · Boon",
+      "summary": "Tracked stat: Flare Damage.",
+      "tags": [
+        "Fire"
+      ],
+      "filterGroup": "Boon",
+      "sources": [
+        "Apollo"
+      ]
+    },
+    {
+      "slug": "proper-upbringing",
+      "name": "Proper Upbringing",
+      "icon": "/images/games/hades-ii/icons/Boon_Hera_34.webp",
+      "badge": "Boon",
+      "subtitle": "Hera · Boon",
+      "summary": "Tracked stat: Rarity Gained.",
+      "tags": [],
+      "filterGroup": "Boon",
+      "sources": [
+        "Hera"
+      ]
+    },
+    {
+      "slug": "pyro-technique",
+      "name": "Pyro Technique",
+      "icon": "/images/games/hades-ii/icons/Boon_Hestia_40.webp",
+      "badge": "Boon",
+      "subtitle": "Hestia · Boon",
+      "summary": "Scorch Damage Rate: +50% / +75% / +100% / +125% (Common–Heroic) · Scorch DPS: 100.",
+      "tags": [
+        "Fire"
+      ],
+      "filterGroup": "Boon",
+      "sources": [
+        "Hestia"
+      ]
+    },
+    {
+      "slug": "queen-s-ransom",
+      "name": "Queen's Ransom",
+      "icon": "/images/games/hades-ii/icons/Boon_Hera_47.webp",
+      "badge": "Duo",
+      "subtitle": "Hera & Zeus · Duo",
+      "summary": "Amount: 4.",
+      "tags": [
+        "Aether"
+      ],
+      "filterGroup": "Duo",
+      "sources": [
+        "Hera",
+        "Zeus"
+      ]
+    },
+    {
+      "slug": "quick-buck",
+      "name": "Quick Buck",
+      "icon": "/images/games/hades-ii/icons/Boon_Hermes_33.webp",
+      "badge": "Boon",
+      "subtitle": "Hermes · Boon",
+      "summary": "Bonus Gold: +20% / +30% / +40% / +50% (Common–Heroic).",
+      "tags": [
+        "Air"
+      ],
+      "filterGroup": "Boon",
+      "sources": [
+        "Hermes"
+      ]
+    },
+    {
+      "slug": "racing-thoughts",
+      "name": "Racing Thoughts",
+      "icon": "/images/games/hades-ii/icons/Boon_Hermes_35.webp",
+      "badge": "Boon",
+      "subtitle": "Hermes · Boon",
+      "summary": "Omega Move Speed: +15% / +20% / +25% / +30% (Common–Heroic).",
+      "tags": [
+        "Earth"
+      ],
+      "filterGroup": "Boon",
+      "sources": [
+        "Hermes"
+      ]
+    },
+    {
+      "slug": "rallying-cry",
+      "name": "Rallying Cry",
+      "icon": "/images/games/hades-ii/icons/Boon_Ares_40.webp",
+      "badge": "Boon",
+      "subtitle": "Ares · Boon",
+      "summary": "Olympian Bonus Damage: +50%.",
+      "tags": [],
+      "filterGroup": "Boon",
+      "sources": [
+        "Ares"
+      ]
+    },
+    {
+      "slug": "reckless-abandon",
+      "name": "Reckless Abandon",
+      "icon": "/images/games/hades-ii/icons/Boon_Dionysus_29.webp",
+      "badge": "Boon",
+      "subtitle": "Dionysus · Boon",
+      "summary": "Min Damage: 5 · Mid Damage: 55 · Max Damage: 555. Offered during special encounters.",
+      "tags": [
+        "Water",
+        "Encounter Offer"
+      ],
+      "filterGroup": "Boon",
+      "sources": [
+        "Dionysus"
+      ]
+    },
+    {
+      "slug": "rejected",
+      "name": "Rejected",
+      "icon": "/images/games/hades-ii/icons/Boon_Chaos_40.webp",
+      "badge": "Chaos Curse",
+      "subtitle": "Chaos · Chaos Curse",
+      "summary": "Uses: 2–4.",
+      "tags": [],
+      "filterGroup": "Chaos Curse",
+      "sources": [
+        "Chaos"
+      ]
+    },
+    {
+      "slug": "renewed-faith",
+      "name": "Renewed Faith",
+      "icon": "/images/games/hades-ii/icons/Boon_Athena_28.webp",
+      "badge": "Boon",
+      "subtitle": "Athena · Boon",
+      "summary": "Life Restoration When Used: 10% / 15% / 20% / 25% (Common–Heroic) · Defiance Heal: 10% / 15% / 20% / 25% (Common–Heroic). Offered during special encounters.",
+      "tags": [
+        "Fire",
+        "Encounter Offer"
+      ],
+      "filterGroup": "Boon",
+      "sources": [
+        "Athena"
+      ]
+    },
+    {
+      "slug": "revelation",
+      "name": "Revelation",
+      "icon": "/images/games/hades-ii/icons/Boon_Chaos_52.webp",
+      "badge": "Chaos Blessing",
+      "subtitle": "Chaos · Chaos Blessing",
+      "summary": "Weapon Speed: +15%–10%.",
+      "tags": [],
+      "filterGroup": "Chaos Blessing",
+      "sources": [
+        "Chaos"
+      ]
+    },
+    {
+      "slug": "revival",
+      "name": "Revival",
+      "icon": "/images/games/hades-ii/icons/Boon_Chaos_56.webp",
+      "badge": "Chaos Blessing",
+      "subtitle": "Chaos · Chaos Blessing",
+      "summary": "Chaos blessing granted after clearing a Chaos curse.",
+      "tags": [],
+      "filterGroup": "Chaos Blessing",
+      "sources": [
+        "Chaos"
+      ]
+    },
+    {
+      "slug": "righteous-pike",
+      "name": "Righteous Pike",
+      "icon": "/images/games/hades-ii/icons/Boon_Athena_33.webp",
+      "badge": "Boon",
+      "subtitle": "Athena · Boon",
+      "summary": "Magick: 90 · Count: 3. Offered during special encounters.",
+      "tags": [
+        "Fire",
+        "Encounter Offer"
+      ],
+      "filterGroup": "Boon",
+      "sources": [
+        "Athena"
+      ]
+    },
+    {
+      "slug": "ripple-effect",
+      "name": "Ripple Effect",
+      "icon": "/images/games/hades-ii/icons/Boon_Poseidon_44.webp",
+      "badge": "Duo",
+      "subtitle": "Hera & Poseidon · Duo",
+      "summary": "Tracked stat: Bonus Fire Chance.",
+      "tags": [
+        "Aether"
+      ],
+      "filterGroup": "Duo",
+      "sources": [
+        "Hera",
+        "Poseidon"
+      ]
+    },
+    {
+      "slug": "romantic-spark",
+      "name": "Romantic Spark",
+      "icon": "/images/games/hades-ii/icons/Boon_Zeus_46.webp",
+      "badge": "Duo",
+      "subtitle": "Aphrodite & Zeus · Duo",
+      "summary": "Bonus Blitz Damage: +80% · Blitz Duration: 4s · Blitz Threshold: 120.",
+      "tags": [
+        "Aether"
+      ],
+      "filterGroup": "Duo",
+      "sources": [
+        "Aphrodite",
+        "Zeus"
+      ]
+    },
+    {
+      "slug": "rousing-reception",
+      "name": "Rousing Reception",
+      "icon": "/images/games/hades-ii/icons/Boon_Hera_48.webp",
+      "badge": "Boon",
+      "subtitle": "Hera · Boon",
+      "summary": "Hitch Duration: 8s · Hitch Shared Damage: 30%.",
+      "tags": [
+        "Air"
+      ],
+      "filterGroup": "Boon",
+      "sources": [
+        "Hera"
+      ]
+    },
+    {
+      "slug": "rude-awakening",
+      "name": "Rude Awakening",
+      "icon": "/images/games/hades-ii/icons/Boon_Apollo_43.webp",
+      "badge": "Duo",
+      "subtitle": "Apollo & Hephaestus · Duo",
+      "summary": "Bonus Blast Damage: 300 · Daze Chance: 20% · Daze Duration: 9s.",
+      "tags": [
+        "Aether"
+      ],
+      "filterGroup": "Duo",
+      "sources": [
+        "Apollo",
+        "Hephaestus"
+      ]
+    },
+    {
+      "slug": "sanguinary-savor",
+      "name": "Sanguinary Savor",
+      "icon": "/images/games/hades-ii/icons/Boon_Ares_41.webp",
+      "badge": "Legendary",
+      "subtitle": "Ares · Legendary",
+      "summary": "Wounds Bonus Power: +100 · Wounds Duration: 3s · Wounds Power Bonus: 50.",
+      "tags": [
+        "Earth"
+      ],
+      "filterGroup": "Legendary",
+      "sources": [
+        "Ares"
+      ]
+    },
+    {
+      "slug": "scalding-vapor",
+      "name": "Scalding Vapor",
+      "icon": "/images/games/hades-ii/icons/Boon_Hestia_46.webp",
+      "badge": "Duo",
+      "subtitle": "Hestia & Poseidon · Duo",
+      "summary": "Knockback Amplify Duration: 3s.",
+      "tags": [
+        "Aether"
+      ],
+      "filterGroup": "Duo",
+      "sources": [
+        "Hestia",
+        "Poseidon"
+      ]
+    },
+    {
+      "slug": "sea-star",
+      "name": "Sea Star",
+      "icon": "/images/games/hades-ii/icons/Boon_Poseidon_33.webp",
+      "badge": "Boon",
+      "subtitle": "Poseidon · Boon",
+      "summary": "Tracked stat: Double Reward Chance.",
+      "tags": [
+        "Water"
+      ],
+      "filterGroup": "Boon",
+      "sources": [
+        "Poseidon"
+      ]
+    },
+    {
+      "slug": "secret-crush",
+      "name": "Secret Crush",
+      "icon": "/images/games/hades-ii/icons/Boon_Aphrodite_32.webp",
+      "badge": "Boon",
+      "subtitle": "Aphrodite · Boon",
+      "summary": "Bonus Power: +5 / +7 / +9 / +11 (Common–Heroic) · Cost: 20.",
+      "tags": [
+        "Air"
+      ],
+      "filterGroup": "Boon",
+      "sources": [
+        "Aphrodite"
+      ]
+    },
+    {
+      "slug": "security-system",
+      "name": "Security System",
+      "icon": "/images/games/hades-ii/icons/Boon_Hephaestus_36.webp",
+      "badge": "Boon",
+      "subtitle": "Hephaestus · Boon",
+      "summary": "Duration: 7s · Temporary Starting Armor: 75 / 100 / 125 / 150 (Common–Heroic).",
+      "tags": [
+        "Earth"
+      ],
+      "filterGroup": "Boon",
+      "sources": [
+        "Hephaestus"
+      ]
+    },
+    {
+      "slug": "seismic-servo",
+      "name": "Seismic Servo",
+      "icon": "/images/games/hades-ii/icons/Boon_Poseidon_43.webp",
+      "badge": "Duo",
+      "subtitle": "Hephaestus & Poseidon · Duo",
+      "summary": "Recharge Speed: +35%.",
+      "tags": [
+        "Aether"
+      ],
+      "filterGroup": "Duo",
+      "sources": [
+        "Hephaestus",
+        "Poseidon"
+      ]
+    },
+    {
+      "slug": "self-healing",
+      "name": "Self Healing",
+      "icon": "/images/games/hades-ii/icons/Boon_Apollo_34.webp",
+      "badge": "Boon",
+      "subtitle": "Apollo · Boon",
+      "summary": "Damage Recovered: 30% · Duration: 5s.",
+      "tags": [],
+      "filterGroup": "Boon",
+      "sources": [
+        "Apollo"
+      ]
+    },
+    {
+      "slug": "shadow-pounce",
+      "name": "Shadow Pounce",
+      "icon": "/images/games/hades-ii/icons/Boon_Artemis_28.webp",
+      "badge": "Boon",
+      "subtitle": "Artemis · Boon",
+      "summary": "Duration: 2s. Offered during special encounters.",
+      "tags": [
+        "Air",
+        "Encounter Offer"
+      ],
+      "filterGroup": "Boon",
+      "sources": [
+        "Artemis"
+      ]
+    },
+    {
+      "slug": "shameless-attitude",
+      "name": "Shameless Attitude",
+      "icon": "/images/games/hades-ii/icons/Boon_Aphrodite_38.webp",
+      "badge": "Boon",
+      "subtitle": "Aphrodite · Boon",
+      "summary": "Bonus Damage: +5% / +7% / +9% / +11% (Common–Heroic) · Threshold: 80%.",
+      "tags": [
+        "Air"
+      ],
+      "filterGroup": "Boon",
+      "sources": [
+        "Aphrodite"
+      ]
+    },
+    {
+      "slug": "shocking-loss",
+      "name": "Shocking Loss",
+      "icon": "/images/games/hades-ii/icons/Boon_Zeus_39.webp",
+      "badge": "Legendary",
+      "subtitle": "Zeus · Legendary",
+      "summary": "Tracked stat: Instant Destruction Chance.",
+      "tags": [
+        "Air"
+      ],
+      "filterGroup": "Legendary",
+      "sources": [
+        "Zeus"
+      ]
+    },
+    {
+      "slug": "slippery-slope",
+      "name": "Slippery Slope",
+      "icon": "/images/games/hades-ii/icons/Boon_Poseidon_37.webp",
+      "badge": "Boon",
+      "subtitle": "Poseidon · Boon",
+      "summary": "Knockback Amplify Duration: 3s · Froth Damage: +20% / +50% / +80% / +110% (Common–Heroic).",
+      "tags": [
+        "Water"
+      ],
+      "filterGroup": "Boon",
+      "sources": [
+        "Poseidon"
+      ]
+    },
+    {
+      "slug": "slothful",
+      "name": "Slothful",
+      "icon": "/images/games/hades-ii/icons/Boon_Chaos_34.webp",
+      "badge": "Chaos Curse",
+      "subtitle": "Chaos · Chaos Curse",
+      "summary": "Temporary Chaos drawback paired with a Chaos blessing.",
+      "tags": [],
+      "filterGroup": "Chaos Curse",
+      "sources": [
+        "Chaos"
+      ]
+    },
+    {
+      "slug": "slow-cooker",
+      "name": "Slow Cooker",
+      "icon": "/images/games/hades-ii/icons/Boon_Hestia_32.webp",
+      "badge": "Boon",
+      "subtitle": "Hestia · Boon",
+      "summary": "Total Damage Bonus: 2 · Power per Fire Boon: 2.",
+      "tags": [],
+      "filterGroup": "Boon",
+      "sources": [
+        "Hestia"
+      ]
+    },
+    {
+      "slug": "snow-queen",
+      "name": "Snow Queen",
+      "icon": "/images/games/hades-ii/icons/Boon_Demeter_33.webp",
+      "badge": "Boon",
+      "subtitle": "Demeter · Boon",
+      "summary": "Magick Primed: 25 / 20 / 15 / 10 (Common–Heroic).",
+      "tags": [
+        "Earth"
+      ],
+      "filterGroup": "Boon",
+      "sources": [
+        "Demeter"
+      ]
+    },
+    {
+      "slug": "snuffed-candle",
+      "name": "Snuffed Candle",
+      "icon": "/images/games/hades-ii/icons/Boon_Hestia_36.webp",
+      "badge": "Boon",
+      "subtitle": "Hestia · Boon",
+      "summary": "Damage to Isolated Foes: +15% / +18% / +21% / +24% (Common–Heroic).",
+      "tags": [
+        "Fire"
+      ],
+      "filterGroup": "Boon",
+      "sources": [
+        "Hestia"
+      ]
+    },
+    {
+      "slug": "soul",
+      "name": "Soul",
+      "icon": "/images/games/hades-ii/icons/Boon_Chaos_47.webp",
+      "badge": "Chaos Blessing",
+      "subtitle": "Chaos · Chaos Blessing",
+      "summary": "Chaos blessing granted after clearing a Chaos curse.",
+      "tags": [],
+      "filterGroup": "Chaos Blessing",
+      "sources": [
+        "Chaos"
+      ]
+    },
+    {
+      "slug": "spiritual-affirmation",
+      "name": "Spiritual Affirmation",
+      "icon": "/images/games/hades-ii/icons/Boon_Aphrodite_35.webp",
+      "badge": "Boon",
+      "subtitle": "Aphrodite · Boon",
+      "summary": "Bonus Life & Magick Gain: +15% / +20% / +25% / +30% (Common–Heroic).",
+      "tags": [
+        "Air"
+      ],
+      "filterGroup": "Boon",
+      "sources": [
+        "Aphrodite"
+      ]
+    },
+    {
+      "slug": "stalwart-stand",
+      "name": "Stalwart Stand",
+      "icon": "/images/games/hades-ii/icons/Boon_Athena_29.webp",
+      "badge": "Boon",
+      "subtitle": "Athena · Boon",
+      "summary": "Magick Primed: 150 / 125 / 100 / 75 (Common–Heroic) · Defiance Heal: 40%. Offered during special encounters.",
+      "tags": [
+        "Fire",
+        "Encounter Offer"
+      ],
+      "filterGroup": "Boon",
+      "sources": [
+        "Athena"
+      ]
+    },
+    {
+      "slug": "static-shock",
+      "name": "Static Shock",
+      "icon": "/images/games/hades-ii/icons/Boon_Zeus_32.webp",
+      "badge": "Boon",
+      "subtitle": "Zeus · Boon",
+      "summary": "Cost: 50.",
+      "tags": [
+        "Air"
+      ],
+      "filterGroup": "Boon",
+      "sources": [
+        "Zeus"
+      ]
+    },
+    {
+      "slug": "steady-growth",
+      "name": "Steady Growth",
+      "icon": "/images/games/hades-ii/icons/Boon_Demeter_36.webp",
+      "badge": "Boon",
+      "subtitle": "Demeter · Boon",
+      "summary": "Encounters per Rarity Upgrade: 6s / 5s / 4s / 3s (Common–Heroic).",
+      "tags": [
+        "Earth"
+      ],
+      "filterGroup": "Boon",
+      "sources": [
+        "Demeter"
+      ]
+    },
+    {
+      "slug": "strike",
+      "name": "Strike",
+      "icon": "/images/games/hades-ii/icons/Boon_Chaos_44.webp",
+      "badge": "Chaos Blessing",
+      "subtitle": "Chaos · Chaos Blessing",
+      "summary": "Damage Bonus: +20%–50%.",
+      "tags": [],
+      "filterGroup": "Chaos Blessing",
+      "sources": [
+        "Chaos"
+      ]
+    },
+    {
+      "slug": "stutter-step",
+      "name": "Stutter Step",
+      "icon": "/images/games/hades-ii/icons/Boon_Hermes_28.webp",
+      "badge": "Boon",
+      "subtitle": "Hermes · Boon",
+      "summary": "Tracked stat: Dash Recovery Speed.",
+      "tags": [
+        "Earth"
+      ],
+      "filterGroup": "Boon",
+      "sources": [
+        "Hermes"
+      ]
+    },
+    {
+      "slug": "success-rate",
+      "name": "Success Rate",
+      "icon": "/images/games/hades-ii/icons/Boon_Hermes_34.webp",
+      "badge": "Boon",
+      "subtitle": "Hermes · Boon",
+      "summary": "Greater Chances: +30% / +40% / +50% / +60% (Common–Heroic) · Daze Chance: 20% · Daze Duration: 9s.",
+      "tags": [
+        "Water"
+      ],
+      "filterGroup": "Boon",
+      "sources": [
+        "Hermes"
+      ]
+    },
+    {
+      "slug": "sun-worshiper",
+      "name": "Sun Worshiper",
+      "icon": "/images/games/hades-ii/icons/Boon_Apollo_44.webp",
+      "badge": "Duo",
+      "subtitle": "Apollo & Hera · Duo",
+      "summary": "Servant Damage: +200%.",
+      "tags": [
+        "Aether"
+      ],
+      "filterGroup": "Duo",
+      "sources": [
+        "Apollo",
+        "Hera"
+      ]
+    },
+    {
+      "slug": "sunny-disposition",
+      "name": "Sunny Disposition",
+      "icon": "/images/games/hades-ii/icons/Boon_Apollo_42.webp",
+      "badge": "Duo",
+      "subtitle": "Aphrodite & Apollo · Duo",
+      "summary": "Bonus Heartthrobs: 2.",
+      "tags": [
+        "Aether"
+      ],
+      "filterGroup": "Duo",
+      "sources": [
+        "Aphrodite",
+        "Apollo"
+      ]
+    },
+    {
+      "slug": "super-nova",
+      "name": "Super Nova",
+      "icon": "/images/games/hades-ii/icons/Boon_Apollo_32.webp",
+      "badge": "Boon",
+      "subtitle": "Apollo · Boon",
+      "summary": "Max Cast Size: +40% / +50% / +60% / +70% (Common–Heroic).",
+      "tags": [
+        "Air"
+      ],
+      "filterGroup": "Boon",
+      "sources": [
+        "Apollo"
+      ]
+    },
+    {
+      "slug": "support-fire",
+      "name": "Support Fire",
+      "icon": "/images/games/hades-ii/icons/Boon_Artemis_32.webp",
+      "badge": "Boon",
+      "subtitle": "Artemis · Boon",
+      "summary": "Tracked stat: Arrow Damage. Offered during special encounters.",
+      "tags": [
+        "Air",
+        "Encounter Offer"
+      ],
+      "filterGroup": "Boon",
+      "sources": [
+        "Artemis"
+      ]
+    },
+    {
+      "slug": "sweet-surrender",
+      "name": "Sweet Surrender",
+      "icon": "/images/games/hades-ii/icons/Boon_Aphrodite_40.webp",
+      "badge": "Boon",
+      "subtitle": "Aphrodite · Boon",
+      "summary": "Damage vs. Weak: +10% / +15% / +20% / +25% (Common–Heroic) · Weak Duration: 1s · Weak Damage Reduction: 30%.",
+      "tags": [
+        "Water"
+      ],
+      "filterGroup": "Boon",
+      "sources": [
+        "Aphrodite"
+      ]
+    },
+    {
+      "slug": "talent",
+      "name": "Talent",
+      "icon": "/images/games/hades-ii/icons/Boon_Chaos_54.webp",
+      "badge": "Chaos Blessing",
+      "subtitle": "Chaos · Chaos Blessing",
+      "summary": "Magick Cost: 30%–20%.",
+      "tags": [],
+      "filterGroup": "Chaos Blessing",
+      "sources": [
+        "Chaos"
+      ]
+    },
+    {
+      "slug": "tall-order",
+      "name": "Tall Order",
+      "icon": "/images/games/hades-ii/icons/Boon_Hermes_38.webp",
+      "badge": "Boon",
+      "subtitle": "Hermes · Boon",
+      "summary": "Infused Damage: +25%.",
+      "tags": [],
+      "filterGroup": "Boon",
+      "sources": [
+        "Hermes"
+      ]
+    },
+    {
+      "slug": "task-force",
+      "name": "Task Force",
+      "icon": "/images/games/hades-ii/icons/Boon_Athena_34.webp",
+      "badge": "Boon",
+      "subtitle": "Athena · Boon",
+      "summary": "Bonus Godsent Uses: 1 / 2 / 3 / 4 (Common–Heroic). Offered during special encounters.",
+      "tags": [
+        "Fire",
+        "Encounter Offer"
+      ],
+      "filterGroup": "Boon",
+      "sources": [
+        "Athena"
+      ]
+    },
+    {
+      "slug": "thermal-dynamics",
+      "name": "Thermal Dynamics",
+      "icon": "/images/games/hades-ii/icons/Boon_Zeus_43.webp",
+      "badge": "Duo",
+      "subtitle": "Hestia & Zeus · Duo",
+      "summary": "Scorch Damage: 160 · Scorch DPS: 100 · Blitz Duration: 4s · Blitz Threshold: 120.",
+      "tags": [
+        "Aether"
+      ],
+      "filterGroup": "Duo",
+      "sources": [
+        "Hestia",
+        "Zeus"
+      ]
+    },
+    {
+      "slug": "tipsy-shot",
+      "name": "Tipsy Shot",
+      "icon": "/images/games/hades-ii/icons/Boon_Dionysus_27.webp",
+      "badge": "Boon",
+      "subtitle": "Dionysus · Boon",
+      "summary": "Tracked stat: Blast Damage. Offered during special encounters.",
+      "tags": [
+        "Water",
+        "Encounter Offer"
+      ],
+      "filterGroup": "Boon",
+      "sources": [
+        "Dionysus"
+      ]
+    },
+    {
+      "slug": "travel-deal",
+      "name": "Travel Deal",
+      "icon": "/images/games/hades-ii/icons/Boon_Hermes_32.webp",
+      "badge": "Boon",
+      "subtitle": "Hermes · Boon",
+      "summary": "First-Purchase Discount: 5% / 10% / 15% / 20% (Common–Heroic).",
+      "tags": [
+        "Fire"
+      ],
+      "filterGroup": "Boon",
+      "sources": [
+        "Hermes"
+      ]
+    },
+    {
+      "slug": "tropical-cyclone",
+      "name": "Tropical Cyclone",
+      "icon": "/images/games/hades-ii/icons/Boon_Apollo_41.webp",
+      "badge": "Duo",
+      "subtitle": "Apollo & Demeter · Duo",
+      "summary": "Interval: 0.3s · Chill Amount: 20% · Freeze Duration: 3s.",
+      "tags": [
+        "Aether"
+      ],
+      "filterGroup": "Duo",
+      "sources": [
+        "Apollo",
+        "Demeter"
+      ]
+    },
+    {
+      "slug": "trusty-shield",
+      "name": "Trusty Shield",
+      "icon": "/images/games/hades-ii/icons/Boon_Hephaestus_32.webp",
+      "badge": "Boon",
+      "subtitle": "Hephaestus · Boon",
+      "summary": "Starting Armor: +10 / +15 / +20 / +25 (Common–Heroic) · Cost: 30.",
+      "tags": [
+        "Earth"
+      ],
+      "filterGroup": "Boon",
+      "sources": [
+        "Hephaestus"
+      ]
+    },
+    {
+      "slug": "uncanny-fortitude",
+      "name": "Uncanny Fortitude",
+      "icon": "/images/games/hades-ii/icons/Boon_Hephaestus_33.webp",
+      "badge": "Boon",
+      "subtitle": "Hephaestus · Boon",
+      "summary": "Max Life from Magick: 20% / 25% / 30% / 35% (Common–Heroic).",
+      "tags": [
+        "Earth"
+      ],
+      "filterGroup": "Boon",
+      "sources": [
+        "Hephaestus"
+      ]
+    },
+    {
+      "slug": "uncommon-grace",
+      "name": "Uncommon Grace",
+      "icon": "/images/games/hades-ii/icons/Boon_Hera_37.webp",
+      "badge": "Boon",
+      "subtitle": "Hera · Boon",
+      "summary": "Common-Less Bonus Damage: 10% / 15% / 20% / 25% (Common–Heroic).",
+      "tags": [
+        "Fire"
+      ],
+      "filterGroup": "Boon",
+      "sources": [
+        "Hera"
+      ]
+    },
+    {
+      "slug": "universal-donor",
+      "name": "Universal Donor",
+      "icon": "/images/games/hades-ii/icons/Boon_Ares_44.webp",
+      "badge": "Duo",
+      "subtitle": "Ares & Hera · Duo",
+      "summary": "Blood Count: 20.",
+      "tags": [
+        "Aether"
+      ],
+      "filterGroup": "Duo",
+      "sources": [
+        "Ares",
+        "Hera"
+      ]
+    },
+    {
+      "slug": "unseen-ire",
+      "name": "Unseen Ire",
+      "icon": "/images/games/hades-ii/icons/Boon_Hades_04.webp",
+      "badge": "Boon",
+      "subtitle": "Hades · Boon",
+      "summary": "Damage While Dark: +70% · Cooldown: 40s · Duration: 5s. Offered during special encounters.",
+      "tags": [
+        "Encounter Offer"
+      ],
+      "filterGroup": "Boon",
+      "sources": [
+        "Hades"
+      ]
+    },
+    {
+      "slug": "visceral-impact",
+      "name": "Visceral Impact",
+      "icon": "/images/games/hades-ii/icons/Boon_Ares_39.webp",
+      "badge": "Boon",
+      "subtitle": "Ares · Boon",
+      "summary": "Olympian blessing offered during runs.",
+      "tags": [
+        "Earth"
+      ],
+      "filterGroup": "Boon",
+      "sources": [
+        "Ares"
+      ]
+    },
+    {
+      "slug": "vital-signs",
+      "name": "Vital Signs",
+      "icon": "/images/games/hades-ii/icons/Boon_Artemis_29.webp",
+      "badge": "Boon",
+      "subtitle": "Artemis · Boon",
+      "summary": "Life Threshold: 80%. Offered during special encounters.",
+      "tags": [
+        "Earth",
+        "Encounter Offer"
+      ],
+      "filterGroup": "Boon",
+      "sources": [
+        "Artemis"
+      ]
+    },
+    {
+      "slug": "warm-breeze",
+      "name": "Warm Breeze",
+      "icon": "/images/games/hades-ii/icons/Boon_Hestia_42.webp",
+      "badge": "Duo",
+      "subtitle": "Apollo & Hestia · Duo",
+      "summary": "Daze Duration: 9s · Daze Chance: 20%.",
+      "tags": [
+        "Aether"
+      ],
+      "filterGroup": "Duo",
+      "sources": [
+        "Apollo",
+        "Hestia"
+      ]
+    },
+    {
+      "slug": "water-fitness",
+      "name": "Water Fitness",
+      "icon": "/images/games/hades-ii/icons/Boon_Poseidon_34.webp",
+      "badge": "Boon",
+      "subtitle": "Poseidon · Boon",
+      "summary": "Max Life per Water Boon: 15.",
+      "tags": [],
+      "filterGroup": "Boon",
+      "sources": [
+        "Poseidon"
+      ]
+    },
+    {
+      "slug": "weed-killer",
+      "name": "Weed Killer",
+      "icon": "/images/games/hades-ii/icons/Boon_Demeter_38.webp",
+      "badge": "Boon",
+      "subtitle": "Demeter · Boon",
+      "summary": "Omega Attack Damage: +50% / +65% / +80% / +95% (Common–Heroic) · Extra Magick Cost: +10.",
+      "tags": [
+        "Earth"
+      ],
+      "filterGroup": "Boon",
+      "sources": [
+        "Demeter"
+      ]
+    },
+    {
+      "slug": "whispered-prayer",
+      "name": "Whispered Prayer",
+      "icon": "/images/games/hades-ii/icons/Boon_Artemis_35.webp",
+      "badge": "Boon",
+      "subtitle": "Artemis · Boon",
+      "summary": "Tracked stat: Hex Critical Chance. Offered during special encounters.",
+      "tags": [
+        "Air",
+        "Encounter Offer"
+      ],
+      "filterGroup": "Boon",
+      "sources": [
+        "Artemis"
+      ]
+    },
+    {
+      "slug": "will",
+      "name": "Will",
+      "icon": "/images/games/hades-ii/icons/Boon_Chaos_51.webp",
+      "badge": "Chaos Blessing",
+      "subtitle": "Chaos · Chaos Blessing",
+      "summary": "Magick Regen: 4–6.",
+      "tags": [],
+      "filterGroup": "Chaos Blessing",
+      "sources": [
+        "Chaos"
+      ]
+    },
+    {
+      "slug": "winner-s-circle",
+      "name": "Winner's Circle",
+      "icon": "/images/games/hades-ii/icons/Boon_Hermes_31.webp",
+      "badge": "Boon",
+      "subtitle": "Hermes · Boon",
+      "summary": "Cast Speed: +40% / +50% / +60% / +70% (Common–Heroic).",
+      "tags": [
+        "Earth"
+      ],
+      "filterGroup": "Boon",
+      "sources": [
+        "Hermes"
+      ]
+    },
+    {
+      "slug": "winter-harvest",
+      "name": "Winter Harvest",
+      "icon": "/images/games/hades-ii/icons/Boon_Demeter_40.webp",
+      "badge": "Legendary",
+      "subtitle": "Demeter · Legendary",
+      "summary": "Death Threshold: 10% · Freeze Duration: 10s · Freeze Duration: 2s.",
+      "tags": [
+        "Earth"
+      ],
+      "filterGroup": "Legendary",
+      "sources": [
+        "Demeter"
+      ]
+    },
+    {
+      "slug": "wispy-wiles",
+      "name": "Wispy Wiles",
+      "icon": "/images/games/hades-ii/icons/Boon_Aphrodite_33.webp",
+      "badge": "Boon",
+      "subtitle": "Aphrodite · Boon",
+      "summary": "Dodge Chance per Air Boon: 2%.",
+      "tags": [],
+      "filterGroup": "Boon",
+      "sources": [
+        "Aphrodite"
+      ]
+    },
+    {
+      "slug": "worry-free",
+      "name": "Worry Free",
+      "icon": "/images/games/hades-ii/icons/Boon_Dionysus_32.webp",
+      "badge": "Boon",
+      "subtitle": "Dionysus · Boon",
+      "summary": "Max Life Range: +50 / +70 / +90 / +110 (Common–Heroic) · Life Max: +80 / +112 / +144 / +176 (Common–Heroic). Offered during special encounters.",
+      "tags": [
+        "Water",
+        "Encounter Offer"
+      ],
+      "filterGroup": "Boon",
+      "sources": [
+        "Dionysus"
+      ]
+    }
+  ]
+}

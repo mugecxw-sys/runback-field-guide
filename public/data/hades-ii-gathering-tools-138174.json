@@ -1,0 +1,53 @@
+{
+  "game": "hades-ii",
+  "version": "138174",
+  "category": "gathering-tools",
+  "label": "Gathering Tools",
+  "count": 4,
+  "entities": [
+    {
+      "slug": "crescent-pick",
+      "name": "Crescent Pick",
+      "icon": "/images/games/hades-ii/icons/GUI__Icons__Pickaxe.webp",
+      "badge": "Tool",
+      "subtitle": "Crossroads Gathering Tool",
+      "summary": "Unlock: 1 Ashes. Rank 2: 4 Glassrock, 2 Iron.",
+      "tags": [
+        "Rank 1–2"
+      ]
+    },
+    {
+      "slug": "rod-of-fishing",
+      "name": "Rod of Fishing",
+      "icon": "/images/games/hades-ii/icons/GUI__Icons__FishingRod.webp",
+      "badge": "Tool",
+      "subtitle": "Crossroads Gathering Tool",
+      "summary": "Unlock: 1 Bronze, 2 Fate Fabric. Rank 2: 2 Driftwood, 2 Serpent Scales.",
+      "tags": [
+        "Rank 1–2"
+      ]
+    },
+    {
+      "slug": "silver-spade",
+      "name": "Silver Spade",
+      "icon": "/images/games/hades-ii/icons/GUI__Icons__Shovel.webp",
+      "badge": "Tool",
+      "subtitle": "Crossroads Gathering Tool",
+      "summary": "Unlock: 8 Silver. Rank 2: 2 Olive, 2 Bronze.",
+      "tags": [
+        "Rank 1–2"
+      ]
+    },
+    {
+      "slug": "tablet-of-peace",
+      "name": "Tablet of Peace",
+      "icon": "/images/games/hades-ii/icons/GUI__Icons__ExorcismBook.webp",
+      "badge": "Tool",
+      "subtitle": "Crossroads Gathering Tool",
+      "summary": "Unlock: 4 Silver. Rank 2: 30 Ashes, 3 Marble.",
+      "tags": [
+        "Rank 1–2"
+      ]
+    }
+  ]
+}

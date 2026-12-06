@@ -1,0 +1,69 @@
+{
+  "game": "hades-ii",
+  "version": "138174",
+  "category": "familiars",
+  "label": "Familiars",
+  "count": 5,
+  "entities": [
+    {
+      "slug": "frinos",
+      "name": "Frinos",
+      "icon": "/images/games/hades-ii/icons/FamiliarIcon_Frog.webp",
+      "badge": "Familiar",
+      "subtitle": "Animal Companion",
+      "summary": "Bonuses: Bonus Max Life · Bonus Chance of Resources.",
+      "tags": [
+        "Bonus Max Life",
+        "Bonus Chance of Resources"
+      ]
+    },
+    {
+      "slug": "gale",
+      "name": "Gale",
+      "icon": "/images/games/hades-ii/icons/FamiliarIcon_Polecat.webp",
+      "badge": "Familiar",
+      "subtitle": "Animal Companion",
+      "summary": "Bonuses: Bonus Dodge Chance & Move Speed · Bonus Chance of Resources.",
+      "tags": [
+        "Bonus Dodge Chance & Move Speed",
+        "Bonus Chance of Resources"
+      ]
+    },
+    {
+      "slug": "hecuba",
+      "name": "Hecuba",
+      "icon": "/images/games/hades-ii/icons/FamiliarIcon_Hound.webp",
+      "badge": "Familiar",
+      "subtitle": "Animal Companion",
+      "summary": "Duration: 1s. Bonuses: Bonus Max Magick · Bonus Chance of Resources.",
+      "tags": [
+        "Bonus Max Magick",
+        "Bonus Chance of Resources"
+      ]
+    },
+    {
+      "slug": "raki",
+      "name": "Raki",
+      "icon": "/images/games/hades-ii/icons/FamiliarIcon_Raven.webp",
+      "badge": "Familiar",
+      "subtitle": "Animal Companion",
+      "summary": "Mark Duration: 6s · Crit Chance: 15%. Bonuses: Bonus Innate Critical Chance · Bonus Chance of Resources.",
+      "tags": [
+        "Bonus Innate Critical Chance",
+        "Bonus Chance of Resources"
+      ]
+    },
+    {
+      "slug": "toula",
+      "name": "Toula",
+      "icon": "/images/games/hades-ii/icons/FamiliarIcon_Cat.webp",
+      "badge": "Familiar",
+      "subtitle": "Animal Companion",
+      "summary": "Last Stand Amount: 1. Bonuses: Bonus Death Defiance · Bonus Chance of Resources.",
+      "tags": [
+        "Bonus Death Defiance",
+        "Bonus Chance of Resources"
+      ]
+    }
+  ]
+}

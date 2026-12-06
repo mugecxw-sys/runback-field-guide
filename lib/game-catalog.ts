@@ -15,6 +15,17 @@ export type GameLibrary = {
 
 export const gameLibraries: GameLibrary[] = [
   {
+    slug: 'hades-ii',
+    title: 'Hades II',
+    type: 'Action roguelike',
+    version: 'Pack 138174',
+    description: 'Weapons, Aspects, Daedalus Hammers, 242 Boons, Keepsakes, Arcana, Incantations, and route guides.',
+    status: 'LIVE',
+    guideCount: 10,
+    categories: ['Weapons', 'Boons', 'Aspects', 'Keepsakes', 'Arcana', 'Guides'],
+    sourceHref: 'https://store.steampowered.com/app/1145350/Hades_II/',
+  },
+  {
     slug: 'dungeonbound',
     title: 'Dungeonbound',
     type: 'Inventory roguelike autobattler',
@@ -113,17 +124,6 @@ export const gameLibraries: GameLibrary[] = [
     guideCount: 10,
     categories: ['Start', 'Tickets', 'Items', 'Minigames', 'Achievements', 'Strategy'],
     sourceHref: 'https://www.gamblewithyourfriends.wiki/gameplay/gamble-with-your-friends-minigames',
-  },
-  {
-    slug: 'hades-ii',
-    title: 'Hades II',
-    type: 'Action roguelike',
-    version: 'Source-backed guides · September 2026',
-    description: 'Build a repeatable escape plan around weapons, boons, incantations, and the Surface route.',
-    status: 'LIVE',
-    guideCount: 10,
-    categories: ['Start', 'Weapons', 'Boons', 'Incantations', 'Surface', 'Bosses'],
-    sourceHref: 'https://www.supergiantgames.com/games/hades-ii/',
   },
   {
     slug: 'lost-castle-2',

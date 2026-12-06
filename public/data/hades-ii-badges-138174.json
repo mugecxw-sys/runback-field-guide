@@ -1,0 +1,559 @@
+{
+  "game": "hades-ii",
+  "version": "138174",
+  "category": "badges",
+  "label": "Badges",
+  "count": 50,
+  "entities": [
+    {
+      "slug": "nightmare-i",
+      "name": "Nightmare I",
+      "icon": "/images/games/hades-ii/icons/GUI__Screens__RankBadges__RankBadges_D10.webp",
+      "badge": "Rank Badge",
+      "subtitle": "Crossroads Rank Badge",
+      "summary": "Unlock cost: 4 Zodiac Sand, 2,800 Kudos.",
+      "tags": [
+        "Rank Emblem"
+      ]
+    },
+    {
+      "slug": "nightmare-ii",
+      "name": "Nightmare II",
+      "icon": "/images/games/hades-ii/icons/GUI__Screens__RankBadges__RankBadges_D9.webp",
+      "badge": "Rank Badge",
+      "subtitle": "Crossroads Rank Badge",
+      "summary": "Unlock cost: 4 Void Lens, 2,600 Kudos.",
+      "tags": [
+        "Rank Emblem"
+      ]
+    },
+    {
+      "slug": "nightmare-iii",
+      "name": "Nightmare III",
+      "icon": "/images/games/hades-ii/icons/GUI__Screens__RankBadges__RankBadges_D8.webp",
+      "badge": "Rank Badge",
+      "subtitle": "Crossroads Rank Badge",
+      "summary": "Unlock cost: 4 Nightmare, 2,400 Kudos.",
+      "tags": [
+        "Rank Emblem"
+      ]
+    },
+    {
+      "slug": "nightmare-iv",
+      "name": "Nightmare IV",
+      "icon": "/images/games/hades-ii/icons/GUI__Screens__RankBadges__RankBadges_D7.webp",
+      "badge": "Rank Badge",
+      "subtitle": "Crossroads Rank Badge",
+      "summary": "Unlock cost: 4 Tears, 2,200 Kudos.",
+      "tags": [
+        "Rank Emblem"
+      ]
+    },
+    {
+      "slug": "nightmare-ix",
+      "name": "Nightmare IX",
+      "icon": "/images/games/hades-ii/icons/GUI__Screens__RankBadges__RankBadges_D2.webp",
+      "badge": "Rank Badge",
+      "subtitle": "Crossroads Rank Badge",
+      "summary": "Unlock cost: 4 Golden Apple, 1,200 Kudos.",
+      "tags": [
+        "Rank Emblem"
+      ]
+    },
+    {
+      "slug": "nightmare-v",
+      "name": "Nightmare V",
+      "icon": "/images/games/hades-ii/icons/GUI__Screens__RankBadges__RankBadges_D6.webp",
+      "badge": "Rank Badge",
+      "subtitle": "Crossroads Rank Badge",
+      "summary": "Unlock cost: 4 Cinder, 2,000 Kudos.",
+      "tags": [
+        "Rank Emblem"
+      ]
+    },
+    {
+      "slug": "nightmare-vi",
+      "name": "Nightmare VI",
+      "icon": "/images/games/hades-ii/icons/GUI__Screens__RankBadges__RankBadges_D5.webp",
+      "badge": "Rank Badge",
+      "subtitle": "Crossroads Rank Badge",
+      "summary": "Unlock cost: 4 Moon Dust, 1,800 Kudos.",
+      "tags": [
+        "Rank Emblem"
+      ]
+    },
+    {
+      "slug": "nightmare-vii",
+      "name": "Nightmare VII",
+      "icon": "/images/games/hades-ii/icons/GUI__Screens__RankBadges__RankBadges_D4.webp",
+      "badge": "Rank Badge",
+      "subtitle": "Crossroads Rank Badge",
+      "summary": "Unlock cost: 4 Wool, 1,600 Kudos.",
+      "tags": [
+        "Rank Emblem"
+      ]
+    },
+    {
+      "slug": "nightmare-viii",
+      "name": "Nightmare VIII",
+      "icon": "/images/games/hades-ii/icons/GUI__Screens__RankBadges__RankBadges_D3.webp",
+      "badge": "Rank Badge",
+      "subtitle": "Crossroads Rank Badge",
+      "summary": "Unlock cost: 4 Pearl, 1,400 Kudos.",
+      "tags": [
+        "Rank Emblem"
+      ]
+    },
+    {
+      "slug": "nightmare-x",
+      "name": "Nightmare X",
+      "icon": "/images/games/hades-ii/icons/GUI__Screens__RankBadges__RankBadges_D1.webp",
+      "badge": "Rank Badge",
+      "subtitle": "Crossroads Rank Badge",
+      "summary": "Unlock cost: 4 Feather, 1,000 Kudos.",
+      "tags": [
+        "Rank Emblem"
+      ]
+    },
+    {
+      "slug": "revenant-i",
+      "name": "Revenant I",
+      "icon": "/images/games/hades-ii/icons/GUI__Screens__RankBadges__RankBadges_C10.webp",
+      "badge": "Rank Badge",
+      "subtitle": "Crossroads Rank Badge",
+      "summary": "Unlock cost: 3 Zodiac Sand, 2,350 Kudos.",
+      "tags": [
+        "Rank Emblem"
+      ]
+    },
+    {
+      "slug": "revenant-ii",
+      "name": "Revenant II",
+      "icon": "/images/games/hades-ii/icons/GUI__Screens__RankBadges__RankBadges_C9.webp",
+      "badge": "Rank Badge",
+      "subtitle": "Crossroads Rank Badge",
+      "summary": "Unlock cost: 3 Void Lens, 2,200 Kudos.",
+      "tags": [
+        "Rank Emblem"
+      ]
+    },
+    {
+      "slug": "revenant-iii",
+      "name": "Revenant III",
+      "icon": "/images/games/hades-ii/icons/GUI__Screens__RankBadges__RankBadges_C8.webp",
+      "badge": "Rank Badge",
+      "subtitle": "Crossroads Rank Badge",
+      "summary": "Unlock cost: 3 Nightmare, 2,050 Kudos.",
+      "tags": [
+        "Rank Emblem"
+      ]
+    },
+    {
+      "slug": "revenant-iv",
+      "name": "Revenant IV",
+      "icon": "/images/games/hades-ii/icons/GUI__Screens__RankBadges__RankBadges_C7.webp",
+      "badge": "Rank Badge",
+      "subtitle": "Crossroads Rank Badge",
+      "summary": "Unlock cost: 3 Tears, 1,900 Kudos.",
+      "tags": [
+        "Rank Emblem"
+      ]
+    },
+    {
+      "slug": "revenant-ix",
+      "name": "Revenant IX",
+      "icon": "/images/games/hades-ii/icons/GUI__Screens__RankBadges__RankBadges_C2.webp",
+      "badge": "Rank Badge",
+      "subtitle": "Crossroads Rank Badge",
+      "summary": "Unlock cost: 3 Golden Apple, 1,150 Kudos.",
+      "tags": [
+        "Rank Emblem"
+      ]
+    },
+    {
+      "slug": "revenant-v",
+      "name": "Revenant V",
+      "icon": "/images/games/hades-ii/icons/GUI__Screens__RankBadges__RankBadges_C6.webp",
+      "badge": "Rank Badge",
+      "subtitle": "Crossroads Rank Badge",
+      "summary": "Unlock cost: 3 Cinder, 1,750 Kudos.",
+      "tags": [
+        "Rank Emblem"
+      ]
+    },
+    {
+      "slug": "revenant-vi",
+      "name": "Revenant VI",
+      "icon": "/images/games/hades-ii/icons/GUI__Screens__RankBadges__RankBadges_C5.webp",
+      "badge": "Rank Badge",
+      "subtitle": "Crossroads Rank Badge",
+      "summary": "Unlock cost: 3 Moon Dust, 1,600 Kudos.",
+      "tags": [
+        "Rank Emblem"
+      ]
+    },
+    {
+      "slug": "revenant-vii",
+      "name": "Revenant VII",
+      "icon": "/images/games/hades-ii/icons/GUI__Screens__RankBadges__RankBadges_C4.webp",
+      "badge": "Rank Badge",
+      "subtitle": "Crossroads Rank Badge",
+      "summary": "Unlock cost: 3 Wool, 1,450 Kudos.",
+      "tags": [
+        "Rank Emblem"
+      ]
+    },
+    {
+      "slug": "revenant-viii",
+      "name": "Revenant VIII",
+      "icon": "/images/games/hades-ii/icons/GUI__Screens__RankBadges__RankBadges_C3.webp",
+      "badge": "Rank Badge",
+      "subtitle": "Crossroads Rank Badge",
+      "summary": "Unlock cost: 3 Pearl, 1,300 Kudos.",
+      "tags": [
+        "Rank Emblem"
+      ]
+    },
+    {
+      "slug": "revenant-x",
+      "name": "Revenant X",
+      "icon": "/images/games/hades-ii/icons/GUI__Screens__RankBadges__RankBadges_C1.webp",
+      "badge": "Rank Badge",
+      "subtitle": "Crossroads Rank Badge",
+      "summary": "Unlock cost: 3 Feather, 1,000 Kudos.",
+      "tags": [
+        "Rank Emblem"
+      ]
+    },
+    {
+      "slug": "specter-i",
+      "name": "Specter I",
+      "icon": "/images/games/hades-ii/icons/GUI__Screens__RankBadges__RankBadges_B10.webp",
+      "badge": "Rank Badge",
+      "subtitle": "Crossroads Rank Badge",
+      "summary": "Unlock cost: 2 Zodiac Sand, 1,900 Kudos.",
+      "tags": [
+        "Rank Emblem"
+      ]
+    },
+    {
+      "slug": "specter-ii",
+      "name": "Specter II",
+      "icon": "/images/games/hades-ii/icons/GUI__Screens__RankBadges__RankBadges_B9.webp",
+      "badge": "Rank Badge",
+      "subtitle": "Crossroads Rank Badge",
+      "summary": "Unlock cost: 2 Void Lens, 1,800 Kudos.",
+      "tags": [
+        "Rank Emblem"
+      ]
+    },
+    {
+      "slug": "specter-iii",
+      "name": "Specter III",
+      "icon": "/images/games/hades-ii/icons/GUI__Screens__RankBadges__RankBadges_B8.webp",
+      "badge": "Rank Badge",
+      "subtitle": "Crossroads Rank Badge",
+      "summary": "Unlock cost: 2 Nightmare, 1,700 Kudos.",
+      "tags": [
+        "Rank Emblem"
+      ]
+    },
+    {
+      "slug": "specter-iv",
+      "name": "Specter IV",
+      "icon": "/images/games/hades-ii/icons/GUI__Screens__RankBadges__RankBadges_B7.webp",
+      "badge": "Rank Badge",
+      "subtitle": "Crossroads Rank Badge",
+      "summary": "Unlock cost: 2 Tears, 1,600 Kudos.",
+      "tags": [
+        "Rank Emblem"
+      ]
+    },
+    {
+      "slug": "specter-ix",
+      "name": "Specter IX",
+      "icon": "/images/games/hades-ii/icons/GUI__Screens__RankBadges__RankBadges_B2.webp",
+      "badge": "Rank Badge",
+      "subtitle": "Crossroads Rank Badge",
+      "summary": "Unlock cost: 2 Golden Apple, 1,100 Kudos.",
+      "tags": [
+        "Rank Emblem"
+      ]
+    },
+    {
+      "slug": "specter-v",
+      "name": "Specter V",
+      "icon": "/images/games/hades-ii/icons/GUI__Screens__RankBadges__RankBadges_B6.webp",
+      "badge": "Rank Badge",
+      "subtitle": "Crossroads Rank Badge",
+      "summary": "Unlock cost: 2 Cinder, 1,500 Kudos.",
+      "tags": [
+        "Rank Emblem"
+      ]
+    },
+    {
+      "slug": "specter-vi",
+      "name": "Specter VI",
+      "icon": "/images/games/hades-ii/icons/GUI__Screens__RankBadges__RankBadges_B5.webp",
+      "badge": "Rank Badge",
+      "subtitle": "Crossroads Rank Badge",
+      "summary": "Unlock cost: 2 Moon Dust, 1,400 Kudos.",
+      "tags": [
+        "Rank Emblem"
+      ]
+    },
+    {
+      "slug": "specter-vii",
+      "name": "Specter VII",
+      "icon": "/images/games/hades-ii/icons/GUI__Screens__RankBadges__RankBadges_B4.webp",
+      "badge": "Rank Badge",
+      "subtitle": "Crossroads Rank Badge",
+      "summary": "Unlock cost: 2 Wool, 1,300 Kudos.",
+      "tags": [
+        "Rank Emblem"
+      ]
+    },
+    {
+      "slug": "specter-viii",
+      "name": "Specter VIII",
+      "icon": "/images/games/hades-ii/icons/GUI__Screens__RankBadges__RankBadges_B3.webp",
+      "badge": "Rank Badge",
+      "subtitle": "Crossroads Rank Badge",
+      "summary": "Unlock cost: 2 Pearl, 1,200 Kudos.",
+      "tags": [
+        "Rank Emblem"
+      ]
+    },
+    {
+      "slug": "specter-x",
+      "name": "Specter X",
+      "icon": "/images/games/hades-ii/icons/GUI__Screens__RankBadges__RankBadges_B1.webp",
+      "badge": "Rank Badge",
+      "subtitle": "Crossroads Rank Badge",
+      "summary": "Unlock cost: 2 Feather, 1,000 Kudos.",
+      "tags": [
+        "Rank Emblem"
+      ]
+    },
+    {
+      "slug": "unseen-i",
+      "name": "Unseen I",
+      "icon": "/images/games/hades-ii/icons/GUI__Screens__RankBadges__RankBadges_E10.webp",
+      "badge": "Rank Badge",
+      "subtitle": "Crossroads Rank Badge",
+      "summary": "Unlock cost: 5 Zodiac Sand, 5,500 Kudos.",
+      "tags": [
+        "Rank Emblem"
+      ]
+    },
+    {
+      "slug": "unseen-ii",
+      "name": "Unseen II",
+      "icon": "/images/games/hades-ii/icons/GUI__Screens__RankBadges__RankBadges_E9.webp",
+      "badge": "Rank Badge",
+      "subtitle": "Crossroads Rank Badge",
+      "summary": "Unlock cost: 5 Void Lens, 5,000 Kudos.",
+      "tags": [
+        "Rank Emblem"
+      ]
+    },
+    {
+      "slug": "unseen-iii",
+      "name": "Unseen III",
+      "icon": "/images/games/hades-ii/icons/GUI__Screens__RankBadges__RankBadges_E8.webp",
+      "badge": "Rank Badge",
+      "subtitle": "Crossroads Rank Badge",
+      "summary": "Unlock cost: 5 Nightmare, 4,500 Kudos.",
+      "tags": [
+        "Rank Emblem"
+      ]
+    },
+    {
+      "slug": "unseen-iv",
+      "name": "Unseen IV",
+      "icon": "/images/games/hades-ii/icons/GUI__Screens__RankBadges__RankBadges_E7.webp",
+      "badge": "Rank Badge",
+      "subtitle": "Crossroads Rank Badge",
+      "summary": "Unlock cost: 5 Tears, 4,000 Kudos.",
+      "tags": [
+        "Rank Emblem"
+      ]
+    },
+    {
+      "slug": "unseen-ix",
+      "name": "Unseen IX",
+      "icon": "/images/games/hades-ii/icons/GUI__Screens__RankBadges__RankBadges_E2.webp",
+      "badge": "Rank Badge",
+      "subtitle": "Crossroads Rank Badge",
+      "summary": "Unlock cost: 5 Golden Apple, 1,500 Kudos.",
+      "tags": [
+        "Rank Emblem"
+      ]
+    },
+    {
+      "slug": "unseen-v",
+      "name": "Unseen V",
+      "icon": "/images/games/hades-ii/icons/GUI__Screens__RankBadges__RankBadges_E6.webp",
+      "badge": "Rank Badge",
+      "subtitle": "Crossroads Rank Badge",
+      "summary": "Unlock cost: 5 Cinder, 3,500 Kudos.",
+      "tags": [
+        "Rank Emblem"
+      ]
+    },
+    {
+      "slug": "unseen-vi",
+      "name": "Unseen VI",
+      "icon": "/images/games/hades-ii/icons/GUI__Screens__RankBadges__RankBadges_E5.webp",
+      "badge": "Rank Badge",
+      "subtitle": "Crossroads Rank Badge",
+      "summary": "Unlock cost: 5 Moon Dust, 3,000 Kudos.",
+      "tags": [
+        "Rank Emblem"
+      ]
+    },
+    {
+      "slug": "unseen-vii",
+      "name": "Unseen VII",
+      "icon": "/images/games/hades-ii/icons/GUI__Screens__RankBadges__RankBadges_E4.webp",
+      "badge": "Rank Badge",
+      "subtitle": "Crossroads Rank Badge",
+      "summary": "Unlock cost: 5 Wool, 2,500 Kudos.",
+      "tags": [
+        "Rank Emblem"
+      ]
+    },
+    {
+      "slug": "unseen-viii",
+      "name": "Unseen VIII",
+      "icon": "/images/games/hades-ii/icons/GUI__Screens__RankBadges__RankBadges_E3.webp",
+      "badge": "Rank Badge",
+      "subtitle": "Crossroads Rank Badge",
+      "summary": "Unlock cost: 5 Pearl, 2,000 Kudos.",
+      "tags": [
+        "Rank Emblem"
+      ]
+    },
+    {
+      "slug": "unseen-x",
+      "name": "Unseen X",
+      "icon": "/images/games/hades-ii/icons/GUI__Screens__RankBadges__RankBadges_E1.webp",
+      "badge": "Rank Badge",
+      "subtitle": "Crossroads Rank Badge",
+      "summary": "Unlock cost: 5 Feather, 1,000 Kudos.",
+      "tags": [
+        "Rank Emblem"
+      ]
+    },
+    {
+      "slug": "wraith-i",
+      "name": "Wraith I",
+      "icon": "/images/games/hades-ii/icons/GUI__Screens__RankBadges__RankBadges_A10.webp",
+      "badge": "Rank Badge",
+      "subtitle": "Crossroads Rank Badge",
+      "summary": "Unlock cost: 1 Zodiac Sand, 1,450 Kudos.",
+      "tags": [
+        "Rank Emblem"
+      ]
+    },
+    {
+      "slug": "wraith-ii",
+      "name": "Wraith II",
+      "icon": "/images/games/hades-ii/icons/GUI__Screens__RankBadges__RankBadges_A9.webp",
+      "badge": "Rank Badge",
+      "subtitle": "Crossroads Rank Badge",
+      "summary": "Unlock cost: 1 Void Lens, 1,400 Kudos.",
+      "tags": [
+        "Rank Emblem"
+      ]
+    },
+    {
+      "slug": "wraith-iii",
+      "name": "Wraith III",
+      "icon": "/images/games/hades-ii/icons/GUI__Screens__RankBadges__RankBadges_A8.webp",
+      "badge": "Rank Badge",
+      "subtitle": "Crossroads Rank Badge",
+      "summary": "Unlock cost: 1 Nightmare, 1,350 Kudos.",
+      "tags": [
+        "Rank Emblem"
+      ]
+    },
+    {
+      "slug": "wraith-iv",
+      "name": "Wraith IV",
+      "icon": "/images/games/hades-ii/icons/GUI__Screens__RankBadges__RankBadges_A7.webp",
+      "badge": "Rank Badge",
+      "subtitle": "Crossroads Rank Badge",
+      "summary": "Unlock cost: 1 Tears, 1,300 Kudos.",
+      "tags": [
+        "Rank Emblem"
+      ]
+    },
+    {
+      "slug": "wraith-ix",
+      "name": "Wraith IX",
+      "icon": "/images/games/hades-ii/icons/GUI__Screens__RankBadges__RankBadges_A2.webp",
+      "badge": "Rank Badge",
+      "subtitle": "Crossroads Rank Badge",
+      "summary": "Unlock cost: 1 Golden Apple, 1,050 Kudos.",
+      "tags": [
+        "Rank Emblem"
+      ]
+    },
+    {
+      "slug": "wraith-v",
+      "name": "Wraith V",
+      "icon": "/images/games/hades-ii/icons/GUI__Screens__RankBadges__RankBadges_A6.webp",
+      "badge": "Rank Badge",
+      "subtitle": "Crossroads Rank Badge",
+      "summary": "Unlock cost: 1 Cinder, 1,250 Kudos.",
+      "tags": [
+        "Rank Emblem"
+      ]
+    },
+    {
+      "slug": "wraith-vi",
+      "name": "Wraith VI",
+      "icon": "/images/games/hades-ii/icons/GUI__Screens__RankBadges__RankBadges_A5.webp",
+      "badge": "Rank Badge",
+      "subtitle": "Crossroads Rank Badge",
+      "summary": "Unlock cost: 1 Moon Dust, 1,200 Kudos.",
+      "tags": [
+        "Rank Emblem"
+      ]
+    },
+    {
+      "slug": "wraith-vii",
+      "name": "Wraith VII",
+      "icon": "/images/games/hades-ii/icons/GUI__Screens__RankBadges__RankBadges_A4.webp",
+      "badge": "Rank Badge",
+      "subtitle": "Crossroads Rank Badge",
+      "summary": "Unlock cost: 1 Wool, 1,150 Kudos.",
+      "tags": [
+        "Rank Emblem"
+      ]
+    },
+    {
+      "slug": "wraith-viii",
+      "name": "Wraith VIII",
+      "icon": "/images/games/hades-ii/icons/GUI__Screens__RankBadges__RankBadges_A3.webp",
+      "badge": "Rank Badge",
+      "subtitle": "Crossroads Rank Badge",
+      "summary": "Unlock cost: 1 Pearl, 1,100 Kudos.",
+      "tags": [
+        "Rank Emblem"
+      ]
+    },
+    {
+      "slug": "wraith-x",
+      "name": "Wraith X",
+      "icon": "/images/games/hades-ii/icons/GUI__Screens__RankBadges__RankBadges_A1.webp",
+      "badge": "Rank Badge",
+      "subtitle": "Crossroads Rank Badge",
+      "summary": "Unlock cost: 1 Feather, 1,000 Kudos.",
+      "tags": [
+        "Rank Emblem"
+      ]
+    }
+  ]
+}

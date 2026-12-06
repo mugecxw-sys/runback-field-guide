@@ -1,0 +1,1149 @@
+{
+  "game": "hades-ii",
+  "version": "138174",
+  "category": "incantations",
+  "label": "Incantations",
+  "count": 95,
+  "entities": [
+    {
+      "slug": "abyssal-insight",
+      "name": "Abyssal Insight",
+      "icon": "/images/games/hades-ii/icons/GUI__Screens__CriticalItemShop__Icons__cauldron_bounty.webp",
+      "badge": "Cauldron",
+      "subtitle": "Cauldron Incantation",
+      "summary": "Reagents required: 2 Fate Fabric, 2 Pearl, 2 Nightshade.",
+      "tags": [
+        "One-time"
+      ],
+      "filterGroup": "One-time"
+    },
+    {
+      "slug": "abyssal-reflection",
+      "name": "Abyssal Reflection",
+      "icon": "/images/games/hades-ii/icons/GUI__Screens__CriticalItemShop__Icons__cauldron_bounty2.webp",
+      "badge": "Cauldron",
+      "subtitle": "Cauldron Incantation",
+      "summary": "Reagents required: 6 Moly, 2 Fate Fabric, 1 Darkness.",
+      "tags": [
+        "One-time"
+      ],
+      "filterGroup": "One-time"
+    },
+    {
+      "slug": "acceptance-of-another-fate",
+      "name": "Acceptance of Another Fate",
+      "icon": "/images/games/hades-ii/icons/GUI__Screens__CriticalItemShop__Icons__cauldron_oathreroll.webp",
+      "badge": "Cauldron",
+      "subtitle": "Cauldron Incantation",
+      "summary": "Reagents required: 7 Fate Fabric, 7 Zodiac Sand, 7 Void Lens.",
+      "tags": [
+        "One-time"
+      ],
+      "filterGroup": "One-time"
+    },
+    {
+      "slug": "alteration-of-familiar-forms",
+      "name": "Alteration of Familiar Forms",
+      "icon": "/images/games/hades-ii/icons/GUI__Screens__CriticalItemShop__Icons__cauldron_costume.webp",
+      "badge": "Cauldron",
+      "subtitle": "Cauldron Incantation",
+      "summary": "Reagents required: 6 Fate Fabric, 6 Wool, 1 Flux.",
+      "tags": [
+        "One-time"
+      ],
+      "filterGroup": "One-time"
+    },
+    {
+      "slug": "arisen-troves",
+      "name": "Arisen Troves",
+      "icon": "/images/games/hades-ii/icons/GUI__Screens__CriticalItemShop__Icons__cauldron_trove.webp",
+      "badge": "Cauldron",
+      "subtitle": "Cauldron Incantation",
+      "summary": "Reagents required: 1 Limestone, 2 Iron.",
+      "tags": [
+        "One-time"
+      ],
+      "filterGroup": "One-time"
+    },
+    {
+      "slug": "ashen-memories-of-life",
+      "name": "Ashen Memories of Life",
+      "icon": "/images/games/hades-ii/icons/GUI__Screens__CriticalItemShop__Icons__cauldron_rewardash.webp",
+      "badge": "Cauldron",
+      "subtitle": "Cauldron Incantation",
+      "summary": "Reagents required: 4 Cattail, 60 Ashes, 1 Star Dust.",
+      "tags": [
+        "One-time"
+      ],
+      "filterGroup": "One-time"
+    },
+    {
+      "slug": "aspects-of-night-and-darkness",
+      "name": "Aspects of Night and Darkness",
+      "icon": "/images/games/hades-ii/icons/GUI__Screens__CriticalItemShop__Icons__cauldron_aspect.webp",
+      "badge": "Cauldron",
+      "subtitle": "Cauldron Incantation",
+      "summary": "Reagents required: 5 Bronze, 1 Nightshade.",
+      "tags": [
+        "One-time"
+      ],
+      "filterGroup": "One-time"
+    },
+    {
+      "slug": "augmentation-of-bone-density",
+      "name": "Augmentation of Bone Density",
+      "icon": "/images/games/hades-ii/icons/GUI__Screens__CriticalItemShop__Icons__cauldron_skelly.webp",
+      "badge": "Cauldron",
+      "subtitle": "Cauldron Incantation",
+      "summary": "Reagents required: 1 Shadow, 2 Nightmare, 10 Limestone, 10 Adamant.",
+      "tags": [
+        "One-time"
+      ],
+      "filterGroup": "One-time"
+    },
+    {
+      "slug": "repeatable-beast-loved-morsel",
+      "name": "Beast-Loved Morsel",
+      "icon": "/images/games/hades-ii/icons/CraftableIcon_FamiliarPoints.webp",
+      "badge": "Repeatable",
+      "subtitle": "Repeatable Incantation",
+      "summary": "Reagents required: 1 Nectar, 1 Star Dust.",
+      "tags": [
+        "Repeatable"
+      ],
+      "filterGroup": "Repeatable"
+    },
+    {
+      "slug": "bones-of-arcane-wisdom",
+      "name": "Bones of Arcane Wisdom",
+      "icon": "/images/games/hades-ii/icons/GUI__Screens__CriticalItemShop__Icons__cauldron_rewardbones.webp",
+      "badge": "Cauldron",
+      "subtitle": "Cauldron Incantation",
+      "summary": "Reagents required: 2 Wheat, 10 Fate Fabric, 1 Star Dust.",
+      "tags": [
+        "One-time"
+      ],
+      "filterGroup": "One-time"
+    },
+    {
+      "slug": "bounties-of-the-infinite-abyss",
+      "name": "Bounties of the Infinite Abyss",
+      "icon": "/images/games/hades-ii/icons/GUI__Screens__CriticalItemShop__Icons__cauldron_metarewardstand.webp",
+      "badge": "Cauldron",
+      "subtitle": "Cauldron Incantation",
+      "summary": "Reagents required: 6 Glassrock, 6 Serpent Scales.",
+      "tags": [
+        "One-time"
+      ],
+      "filterGroup": "One-time"
+    },
+    {
+      "slug": "bravery-of-familiar-spirits",
+      "name": "Bravery of Familiar Spirits",
+      "icon": "/images/games/hades-ii/icons/GUI__Screens__CriticalItemShop__Icons__cauldron_familiar2.webp",
+      "badge": "Cauldron",
+      "subtitle": "Cauldron Incantation",
+      "summary": "Reagents required: 3 Wheat, 1 Wool.",
+      "tags": [
+        "One-time"
+      ],
+      "filterGroup": "One-time"
+    },
+    {
+      "slug": "briny-lifespring",
+      "name": "Briny Lifespring",
+      "icon": "/images/games/hades-ii/icons/GUI__Screens__CriticalItemShop__Icons__cauldron_oceanus.webp",
+      "badge": "Cauldron",
+      "subtitle": "Cauldron Incantation",
+      "summary": "Reagents required: 3 Lotus, 3 Limestone.",
+      "tags": [
+        "One-time"
+      ],
+      "filterGroup": "One-time"
+    },
+    {
+      "slug": "circles-of-protection",
+      "name": "Circles of Protection",
+      "icon": "/images/games/hades-ii/icons/GUI__Screens__CriticalItemShop__Icons__cauldron_wardingcircle2.webp",
+      "badge": "Cauldron",
+      "subtitle": "Cauldron Incantation",
+      "summary": "Reagents required: 2 Silver, 2 Iris.",
+      "tags": [
+        "One-time"
+      ],
+      "filterGroup": "One-time"
+    },
+    {
+      "slug": "circles-of-the-moon",
+      "name": "Circles of the Moon",
+      "icon": "/images/games/hades-ii/icons/GUI__Screens__CriticalItemShop__Icons__cauldron_wardingcircle.webp",
+      "badge": "Cauldron",
+      "subtitle": "Cauldron Incantation",
+      "summary": "Reagents required: 4 Nightshade, 1 Mandrake Root.",
+      "tags": [
+        "One-time"
+      ],
+      "filterGroup": "One-time"
+    },
+    {
+      "slug": "cleansing-of-fountain-waters",
+      "name": "Cleansing of Fountain-Waters",
+      "icon": "/images/games/hades-ii/icons/GUI__Screens__CriticalItemShop__Icons__cauldron_fountain.webp",
+      "badge": "Cauldron",
+      "subtitle": "Cauldron Incantation",
+      "summary": "Reagents required: 1 Cattail, 1 Moly.",
+      "tags": [
+        "One-time"
+      ],
+      "filterGroup": "One-time"
+    },
+    {
+      "slug": "consecration-of-ashes",
+      "name": "Consecration of Ashes",
+      "icon": "/images/games/hades-ii/icons/GUI__Screens__CriticalItemShop__Icons__cauldron_altar.webp",
+      "badge": "Cauldron",
+      "subtitle": "Cauldron Incantation",
+      "summary": "Reagents required: 6 Fate Fabric, 1 Cinder, 6 Ashes.",
+      "tags": [
+        "One-time"
+      ],
+      "filterGroup": "One-time"
+    },
+    {
+      "slug": "deathly-fortune",
+      "name": "Deathly Fortune",
+      "icon": "/images/games/hades-ii/icons/GUI__Screens__CriticalItemShop__Icons__cauldron_brokersell.webp",
+      "badge": "Cauldron",
+      "subtitle": "Cauldron Incantation",
+      "summary": "Reagents required: 3 Fate Fabric, 1 Garlic.",
+      "tags": [
+        "One-time"
+      ],
+      "filterGroup": "One-time"
+    },
+    {
+      "slug": "disintegration-of-monstrosity",
+      "name": "Disintegration of Monstrosity",
+      "icon": "/images/games/hades-ii/icons/GUI__Screens__CriticalItemShop__Icons__cauldron_typhon.webp",
+      "badge": "Cauldron",
+      "subtitle": "Cauldron Incantation",
+      "summary": "Reagents required: 1 Zodiac Sand, 4 Void Lens, 1 Gigaros.",
+      "tags": [
+        "One-time"
+      ],
+      "filterGroup": "One-time"
+    },
+    {
+      "slug": "dissolution-of-time",
+      "name": "Dissolution of Time",
+      "icon": "/images/games/hades-ii/icons/GUI__Screens__CriticalItemShop__Icons__cauldron_chronos.webp",
+      "badge": "Cauldron",
+      "subtitle": "Cauldron Incantation",
+      "summary": "Reagents required: 7 Zodiac Sand, 1 Entropy.",
+      "tags": [
+        "One-time"
+      ],
+      "filterGroup": "One-time"
+    },
+    {
+      "slug": "divination-of-the-elements",
+      "name": "Divination of the Elements",
+      "icon": "/images/games/hades-ii/icons/GUI__Screens__CriticalItemShop__Icons__cauldron_element.webp",
+      "badge": "Cauldron",
+      "subtitle": "Cauldron Incantation",
+      "summary": "Reagents required: 5 Psyche.",
+      "tags": [
+        "One-time"
+      ],
+      "filterGroup": "One-time"
+    },
+    {
+      "slug": "doomed-beckoning",
+      "name": "Doomed Beckoning",
+      "icon": "/images/games/hades-ii/icons/GUI__Screens__CriticalItemShop__Icons__cauldron_moros.webp",
+      "badge": "Cauldron",
+      "subtitle": "Cauldron Incantation",
+      "summary": "Reagents required: 1 Nightshade, 3 Fate Fabric.",
+      "tags": [
+        "One-time"
+      ],
+      "filterGroup": "One-time"
+    },
+    {
+      "slug": "earthly-fortune",
+      "name": "Earthly Fortune",
+      "icon": "/images/games/hades-ii/icons/GUI__Screens__CriticalItemShop__Icons__cauldron_sell.webp",
+      "badge": "Cauldron",
+      "subtitle": "Cauldron Incantation",
+      "summary": "Reagents required: 100 Bones.",
+      "tags": [
+        "One-time"
+      ],
+      "filterGroup": "One-time"
+    },
+    {
+      "slug": "empath-s-intuition",
+      "name": "Empath's Intuition",
+      "icon": "/images/games/hades-ii/icons/GUI__Screens__CriticalItemShop__Icons__cauldron_relationship.webp",
+      "badge": "Cauldron",
+      "subtitle": "Cauldron Incantation",
+      "summary": "Reagents required: 3 Myrtle, 1 Fate Fabric.",
+      "tags": [
+        "One-time"
+      ],
+      "filterGroup": "One-time"
+    },
+    {
+      "slug": "end-to-dearest-slumber",
+      "name": "End to Dearest Slumber",
+      "icon": "/images/games/hades-ii/icons/GUI__Screens__CriticalItemShop__Icons__cauldron_hypnos2.webp",
+      "badge": "Cauldron",
+      "subtitle": "Cauldron Incantation",
+      "summary": "Reagents required: 1 Moly, 3 Mandrake Root, 2 Poppy.",
+      "tags": [
+        "One-time"
+      ],
+      "filterGroup": "One-time"
+    },
+    {
+      "slug": "end-to-deepest-slumber",
+      "name": "End to Deepest Slumber",
+      "icon": "/images/games/hades-ii/icons/GUI__Screens__CriticalItemShop__Icons__cauldron_hypnos.webp",
+      "badge": "Cauldron",
+      "subtitle": "Cauldron Incantation",
+      "summary": "Reagents required: 1 Moly, 2 Mandrake Root, 3 Poppy.",
+      "tags": [
+        "One-time"
+      ],
+      "filterGroup": "One-time"
+    },
+    {
+      "slug": "end-to-dumbest-slumber",
+      "name": "End to Dumbest Slumber",
+      "icon": "/images/games/hades-ii/icons/GUI__Screens__CriticalItemShop__Icons__cauldron_hypnos2.webp",
+      "badge": "Cauldron",
+      "subtitle": "Cauldron Incantation",
+      "summary": "Reagents required: 1 Shaderot, 2 Poppy, 1 House Soot.",
+      "tags": [
+        "One-time"
+      ],
+      "filterGroup": "One-time"
+    },
+    {
+      "slug": "essence-of-sorrow",
+      "name": "Essence of Sorrow",
+      "icon": "/images/games/hades-ii/icons/GUI__Screens__CriticalItemShop__Icons__cauldron_tears.webp",
+      "badge": "Cauldron",
+      "subtitle": "Cauldron Incantation",
+      "summary": "Reagents required: 1 Tears.",
+      "tags": [
+        "One-time"
+      ],
+      "filterGroup": "One-time"
+    },
+    {
+      "slug": "exhumed-troves",
+      "name": "Exhumed Troves",
+      "icon": "/images/games/hades-ii/icons/GUI__Screens__CriticalItemShop__Icons__cauldron_trove.webp",
+      "badge": "Cauldron",
+      "subtitle": "Cauldron Incantation",
+      "summary": "Reagents required: 1 Nightshade, 5 Limestone.",
+      "tags": [
+        "One-time"
+      ],
+      "filterGroup": "One-time"
+    },
+    {
+      "slug": "eyes-of-night-and-darkness",
+      "name": "Eyes of Night and Darkness",
+      "icon": "/images/games/hades-ii/icons/GUI__Screens__CriticalItemShop__Icons__cauldron_challengeswitch.webp",
+      "badge": "Cauldron",
+      "subtitle": "Cauldron Incantation",
+      "summary": "Reagents required: 2 Glassrock, 2 Adamant.",
+      "tags": [
+        "One-time"
+      ],
+      "filterGroup": "One-time"
+    },
+    {
+      "slug": "faith-of-familiar-spirits",
+      "name": "Faith of Familiar Spirits",
+      "icon": "/images/games/hades-ii/icons/GUI__Screens__CriticalItemShop__Icons__cauldron_familiar.webp",
+      "badge": "Cauldron",
+      "subtitle": "Cauldron Incantation",
+      "summary": "Reagents required: 1 Lotus, 2 Nectar.",
+      "tags": [
+        "One-time"
+      ],
+      "filterGroup": "One-time"
+    },
+    {
+      "slug": "fated-intervention",
+      "name": "Fated Intervention",
+      "icon": "/images/games/hades-ii/icons/GUI__Screens__CriticalItemShop__Icons__cauldron_fatescroll.webp",
+      "badge": "Cauldron",
+      "subtitle": "Cauldron Incantation",
+      "summary": "Reagents required: 2 Moly, 2 Ashes, 1 Silver.",
+      "tags": [
+        "One-time"
+      ],
+      "filterGroup": "One-time"
+    },
+    {
+      "slug": "favored-of-all-keepsakes",
+      "name": "Favored of All Keepsakes",
+      "icon": "/images/games/hades-ii/icons/GUI__Screens__CriticalItemShop__Icons__cauldron_favorite.webp",
+      "badge": "Cauldron",
+      "subtitle": "Cauldron Incantation",
+      "summary": "Reagents required: 2 Shaderot, 2 Iris.",
+      "tags": [
+        "One-time"
+      ],
+      "filterGroup": "One-time"
+    },
+    {
+      "slug": "flourishing-soil",
+      "name": "Flourishing Soil",
+      "icon": "/images/games/hades-ii/icons/GUI__Screens__CriticalItemShop__Icons__cauldron_soil.webp",
+      "badge": "Cauldron",
+      "subtitle": "Cauldron Incantation",
+      "summary": "Reagents required: 1 Moly.",
+      "tags": [
+        "One-time"
+      ],
+      "filterGroup": "One-time"
+    },
+    {
+      "slug": "forget-me-not",
+      "name": "Forget-Me-Not",
+      "icon": "/images/games/hades-ii/icons/GUI__Screens__CriticalItemShop__Icons__cauldron_reminder.webp",
+      "badge": "Cauldron",
+      "subtitle": "Cauldron Incantation",
+      "summary": "Reagents required: 1 Moly.",
+      "tags": [
+        "One-time"
+      ],
+      "filterGroup": "One-time"
+    },
+    {
+      "slug": "frozen-lifespring",
+      "name": "Frozen Lifespring",
+      "icon": "/images/games/hades-ii/icons/GUI__Screens__CriticalItemShop__Icons__cauldron_olympus.webp",
+      "badge": "Cauldron",
+      "subtitle": "Cauldron Incantation",
+      "summary": "Reagents required: 3 Iris, 3 Adamant.",
+      "tags": [
+        "One-time"
+      ],
+      "filterGroup": "One-time"
+    },
+    {
+      "slug": "gathering-of-ancient-bones",
+      "name": "Gathering of Ancient Bones",
+      "icon": "/images/games/hades-ii/icons/GUI__Screens__CriticalItemShop__Icons__cauldron_bones.webp",
+      "badge": "Cauldron",
+      "subtitle": "Cauldron Incantation",
+      "summary": "Reagents required: 2 Limestone.",
+      "tags": [
+        "One-time"
+      ],
+      "filterGroup": "One-time"
+    },
+    {
+      "slug": "gathering-of-subterranean-riches",
+      "name": "Gathering of Subterranean Riches",
+      "icon": "/images/games/hades-ii/icons/GUI__Screens__CriticalItemShop__Icons__cauldron_bonesgems.webp",
+      "badge": "Cauldron",
+      "subtitle": "Cauldron Incantation",
+      "summary": "Reagents required: 2 Marble, 3 Fate Fabric.",
+      "tags": [
+        "One-time"
+      ],
+      "filterGroup": "One-time"
+    },
+    {
+      "slug": "golden-lifespring",
+      "name": "Golden Lifespring",
+      "icon": "/images/games/hades-ii/icons/GUI__Screens__CriticalItemShop__Icons__cauldron_tartarus.webp",
+      "badge": "Cauldron",
+      "subtitle": "Cauldron Incantation",
+      "summary": "Reagents required: 3 Shaderot, 3 Marble.",
+      "tags": [
+        "One-time"
+      ],
+      "filterGroup": "One-time"
+    },
+    {
+      "slug": "greater-favor-of-gaia",
+      "name": "Greater Favor of Gaia",
+      "icon": "/images/games/hades-ii/icons/GUI__Screens__CriticalItemShop__Icons__cauldron_pool.webp",
+      "badge": "Cauldron",
+      "subtitle": "Cauldron Incantation",
+      "summary": "Reagents required: 4 Glassrock, 4 Marble, 4 Iron.",
+      "tags": [
+        "One-time"
+      ],
+      "filterGroup": "One-time"
+    },
+    {
+      "slug": "greater-removal-of-rubbish",
+      "name": "Greater Removal of Rubbish",
+      "icon": "/images/games/hades-ii/icons/GUI__Screens__CriticalItemShop__Icons__cauldron_trash.webp",
+      "badge": "Cauldron",
+      "subtitle": "Cauldron Incantation",
+      "summary": "Reagents required: 3 Moss, 3 Garlic.",
+      "tags": [
+        "One-time"
+      ],
+      "filterGroup": "One-time"
+    },
+    {
+      "slug": "greater-sowing-of-gardens",
+      "name": "Greater Sowing of Gardens",
+      "icon": "/images/games/hades-ii/icons/GUI__Screens__CriticalItemShop__Icons__cauldron_soil3.webp",
+      "badge": "Cauldron",
+      "subtitle": "Cauldron Incantation",
+      "summary": "Reagents required: 2 Olive, 1 Poppy.",
+      "tags": [
+        "One-time"
+      ],
+      "filterGroup": "One-time"
+    },
+    {
+      "slug": "greatest-gift-of-gaia",
+      "name": "Greatest Gift of Gaia",
+      "icon": "/images/games/hades-ii/icons/GUI__Screens__CriticalItemShop__Icons__cauldron_gather.webp",
+      "badge": "Cauldron",
+      "subtitle": "Cauldron Incantation",
+      "summary": "Reagents required: 3 Snake-reed, 3 Olive, 3 Moon Dust.",
+      "tags": [
+        "One-time"
+      ],
+      "filterGroup": "One-time"
+    },
+    {
+      "slug": "green-hand-of-gaia",
+      "name": "Green Hand of Gaia",
+      "icon": "/images/games/hades-ii/icons/GUI__Screens__CriticalItemShop__Icons__cauldron_soil2.webp",
+      "badge": "Cauldron",
+      "subtitle": "Cauldron Incantation",
+      "summary": "Reagents required: 2 Wheat, 1 Snake-reed.",
+      "tags": [
+        "One-time"
+      ],
+      "filterGroup": "One-time"
+    },
+    {
+      "slug": "insight-into-offerings",
+      "name": "Insight into Offerings",
+      "icon": "/images/games/hades-ii/icons/GUI__Screens__CriticalItemShop__Icons__cauldron_codex.webp",
+      "badge": "Cauldron",
+      "subtitle": "Cauldron Incantation",
+      "summary": "Reagents required: 1 Ambrosia, 3 Fate Fabric.",
+      "tags": [
+        "One-time"
+      ],
+      "filterGroup": "One-time"
+    },
+    {
+      "slug": "kindred-keepsakes",
+      "name": "Kindred Keepsakes",
+      "icon": "/images/games/hades-ii/icons/GUI__Screens__CriticalItemShop__Icons__cauldron_keepsakes.webp",
+      "badge": "Cauldron",
+      "subtitle": "Cauldron Incantation",
+      "summary": "Reagents required: 4 Limestone, 1 Lotus, 2 Moly.",
+      "tags": [
+        "One-time"
+      ],
+      "filterGroup": "One-time"
+    },
+    {
+      "slug": "kinship-fortune",
+      "name": "Kinship Fortune",
+      "icon": "/images/games/hades-ii/icons/GUI__Screens__CriticalItemShop__Icons__cauldron_brokerexotic.webp",
+      "badge": "Cauldron",
+      "subtitle": "Cauldron Incantation",
+      "summary": "Reagents required: 60 Bones.",
+      "tags": [
+        "One-time"
+      ],
+      "filterGroup": "One-time"
+    },
+    {
+      "slug": "long-arm-of-the-unseen",
+      "name": "Long Arm of the Unseen",
+      "icon": "/images/games/hades-ii/icons/GUI__Screens__CriticalItemShop__Icons__cauldron_badge.webp",
+      "badge": "Cauldron",
+      "subtitle": "Cauldron Incantation",
+      "summary": "Reagents required: 250 Kudos, 1 Shadow.",
+      "tags": [
+        "One-time"
+      ],
+      "filterGroup": "One-time"
+    },
+    {
+      "slug": "repeatable-moonlit-essence-from-stars",
+      "name": "Moonlit Essence from Stars",
+      "icon": "/images/games/hades-ii/icons/CraftableIcon_CardUpgradePoints.webp",
+      "badge": "Repeatable",
+      "subtitle": "Repeatable Incantation",
+      "summary": "Reagents required: 1 Star Dust.",
+      "tags": [
+        "Repeatable"
+      ],
+      "filterGroup": "Repeatable"
+    },
+    {
+      "slug": "necromantic-influence",
+      "name": "Necromantic Influence",
+      "icon": "/images/games/hades-ii/icons/GUI__Screens__CriticalItemShop__Icons__cauldron_shade.webp",
+      "badge": "Cauldron",
+      "subtitle": "Cauldron Incantation",
+      "summary": "Reagents required: 5 Psyche, 5 Nightshade.",
+      "tags": [
+        "One-time"
+      ],
+      "filterGroup": "One-time"
+    },
+    {
+      "slug": "nectar-of-godly-savor",
+      "name": "Nectar of Godly Savor",
+      "icon": "/images/games/hades-ii/icons/GUI__Screens__CriticalItemShop__Icons__cauldron_rewardnectar.webp",
+      "badge": "Cauldron",
+      "subtitle": "Cauldron Incantation",
+      "summary": "Reagents required: 8 Garlic, 2 Nectar, 1 Star Dust.",
+      "tags": [
+        "One-time"
+      ],
+      "filterGroup": "One-time"
+    },
+    {
+      "slug": "night-life-for-the-dead",
+      "name": "Night Life for the Dead",
+      "icon": "/images/games/hades-ii/icons/GUI__Screens__CriticalItemShop__Icons__cauldron_icarus.webp",
+      "badge": "Cauldron",
+      "subtitle": "Cauldron Incantation",
+      "summary": "Reagents required: 2 Shaderot, 1 Shadow.",
+      "tags": [
+        "One-time"
+      ],
+      "filterGroup": "One-time"
+    },
+    {
+      "slug": "repeatable-night-life-for-the-dead",
+      "name": "Night Life for the Dead",
+      "icon": "/images/games/hades-ii/icons/GUI__Screens__CriticalItemShop__Icons__cauldron_icarus.webp",
+      "badge": "Repeatable",
+      "subtitle": "Repeatable Incantation",
+      "summary": "Reagents required: 2 Shaderot, 1 Shadow.",
+      "tags": [
+        "Repeatable"
+      ],
+      "filterGroup": "Repeatable"
+    },
+    {
+      "slug": "night-s-craftwork",
+      "name": "Night's Craftwork",
+      "icon": "/images/games/hades-ii/icons/GUI__Screens__CriticalItemShop__Icons__cauldron_pick.webp",
+      "badge": "Cauldron",
+      "subtitle": "Cauldron Incantation",
+      "summary": "Reagents required: 1 Moly.",
+      "tags": [
+        "One-time"
+      ],
+      "filterGroup": "One-time"
+    },
+    {
+      "slug": "observance-of-gaia-s-secrets",
+      "name": "Observance of Gaia's Secrets",
+      "icon": "/images/games/hades-ii/icons/GUI__Screens__CriticalItemShop__Icons__cauldron_flora.webp",
+      "badge": "Cauldron",
+      "subtitle": "Cauldron Incantation",
+      "summary": "Reagents required: 4 Moss, 4 Wheat.",
+      "tags": [
+        "One-time"
+      ],
+      "filterGroup": "One-time"
+    },
+    {
+      "slug": "path-to-desired-blessings",
+      "name": "Path to Desired Blessings",
+      "icon": "/images/games/hades-ii/icons/GUI__Screens__CriticalItemShop__Icons__cauldron_reminder.webp",
+      "badge": "Cauldron",
+      "subtitle": "Cauldron Incantation",
+      "summary": "Reagents required: 2 Fate Fabric, 2 Snake-reed.",
+      "tags": [
+        "One-time"
+      ],
+      "filterGroup": "One-time"
+    },
+    {
+      "slug": "permeation-of-witching-wards",
+      "name": "Permeation of Witching-Wards",
+      "icon": "/images/games/hades-ii/icons/GUI__Screens__CriticalItemShop__Icons__cauldron_ward.webp",
+      "badge": "Cauldron",
+      "subtitle": "Cauldron Incantation",
+      "summary": "Reagents required: 3 Moly, 1 Cinder, 1 Shadow.",
+      "tags": [
+        "One-time"
+      ],
+      "filterGroup": "One-time"
+    },
+    {
+      "slug": "power-to-pause-and-reflect",
+      "name": "Power to Pause and Reflect",
+      "icon": "/images/games/hades-ii/icons/GUI__Screens__CriticalItemShop__Icons__cauldron_chronos.webp",
+      "badge": "Cauldron",
+      "subtitle": "Cauldron Incantation",
+      "summary": "Reagents required: 3 Zodiac Sand, 1 Nightmare.",
+      "tags": [
+        "One-time"
+      ],
+      "filterGroup": "One-time"
+    },
+    {
+      "slug": "propensity-toward-gold",
+      "name": "Propensity Toward Gold",
+      "icon": "/images/games/hades-ii/icons/GUI__Screens__CriticalItemShop__Icons__cauldron_urn.webp",
+      "badge": "Cauldron",
+      "subtitle": "Cauldron Incantation",
+      "summary": "Reagents required: 1 Limestone, 1 Fate Fabric.",
+      "tags": [
+        "One-time"
+      ],
+      "filterGroup": "One-time"
+    },
+    {
+      "slug": "purification-of-crystal-clarity",
+      "name": "Purification of Crystal Clarity",
+      "icon": "/images/games/hades-ii/icons/GUI__Screens__CriticalItemShop__Icons__cauldron_narcissus.webp",
+      "badge": "Cauldron",
+      "subtitle": "Cauldron Incantation",
+      "summary": "Reagents required: 3 Cattail, 3 Mandrake Root, 2 Star Dust.",
+      "tags": [
+        "One-time"
+      ],
+      "filterGroup": "One-time"
+    },
+    {
+      "slug": "purification-of-fountain-waters",
+      "name": "Purification of Fountain-Waters",
+      "icon": "/images/games/hades-ii/icons/GUI__Screens__CriticalItemShop__Icons__cauldron_fountain.webp",
+      "badge": "Cauldron",
+      "subtitle": "Cauldron Incantation",
+      "summary": "Reagents required: 1 Nightshade, 3 Cattail.",
+      "tags": [
+        "One-time"
+      ],
+      "filterGroup": "One-time"
+    },
+    {
+      "slug": "quickening-of-sentimental-value",
+      "name": "Quickening of Sentimental Value",
+      "icon": "/images/games/hades-ii/icons/GUI__Screens__CriticalItemShop__Icons__cauldron_keepsakes.webp",
+      "badge": "Cauldron",
+      "subtitle": "Cauldron Incantation",
+      "summary": "Reagents required: 4 Moss, 1 Twin Lures.",
+      "tags": [
+        "One-time"
+      ],
+      "filterGroup": "One-time"
+    },
+    {
+      "slug": "rage-of-the-elements",
+      "name": "Rage of the Elements",
+      "icon": "/images/games/hades-ii/icons/GUI__Screens__CriticalItemShop__Icons__cauldron_statue.webp",
+      "badge": "Cauldron",
+      "subtitle": "Cauldron Incantation",
+      "summary": "Reagents required: 4 Serpent Scales, 1 Cinder.",
+      "tags": [
+        "One-time"
+      ],
+      "filterGroup": "One-time"
+    },
+    {
+      "slug": "reagent-sensing",
+      "name": "Reagent Sensing",
+      "icon": "/images/games/hades-ii/icons/GUI__Screens__CriticalItemShop__Icons__cauldron_reagent.webp",
+      "badge": "Cauldron",
+      "subtitle": "Cauldron Incantation",
+      "summary": "Reagents required: 1 Moly.",
+      "tags": [
+        "One-time"
+      ],
+      "filterGroup": "One-time"
+    },
+    {
+      "slug": "return-of-latent-memories",
+      "name": "Return of Latent Memories",
+      "icon": "/images/games/hades-ii/icons/GUI__Screens__CriticalItemShop__Icons__cauldron_dora.webp",
+      "badge": "Cauldron",
+      "subtitle": "Cauldron Incantation",
+      "summary": "Reagents required: 4 Cattail, 2 Darkness, 2 Star Dust.",
+      "tags": [
+        "One-time"
+      ],
+      "filterGroup": "One-time"
+    },
+    {
+      "slug": "returning-to-a-real-possibility",
+      "name": "Returning to a Real Possibility",
+      "icon": "/images/games/hades-ii/icons/GUI__Screens__CriticalItemShop__Icons__cauldron_hadesfountain.webp",
+      "badge": "Cauldron",
+      "subtitle": "Cauldron Incantation",
+      "summary": "Reagents required: 3 Fate Fabric, 1 Star Dust.",
+      "tags": [
+        "One-time"
+      ],
+      "filterGroup": "One-time"
+    },
+    {
+      "slug": "revival-of-a-desecrating-pool",
+      "name": "Revival of a Desecrating Pool",
+      "icon": "/images/games/hades-ii/icons/GUI__Screens__CriticalItemShop__Icons__cauldron_selltrait.webp",
+      "badge": "Cauldron",
+      "subtitle": "Cauldron Incantation",
+      "summary": "Reagents required: 2 Shaderot, 1 Iron.",
+      "tags": [
+        "One-time"
+      ],
+      "filterGroup": "One-time"
+    },
+    {
+      "slug": "reviving-a-mournful-husk",
+      "name": "Reviving a Mournful Husk",
+      "icon": "/images/games/hades-ii/icons/GUI__Screens__CriticalItemShop__Icons__cauldron_bough.webp",
+      "badge": "Cauldron",
+      "subtitle": "Cauldron Incantation",
+      "summary": "Reagents required: 1 Myrtle.",
+      "tags": [
+        "One-time"
+      ],
+      "filterGroup": "One-time"
+    },
+    {
+      "slug": "rich-soil",
+      "name": "Rich Soil",
+      "icon": "/images/games/hades-ii/icons/GUI__Screens__CriticalItemShop__Icons__cauldron_soil.webp",
+      "badge": "Cauldron",
+      "subtitle": "Cauldron Incantation",
+      "summary": "Reagents required: 3 Cattail.",
+      "tags": [
+        "One-time"
+      ],
+      "filterGroup": "One-time"
+    },
+    {
+      "slug": "rise-of-stygian-wells",
+      "name": "Rise of Stygian Wells",
+      "icon": "/images/games/hades-ii/icons/GUI__Screens__CriticalItemShop__Icons__cauldron_well.webp",
+      "badge": "Cauldron",
+      "subtitle": "Cauldron Incantation",
+      "summary": "Reagents required: 1 Moly, 2 Nightshade.",
+      "tags": [
+        "One-time"
+      ],
+      "filterGroup": "One-time"
+    },
+    {
+      "slug": "rite-of-river-fording",
+      "name": "Rite of River-Fording",
+      "icon": "/images/games/hades-ii/icons/GUI__Screens__CriticalItemShop__Icons__cauldron_dock.webp",
+      "badge": "Cauldron",
+      "subtitle": "Cauldron Incantation",
+      "summary": "Reagents required: 2 Cattail, 4 Driftwood.",
+      "tags": [
+        "One-time"
+      ],
+      "filterGroup": "One-time"
+    },
+    {
+      "slug": "rite-of-social-solidarity",
+      "name": "Rite of Social Solidarity",
+      "icon": "/images/games/hades-ii/icons/GUI__Screens__CriticalItemShop__Icons__cauldron_bar.webp",
+      "badge": "Cauldron",
+      "subtitle": "Cauldron Incantation",
+      "summary": "Reagents required: 2 Nectar, 2 Garlic.",
+      "tags": [
+        "One-time"
+      ],
+      "filterGroup": "One-time"
+    },
+    {
+      "slug": "rite-of-vapor-cleansing",
+      "name": "Rite of Vapor-Cleansing",
+      "icon": "/images/games/hades-ii/icons/GUI__Screens__CriticalItemShop__Icons__cauldron_spring.webp",
+      "badge": "Cauldron",
+      "subtitle": "Cauldron Incantation",
+      "summary": "Reagents required: 2 Moly, 2 Lotus, 2 Nightshade.",
+      "tags": [
+        "One-time"
+      ],
+      "filterGroup": "One-time"
+    },
+    {
+      "slug": "rivals-of-depth-and-sea",
+      "name": "Rivals of Depth and Sea",
+      "icon": "/images/games/hades-ii/icons/GUI__Screens__CriticalItemShop__Icons__cauldron_em.webp",
+      "badge": "Cauldron",
+      "subtitle": "Cauldron Incantation",
+      "summary": "Reagents required: 2 Pearl, 2 Golden Apple.",
+      "tags": [
+        "One-time"
+      ],
+      "filterGroup": "One-time"
+    },
+    {
+      "slug": "rivals-of-old-and-rot",
+      "name": "Rivals of Old and Rot",
+      "icon": "/images/games/hades-ii/icons/GUI__Screens__CriticalItemShop__Icons__cauldron_em.webp",
+      "badge": "Cauldron",
+      "subtitle": "Cauldron Incantation",
+      "summary": "Reagents required: 1 Darkness, 2 Zodiac Sand, 2 Void Lens.",
+      "tags": [
+        "One-time"
+      ],
+      "filterGroup": "One-time"
+    },
+    {
+      "slug": "rivals-of-plain-and-peak",
+      "name": "Rivals of Plain and Peak",
+      "icon": "/images/games/hades-ii/icons/GUI__Screens__CriticalItemShop__Icons__cauldron_em.webp",
+      "badge": "Cauldron",
+      "subtitle": "Cauldron Incantation",
+      "summary": "Reagents required: 2 Tears, 2 Feather.",
+      "tags": [
+        "One-time"
+      ],
+      "filterGroup": "One-time"
+    },
+    {
+      "slug": "rush-of-fresh-air",
+      "name": "Rush of Fresh Air",
+      "icon": "/images/games/hades-ii/icons/GUI__Screens__CriticalItemShop__Icons__cauldron_surfaceshop.webp",
+      "badge": "Cauldron",
+      "subtitle": "Cauldron Incantation",
+      "summary": "Reagents required: 3 Fate Fabric, 2 Driftwood, 1 Wool.",
+      "tags": [
+        "One-time"
+      ],
+      "filterGroup": "One-time"
+    },
+    {
+      "slug": "sandy-lifespring",
+      "name": "Sandy Lifespring",
+      "icon": "/images/games/hades-ii/icons/GUI__Screens__CriticalItemShop__Icons__cauldron_ships.webp",
+      "badge": "Cauldron",
+      "subtitle": "Cauldron Incantation",
+      "summary": "Reagents required: 3 Driftwood, 3 Iron.",
+      "tags": [
+        "One-time"
+      ],
+      "filterGroup": "One-time"
+    },
+    {
+      "slug": "repeatable-shadow-extraction",
+      "name": "Shadow Extraction",
+      "icon": "/images/games/hades-ii/icons/CraftableIcon_MixerShadow.webp",
+      "badge": "Repeatable",
+      "subtitle": "Repeatable Incantation",
+      "summary": "Reagents required: 3 Fate Fabric, 30 Ashes, 30 Psyche.",
+      "tags": [
+        "Repeatable"
+      ],
+      "filterGroup": "Repeatable"
+    },
+    {
+      "slug": "repeatable-shimmering-ambrosia",
+      "name": "Shimmering Ambrosia",
+      "icon": "/images/games/hades-ii/icons/GUI__Screens__CriticalItemShop__Icons__cauldron_ambrosia.webp",
+      "badge": "Repeatable",
+      "subtitle": "Repeatable Incantation",
+      "summary": "Reagents required: 1 Star Dust, 1 Myrtle, 1 Golden Apple, 1 Iris.",
+      "tags": [
+        "Repeatable"
+      ],
+      "filterGroup": "Repeatable"
+    },
+    {
+      "slug": "shuffling-of-noted-ballads",
+      "name": "Shuffling of Noted Ballads",
+      "icon": "/images/games/hades-ii/icons/GUI__Screens__CriticalItemShop__Icons__cauldron_bardshuffle.webp",
+      "badge": "Cauldron",
+      "subtitle": "Cauldron Incantation",
+      "summary": "Reagents required: 1 Shaderot, 1 Fangs, 2 Mystery Seeds.",
+      "tags": [
+        "One-time"
+      ],
+      "filterGroup": "One-time"
+    },
+    {
+      "slug": "spreading-of-ashes",
+      "name": "Spreading of Ashes",
+      "icon": "/images/games/hades-ii/icons/GUI__Screens__CriticalItemShop__Icons__cauldron_altar.webp",
+      "badge": "Cauldron",
+      "subtitle": "Cauldron Incantation",
+      "summary": "Reagents required: 30 Ashes, 2 Olive.",
+      "tags": [
+        "One-time"
+      ],
+      "filterGroup": "One-time"
+    },
+    {
+      "slug": "summoning-a-colony-of-bats",
+      "name": "Summoning a Colony of Bats",
+      "icon": "/images/games/hades-ii/icons/GUI__Screens__CriticalItemShop__Icons__cauldron_cage.webp",
+      "badge": "Cauldron",
+      "subtitle": "Cauldron Incantation",
+      "summary": "Reagents required: 3 Moss, 3 Rubbish.",
+      "tags": [
+        "One-time"
+      ],
+      "filterGroup": "One-time"
+    },
+    {
+      "slug": "summoning-of-historic-travails",
+      "name": "Summoning of Historic Travails",
+      "icon": "/images/games/hades-ii/icons/GUI__Screens__CriticalItemShop__Icons__cauldron_history.webp",
+      "badge": "Cauldron",
+      "subtitle": "Cauldron Incantation",
+      "summary": "Reagents required: 1 Marble, 1 Tears.",
+      "tags": [
+        "One-time"
+      ],
+      "filterGroup": "One-time"
+    },
+    {
+      "slug": "summoning-of-mercantile-fortune",
+      "name": "Summoning of Mercantile Fortune",
+      "icon": "/images/games/hades-ii/icons/GUI__Screens__CriticalItemShop__Icons__cauldron_broker.webp",
+      "badge": "Cauldron",
+      "subtitle": "Cauldron Incantation",
+      "summary": "Reagents required: 10 Bones.",
+      "tags": [
+        "One-time"
+      ],
+      "filterGroup": "One-time"
+    },
+    {
+      "slug": "summoning-of-musical-rhapsody",
+      "name": "Summoning of Musical Rhapsody",
+      "icon": "/images/games/hades-ii/icons/GUI__Screens__CriticalItemShop__Icons__cauldron_bard.webp",
+      "badge": "Cauldron",
+      "subtitle": "Cauldron Incantation",
+      "summary": "Reagents required: 1 Tears, 2 Lotus.",
+      "tags": [
+        "One-time"
+      ],
+      "filterGroup": "One-time"
+    },
+    {
+      "slug": "summoning-of-personal-insights",
+      "name": "Summoning of Personal Insights",
+      "icon": "/images/games/hades-ii/icons/GUI__Screens__CriticalItemShop__Icons__cauldron_stats.webp",
+      "badge": "Cauldron",
+      "subtitle": "Cauldron Incantation",
+      "summary": "Reagents required: 4 Fate Fabric, 1 Shaderot.",
+      "tags": [
+        "One-time"
+      ],
+      "filterGroup": "One-time"
+    },
+    {
+      "slug": "surge-of-desecrating-pools",
+      "name": "Surge of Desecrating Pools",
+      "icon": "/images/games/hades-ii/icons/GUI__Screens__CriticalItemShop__Icons__cauldron_selltrait.webp",
+      "badge": "Cauldron",
+      "subtitle": "Cauldron Incantation",
+      "summary": "Reagents required: 1 Pearl, 2 Obol Points.",
+      "tags": [
+        "One-time"
+      ],
+      "filterGroup": "One-time"
+    },
+    {
+      "slug": "surge-of-fresh-air",
+      "name": "Surge of Fresh Air",
+      "icon": "/images/games/hades-ii/icons/GUI__Screens__CriticalItemShop__Icons__cauldron_surfaceshop.webp",
+      "badge": "Cauldron",
+      "subtitle": "Cauldron Incantation",
+      "summary": "Reagents required: 2 Fate Fabric, 2 Garlic, 2 Mandrake Root.",
+      "tags": [
+        "One-time"
+      ],
+      "filterGroup": "One-time"
+    },
+    {
+      "slug": "surge-of-stygian-wells",
+      "name": "Surge of Stygian Wells",
+      "icon": "/images/games/hades-ii/icons/GUI__Screens__CriticalItemShop__Icons__cauldron_well.webp",
+      "badge": "Cauldron",
+      "subtitle": "Cauldron Incantation",
+      "summary": "Reagents required: 3 Moly, 1 Glassrock.",
+      "tags": [
+        "One-time"
+      ],
+      "filterGroup": "One-time"
+    },
+    {
+      "slug": "repeatable-sweet-nectar",
+      "name": "Sweet Nectar",
+      "icon": "/images/games/hades-ii/icons/Items__Resources__Other__GiftDrop.webp",
+      "badge": "Repeatable",
+      "subtitle": "Repeatable Incantation",
+      "summary": "Reagents required: 1 Star Dust, 1 Golden Apple.",
+      "tags": [
+        "Repeatable"
+      ],
+      "filterGroup": "Repeatable"
+    },
+    {
+      "slug": "temporal-fluctuation",
+      "name": "Temporal Fluctuation",
+      "icon": "/images/games/hades-ii/icons/GUI__Screens__CriticalItemShop__Icons__cauldron_hourglass.webp",
+      "badge": "Cauldron",
+      "subtitle": "Cauldron Incantation",
+      "summary": "Reagents required: 2 Shaderot, 2 Moly, 7 Fate Fabric.",
+      "tags": [
+        "One-time"
+      ],
+      "filterGroup": "One-time"
+    },
+    {
+      "slug": "unraveling-a-fateful-bond",
+      "name": "Unraveling a Fateful Bond",
+      "icon": "/images/games/hades-ii/icons/GUI__Screens__CriticalItemShop__Icons__cauldron_melcurse.webp",
+      "badge": "Cauldron",
+      "subtitle": "Cauldron Incantation",
+      "summary": "Reagents required: 2 Lotus, 2 Nightshade, 2 Moss, 2 Thalamus.",
+      "tags": [
+        "One-time"
+      ],
+      "filterGroup": "One-time"
+    },
+    {
+      "slug": "verdant-soil",
+      "name": "Verdant Soil",
+      "icon": "/images/games/hades-ii/icons/GUI__Screens__CriticalItemShop__Icons__cauldron_soil.webp",
+      "badge": "Cauldron",
+      "subtitle": "Cauldron Incantation",
+      "summary": "Reagents required: 1 Wheat, 1 Garlic.",
+      "tags": [
+        "One-time"
+      ],
+      "filterGroup": "One-time"
+    },
+    {
+      "slug": "woodsy-lifespring",
+      "name": "Woodsy Lifespring",
+      "icon": "/images/games/hades-ii/icons/GUI__Screens__CriticalItemShop__Icons__cauldron_erebus.webp",
+      "badge": "Cauldron",
+      "subtitle": "Cauldron Incantation",
+      "summary": "Reagents required: 1 Moly, 3 Silver.",
+      "tags": [
+        "One-time"
+      ],
+      "filterGroup": "One-time"
+    }
+  ]
+}

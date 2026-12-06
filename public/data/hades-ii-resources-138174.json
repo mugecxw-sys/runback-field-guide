@@ -1,0 +1,1173 @@
+{
+  "game": "hades-ii",
+  "version": "138174",
+  "category": "resources",
+  "label": "Resources",
+  "count": 97,
+  "entities": [
+    {
+      "slug": "adamant",
+      "name": "Adamant",
+      "icon": "/images/games/hades-ii/icons/Items__Resources__Ore__OrePAdamant.webp",
+      "badge": "Ores",
+      "subtitle": "Ores",
+      "summary": "Ore mined during runs for weapon unlocks, upgrades, and incantations.",
+      "tags": [
+        "Ores"
+      ],
+      "filterGroup": "Ores"
+    },
+    {
+      "slug": "ambrosia",
+      "name": "Ambrosia",
+      "icon": "/images/games/hades-ii/icons/Items__Resources__Other__SuperGiftDrop.webp",
+      "badge": "Other Resources",
+      "subtitle": "Other Resources",
+      "summary": "Special reagent used for bonds, upgrades, or incantations.",
+      "tags": [
+        "Other Resources"
+      ],
+      "filterGroup": "Other Resources"
+    },
+    {
+      "slug": "anguish",
+      "name": "Anguish",
+      "icon": "/images/games/hades-ii/icons/Items__Resources__Fish__FishHRare.webp",
+      "badge": "Fish",
+      "subtitle": "Fish",
+      "summary": "Aquatic catch obtained with the Rod of Fishing.",
+      "tags": [
+        "Fish"
+      ],
+      "filterGroup": "Fish"
+    },
+    {
+      "slug": "ashes",
+      "name": "Ashes",
+      "icon": "/images/games/hades-ii/icons/Items__Resources__Common__MetaCardPointsCommon.webp",
+      "badge": "Common Resources",
+      "subtitle": "Common Resources",
+      "summary": "Core reagent gathered during runs for Crossroads progression.",
+      "tags": [
+        "Common Resources"
+      ],
+      "filterGroup": "Common Resources"
+    },
+    {
+      "slug": "bath-salts",
+      "name": "Bath Salts",
+      "icon": "/images/games/hades-ii/icons/Items__Resources__Other__GiftPointsRare.webp",
+      "badge": "Other Resources",
+      "subtitle": "Other Resources",
+      "summary": "Special reagent used for bonds, upgrades, or incantations.",
+      "tags": [
+        "Other Resources"
+      ],
+      "filterGroup": "Other Resources"
+    },
+    {
+      "slug": "bones",
+      "name": "Bones",
+      "icon": "/images/games/hades-ii/icons/Items__Resources__Common__MetaCurrency.webp",
+      "badge": "Common Resources",
+      "subtitle": "Common Resources",
+      "summary": "Core reagent gathered during runs for Crossroads progression.",
+      "tags": [
+        "Common Resources"
+      ],
+      "filterGroup": "Common Resources"
+    },
+    {
+      "slug": "bronze",
+      "name": "Bronze",
+      "icon": "/images/games/hades-ii/icons/Items__Resources__Ore__OreNBronze.webp",
+      "badge": "Ores",
+      "subtitle": "Ores",
+      "summary": "Ore mined during runs for weapon unlocks, upgrades, and incantations.",
+      "tags": [
+        "Ores"
+      ],
+      "filterGroup": "Ores"
+    },
+    {
+      "slug": "cattail",
+      "name": "Cattail",
+      "icon": "/images/games/hades-ii/icons/Items__Resources__Plant__PlantGCattail.webp",
+      "badge": "Plants",
+      "subtitle": "Plants",
+      "summary": "Flora gathered or grown at the Crossroads for cauldron incantations.",
+      "tags": [
+        "Plants"
+      ],
+      "filterGroup": "Plants"
+    },
+    {
+      "slug": "cattail-seeds",
+      "name": "Cattail Seeds",
+      "icon": "/images/games/hades-ii/icons/Items__Resources__Plant__PlantGCattailSeed.webp",
+      "badge": "Plants",
+      "subtitle": "Plants",
+      "summary": "Flora gathered or grown at the Crossroads for cauldron incantations.",
+      "tags": [
+        "Plants"
+      ],
+      "filterGroup": "Plants"
+    },
+    {
+      "slug": "chimaerid",
+      "name": "Chimaerid",
+      "icon": "/images/games/hades-ii/icons/Items__Resources__Fish__FishQLegendary.webp",
+      "badge": "Fish",
+      "subtitle": "Fish",
+      "summary": "Aquatic catch obtained with the Rod of Fishing.",
+      "tags": [
+        "Fish"
+      ],
+      "filterGroup": "Fish"
+    },
+    {
+      "slug": "chiton",
+      "name": "Chiton",
+      "icon": "/images/games/hades-ii/icons/Items__Resources__Fish__FishGCommon.webp",
+      "badge": "Fish",
+      "subtitle": "Fish",
+      "summary": "Aquatic catch obtained with the Rod of Fishing.",
+      "tags": [
+        "Fish"
+      ],
+      "filterGroup": "Fish"
+    },
+    {
+      "slug": "chrab",
+      "name": "Chrab",
+      "icon": "/images/games/hades-ii/icons/Items__Resources__Fish__FishORare.webp",
+      "badge": "Fish",
+      "subtitle": "Fish",
+      "summary": "Aquatic catch obtained with the Rod of Fishing.",
+      "tags": [
+        "Fish"
+      ],
+      "filterGroup": "Fish"
+    },
+    {
+      "slug": "chrestle",
+      "name": "Chrestle",
+      "icon": "/images/games/hades-ii/icons/Items__Resources__Fish__FishPRare.webp",
+      "badge": "Fish",
+      "subtitle": "Fish",
+      "summary": "Aquatic catch obtained with the Rod of Fishing.",
+      "tags": [
+        "Fish"
+      ],
+      "filterGroup": "Fish"
+    },
+    {
+      "slug": "cinder",
+      "name": "Cinder",
+      "icon": "/images/games/hades-ii/icons/Items__Resources__Boss__MixerFBoss.webp",
+      "badge": "Boss Rewards",
+      "subtitle": "Boss Rewards",
+      "summary": "Boss reagent earned by defeating route Guardians.",
+      "tags": [
+        "Boss Rewards"
+      ],
+      "filterGroup": "Boss Rewards"
+    },
+    {
+      "slug": "darkness",
+      "name": "Darkness",
+      "icon": "/images/games/hades-ii/icons/Items__Resources__Ore__Mixer6Common.webp",
+      "badge": "Ores",
+      "subtitle": "Ores",
+      "summary": "Ore mined during runs for weapon unlocks, upgrades, and incantations.",
+      "tags": [
+        "Ores"
+      ],
+      "filterGroup": "Ores"
+    },
+    {
+      "slug": "dream-vapors",
+      "name": "Dream Vapors",
+      "icon": "/images/games/hades-ii/icons/Items__Resources__Other__HypnosPoints.webp",
+      "badge": "Other Resources",
+      "subtitle": "Other Resources",
+      "summary": "Special reagent used for bonds, upgrades, or incantations.",
+      "tags": [
+        "Other Resources"
+      ],
+      "filterGroup": "Other Resources"
+    },
+    {
+      "slug": "driftwood",
+      "name": "Driftwood",
+      "icon": "/images/games/hades-ii/icons/Items__Resources__Plant__PlantODriftwood.webp",
+      "badge": "Plants",
+      "subtitle": "Plants",
+      "summary": "Flora gathered or grown at the Crossroads for cauldron incantations.",
+      "tags": [
+        "Plants"
+      ],
+      "filterGroup": "Plants"
+    },
+    {
+      "slug": "ectoplasmic-draught",
+      "name": "Ectoplasmic Draught",
+      "icon": "/images/games/hades-ii/icons/Items__Resources__Other__IcarusPoints.webp",
+      "badge": "Other Resources",
+      "subtitle": "Other Resources",
+      "summary": "Special reagent used for bonds, upgrades, or incantations.",
+      "tags": [
+        "Other Resources"
+      ],
+      "filterGroup": "Other Resources"
+    },
+    {
+      "slug": "entropy",
+      "name": "Entropy",
+      "icon": "/images/games/hades-ii/icons/Items__Resources__Other__MixerMythic.webp",
+      "badge": "Other Resources",
+      "subtitle": "Other Resources",
+      "summary": "Special reagent used for bonds, upgrades, or incantations.",
+      "tags": [
+        "Other Resources"
+      ],
+      "filterGroup": "Other Resources"
+    },
+    {
+      "slug": "fangs",
+      "name": "Fangs",
+      "icon": "/images/games/hades-ii/icons/Items__Resources__Plant__PlantQFang.webp",
+      "badge": "Plants",
+      "subtitle": "Plants",
+      "summary": "Flora gathered or grown at the Crossroads for cauldron incantations.",
+      "tags": [
+        "Plants"
+      ],
+      "filterGroup": "Plants"
+    },
+    {
+      "slug": "fate-fabric",
+      "name": "Fate Fabric",
+      "icon": "/images/games/hades-ii/icons/Items__Resources__Common__MetaFabric.webp",
+      "badge": "Common Resources",
+      "subtitle": "Common Resources",
+      "summary": "Core reagent gathered during runs for Crossroads progression.",
+      "tags": [
+        "Common Resources"
+      ],
+      "filterGroup": "Common Resources"
+    },
+    {
+      "slug": "feather",
+      "name": "Feather",
+      "icon": "/images/games/hades-ii/icons/Items__Resources__Boss__MixerPBoss.webp",
+      "badge": "Boss Rewards",
+      "subtitle": "Boss Rewards",
+      "summary": "Boss reagent earned by defeating route Guardians.",
+      "tags": [
+        "Boss Rewards"
+      ],
+      "filterGroup": "Boss Rewards"
+    },
+    {
+      "slug": "figment",
+      "name": "Figment",
+      "icon": "/images/games/hades-ii/icons/Items__Resources__Fish__FishFRare.webp",
+      "badge": "Fish",
+      "subtitle": "Fish",
+      "summary": "Aquatic catch obtained with the Rod of Fishing.",
+      "tags": [
+        "Fish"
+      ],
+      "filterGroup": "Fish"
+    },
+    {
+      "slug": "flux",
+      "name": "Flux",
+      "icon": "/images/games/hades-ii/icons/Items__Resources__Ore__OreChaosProtoplasm.webp",
+      "badge": "Ores",
+      "subtitle": "Ores",
+      "summary": "Ore mined during runs for weapon unlocks, upgrades, and incantations.",
+      "tags": [
+        "Ores"
+      ],
+      "filterGroup": "Ores"
+    },
+    {
+      "slug": "garlic",
+      "name": "Garlic",
+      "icon": "/images/games/hades-ii/icons/Items__Resources__Plant__PlantNGarlic.webp",
+      "badge": "Plants",
+      "subtitle": "Plants",
+      "summary": "Flora gathered or grown at the Crossroads for cauldron incantations.",
+      "tags": [
+        "Plants"
+      ],
+      "filterGroup": "Plants"
+    },
+    {
+      "slug": "garlic-cloves",
+      "name": "Garlic Cloves",
+      "icon": "/images/games/hades-ii/icons/Items__Resources__Plant__PlantNGarlicSeed.webp",
+      "badge": "Plants",
+      "subtitle": "Plants",
+      "summary": "Flora gathered or grown at the Crossroads for cauldron incantations.",
+      "tags": [
+        "Plants"
+      ],
+      "filterGroup": "Plants"
+    },
+    {
+      "slug": "gemstones",
+      "name": "Gemstones",
+      "icon": "/images/games/hades-ii/icons/Items__Resources__Other__GemPoints.webp",
+      "badge": "Other Resources",
+      "subtitle": "Other Resources",
+      "summary": "Special reagent used for bonds, upgrades, or incantations.",
+      "tags": [
+        "Other Resources"
+      ],
+      "filterGroup": "Other Resources"
+    },
+    {
+      "slug": "gigaros",
+      "name": "Gigaros",
+      "icon": "/images/games/hades-ii/icons/Items__Resources__Other__HadesSpearPoints.webp",
+      "badge": "Other Resources",
+      "subtitle": "Other Resources",
+      "summary": "Special reagent used for bonds, upgrades, or incantations.",
+      "tags": [
+        "Other Resources"
+      ],
+      "filterGroup": "Other Resources"
+    },
+    {
+      "slug": "glassrock",
+      "name": "Glassrock",
+      "icon": "/images/games/hades-ii/icons/Items__Resources__Ore__OreHGlassrock.webp",
+      "badge": "Ores",
+      "subtitle": "Ores",
+      "summary": "Ore mined during runs for weapon unlocks, upgrades, and incantations.",
+      "tags": [
+        "Ores"
+      ],
+      "filterGroup": "Ores"
+    },
+    {
+      "slug": "gold-crowns",
+      "name": "Gold Crowns",
+      "icon": "/images/games/hades-ii/icons/GUI__Icons__Currency.webp",
+      "badge": "Currencies",
+      "subtitle": "Currencies",
+      "summary": "Crossroads currency spent on upgrades, trades, and progression.",
+      "tags": [
+        "Currencies"
+      ],
+      "filterGroup": "Currencies"
+    },
+    {
+      "slug": "golden-apple",
+      "name": "Golden Apple",
+      "icon": "/images/games/hades-ii/icons/Items__Resources__Boss__MixerOBoss.webp",
+      "badge": "Boss Rewards",
+      "subtitle": "Boss Rewards",
+      "summary": "Boss reagent earned by defeating route Guardians.",
+      "tags": [
+        "Boss Rewards"
+      ],
+      "filterGroup": "Boss Rewards"
+    },
+    {
+      "slug": "goldfish",
+      "name": "Goldfish",
+      "icon": "/images/games/hades-ii/icons/Items__Resources__Fish__FishIRare.webp",
+      "badge": "Fish",
+      "subtitle": "Fish",
+      "summary": "Aquatic catch obtained with the Rod of Fishing.",
+      "tags": [
+        "Fish"
+      ],
+      "filterGroup": "Fish"
+    },
+    {
+      "slug": "gutterpop",
+      "name": "Gutterpop",
+      "icon": "/images/games/hades-ii/icons/Items__Resources__Fish__FishGRare.webp",
+      "badge": "Fish",
+      "subtitle": "Fish",
+      "summary": "Aquatic catch obtained with the Rod of Fishing.",
+      "tags": [
+        "Fish"
+      ],
+      "filterGroup": "Fish"
+    },
+    {
+      "slug": "house-soot",
+      "name": "House Soot",
+      "icon": "/images/games/hades-ii/icons/Items__Resources__Other__DeathAreaPoints.webp",
+      "badge": "Other Resources",
+      "subtitle": "Other Resources",
+      "summary": "Special reagent used for bonds, upgrades, or incantations.",
+      "tags": [
+        "Other Resources"
+      ],
+      "filterGroup": "Other Resources"
+    },
+    {
+      "slug": "iris",
+      "name": "Iris",
+      "icon": "/images/games/hades-ii/icons/Items__Resources__Plant__PlantPIris.webp",
+      "badge": "Plants",
+      "subtitle": "Plants",
+      "summary": "Flora gathered or grown at the Crossroads for cauldron incantations.",
+      "tags": [
+        "Plants"
+      ],
+      "filterGroup": "Plants"
+    },
+    {
+      "slug": "iron",
+      "name": "Iron",
+      "icon": "/images/games/hades-ii/icons/Items__Resources__Ore__OreOIron.webp",
+      "badge": "Ores",
+      "subtitle": "Ores",
+      "summary": "Ore mined during runs for weapon unlocks, upgrades, and incantations.",
+      "tags": [
+        "Ores"
+      ],
+      "filterGroup": "Ores"
+    },
+    {
+      "slug": "jiffy",
+      "name": "Jiffy",
+      "icon": "/images/games/hades-ii/icons/Items__Resources__Fish__FishICommon.webp",
+      "badge": "Fish",
+      "subtitle": "Fish",
+      "summary": "Aquatic catch obtained with the Rod of Fishing.",
+      "tags": [
+        "Fish"
+      ],
+      "filterGroup": "Fish"
+    },
+    {
+      "slug": "kudos",
+      "name": "Kudos",
+      "icon": "/images/games/hades-ii/icons/Items__Resources__Alchemy__CosmeticsPointsPrestige.webp",
+      "badge": "Alchemy",
+      "subtitle": "Alchemy",
+      "summary": "Alchemical reagent brewed at the Crossroads cauldron.",
+      "tags": [
+        "Alchemy"
+      ],
+      "filterGroup": "Alchemy"
+    },
+    {
+      "slug": "lamprey",
+      "name": "Lamprey",
+      "icon": "/images/games/hades-ii/icons/Items__Resources__Fish__FishQCommon.webp",
+      "badge": "Fish",
+      "subtitle": "Fish",
+      "summary": "Aquatic catch obtained with the Rod of Fishing.",
+      "tags": [
+        "Fish"
+      ],
+      "filterGroup": "Fish"
+    },
+    {
+      "slug": "limestone",
+      "name": "Limestone",
+      "icon": "/images/games/hades-ii/icons/Items__Resources__Ore__OreGLime.webp",
+      "badge": "Ores",
+      "subtitle": "Ores",
+      "summary": "Ore mined during runs for weapon unlocks, upgrades, and incantations.",
+      "tags": [
+        "Ores"
+      ],
+      "filterGroup": "Ores"
+    },
+    {
+      "slug": "lotus",
+      "name": "Lotus",
+      "icon": "/images/games/hades-ii/icons/Items__Resources__Plant__PlantGLotus.webp",
+      "badge": "Plants",
+      "subtitle": "Plants",
+      "summary": "Flora gathered or grown at the Crossroads for cauldron incantations.",
+      "tags": [
+        "Plants"
+      ],
+      "filterGroup": "Plants"
+    },
+    {
+      "slug": "mandrake-root",
+      "name": "Mandrake Root",
+      "icon": "/images/games/hades-ii/icons/Items__Resources__Plant__PlantOMandrake.webp",
+      "badge": "Plants",
+      "subtitle": "Plants",
+      "summary": "Flora gathered or grown at the Crossroads for cauldron incantations.",
+      "tags": [
+        "Plants"
+      ],
+      "filterGroup": "Plants"
+    },
+    {
+      "slug": "mandrake-seeds",
+      "name": "Mandrake Seeds",
+      "icon": "/images/games/hades-ii/icons/Items__Resources__Plant__PlantOMandrakeSeed.webp",
+      "badge": "Plants",
+      "subtitle": "Plants",
+      "summary": "Flora gathered or grown at the Crossroads for cauldron incantations.",
+      "tags": [
+        "Plants"
+      ],
+      "filterGroup": "Plants"
+    },
+    {
+      "slug": "marble",
+      "name": "Marble",
+      "icon": "/images/games/hades-ii/icons/Items__Resources__Ore__OreIMarble.webp",
+      "badge": "Ores",
+      "subtitle": "Ores",
+      "summary": "Ore mined during runs for weapon unlocks, upgrades, and incantations.",
+      "tags": [
+        "Ores"
+      ],
+      "filterGroup": "Ores"
+    },
+    {
+      "slug": "mati",
+      "name": "Mati",
+      "icon": "/images/games/hades-ii/icons/Items__Resources__Fish__FishChaosCommon.webp",
+      "badge": "Fish",
+      "subtitle": "Fish",
+      "summary": "Aquatic catch obtained with the Rod of Fishing.",
+      "tags": [
+        "Fish"
+      ],
+      "filterGroup": "Fish"
+    },
+    {
+      "slug": "moly",
+      "name": "Moly",
+      "icon": "/images/games/hades-ii/icons/Items__Resources__Plant__PlantFMoly.webp",
+      "badge": "Plants",
+      "subtitle": "Plants",
+      "summary": "Flora gathered or grown at the Crossroads for cauldron incantations.",
+      "tags": [
+        "Plants"
+      ],
+      "filterGroup": "Plants"
+    },
+    {
+      "slug": "moon-dust",
+      "name": "Moon Dust",
+      "icon": "/images/games/hades-ii/icons/Items__Resources__Other__CardUpgradePoints.webp",
+      "badge": "Other Resources",
+      "subtitle": "Other Resources",
+      "summary": "Special reagent used for bonds, upgrades, or incantations.",
+      "tags": [
+        "Other Resources"
+      ],
+      "filterGroup": "Other Resources"
+    },
+    {
+      "slug": "moper",
+      "name": "Moper",
+      "icon": "/images/games/hades-ii/icons/Items__Resources__Fish__FishFCommon.webp",
+      "badge": "Fish",
+      "subtitle": "Fish",
+      "summary": "Aquatic catch obtained with the Rod of Fishing.",
+      "tags": [
+        "Fish"
+      ],
+      "filterGroup": "Fish"
+    },
+    {
+      "slug": "moss",
+      "name": "Moss",
+      "icon": "/images/games/hades-ii/icons/Items__Resources__Plant__PlantNMoss.webp",
+      "badge": "Plants",
+      "subtitle": "Plants",
+      "summary": "Flora gathered or grown at the Crossroads for cauldron incantations.",
+      "tags": [
+        "Plants"
+      ],
+      "filterGroup": "Plants"
+    },
+    {
+      "slug": "myrtle",
+      "name": "Myrtle",
+      "icon": "/images/games/hades-ii/icons/Items__Resources__Plant__PlantHMyrtle.webp",
+      "badge": "Plants",
+      "subtitle": "Plants",
+      "summary": "Flora gathered or grown at the Crossroads for cauldron incantations.",
+      "tags": [
+        "Plants"
+      ],
+      "filterGroup": "Plants"
+    },
+    {
+      "slug": "mystery-seeds",
+      "name": "Mystery Seeds",
+      "icon": "/images/games/hades-ii/icons/Items__Resources__Plant__PlantMysterySeed.webp",
+      "badge": "Plants",
+      "subtitle": "Plants",
+      "summary": "Flora gathered or grown at the Crossroads for cauldron incantations.",
+      "tags": [
+        "Plants"
+      ],
+      "filterGroup": "Plants"
+    },
+    {
+      "slug": "neckbiter",
+      "name": "Neckbiter",
+      "icon": "/images/games/hades-ii/icons/Items__Resources__Fish__FishNLegendary.webp",
+      "badge": "Fish",
+      "subtitle": "Fish",
+      "summary": "Aquatic catch obtained with the Rod of Fishing.",
+      "tags": [
+        "Fish"
+      ],
+      "filterGroup": "Fish"
+    },
+    {
+      "slug": "nectar",
+      "name": "Nectar",
+      "icon": "/images/games/hades-ii/icons/Items__Resources__Other__GiftDrop.webp",
+      "badge": "Other Resources",
+      "subtitle": "Other Resources",
+      "summary": "Special reagent used for bonds, upgrades, or incantations.",
+      "tags": [
+        "Other Resources"
+      ],
+      "filterGroup": "Other Resources"
+    },
+    {
+      "slug": "nightmare",
+      "name": "Nightmare",
+      "icon": "/images/games/hades-ii/icons/Items__Resources__Other__WeaponPointsRare.webp",
+      "badge": "Other Resources",
+      "subtitle": "Other Resources",
+      "summary": "Special reagent used for bonds, upgrades, or incantations.",
+      "tags": [
+        "Other Resources"
+      ],
+      "filterGroup": "Other Resources"
+    },
+    {
+      "slug": "nightshade",
+      "name": "Nightshade",
+      "icon": "/images/games/hades-ii/icons/Items__Resources__Plant__PlantFNightshade.webp",
+      "badge": "Plants",
+      "subtitle": "Plants",
+      "summary": "Flora gathered or grown at the Crossroads for cauldron incantations.",
+      "tags": [
+        "Plants"
+      ],
+      "filterGroup": "Plants"
+    },
+    {
+      "slug": "nightshade-seeds",
+      "name": "Nightshade Seeds",
+      "icon": "/images/games/hades-ii/icons/Items__Resources__Plant__PlantFNightshadeSeed.webp",
+      "badge": "Plants",
+      "subtitle": "Plants",
+      "summary": "Flora gathered or grown at the Crossroads for cauldron incantations.",
+      "tags": [
+        "Plants"
+      ],
+      "filterGroup": "Plants"
+    },
+    {
+      "slug": "obol-points",
+      "name": "Obol Points",
+      "icon": "/images/games/hades-ii/icons/Items__Resources__Other__CharonPoints.webp",
+      "badge": "Other Resources",
+      "subtitle": "Other Resources",
+      "summary": "Special reagent used for bonds, upgrades, or incantations.",
+      "tags": [
+        "Other Resources"
+      ],
+      "filterGroup": "Other Resources"
+    },
+    {
+      "slug": "olive",
+      "name": "Olive",
+      "icon": "/images/games/hades-ii/icons/Items__Resources__Plant__PlantPOlive.webp",
+      "badge": "Plants",
+      "subtitle": "Plants",
+      "summary": "Flora gathered or grown at the Crossroads for cauldron incantations.",
+      "tags": [
+        "Plants"
+      ],
+      "filterGroup": "Plants"
+    },
+    {
+      "slug": "olive-branch",
+      "name": "Olive Branch",
+      "icon": "/images/games/hades-ii/icons/Items__Resources__Plant__PlantPOliveSeed.webp",
+      "badge": "Plants",
+      "subtitle": "Plants",
+      "summary": "Flora gathered or grown at the Crossroads for cauldron incantations.",
+      "tags": [
+        "Plants"
+      ],
+      "filterGroup": "Plants"
+    },
+    {
+      "slug": "origin-seeds",
+      "name": "Origin Seeds",
+      "icon": "/images/games/hades-ii/icons/Items__Resources__Plant__PlantChaosThalamusSeed.webp",
+      "badge": "Plants",
+      "subtitle": "Plants",
+      "summary": "Flora gathered or grown at the Crossroads for cauldron incantations.",
+      "tags": [
+        "Plants"
+      ],
+      "filterGroup": "Plants"
+    },
+    {
+      "slug": "pearl",
+      "name": "Pearl",
+      "icon": "/images/games/hades-ii/icons/Items__Resources__Boss__MixerGBoss.webp",
+      "badge": "Boss Rewards",
+      "subtitle": "Boss Rewards",
+      "summary": "Boss reagent earned by defeating route Guardians.",
+      "tags": [
+        "Boss Rewards"
+      ],
+      "filterGroup": "Boss Rewards"
+    },
+    {
+      "slug": "pillartop",
+      "name": "Pillartop",
+      "icon": "/images/games/hades-ii/icons/Items__Resources__Fish__FishPCommon.webp",
+      "badge": "Fish",
+      "subtitle": "Fish",
+      "summary": "Aquatic catch obtained with the Rod of Fishing.",
+      "tags": [
+        "Fish"
+      ],
+      "filterGroup": "Fish"
+    },
+    {
+      "slug": "plankton",
+      "name": "Plankton",
+      "icon": "/images/games/hades-ii/icons/Items__Resources__Plant__PlantQSnakereedSeed.webp",
+      "badge": "Plants",
+      "subtitle": "Plants",
+      "summary": "Flora gathered or grown at the Crossroads for cauldron incantations.",
+      "tags": [
+        "Plants"
+      ],
+      "filterGroup": "Plants"
+    },
+    {
+      "slug": "poppy",
+      "name": "Poppy",
+      "icon": "/images/games/hades-ii/icons/Items__Resources__Plant__PlantIPoppy.webp",
+      "badge": "Plants",
+      "subtitle": "Plants",
+      "summary": "Flora gathered or grown at the Crossroads for cauldron incantations.",
+      "tags": [
+        "Plants"
+      ],
+      "filterGroup": "Plants"
+    },
+    {
+      "slug": "poppy-seeds",
+      "name": "Poppy Seeds",
+      "icon": "/images/games/hades-ii/icons/Items__Resources__Plant__PlantIPoppySeed.webp",
+      "badge": "Plants",
+      "subtitle": "Plants",
+      "summary": "Flora gathered or grown at the Crossroads for cauldron incantations.",
+      "tags": [
+        "Plants"
+      ],
+      "filterGroup": "Plants"
+    },
+    {
+      "slug": "projelly",
+      "name": "Projelly",
+      "icon": "/images/games/hades-ii/icons/Items__Resources__Fish__FishChaosRare.webp",
+      "badge": "Fish",
+      "subtitle": "Fish",
+      "summary": "Aquatic catch obtained with the Rod of Fishing.",
+      "tags": [
+        "Fish"
+      ],
+      "filterGroup": "Fish"
+    },
+    {
+      "slug": "psyche",
+      "name": "Psyche",
+      "icon": "/images/games/hades-ii/icons/Items__Resources__Common__MemPointsCommon.webp",
+      "badge": "Common Resources",
+      "subtitle": "Common Resources",
+      "summary": "Core reagent gathered during runs for Crossroads progression.",
+      "tags": [
+        "Common Resources"
+      ],
+      "filterGroup": "Common Resources"
+    },
+    {
+      "slug": "ribeye",
+      "name": "Ribeye",
+      "icon": "/images/games/hades-ii/icons/Items__Resources__Fish__FishNCommon.webp",
+      "badge": "Fish",
+      "subtitle": "Fish",
+      "summary": "Aquatic catch obtained with the Rod of Fishing.",
+      "tags": [
+        "Fish"
+      ],
+      "filterGroup": "Fish"
+    },
+    {
+      "slug": "rubbish",
+      "name": "Rubbish",
+      "icon": "/images/games/hades-ii/icons/Items__Resources__Other__TrashPoints.webp",
+      "badge": "Other Resources",
+      "subtitle": "Other Resources",
+      "summary": "Special reagent used for bonds, upgrades, or incantations.",
+      "tags": [
+        "Other Resources"
+      ],
+      "filterGroup": "Other Resources"
+    },
+    {
+      "slug": "serpent-scales",
+      "name": "Serpent Scales",
+      "icon": "/images/games/hades-ii/icons/Items__Resources__Ore__OreQScales.webp",
+      "badge": "Ores",
+      "subtitle": "Ores",
+      "summary": "Ore mined during runs for weapon unlocks, upgrades, and incantations.",
+      "tags": [
+        "Ores"
+      ],
+      "filterGroup": "Ores"
+    },
+    {
+      "slug": "shaderot",
+      "name": "Shaderot",
+      "icon": "/images/games/hades-ii/icons/Items__Resources__Plant__PlantIShaderot.webp",
+      "badge": "Plants",
+      "subtitle": "Plants",
+      "summary": "Flora gathered or grown at the Crossroads for cauldron incantations.",
+      "tags": [
+        "Plants"
+      ],
+      "filterGroup": "Plants"
+    },
+    {
+      "slug": "shadow",
+      "name": "Shadow",
+      "icon": "/images/games/hades-ii/icons/Items__Resources__Alchemy__Shadow.webp",
+      "badge": "Alchemy",
+      "subtitle": "Alchemy",
+      "summary": "Alchemical reagent brewed at the Crossroads cauldron.",
+      "tags": [
+        "Alchemy"
+      ],
+      "filterGroup": "Alchemy"
+    },
+    {
+      "slug": "shiny-stars",
+      "name": "Shiny Stars",
+      "icon": "/images/games/hades-ii/icons/Items__Resources__Other__DreamPoints.webp",
+      "badge": "Other Resources",
+      "subtitle": "Other Resources",
+      "summary": "Special reagent used for bonds, upgrades, or incantations.",
+      "tags": [
+        "Other Resources"
+      ],
+      "filterGroup": "Other Resources"
+    },
+    {
+      "slug": "shrimp",
+      "name": "Shrimp",
+      "icon": "/images/games/hades-ii/icons/Items__Resources__Fish__FishOCommon.webp",
+      "badge": "Fish",
+      "subtitle": "Fish",
+      "summary": "Aquatic catch obtained with the Rod of Fishing.",
+      "tags": [
+        "Fish"
+      ],
+      "filterGroup": "Fish"
+    },
+    {
+      "slug": "silver",
+      "name": "Silver",
+      "icon": "/images/games/hades-ii/icons/Items__Resources__Ore__OreFSilver.webp",
+      "badge": "Ores",
+      "subtitle": "Ores",
+      "summary": "Ore mined during runs for weapon unlocks, upgrades, and incantations.",
+      "tags": [
+        "Ores"
+      ],
+      "filterGroup": "Ores"
+    },
+    {
+      "slug": "snake-reed",
+      "name": "Snake-reed",
+      "icon": "/images/games/hades-ii/icons/Items__Resources__Plant__PlantQSnakereed.webp",
+      "badge": "Plants",
+      "subtitle": "Plants",
+      "summary": "Flora gathered or grown at the Crossroads for cauldron incantations.",
+      "tags": [
+        "Plants"
+      ],
+      "filterGroup": "Plants"
+    },
+    {
+      "slug": "soby",
+      "name": "Soby",
+      "icon": "/images/games/hades-ii/icons/Items__Resources__Fish__FishHCommon.webp",
+      "badge": "Fish",
+      "subtitle": "Fish",
+      "summary": "Aquatic catch obtained with the Rod of Fishing.",
+      "tags": [
+        "Fish"
+      ],
+      "filterGroup": "Fish"
+    },
+    {
+      "slug": "soulbelly",
+      "name": "Soulbelly",
+      "icon": "/images/games/hades-ii/icons/Items__Resources__Fish__FishFLegendary.webp",
+      "badge": "Fish",
+      "subtitle": "Fish",
+      "summary": "Aquatic catch obtained with the Rod of Fishing.",
+      "tags": [
+        "Fish"
+      ],
+      "filterGroup": "Fish"
+    },
+    {
+      "slug": "squid",
+      "name": "Squid",
+      "icon": "/images/games/hades-ii/icons/Items__Resources__Fish__FishOLegendary.webp",
+      "badge": "Fish",
+      "subtitle": "Fish",
+      "summary": "Aquatic catch obtained with the Rod of Fishing.",
+      "tags": [
+        "Fish"
+      ],
+      "filterGroup": "Fish"
+    },
+    {
+      "slug": "stalkfin",
+      "name": "Stalkfin",
+      "icon": "/images/games/hades-ii/icons/Items__Resources__Fish__FishGLegendary.webp",
+      "badge": "Fish",
+      "subtitle": "Fish",
+      "summary": "Aquatic catch obtained with the Rod of Fishing.",
+      "tags": [
+        "Fish"
+      ],
+      "filterGroup": "Fish"
+    },
+    {
+      "slug": "star-dust",
+      "name": "Star Dust",
+      "icon": "/images/games/hades-ii/icons/Items__Resources__Other__Mixer5Common.webp",
+      "badge": "Other Resources",
+      "subtitle": "Other Resources",
+      "summary": "Special reagent used for bonds, upgrades, or incantations.",
+      "tags": [
+        "Other Resources"
+      ],
+      "filterGroup": "Other Resources"
+    },
+    {
+      "slug": "starsailor",
+      "name": "Starsailor",
+      "icon": "/images/games/hades-ii/icons/Items__Resources__Fish__FishPLegendary.webp",
+      "badge": "Fish",
+      "subtitle": "Fish",
+      "summary": "Aquatic catch obtained with the Rod of Fishing.",
+      "tags": [
+        "Fish"
+      ],
+      "filterGroup": "Fish"
+    },
+    {
+      "slug": "stormgullet",
+      "name": "Stormgullet",
+      "icon": "/images/games/hades-ii/icons/Items__Resources__Fish__FishQRare.webp",
+      "badge": "Fish",
+      "subtitle": "Fish",
+      "summary": "Aquatic catch obtained with the Rod of Fishing.",
+      "tags": [
+        "Fish"
+      ],
+      "filterGroup": "Fish"
+    },
+    {
+      "slug": "styxeon",
+      "name": "Styxeon",
+      "icon": "/images/games/hades-ii/icons/Items__Resources__Fish__FishILegendary.webp",
+      "badge": "Fish",
+      "subtitle": "Fish",
+      "summary": "Aquatic catch obtained with the Rod of Fishing.",
+      "tags": [
+        "Fish"
+      ],
+      "filterGroup": "Fish"
+    },
+    {
+      "slug": "tearjerker",
+      "name": "Tearjerker",
+      "icon": "/images/games/hades-ii/icons/Items__Resources__Fish__FishHLegendary.webp",
+      "badge": "Fish",
+      "subtitle": "Fish",
+      "summary": "Aquatic catch obtained with the Rod of Fishing.",
+      "tags": [
+        "Fish"
+      ],
+      "filterGroup": "Fish"
+    },
+    {
+      "slug": "tears",
+      "name": "Tears",
+      "icon": "/images/games/hades-ii/icons/Items__Resources__Boss__MixerHBoss.webp",
+      "badge": "Boss Rewards",
+      "subtitle": "Boss Rewards",
+      "summary": "Boss reagent earned by defeating route Guardians.",
+      "tags": [
+        "Boss Rewards"
+      ],
+      "filterGroup": "Boss Rewards"
+    },
+    {
+      "slug": "tears-vaporized",
+      "name": "Tears, Vaporized",
+      "icon": "/images/games/hades-ii/icons/Items__Resources__Alchemy__MedeaPoints.webp",
+      "badge": "Alchemy",
+      "subtitle": "Alchemy",
+      "summary": "Alchemical reagent brewed at the Crossroads cauldron.",
+      "tags": [
+        "Alchemy"
+      ],
+      "filterGroup": "Alchemy"
+    },
+    {
+      "slug": "thalamus",
+      "name": "Thalamus",
+      "icon": "/images/games/hades-ii/icons/Items__Resources__Plant__PlantChaosThalamus.webp",
+      "badge": "Plants",
+      "subtitle": "Plants",
+      "summary": "Flora gathered or grown at the Crossroads for cauldron incantations.",
+      "tags": [
+        "Plants"
+      ],
+      "filterGroup": "Plants"
+    },
+    {
+      "slug": "twin-lures",
+      "name": "Twin Lures",
+      "icon": "/images/games/hades-ii/icons/Items__Resources__Other__GiftPointsEpic.webp",
+      "badge": "Other Resources",
+      "subtitle": "Other Resources",
+      "summary": "Special reagent used for bonds, upgrades, or incantations.",
+      "tags": [
+        "Other Resources"
+      ],
+      "filterGroup": "Other Resources"
+    },
+    {
+      "slug": "void-lens",
+      "name": "Void Lens",
+      "icon": "/images/games/hades-ii/icons/Items__Resources__Boss__MixerQBoss.webp",
+      "badge": "Boss Rewards",
+      "subtitle": "Boss Rewards",
+      "summary": "Boss reagent earned by defeating route Guardians.",
+      "tags": [
+        "Boss Rewards"
+      ],
+      "filterGroup": "Boss Rewards"
+    },
+    {
+      "slug": "voidskate",
+      "name": "Voidskate",
+      "icon": "/images/games/hades-ii/icons/Items__Resources__Fish__FishChaosLegendary.webp",
+      "badge": "Fish",
+      "subtitle": "Fish",
+      "summary": "Aquatic catch obtained with the Rod of Fishing.",
+      "tags": [
+        "Fish"
+      ],
+      "filterGroup": "Fish"
+    },
+    {
+      "slug": "wheat",
+      "name": "Wheat",
+      "icon": "/images/games/hades-ii/icons/Items__Resources__Plant__PlantHWheat.webp",
+      "badge": "Plants",
+      "subtitle": "Plants",
+      "summary": "Flora gathered or grown at the Crossroads for cauldron incantations.",
+      "tags": [
+        "Plants"
+      ],
+      "filterGroup": "Plants"
+    },
+    {
+      "slug": "wheat-seeds",
+      "name": "Wheat Seeds",
+      "icon": "/images/games/hades-ii/icons/Items__Resources__Plant__PlantHWheatSeed.webp",
+      "badge": "Plants",
+      "subtitle": "Plants",
+      "summary": "Flora gathered or grown at the Crossroads for cauldron incantations.",
+      "tags": [
+        "Plants"
+      ],
+      "filterGroup": "Plants"
+    },
+    {
+      "slug": "witch-s-delight",
+      "name": "Witch's Delight",
+      "icon": "/images/games/hades-ii/icons/Items__Resources__Alchemy__FamiliarPoints.webp",
+      "badge": "Alchemy",
+      "subtitle": "Alchemy",
+      "summary": "Alchemical reagent brewed at the Crossroads cauldron.",
+      "tags": [
+        "Alchemy"
+      ],
+      "filterGroup": "Alchemy"
+    },
+    {
+      "slug": "wool",
+      "name": "Wool",
+      "icon": "/images/games/hades-ii/icons/Items__Resources__Boss__MixerNBoss.webp",
+      "badge": "Boss Rewards",
+      "subtitle": "Boss Rewards",
+      "summary": "Boss reagent earned by defeating route Guardians.",
+      "tags": [
+        "Boss Rewards"
+      ],
+      "filterGroup": "Boss Rewards"
+    },
+    {
+      "slug": "zeel",
+      "name": "Zeel",
+      "icon": "/images/games/hades-ii/icons/Items__Resources__Fish__FishNRare.webp",
+      "badge": "Fish",
+      "subtitle": "Fish",
+      "summary": "Aquatic catch obtained with the Rod of Fishing.",
+      "tags": [
+        "Fish"
+      ],
+      "filterGroup": "Fish"
+    },
+    {
+      "slug": "zodiac-sand",
+      "name": "Zodiac Sand",
+      "icon": "/images/games/hades-ii/icons/Items__Resources__Boss__MixerIBoss.webp",
+      "badge": "Boss Rewards",
+      "subtitle": "Boss Rewards",
+      "summary": "Boss reagent earned by defeating route Guardians.",
+      "tags": [
+        "Boss Rewards"
+      ],
+      "filterGroup": "Boss Rewards"
+    }
+  ]
+}

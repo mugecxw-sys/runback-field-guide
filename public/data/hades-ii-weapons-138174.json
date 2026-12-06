@@ -1,0 +1,81 @@
+{
+  "game": "hades-ii",
+  "version": "138174",
+  "category": "weapons",
+  "label": "Weapons",
+  "count": 6,
+  "entities": [
+    {
+      "slug": "witch-s-staff",
+      "name": "Witch's Staff",
+      "icon": "/images/games/hades-ii/icons/Hammer_Staff_39.webp",
+      "badge": "Nocturnal Arm",
+      "subtitle": "4 Aspects · 16 Hammer Upgrades",
+      "summary": "Aspects: Melinoë, Circe, Momus, Anubis. Starting Nocturnal Arm.",
+      "tags": [
+        "4 Aspects",
+        "16 Hammers"
+      ]
+    },
+    {
+      "slug": "argent-skull",
+      "name": "Argent Skull",
+      "icon": "/images/games/hades-ii/icons/Hammer_Lob_13.webp",
+      "badge": "Nocturnal Arm",
+      "subtitle": "4 Aspects · 17 Hammer Upgrades",
+      "summary": "Aspects: Melinoë, Medea, Persephone, Hel. Unlock: 1 Bronze, 2 Glassrock.",
+      "tags": [
+        "4 Aspects",
+        "17 Hammers"
+      ]
+    },
+    {
+      "slug": "black-coat",
+      "name": "Black Coat",
+      "icon": "/images/games/hades-ii/icons/Hammer_Suit_01.webp",
+      "badge": "Nocturnal Arm",
+      "subtitle": "4 Aspects · 17 Hammer Upgrades",
+      "summary": "Aspects: Melinoë, Nyx, Selene, Shiva. Unlock: 2 Cinder, 2 Adamant.",
+      "tags": [
+        "4 Aspects",
+        "17 Hammers"
+      ]
+    },
+    {
+      "slug": "moonstone-axe",
+      "name": "Moonstone Axe",
+      "icon": "/images/games/hades-ii/icons/Hammer_Axe_40.webp",
+      "badge": "Nocturnal Arm",
+      "subtitle": "4 Aspects · 14 Hammer Upgrades",
+      "summary": "Aspects: Melinoë, Charon, Thanatos, Nergal. Unlock: 10 Silver.",
+      "tags": [
+        "4 Aspects",
+        "14 Hammers"
+      ]
+    },
+    {
+      "slug": "sister-blades",
+      "name": "Sister Blades",
+      "icon": "/images/games/hades-ii/icons/Hammer_Daggers_38.webp",
+      "badge": "Nocturnal Arm",
+      "subtitle": "4 Aspects · 15 Hammer Upgrades",
+      "summary": "Aspects: Melinoë, Pan, Artemis, the Morrigan. Unlock: 1 Silver.",
+      "tags": [
+        "4 Aspects",
+        "15 Hammers"
+      ]
+    },
+    {
+      "slug": "umbral-flames",
+      "name": "Umbral Flames",
+      "icon": "/images/games/hades-ii/icons/Hammer_Torch_39.webp",
+      "badge": "Nocturnal Arm",
+      "subtitle": "4 Aspects · 13 Hammer Upgrades",
+      "summary": "Aspects: Melinoë, Eos, Moros, Supay. Unlock: 2 Silver, 2 Cinder.",
+      "tags": [
+        "4 Aspects",
+        "13 Hammers"
+      ]
+    }
+  ]
+}

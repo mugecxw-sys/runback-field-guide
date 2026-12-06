@@ -1,0 +1,463 @@
+{
+  "game": "hades-ii",
+  "version": "138174",
+  "category": "chaos-trials",
+  "label": "Chaos Trials",
+  "count": 34,
+  "entities": [
+    {
+      "slug": "chaos-above",
+      "name": "Chaos Above",
+      "emblem": {
+        "top": "T4",
+        "bottom": "CHAOS"
+      },
+      "badge": "Tier 4 / 5",
+      "subtitle": "City of Ephyra",
+      "summary": "Starts in City of Ephyra. Randomized loadout trial.",
+      "tags": [
+        "Difficulty 4/5",
+        "Random Loadout"
+      ],
+      "filterGroup": "Difficulty 4"
+    },
+    {
+      "slug": "chaos-below",
+      "name": "Chaos Below",
+      "emblem": {
+        "top": "T4",
+        "bottom": "CHAOS"
+      },
+      "badge": "Tier 4 / 5",
+      "subtitle": "Erebus",
+      "summary": "Starts in Erebus. Randomized loadout trial.",
+      "tags": [
+        "Difficulty 4/5",
+        "Random Loadout"
+      ],
+      "filterGroup": "Difficulty 4"
+    },
+    {
+      "slug": "great-chaos-above",
+      "name": "Great Chaos Above",
+      "emblem": {
+        "top": "T5",
+        "bottom": "CHAOS"
+      },
+      "badge": "Tier 5 / 5",
+      "subtitle": "City of Ephyra",
+      "summary": "Starts in City of Ephyra. Randomized loadout trial.",
+      "tags": [
+        "Difficulty 5/5",
+        "Random Loadout"
+      ],
+      "filterGroup": "Difficulty 5"
+    },
+    {
+      "slug": "great-chaos-below",
+      "name": "Great Chaos Below",
+      "emblem": {
+        "top": "T5",
+        "bottom": "CHAOS"
+      },
+      "badge": "Tier 5 / 5",
+      "subtitle": "Erebus",
+      "summary": "Starts in Erebus. Randomized loadout trial.",
+      "tags": [
+        "Difficulty 5/5",
+        "Random Loadout"
+      ],
+      "filterGroup": "Difficulty 5"
+    },
+    {
+      "slug": "trial-of-blood",
+      "name": "Trial of Blood",
+      "icon": "/images/games/hades-ii/icons/Hammer_Daggers_39.webp",
+      "badge": "Tier 4 / 5",
+      "subtitle": "Rift of Thessaly",
+      "summary": "Starts in Rift of Thessaly. Loadout: Sister Blades (Aspect of Artemis). Arcana (10): The Sorceress, The Wayward Son, The Huntress, The Moon, The Furies, Night, The Centaur, Origination, The Lovers, Strength.",
+      "tags": [
+        "Difficulty 4/5",
+        "Sister Blades"
+      ],
+      "filterGroup": "Difficulty 4"
+    },
+    {
+      "slug": "trial-of-brawn",
+      "name": "Trial of Brawn",
+      "icon": "/images/games/hades-ii/icons/Hammer_Axe_40.webp",
+      "badge": "Tier 1 / 5",
+      "subtitle": "Erebus",
+      "summary": "Starts in Erebus. Loadout: Moonstone Axe (Aspect of Melinoë). Arcana (5): The Sorceress, The Wayward Son, The Huntress, Persistence, Death.",
+      "tags": [
+        "Difficulty 1/5",
+        "Moonstone Axe"
+      ],
+      "filterGroup": "Difficulty 1"
+    },
+    {
+      "slug": "trial-of-destiny",
+      "name": "Trial of Destiny",
+      "icon": "/images/games/hades-ii/icons/Hammer_Daggers_38.webp",
+      "badge": "Tier 5 / 5",
+      "subtitle": "Mount Olympus",
+      "summary": "Starts in Mount Olympus. Loadout: Sister Blades (Aspect of Melinoë). Arcana (11): The Sorceress, The Wayward Son, Persistence, Death, The Centaur, The Enchantress, The Boatman, The Queen, The Fates, The Champions, Divinity.",
+      "tags": [
+        "Difficulty 5/5",
+        "Sister Blades"
+      ],
+      "filterGroup": "Difficulty 5"
+    },
+    {
+      "slug": "trial-of-doom",
+      "name": "Trial of Doom",
+      "icon": "/images/games/hades-ii/icons/Hammer_Axe_42.webp",
+      "badge": "Tier 5 / 5",
+      "subtitle": "Oceanus",
+      "summary": "Starts in Oceanus. Loadout: Moonstone Axe (Aspect of Thanatos). Arcana (7): The Huntress, The Furies, Origination, The Lovers, The Queen, The Champions, Strength.",
+      "tags": [
+        "Difficulty 5/5",
+        "Moonstone Axe"
+      ],
+      "filterGroup": "Difficulty 5"
+    },
+    {
+      "slug": "trial-of-flame",
+      "name": "Trial of Flame",
+      "icon": "/images/games/hades-ii/icons/Hammer_Torch_40.webp",
+      "badge": "Tier 2 / 5",
+      "subtitle": "Fields of Mourning",
+      "summary": "Starts in Fields of Mourning. Loadout: Umbral Flames (Aspect of Moros). Arcana (11): The Wayward Son, Persistence, The Swift Runner, Death, The Centaur, Origination, The Lovers, The Boatman, The Queen, The Champions, Divinity.",
+      "tags": [
+        "Difficulty 2/5",
+        "Umbral Flames"
+      ],
+      "filterGroup": "Difficulty 2"
+    },
+    {
+      "slug": "trial-of-fury",
+      "name": "Trial of Fury",
+      "icon": "/images/games/hades-ii/icons/Hammer_Suit_02.webp",
+      "badge": "Tier 3 / 5",
+      "subtitle": "Oceanus",
+      "summary": "Starts in Oceanus. Loadout: Black Coat (Aspect of Selene). Arcana (8): The Huntress, Eternity, The Moon, Persistence, Death, Origination, The Queen, The Champions.",
+      "tags": [
+        "Difficulty 3/5",
+        "Black Coat"
+      ],
+      "filterGroup": "Difficulty 3"
+    },
+    {
+      "slug": "trial-of-glory",
+      "name": "Trial of Glory",
+      "icon": "/images/games/hades-ii/icons/Hammer_Suit_01.webp",
+      "badge": "Tier 3 / 5",
+      "subtitle": "Mount Olympus",
+      "summary": "Starts in Mount Olympus. Loadout: Black Coat (Aspect of Melinoë). Arcana (12): The Moon, Persistence, Night, The Swift Runner, Death, The Centaur, Origination, The Lovers, The Enchantress, Excellence, The Queen, Divinity.",
+      "tags": [
+        "Difficulty 3/5",
+        "Black Coat"
+      ],
+      "filterGroup": "Difficulty 3"
+    },
+    {
+      "slug": "trial-of-gold",
+      "name": "Trial of Gold",
+      "icon": "/images/games/hades-ii/icons/Hammer_Daggers_40.webp",
+      "badge": "Tier 2 / 5",
+      "subtitle": "City of Ephyra",
+      "summary": "Starts in City of Ephyra. Loadout: Sister Blades (Aspect of Pan). Arcana (7): The Wayward Son, Persistence, Death, The Centaur, The Boatman, The Artificer, The Queen.",
+      "tags": [
+        "Difficulty 2/5",
+        "Sister Blades"
+      ],
+      "filterGroup": "Difficulty 2"
+    },
+    {
+      "slug": "trial-of-haste",
+      "name": "Trial of Haste",
+      "icon": "/images/games/hades-ii/icons/Hammer_Suit_01.webp",
+      "badge": "Tier 4 / 5",
+      "subtitle": "Fields of Mourning",
+      "summary": "Starts in Fields of Mourning. Loadout: Black Coat (Aspect of Melinoë). Arcana (11): The Sorceress, The Wayward Son, Eternity, The Moon, Persistence, The Messenger, Night, The Swift Runner, Death, The Centaur, Excellence.",
+      "tags": [
+        "Difficulty 4/5",
+        "Black Coat"
+      ],
+      "filterGroup": "Difficulty 4"
+    },
+    {
+      "slug": "trial-of-heartache",
+      "name": "Trial of Heartache",
+      "icon": "/images/games/hades-ii/icons/Hammer_Torch_41.webp",
+      "badge": "Tier 3 / 5",
+      "subtitle": "Rift of Thessaly",
+      "summary": "Starts in Rift of Thessaly. Loadout: Umbral Flames (Aspect of Eos). Arcana (9): The Wayward Son, The Huntress, Eternity, The Moon, The Centaur, Origination, Excellence, The Queen, Strength.",
+      "tags": [
+        "Difficulty 3/5",
+        "Umbral Flames"
+      ],
+      "filterGroup": "Difficulty 3"
+    },
+    {
+      "slug": "trial-of-humility",
+      "name": "Trial of Humility",
+      "icon": "/images/games/hades-ii/icons/Hammer_Staff_39.webp",
+      "badge": "Tier 4 / 5",
+      "subtitle": "Erebus",
+      "summary": "Starts in Erebus. Loadout: Witch's Staff (Aspect of Melinoë).",
+      "tags": [
+        "Difficulty 4/5",
+        "Witch's Staff"
+      ],
+      "filterGroup": "Difficulty 4"
+    },
+    {
+      "slug": "trial-of-origin",
+      "name": "Trial of Origin",
+      "icon": "/images/games/hades-ii/icons/Hammer_Staff_39.webp",
+      "badge": "Tier 1 / 5",
+      "subtitle": "Erebus",
+      "summary": "Starts in Erebus. Loadout: Witch's Staff (Aspect of Melinoë). Arcana (1): The Sorceress.",
+      "tags": [
+        "Difficulty 1/5",
+        "Witch's Staff"
+      ],
+      "filterGroup": "Difficulty 1"
+    },
+    {
+      "slug": "trial-of-precarity",
+      "name": "Trial of Precarity",
+      "icon": "/images/games/hades-ii/icons/Hammer_Lob_14.webp",
+      "badge": "Tier 3 / 5",
+      "subtitle": "City of Ephyra",
+      "summary": "Starts in City of Ephyra. Loadout: Argent Skull (Aspect of Medea). Arcana (10): The Wayward Son, Eternity, The Moon, The Furies, Persistence, The Messenger, The Unseen, Night, Death, The Centaur.",
+      "tags": [
+        "Difficulty 3/5",
+        "Argent Skull"
+      ],
+      "filterGroup": "Difficulty 3"
+    },
+    {
+      "slug": "trial-of-salt",
+      "name": "Trial of Salt",
+      "icon": "/images/games/hades-ii/icons/Hammer_Daggers_38.webp",
+      "badge": "Tier 2 / 5",
+      "subtitle": "Oceanus",
+      "summary": "Starts in Oceanus. Loadout: Sister Blades (Aspect of Melinoë). Arcana (5): The Sorceress, The Wayward Son, The Furies, Persistence, Death.",
+      "tags": [
+        "Difficulty 2/5",
+        "Sister Blades"
+      ],
+      "filterGroup": "Difficulty 2"
+    },
+    {
+      "slug": "trial-of-slaughter",
+      "name": "Trial of Slaughter",
+      "icon": "/images/games/hades-ii/icons/Hammer_Axe_40.webp",
+      "badge": "Tier 2 / 5",
+      "subtitle": "City of Ephyra",
+      "summary": "Starts in City of Ephyra. Loadout: Moonstone Axe (Aspect of Melinoë). Arcana (13): The Sorceress, The Wayward Son, The Huntress, Eternity, The Moon, Persistence, The Messenger, The Unseen, Night, The Centaur, The Champions, Strength, Divinity.",
+      "tags": [
+        "Difficulty 2/5",
+        "Moonstone Axe"
+      ],
+      "filterGroup": "Difficulty 2"
+    },
+    {
+      "slug": "trial-of-the-banshee",
+      "name": "Trial of the Banshee",
+      "icon": "/images/games/hades-ii/icons/Hammer_Daggers_42.webp",
+      "badge": "Tier 3 / 5",
+      "subtitle": "Oceanus",
+      "summary": "Starts in Oceanus. Loadout: Sister Blades (Aspect of the Morrigan). Arcana (14): The Sorceress, The Wayward Son, The Huntress, Eternity, The Moon, The Furies, Persistence, The Unseen, Night, Death, The Centaur, Origination, The Artificer, Divinity.",
+      "tags": [
+        "Difficulty 3/5",
+        "Sister Blades"
+      ],
+      "filterGroup": "Difficulty 3"
+    },
+    {
+      "slug": "trial-of-the-daemon",
+      "name": "Trial of the Daemon",
+      "icon": "/images/games/hades-ii/icons/Hammer_Torch_42.webp",
+      "badge": "Tier 3 / 5",
+      "subtitle": "Fields of Mourning",
+      "summary": "Starts in Fields of Mourning. Loadout: Umbral Flames (Aspect of Supay). Arcana (13): The Huntress, The Moon, The Furies, The Messenger, The Unseen, Night, The Swift Runner, The Centaur, Origination, The Artificer, Excellence, Strength, Divinity.",
+      "tags": [
+        "Difficulty 3/5",
+        "Umbral Flames"
+      ],
+      "filterGroup": "Difficulty 3"
+    },
+    {
+      "slug": "trial-of-the-drifter",
+      "name": "Trial of the Drifter",
+      "icon": "/images/games/hades-ii/icons/Hammer_Staff_40.webp",
+      "badge": "Tier 4 / 5",
+      "subtitle": "Oceanus",
+      "summary": "Starts in Oceanus. Loadout: Witch's Staff (Aspect of Circe). Arcana (13): The Sorceress, Eternity, The Moon, The Furies, Persistence, The Swift Runner, Death, The Centaur, Origination, The Lovers, The Queen, The Champions, Divinity.",
+      "tags": [
+        "Difficulty 4/5",
+        "Witch's Staff"
+      ],
+      "filterGroup": "Difficulty 4"
+    },
+    {
+      "slug": "trial-of-the-fairest",
+      "name": "Trial of the Fairest",
+      "icon": "/images/games/hades-ii/icons/Hammer_Suit_03.webp",
+      "badge": "Tier 4 / 5",
+      "subtitle": "Rift of Thessaly",
+      "summary": "Starts in Rift of Thessaly. Loadout: Black Coat (Aspect of Nyx). Arcana (12): The Huntress, The Moon, Persistence, The Unseen, The Swift Runner, Death, The Centaur, Origination, The Lovers, The Enchantress, The Queen, Divinity.",
+      "tags": [
+        "Difficulty 4/5",
+        "Black Coat"
+      ],
+      "filterGroup": "Difficulty 4"
+    },
+    {
+      "slug": "trial-of-the-fall",
+      "name": "Trial of the Fall",
+      "icon": "/images/games/hades-ii/icons/Hammer_Lob_15.webp",
+      "badge": "Tier 2 / 5",
+      "subtitle": "Fields of Mourning",
+      "summary": "Starts in Fields of Mourning. Loadout: Argent Skull (Aspect of Persephone). Arcana (10): The Sorceress, Eternity, The Moon, The Furies, Persistence, The Messenger, The Unseen, Night, Death, The Centaur.",
+      "tags": [
+        "Difficulty 2/5",
+        "Argent Skull"
+      ],
+      "filterGroup": "Difficulty 2"
+    },
+    {
+      "slug": "trial-of-the-flock",
+      "name": "Trial of the Flock",
+      "icon": "/images/games/hades-ii/icons/Hammer_Lob_13.webp",
+      "badge": "Tier 3 / 5",
+      "subtitle": "City of Ephyra",
+      "summary": "Starts in City of Ephyra. Loadout: Argent Skull (Aspect of Melinoë). Arcana (11): The Sorceress, The Huntress, Persistence, The Swift Runner, Death, The Centaur, The Lovers, The Enchantress, Excellence, The Queen, The Champions.",
+      "tags": [
+        "Difficulty 3/5",
+        "Argent Skull"
+      ],
+      "filterGroup": "Difficulty 3"
+    },
+    {
+      "slug": "trial-of-the-jackal",
+      "name": "Trial of the Jackal",
+      "icon": "/images/games/hades-ii/icons/Hammer_Staff_42.webp",
+      "badge": "Tier 3 / 5",
+      "subtitle": "City of Ephyra",
+      "summary": "Starts in City of Ephyra. Loadout: Witch's Staff (Aspect of Anubis). Arcana (14): The Sorceress, The Wayward Son, The Huntress, Eternity, The Moon, The Furies, The Unseen, Death, The Centaur, The Lovers, Excellence, The Queen, The Champions, Divinity.",
+      "tags": [
+        "Difficulty 3/5",
+        "Witch's Staff"
+      ],
+      "filterGroup": "Difficulty 3"
+    },
+    {
+      "slug": "trial-of-the-maiden",
+      "name": "Trial of the Maiden",
+      "icon": "/images/games/hades-ii/icons/Hammer_Torch_39.webp",
+      "badge": "Tier 3 / 5",
+      "subtitle": "Erebus",
+      "summary": "Starts in Erebus. Loadout: Umbral Flames (Aspect of Melinoë). Arcana (11): The Sorceress, Eternity, The Moon, The Furies, Persistence, The Unseen, Night, Death, The Centaur, The Lovers, The Enchantress.",
+      "tags": [
+        "Difficulty 3/5",
+        "Umbral Flames"
+      ],
+      "filterGroup": "Difficulty 3"
+    },
+    {
+      "slug": "trial-of-the-marauder",
+      "name": "Trial of the Marauder",
+      "icon": "/images/games/hades-ii/icons/Hammer_Axe_43.webp",
+      "badge": "Tier 3 / 5",
+      "subtitle": "Rift of Thessaly",
+      "summary": "Starts in Rift of Thessaly. Loadout: Moonstone Axe (Aspect of Nergal). Arcana (14): The Wayward Son, The Huntress, Eternity, The Moon, Persistence, The Messenger, Death, The Centaur, Origination, The Artificer, Excellence, The Queen, Strength, Divinity.",
+      "tags": [
+        "Difficulty 3/5",
+        "Moonstone Axe"
+      ],
+      "filterGroup": "Difficulty 3"
+    },
+    {
+      "slug": "trial-of-the-moon",
+      "name": "Trial of the Moon",
+      "icon": "/images/games/hades-ii/icons/Hammer_Axe_41.webp",
+      "badge": "Tier 2 / 5",
+      "subtitle": "Erebus",
+      "summary": "Starts in Erebus. Loadout: Moonstone Axe (Aspect of Charon). Arcana (10): The Sorceress, The Huntress, Eternity, The Moon, The Furies, Persistence, The Messenger, The Unseen, Death, The Centaur.",
+      "tags": [
+        "Difficulty 2/5",
+        "Moonstone Axe"
+      ],
+      "filterGroup": "Difficulty 2"
+    },
+    {
+      "slug": "trial-of-the-outcast",
+      "name": "Trial of the Outcast",
+      "icon": "/images/games/hades-ii/icons/Hammer_Lob_16.webp",
+      "badge": "Tier 3 / 5",
+      "subtitle": "Erebus",
+      "summary": "Starts in Erebus. Loadout: Argent Skull (Aspect of Hel). Arcana (12): The Sorceress, The Huntress, Eternity, The Moon, The Furies, Persistence, The Unseen, Night, Death, The Centaur, Origination, The Champions.",
+      "tags": [
+        "Difficulty 3/5",
+        "Argent Skull"
+      ],
+      "filterGroup": "Difficulty 3"
+    },
+    {
+      "slug": "trial-of-the-supreme",
+      "name": "Trial of the Supreme",
+      "icon": "/images/games/hades-ii/icons/Hammer_Suit_16.webp",
+      "badge": "Tier 3 / 5",
+      "subtitle": "Mount Olympus",
+      "summary": "Starts in Mount Olympus. Loadout: Black Coat (Aspect of Shiva). Arcana (14): The Sorceress, The Wayward Son, The Huntress, Eternity, The Moon, The Furies, Death, The Centaur, Origination, The Lovers, Excellence, The Queen, Strength, Divinity.",
+      "tags": [
+        "Difficulty 3/5",
+        "Black Coat"
+      ],
+      "filterGroup": "Difficulty 3"
+    },
+    {
+      "slug": "trial-of-thunder",
+      "name": "Trial of Thunder",
+      "icon": "/images/games/hades-ii/icons/Hammer_Torch_39.webp",
+      "badge": "Tier 1 / 5",
+      "subtitle": "Erebus",
+      "summary": "Starts in Erebus. Loadout: Umbral Flames (Aspect of Melinoë). Arcana (7): The Sorceress, Eternity, The Moon, Persistence, The Unseen, Death, The Centaur.",
+      "tags": [
+        "Difficulty 1/5",
+        "Umbral Flames"
+      ],
+      "filterGroup": "Difficulty 1"
+    },
+    {
+      "slug": "trial-of-vengeance",
+      "name": "Trial of Vengeance",
+      "icon": "/images/games/hades-ii/icons/Hammer_Lob_13.webp",
+      "badge": "Tier 1 / 5",
+      "subtitle": "City of Ephyra",
+      "summary": "Starts in City of Ephyra. Loadout: Argent Skull (Aspect of Melinoë). Arcana (5): The Wayward Son, The Furies, Persistence, The Messenger, Death.",
+      "tags": [
+        "Difficulty 1/5",
+        "Argent Skull"
+      ],
+      "filterGroup": "Difficulty 1"
+    },
+    {
+      "slug": "trial-of-vigor",
+      "name": "Trial of Vigor",
+      "icon": "/images/games/hades-ii/icons/Hammer_Staff_41.webp",
+      "badge": "Tier 2 / 5",
+      "subtitle": "Oceanus",
+      "summary": "Starts in Oceanus. Loadout: Witch's Staff (Aspect of Momus). Arcana (9): The Sorceress, The Wayward Son, The Huntress, The Moon, Persistence, The Unseen, Death, Origination, The Queen.",
+      "tags": [
+        "Difficulty 2/5",
+        "Witch's Staff"
+      ],
+      "filterGroup": "Difficulty 2"
+    }
+  ]
+}

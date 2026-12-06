@@ -1,0 +1,108 @@
+{
+  "game": "hades-ii",
+  "version": "138174",
+  "category": "hexes",
+  "label": "Hexes & Path of Stars",
+  "count": 9,
+  "entities": [
+    {
+      "slug": "dark-side",
+      "name": "Dark Side",
+      "icon": "/images/games/hades-ii/icons/Boon_Selene_34.webp",
+      "badge": "Selene Hex",
+      "subtitle": "Tracked stat: Ready After",
+      "summary": "Ready After: 5s. 11 Path of Stars upgrades. Upgrades: Focus, Bloodthirst, Tension, Growth, Dominion, Savagery, Splendor, Resonance, Horror, Sanctity, Allure of Aphrodite.",
+      "tags": [
+        "11 Star Upgrades"
+      ]
+    },
+    {
+      "slug": "lunar-ray",
+      "name": "Lunar Ray",
+      "icon": "/images/games/hades-ii/icons/Boon_Selene_29.webp",
+      "badge": "Selene Hex",
+      "subtitle": "Tracked stat: Ready After",
+      "summary": "Duration: 2s. 12 Path of Stars upgrades. Upgrades: Purpose, Growth, Intensity, Bearing, Dispersion, Overflow, Exodus, Obstinance, Contact, Trinity, Prominence, Shine of Apollo.",
+      "tags": [
+        "12 Star Upgrades"
+      ]
+    },
+    {
+      "slug": "moon-water",
+      "name": "Moon Water",
+      "icon": "/images/games/hades-ii/icons/Boon_Selene_31.webp",
+      "badge": "Selene Hex",
+      "subtitle": "Tracked stat: Ready After",
+      "summary": "Uses: 3. 12 Path of Stars upgrades. Upgrades: Purity, Abundance, Vigor, Fortune, Zeal, Radiance, Conservation, Panacea, Clarity, Tribulation, Saturation, Pride of Poseidon.",
+      "tags": [
+        "12 Star Upgrades"
+      ]
+    },
+    {
+      "slug": "night-bloom",
+      "name": "Night Bloom",
+      "icon": "/images/games/hades-ii/icons/Boon_Selene_32.webp",
+      "badge": "Selene Hex",
+      "subtitle": "Tracked stat: Ready After",
+      "summary": "Duration: 12s · Max Summons: 1. 11 Path of Stars upgrades. Upgrades: Purpose, Growth, Preparation, Devotion, Rigor, Confluence, Servitude, Retaliation, Nurture of Hera, Selflessness, Eruption.",
+      "tags": [
+        "11 Star Upgrades"
+      ]
+    },
+    {
+      "slug": "phase-shift",
+      "name": "Phase Shift",
+      "icon": "/images/games/hades-ii/icons/Boon_Selene_27.webp",
+      "badge": "Selene Hex",
+      "subtitle": "Tracked stat: Ready After",
+      "summary": "Ready After: 4s. 11 Path of Stars upgrades. Upgrades: Preparation, Growth, Patience, Steadfastness, Purification, Alacrity, Contingency, Accumulation, Precision, Stillness, Squall of Demeter.",
+      "tags": [
+        "11 Star Upgrades"
+      ]
+    },
+    {
+      "slug": "sky-fall",
+      "name": "Sky Fall",
+      "icon": "/images/games/hades-ii/icons/Boon_Selene_110.webp",
+      "badge": "Selene Hex",
+      "subtitle": "Tracked stat: Ready After",
+      "summary": "Vulnerability: +50% · Vulnerability Duration: 8s. 10 Path of Stars upgrades. Upgrades: Growth, Omen, Sting, Brilliance, Ferocity, Calm, Ambition, Lance of Ares, Prism, Cascade.",
+      "tags": [
+        "10 Star Upgrades"
+      ]
+    },
+    {
+      "slug": "total-eclipse",
+      "name": "Total Eclipse",
+      "icon": "/images/games/hades-ii/icons/Boon_Selene_33.webp",
+      "badge": "Selene Hex",
+      "subtitle": "Tracked stat: Ready After",
+      "summary": "Damage: 1,000 · Detonation Delay: 4s. 12 Path of Stars upgrades. Upgrades: Purpose, Preparation, Vastness, Magnitude, Softness, Numbness, Fragmentation, Consequence, Eminence, Devastation, Excess, Hearth of Hestia.",
+      "tags": [
+        "12 Star Upgrades"
+      ]
+    },
+    {
+      "slug": "twilight-curse",
+      "name": "Twilight Curse",
+      "icon": "/images/games/hades-ii/icons/Boon_Selene_28.webp",
+      "badge": "Selene Hex",
+      "subtitle": "Tracked stat: Ready After",
+      "summary": "Ready After: 4s. 12 Path of Stars upgrades. Upgrades: Purpose, Growth, Humility, Exposure, Ambition, Extinction, Spread, Orchestration, Decline, Sustenance, Infection, Temper of Zeus.",
+      "tags": [
+        "12 Star Upgrades"
+      ]
+    },
+    {
+      "slug": "wolf-howl",
+      "name": "Wolf Howl",
+      "icon": "/images/games/hades-ii/icons/Boon_Selene_30.webp",
+      "badge": "Selene Hex",
+      "subtitle": "Tracked stat: Ready After",
+      "summary": "Damage: 200. 11 Path of Stars upgrades. Upgrades: Growth, Instinct, Hunger, Urgency, Duality, Vicinity, Lethality, Tremor, Tenacity, Brutality, Hand of Hephaestus.",
+      "tags": [
+        "11 Star Upgrades"
+      ]
+    }
+  ]
+}

@@ -5,6 +5,7 @@ import { articleLibraries, findLibrary } from '@/lib/game-articles';
 import { gameLibraries } from '@/lib/game-catalog';
 import { siteUrl } from '@/lib/repo-guide-pages';
 import { WanderburgHub } from '@/components/game-wiki/wanderburg-hub';
+import { HadesIIHub } from '@/components/game-wiki/hades-ii-hub';
 type Props = { params: Promise<{ game: string }> };
 export function generateStaticParams() {
   return articleLibraries.map((g) => ({ game: g.slug }));
@@ -37,6 +38,7 @@ export default async function GamePage({ params }: Props) {
   const g = findLibrary((await params).game);
   if (!g) notFound();
   if (g.slug === 'wanderburg') return <WanderburgHub />;
+  if (g.slug === 'hades-ii') return <HadesIIHub library={g} />;
   const sections = [...new Set(g.articles.map((a) => a.category))].map(
     (c, i) => ({
       id: 'category-' + i,

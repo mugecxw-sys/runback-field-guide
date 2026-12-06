@@ -1,0 +1,1177 @@
+{
+  "game": "hades-ii",
+  "version": "138174",
+  "category": "enemies",
+  "label": "Enemies",
+  "count": 90,
+  "entities": [
+    {
+      "slug": "anchor",
+      "name": "Anchor",
+      "icon": "/images/games/hades-ii/icons/Codex_DeadSeaSwab.webp",
+      "badge": "Surface",
+      "subtitle": "Surface Route Enemy",
+      "summary": "Base Max Health: 1,030. Codex enemy encountered on the Surface route.",
+      "tags": [
+        "1,030 HP",
+        "Surface"
+      ],
+      "filterGroup": "Surface"
+    },
+    {
+      "slug": "auto-forcer",
+      "name": "Auto-Forcer",
+      "icon": "/images/games/hades-ii/icons/Codex_AutomatonEnforcer.webp",
+      "badge": "Surface",
+      "subtitle": "Surface Route Enemy",
+      "summary": "Base Max Health: 1,350. Codex enemy encountered on the Surface route.",
+      "tags": [
+        "1,350 HP",
+        "Surface"
+      ],
+      "filterGroup": "Surface"
+    },
+    {
+      "slug": "auto-seeker",
+      "name": "Auto-Seeker",
+      "icon": "/images/games/hades-ii/icons/Codex_SentryBot.webp",
+      "badge": "Surface",
+      "subtitle": "Surface Route Enemy",
+      "summary": "Base Max Health: 470. Codex enemy encountered on the Surface route.",
+      "tags": [
+        "470 HP",
+        "Surface"
+      ],
+      "filterGroup": "Surface"
+    },
+    {
+      "slug": "auto-watcher",
+      "name": "Auto-Watcher",
+      "icon": "/images/games/hades-ii/icons/Codex_AutomatonBeamer.webp",
+      "badge": "Surface",
+      "subtitle": "Surface Route Enemy",
+      "summary": "Base Max Health: 1,250. Codex enemy encountered on the Surface route.",
+      "tags": [
+        "1,250 HP",
+        "Surface"
+      ],
+      "filterGroup": "Surface"
+    },
+    {
+      "slug": "bawlder",
+      "name": "Bawlder",
+      "icon": "/images/games/hades-ii/icons/Codex_DespairElemental.webp",
+      "badge": "Underworld",
+      "subtitle": "Underworld Route Enemy",
+      "summary": "Base Max Health: 440. Codex enemy encountered on the Underworld route.",
+      "tags": [
+        "440 HP",
+        "Underworld"
+      ],
+      "filterGroup": "Underworld"
+    },
+    {
+      "slug": "blasket",
+      "name": "Blasket",
+      "icon": "/images/games/hades-ii/icons/Codex_Mage2.webp",
+      "badge": "Surface",
+      "subtitle": "Surface Route Enemy",
+      "summary": "Base Max Health: 415. Codex enemy encountered on the Surface route.",
+      "tags": [
+        "415 HP",
+        "Surface"
+      ],
+      "filterGroup": "Surface"
+    },
+    {
+      "slug": "blight-shade",
+      "name": "Blight-Shade",
+      "icon": "/images/games/hades-ii/icons/Codex_CorruptedShadeS.webp",
+      "badge": "Underworld",
+      "subtitle": "Underworld Route Enemy",
+      "summary": "Base Max Health: 125. Codex enemy encountered on the Underworld route.",
+      "tags": [
+        "125 HP",
+        "Underworld"
+      ],
+      "filterGroup": "Underworld"
+    },
+    {
+      "slug": "bloat-shade",
+      "name": "Bloat-Shade",
+      "icon": "/images/games/hades-ii/icons/Codex_CorruptedShadeL.webp",
+      "badge": "Underworld",
+      "subtitle": "Underworld Route Enemy",
+      "summary": "Base Max Health: 640. Codex enemy encountered on the Underworld route.",
+      "tags": [
+        "640 HP",
+        "Underworld"
+      ],
+      "filterGroup": "Underworld"
+    },
+    {
+      "slug": "blood-shade",
+      "name": "Blood-Shade",
+      "icon": "/images/games/hades-ii/icons/Codex_CorruptedShadeM.webp",
+      "badge": "Underworld",
+      "subtitle": "Underworld Route Enemy",
+      "summary": "Base Max Health: 350. Codex enemy encountered on the Underworld route.",
+      "tags": [
+        "350 HP",
+        "Underworld"
+      ],
+      "filterGroup": "Underworld"
+    },
+    {
+      "slug": "bloodless",
+      "name": "Bloodless",
+      "icon": "/images/games/hades-ii/icons/Codex_BloodlessNaked.webp",
+      "badge": "Underworld",
+      "subtitle": "Underworld Route Enemy",
+      "summary": "Base Max Health: 310. Codex enemy encountered on the Underworld route.",
+      "tags": [
+        "310 HP",
+        "Underworld"
+      ],
+      "filterGroup": "Underworld"
+    },
+    {
+      "slug": "bone-raker",
+      "name": "Bone-Raker",
+      "icon": "/images/games/hades-ii/icons/Codex_BloodlessBerserker.webp",
+      "badge": "Underworld",
+      "subtitle": "Underworld Route Enemy",
+      "summary": "Base Max Health: 400. Codex enemy encountered on the Underworld route.",
+      "tags": [
+        "400 HP",
+        "Underworld"
+      ],
+      "filterGroup": "Underworld"
+    },
+    {
+      "slug": "boozer",
+      "name": "Boozer",
+      "icon": "/images/games/hades-ii/icons/Codex_DeadSeaDrunk.webp",
+      "badge": "Surface",
+      "subtitle": "Surface Route Enemy",
+      "summary": "Base Max Health: 490. Codex enemy encountered on the Surface route.",
+      "tags": [
+        "490 HP",
+        "Surface"
+      ],
+      "filterGroup": "Surface"
+    },
+    {
+      "slug": "bronzebeak",
+      "name": "Bronzebeak",
+      "icon": "/images/games/hades-ii/icons/Codex_Carrion.webp",
+      "badge": "Surface",
+      "subtitle": "Surface Route Enemy",
+      "summary": "Base Max Health: 60. Codex enemy encountered on the Surface route.",
+      "tags": [
+        "60 HP",
+        "Surface"
+      ],
+      "filterGroup": "Surface"
+    },
+    {
+      "slug": "brush-stalker",
+      "name": "Brush-Stalker",
+      "icon": "/images/games/hades-ii/icons/Codex_Treant2.webp",
+      "badge": "Underworld",
+      "subtitle": "Underworld Route Enemy",
+      "summary": "Base Max Health: 850. Codex enemy encountered on the Underworld route.",
+      "tags": [
+        "850 HP",
+        "Underworld"
+      ],
+      "filterGroup": "Underworld"
+    },
+    {
+      "slug": "burn-flinger",
+      "name": "Burn-Flinger",
+      "icon": "/images/games/hades-ii/icons/Codex_BloodlessPitcher.webp",
+      "badge": "Underworld",
+      "subtitle": "Underworld Route Enemy",
+      "summary": "Base Max Health: 350. Codex enemy encountered on the Underworld route.",
+      "tags": [
+        "350 HP",
+        "Underworld"
+      ],
+      "filterGroup": "Underworld"
+    },
+    {
+      "slug": "canine",
+      "name": "Canine",
+      "icon": "/images/games/hades-ii/icons/Codex_LycanSwarmer.webp",
+      "badge": "Underworld",
+      "subtitle": "Underworld Route Enemy",
+      "summary": "Base Max Health: 270. Codex enemy encountered on the Underworld route.",
+      "tags": [
+        "270 HP",
+        "Underworld"
+      ],
+      "filterGroup": "Underworld"
+    },
+    {
+      "slug": "casket",
+      "name": "Casket",
+      "icon": "/images/games/hades-ii/icons/Codex_Mage.webp",
+      "badge": "Underworld",
+      "subtitle": "Underworld Route Enemy",
+      "summary": "Base Max Health: 80. Codex enemy encountered on the Underworld route.",
+      "tags": [
+        "80 HP",
+        "Underworld"
+      ],
+      "filterGroup": "Underworld"
+    },
+    {
+      "slug": "crawler",
+      "name": "Crawler",
+      "icon": "/images/games/hades-ii/icons/Codex_Crawler.webp",
+      "badge": "Underworld",
+      "subtitle": "Underworld Route Enemy",
+      "summary": "Base Max Health: 1. Codex enemy encountered on the Underworld route.",
+      "tags": [
+        "1 HP",
+        "Underworld"
+      ],
+      "filterGroup": "Underworld"
+    },
+    {
+      "slug": "cutthroat",
+      "name": "Cutthroat",
+      "icon": "/images/games/hades-ii/icons/Codex_ZombieAssassin.webp",
+      "badge": "Surface",
+      "subtitle": "Surface Route Enemy",
+      "summary": "Base Max Health: 230. Codex enemy encountered on the Surface route.",
+      "tags": [
+        "230 HP",
+        "Surface"
+      ],
+      "filterGroup": "Surface"
+    },
+    {
+      "slug": "deep-serpent",
+      "name": "Deep Serpent",
+      "icon": "/images/games/hades-ii/icons/Codex_WaterUnitMiniBoss.webp",
+      "badge": "Underworld",
+      "subtitle": "Underworld Route Enemy",
+      "summary": "Base Max Health: 700. Codex enemy encountered on the Underworld route.",
+      "tags": [
+        "700 HP",
+        "Underworld"
+      ],
+      "filterGroup": "Underworld"
+    },
+    {
+      "slug": "dread-wailer",
+      "name": "Dread-Wailer",
+      "icon": "/images/games/hades-ii/icons/Codex_Screamer2.webp",
+      "badge": "Underworld",
+      "subtitle": "Underworld Route Enemy",
+      "summary": "Base Max Health: 1,100. Codex enemy encountered on the Underworld route.",
+      "tags": [
+        "1,100 HP",
+        "Underworld"
+      ],
+      "filterGroup": "Underworld"
+    },
+    {
+      "slug": "droplet",
+      "name": "Droplet",
+      "icon": "/images/games/hades-ii/icons/Codex_WaterElemental.webp",
+      "badge": "Surface",
+      "subtitle": "Surface Route Enemy",
+      "summary": "Base Max Health: 105. Codex enemy encountered on the Surface route.",
+      "tags": [
+        "105 HP",
+        "Surface"
+      ],
+      "filterGroup": "Surface"
+    },
+    {
+      "slug": "eidolon",
+      "name": "Eidolon",
+      "icon": "/images/games/hades-ii/icons/Codex_Mudman.webp",
+      "badge": "Surface",
+      "subtitle": "Surface Route Enemy",
+      "summary": "Base Max Health: 330. Codex enemy encountered on the Surface route.",
+      "tags": [
+        "330 HP",
+        "Surface"
+      ],
+      "filterGroup": "Surface"
+    },
+    {
+      "slug": "erymanthian-boar",
+      "name": "Erymanthian Boar",
+      "icon": "/images/games/hades-ii/icons/Codex_Boar.webp",
+      "badge": "Surface",
+      "subtitle": "Surface Route Enemy",
+      "summary": "Base Max Health: 5,000. Codex enemy encountered on the Surface route.",
+      "tags": [
+        "5,000 HP",
+        "Surface"
+      ],
+      "filterGroup": "Surface"
+    },
+    {
+      "slug": "eyesore",
+      "name": "Eyesore",
+      "icon": "/images/games/hades-ii/icons/Codex_MatiTyphon.webp",
+      "badge": "Surface",
+      "subtitle": "Surface Route Enemy",
+      "summary": "Base Max Health: 1,510. Codex enemy encountered on the Surface route.",
+      "tags": [
+        "1,510 HP",
+        "Surface"
+      ],
+      "filterGroup": "Surface"
+    },
+    {
+      "slug": "goldwraith",
+      "name": "Goldwraith",
+      "icon": "/images/games/hades-ii/icons/Codex_GoldElemental.webp",
+      "badge": "Underworld",
+      "subtitle": "Underworld Route Enemy",
+      "summary": "Base Max Health: 510. Codex enemy encountered on the Underworld route.",
+      "tags": [
+        "510 HP",
+        "Underworld"
+      ],
+      "filterGroup": "Underworld"
+    },
+    {
+      "slug": "goldwrath",
+      "name": "Goldwrath",
+      "icon": "/images/games/hades-ii/icons/Codex_GoldElementalMiniBoss.webp",
+      "badge": "Underworld",
+      "subtitle": "Underworld Route Enemy",
+      "summary": "Base Max Health: 3,100. Codex enemy encountered on the Underworld route.",
+      "tags": [
+        "3,100 HP",
+        "Underworld"
+      ],
+      "filterGroup": "Underworld"
+    },
+    {
+      "slug": "harpy-raptor",
+      "name": "Harpy Raptor",
+      "icon": "/images/games/hades-ii/icons/Codex_HarpyDropper.webp",
+      "badge": "Surface",
+      "subtitle": "Surface Route Enemy",
+      "summary": "Base Max Health: 890. Codex enemy encountered on the Surface route.",
+      "tags": [
+        "890 HP",
+        "Surface"
+      ],
+      "filterGroup": "Surface"
+    },
+    {
+      "slug": "harpy-talon",
+      "name": "Harpy Talon",
+      "icon": "/images/games/hades-ii/icons/Codex_HarpyTalonCutter.webp",
+      "badge": "Surface",
+      "subtitle": "Surface Route Enemy",
+      "summary": "Base Max Health: 875. Codex enemy encountered on the Surface route.",
+      "tags": [
+        "875 HP",
+        "Surface"
+      ],
+      "filterGroup": "Surface"
+    },
+    {
+      "slug": "headstone",
+      "name": "Headstone",
+      "icon": "/images/games/hades-ii/icons/Codex_EarthElementalTyphon.webp",
+      "badge": "Surface",
+      "subtitle": "Surface Route Enemy",
+      "summary": "Base Max Health: 900. Codex enemy encountered on the Surface route.",
+      "tags": [
+        "900 HP",
+        "Surface"
+      ],
+      "filterGroup": "Surface"
+    },
+    {
+      "slug": "hellifish",
+      "name": "Hellifish",
+      "icon": "/images/games/hades-ii/icons/Codex_OctoFishMiniboss.webp",
+      "badge": "Underworld",
+      "subtitle": "Underworld Route Enemy",
+      "summary": "Base Max Health: 500. Codex enemy encountered on the Underworld route.",
+      "tags": [
+        "500 HP",
+        "Underworld"
+      ],
+      "filterGroup": "Underworld"
+    },
+    {
+      "slug": "hippo",
+      "name": "Hippo",
+      "icon": "/images/games/hades-ii/icons/Codex_FishmanRanged.webp",
+      "badge": "Underworld",
+      "subtitle": "Underworld Route Enemy",
+      "summary": "Base Max Health: 390. Codex enemy encountered on the Underworld route.",
+      "tags": [
+        "390 HP",
+        "Underworld"
+      ],
+      "filterGroup": "Underworld"
+    },
+    {
+      "slug": "holeheart",
+      "name": "Holeheart",
+      "icon": "/images/games/hades-ii/icons/Codex_Lovesick.webp",
+      "badge": "Underworld",
+      "subtitle": "Underworld Route Enemy",
+      "summary": "Base Max Health: 400. Codex enemy encountered on the Underworld route.",
+      "tags": [
+        "400 HP",
+        "Underworld"
+      ],
+      "filterGroup": "Underworld"
+    },
+    {
+      "slug": "horror",
+      "name": "Horror",
+      "icon": "/images/games/hades-ii/icons/Codex_TyphonBrute.webp",
+      "badge": "Surface",
+      "subtitle": "Surface Route Enemy",
+      "summary": "Base Max Health: 2,800. Codex enemy encountered on the Surface route.",
+      "tags": [
+        "2,800 HP",
+        "Surface"
+      ],
+      "filterGroup": "Surface"
+    },
+    {
+      "slug": "inferno-bomber",
+      "name": "Inferno-Bomber",
+      "icon": "/images/games/hades-ii/icons/Codex_BloodlessGrenadier.webp",
+      "badge": "Underworld",
+      "subtitle": "Underworld Route Enemy",
+      "summary": "Base Max Health: 500. Codex enemy encountered on the Underworld route.",
+      "tags": [
+        "500 HP",
+        "Underworld"
+      ],
+      "filterGroup": "Underworld"
+    },
+    {
+      "slug": "king-vermin",
+      "name": "King Vermin",
+      "icon": "/images/games/hades-ii/icons/Codex_CrawlerMiniBoss.webp",
+      "badge": "Underworld",
+      "subtitle": "Underworld Route Enemy",
+      "summary": "Codex enemy encountered on the Underworld route.",
+      "tags": [
+        "Underworld"
+      ],
+      "filterGroup": "Underworld"
+    },
+    {
+      "slug": "lamia",
+      "name": "Lamia",
+      "icon": "/images/games/hades-ii/icons/Codex_Lamia.webp",
+      "badge": "Underworld",
+      "subtitle": "Underworld Route Enemy",
+      "summary": "Base Max Health: 480. Codex enemy encountered on the Underworld route.",
+      "tags": [
+        "480 HP",
+        "Underworld"
+      ],
+      "filterGroup": "Underworld"
+    },
+    {
+      "slug": "land-dracon",
+      "name": "Land-Dracon",
+      "icon": "/images/games/hades-ii/icons/Codex_DragonBurrowerTyphon.webp",
+      "badge": "Surface",
+      "subtitle": "Surface Route Enemy",
+      "summary": "Base Max Health: 600. Codex enemy encountered on the Surface route.",
+      "tags": [
+        "600 HP",
+        "Surface"
+      ],
+      "filterGroup": "Surface"
+    },
+    {
+      "slug": "lanthorn",
+      "name": "Lanthorn",
+      "icon": "/images/games/hades-ii/icons/Codex_Wisp.webp",
+      "badge": "Underworld",
+      "subtitle": "Underworld Route Enemy",
+      "summary": "Base Max Health: 90. Codex enemy encountered on the Underworld route.",
+      "tags": [
+        "90 HP",
+        "Underworld"
+      ],
+      "filterGroup": "Underworld"
+    },
+    {
+      "slug": "lubber",
+      "name": "Lubber",
+      "icon": "/images/games/hades-ii/icons/Codex_ZombieHeavyRanged.webp",
+      "badge": "Surface",
+      "subtitle": "Surface Route Enemy",
+      "summary": "Base Max Health: 440. Codex enemy encountered on the Surface route.",
+      "tags": [
+        "440 HP",
+        "Surface"
+      ],
+      "filterGroup": "Surface"
+    },
+    {
+      "slug": "lurker",
+      "name": "Lurker",
+      "icon": "/images/games/hades-ii/icons/Codex_FishmanMelee.webp",
+      "badge": "Underworld",
+      "subtitle": "Underworld Route Enemy",
+      "summary": "Base Max Health: 615. Codex enemy encountered on the Underworld route.",
+      "tags": [
+        "615 HP",
+        "Underworld"
+      ],
+      "filterGroup": "Underworld"
+    },
+    {
+      "slug": "lycaon",
+      "name": "Lycaon",
+      "icon": "/images/games/hades-ii/icons/Codex_Lycanthrope.webp",
+      "badge": "Underworld",
+      "subtitle": "Underworld Route Enemy",
+      "summary": "Base Max Health: 890. Codex enemy encountered on the Underworld route.",
+      "tags": [
+        "890 HP",
+        "Underworld"
+      ],
+      "filterGroup": "Underworld"
+    },
+    {
+      "slug": "master-slicer",
+      "name": "Master-Slicer",
+      "icon": "/images/games/hades-ii/icons/Codex_ZombieAssassinMiniBoss.webp",
+      "badge": "Underworld",
+      "subtitle": "Underworld Route Enemy",
+      "summary": "Base Max Health: 1,615. Codex enemy encountered on the Underworld route.",
+      "tags": [
+        "1,615 HP",
+        "Underworld"
+      ],
+      "filterGroup": "Underworld"
+    },
+    {
+      "slug": "mega-dracon",
+      "name": "Mega-Dracon",
+      "icon": "/images/games/hades-ii/icons/Codex_DragonMiniboss.webp",
+      "badge": "Surface",
+      "subtitle": "Surface Route Enemy",
+      "summary": "Base Max Health: 3,850. Codex enemy encountered on the Surface route.",
+      "tags": [
+        "3,850 HP",
+        "Surface"
+      ],
+      "filterGroup": "Surface"
+    },
+    {
+      "slug": "mourner",
+      "name": "Mourner",
+      "icon": "/images/games/hades-ii/icons/Codex_Mourner.webp",
+      "badge": "Underworld",
+      "subtitle": "Underworld Route Enemy",
+      "summary": "Base Max Health: 855. Codex enemy encountered on the Underworld route.",
+      "tags": [
+        "855 HP",
+        "Underworld"
+      ],
+      "filterGroup": "Underworld"
+    },
+    {
+      "slug": "numbskull",
+      "name": "Numbskull",
+      "icon": "/images/games/hades-ii/icons/Codex_Swarmer.webp",
+      "badge": "Underworld",
+      "subtitle": "Underworld Route Enemy",
+      "summary": "Base Max Health: 30. Codex enemy encountered on the Underworld route.",
+      "tags": [
+        "30 HP",
+        "Underworld"
+      ],
+      "filterGroup": "Underworld"
+    },
+    {
+      "slug": "phantom",
+      "name": "Phantom",
+      "icon": "/images/games/hades-ii/icons/Codex_Vampire.webp",
+      "badge": "Underworld",
+      "subtitle": "Underworld Route Enemy",
+      "summary": "Base Max Health: 5,100. Codex enemy encountered on the Underworld route.",
+      "tags": [
+        "5,100 HP",
+        "Underworld"
+      ],
+      "filterGroup": "Underworld"
+    },
+    {
+      "slug": "pinhead",
+      "name": "Pinhead",
+      "icon": "/images/games/hades-ii/icons/Codex_FishmanSwarmer.webp",
+      "badge": "Underworld",
+      "subtitle": "Underworld Route Enemy",
+      "summary": "Base Max Health: 65. Codex enemy encountered on the Underworld route.",
+      "tags": [
+        "65 HP",
+        "Underworld"
+      ],
+      "filterGroup": "Underworld"
+    },
+    {
+      "slug": "polyp",
+      "name": "Polyp",
+      "icon": "/images/games/hades-ii/icons/Codex_TyphonSimple.webp",
+      "badge": "Surface",
+      "subtitle": "Surface Route Enemy",
+      "summary": "Base Max Health: 250. Codex enemy encountered on the Surface route.",
+      "tags": [
+        "250 HP",
+        "Surface"
+      ],
+      "filterGroup": "Surface"
+    },
+    {
+      "slug": "queen-lamia",
+      "name": "Queen Lamia",
+      "icon": "/images/games/hades-ii/icons/Codex_LamiaMiniBoss.webp",
+      "badge": "Underworld",
+      "subtitle": "Underworld Route Enemy",
+      "summary": "Codex enemy encountered on the Underworld route.",
+      "tags": [
+        "Underworld"
+      ],
+      "filterGroup": "Underworld"
+    },
+    {
+      "slug": "root-stalker",
+      "name": "Root-Stalker",
+      "icon": "/images/games/hades-ii/icons/Codex_Treant.webp",
+      "badge": "Underworld",
+      "subtitle": "Underworld Route Enemy",
+      "summary": "Base Max Health: 450. Codex enemy encountered on the Underworld route.",
+      "tags": [
+        "450 HP",
+        "Underworld"
+      ],
+      "filterGroup": "Underworld"
+    },
+    {
+      "slug": "sandskull",
+      "name": "Sandskull",
+      "icon": "/images/games/hades-ii/icons/Codex_SwarmerClockwork.webp",
+      "badge": "Underworld",
+      "subtitle": "Underworld Route Enemy",
+      "summary": "Base Max Health: 225. Codex enemy encountered on the Underworld route.",
+      "tags": [
+        "225 HP",
+        "Underworld"
+      ],
+      "filterGroup": "Underworld"
+    },
+    {
+      "slug": "satyr-champion",
+      "name": "Satyr Champion",
+      "icon": "/images/games/hades-ii/icons/Codex_SatyrCrossbow.webp",
+      "badge": "Surface",
+      "subtitle": "Surface Route Enemy",
+      "summary": "Base Max Health: 600. Codex enemy encountered on the Surface route.",
+      "tags": [
+        "600 HP",
+        "Surface"
+      ],
+      "filterGroup": "Surface"
+    },
+    {
+      "slug": "satyr-goldpike",
+      "name": "Satyr Goldpike",
+      "icon": "/images/games/hades-ii/icons/Codex_SatyrLancer2.webp",
+      "badge": "Surface",
+      "subtitle": "Surface Route Enemy",
+      "summary": "Base Max Health: 1,090. Codex enemy encountered on the Surface route.",
+      "tags": [
+        "1,090 HP",
+        "Surface"
+      ],
+      "filterGroup": "Surface"
+    },
+    {
+      "slug": "satyr-hoplite",
+      "name": "Satyr Hoplite",
+      "icon": "/images/games/hades-ii/icons/Codex_SatyrLancer.webp",
+      "badge": "Underworld",
+      "subtitle": "Underworld Route Enemy",
+      "summary": "Base Max Health: 990. Codex enemy encountered on the Underworld route.",
+      "tags": [
+        "990 HP",
+        "Underworld"
+      ],
+      "filterGroup": "Underworld"
+    },
+    {
+      "slug": "satyr-raider",
+      "name": "Satyr Raider",
+      "icon": "/images/games/hades-ii/icons/Codex_SatyrCrossbow2.webp",
+      "badge": "Surface",
+      "subtitle": "Surface Route Enemy",
+      "summary": "Base Max Health: 750. Codex enemy encountered on the Surface route.",
+      "tags": [
+        "750 HP",
+        "Surface"
+      ],
+      "filterGroup": "Surface"
+    },
+    {
+      "slug": "satyr-sapper",
+      "name": "Satyr Sapper",
+      "icon": "/images/games/hades-ii/icons/Codex_SatyrSapper.webp",
+      "badge": "Surface",
+      "subtitle": "Surface Route Enemy",
+      "summary": "Base Max Health: 1,530. Codex enemy encountered on the Surface route.",
+      "tags": [
+        "1,530 HP",
+        "Surface"
+      ],
+      "filterGroup": "Surface"
+    },
+    {
+      "slug": "satyr-supplicant",
+      "name": "Satyr Supplicant",
+      "icon": "/images/games/hades-ii/icons/Codex_SatyrCultist.webp",
+      "badge": "Underworld",
+      "subtitle": "Underworld Route Enemy",
+      "summary": "Base Max Health: 630. Codex enemy encountered on the Underworld route.",
+      "tags": [
+        "630 HP",
+        "Underworld"
+      ],
+      "filterGroup": "Underworld"
+    },
+    {
+      "slug": "satyr-vierophant",
+      "name": "Satyr Vierophant",
+      "icon": "/images/games/hades-ii/icons/Codex_SatyrRatCatcher.webp",
+      "badge": "Underworld",
+      "subtitle": "Underworld Route Enemy",
+      "summary": "Base Max Health: 1,000. Codex enemy encountered on the Underworld route.",
+      "tags": [
+        "1,000 HP",
+        "Underworld"
+      ],
+      "filterGroup": "Underworld"
+    },
+    {
+      "slug": "sea-serpent",
+      "name": "Sea-Serpent",
+      "icon": "/images/games/hades-ii/icons/Codex_WaterUnit.webp",
+      "badge": "Underworld",
+      "subtitle": "Underworld Route Enemy",
+      "summary": "Base Max Health: 250. Codex enemy encountered on the Underworld route.",
+      "tags": [
+        "250 HP",
+        "Underworld"
+      ],
+      "filterGroup": "Underworld"
+    },
+    {
+      "slug": "sea-shambler",
+      "name": "Sea-Shambler",
+      "icon": "/images/games/hades-ii/icons/Codex_ZombieCrewman.webp",
+      "badge": "Surface",
+      "subtitle": "Surface Route Enemy",
+      "summary": "Codex enemy encountered on the Surface route.",
+      "tags": [
+        "Surface"
+      ],
+      "filterGroup": "Surface"
+    },
+    {
+      "slug": "seesword",
+      "name": "Seesword",
+      "icon": "/images/games/hades-ii/icons/Codex_Scimiterror.webp",
+      "badge": "Surface",
+      "subtitle": "Surface Route Enemy",
+      "summary": "Base Max Health: 260. Codex enemy encountered on the Surface route.",
+      "tags": [
+        "260 HP",
+        "Surface"
+      ],
+      "filterGroup": "Surface"
+    },
+    {
+      "slug": "shadow-spiller",
+      "name": "Shadow-Spiller",
+      "icon": "/images/games/hades-ii/icons/Codex_FogEmitter.webp",
+      "badge": "Underworld",
+      "subtitle": "Underworld Route Enemy",
+      "summary": "Base Max Health: 290. Codex enemy encountered on the Underworld route.",
+      "tags": [
+        "290 HP",
+        "Underworld"
+      ],
+      "filterGroup": "Underworld"
+    },
+    {
+      "slug": "shambler",
+      "name": "Shambler",
+      "icon": "/images/games/hades-ii/icons/Codex_Zombie.webp",
+      "badge": "Surface",
+      "subtitle": "Surface Route Enemy",
+      "summary": "Codex enemy encountered on the Surface route.",
+      "tags": [
+        "Surface"
+      ],
+      "filterGroup": "Surface"
+    },
+    {
+      "slug": "shellback",
+      "name": "Shellback",
+      "icon": "/images/games/hades-ii/icons/Codex_Turtle.webp",
+      "badge": "Underworld",
+      "subtitle": "Underworld Route Enemy",
+      "summary": "Base Max Health: 240. Codex enemy encountered on the Underworld route.",
+      "tags": [
+        "240 HP",
+        "Underworld"
+      ],
+      "filterGroup": "Underworld"
+    },
+    {
+      "slug": "sister-of-the-dead",
+      "name": "Sister of the Dead",
+      "icon": "/images/games/hades-ii/icons/Codex_LightRanged.webp",
+      "badge": "Underworld",
+      "subtitle": "Underworld Route Enemy",
+      "summary": "Base Max Health: 70. Codex enemy encountered on the Underworld route.",
+      "tags": [
+        "70 HP",
+        "Underworld"
+      ],
+      "filterGroup": "Underworld"
+    },
+    {
+      "slug": "sky-dracon",
+      "name": "Sky-Dracon",
+      "icon": "/images/games/hades-ii/icons/Codex_Dragon.webp",
+      "badge": "Surface",
+      "subtitle": "Surface Route Enemy",
+      "summary": "Base Max Health: 1,450. Codex enemy encountered on the Surface route.",
+      "tags": [
+        "1,450 HP",
+        "Surface"
+      ],
+      "filterGroup": "Surface"
+    },
+    {
+      "slug": "slam-dancer",
+      "name": "Slam-Dancer",
+      "icon": "/images/games/hades-ii/icons/Codex_BloodlessSelfDestruct.webp",
+      "badge": "Underworld",
+      "subtitle": "Underworld Route Enemy",
+      "summary": "Base Max Health: 500. Codex enemy encountered on the Underworld route.",
+      "tags": [
+        "500 HP",
+        "Underworld"
+      ],
+      "filterGroup": "Underworld"
+    },
+    {
+      "slug": "smacker",
+      "name": "Smacker",
+      "icon": "/images/games/hades-ii/icons/Codex_BrokenHearted.webp",
+      "badge": "Underworld",
+      "subtitle": "Underworld Route Enemy",
+      "summary": "Base Max Health: 280. Codex enemy encountered on the Underworld route.",
+      "tags": [
+        "280 HP",
+        "Underworld"
+      ],
+      "filterGroup": "Underworld"
+    },
+    {
+      "slug": "snow-shambler",
+      "name": "Snow-Shambler",
+      "icon": "/images/games/hades-ii/icons/Codex_ZombieOlympus.webp",
+      "badge": "Surface",
+      "subtitle": "Surface Route Enemy",
+      "summary": "Codex enemy encountered on the Surface route.",
+      "tags": [
+        "Surface"
+      ],
+      "filterGroup": "Surface"
+    },
+    {
+      "slug": "sop-spindle",
+      "name": "Sop-Spindle",
+      "icon": "/images/games/hades-ii/icons/Codex_Radiator2.webp",
+      "badge": "Underworld",
+      "subtitle": "Underworld Route Enemy",
+      "summary": "Base Max Health: 120. Codex enemy encountered on the Underworld route.",
+      "tags": [
+        "120 HP",
+        "Underworld"
+      ],
+      "filterGroup": "Underworld"
+    },
+    {
+      "slug": "sorrow-spiller",
+      "name": "Sorrow-Spiller",
+      "icon": "/images/games/hades-ii/icons/Codex_FogEmitter2.webp",
+      "badge": "Underworld",
+      "subtitle": "Underworld Route Enemy",
+      "summary": "Base Max Health: 730. Codex enemy encountered on the Underworld route.",
+      "tags": [
+        "730 HP",
+        "Underworld"
+      ],
+      "filterGroup": "Underworld"
+    },
+    {
+      "slug": "spindle",
+      "name": "Spindle",
+      "icon": "/images/games/hades-ii/icons/Codex_Radiator.webp",
+      "badge": "Underworld",
+      "subtitle": "Underworld Route Enemy",
+      "summary": "Base Max Health: 45. Codex enemy encountered on the Underworld route.",
+      "tags": [
+        "45 HP",
+        "Underworld"
+      ],
+      "filterGroup": "Underworld"
+    },
+    {
+      "slug": "stalker",
+      "name": "Stalker",
+      "emblem": {
+        "top": "SF",
+        "bottom": "FOE"
+      },
+      "badge": "Surface",
+      "subtitle": "Surface Route Enemy",
+      "summary": "Base Max Health: 1,780. Codex enemy encountered on the Surface route.",
+      "tags": [
+        "1,780 HP",
+        "Surface"
+      ],
+      "filterGroup": "Surface"
+    },
+    {
+      "slug": "stickler",
+      "name": "Stickler",
+      "icon": "/images/games/hades-ii/icons/Codex_DeadSeaStickler.webp",
+      "badge": "Surface",
+      "subtitle": "Surface Route Enemy",
+      "summary": "Base Max Health: 480. Codex enemy encountered on the Surface route.",
+      "tags": [
+        "480 HP",
+        "Surface"
+      ],
+      "filterGroup": "Surface"
+    },
+    {
+      "slug": "talos",
+      "name": "Talos",
+      "icon": "/images/games/hades-ii/icons/Codex_Talos.webp",
+      "badge": "Surface",
+      "subtitle": "Surface Route Enemy",
+      "summary": "Base Max Health: 13,300. Codex enemy encountered on the Surface route.",
+      "tags": [
+        "13,300 HP",
+        "Surface"
+      ],
+      "filterGroup": "Surface"
+    },
+    {
+      "slug": "tempus",
+      "name": "Tempus",
+      "icon": "/images/games/hades-ii/icons/Codex_TimeElemental.webp",
+      "badge": "Underworld",
+      "subtitle": "Underworld Route Enemy",
+      "summary": "Base Max Health: 325. Codex enemy encountered on the Underworld route.",
+      "tags": [
+        "325 HP",
+        "Underworld"
+      ],
+      "filterGroup": "Underworld"
+    },
+    {
+      "slug": "the-verminancer",
+      "name": "The Verminancer",
+      "icon": "/images/games/hades-ii/icons/Codex_SatyrRatCatcherMiniBoss.webp",
+      "badge": "Underworld",
+      "subtitle": "Underworld Route Enemy",
+      "summary": "Base Max Health: 3,200. Codex enemy encountered on the Underworld route.",
+      "tags": [
+        "3,200 HP",
+        "Underworld"
+      ],
+      "filterGroup": "Underworld"
+    },
+    {
+      "slug": "the-yargonaut",
+      "name": "The Yargonaut",
+      "icon": "/images/games/hades-ii/icons/Codex_ZombieCaptain.webp",
+      "badge": "Surface",
+      "subtitle": "Surface Route Enemy",
+      "summary": "Base Max Health: 1,000. Codex enemy encountered on the Surface route.",
+      "tags": [
+        "1,000 HP",
+        "Surface"
+      ],
+      "filterGroup": "Surface"
+    },
+    {
+      "slug": "thorn-weeper",
+      "name": "Thorn-Weeper",
+      "icon": "/images/games/hades-ii/icons/Codex_SiegeVine.webp",
+      "badge": "Underworld",
+      "subtitle": "Underworld Route Enemy",
+      "summary": "Base Max Health: 290. Codex enemy encountered on the Underworld route.",
+      "tags": [
+        "290 HP",
+        "Underworld"
+      ],
+      "filterGroup": "Underworld"
+    },
+    {
+      "slug": "tombstone",
+      "name": "Tombstone",
+      "icon": "/images/games/hades-ii/icons/Codex_ZombieSpawner.webp",
+      "badge": "Surface",
+      "subtitle": "Surface Route Enemy",
+      "summary": "Base Max Health: 400. Codex enemy encountered on the Surface route.",
+      "tags": [
+        "400 HP",
+        "Surface"
+      ],
+      "filterGroup": "Surface"
+    },
+    {
+      "slug": "wailer",
+      "name": "Wailer",
+      "icon": "/images/games/hades-ii/icons/Codex_Screamer.webp",
+      "badge": "Underworld",
+      "subtitle": "Underworld Route Enemy",
+      "summary": "Base Max Health: 130. Codex enemy encountered on the Underworld route.",
+      "tags": [
+        "130 HP",
+        "Underworld"
+      ],
+      "filterGroup": "Underworld"
+    },
+    {
+      "slug": "wastrel",
+      "name": "Wastrel",
+      "icon": "/images/games/hades-ii/icons/Codex_Brawler.webp",
+      "badge": "Underworld",
+      "subtitle": "Underworld Route Enemy",
+      "summary": "Base Max Health: 255. Codex enemy encountered on the Underworld route.",
+      "tags": [
+        "255 HP",
+        "Underworld"
+      ],
+      "filterGroup": "Underworld"
+    },
+    {
+      "slug": "wave-maker",
+      "name": "Wave-Maker",
+      "icon": "/images/games/hades-ii/icons/Codex_BloodlessWaveMaker.webp",
+      "badge": "Underworld",
+      "subtitle": "Underworld Route Enemy",
+      "summary": "Base Max Health: 430. Codex enemy encountered on the Underworld route.",
+      "tags": [
+        "430 HP",
+        "Underworld"
+      ],
+      "filterGroup": "Underworld"
+    },
+    {
+      "slug": "wet-whisper",
+      "name": "Wet-Whisper",
+      "icon": "/images/games/hades-ii/icons/Codex_Guard2.webp",
+      "badge": "Underworld",
+      "subtitle": "Underworld Route Enemy",
+      "summary": "Base Max Health: 190. Codex enemy encountered on the Underworld route.",
+      "tags": [
+        "190 HP",
+        "Underworld"
+      ],
+      "filterGroup": "Underworld"
+    },
+    {
+      "slug": "whisper",
+      "name": "Whisper",
+      "icon": "/images/games/hades-ii/icons/Codex_Guard.webp",
+      "badge": "Underworld",
+      "subtitle": "Underworld Route Enemy",
+      "summary": "Base Max Health: 60. Codex enemy encountered on the Underworld route.",
+      "tags": [
+        "60 HP",
+        "Underworld"
+      ],
+      "filterGroup": "Underworld"
+    },
+    {
+      "slug": "wretched-pest",
+      "name": "Wretched Pest",
+      "icon": "/images/games/hades-ii/icons/Codex_ThiefMineLayer.webp",
+      "badge": "Underworld",
+      "subtitle": "Underworld Route Enemy",
+      "summary": "Base Max Health: 40. Codex enemy encountered on the Underworld route.",
+      "tags": [
+        "40 HP",
+        "Underworld"
+      ],
+      "filterGroup": "Underworld"
+    },
+    {
+      "slug": "wretched-thug",
+      "name": "Wretched Thug",
+      "icon": "/images/games/hades-ii/icons/Codex_WretchThug.webp",
+      "badge": "Underworld",
+      "subtitle": "Underworld Route Enemy",
+      "summary": "Base Max Health: 1,650. Codex enemy encountered on the Underworld route.",
+      "tags": [
+        "1,650 HP",
+        "Underworld"
+      ],
+      "filterGroup": "Underworld"
+    },
+    {
+      "slug": "wretched-witch",
+      "name": "Wretched Witch",
+      "icon": "/images/games/hades-ii/icons/Codex_LightRangedAsphodel.webp",
+      "badge": "Underworld",
+      "subtitle": "Underworld Route Enemy",
+      "summary": "Base Max Health: 150. Codex enemy encountered on the Underworld route.",
+      "tags": [
+        "150 HP",
+        "Underworld"
+      ],
+      "filterGroup": "Underworld"
+    },
+    {
+      "slug": "wringer",
+      "name": "Wringer",
+      "icon": "/images/games/hades-ii/icons/Codex_Wringer.webp",
+      "badge": "Underworld",
+      "subtitle": "Underworld Route Enemy",
+      "summary": "Base Max Health: 1,000. Codex enemy encountered on the Underworld route.",
+      "tags": [
+        "1,000 HP",
+        "Underworld"
+      ],
+      "filterGroup": "Underworld"
+    }
+  ]
+}

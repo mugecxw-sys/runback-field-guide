@@ -1,0 +1,332 @@
+{
+  "game": "hades-ii",
+  "version": "138174",
+  "extractedAt": "2026-12-06",
+  "totalCategories": 22,
+  "totalEntries": 1059,
+  "groups": [
+    {
+      "id": "gear-upgrades",
+      "label": "Gear & Upgrades"
+    },
+    {
+      "id": "boons-progression",
+      "label": "Boons & Progression"
+    },
+    {
+      "id": "resources-items",
+      "label": "Resources & Items"
+    },
+    {
+      "id": "world-encounters",
+      "label": "World & Encounters"
+    },
+    {
+      "id": "challenges-collection",
+      "label": "Challenges & Collection"
+    }
+  ],
+  "categories": [
+    {
+      "slug": "weapons",
+      "label": "Weapons",
+      "groupId": "gear-upgrades",
+      "groupLabel": "Gear & Upgrades",
+      "description": "Melinoë’s six Nocturnal Arms, their linked Aspects, and Hammer upgrade pools.",
+      "file": "hades-ii-weapons-138174.json",
+      "count": 6,
+      "iconCoverage": {
+        "withIcon": 6,
+        "total": 6
+      }
+    },
+    {
+      "slug": "aspects",
+      "label": "Weapon Aspects",
+      "groupId": "gear-upgrades",
+      "groupLabel": "Gear & Upgrades",
+      "description": "Alternative weapon forms with tracked stats, unlock reagents, and rank costs.",
+      "filterLabel": "Filter by weapon",
+      "file": "hades-ii-aspects-138174.json",
+      "count": 24,
+      "iconCoverage": {
+        "withIcon": 24,
+        "total": 24
+      }
+    },
+    {
+      "slug": "hammer-upgrades",
+      "label": "Daedalus Hammer Upgrades",
+      "groupId": "gear-upgrades",
+      "groupLabel": "Gear & Upgrades",
+      "description": "Weapon-specific Daedalus Hammer modifications grouped by Nocturnal Arm.",
+      "filterLabel": "Filter by weapon",
+      "file": "hades-ii-hammer-upgrades-138174.json",
+      "count": 92,
+      "iconCoverage": {
+        "withIcon": 92,
+        "total": 92
+      }
+    },
+    {
+      "slug": "keepsakes",
+      "label": "Keepsakes",
+      "groupId": "gear-upgrades",
+      "groupLabel": "Gear & Upgrades",
+      "description": "Gifts from allies and Olympians with encounter rank-up thresholds.",
+      "filterLabel": "Filter by gift source",
+      "file": "hades-ii-keepsakes-138174.json",
+      "count": 33,
+      "iconCoverage": {
+        "withIcon": 33,
+        "total": 33
+      }
+    },
+    {
+      "slug": "boons",
+      "label": "Boons",
+      "groupId": "boons-progression",
+      "groupLabel": "Boons & Progression",
+      "description": "All 242 Core Slot, Olympian, Duo, Legendary, and Chaos blessings—filterable by Boon type and Deity.",
+      "filterLabel": "Filter by Boon type",
+      "sourceFilterLabel": "Filter by God / Source",
+      "file": "hades-ii-boons-138174.json",
+      "count": 242,
+      "iconCoverage": {
+        "withIcon": 242,
+        "total": 242
+      }
+    },
+    {
+      "slug": "encounter-rewards",
+      "label": "Encounter Rewards",
+      "groupId": "boons-progression",
+      "groupLabel": "Boons & Progression",
+      "description": "Special room rewards offered by Narcissus, Arachne, Echo, Circe, Medea, and Icarus.",
+      "filterLabel": "Filter by NPC",
+      "file": "hades-ii-encounter-rewards-138174.json",
+      "count": 50,
+      "iconCoverage": {
+        "withIcon": 50,
+        "total": 50
+      }
+    },
+    {
+      "slug": "arcana",
+      "label": "Arcana",
+      "groupId": "boons-progression",
+      "groupLabel": "Boons & Progression",
+      "description": "Altar of Ashes cards with Grasp costs, Awakening rules, and Moon Dust upgrades.",
+      "filterLabel": "Filter by Grasp type",
+      "file": "hades-ii-arcana-138174.json",
+      "count": 25,
+      "iconCoverage": {
+        "withIcon": 25,
+        "total": 25
+      }
+    },
+    {
+      "slug": "familiars",
+      "label": "Familiars",
+      "groupId": "boons-progression",
+      "groupLabel": "Boons & Progression",
+      "description": "Animal companions that accompany Melinoë and grant passive run bonuses.",
+      "file": "hades-ii-familiars-138174.json",
+      "count": 5,
+      "iconCoverage": {
+        "withIcon": 5,
+        "total": 5
+      }
+    },
+    {
+      "slug": "hexes",
+      "label": "Hexes & Path of Stars",
+      "groupId": "boons-progression",
+      "groupLabel": "Boons & Progression",
+      "description": "Selene’s lunar Hexes and their Path of Stars upgrade trees.",
+      "file": "hades-ii-hexes-138174.json",
+      "count": 9,
+      "iconCoverage": {
+        "withIcon": 9,
+        "total": 9
+      }
+    },
+    {
+      "slug": "incantations",
+      "label": "Incantations",
+      "groupId": "boons-progression",
+      "groupLabel": "Boons & Progression",
+      "description": "Crossroads cauldron spells and their verified reagent requirements.",
+      "filterLabel": "Filter by cast type",
+      "file": "hades-ii-incantations-138174.json",
+      "count": 95,
+      "iconCoverage": {
+        "withIcon": 95,
+        "total": 95
+      }
+    },
+    {
+      "slug": "resources",
+      "label": "Resources",
+      "groupId": "resources-items",
+      "groupLabel": "Resources & Items",
+      "description": "Reagents, ores, plants, boss rewards, fish, and currencies gathered across runs.",
+      "filterLabel": "Filter by resource type",
+      "file": "hades-ii-resources-138174.json",
+      "count": 97,
+      "iconCoverage": {
+        "withIcon": 97,
+        "total": 97
+      }
+    },
+    {
+      "slug": "gathering-tools",
+      "label": "Gathering Tools",
+      "groupId": "resources-items",
+      "groupLabel": "Resources & Items",
+      "description": "Crossroads harvesting tools with unlock and Rank 2 upgrade costs.",
+      "file": "hades-ii-gathering-tools-138174.json",
+      "count": 4,
+      "iconCoverage": {
+        "withIcon": 4,
+        "total": 4
+      }
+    },
+    {
+      "slug": "run-items",
+      "label": "Run Items",
+      "groupId": "resources-items",
+      "groupLabel": "Resources & Items",
+      "description": "In-run pickups, Well of Charon offerings, and temporary combat items.",
+      "file": "hades-ii-run-items-138174.json",
+      "count": 30,
+      "iconCoverage": {
+        "withIcon": 1,
+        "total": 30
+      }
+    },
+    {
+      "slug": "regions",
+      "label": "Regions",
+      "groupId": "world-encounters",
+      "groupLabel": "World & Encounters",
+      "description": "Underworld and Surface zones linked to their Guardians and confirmed base enemies.",
+      "filterLabel": "Filter by route",
+      "file": "hades-ii-regions-138174.json",
+      "count": 13,
+      "iconCoverage": {
+        "withIcon": 8,
+        "total": 13
+      }
+    },
+    {
+      "slug": "guardians",
+      "label": "Guardians",
+      "groupId": "world-encounters",
+      "groupLabel": "World & Encounters",
+      "description": "End-of-region bosses guarding each stage of the Underworld and Surface routes.",
+      "filterLabel": "Filter by route",
+      "file": "hades-ii-guardians-138174.json",
+      "count": 8,
+      "iconCoverage": {
+        "withIcon": 8,
+        "total": 8
+      }
+    },
+    {
+      "slug": "boss-encounters",
+      "label": "Other Boss Encounters",
+      "groupId": "world-encounters",
+      "groupLabel": "World & Encounters",
+      "description": "Additional non-Guardian boss fights tracked in the Hades II codex.",
+      "file": "hades-ii-boss-encounters-138174.json",
+      "count": 2,
+      "iconCoverage": {
+        "withIcon": 2,
+        "total": 2
+      }
+    },
+    {
+      "slug": "enemies",
+      "label": "Enemies",
+      "groupId": "world-encounters",
+      "groupLabel": "World & Encounters",
+      "description": "Codex foes encountered across the Underworld and Surface routes.",
+      "filterLabel": "Filter by route",
+      "file": "hades-ii-enemies-138174.json",
+      "count": 90,
+      "iconCoverage": {
+        "withIcon": 89,
+        "total": 90
+      }
+    },
+    {
+      "slug": "characters",
+      "label": "Characters & Gods",
+      "groupId": "world-encounters",
+      "groupLabel": "World & Encounters",
+      "description": "Olympians, Chthonic deities, and Crossroads allies with direct links to their Boons, Keepsakes, and Encounter Rewards.",
+      "filterLabel": "Filter by role",
+      "file": "hades-ii-characters-138174.json",
+      "count": 44,
+      "iconCoverage": {
+        "withIcon": 44,
+        "total": 44
+      }
+    },
+    {
+      "slug": "chaos-trials",
+      "label": "Chaos Trials",
+      "groupId": "challenges-collection",
+      "groupLabel": "Challenges & Collection",
+      "description": "Pitch-Black Stone trials with starting regions, preset loadouts, and difficulty tiers.",
+      "filterLabel": "Filter by difficulty",
+      "file": "hades-ii-chaos-trials-138174.json",
+      "count": 34,
+      "iconCoverage": {
+        "withIcon": 30,
+        "total": 34
+      }
+    },
+    {
+      "slug": "vows",
+      "label": "Vows",
+      "groupId": "challenges-collection",
+      "groupLabel": "Challenges & Collection",
+      "description": "Oath of the Unseen difficulty modifiers and their Fear scaling per rank.",
+      "file": "hades-ii-vows-138174.json",
+      "count": 17,
+      "iconCoverage": {
+        "withIcon": 0,
+        "total": 17
+      }
+    },
+    {
+      "slug": "prophecies",
+      "label": "Prophecies",
+      "groupId": "challenges-collection",
+      "groupLabel": "Challenges & Collection",
+      "description": "Fated List of Minor Prophecies with their completion reward icons and materials.",
+      "filterLabel": "Filter by reward",
+      "file": "hades-ii-prophecies-138174.json",
+      "count": 89,
+      "iconCoverage": {
+        "withIcon": 89,
+        "total": 89
+      }
+    },
+    {
+      "slug": "badges",
+      "label": "Badges",
+      "groupId": "challenges-collection",
+      "groupLabel": "Challenges & Collection",
+      "description": "Crossroads rank emblems and their reagent and Kudos unlock costs.",
+      "file": "hades-ii-badges-138174.json",
+      "count": 50,
+      "iconCoverage": {
+        "withIcon": 50,
+        "total": 50
+      }
+    }
+  ]
+}

@@ -1,0 +1,426 @@
+{
+  "game": "hades-ii",
+  "version": "138174",
+  "category": "run-items",
+  "label": "Run Items",
+  "count": 30,
+  "entities": [
+    {
+      "slug": "aether-font",
+      "name": "Aether Font",
+      "emblem": {
+        "top": "RUN",
+        "bottom": "ITEM"
+      },
+      "badge": "Run Item",
+      "subtitle": "In-Run Pickup",
+      "summary": "In-run pickup or Charon shop offering found during runs.",
+      "tags": [
+        "In-Run"
+      ]
+    },
+    {
+      "slug": "anvil-of-fates",
+      "name": "Anvil of Fates",
+      "emblem": {
+        "top": "RUN",
+        "bottom": "ITEM"
+      },
+      "badge": "Run Item",
+      "subtitle": "In-Run Pickup",
+      "summary": "In-run pickup or Charon shop offering found during runs.",
+      "tags": [
+        "In-Run"
+      ]
+    },
+    {
+      "slug": "centaur-heart",
+      "name": "Centaur Heart",
+      "emblem": {
+        "top": "RUN",
+        "bottom": "ITEM"
+      },
+      "badge": "Run Item",
+      "subtitle": "In-Run Pickup",
+      "summary": "In-run pickup or Charon shop offering found during runs.",
+      "tags": [
+        "In-Run"
+      ]
+    },
+    {
+      "slug": "centaur-soul",
+      "name": "Centaur Soul",
+      "emblem": {
+        "top": "RUN",
+        "bottom": "ITEM"
+      },
+      "badge": "Run Item",
+      "subtitle": "In-Run Pickup",
+      "summary": "In-run pickup or Charon shop offering found during runs.",
+      "tags": [
+        "In-Run"
+      ]
+    },
+    {
+      "slug": "dust-parcel",
+      "name": "Dust Parcel",
+      "emblem": {
+        "top": "RUN",
+        "bottom": "ITEM"
+      },
+      "badge": "Run Item",
+      "subtitle": "In-Run Pickup",
+      "summary": "In-run pickup or Charon shop offering found during runs.",
+      "tags": [
+        "In-Run"
+      ]
+    },
+    {
+      "slug": "exhumed-remains",
+      "name": "Exhumed Remains",
+      "emblem": {
+        "top": "RUN",
+        "bottom": "ITEM"
+      },
+      "badge": "Run Item",
+      "subtitle": "In-Run Pickup",
+      "summary": "In-run pickup or Charon shop offering found during runs.",
+      "tags": [
+        "In-Run"
+      ]
+    },
+    {
+      "slug": "faint-flicker",
+      "name": "Faint Flicker",
+      "emblem": {
+        "top": "RUN",
+        "bottom": "ITEM"
+      },
+      "badge": "Run Item",
+      "subtitle": "In-Run Pickup",
+      "summary": "In-run pickup or Charon shop offering found during runs.",
+      "tags": [
+        "In-Run"
+      ]
+    },
+    {
+      "slug": "faint-path-of-stars",
+      "name": "Faint Path of Stars",
+      "emblem": {
+        "top": "RUN",
+        "bottom": "ITEM"
+      },
+      "badge": "Run Item",
+      "subtitle": "In-Run Pickup",
+      "summary": "In-run pickup or Charon shop offering found during runs.",
+      "tags": [
+        "In-Run"
+      ]
+    },
+    {
+      "slug": "fateful-twist",
+      "name": "Fateful Twist",
+      "emblem": {
+        "top": "RUN",
+        "bottom": "ITEM"
+      },
+      "badge": "Run Item",
+      "subtitle": "In-Run Pickup",
+      "summary": "In-run pickup or Charon shop offering found during runs.",
+      "tags": [
+        "In-Run"
+      ]
+    },
+    {
+      "slug": "gaia-s-gift",
+      "name": "Gaia's Gift",
+      "emblem": {
+        "top": "RUN",
+        "bottom": "ITEM"
+      },
+      "badge": "Run Item",
+      "subtitle": "In-Run Pickup",
+      "summary": "In-run pickup or Charon shop offering found during runs.",
+      "tags": [
+        "In-Run"
+      ]
+    },
+    {
+      "slug": "gleaming-path-of-stars",
+      "name": "Gleaming Path of Stars",
+      "emblem": {
+        "top": "RUN",
+        "bottom": "ITEM"
+      },
+      "badge": "Run Item",
+      "subtitle": "In-Run Pickup",
+      "summary": "In-run pickup or Charon shop offering found during runs.",
+      "tags": [
+        "In-Run"
+      ]
+    },
+    {
+      "slug": "gold-crowns",
+      "name": "Gold Crowns",
+      "emblem": {
+        "top": "RUN",
+        "bottom": "ITEM"
+      },
+      "badge": "Run Item",
+      "subtitle": "In-Run Pickup",
+      "summary": "In-run pickup or Charon shop offering found during runs.",
+      "tags": [
+        "In-Run"
+      ]
+    },
+    {
+      "slug": "healing",
+      "name": "Healing",
+      "emblem": {
+        "top": "30",
+        "bottom": "GOLD"
+      },
+      "badge": "30 Gold",
+      "subtitle": "Shop price: 30 Gold",
+      "summary": "In-run pickup purchasable for 30 Gold.",
+      "tags": [
+        "30 Gold"
+      ]
+    },
+    {
+      "slug": "kiss-of-styx",
+      "name": "Kiss of Styx",
+      "emblem": {
+        "top": "RUN",
+        "bottom": "ITEM"
+      },
+      "badge": "Run Item",
+      "subtitle": "In-Run Pickup",
+      "summary": "In-run pickup or Charon shop offering found during runs.",
+      "tags": [
+        "In-Run"
+      ]
+    },
+    {
+      "slug": "large-bounty",
+      "name": "Large Bounty",
+      "emblem": {
+        "top": "RUN",
+        "bottom": "ITEM"
+      },
+      "badge": "Run Item",
+      "subtitle": "In-Run Pickup",
+      "summary": "In-run pickup or Charon shop offering found during runs.",
+      "tags": [
+        "In-Run"
+      ]
+    },
+    {
+      "slug": "life-essence",
+      "name": "Life Essence",
+      "emblem": {
+        "top": "RUN",
+        "bottom": "ITEM"
+      },
+      "badge": "Run Item",
+      "subtitle": "In-Run Pickup",
+      "summary": "In-run pickup or Charon shop offering found during runs.",
+      "tags": [
+        "In-Run"
+      ]
+    },
+    {
+      "slug": "mega-centaur-heart",
+      "name": "Mega Centaur Heart",
+      "emblem": {
+        "top": "RUN",
+        "bottom": "ITEM"
+      },
+      "badge": "Run Item",
+      "subtitle": "In-Run Pickup",
+      "summary": "In-run pickup or Charon shop offering found during runs.",
+      "tags": [
+        "In-Run"
+      ]
+    },
+    {
+      "slug": "mega-soul-tonic",
+      "name": "Mega Soul Tonic",
+      "emblem": {
+        "top": "RUN",
+        "bottom": "ITEM"
+      },
+      "badge": "Run Item",
+      "subtitle": "In-Run Pickup",
+      "summary": "In-run pickup or Charon shop offering found during runs.",
+      "tags": [
+        "In-Run"
+      ]
+    },
+    {
+      "slug": "mist-veil",
+      "name": "Mist Veil",
+      "emblem": {
+        "top": "RUN",
+        "bottom": "ITEM"
+      },
+      "badge": "Run Item",
+      "subtitle": "In-Run Pickup",
+      "summary": "In-run pickup or Charon shop offering found during runs.",
+      "tags": [
+        "In-Run"
+      ]
+    },
+    {
+      "slug": "modest-bounty",
+      "name": "Modest Bounty",
+      "emblem": {
+        "top": "RUN",
+        "bottom": "ITEM"
+      },
+      "badge": "Run Item",
+      "subtitle": "In-Run Pickup",
+      "summary": "In-run pickup or Charon shop offering found during runs.",
+      "tags": [
+        "In-Run"
+      ]
+    },
+    {
+      "slug": "mystery-boon",
+      "name": "Mystery Boon",
+      "emblem": {
+        "top": "RUN",
+        "bottom": "ITEM"
+      },
+      "badge": "Run Item",
+      "subtitle": "In-Run Pickup",
+      "summary": "In-run pickup or Charon shop offering found during runs.",
+      "tags": [
+        "In-Run"
+      ]
+    },
+    {
+      "slug": "path-of-stars",
+      "name": "Path of Stars",
+      "emblem": {
+        "top": "RUN",
+        "bottom": "ITEM"
+      },
+      "badge": "Run Item",
+      "subtitle": "In-Run Pickup",
+      "summary": "In-run pickup or Charon shop offering found during runs.",
+      "tags": [
+        "In-Run"
+      ]
+    },
+    {
+      "slug": "plasma",
+      "name": "Plasma",
+      "emblem": {
+        "top": "RUN",
+        "bottom": "ITEM"
+      },
+      "badge": "Run Item",
+      "subtitle": "In-Run Pickup",
+      "summary": "In-run pickup or Charon shop offering found during runs.",
+      "tags": [
+        "In-Run"
+      ]
+    },
+    {
+      "slug": "price-of-midas",
+      "name": "Price of Midas",
+      "emblem": {
+        "top": "RUN",
+        "bottom": "ITEM"
+      },
+      "badge": "Run Item",
+      "subtitle": "In-Run Pickup",
+      "summary": "In-run pickup or Charon shop offering found during runs.",
+      "tags": [
+        "In-Run"
+      ]
+    },
+    {
+      "slug": "red-onion",
+      "name": "Red Onion",
+      "emblem": {
+        "top": "RUN",
+        "bottom": "ITEM"
+      },
+      "badge": "Run Item",
+      "subtitle": "In-Run Pickup",
+      "summary": "In-run pickup or Charon shop offering found during runs.",
+      "tags": [
+        "In-Run"
+      ]
+    },
+    {
+      "slug": "sacrificial-hymn",
+      "name": "Sacrificial Hymn",
+      "emblem": {
+        "top": "RUN",
+        "bottom": "ITEM"
+      },
+      "badge": "Run Item",
+      "subtitle": "In-Run Pickup",
+      "summary": "In-run pickup or Charon shop offering found during runs.",
+      "tags": [
+        "In-Run"
+      ]
+    },
+    {
+      "slug": "soul-tonic",
+      "name": "Soul Tonic",
+      "emblem": {
+        "top": "RUN",
+        "bottom": "ITEM"
+      },
+      "badge": "Run Item",
+      "subtitle": "In-Run Pickup",
+      "summary": "In-run pickup or Charon shop offering found during runs.",
+      "tags": [
+        "In-Run"
+      ]
+    },
+    {
+      "slug": "spirit-bubble",
+      "name": "Spirit Bubble",
+      "emblem": {
+        "top": "RUN",
+        "bottom": "ITEM"
+      },
+      "badge": "Run Item",
+      "subtitle": "In-Run Pickup",
+      "summary": "In-run pickup or Charon shop offering found during runs.",
+      "tags": [
+        "In-Run"
+      ]
+    },
+    {
+      "slug": "splintered-shield",
+      "name": "Splintered Shield",
+      "icon": "/images/games/hades-ii/icons/Shop_ArmorBoost.webp",
+      "badge": "Run Item",
+      "subtitle": "In-Run Pickup",
+      "summary": "In-run pickup or Charon shop offering found during runs.",
+      "tags": [
+        "In-Run"
+      ]
+    },
+    {
+      "slug": "substantial-bounty",
+      "name": "Substantial Bounty",
+      "emblem": {
+        "top": "RUN",
+        "bottom": "ITEM"
+      },
+      "badge": "Run Item",
+      "subtitle": "In-Run Pickup",
+      "summary": "In-run pickup or Charon shop offering found during runs.",
+      "tags": [
+        "In-Run"
+      ]
+    }
+  ]
+}

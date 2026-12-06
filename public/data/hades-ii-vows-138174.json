@@ -1,0 +1,264 @@
+{
+  "game": "hades-ii",
+  "version": "138174",
+  "category": "vows",
+  "label": "Vows",
+  "count": 17,
+  "entities": [
+    {
+      "slug": "vow-of-debt",
+      "name": "Vow of Debt",
+      "emblem": {
+        "top": "1–2",
+        "bottom": "FEAR"
+      },
+      "badge": "1–2 Fear",
+      "subtitle": "2 Ranks · Oath of the Unseen",
+      "summary": "Fear scaling: Rank 1: 1 Fear · Rank 2: 2 Fear. “Upon this night I shall have naught to spare, that Fear may spread.”",
+      "tags": [
+        "2 Ranks",
+        "1–2 Fear"
+      ]
+    },
+    {
+      "slug": "vow-of-denial",
+      "name": "Vow of Denial",
+      "emblem": {
+        "top": "2",
+        "bottom": "FEAR"
+      },
+      "badge": "2 Fear",
+      "subtitle": "1 Rank · Oath of the Unseen",
+      "summary": "Fear scaling: Rank 1: 2 Fear. “Upon this night shall blessings be withheld, that Fear may spread.”",
+      "tags": [
+        "1 Rank",
+        "2 Fear"
+      ]
+    },
+    {
+      "slug": "vow-of-fangs",
+      "name": "Vow of Fangs",
+      "emblem": {
+        "top": "2–5",
+        "bottom": "FEAR"
+      },
+      "badge": "2–5 Fear",
+      "subtitle": "2 Ranks · Oath of the Unseen",
+      "summary": "Fear scaling: Rank 1: 2 Fear · Rank 2: 5 Fear. “Upon this night shall newfound terrors manifest, that Fear may spread.”",
+      "tags": [
+        "2 Ranks",
+        "2–5 Fear"
+      ]
+    },
+    {
+      "slug": "vow-of-forfeit",
+      "name": "Vow of Forfeit",
+      "emblem": {
+        "top": "3",
+        "bottom": "FEAR"
+      },
+      "badge": "3 Fear",
+      "subtitle": "1 Rank · Oath of the Unseen",
+      "summary": "Fear scaling: Rank 1: 3 Fear. “Upon this night shall favors turn to tears, that Fear may spread.”",
+      "tags": [
+        "1 Rank",
+        "3 Fear"
+      ]
+    },
+    {
+      "slug": "vow-of-frenzy",
+      "name": "Vow of Frenzy",
+      "emblem": {
+        "top": "3–6",
+        "bottom": "FEAR"
+      },
+      "badge": "3–6 Fear",
+      "subtitle": "2 Ranks · Oath of the Unseen",
+      "summary": "Fear scaling: Rank 1: 3 Fear · Rank 2: 6 Fear. “Upon this night I shall be set upon relentlessly, that Fear may spread.”",
+      "tags": [
+        "2 Ranks",
+        "3–6 Fear"
+      ]
+    },
+    {
+      "slug": "vow-of-grit",
+      "name": "Vow of Grit",
+      "emblem": {
+        "top": "1–3",
+        "bottom": "FEAR"
+      },
+      "badge": "1–3 Fear",
+      "subtitle": "3 Ranks · Oath of the Unseen",
+      "summary": "Fear scaling: Rank 1: 1 Fear · Rank 2: 2 Fear · Rank 3: 3 Fear. “Upon this night my foes shall not fall readily, that Fear may spread.”",
+      "tags": [
+        "3 Ranks",
+        "1–3 Fear"
+      ]
+    },
+    {
+      "slug": "vow-of-hordes",
+      "name": "Vow of Hordes",
+      "emblem": {
+        "top": "1–3",
+        "bottom": "FEAR"
+      },
+      "badge": "1–3 Fear",
+      "subtitle": "3 Ranks · Oath of the Unseen",
+      "summary": "Fear scaling: Rank 1: 1 Fear · Rank 2: 2 Fear · Rank 3: 3 Fear. “Upon this night I shall be overwhelmed, that Fear may spread.”",
+      "tags": [
+        "3 Ranks",
+        "1–3 Fear"
+      ]
+    },
+    {
+      "slug": "vow-of-hubris",
+      "name": "Vow of Hubris",
+      "emblem": {
+        "top": "1–2",
+        "bottom": "FEAR"
+      },
+      "badge": "1–2 Fear",
+      "subtitle": "2 Ranks · Oath of the Unseen",
+      "summary": "Fear scaling: Rank 1: 1 Fear · Rank 2: 2 Fear. “Upon this night shall pride of gods fall short, that Fear may spread.”",
+      "tags": [
+        "2 Ranks",
+        "1–2 Fear"
+      ]
+    },
+    {
+      "slug": "vow-of-menace",
+      "name": "Vow of Menace",
+      "emblem": {
+        "top": "1–3",
+        "bottom": "FEAR"
+      },
+      "badge": "1–3 Fear",
+      "subtitle": "2 Ranks · Oath of the Unseen",
+      "summary": "Fear scaling: Rank 1: 1 Fear · Rank 2: 3 Fear. “Upon this night shall distant dangers come, that Fear may spread.”",
+      "tags": [
+        "2 Ranks",
+        "1–3 Fear"
+      ]
+    },
+    {
+      "slug": "vow-of-pain",
+      "name": "Vow of Pain",
+      "emblem": {
+        "top": "1–5",
+        "bottom": "FEAR"
+      },
+      "badge": "1–5 Fear",
+      "subtitle": "3 Ranks · Oath of the Unseen",
+      "summary": "Fear scaling: Rank 1: 1 Fear · Rank 2: 3 Fear · Rank 3: 5 Fear. “Upon this night I writhe, that Fear may spread.”",
+      "tags": [
+        "3 Ranks",
+        "1–5 Fear"
+      ]
+    },
+    {
+      "slug": "vow-of-return",
+      "name": "Vow of Return",
+      "emblem": {
+        "top": "1–2",
+        "bottom": "FEAR"
+      },
+      "badge": "1–2 Fear",
+      "subtitle": "2 Ranks · Oath of the Unseen",
+      "summary": "Fear scaling: Rank 1: 1 Fear · Rank 2: 2 Fear. “Upon this night my foes shall rise again, that Fear may spread.”",
+      "tags": [
+        "2 Ranks",
+        "1–2 Fear"
+      ]
+    },
+    {
+      "slug": "vow-of-rivals",
+      "name": "Vow of Rivals",
+      "emblem": {
+        "top": "2–12",
+        "bottom": "FEAR"
+      },
+      "badge": "2–12 Fear",
+      "subtitle": "4 Ranks · Oath of the Unseen",
+      "summary": "Fear scaling: Rank 1: 2 Fear · Rank 2: 5 Fear · Rank 3: 8 Fear · Rank 4: 12 Fear. “Upon this night shall adversaries rise, that Fear may spread.”",
+      "tags": [
+        "4 Ranks",
+        "2–12 Fear"
+      ]
+    },
+    {
+      "slug": "vow-of-scars",
+      "name": "Vow of Scars",
+      "emblem": {
+        "top": "1–4",
+        "bottom": "FEAR"
+      },
+      "badge": "1–4 Fear",
+      "subtitle": "3 Ranks · Oath of the Unseen",
+      "summary": "Fear scaling: Rank 1: 1 Fear · Rank 2: 2 Fear · Rank 3: 4 Fear. “Upon this night my wounds shall never heal, that Fear may spread.”",
+      "tags": [
+        "3 Ranks",
+        "1–4 Fear"
+      ]
+    },
+    {
+      "slug": "vow-of-shadow",
+      "name": "Vow of Shadow",
+      "emblem": {
+        "top": "2",
+        "bottom": "FEAR"
+      },
+      "badge": "2 Fear",
+      "subtitle": "1 Rank · Oath of the Unseen",
+      "summary": "Fear scaling: Rank 1: 2 Fear. “Upon this night shall shadows multiply, that Fear may spread.”",
+      "tags": [
+        "1 Rank",
+        "2 Fear"
+      ]
+    },
+    {
+      "slug": "vow-of-time",
+      "name": "Vow of Time",
+      "emblem": {
+        "top": "1–6",
+        "bottom": "FEAR"
+      },
+      "badge": "1–6 Fear",
+      "subtitle": "3 Ranks · Oath of the Unseen",
+      "summary": "Fear scaling: Rank 1: 1 Fear · Rank 2: 3 Fear · Rank 3: 6 Fear. “Upon this night there shall be not a moment's peace, that Fear may spread.”",
+      "tags": [
+        "3 Ranks",
+        "1–6 Fear"
+      ]
+    },
+    {
+      "slug": "vow-of-void",
+      "name": "Vow of Void",
+      "emblem": {
+        "top": "1–5",
+        "bottom": "FEAR"
+      },
+      "badge": "1–5 Fear",
+      "subtitle": "4 Ranks · Oath of the Unseen",
+      "summary": "Fear scaling: Rank 1: 1 Fear · Rank 2: 2 Fear · Rank 3: 3 Fear · Rank 4: 5 Fear. “Upon this night shall my beliefs be gone, that Fear may spread.”",
+      "tags": [
+        "4 Ranks",
+        "1–5 Fear"
+      ]
+    },
+    {
+      "slug": "vow-of-wards",
+      "name": "Vow of Wards",
+      "emblem": {
+        "top": "1–2",
+        "bottom": "FEAR"
+      },
+      "badge": "1–2 Fear",
+      "subtitle": "2 Ranks · Oath of the Unseen",
+      "summary": "Fear scaling: Rank 1: 1 Fear · Rank 2: 2 Fear. “Upon this night I strike to no avail, that Fear may spread.”",
+      "tags": [
+        "2 Ranks",
+        "1–2 Fear"
+      ]
+    }
+  ]
+}

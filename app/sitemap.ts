@@ -32,6 +32,10 @@ import {
   dungeonboundVisibleWikiCategories,
 } from '@/components/game-wiki/dungeonbound-config';
 import {
+  hadesIIPaths,
+  hadesIIWikiCategories,
+} from '@/components/game-wiki/hades-ii-wiki-config';
+import {
   evaluateEntityIndexability,
   evaluateGameHubIndexability,
   evaluateKindIndexability,
@@ -187,6 +191,33 @@ const dungeonboundSitemapPages = dungeonboundHubSeo.indexable
     ]
   : [];
 
+const hadesIIWikiLastModified = '2026-12-06T00:00:00.000Z';
+const hadesIIWikiSitemapPages = [
+  {
+    url: `${siteUrl}${hadesIIPaths.guides}`,
+    lastModified: hadesIIWikiLastModified,
+    changeFrequency: 'monthly' as const,
+    priority: 0.85,
+  },
+  {
+    url: `${siteUrl}${hadesIIPaths.wiki}`,
+    lastModified: hadesIIWikiLastModified,
+    changeFrequency: 'monthly' as const,
+    priority: 0.85,
+  },
+  ...hadesIIWikiCategories
+    .filter(
+      (category) =>
+        evaluateKindIndexability({ count: category.count, entities: [] }).indexable,
+    )
+    .map((category) => ({
+      url: `${siteUrl}${category.href}`,
+      lastModified: hadesIIWikiLastModified,
+      changeFrequency: 'monthly' as const,
+      priority: 0.8,
+    })),
+];
+
 export default function sitemap(): MetadataRoute.Sitemap {
   return [
     ...voidBreakerReleasePaths.map((pathname) => ({
@@ -239,6 +270,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ...cultOfTheLambDatabasePages,
     ...nineKingsSitemapPages,
     ...dungeonboundSitemapPages,
+    ...hadesIIWikiSitemapPages,
     {
       url: `${siteUrl}/games/cult-of-the-lamb/systems`,
       lastModified: '2026-11-28T00:00:00.000Z',

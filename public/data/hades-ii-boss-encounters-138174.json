@@ -1,0 +1,32 @@
+{
+  "game": "hades-ii",
+  "version": "138174",
+  "category": "boss-encounters",
+  "label": "Other Boss Encounters",
+  "count": 2,
+  "entities": [
+    {
+      "slug": "charybdis-the-devouring",
+      "name": "Charybdis the Devouring",
+      "icon": "/images/games/hades-ii/icons/Codex_Charybdis.webp",
+      "badge": "Boss",
+      "subtitle": "Special Boss Encounter",
+      "summary": "Special non-Guardian boss encounter recorded in the Hades II codex.",
+      "tags": [
+        "Optional Boss"
+      ]
+    },
+    {
+      "slug": "zagreus-prince-of-the-underworld",
+      "name": "Zagreus, Prince of the Underworld",
+      "icon": "/images/games/hades-ii/icons/Codex_Zagreus.webp",
+      "badge": "Boss",
+      "subtitle": "Special Boss Encounter",
+      "summary": "Base Max Health: 10,800. Special non-Guardian boss encounter recorded in the Hades II codex.",
+      "tags": [
+        "10,800 HP",
+        "Optional Boss"
+      ]
+    }
+  ]
+}

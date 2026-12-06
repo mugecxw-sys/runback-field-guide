@@ -1,0 +1,504 @@
+{
+  "game": "hades-ii",
+  "version": "138174",
+  "category": "keepsakes",
+  "label": "Keepsakes",
+  "count": 33,
+  "entities": [
+    {
+      "slug": "adamant-shard",
+      "name": "Adamant Shard",
+      "icon": "/images/games/hades-ii/icons/Keepsake_52.webp",
+      "badge": "Keepsake",
+      "subtitle": "Gift from Hephaestus",
+      "summary": "Uses: 1. Ranks up after 25 and 50 encounters.",
+      "tags": [
+        "Hephaestus"
+      ],
+      "filterGroup": "Hephaestus",
+      "sources": [
+        "Hephaestus"
+      ]
+    },
+    {
+      "slug": "aromatic-phial",
+      "name": "Aromatic Phial",
+      "icon": "/images/games/hades-ii/icons/Keepsake_39.webp",
+      "badge": "Keepsake",
+      "subtitle": "Gift from Narcissus",
+      "summary": "Boons Affected: 1. Ranks up after 25 and 50 encounters.",
+      "tags": [
+        "Narcissus"
+      ],
+      "filterGroup": "Narcissus",
+      "sources": [
+        "Narcissus"
+      ]
+    },
+    {
+      "slug": "barley-sheaf",
+      "name": "Barley Sheaf",
+      "icon": "/images/games/hades-ii/icons/Keepsake_49.webp",
+      "badge": "Keepsake",
+      "subtitle": "Gift from Demeter",
+      "summary": "Uses: 1. Ranks up after 25 and 50 encounters.",
+      "tags": [
+        "Demeter"
+      ],
+      "filterGroup": "Demeter",
+      "sources": [
+        "Demeter"
+      ]
+    },
+    {
+      "slug": "beautiful-mirror",
+      "name": "Beautiful Mirror",
+      "icon": "/images/games/hades-ii/icons/Keepsake_51.webp",
+      "badge": "Keepsake",
+      "subtitle": "Gift from Aphrodite",
+      "summary": "Uses: 1. Ranks up after 25 and 50 encounters.",
+      "tags": [
+        "Aphrodite"
+      ],
+      "filterGroup": "Aphrodite",
+      "sources": [
+        "Aphrodite"
+      ]
+    },
+    {
+      "slug": "blackened-fleece",
+      "name": "Blackened Fleece",
+      "icon": "/images/games/hades-ii/icons/Keepsake_36.webp",
+      "badge": "Keepsake",
+      "subtitle": "Gift from Medea",
+      "summary": "Multiplier: +20% / +30% / +40% (Rank 1–3) · Threshold: 250. Ranks up after 25 and 50 encounters.",
+      "tags": [
+        "Medea"
+      ],
+      "filterGroup": "Medea",
+      "sources": [
+        "Medea"
+      ]
+    },
+    {
+      "slug": "calling-card",
+      "name": "Calling Card",
+      "icon": "/images/games/hades-ii/icons/Keepsake_57.webp",
+      "badge": "Keepsake",
+      "subtitle": "Gift from Zagreus",
+      "summary": "Uses: 2 / 4 / 6 (Rank 1–3). Ranks up after 25 and 50 encounters.",
+      "tags": [
+        "Zagreus"
+      ],
+      "filterGroup": "Zagreus",
+      "sources": [
+        "Zagreus"
+      ]
+    },
+    {
+      "slug": "cloud-bangle",
+      "name": "Cloud Bangle",
+      "icon": "/images/games/hades-ii/icons/Keepsake_46.webp",
+      "badge": "Keepsake",
+      "subtitle": "Gift from Zeus",
+      "summary": "Uses: 1. Ranks up after 25 and 50 encounters.",
+      "tags": [
+        "Zeus"
+      ],
+      "filterGroup": "Zeus",
+      "sources": [
+        "Zeus"
+      ]
+    },
+    {
+      "slug": "concave-stone",
+      "name": "Concave Stone",
+      "icon": "/images/games/hades-ii/icons/Keepsake_40.webp",
+      "badge": "Keepsake",
+      "subtitle": "Gift from Echo",
+      "summary": "Ranks up after 25 and 50 encounters.",
+      "tags": [
+        "Echo"
+      ],
+      "filterGroup": "Echo",
+      "sources": [
+        "Echo"
+      ]
+    },
+    {
+      "slug": "crystal-figurine",
+      "name": "Crystal Figurine",
+      "icon": "/images/games/hades-ii/icons/Keepsake_37.webp",
+      "badge": "Keepsake",
+      "subtitle": "Gift from Circe",
+      "summary": "Ranks up after 25 and 50 encounters.",
+      "tags": [
+        "Circe"
+      ],
+      "filterGroup": "Circe",
+      "sources": [
+        "Circe"
+      ]
+    },
+    {
+      "slug": "discordant-bell",
+      "name": "Discordant Bell",
+      "icon": "/images/games/hades-ii/icons/Keepsake_33.webp",
+      "badge": "Keepsake",
+      "subtitle": "Gift from Eris",
+      "summary": "Increase Per Room: 0.5% / 0.8% / 1% (Rank 1–3) · Current Bonus: 0%. Ranks up after 25 and 50 encounters.",
+      "tags": [
+        "Eris"
+      ],
+      "filterGroup": "Eris",
+      "sources": [
+        "Eris"
+      ]
+    },
+    {
+      "slug": "engraved-pin",
+      "name": "Engraved Pin",
+      "icon": "/images/games/hades-ii/icons/Keepsake_32.webp",
+      "badge": "Keepsake",
+      "subtitle": "Gift from Moros",
+      "summary": "Last Stand Timer: 10 · Life: 30 / 45 / 60 (Rank 1–3). Ranks up after 25 and 50 encounters.",
+      "tags": [
+        "Moros"
+      ],
+      "filterGroup": "Moros",
+      "sources": [
+        "Moros"
+      ]
+    },
+    {
+      "slug": "everlasting-ember",
+      "name": "Everlasting Ember",
+      "icon": "/images/games/hades-ii/icons/Keepsake_53.webp",
+      "badge": "Keepsake",
+      "subtitle": "Gift from Hestia",
+      "summary": "Uses: 1. Ranks up after 25 and 50 encounters.",
+      "tags": [
+        "Hestia"
+      ],
+      "filterGroup": "Hestia",
+      "sources": [
+        "Hestia"
+      ]
+    },
+    {
+      "slug": "evil-eye",
+      "name": "Evil Eye",
+      "icon": "/images/games/hades-ii/icons/Keepsake_31.webp",
+      "badge": "Keepsake",
+      "subtitle": "Gift from Nemesis",
+      "summary": "Damage: +20% / +25% / +30% (Rank 1–3). Ranks up after 25 and 50 encounters.",
+      "tags": [
+        "Nemesis"
+      ],
+      "filterGroup": "Nemesis",
+      "sources": [
+        "Nemesis"
+      ]
+    },
+    {
+      "slug": "experimental-hammer",
+      "name": "Experimental Hammer",
+      "icon": "/images/games/hades-ii/icons/Keepsake_41.webp",
+      "badge": "Keepsake",
+      "subtitle": "Gift from Icarus",
+      "summary": "Duration: 10s / 15s / 20s (Rank 1–3). Ranks up after 25 and 50 encounters.",
+      "tags": [
+        "Icarus"
+      ],
+      "filterGroup": "Icarus",
+      "sources": [
+        "Icarus"
+      ]
+    },
+    {
+      "slug": "fig-leaf",
+      "name": "Fig Leaf",
+      "icon": "/images/games/hades-ii/icons/Keepsake_55.webp",
+      "badge": "Keepsake",
+      "subtitle": "Gift from Dionysus",
+      "summary": "Ranks up after 25 and 50 encounters.",
+      "tags": [
+        "Dionysus"
+      ],
+      "filterGroup": "Dionysus",
+      "sources": [
+        "Dionysus"
+      ]
+    },
+    {
+      "slug": "ghost-onion",
+      "name": "Ghost Onion",
+      "icon": "/images/games/hades-ii/icons/Keepsake_30.webp",
+      "badge": "Keepsake",
+      "subtitle": "Gift from Dora",
+      "summary": "Has a healing reserve of 50 Life at base rank. Ranks: 50 Life / 75 Life / 100 Life. Ranks up after 25 and 50 encounters.",
+      "tags": [
+        "Dora"
+      ],
+      "filterGroup": "Dora",
+      "sources": [
+        "Dora"
+      ]
+    },
+    {
+      "slug": "gold-purse",
+      "name": "Gold Purse",
+      "icon": "/images/games/hades-ii/icons/Keepsake_34.webp",
+      "badge": "Keepsake",
+      "subtitle": "Gift from Charon",
+      "summary": "Ranks up after 25 and 50 encounters.",
+      "tags": [
+        "Charon"
+      ],
+      "filterGroup": "Charon",
+      "sources": [
+        "Charon"
+      ]
+    },
+    {
+      "slug": "gorgon-amulet",
+      "name": "Gorgon Amulet",
+      "icon": "/images/games/hades-ii/icons/Keepsake_54.webp",
+      "badge": "Keepsake",
+      "subtitle": "Gift from Athena",
+      "summary": "Defiance Heal: 40%. Ranks up after 25 and 50 encounters.",
+      "tags": [
+        "Athena"
+      ],
+      "filterGroup": "Athena",
+      "sources": [
+        "Athena"
+      ]
+    },
+    {
+      "slug": "harmonic-photon",
+      "name": "Harmonic Photon",
+      "icon": "/images/games/hades-ii/icons/Keepsake_50.webp",
+      "badge": "Keepsake",
+      "subtitle": "Gift from Apollo",
+      "summary": "Uses: 1. Ranks up after 25 and 50 encounters.",
+      "tags": [
+        "Apollo"
+      ],
+      "filterGroup": "Apollo",
+      "sources": [
+        "Apollo"
+      ]
+    },
+    {
+      "slug": "iridescent-fan",
+      "name": "Iridescent Fan",
+      "icon": "/images/games/hades-ii/icons/Keepsake_47.webp",
+      "badge": "Keepsake",
+      "subtitle": "Gift from Hera",
+      "summary": "Uses: 1. Ranks up after 25 and 50 encounters.",
+      "tags": [
+        "Hera"
+      ],
+      "filterGroup": "Hera",
+      "sources": [
+        "Hera"
+      ]
+    },
+    {
+      "slug": "jeweled-pom",
+      "name": "Jeweled Pom",
+      "icon": "/images/games/hades-ii/icons/Keepsake_58.webp",
+      "badge": "Keepsake",
+      "subtitle": "Gift from Hades / Persephone",
+      "summary": "Levels: 1 / 2 / 3 (Rank 1–3). Ranks up after 25 and 50 encounters.",
+      "tags": [
+        "Hades / Persephone"
+      ],
+      "filterGroup": "Hades / Persephone",
+      "sources": [
+        "Hades / Persephone"
+      ]
+    },
+    {
+      "slug": "knuckle-bones",
+      "name": "Knuckle Bones",
+      "icon": "/images/games/hades-ii/icons/Keepsake_28.webp",
+      "badge": "Keepsake",
+      "subtitle": "Gift from Odysseus",
+      "summary": "Damage: 5% / 10% / 15% (Rank 1–3) · Defense: 10%. Ranks up after 25 and 50 encounters.",
+      "tags": [
+        "Odysseus"
+      ],
+      "filterGroup": "Odysseus",
+      "sources": [
+        "Odysseus"
+      ]
+    },
+    {
+      "slug": "lion-fang",
+      "name": "Lion Fang",
+      "icon": "/images/games/hades-ii/icons/Keepsake_35.webp",
+      "badge": "Keepsake",
+      "subtitle": "Gift from Heracles",
+      "summary": "Starting Bonus: +30% / +40% / +50% (Rank 1–3) · Current Bonus: 0% · Decay Rate: 5%. Ranks up after 25 and 50 encounters.",
+      "tags": [
+        "Heracles"
+      ],
+      "filterGroup": "Heracles",
+      "sources": [
+        "Heracles"
+      ]
+    },
+    {
+      "slug": "luckier-tooth",
+      "name": "Luckier Tooth",
+      "icon": "/images/games/hades-ii/icons/Keepsake_29.webp",
+      "badge": "Keepsake",
+      "subtitle": "Gift from Schelemeus",
+      "summary": "Last Stand Life: 51 / 76 / 101 (Rank 1–3). Ranks up after 25 and 50 encounters.",
+      "tags": [
+        "Schelemeus"
+      ],
+      "filterGroup": "Schelemeus",
+      "sources": [
+        "Schelemeus"
+      ]
+    },
+    {
+      "slug": "metallic-droplet",
+      "name": "Metallic Droplet",
+      "icon": "/images/games/hades-ii/icons/Keepsake_43.webp",
+      "badge": "Keepsake",
+      "subtitle": "Gift from Hermes",
+      "summary": "Duration: 200s / 250s / 300s (Rank 1–3) · Speed: +20%. Ranks up after 25 and 50 encounters.",
+      "tags": [
+        "Hermes"
+      ],
+      "filterGroup": "Hermes",
+      "sources": [
+        "Hermes"
+      ]
+    },
+    {
+      "slug": "moon-beam",
+      "name": "Moon Beam",
+      "icon": "/images/games/hades-ii/icons/Keepsake_45.webp",
+      "badge": "Keepsake",
+      "subtitle": "Gift from Selene",
+      "summary": "Count: 3 / 4 / 5 (Rank 1–3). Ranks up after 25 and 50 encounters.",
+      "tags": [
+        "Selene"
+      ],
+      "filterGroup": "Selene",
+      "sources": [
+        "Selene"
+      ]
+    },
+    {
+      "slug": "silken-sash",
+      "name": "Silken Sash",
+      "icon": "/images/games/hades-ii/icons/Keepsake_38.webp",
+      "badge": "Keepsake",
+      "subtitle": "Gift from Arachne",
+      "summary": "Player Armor: 2 / 3 / 4 (Rank 1–3) · Armor: 30. Ranks up after 25 and 50 encounters.",
+      "tags": [
+        "Arachne"
+      ],
+      "filterGroup": "Arachne",
+      "sources": [
+        "Arachne"
+      ]
+    },
+    {
+      "slug": "silver-wheel",
+      "name": "Silver Wheel",
+      "icon": "/images/games/hades-ii/icons/Keepsake_27.webp",
+      "badge": "Keepsake",
+      "subtitle": "Gift from Hecate",
+      "summary": "Magick Count: 50 / 75 / 100 (Rank 1–3). Ranks up after 25 and 50 encounters.",
+      "tags": [
+        "Hecate"
+      ],
+      "filterGroup": "Hecate",
+      "sources": [
+        "Hecate"
+      ]
+    },
+    {
+      "slug": "sword-hilt",
+      "name": "Sword Hilt",
+      "icon": "/images/games/hades-ii/icons/Keepsake_56.webp",
+      "badge": "Keepsake",
+      "subtitle": "Gift from Ares",
+      "summary": "Uses: 1. Ranks up after 25 and 50 encounters.",
+      "tags": [
+        "Ares"
+      ],
+      "filterGroup": "Ares",
+      "sources": [
+        "Ares"
+      ]
+    },
+    {
+      "slug": "time-piece",
+      "name": "Time Piece",
+      "icon": "/images/games/hades-ii/icons/Keepsake_59.webp",
+      "badge": "Keepsake",
+      "subtitle": "Gift from Chronos",
+      "summary": "Ranks up after 25 and 50 encounters.",
+      "tags": [
+        "Chronos"
+      ],
+      "filterGroup": "Chronos",
+      "sources": [
+        "Chronos"
+      ]
+    },
+    {
+      "slug": "transcendent-embryo",
+      "name": "Transcendent Embryo",
+      "icon": "/images/games/hades-ii/icons/Keepsake_42.webp",
+      "badge": "Keepsake",
+      "subtitle": "Gift from Chaos",
+      "summary": "Room Interval: 8s. Ranks up after 25 and 50 encounters.",
+      "tags": [
+        "Chaos"
+      ],
+      "filterGroup": "Chaos",
+      "sources": [
+        "Chaos"
+      ]
+    },
+    {
+      "slug": "vivid-sea",
+      "name": "Vivid Sea",
+      "icon": "/images/games/hades-ii/icons/Keepsake_48.webp",
+      "badge": "Keepsake",
+      "subtitle": "Gift from Poseidon",
+      "summary": "Uses: 1. Ranks up after 25 and 50 encounters.",
+      "tags": [
+        "Poseidon"
+      ],
+      "filterGroup": "Poseidon",
+      "sources": [
+        "Poseidon"
+      ]
+    },
+    {
+      "slug": "white-antler",
+      "name": "White Antler",
+      "icon": "/images/games/hades-ii/icons/Keepsake_44.webp",
+      "badge": "Keepsake",
+      "subtitle": "Gift from Artemis",
+      "summary": "Life: 30. Ranks up after 25 and 50 encounters.",
+      "tags": [
+        "Artemis"
+      ],
+      "filterGroup": "Artemis",
+      "sources": [
+        "Artemis"
+      ]
+    }
+  ]
+}

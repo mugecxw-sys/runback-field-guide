@@ -1,0 +1,309 @@
+{
+  "game": "hades-ii",
+  "version": "138174",
+  "category": "arcana",
+  "label": "Arcana",
+  "count": 25,
+  "entities": [
+    {
+      "slug": "death",
+      "name": "Death",
+      "icon": "/images/games/hades-ii/icons/Arcana_LastStand.webp",
+      "badge": "4 Grasp",
+      "subtitle": "4 Grasp",
+      "summary": "Death Defiances: +1 / +2 / +3 (Rank 1–3) · Defiance Slow Duration: 5s · Defiance Slow: 70% · Defiance Heal: 40%. Unlock: 25 Ashes. Upgrades: 18 Moon Dust, 1 Star Dust.",
+      "tags": [
+        "4 Grasp"
+      ],
+      "filterGroup": "Standard Grasp"
+    },
+    {
+      "slug": "divinity",
+      "name": "Divinity",
+      "icon": "/images/games/hades-ii/icons/Arcana_EpicRarityBoost.webp",
+      "badge": "0 Grasp",
+      "subtitle": "0 Grasp · Awakening",
+      "summary": "Rare+ Boon Chance: 5% / 10% / 15% (Rank 1–3). Unlock: 45 Ashes, 1 Golden Apple. Upgrades: 15 Moon Dust, 2 Feather.",
+      "tags": [
+        "Awakening"
+      ],
+      "filterGroup": "Awakening (0 Grasp)"
+    },
+    {
+      "slug": "eternity",
+      "name": "Eternity",
+      "icon": "/images/games/hades-ii/icons/Arcana_CastCount.webp",
+      "badge": "3 Grasp",
+      "subtitle": "3 Grasp",
+      "summary": "Slow: 40% · Slow Duration: 0.8s / 1s / 1.2s (Rank 1–3). Unlock: 25 Ashes. Upgrades: 5 Moon Dust, 2 Tears.",
+      "tags": [
+        "3 Grasp"
+      ],
+      "filterGroup": "Standard Grasp"
+    },
+    {
+      "slug": "excellence",
+      "name": "Excellence",
+      "icon": "/images/games/hades-ii/icons/Arcana_RarityBoost.webp",
+      "badge": "5 Grasp",
+      "subtitle": "5 Grasp",
+      "summary": "Rare+ Boon Chance: 30% / 40% / 50% (Rank 1–3). Unlock: 40 Ashes. Upgrades: 10 Moon Dust, 2 Wool.",
+      "tags": [
+        "5 Grasp"
+      ],
+      "filterGroup": "Standard Grasp"
+    },
+    {
+      "slug": "judgment",
+      "name": "Judgment",
+      "icon": "/images/games/hades-ii/icons/Arcana_CardDraw.webp",
+      "badge": "0 Grasp",
+      "subtitle": "0 Grasp · Awakening",
+      "summary": "Card Num: 3 / 4 / 5 (Rank 1–3). Unlock: 50 Ashes, 1 Feather. Upgrades: 30 Moon Dust, 20 Fate Fabric.",
+      "tags": [
+        "Awakening"
+      ],
+      "filterGroup": "Awakening (0 Grasp)"
+    },
+    {
+      "slug": "night",
+      "name": "Night",
+      "icon": "/images/games/hades-ii/icons/Arcana_MagicCrit.webp",
+      "badge": "2 Grasp",
+      "subtitle": "2 Grasp",
+      "summary": "Unlock: 35 Ashes. Upgrades: 6 Moon Dust, 1 Darkness.",
+      "tags": [
+        "2 Grasp"
+      ],
+      "filterGroup": "Standard Grasp"
+    },
+    {
+      "slug": "origination",
+      "name": "Origination",
+      "icon": "/images/games/hades-ii/icons/Arcana_StatusVulnerability.webp",
+      "badge": "5 Grasp",
+      "subtitle": "5 Grasp",
+      "summary": "Damage Boost: +25% / +38% / +50% (Rank 1–3). Unlock: 35 Ashes. Upgrades: 15 Moon Dust, 1 Shadow.",
+      "tags": [
+        "5 Grasp"
+      ],
+      "filterGroup": "Standard Grasp"
+    },
+    {
+      "slug": "persistence",
+      "name": "Persistence",
+      "icon": "/images/games/hades-ii/icons/Arcana_BonusHealth.webp",
+      "badge": "2 Grasp",
+      "subtitle": "2 Grasp",
+      "summary": "Unlock: 10 Ashes. Upgrades: 6 Moon Dust, 1 Feather.",
+      "tags": [
+        "2 Grasp"
+      ],
+      "filterGroup": "Standard Grasp"
+    },
+    {
+      "slug": "strength",
+      "name": "Strength",
+      "icon": "/images/games/hades-ii/icons/Arcana_LowHealthBonus.webp",
+      "badge": "4 Grasp",
+      "subtitle": "4 Grasp",
+      "summary": "Enhance Multiplier: 20% · Block Multiplier: 30% / 35% / 40% (Rank 1–3) · Defiance Heal: 40%. Unlock: 40 Ashes. Upgrades: 18 Moon Dust, 2 Feather.",
+      "tags": [
+        "4 Grasp"
+      ],
+      "filterGroup": "Standard Grasp"
+    },
+    {
+      "slug": "the-artificer",
+      "name": "The Artificer",
+      "icon": "/images/games/hades-ii/icons/Arcana_MetaToRunUpgrade.webp",
+      "badge": "3 Grasp",
+      "subtitle": "3 Grasp",
+      "summary": "Meta Conversion Use: 1 / 2 / 3 (Rank 1–3). Unlock: 35 Ashes. Upgrades: 8 Moon Dust, 2 Wool.",
+      "tags": [
+        "3 Grasp"
+      ],
+      "filterGroup": "Standard Grasp"
+    },
+    {
+      "slug": "the-boatman",
+      "name": "The Boatman",
+      "icon": "/images/games/hades-ii/icons/Arcana_StartingGold.webp",
+      "badge": "5 Grasp",
+      "subtitle": "5 Grasp",
+      "summary": "Starting Gold: +200 / +250 / +300 (Rank 1–3). Unlock: 30 Ashes. Upgrades: 15 Moon Dust, 1 Obol Points.",
+      "tags": [
+        "5 Grasp"
+      ],
+      "filterGroup": "Standard Grasp"
+    },
+    {
+      "slug": "the-centaur",
+      "name": "The Centaur",
+      "icon": "/images/games/hades-ii/icons/Arcana_MaxHealthPerRoom.webp",
+      "badge": "0 Grasp",
+      "subtitle": "0 Grasp · Awakening",
+      "summary": "Growth Value: +3 / +4 / +5 (Rank 1–3) · Room Interval: 5s. Unlock: 30 Ashes, 1 Cinder. Upgrades: 9 Moon Dust, 1 Golden Apple.",
+      "tags": [
+        "Awakening"
+      ],
+      "filterGroup": "Awakening (0 Grasp)"
+    },
+    {
+      "slug": "the-champions",
+      "name": "The Champions",
+      "icon": "/images/games/hades-ii/icons/Arcana_ScreenReroll.webp",
+      "badge": "4 Grasp",
+      "subtitle": "4 Grasp",
+      "summary": "Rerolls: +1 / +2 / +3 (Rank 1–3). Unlock: 35 Ashes. Upgrades: 15 Moon Dust, 2 Golden Apple.",
+      "tags": [
+        "4 Grasp"
+      ],
+      "filterGroup": "Standard Grasp"
+    },
+    {
+      "slug": "the-enchantress",
+      "name": "The Enchantress",
+      "icon": "/images/games/hades-ii/icons/Arcana_DoorReroll.webp",
+      "badge": "3 Grasp",
+      "subtitle": "3 Grasp",
+      "summary": "Rerolls: +1 / +2 / +3 (Rank 1–3). Unlock: 25 Ashes. Upgrades: 8 Moon Dust, 2 Pearl.",
+      "tags": [
+        "3 Grasp"
+      ],
+      "filterGroup": "Standard Grasp"
+    },
+    {
+      "slug": "the-fates",
+      "name": "The Fates",
+      "icon": "/images/games/hades-ii/icons/Arcana_TradeOff.webp",
+      "badge": "0 Grasp",
+      "subtitle": "0 Grasp · Awakening",
+      "summary": "Rerolls: +2 / +3 / +4 (Rank 1–3). Awakening: Activate all surrounding Cards. Unlock: 30 Ashes, 1 Wool. Upgrades: 9 Moon Dust, 2 Wool.",
+      "tags": [
+        "Awakening"
+      ],
+      "filterGroup": "Awakening (0 Grasp)"
+    },
+    {
+      "slug": "the-furies",
+      "name": "The Furies",
+      "icon": "/images/games/hades-ii/icons/Arcana_CastBuff.webp",
+      "badge": "2 Grasp",
+      "subtitle": "2 Grasp",
+      "summary": "Multiplier: +20% / +25% / +30% (Rank 1–3). Unlock: 3 Ashes. Upgrades: 5 Moon Dust, 1 Cinder.",
+      "tags": [
+        "2 Grasp"
+      ],
+      "filterGroup": "Standard Grasp"
+    },
+    {
+      "slug": "the-huntress",
+      "name": "The Huntress",
+      "icon": "/images/games/hades-ii/icons/Arcana_LowManaDamageBonus.webp",
+      "badge": "2 Grasp",
+      "subtitle": "2 Grasp",
+      "summary": "Damage Boost: +30% / +40% / +50% (Rank 1–3) · Magick Threshold: 99%. Unlock: 15 Ashes. Upgrades: 5 Moon Dust, 2 Wool.",
+      "tags": [
+        "2 Grasp"
+      ],
+      "filterGroup": "Standard Grasp"
+    },
+    {
+      "slug": "the-lovers",
+      "name": "The Lovers",
+      "icon": "/images/games/hades-ii/icons/Arcana_ChanneledBlock.webp",
+      "badge": "3 Grasp",
+      "subtitle": "3 Grasp",
+      "summary": "Shield Num: 1 / 2 / 3 (Rank 1–3). Unlock: 40 Ashes. Upgrades: 8 Moon Dust, 2 Tears.",
+      "tags": [
+        "3 Grasp"
+      ],
+      "filterGroup": "Standard Grasp"
+    },
+    {
+      "slug": "the-messenger",
+      "name": "The Messenger",
+      "icon": "/images/games/hades-ii/icons/Arcana_BonusDodge.webp",
+      "badge": "1 Grasp",
+      "subtitle": "1 Grasp",
+      "summary": "Speed Boost: +50% / +60% / +70% (Rank 1–3) · Duration: 1s. Unlock: 20 Ashes. Upgrades: 4 Moon Dust, 1 Feather.",
+      "tags": [
+        "1 Grasp"
+      ],
+      "filterGroup": "Standard Grasp"
+    },
+    {
+      "slug": "the-moon",
+      "name": "The Moon",
+      "icon": "/images/games/hades-ii/icons/Arcana_SorceryRegenUpgrade.webp",
+      "badge": "0 Grasp",
+      "subtitle": "0 Grasp · Awakening",
+      "summary": "Charge / Sec: 1 / 2 / 3 (Rank 1–3). Awakening: Activate any surrounding Card. Unlock: 30 Ashes, 1 Pearl. Upgrades: 9 Moon Dust, 2 Pearl.",
+      "tags": [
+        "Awakening"
+      ],
+      "filterGroup": "Awakening (0 Grasp)"
+    },
+    {
+      "slug": "the-queen",
+      "name": "The Queen",
+      "icon": "/images/games/hades-ii/icons/Arcana_BonusRarity.webp",
+      "badge": "0 Grasp",
+      "subtitle": "0 Grasp · Awakening",
+      "summary": "Rare+ Boon Chance: 6% / 8% / 10% (Rank 1–3). Unlock: 45 Ashes, 1 Tears. Upgrades: 6 Moon Dust, 2 Pearl.",
+      "tags": [
+        "Awakening"
+      ],
+      "filterGroup": "Awakening (0 Grasp)"
+    },
+    {
+      "slug": "the-sorceress",
+      "name": "The Sorceress",
+      "icon": "/images/games/hades-ii/icons/Arcana_ChanneledCast.webp",
+      "badge": "1 Grasp",
+      "subtitle": "1 Grasp",
+      "summary": "Damage Bonus: 20% / 25% / 30% (Rank 1–3). Unlock: 1 Ashes. Upgrades: 4 Moon Dust, 1 Tears.",
+      "tags": [
+        "1 Grasp"
+      ],
+      "filterGroup": "Standard Grasp"
+    },
+    {
+      "slug": "the-swift-runner",
+      "name": "The Swift Runner",
+      "icon": "/images/games/hades-ii/icons/Arcana_SprintShield.webp",
+      "badge": "1 Grasp",
+      "subtitle": "1 Grasp",
+      "summary": "Unlock: 15 Ashes. Upgrades: 4 Moon Dust, 1 Cinder.",
+      "tags": [
+        "1 Grasp"
+      ],
+      "filterGroup": "Standard Grasp"
+    },
+    {
+      "slug": "the-unseen",
+      "name": "The Unseen",
+      "icon": "/images/games/hades-ii/icons/Arcana_ManaOverTime.webp",
+      "badge": "5 Grasp",
+      "subtitle": "5 Grasp",
+      "summary": "Magick Regen: 6 / 8 / 10 (Rank 1–3). Unlock: 30 Ashes. Upgrades: 15 Moon Dust, 2 Tears.",
+      "tags": [
+        "5 Grasp"
+      ],
+      "filterGroup": "Standard Grasp"
+    },
+    {
+      "slug": "the-wayward-son",
+      "name": "The Wayward Son",
+      "icon": "/images/games/hades-ii/icons/Arcana_HealthRegen.webp",
+      "badge": "1 Grasp",
+      "subtitle": "1 Grasp",
+      "summary": "Unlock: 3 Ashes. Upgrades: 5 Moon Dust, 1 Cinder.",
+      "tags": [
+        "1 Grasp"
+      ],
+      "filterGroup": "Standard Grasp"
+    }
+  ]
+}

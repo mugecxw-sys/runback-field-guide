@@ -1,0 +1,1077 @@
+{
+  "game": "hades-ii",
+  "version": "138174",
+  "category": "prophecies",
+  "label": "Prophecies",
+  "count": 89,
+  "entities": [
+    {
+      "slug": "arcana-of-the-ages",
+      "name": "Arcana of the Ages",
+      "icon": "/images/games/hades-ii/icons/Items__Resources__Other__WeaponPointsRare.webp",
+      "badge": "5 Nightmare",
+      "subtitle": "Fated List of Minor Prophecies",
+      "summary": "Completion reward: 5 Nightmare.",
+      "tags": [
+        "5 Nightmare"
+      ],
+      "filterGroup": "Nightmare"
+    },
+    {
+      "slug": "awakened-aspect",
+      "name": "Awakened Aspect",
+      "icon": "/images/games/hades-ii/icons/Items__Resources__Other__Mixer5Common.webp",
+      "badge": "2 Star Dust",
+      "subtitle": "Fated List of Minor Prophecies",
+      "summary": "Completion reward: 2 Star Dust.",
+      "tags": [
+        "2 Star Dust"
+      ],
+      "filterGroup": "Star Dust"
+    },
+    {
+      "slug": "bared-fangs",
+      "name": "Bared Fangs",
+      "icon": "/images/games/hades-ii/icons/Items__Resources__Other__WeaponPointsRare.webp",
+      "badge": "2 Nightmare",
+      "subtitle": "Fated List of Minor Prophecies",
+      "summary": "Completion reward: 2 Nightmare.",
+      "tags": [
+        "2 Nightmare"
+      ],
+      "filterGroup": "Nightmare"
+    },
+    {
+      "slug": "bearing-dark-gifts",
+      "name": "Bearing Dark Gifts",
+      "icon": "/images/games/hades-ii/icons/Items__Resources__Other__Mixer5Common.webp",
+      "badge": "3 Star Dust",
+      "subtitle": "Fated List of Minor Prophecies",
+      "summary": "Completion reward: 3 Star Dust.",
+      "tags": [
+        "3 Star Dust"
+      ],
+      "filterGroup": "Star Dust"
+    },
+    {
+      "slug": "beyond-familiar",
+      "name": "Beyond Familiar",
+      "icon": "/images/games/hades-ii/icons/Items__Resources__Other__SuperGiftDrop.webp",
+      "badge": "3 Ambrosia",
+      "subtitle": "Fated List of Minor Prophecies",
+      "summary": "Completion reward: 3 Ambrosia.",
+      "tags": [
+        "3 Ambrosia"
+      ],
+      "filterGroup": "Ambrosia"
+    },
+    {
+      "slug": "bitter-tears",
+      "name": "Bitter Tears",
+      "icon": "/images/games/hades-ii/icons/Items__Resources__Alchemy__Shadow.webp",
+      "badge": "1 Shadow",
+      "subtitle": "Fated List of Minor Prophecies",
+      "summary": "Completion reward: 1 Shadow.",
+      "tags": [
+        "1 Shadow"
+      ],
+      "filterGroup": "Shadow"
+    },
+    {
+      "slug": "blades-of-pure-silver",
+      "name": "Blades of Pure Silver",
+      "icon": "/images/games/hades-ii/icons/Items__Resources__Plant__PlantFMoly.webp",
+      "badge": "1 Moly",
+      "subtitle": "Fated List of Minor Prophecies",
+      "summary": "Completion reward: 1 Moly.",
+      "tags": [
+        "1 Moly"
+      ],
+      "filterGroup": "Moly"
+    },
+    {
+      "slug": "born-to-win",
+      "name": "Born to Win",
+      "icon": "/images/games/hades-ii/icons/Items__Resources__Other__Mixer5Common.webp",
+      "badge": "2 Star Dust",
+      "subtitle": "Fated List of Minor Prophecies",
+      "summary": "Completion reward: 2 Star Dust.",
+      "tags": [
+        "2 Star Dust"
+      ],
+      "filterGroup": "Star Dust"
+    },
+    {
+      "slug": "breadth-of-knowledge",
+      "name": "Breadth of Knowledge",
+      "icon": "/images/games/hades-ii/icons/Items__Resources__Other__CardUpgradePoints.webp",
+      "badge": "7 Moon Dust",
+      "subtitle": "Fated List of Minor Prophecies",
+      "summary": "Completion reward: 7 Moon Dust.",
+      "tags": [
+        "7 Moon Dust"
+      ],
+      "filterGroup": "Moon Dust"
+    },
+    {
+      "slug": "close-companions",
+      "name": "Close Companions",
+      "icon": "/images/games/hades-ii/icons/Items__Resources__Common__MetaCurrency.webp",
+      "badge": "150 Bones",
+      "subtitle": "Fated List of Minor Prophecies",
+      "summary": "Completion reward: 150 Bones.",
+      "tags": [
+        "150 Bones"
+      ],
+      "filterGroup": "Bones"
+    },
+    {
+      "slug": "combined-might",
+      "name": "Combined Might",
+      "icon": "/images/games/hades-ii/icons/Items__Resources__Common__MetaCurrency.webp",
+      "badge": "3000 Bones",
+      "subtitle": "Fated List of Minor Prophecies",
+      "summary": "Completion reward: 3,000 Bones.",
+      "tags": [
+        "3,000 Bones"
+      ],
+      "filterGroup": "Bones"
+    },
+    {
+      "slug": "customary-gift",
+      "name": "Customary Gift",
+      "icon": "/images/games/hades-ii/icons/Items__Resources__Common__MetaCardPointsCommon.webp",
+      "badge": "10 Ashes",
+      "subtitle": "Fated List of Minor Prophecies",
+      "summary": "Completion reward: 10 Ashes.",
+      "tags": [
+        "10 Ashes"
+      ],
+      "filterGroup": "Ashes"
+    },
+    {
+      "slug": "den-mother",
+      "name": "Den Mother",
+      "icon": "/images/games/hades-ii/icons/Items__Resources__Other__Mixer5Common.webp",
+      "badge": "2 Star Dust",
+      "subtitle": "Fated List of Minor Prophecies",
+      "summary": "Completion reward: 2 Star Dust.",
+      "tags": [
+        "2 Star Dust"
+      ],
+      "filterGroup": "Star Dust"
+    },
+    {
+      "slug": "denier-of-suitors",
+      "name": "Denier of Suitors",
+      "icon": "/images/games/hades-ii/icons/Items__Resources__Common__MetaCurrency.webp",
+      "badge": "250 Bones",
+      "subtitle": "Fated List of Minor Prophecies",
+      "summary": "Completion reward: 250 Bones.",
+      "tags": [
+        "250 Bones"
+      ],
+      "filterGroup": "Bones"
+    },
+    {
+      "slug": "denizens-of-the-depths",
+      "name": "Denizens of the Depths",
+      "icon": "/images/games/hades-ii/icons/Items__Resources__Common__MetaCurrency.webp",
+      "badge": "500 Bones",
+      "subtitle": "Fated List of Minor Prophecies",
+      "summary": "Completion reward: 500 Bones.",
+      "tags": [
+        "500 Bones"
+      ],
+      "filterGroup": "Bones"
+    },
+    {
+      "slug": "dreams-of-respite",
+      "name": "Dreams of Respite",
+      "icon": "/images/games/hades-ii/icons/Items__Resources__Other__WeaponPointsRare.webp",
+      "badge": "3 Nightmare",
+      "subtitle": "Fated List of Minor Prophecies",
+      "summary": "Completion reward: 3 Nightmare.",
+      "tags": [
+        "3 Nightmare"
+      ],
+      "filterGroup": "Nightmare"
+    },
+    {
+      "slug": "dreams-of-terror",
+      "name": "Dreams of Terror",
+      "icon": "/images/games/hades-ii/icons/Items__Resources__Other__GemPoints.webp",
+      "badge": "800 Gemstones",
+      "subtitle": "Fated List of Minor Prophecies",
+      "summary": "Completion reward: 800 Gemstones.",
+      "tags": [
+        "800 Gemstones"
+      ],
+      "filterGroup": "Gemstones"
+    },
+    {
+      "slug": "dreams-of-victory",
+      "name": "Dreams of Victory",
+      "icon": "/images/games/hades-ii/icons/Items__Resources__Other__SuperGiftDrop.webp",
+      "badge": "3 Ambrosia",
+      "subtitle": "Fated List of Minor Prophecies",
+      "summary": "Completion reward: 3 Ambrosia.",
+      "tags": [
+        "3 Ambrosia"
+      ],
+      "filterGroup": "Ambrosia"
+    },
+    {
+      "slug": "drowned-ambitions",
+      "name": "Drowned Ambitions",
+      "icon": "/images/games/hades-ii/icons/Items__Resources__Alchemy__Shadow.webp",
+      "badge": "1 Shadow",
+      "subtitle": "Fated List of Minor Prophecies",
+      "summary": "Completion reward: 1 Shadow.",
+      "tags": [
+        "1 Shadow"
+      ],
+      "filterGroup": "Shadow"
+    },
+    {
+      "slug": "familiar-confidant",
+      "name": "Familiar Confidant",
+      "icon": "/images/games/hades-ii/icons/Items__Resources__Other__GiftDrop.webp",
+      "badge": "1 Nectar",
+      "subtitle": "Fated List of Minor Prophecies",
+      "summary": "Completion reward: 1 Nectar.",
+      "tags": [
+        "1 Nectar"
+      ],
+      "filterGroup": "Nectar"
+    },
+    {
+      "slug": "family-in-need",
+      "name": "Family in Need",
+      "icon": "/images/games/hades-ii/icons/Items__Resources__Ore__OreFSilver.webp",
+      "badge": "10 Silver",
+      "subtitle": "Fated List of Minor Prophecies",
+      "summary": "Completion reward: 10 Silver.",
+      "tags": [
+        "10 Silver"
+      ],
+      "filterGroup": "Silver"
+    },
+    {
+      "slug": "gifts-of-the-moon",
+      "name": "Gifts of the Moon",
+      "icon": "/images/games/hades-ii/icons/Items__Resources__Common__MetaCurrency.webp",
+      "badge": "300 Bones",
+      "subtitle": "Fated List of Minor Prophecies",
+      "summary": "Completion reward: 300 Bones.",
+      "tags": [
+        "300 Bones"
+      ],
+      "filterGroup": "Bones"
+    },
+    {
+      "slug": "godsent-favor",
+      "name": "Godsent Favor",
+      "icon": "/images/games/hades-ii/icons/Items__Resources__Other__CardUpgradePoints.webp",
+      "badge": "9 Moon Dust",
+      "subtitle": "Fated List of Minor Prophecies",
+      "summary": "Completion reward: 9 Moon Dust.",
+      "tags": [
+        "9 Moon Dust"
+      ],
+      "filterGroup": "Moon Dust"
+    },
+    {
+      "slug": "harbinger-of-doom",
+      "name": "Harbinger of Doom",
+      "icon": "/images/games/hades-ii/icons/Items__Resources__Other__GiftDrop.webp",
+      "badge": "1 Nectar",
+      "subtitle": "Fated List of Minor Prophecies",
+      "summary": "Completion reward: 1 Nectar.",
+      "tags": [
+        "1 Nectar"
+      ],
+      "filterGroup": "Nectar"
+    },
+    {
+      "slug": "haunted-by-the-past",
+      "name": "Haunted by the Past",
+      "icon": "/images/games/hades-ii/icons/Items__Resources__Other__SuperGiftDrop.webp",
+      "badge": "2 Ambrosia",
+      "subtitle": "Fated List of Minor Prophecies",
+      "summary": "Completion reward: 2 Ambrosia.",
+      "tags": [
+        "2 Ambrosia"
+      ],
+      "filterGroup": "Ambrosia"
+    },
+    {
+      "slug": "home-in-the-crossroads",
+      "name": "Home in the Crossroads",
+      "icon": "/images/games/hades-ii/icons/Items__Resources__Other__GiftDrop.webp",
+      "badge": "10 Nectar",
+      "subtitle": "Fated List of Minor Prophecies",
+      "summary": "Completion reward: 10 Nectar.",
+      "tags": [
+        "10 Nectar"
+      ],
+      "filterGroup": "Nectar"
+    },
+    {
+      "slug": "improbable-outcomes",
+      "name": "Improbable Outcomes",
+      "icon": "/images/games/hades-ii/icons/Items__Resources__Other__WeaponPointsRare.webp",
+      "badge": "3 Nightmare",
+      "subtitle": "Fated List of Minor Prophecies",
+      "summary": "Completion reward: 3 Nightmare.",
+      "tags": [
+        "3 Nightmare"
+      ],
+      "filterGroup": "Nightmare"
+    },
+    {
+      "slug": "keeper-of-shadows",
+      "name": "Keeper of Shadows",
+      "icon": "/images/games/hades-ii/icons/Items__Resources__Common__MetaCurrency.webp",
+      "badge": "120 Bones",
+      "subtitle": "Fated List of Minor Prophecies",
+      "summary": "Completion reward: 120 Bones.",
+      "tags": [
+        "120 Bones"
+      ],
+      "filterGroup": "Bones"
+    },
+    {
+      "slug": "major-arcana",
+      "name": "Major Arcana",
+      "icon": "/images/games/hades-ii/icons/Items__Resources__Common__MetaCardPointsCommon.webp",
+      "badge": "100 Ashes",
+      "subtitle": "Fated List of Minor Prophecies",
+      "summary": "Completion reward: 100 Ashes.",
+      "tags": [
+        "100 Ashes"
+      ],
+      "filterGroup": "Ashes"
+    },
+    {
+      "slug": "master-of-light",
+      "name": "Master of Light",
+      "icon": "/images/games/hades-ii/icons/Items__Resources__Common__MetaCurrency.webp",
+      "badge": "500 Bones",
+      "subtitle": "Fated List of Minor Prophecies",
+      "summary": "Completion reward: 500 Bones.",
+      "tags": [
+        "500 Bones"
+      ],
+      "filterGroup": "Bones"
+    },
+    {
+      "slug": "master-of-revelry",
+      "name": "Master of Revelry",
+      "icon": "/images/games/hades-ii/icons/Items__Resources__Common__MetaCurrency.webp",
+      "badge": "500 Bones",
+      "subtitle": "Fated List of Minor Prophecies",
+      "summary": "Completion reward: 500 Bones.",
+      "tags": [
+        "500 Bones"
+      ],
+      "filterGroup": "Bones"
+    },
+    {
+      "slug": "master-of-swiftness",
+      "name": "Master of Swiftness",
+      "icon": "/images/games/hades-ii/icons/Items__Resources__Common__MetaCurrency.webp",
+      "badge": "500 Bones",
+      "subtitle": "Fated List of Minor Prophecies",
+      "summary": "Completion reward: 500 Bones.",
+      "tags": [
+        "500 Bones"
+      ],
+      "filterGroup": "Bones"
+    },
+    {
+      "slug": "master-of-the-dead",
+      "name": "Master of the Dead",
+      "icon": "/images/games/hades-ii/icons/Items__Resources__Common__MetaCurrency.webp",
+      "badge": "300 Bones",
+      "subtitle": "Fated List of Minor Prophecies",
+      "summary": "Completion reward: 300 Bones.",
+      "tags": [
+        "300 Bones"
+      ],
+      "filterGroup": "Bones"
+    },
+    {
+      "slug": "master-of-the-forge",
+      "name": "Master of the Forge",
+      "icon": "/images/games/hades-ii/icons/Items__Resources__Common__MetaCurrency.webp",
+      "badge": "500 Bones",
+      "subtitle": "Fated List of Minor Prophecies",
+      "summary": "Completion reward: 500 Bones.",
+      "tags": [
+        "500 Bones"
+      ],
+      "filterGroup": "Bones"
+    },
+    {
+      "slug": "master-of-the-heavens",
+      "name": "Master of the Heavens",
+      "icon": "/images/games/hades-ii/icons/Items__Resources__Common__MetaCurrency.webp",
+      "badge": "500 Bones",
+      "subtitle": "Fated List of Minor Prophecies",
+      "summary": "Completion reward: 500 Bones.",
+      "tags": [
+        "500 Bones"
+      ],
+      "filterGroup": "Bones"
+    },
+    {
+      "slug": "master-of-the-sea",
+      "name": "Master of the Sea",
+      "icon": "/images/games/hades-ii/icons/Items__Resources__Common__MetaCurrency.webp",
+      "badge": "500 Bones",
+      "subtitle": "Fated List of Minor Prophecies",
+      "summary": "Completion reward: 500 Bones.",
+      "tags": [
+        "500 Bones"
+      ],
+      "filterGroup": "Bones"
+    },
+    {
+      "slug": "master-of-war",
+      "name": "Master of War",
+      "icon": "/images/games/hades-ii/icons/Items__Resources__Common__MetaCurrency.webp",
+      "badge": "500 Bones",
+      "subtitle": "Fated List of Minor Prophecies",
+      "summary": "Completion reward: 500 Bones.",
+      "tags": [
+        "500 Bones"
+      ],
+      "filterGroup": "Bones"
+    },
+    {
+      "slug": "melinoe-find-us",
+      "name": "Melinoë, Find Us",
+      "icon": "/images/games/hades-ii/icons/Items__Resources__Other__WeaponPointsRare.webp",
+      "badge": "3 Nightmare",
+      "subtitle": "Fated List of Minor Prophecies",
+      "summary": "Completion reward: 3 Nightmare.",
+      "tags": [
+        "3 Nightmare"
+      ],
+      "filterGroup": "Nightmare"
+    },
+    {
+      "slug": "mindful-craft",
+      "name": "Mindful Craft",
+      "icon": "/images/games/hades-ii/icons/Items__Resources__Plant__PlantFNightshadeSeed.webp",
+      "badge": "2 Nightshade Seeds",
+      "subtitle": "Fated List of Minor Prophecies",
+      "summary": "Completion reward: 2 Nightshade Seeds.",
+      "tags": [
+        "2 Nightshade Seeds"
+      ],
+      "filterGroup": "Nightshade Seeds"
+    },
+    {
+      "slug": "mistress-of-battle",
+      "name": "Mistress of Battle",
+      "icon": "/images/games/hades-ii/icons/Items__Resources__Common__MetaCurrency.webp",
+      "badge": "500 Bones",
+      "subtitle": "Fated List of Minor Prophecies",
+      "summary": "Completion reward: 500 Bones.",
+      "tags": [
+        "500 Bones"
+      ],
+      "filterGroup": "Bones"
+    },
+    {
+      "slug": "mistress-of-beauty",
+      "name": "Mistress of Beauty",
+      "icon": "/images/games/hades-ii/icons/Items__Resources__Common__MetaCurrency.webp",
+      "badge": "500 Bones",
+      "subtitle": "Fated List of Minor Prophecies",
+      "summary": "Completion reward: 500 Bones.",
+      "tags": [
+        "500 Bones"
+      ],
+      "filterGroup": "Bones"
+    },
+    {
+      "slug": "mistress-of-seasons",
+      "name": "Mistress of Seasons",
+      "icon": "/images/games/hades-ii/icons/Items__Resources__Common__MetaCurrency.webp",
+      "badge": "500 Bones",
+      "subtitle": "Fated List of Minor Prophecies",
+      "summary": "Completion reward: 500 Bones.",
+      "tags": [
+        "500 Bones"
+      ],
+      "filterGroup": "Bones"
+    },
+    {
+      "slug": "mistress-of-the-hearth",
+      "name": "Mistress of the Hearth",
+      "icon": "/images/games/hades-ii/icons/Items__Resources__Common__MetaCurrency.webp",
+      "badge": "500 Bones",
+      "subtitle": "Fated List of Minor Prophecies",
+      "summary": "Completion reward: 500 Bones.",
+      "tags": [
+        "500 Bones"
+      ],
+      "filterGroup": "Bones"
+    },
+    {
+      "slug": "mistress-of-the-hunt",
+      "name": "Mistress of the Hunt",
+      "icon": "/images/games/hades-ii/icons/Items__Resources__Common__MetaCurrency.webp",
+      "badge": "500 Bones",
+      "subtitle": "Fated List of Minor Prophecies",
+      "summary": "Completion reward: 500 Bones.",
+      "tags": [
+        "500 Bones"
+      ],
+      "filterGroup": "Bones"
+    },
+    {
+      "slug": "mistress-of-wedlock",
+      "name": "Mistress of Wedlock",
+      "icon": "/images/games/hades-ii/icons/Items__Resources__Common__MetaCurrency.webp",
+      "badge": "500 Bones",
+      "subtitle": "Fated List of Minor Prophecies",
+      "summary": "Completion reward: 500 Bones.",
+      "tags": [
+        "500 Bones"
+      ],
+      "filterGroup": "Bones"
+    },
+    {
+      "slug": "natural-talent",
+      "name": "Natural Talent",
+      "icon": "/images/games/hades-ii/icons/Items__Resources__Other__CardUpgradePoints.webp",
+      "badge": "4 Moon Dust",
+      "subtitle": "Fated List of Minor Prophecies",
+      "summary": "Completion reward: 4 Moon Dust.",
+      "tags": [
+        "4 Moon Dust"
+      ],
+      "filterGroup": "Moon Dust"
+    },
+    {
+      "slug": "nobody-but-nobody",
+      "name": "Nobody But Nobody",
+      "icon": "/images/games/hades-ii/icons/Items__Resources__Common__MetaCurrency.webp",
+      "badge": "60 Bones",
+      "subtitle": "Fated List of Minor Prophecies",
+      "summary": "Completion reward: 60 Bones.",
+      "tags": [
+        "60 Bones"
+      ],
+      "filterGroup": "Bones"
+    },
+    {
+      "slug": "note-to-self",
+      "name": "Note to Self",
+      "icon": "/images/games/hades-ii/icons/Items__Resources__Common__MemPointsCommon.webp",
+      "badge": "25 Psyche",
+      "subtitle": "Fated List of Minor Prophecies",
+      "summary": "Completion reward: 25 Psyche.",
+      "tags": [
+        "25 Psyche"
+      ],
+      "filterGroup": "Psyche"
+    },
+    {
+      "slug": "original-sins",
+      "name": "Original Sins",
+      "icon": "/images/games/hades-ii/icons/Items__Resources__Common__MetaCurrency.webp",
+      "badge": "700 Bones",
+      "subtitle": "Fated List of Minor Prophecies",
+      "summary": "Completion reward: 700 Bones.",
+      "tags": [
+        "700 Bones"
+      ],
+      "filterGroup": "Bones"
+    },
+    {
+      "slug": "original-virtues",
+      "name": "Original Virtues",
+      "icon": "/images/games/hades-ii/icons/Items__Resources__Common__MetaCurrency.webp",
+      "badge": "700 Bones",
+      "subtitle": "Fated List of Minor Prophecies",
+      "summary": "Completion reward: 700 Bones.",
+      "tags": [
+        "700 Bones"
+      ],
+      "filterGroup": "Bones"
+    },
+    {
+      "slug": "power-beyond-legend",
+      "name": "Power Beyond Legend",
+      "icon": "/images/games/hades-ii/icons/Items__Resources__Common__MetaCurrency.webp",
+      "badge": "3000 Bones",
+      "subtitle": "Fated List of Minor Prophecies",
+      "summary": "Completion reward: 3,000 Bones.",
+      "tags": [
+        "3,000 Bones"
+      ],
+      "filterGroup": "Bones"
+    },
+    {
+      "slug": "precision-instruments",
+      "name": "Precision Instruments",
+      "icon": "/images/games/hades-ii/icons/Items__Resources__Alchemy__Shadow.webp",
+      "badge": "3 Shadow",
+      "subtitle": "Fated List of Minor Prophecies",
+      "summary": "Completion reward: 3 Shadow.",
+      "tags": [
+        "3 Shadow"
+      ],
+      "filterGroup": "Shadow"
+    },
+    {
+      "slug": "shadow-of-death",
+      "name": "Shadow of Death",
+      "icon": "/images/games/hades-ii/icons/Items__Resources__Common__MetaFabric.webp",
+      "badge": "5 Fate Fabric",
+      "subtitle": "Fated List of Minor Prophecies",
+      "summary": "Completion reward: 5 Fate Fabric.",
+      "tags": [
+        "5 Fate Fabric"
+      ],
+      "filterGroup": "Fate Fabric"
+    },
+    {
+      "slug": "shadow-of-doom",
+      "name": "Shadow of Doom",
+      "icon": "/images/games/hades-ii/icons/Items__Resources__Other__CardUpgradePoints.webp",
+      "badge": "8 Moon Dust",
+      "subtitle": "Fated List of Minor Prophecies",
+      "summary": "Completion reward: 8 Moon Dust.",
+      "tags": [
+        "8 Moon Dust"
+      ],
+      "filterGroup": "Moon Dust"
+    },
+    {
+      "slug": "silk-and-spitefulness",
+      "name": "Silk and Spitefulness",
+      "icon": "/images/games/hades-ii/icons/Items__Resources__Other__SuperGiftDrop.webp",
+      "badge": "3 Ambrosia",
+      "subtitle": "Fated List of Minor Prophecies",
+      "summary": "Completion reward: 3 Ambrosia.",
+      "tags": [
+        "3 Ambrosia"
+      ],
+      "filterGroup": "Ambrosia"
+    },
+    {
+      "slug": "soundest-of-sleepers",
+      "name": "Soundest of Sleepers",
+      "icon": "/images/games/hades-ii/icons/Items__Resources__Other__WeaponPointsRare.webp",
+      "badge": "2 Nightmare",
+      "subtitle": "Fated List of Minor Prophecies",
+      "summary": "Completion reward: 2 Nightmare.",
+      "tags": [
+        "2 Nightmare"
+      ],
+      "filterGroup": "Nightmare"
+    },
+    {
+      "slug": "spectral-forms",
+      "name": "Spectral Forms",
+      "icon": "/images/games/hades-ii/icons/Items__Resources__Common__MemPointsCommon.webp",
+      "badge": "40 Psyche",
+      "subtitle": "Fated List of Minor Prophecies",
+      "summary": "Completion reward: 40 Psyche.",
+      "tags": [
+        "40 Psyche"
+      ],
+      "filterGroup": "Psyche"
+    },
+    {
+      "slug": "storm-in-the-heavens",
+      "name": "Storm in the Heavens",
+      "icon": "/images/games/hades-ii/icons/Items__Resources__Common__MetaCurrency.webp",
+      "badge": "1000 Bones",
+      "subtitle": "Fated List of Minor Prophecies",
+      "summary": "Completion reward: 1,000 Bones.",
+      "tags": [
+        "1,000 Bones"
+      ],
+      "filterGroup": "Bones"
+    },
+    {
+      "slug": "sword-of-the-night",
+      "name": "Sword of the Night",
+      "icon": "/images/games/hades-ii/icons/Items__Resources__Other__WeaponPointsRare.webp",
+      "badge": "4 Nightmare",
+      "subtitle": "Fated List of Minor Prophecies",
+      "summary": "Completion reward: 4 Nightmare.",
+      "tags": [
+        "4 Nightmare"
+      ],
+      "filterGroup": "Nightmare"
+    },
+    {
+      "slug": "temporary-setback",
+      "name": "Temporary Setback",
+      "icon": "/images/games/hades-ii/icons/Items__Resources__Common__MetaCurrency.webp",
+      "badge": "1000 Bones",
+      "subtitle": "Fated List of Minor Prophecies",
+      "summary": "Completion reward: 1,000 Bones.",
+      "tags": [
+        "1,000 Bones"
+      ],
+      "filterGroup": "Bones"
+    },
+    {
+      "slug": "the-argent-skull",
+      "name": "The Argent Skull",
+      "icon": "/images/games/hades-ii/icons/Items__Resources__Common__MetaCurrency.webp",
+      "badge": "250 Bones",
+      "subtitle": "Fated List of Minor Prophecies",
+      "summary": "Completion reward: 250 Bones.",
+      "tags": [
+        "250 Bones"
+      ],
+      "filterGroup": "Bones"
+    },
+    {
+      "slug": "the-arms-of-night",
+      "name": "The Arms of Night",
+      "icon": "/images/games/hades-ii/icons/Items__Resources__Common__MetaCurrency.webp",
+      "badge": "200 Bones",
+      "subtitle": "Fated List of Minor Prophecies",
+      "summary": "Completion reward: 200 Bones.",
+      "tags": [
+        "200 Bones"
+      ],
+      "filterGroup": "Bones"
+    },
+    {
+      "slug": "the-black-coat",
+      "name": "The Black Coat",
+      "icon": "/images/games/hades-ii/icons/Items__Resources__Common__MetaCurrency.webp",
+      "badge": "250 Bones",
+      "subtitle": "Fated List of Minor Prophecies",
+      "summary": "Completion reward: 250 Bones.",
+      "tags": [
+        "250 Bones"
+      ],
+      "filterGroup": "Bones"
+    },
+    {
+      "slug": "the-crow-s-aspect",
+      "name": "The Crow's Aspect",
+      "icon": "/images/games/hades-ii/icons/Items__Resources__Other__SuperGiftDrop.webp",
+      "badge": "2 Ambrosia",
+      "subtitle": "Fated List of Minor Prophecies",
+      "summary": "Completion reward: 2 Ambrosia.",
+      "tags": [
+        "2 Ambrosia"
+      ],
+      "filterGroup": "Ambrosia"
+    },
+    {
+      "slug": "the-destroyer-s-aspect",
+      "name": "The Destroyer's Aspect",
+      "icon": "/images/games/hades-ii/icons/Items__Resources__Other__SuperGiftDrop.webp",
+      "badge": "2 Ambrosia",
+      "subtitle": "Fated List of Minor Prophecies",
+      "summary": "Completion reward: 2 Ambrosia.",
+      "tags": [
+        "2 Ambrosia"
+      ],
+      "filterGroup": "Ambrosia"
+    },
+    {
+      "slug": "the-grave-s-aspect",
+      "name": "The Grave's Aspect",
+      "icon": "/images/games/hades-ii/icons/Items__Resources__Other__SuperGiftDrop.webp",
+      "badge": "2 Ambrosia",
+      "subtitle": "Fated List of Minor Prophecies",
+      "summary": "Completion reward: 2 Ambrosia.",
+      "tags": [
+        "2 Ambrosia"
+      ],
+      "filterGroup": "Ambrosia"
+    },
+    {
+      "slug": "the-invoker",
+      "name": "The Invoker",
+      "icon": "/images/games/hades-ii/icons/Items__Resources__Common__MemPointsCommon.webp",
+      "badge": "25 Psyche",
+      "subtitle": "Fated List of Minor Prophecies",
+      "summary": "Completion reward: 25 Psyche.",
+      "tags": [
+        "25 Psyche"
+      ],
+      "filterGroup": "Psyche"
+    },
+    {
+      "slug": "the-jackal-s-aspect",
+      "name": "The Jackal's Aspect",
+      "icon": "/images/games/hades-ii/icons/Items__Resources__Other__SuperGiftDrop.webp",
+      "badge": "2 Ambrosia",
+      "subtitle": "Fated List of Minor Prophecies",
+      "summary": "Completion reward: 2 Ambrosia.",
+      "tags": [
+        "2 Ambrosia"
+      ],
+      "filterGroup": "Ambrosia"
+    },
+    {
+      "slug": "the-moonstone-axe",
+      "name": "The Moonstone Axe",
+      "icon": "/images/games/hades-ii/icons/Items__Resources__Common__MetaCurrency.webp",
+      "badge": "250 Bones",
+      "subtitle": "Fated List of Minor Prophecies",
+      "summary": "Completion reward: 250 Bones.",
+      "tags": [
+        "250 Bones"
+      ],
+      "filterGroup": "Bones"
+    },
+    {
+      "slug": "the-shadow-s-aspect",
+      "name": "The Shadow's Aspect",
+      "icon": "/images/games/hades-ii/icons/Items__Resources__Other__SuperGiftDrop.webp",
+      "badge": "2 Ambrosia",
+      "subtitle": "Fated List of Minor Prophecies",
+      "summary": "Completion reward: 2 Ambrosia.",
+      "tags": [
+        "2 Ambrosia"
+      ],
+      "filterGroup": "Ambrosia"
+    },
+    {
+      "slug": "the-sister-blades",
+      "name": "The Sister Blades",
+      "icon": "/images/games/hades-ii/icons/Items__Resources__Common__MetaCurrency.webp",
+      "badge": "250 Bones",
+      "subtitle": "Fated List of Minor Prophecies",
+      "summary": "Completion reward: 250 Bones.",
+      "tags": [
+        "250 Bones"
+      ],
+      "filterGroup": "Bones"
+    },
+    {
+      "slug": "the-umbral-flames",
+      "name": "The Umbral Flames",
+      "icon": "/images/games/hades-ii/icons/Items__Resources__Common__MetaCurrency.webp",
+      "badge": "250 Bones",
+      "subtitle": "Fated List of Minor Prophecies",
+      "summary": "Completion reward: 250 Bones.",
+      "tags": [
+        "250 Bones"
+      ],
+      "filterGroup": "Bones"
+    },
+    {
+      "slug": "the-unseen-sentinel",
+      "name": "The Unseen Sentinel",
+      "icon": "/images/games/hades-ii/icons/Items__Resources__Other__WeaponPointsRare.webp",
+      "badge": "5 Nightmare",
+      "subtitle": "Fated List of Minor Prophecies",
+      "summary": "Completion reward: 5 Nightmare.",
+      "tags": [
+        "5 Nightmare"
+      ],
+      "filterGroup": "Nightmare"
+    },
+    {
+      "slug": "the-warrior-s-aspect",
+      "name": "The Warrior's Aspect",
+      "icon": "/images/games/hades-ii/icons/Items__Resources__Other__SuperGiftDrop.webp",
+      "badge": "2 Ambrosia",
+      "subtitle": "Fated List of Minor Prophecies",
+      "summary": "Completion reward: 2 Ambrosia.",
+      "tags": [
+        "2 Ambrosia"
+      ],
+      "filterGroup": "Ambrosia"
+    },
+    {
+      "slug": "the-witch-s-staff",
+      "name": "The Witch's Staff",
+      "icon": "/images/games/hades-ii/icons/Items__Resources__Common__MetaCurrency.webp",
+      "badge": "250 Bones",
+      "subtitle": "Fated List of Minor Prophecies",
+      "summary": "Completion reward: 250 Bones.",
+      "tags": [
+        "250 Bones"
+      ],
+      "filterGroup": "Bones"
+    },
+    {
+      "slug": "tools-of-the-unseen",
+      "name": "Tools of the Unseen",
+      "icon": "/images/games/hades-ii/icons/Items__Resources__Common__MetaCardPointsCommon.webp",
+      "badge": "40 Ashes",
+      "subtitle": "Fated List of Minor Prophecies",
+      "summary": "Completion reward: 40 Ashes.",
+      "tags": [
+        "40 Ashes"
+      ],
+      "filterGroup": "Ashes"
+    },
+    {
+      "slug": "unfinished-business",
+      "name": "Unfinished Business",
+      "icon": "/images/games/hades-ii/icons/Items__Resources__Other__SuperGiftDrop.webp",
+      "badge": "3 Ambrosia",
+      "subtitle": "Fated List of Minor Prophecies",
+      "summary": "Completion reward: 3 Ambrosia.",
+      "tags": [
+        "3 Ambrosia"
+      ],
+      "filterGroup": "Ambrosia"
+    },
+    {
+      "slug": "unrivaled-prowess",
+      "name": "Unrivaled Prowess",
+      "icon": "/images/games/hades-ii/icons/Items__Resources__Other__WeaponPointsRare.webp",
+      "badge": "8 Nightmare",
+      "subtitle": "Fated List of Minor Prophecies",
+      "summary": "Completion reward: 8 Nightmare.",
+      "tags": [
+        "8 Nightmare"
+      ],
+      "filterGroup": "Nightmare"
+    },
+    {
+      "slug": "valued-customer",
+      "name": "Valued Customer",
+      "icon": "/images/games/hades-ii/icons/Items__Resources__Common__MemPointsCommon.webp",
+      "badge": "80 Psyche",
+      "subtitle": "Fated List of Minor Prophecies",
+      "summary": "Completion reward: 80 Psyche.",
+      "tags": [
+        "80 Psyche"
+      ],
+      "filterGroup": "Psyche"
+    },
+    {
+      "slug": "visions-of-victory",
+      "name": "Visions of Victory",
+      "icon": "/images/games/hades-ii/icons/Items__Resources__Common__MetaCurrency.webp",
+      "badge": "80 Bones",
+      "subtitle": "Fated List of Minor Prophecies",
+      "summary": "Completion reward: 80 Bones.",
+      "tags": [
+        "80 Bones"
+      ],
+      "filterGroup": "Bones"
+    },
+    {
+      "slug": "voice-and-vanity",
+      "name": "Voice and Vanity",
+      "icon": "/images/games/hades-ii/icons/Items__Resources__Other__SuperGiftDrop.webp",
+      "badge": "4 Ambrosia",
+      "subtitle": "Fated List of Minor Prophecies",
+      "summary": "Completion reward: 4 Ambrosia.",
+      "tags": [
+        "4 Ambrosia"
+      ],
+      "filterGroup": "Ambrosia"
+    },
+    {
+      "slug": "voice-of-truth",
+      "name": "Voice of Truth",
+      "icon": "/images/games/hades-ii/icons/Items__Resources__Common__MetaCurrency.webp",
+      "badge": "300 Bones",
+      "subtitle": "Fated List of Minor Prophecies",
+      "summary": "Completion reward: 300 Bones.",
+      "tags": [
+        "300 Bones"
+      ],
+      "filterGroup": "Bones"
+    },
+    {
+      "slug": "weaver-of-fineries",
+      "name": "Weaver of Fineries",
+      "icon": "/images/games/hades-ii/icons/Items__Resources__Common__MetaFabric.webp",
+      "badge": "3 Fate Fabric",
+      "subtitle": "Fated List of Minor Prophecies",
+      "summary": "Completion reward: 3 Fate Fabric.",
+      "tags": [
+        "3 Fate Fabric"
+      ],
+      "filterGroup": "Fate Fabric"
+    },
+    {
+      "slug": "weight-in-gold",
+      "name": "Weight in Gold",
+      "icon": "/images/games/hades-ii/icons/Items__Resources__Common__MetaCurrency.webp",
+      "badge": "150 Bones",
+      "subtitle": "Fated List of Minor Prophecies",
+      "summary": "Completion reward: 150 Bones.",
+      "tags": [
+        "150 Bones"
+      ],
+      "filterGroup": "Bones"
+    },
+    {
+      "slug": "whims-of-chaos",
+      "name": "Whims of Chaos",
+      "icon": "/images/games/hades-ii/icons/Items__Resources__Other__CardUpgradePoints.webp",
+      "badge": "10 Moon Dust",
+      "subtitle": "Fated List of Minor Prophecies",
+      "summary": "Completion reward: 10 Moon Dust.",
+      "tags": [
+        "10 Moon Dust"
+      ],
+      "filterGroup": "Moon Dust"
+    },
+    {
+      "slug": "wings-of-freedom",
+      "name": "Wings of Freedom",
+      "icon": "/images/games/hades-ii/icons/Items__Resources__Common__MetaCurrency.webp",
+      "badge": "300 Bones",
+      "subtitle": "Fated List of Minor Prophecies",
+      "summary": "Completion reward: 300 Bones.",
+      "tags": [
+        "300 Bones"
+      ],
+      "filterGroup": "Bones"
+    },
+    {
+      "slug": "witch-of-changing",
+      "name": "Witch of Changing",
+      "icon": "/images/games/hades-ii/icons/Items__Resources__Common__MetaCurrency.webp",
+      "badge": "300 Bones",
+      "subtitle": "Fated List of Minor Prophecies",
+      "summary": "Completion reward: 300 Bones.",
+      "tags": [
+        "300 Bones"
+      ],
+      "filterGroup": "Bones"
+    },
+    {
+      "slug": "witch-of-shadows",
+      "name": "Witch of Shadows",
+      "icon": "/images/games/hades-ii/icons/Items__Resources__Common__MetaCurrency.webp",
+      "badge": "300 Bones",
+      "subtitle": "Fated List of Minor Prophecies",
+      "summary": "Completion reward: 300 Bones.",
+      "tags": [
+        "300 Bones"
+      ],
+      "filterGroup": "Bones"
+    },
+    {
+      "slug": "witch-of-the-crossroads",
+      "name": "Witch of the Crossroads",
+      "icon": "/images/games/hades-ii/icons/Items__Resources__Common__MetaFabric.webp",
+      "badge": "1 Fate Fabric",
+      "subtitle": "Fated List of Minor Prophecies",
+      "summary": "Completion reward: 1 Fate Fabric.",
+      "tags": [
+        "1 Fate Fabric"
+      ],
+      "filterGroup": "Fate Fabric"
+    }
+  ]
+}

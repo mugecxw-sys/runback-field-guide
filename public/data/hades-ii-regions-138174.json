@@ -1,0 +1,180 @@
+{
+  "game": "hades-ii",
+  "version": "138174",
+  "category": "regions",
+  "label": "Regions",
+  "count": 13,
+  "entities": [
+    {
+      "slug": "asphodel",
+      "name": "Asphodel",
+      "emblem": {
+        "top": "REALM",
+        "bottom": "CODEX"
+      },
+      "badge": "Realm",
+      "subtitle": "Realm Location",
+      "summary": "Location recorded in the Hades II codex.",
+      "tags": [],
+      "filterGroup": "Other Realms"
+    },
+    {
+      "slug": "city-of-ephyra",
+      "name": "City of Ephyra",
+      "icon": "/images/games/hades-ii/icons/Codex_Polyphemus.webp",
+      "badge": "Surface",
+      "subtitle": "Surface Route",
+      "summary": "Guardian: The Cyclops Polyphemus. 6 confirmed base enemies in codex pool.",
+      "tags": [
+        "Surface",
+        "6 Enemies"
+      ],
+      "filterGroup": "Surface"
+    },
+    {
+      "slug": "elysium",
+      "name": "Elysium",
+      "emblem": {
+        "top": "REALM",
+        "bottom": "CODEX"
+      },
+      "badge": "Realm",
+      "subtitle": "Realm Location",
+      "summary": "Location recorded in the Hades II codex.",
+      "tags": [],
+      "filterGroup": "Other Realms"
+    },
+    {
+      "slug": "erebus",
+      "name": "Erebus",
+      "icon": "/images/games/hades-ii/icons/Codex_Hecate.webp",
+      "badge": "Underworld",
+      "subtitle": "Underworld Route",
+      "summary": "Guardian: Headmistress Hecate. 6 confirmed base enemies in codex pool.",
+      "tags": [
+        "Underworld",
+        "6 Enemies"
+      ],
+      "filterGroup": "Underworld"
+    },
+    {
+      "slug": "fields-of-mourning",
+      "name": "Fields of Mourning",
+      "icon": "/images/games/hades-ii/icons/Codex_InfestedCerberus.webp",
+      "badge": "Underworld",
+      "subtitle": "Underworld Route",
+      "summary": "Guardian: Infernal Beast. 6 confirmed base enemies in codex pool.",
+      "tags": [
+        "Underworld",
+        "6 Enemies"
+      ],
+      "filterGroup": "Underworld"
+    },
+    {
+      "slug": "mount-olympus",
+      "name": "Mount Olympus",
+      "icon": "/images/games/hades-ii/icons/Codex_Prometheus.webp",
+      "badge": "Surface",
+      "subtitle": "Surface Route",
+      "summary": "Guardian: Prometheus, Titan of Foresight. 9 confirmed base enemies in codex pool.",
+      "tags": [
+        "Surface",
+        "9 Enemies"
+      ],
+      "filterGroup": "Surface"
+    },
+    {
+      "slug": "oceanus",
+      "name": "Oceanus",
+      "icon": "/images/games/hades-ii/icons/Codex_Scylla.webp",
+      "badge": "Underworld",
+      "subtitle": "Underworld Route",
+      "summary": "Guardian: Scylla and the Sirens. 6 confirmed base enemies in codex pool.",
+      "tags": [
+        "Underworld",
+        "6 Enemies"
+      ],
+      "filterGroup": "Underworld"
+    },
+    {
+      "slug": "rift-of-thessaly",
+      "name": "Rift of Thessaly",
+      "icon": "/images/games/hades-ii/icons/Codex_Eris.webp",
+      "badge": "Surface",
+      "subtitle": "Surface Route",
+      "summary": "Guardian: Eris, Strife Incarnate. 7 confirmed base enemies in codex pool.",
+      "tags": [
+        "Surface",
+        "7 Enemies"
+      ],
+      "filterGroup": "Surface"
+    },
+    {
+      "slug": "tartarus",
+      "name": "Tartarus",
+      "icon": "/images/games/hades-ii/icons/Codex_Chronos.webp",
+      "badge": "Underworld",
+      "subtitle": "Underworld Route",
+      "summary": "Guardian: Chronos, Titan of Time. 6 confirmed base enemies in codex pool.",
+      "tags": [
+        "Underworld",
+        "6 Enemies"
+      ],
+      "filterGroup": "Underworld"
+    },
+    {
+      "slug": "the-crossroads",
+      "name": "The Crossroads",
+      "emblem": {
+        "top": "HUB",
+        "bottom": "HOME"
+      },
+      "badge": "The Crossroads",
+      "subtitle": "The Crossroads Route",
+      "summary": "Witching refuge and hub between runs.",
+      "tags": [
+        "The Crossroads"
+      ],
+      "filterGroup": "The Crossroads"
+    },
+    {
+      "slug": "the-house-of-hades",
+      "name": "The House of Hades",
+      "emblem": {
+        "top": "REALM",
+        "bottom": "CODEX"
+      },
+      "badge": "Realm",
+      "subtitle": "Realm Location",
+      "summary": "Location recorded in the Hades II codex.",
+      "tags": [],
+      "filterGroup": "Other Realms"
+    },
+    {
+      "slug": "the-palace-of-zeus",
+      "name": "The Palace of Zeus",
+      "emblem": {
+        "top": "REALM",
+        "bottom": "CODEX"
+      },
+      "badge": "Realm",
+      "subtitle": "Realm Location",
+      "summary": "Location recorded in the Hades II codex.",
+      "tags": [],
+      "filterGroup": "Other Realms"
+    },
+    {
+      "slug": "the-summit",
+      "name": "The Summit",
+      "icon": "/images/games/hades-ii/icons/Codex_TyphonHead.webp",
+      "badge": "Surface",
+      "subtitle": "Surface Route",
+      "summary": "Guardian: Typhon, Father of All Monsters. 4 confirmed base enemies in codex pool.",
+      "tags": [
+        "Surface",
+        "4 Enemies"
+      ],
+      "filterGroup": "Surface"
+    }
+  ]
+}

@@ -1,0 +1,303 @@
+{
+  "game": "hades-ii",
+  "version": "138174",
+  "category": "aspects",
+  "label": "Weapon Aspects",
+  "count": 24,
+  "entities": [
+    {
+      "slug": "aspect-of-anubis",
+      "name": "Aspect of Anubis",
+      "icon": "/images/games/hades-ii/icons/Hammer_Staff_42.webp",
+      "badge": "Rank 1–5",
+      "subtitle": "Witch's Staff",
+      "summary": "Omega Move Speed & Damage: +10% / +15% / +20% / +25% / +30% (Rank 1–5). Unlock: 2 Fangs, 5 Tears. Rank 2–5: 9 Nightmare.",
+      "tags": [
+        "Witch's Staff"
+      ],
+      "filterGroup": "Witch's Staff"
+    },
+    {
+      "slug": "aspect-of-artemis",
+      "name": "Aspect of Artemis",
+      "icon": "/images/games/hades-ii/icons/Hammer_Daggers_39.webp",
+      "badge": "Rank 1–5",
+      "subtitle": "Sister Blades",
+      "summary": "Omega Attack Speed: +20% / +30% / +40% / +50% / +60% (Rank 1–5) · Cooldown: 10s · Duration: 9s · Invulnerable Duration: 1s. Unlock: 1 Glassrock, 15 Silver. Rank 2–5: 5 Nightmare.",
+      "tags": [
+        "Sister Blades"
+      ],
+      "filterGroup": "Sister Blades"
+    },
+    {
+      "slug": "aspect-of-charon",
+      "name": "Aspect of Charon",
+      "icon": "/images/games/hades-ii/icons/Hammer_Axe_41.webp",
+      "badge": "Rank 1–5",
+      "subtitle": "Moonstone Axe",
+      "summary": "Cleave-Cast Size & Damage: +10% / +15% / +20% / +25% / +30% (Rank 1–5). Unlock: 3 Pearl, 3 Obol Points. Rank 2–5: 5 Nightmare.",
+      "tags": [
+        "Moonstone Axe"
+      ],
+      "filterGroup": "Moonstone Axe"
+    },
+    {
+      "slug": "aspect-of-circe",
+      "name": "Aspect of Circe",
+      "icon": "/images/games/hades-ii/icons/Hammer_Staff_40.webp",
+      "badge": "Rank 1–5",
+      "subtitle": "Witch's Staff",
+      "summary": "Scales: Psychic Leash Damage. Unlock: 5 Lotus, 5 Marble. Rank 2–5: 5 Nightmare.",
+      "tags": [
+        "Witch's Staff"
+      ],
+      "filterGroup": "Witch's Staff"
+    },
+    {
+      "slug": "aspect-of-eos",
+      "name": "Aspect of Eos",
+      "icon": "/images/games/hades-ii/icons/Hammer_Torch_41.webp",
+      "badge": "Rank 1–5",
+      "subtitle": "Umbral Flames",
+      "summary": "Detonation Delay: 2s. Unlock: 2 Golden Apple, 2 Driftwood. Rank 2–5: 5 Nightmare.",
+      "tags": [
+        "Umbral Flames"
+      ],
+      "filterGroup": "Umbral Flames"
+    },
+    {
+      "slug": "aspect-of-hel",
+      "name": "Aspect of Hel",
+      "icon": "/images/games/hades-ii/icons/Hammer_Lob_16.webp",
+      "badge": "Rank 1–5",
+      "subtitle": "Argent Skull",
+      "summary": "Overheat Duration: 3s · Valkyrie Attack Speed: +5% / +10% / +15% / +20% / +25% (Rank 1–5). Unlock: 12 Adamant, 2 Snake-reed. Rank 2–5: 9 Nightmare.",
+      "tags": [
+        "Argent Skull"
+      ],
+      "filterGroup": "Argent Skull"
+    },
+    {
+      "slug": "aspect-of-medea",
+      "name": "Aspect of Medea",
+      "icon": "/images/games/hades-ii/icons/Hammer_Lob_14.webp",
+      "badge": "Rank 1–5",
+      "subtitle": "Argent Skull",
+      "summary": "Attack & Special Damage: +30% / +45% / +60% / +75% / +90% (Rank 1–5) · Duration: 3s. Unlock: 4 Iron, 1 Mandrake Root. Rank 2–5: 5 Nightmare.",
+      "tags": [
+        "Argent Skull"
+      ],
+      "filterGroup": "Argent Skull"
+    },
+    {
+      "slug": "witch-s-staff-aspect-of-melinoe",
+      "name": "Aspect of Melinoë",
+      "icon": "/images/games/hades-ii/icons/Hammer_Staff_39.webp",
+      "badge": "Default",
+      "subtitle": "Witch's Staff",
+      "summary": "Max Magick & Specials Power: 0 / +10 / +20 / +30 / +40 (Rank 1–5). Default aspect. Rank 2–5: 110 Psyche, 19 Silver.",
+      "tags": [
+        "Witch's Staff",
+        "Default Aspect"
+      ],
+      "filterGroup": "Witch's Staff"
+    },
+    {
+      "slug": "sister-blades-aspect-of-melinoe",
+      "name": "Aspect of Melinoë",
+      "icon": "/images/games/hades-ii/icons/Hammer_Daggers_38.webp",
+      "badge": "Default",
+      "subtitle": "Sister Blades",
+      "summary": "Backstab Damage: 0% / +40% / +60% / +80% / +100% (Rank 1–5). Default aspect. Rank 2–5: 8 Fate Fabric, 22 Silver.",
+      "tags": [
+        "Sister Blades",
+        "Default Aspect"
+      ],
+      "filterGroup": "Sister Blades"
+    },
+    {
+      "slug": "argent-skull-aspect-of-melinoe",
+      "name": "Aspect of Melinoë",
+      "icon": "/images/games/hades-ii/icons/Hammer_Lob_13.webp",
+      "badge": "Default",
+      "subtitle": "Argent Skull",
+      "summary": "Power per Spent Shell: 0 / +3 / +6 / +9 / +12 (Rank 1–5). Default aspect. Rank 2–5: 55 Ashes, 16 Limestone.",
+      "tags": [
+        "Argent Skull",
+        "Default Aspect"
+      ],
+      "filterGroup": "Argent Skull"
+    },
+    {
+      "slug": "umbral-flames-aspect-of-melinoe",
+      "name": "Aspect of Melinoë",
+      "icon": "/images/games/hades-ii/icons/Hammer_Torch_39.webp",
+      "badge": "Default",
+      "subtitle": "Umbral Flames",
+      "summary": "Scales: Critical Chance. Default aspect. Rank 2–5: 7 Cinder, 19 Silver.",
+      "tags": [
+        "Umbral Flames",
+        "Default Aspect"
+      ],
+      "filterGroup": "Umbral Flames"
+    },
+    {
+      "slug": "moonstone-axe-aspect-of-melinoe",
+      "name": "Aspect of Melinoë",
+      "icon": "/images/games/hades-ii/icons/Hammer_Axe_40.webp",
+      "badge": "Default",
+      "subtitle": "Moonstone Axe",
+      "summary": "Attack Power & Max Life: 0 / +30 / +35 / +40 / +50 (Rank 1–5). Default aspect. Rank 2–5: 21 Bronze, 21 Silver.",
+      "tags": [
+        "Moonstone Axe",
+        "Default Aspect"
+      ],
+      "filterGroup": "Moonstone Axe"
+    },
+    {
+      "slug": "black-coat-aspect-of-melinoe",
+      "name": "Aspect of Melinoë",
+      "icon": "/images/games/hades-ii/icons/Hammer_Suit_01.webp",
+      "badge": "Default",
+      "subtitle": "Black Coat",
+      "summary": "Scales: Bonus Speed. Default aspect. Rank 2–5: 4 Cinder, 33 Adamant.",
+      "tags": [
+        "Black Coat",
+        "Default Aspect"
+      ],
+      "filterGroup": "Black Coat"
+    },
+    {
+      "slug": "aspect-of-momus",
+      "name": "Aspect of Momus",
+      "icon": "/images/games/hades-ii/icons/Hammer_Staff_41.webp",
+      "badge": "Rank 1–5",
+      "subtitle": "Witch's Staff",
+      "summary": "Delay Between Omega Bursts: 4s / 3.5s / 3s / 2.5s / 2s (Rank 1–5) · Strike Count: 3. Unlock: 1 Pearl, 3 Limestone. Rank 2–5: 5 Nightmare.",
+      "tags": [
+        "Witch's Staff"
+      ],
+      "filterGroup": "Witch's Staff"
+    },
+    {
+      "slug": "aspect-of-moros",
+      "name": "Aspect of Moros",
+      "icon": "/images/games/hades-ii/icons/Hammer_Torch_40.webp",
+      "badge": "Rank 1–5",
+      "subtitle": "Umbral Flames",
+      "summary": "Blast Damage: 0% / +15% / +30% / +45% / +60% (Rank 1–5). Unlock: 4 Tears, 6 Bronze. Rank 2–5: 5 Nightmare.",
+      "tags": [
+        "Umbral Flames"
+      ],
+      "filterGroup": "Umbral Flames"
+    },
+    {
+      "slug": "aspect-of-nergal",
+      "name": "Aspect of Nergal",
+      "icon": "/images/games/hades-ii/icons/Hammer_Axe_43.webp",
+      "badge": "Rank 1–5",
+      "subtitle": "Moonstone Axe",
+      "summary": "Berserk After: 21 / 18 / 15 / 12 / 9 (Rank 1–5) · Frenzy Life Steal Amount: 1 · Frenzy Duration: 8s · Speed: +65%. Unlock: 5 Serpent Scales, 12 Iron. Rank 2–5: 9 Nightmare.",
+      "tags": [
+        "Moonstone Axe"
+      ],
+      "filterGroup": "Moonstone Axe"
+    },
+    {
+      "slug": "aspect-of-nyx",
+      "name": "Aspect of Nyx",
+      "icon": "/images/games/hades-ii/icons/Hammer_Suit_03.webp",
+      "badge": "Rank 1–5",
+      "subtitle": "Black Coat",
+      "summary": "Nightspawn Damage: 15% / 30% / 45% / 60% / 75% (Rank 1–5) · Aspect Split Count: 2 · Charge Duration: 1s · Magick Cost: 30 · Duration: 5s. Unlock: 4 Flux, 1 Darkness. Rank 2–5: 5 Nightmare.",
+      "tags": [
+        "Black Coat"
+      ],
+      "filterGroup": "Black Coat"
+    },
+    {
+      "slug": "aspect-of-pan",
+      "name": "Aspect of Pan",
+      "icon": "/images/games/hades-ii/icons/Hammer_Daggers_40.webp",
+      "badge": "Rank 1–5",
+      "subtitle": "Sister Blades",
+      "summary": "Omega Special Max Shots: +1 / +2 / +3 / +4 / +5 (Rank 1–5). Unlock: 2 Shaderot, 2 Wool. Rank 2–5: 5 Nightmare.",
+      "tags": [
+        "Sister Blades"
+      ],
+      "filterGroup": "Sister Blades"
+    },
+    {
+      "slug": "aspect-of-persephone",
+      "name": "Aspect of Persephone",
+      "icon": "/images/games/hades-ii/icons/Hammer_Lob_15.webp",
+      "badge": "Rank 1–5",
+      "subtitle": "Argent Skull",
+      "summary": "Max Random Bonus Lv. for Boons: +2 / +3 / +4 / +5 / +6 (Rank 1–5) · Duration: 2s · Min Charge: 1. Unlock: 5 Poppy, 1 Moss. Rank 2–5: 5 Nightmare.",
+      "tags": [
+        "Argent Skull"
+      ],
+      "filterGroup": "Argent Skull"
+    },
+    {
+      "slug": "aspect-of-selene",
+      "name": "Aspect of Selene",
+      "icon": "/images/games/hades-ii/icons/Hammer_Suit_02.webp",
+      "badge": "Rank 1–5",
+      "subtitle": "Black Coat",
+      "summary": "Vulnerability: +50% · Vulnerability Duration: 8s. Unlock: 4 Moon Dust, 4 Silver. Rank 2–5: 5 Nightmare.",
+      "tags": [
+        "Black Coat"
+      ],
+      "filterGroup": "Black Coat"
+    },
+    {
+      "slug": "aspect-of-shiva",
+      "name": "Aspect of Shiva",
+      "icon": "/images/games/hades-ii/icons/Hammer_Suit_16.webp",
+      "badge": "Rank 1–5",
+      "subtitle": "Black Coat",
+      "summary": "Max Destructive Ranks: 2 / 3 / 4 / 5 / 6 (Rank 1–5) · Execute Bonus: 50%. Unlock: 4 Nightmare, 12 Glassrock. Rank 2–5: 9 Nightmare.",
+      "tags": [
+        "Black Coat"
+      ],
+      "filterGroup": "Black Coat"
+    },
+    {
+      "slug": "aspect-of-supay",
+      "name": "Aspect of Supay",
+      "icon": "/images/games/hades-ii/icons/Hammer_Torch_42.webp",
+      "badge": "Rank 1–5",
+      "subtitle": "Umbral Flames",
+      "summary": "Rush Boon Damage: +10% / +15% / +20% / +25% / +30% (Rank 1–5) · Autofire Duration: 4s. Unlock: 16 Marble, 6 Shadow. Rank 2–5: 9 Nightmare.",
+      "tags": [
+        "Umbral Flames"
+      ],
+      "filterGroup": "Umbral Flames"
+    },
+    {
+      "slug": "aspect-of-thanatos",
+      "name": "Aspect of Thanatos",
+      "icon": "/images/games/hades-ii/icons/Hammer_Axe_42.webp",
+      "badge": "Rank 1–5",
+      "subtitle": "Moonstone Axe",
+      "summary": "Increment: 2%. Unlock: 4 Glassrock, 4 Nightshade. Rank 2–5: 5 Nightmare.",
+      "tags": [
+        "Moonstone Axe"
+      ],
+      "filterGroup": "Moonstone Axe"
+    },
+    {
+      "slug": "aspect-of-the-morrigan",
+      "name": "Aspect of the Morrigan",
+      "icon": "/images/games/hades-ii/icons/Hammer_Daggers_42.webp",
+      "badge": "Rank 1–5",
+      "subtitle": "Sister Blades",
+      "summary": "Scales: Blood Triad Damage. Unlock: 8 Iron, 2 Feather. Rank 2–5: 9 Nightmare.",
+      "tags": [
+        "Sister Blades"
+      ],
+      "filterGroup": "Sister Blades"
+    }
+  ]
+}

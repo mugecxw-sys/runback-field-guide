@@ -1,0 +1,606 @@
+{
+  "game": "hades-ii",
+  "version": "138174",
+  "category": "characters",
+  "label": "Characters & Gods",
+  "count": 44,
+  "entities": [
+    {
+      "slug": "achilles",
+      "name": "Achilles",
+      "icon": "/images/games/hades-ii/icons/Portrait_Achilles.webp",
+      "badge": "Character",
+      "subtitle": "Character",
+      "summary": "Character recorded in the Hades II codex.",
+      "tags": [],
+      "filterGroup": "Character"
+    },
+    {
+      "slug": "aphrodite",
+      "name": "Aphrodite",
+      "icon": "/images/games/hades-ii/icons/Portrait_Aphrodite.webp",
+      "badge": "Deity",
+      "subtitle": "Boon Giver",
+      "summary": "Offerings: 22 Boons · 1 Keepsake.",
+      "tags": [
+        "22 Boons",
+        "1 Keepsake"
+      ],
+      "filterGroup": "Boon Giver",
+      "actionHref": "/games/hades-ii/wiki/boons?source=Aphrodite",
+      "actionLabel": "View 22 Boons"
+    },
+    {
+      "slug": "apollo",
+      "name": "Apollo",
+      "icon": "/images/games/hades-ii/icons/Portrait_Apollo.webp",
+      "badge": "Deity",
+      "subtitle": "Boon Giver",
+      "summary": "Offerings: 22 Boons · 1 Keepsake.",
+      "tags": [
+        "22 Boons",
+        "1 Keepsake"
+      ],
+      "filterGroup": "Boon Giver",
+      "actionHref": "/games/hades-ii/wiki/boons?source=Apollo",
+      "actionLabel": "View 22 Boons"
+    },
+    {
+      "slug": "arachne",
+      "name": "Arachne",
+      "icon": "/images/games/hades-ii/icons/Portrait_Arachne.webp",
+      "badge": "Character",
+      "subtitle": "Encounter Ally",
+      "summary": "Offerings: 8 Encounter Rewards · 1 Keepsake.",
+      "tags": [
+        "8 Encounter Rewards",
+        "1 Keepsake"
+      ],
+      "filterGroup": "Encounter Ally",
+      "actionHref": "/games/hades-ii/wiki/encounter-rewards?source=Arachne",
+      "actionLabel": "View 8 Rewards"
+    },
+    {
+      "slug": "ares",
+      "name": "Ares",
+      "icon": "/images/games/hades-ii/icons/Portrait_Ares.webp",
+      "badge": "Deity",
+      "subtitle": "Boon Giver",
+      "summary": "Offerings: 22 Boons · 1 Keepsake.",
+      "tags": [
+        "22 Boons",
+        "1 Keepsake"
+      ],
+      "filterGroup": "Boon Giver",
+      "actionHref": "/games/hades-ii/wiki/boons?source=Ares",
+      "actionLabel": "View 22 Boons"
+    },
+    {
+      "slug": "artemis",
+      "name": "Artemis",
+      "icon": "/images/games/hades-ii/icons/Portrait_Artemis.webp",
+      "badge": "Deity",
+      "subtitle": "Boon Giver",
+      "summary": "Offerings: 9 Boons · 1 Keepsake.",
+      "tags": [
+        "9 Boons",
+        "1 Keepsake"
+      ],
+      "filterGroup": "Boon Giver",
+      "actionHref": "/games/hades-ii/wiki/boons?source=Artemis",
+      "actionLabel": "View 9 Boons"
+    },
+    {
+      "slug": "athena",
+      "name": "Athena",
+      "icon": "/images/games/hades-ii/icons/Portrait_Athena.webp",
+      "badge": "Deity",
+      "subtitle": "Boon Giver",
+      "summary": "Offerings: 8 Boons · 1 Keepsake.",
+      "tags": [
+        "8 Boons",
+        "1 Keepsake"
+      ],
+      "filterGroup": "Boon Giver",
+      "actionHref": "/games/hades-ii/wiki/boons?source=Athena",
+      "actionLabel": "View 8 Boons"
+    },
+    {
+      "slug": "cerberus",
+      "name": "Cerberus",
+      "icon": "/images/games/hades-ii/icons/Portrait_Cerberus.webp",
+      "badge": "Character",
+      "subtitle": "Character",
+      "summary": "Character recorded in the Hades II codex.",
+      "tags": [],
+      "filterGroup": "Character"
+    },
+    {
+      "slug": "chaos",
+      "name": "Chaos",
+      "icon": "/images/games/hades-ii/icons/Portrait_Chaos.webp",
+      "badge": "Deity",
+      "subtitle": "Boon Giver",
+      "summary": "Offerings: 33 Boons · 1 Keepsake.",
+      "tags": [
+        "33 Boons",
+        "1 Keepsake"
+      ],
+      "filterGroup": "Boon Giver",
+      "actionHref": "/games/hades-ii/wiki/boons?source=Chaos",
+      "actionLabel": "View 33 Boons"
+    },
+    {
+      "slug": "charon",
+      "name": "Charon",
+      "icon": "/images/games/hades-ii/icons/Portrait_Charon.webp",
+      "badge": "Character",
+      "subtitle": "Keepsake Ally",
+      "summary": "Offerings: 1 Keepsake.",
+      "tags": [
+        "1 Keepsake"
+      ],
+      "filterGroup": "Keepsake Ally",
+      "actionHref": "/games/hades-ii/wiki/keepsakes?source=Charon",
+      "actionLabel": "View Keepsake"
+    },
+    {
+      "slug": "chronos",
+      "name": "Chronos",
+      "icon": "/images/games/hades-ii/icons/Portrait_Chronos.webp",
+      "badge": "Character",
+      "subtitle": "Keepsake Ally",
+      "summary": "Offerings: 1 Keepsake.",
+      "tags": [
+        "1 Keepsake"
+      ],
+      "filterGroup": "Keepsake Ally",
+      "actionHref": "/games/hades-ii/wiki/keepsakes?source=Chronos",
+      "actionLabel": "View Keepsake"
+    },
+    {
+      "slug": "circe",
+      "name": "Circe",
+      "icon": "/images/games/hades-ii/icons/Portrait_Circe.webp",
+      "badge": "Character",
+      "subtitle": "Encounter Ally",
+      "summary": "Offerings: 9 Encounter Rewards · 1 Keepsake.",
+      "tags": [
+        "9 Encounter Rewards",
+        "1 Keepsake"
+      ],
+      "filterGroup": "Encounter Ally",
+      "actionHref": "/games/hades-ii/wiki/encounter-rewards?source=Circe",
+      "actionLabel": "View 9 Rewards"
+    },
+    {
+      "slug": "demeter",
+      "name": "Demeter",
+      "icon": "/images/games/hades-ii/icons/Portrait_Demeter.webp",
+      "badge": "Deity",
+      "subtitle": "Boon Giver",
+      "summary": "Offerings: 22 Boons · 1 Keepsake.",
+      "tags": [
+        "22 Boons",
+        "1 Keepsake"
+      ],
+      "filterGroup": "Boon Giver",
+      "actionHref": "/games/hades-ii/wiki/boons?source=Demeter",
+      "actionLabel": "View 22 Boons"
+    },
+    {
+      "slug": "dionysus",
+      "name": "Dionysus",
+      "icon": "/images/games/hades-ii/icons/Portrait_Dionysus.webp",
+      "badge": "Deity",
+      "subtitle": "Boon Giver",
+      "summary": "Offerings: 8 Boons · 1 Keepsake.",
+      "tags": [
+        "8 Boons",
+        "1 Keepsake"
+      ],
+      "filterGroup": "Boon Giver",
+      "actionHref": "/games/hades-ii/wiki/boons?source=Dionysus",
+      "actionLabel": "View 8 Boons"
+    },
+    {
+      "slug": "dora",
+      "name": "Dora",
+      "icon": "/images/games/hades-ii/icons/Portrait_Dora.webp",
+      "badge": "Character",
+      "subtitle": "Keepsake Ally",
+      "summary": "Offerings: 1 Keepsake.",
+      "tags": [
+        "1 Keepsake"
+      ],
+      "filterGroup": "Keepsake Ally",
+      "actionHref": "/games/hades-ii/wiki/keepsakes?source=Dora",
+      "actionLabel": "View Keepsake"
+    },
+    {
+      "slug": "dusa",
+      "name": "Dusa",
+      "icon": "/images/games/hades-ii/icons/Portrait_Dusa.webp",
+      "badge": "Character",
+      "subtitle": "Character",
+      "summary": "Character recorded in the Hades II codex.",
+      "tags": [],
+      "filterGroup": "Character"
+    },
+    {
+      "slug": "echo",
+      "name": "Echo",
+      "icon": "/images/games/hades-ii/icons/Portrait_Echo.webp",
+      "badge": "Character",
+      "subtitle": "Encounter Ally",
+      "summary": "Offerings: 8 Encounter Rewards · 1 Keepsake.",
+      "tags": [
+        "8 Encounter Rewards",
+        "1 Keepsake"
+      ],
+      "filterGroup": "Encounter Ally",
+      "actionHref": "/games/hades-ii/wiki/encounter-rewards?source=Echo",
+      "actionLabel": "View 8 Rewards"
+    },
+    {
+      "slug": "eris",
+      "name": "Eris",
+      "icon": "/images/games/hades-ii/icons/Portrait_Eris.webp",
+      "badge": "Character",
+      "subtitle": "Keepsake Ally",
+      "summary": "Offerings: 1 Keepsake.",
+      "tags": [
+        "1 Keepsake"
+      ],
+      "filterGroup": "Keepsake Ally",
+      "actionHref": "/games/hades-ii/wiki/keepsakes?source=Eris",
+      "actionLabel": "View Keepsake"
+    },
+    {
+      "slug": "hades",
+      "name": "Hades",
+      "icon": "/images/games/hades-ii/icons/Portrait_Hades.webp",
+      "badge": "Deity",
+      "subtitle": "Boon Giver",
+      "summary": "Offerings: 8 Boons · 1 Keepsake.",
+      "tags": [
+        "8 Boons",
+        "1 Keepsake"
+      ],
+      "filterGroup": "Boon Giver",
+      "actionHref": "/games/hades-ii/wiki/boons?source=Hades",
+      "actionLabel": "View 8 Boons"
+    },
+    {
+      "slug": "hecate",
+      "name": "Hecate",
+      "icon": "/images/games/hades-ii/icons/Portrait_Hecate.webp",
+      "badge": "Character",
+      "subtitle": "Keepsake Ally",
+      "summary": "Offerings: 1 Keepsake.",
+      "tags": [
+        "1 Keepsake"
+      ],
+      "filterGroup": "Keepsake Ally",
+      "actionHref": "/games/hades-ii/wiki/keepsakes?source=Hecate",
+      "actionLabel": "View Keepsake"
+    },
+    {
+      "slug": "hephaestus",
+      "name": "Hephaestus",
+      "icon": "/images/games/hades-ii/icons/Portrait_Hephaestus.webp",
+      "badge": "Deity",
+      "subtitle": "Boon Giver",
+      "summary": "Offerings: 22 Boons · 1 Keepsake.",
+      "tags": [
+        "22 Boons",
+        "1 Keepsake"
+      ],
+      "filterGroup": "Boon Giver",
+      "actionHref": "/games/hades-ii/wiki/boons?source=Hephaestus",
+      "actionLabel": "View 22 Boons"
+    },
+    {
+      "slug": "hera",
+      "name": "Hera",
+      "icon": "/images/games/hades-ii/icons/Portrait_Hera.webp",
+      "badge": "Deity",
+      "subtitle": "Boon Giver",
+      "summary": "Offerings: 23 Boons · 1 Keepsake.",
+      "tags": [
+        "23 Boons",
+        "1 Keepsake"
+      ],
+      "filterGroup": "Boon Giver",
+      "actionHref": "/games/hades-ii/wiki/boons?source=Hera",
+      "actionLabel": "View 23 Boons"
+    },
+    {
+      "slug": "heracles",
+      "name": "Heracles",
+      "icon": "/images/games/hades-ii/icons/Portrait_Heracles.webp",
+      "badge": "Character",
+      "subtitle": "Keepsake Ally",
+      "summary": "Offerings: 1 Keepsake.",
+      "tags": [
+        "1 Keepsake"
+      ],
+      "filterGroup": "Keepsake Ally",
+      "actionHref": "/games/hades-ii/wiki/keepsakes?source=Heracles",
+      "actionLabel": "View Keepsake"
+    },
+    {
+      "slug": "hermes",
+      "name": "Hermes",
+      "icon": "/images/games/hades-ii/icons/Portrait_Hermes.webp",
+      "badge": "Deity",
+      "subtitle": "Boon Giver",
+      "summary": "Offerings: 13 Boons · 1 Keepsake.",
+      "tags": [
+        "13 Boons",
+        "1 Keepsake"
+      ],
+      "filterGroup": "Boon Giver",
+      "actionHref": "/games/hades-ii/wiki/boons?source=Hermes",
+      "actionLabel": "View 13 Boons"
+    },
+    {
+      "slug": "hestia",
+      "name": "Hestia",
+      "icon": "/images/games/hades-ii/icons/Portrait_Hestia.webp",
+      "badge": "Deity",
+      "subtitle": "Boon Giver",
+      "summary": "Offerings: 22 Boons · 1 Keepsake.",
+      "tags": [
+        "22 Boons",
+        "1 Keepsake"
+      ],
+      "filterGroup": "Boon Giver",
+      "actionHref": "/games/hades-ii/wiki/boons?source=Hestia",
+      "actionLabel": "View 22 Boons"
+    },
+    {
+      "slug": "hypnos",
+      "name": "Hypnos",
+      "icon": "/images/games/hades-ii/icons/Portrait_Hypnos.webp",
+      "badge": "Character",
+      "subtitle": "Character",
+      "summary": "Character recorded in the Hades II codex.",
+      "tags": [],
+      "filterGroup": "Character"
+    },
+    {
+      "slug": "icarus",
+      "name": "Icarus",
+      "icon": "/images/games/hades-ii/icons/Portrait_Icarus.webp",
+      "badge": "Character",
+      "subtitle": "Encounter Ally",
+      "summary": "Offerings: 8 Encounter Rewards · 1 Keepsake.",
+      "tags": [
+        "8 Encounter Rewards",
+        "1 Keepsake"
+      ],
+      "filterGroup": "Encounter Ally",
+      "actionHref": "/games/hades-ii/wiki/encounter-rewards?source=Icarus",
+      "actionLabel": "View 8 Rewards"
+    },
+    {
+      "slug": "medea",
+      "name": "Medea",
+      "icon": "/images/games/hades-ii/icons/Portrait_Medea.webp",
+      "badge": "Character",
+      "subtitle": "Encounter Ally",
+      "summary": "Offerings: 8 Encounter Rewards · 1 Keepsake.",
+      "tags": [
+        "8 Encounter Rewards",
+        "1 Keepsake"
+      ],
+      "filterGroup": "Encounter Ally",
+      "actionHref": "/games/hades-ii/wiki/encounter-rewards?source=Medea",
+      "actionLabel": "View 8 Rewards"
+    },
+    {
+      "slug": "megaera",
+      "name": "Megaera",
+      "icon": "/images/games/hades-ii/icons/Portrait_Megaera.webp",
+      "badge": "Character",
+      "subtitle": "Character",
+      "summary": "Character recorded in the Hades II codex.",
+      "tags": [],
+      "filterGroup": "Character"
+    },
+    {
+      "slug": "melinoe",
+      "name": "Melinoë",
+      "icon": "/images/games/hades-ii/icons/Portrait_Melinoe.webp",
+      "badge": "Character",
+      "subtitle": "Character",
+      "summary": "Character recorded in the Hades II codex.",
+      "tags": [],
+      "filterGroup": "Character"
+    },
+    {
+      "slug": "moros",
+      "name": "Moros",
+      "icon": "/images/games/hades-ii/icons/Portrait_Moros.webp",
+      "badge": "Character",
+      "subtitle": "Keepsake Ally",
+      "summary": "Offerings: 1 Keepsake.",
+      "tags": [
+        "1 Keepsake"
+      ],
+      "filterGroup": "Keepsake Ally",
+      "actionHref": "/games/hades-ii/wiki/keepsakes?source=Moros",
+      "actionLabel": "View Keepsake"
+    },
+    {
+      "slug": "narcissus",
+      "name": "Narcissus",
+      "icon": "/images/games/hades-ii/icons/Portrait_Narcissus.webp",
+      "badge": "Character",
+      "subtitle": "Encounter Ally",
+      "summary": "Offerings: 9 Encounter Rewards · 1 Keepsake.",
+      "tags": [
+        "9 Encounter Rewards",
+        "1 Keepsake"
+      ],
+      "filterGroup": "Encounter Ally",
+      "actionHref": "/games/hades-ii/wiki/encounter-rewards?source=Narcissus",
+      "actionLabel": "View 9 Rewards"
+    },
+    {
+      "slug": "nemesis",
+      "name": "Nemesis",
+      "icon": "/images/games/hades-ii/icons/Portrait_Nemesis.webp",
+      "badge": "Character",
+      "subtitle": "Keepsake Ally",
+      "summary": "Offerings: 1 Keepsake.",
+      "tags": [
+        "1 Keepsake"
+      ],
+      "filterGroup": "Keepsake Ally",
+      "actionHref": "/games/hades-ii/wiki/keepsakes?source=Nemesis",
+      "actionLabel": "View Keepsake"
+    },
+    {
+      "slug": "nyx",
+      "name": "Nyx",
+      "icon": "/images/games/hades-ii/icons/Portrait_Nyx.webp",
+      "badge": "Character",
+      "subtitle": "Character",
+      "summary": "Character recorded in the Hades II codex.",
+      "tags": [],
+      "filterGroup": "Character"
+    },
+    {
+      "slug": "odysseus",
+      "name": "Odysseus",
+      "icon": "/images/games/hades-ii/icons/Portrait_Odysseus.webp",
+      "badge": "Character",
+      "subtitle": "Keepsake Ally",
+      "summary": "Offerings: 1 Keepsake.",
+      "tags": [
+        "1 Keepsake"
+      ],
+      "filterGroup": "Keepsake Ally",
+      "actionHref": "/games/hades-ii/wiki/keepsakes?source=Odysseus",
+      "actionLabel": "View Keepsake"
+    },
+    {
+      "slug": "orpheus",
+      "name": "Orpheus",
+      "icon": "/images/games/hades-ii/icons/Portrait_Orpheus.webp",
+      "badge": "Character",
+      "subtitle": "Character",
+      "summary": "Character recorded in the Hades II codex.",
+      "tags": [],
+      "filterGroup": "Character"
+    },
+    {
+      "slug": "persephone",
+      "name": "Persephone",
+      "icon": "/images/games/hades-ii/icons/Portrait_Persephone.webp",
+      "badge": "Character",
+      "subtitle": "Keepsake Ally",
+      "summary": "Offerings: 1 Keepsake.",
+      "tags": [
+        "1 Keepsake"
+      ],
+      "filterGroup": "Keepsake Ally",
+      "actionHref": "/games/hades-ii/wiki/keepsakes?source=Persephone",
+      "actionLabel": "View Keepsake"
+    },
+    {
+      "slug": "poseidon",
+      "name": "Poseidon",
+      "icon": "/images/games/hades-ii/icons/Portrait_Poseidon.webp",
+      "badge": "Deity",
+      "subtitle": "Boon Giver",
+      "summary": "Offerings: 22 Boons · 1 Keepsake.",
+      "tags": [
+        "22 Boons",
+        "1 Keepsake"
+      ],
+      "filterGroup": "Boon Giver",
+      "actionHref": "/games/hades-ii/wiki/boons?source=Poseidon",
+      "actionLabel": "View 22 Boons"
+    },
+    {
+      "slug": "schelemeus",
+      "name": "Schelemeus",
+      "icon": "/images/games/hades-ii/icons/Portrait_Skelly.webp",
+      "badge": "Character",
+      "subtitle": "Keepsake Ally",
+      "summary": "Offerings: 1 Keepsake.",
+      "tags": [
+        "1 Keepsake"
+      ],
+      "filterGroup": "Keepsake Ally",
+      "actionHref": "/games/hades-ii/wiki/keepsakes?source=Schelemeus",
+      "actionLabel": "View Keepsake"
+    },
+    {
+      "slug": "selene",
+      "name": "Selene",
+      "icon": "/images/games/hades-ii/icons/Portrait_Selene.webp",
+      "badge": "Character",
+      "subtitle": "Keepsake Ally",
+      "summary": "Offerings: 1 Keepsake.",
+      "tags": [
+        "1 Keepsake"
+      ],
+      "filterGroup": "Keepsake Ally",
+      "actionHref": "/games/hades-ii/wiki/keepsakes?source=Selene",
+      "actionLabel": "View Keepsake"
+    },
+    {
+      "slug": "thanatos",
+      "name": "Thanatos",
+      "icon": "/images/games/hades-ii/icons/Portrait_Thanatos.webp",
+      "badge": "Character",
+      "subtitle": "Character",
+      "summary": "Character recorded in the Hades II codex.",
+      "tags": [],
+      "filterGroup": "Character"
+    },
+    {
+      "slug": "the-fates",
+      "name": "The Fates",
+      "icon": "/images/games/hades-ii/icons/Portrait_Fates.webp",
+      "badge": "Character",
+      "subtitle": "Character",
+      "summary": "Character recorded in the Hades II codex.",
+      "tags": [],
+      "filterGroup": "Character"
+    },
+    {
+      "slug": "zagreus",
+      "name": "Zagreus",
+      "icon": "/images/games/hades-ii/icons/Portrait_Zagreus.webp",
+      "badge": "Character",
+      "subtitle": "Keepsake Ally",
+      "summary": "Offerings: 1 Keepsake.",
+      "tags": [
+        "1 Keepsake"
+      ],
+      "filterGroup": "Keepsake Ally",
+      "actionHref": "/games/hades-ii/wiki/keepsakes?source=Zagreus",
+      "actionLabel": "View Keepsake"
+    },
+    {
+      "slug": "zeus",
+      "name": "Zeus",
+      "icon": "/images/games/hades-ii/icons/Portrait_Zeus.webp",
+      "badge": "Deity",
+      "subtitle": "Boon Giver",
+      "summary": "Offerings: 23 Boons · 1 Keepsake.",
+      "tags": [
+        "23 Boons",
+        "1 Keepsake"
+      ],
+      "filterGroup": "Boon Giver",
+      "actionHref": "/games/hades-ii/wiki/boons?source=Zeus",
+      "actionLabel": "View 23 Boons"
+    }
+  ]
+}

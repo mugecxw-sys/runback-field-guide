@@ -1,0 +1,113 @@
+{
+  "game": "hades-ii",
+  "version": "138174",
+  "category": "guardians",
+  "label": "Guardians",
+  "count": 8,
+  "entities": [
+    {
+      "slug": "chronos-titan-of-time",
+      "name": "Chronos, Titan of Time",
+      "icon": "/images/games/hades-ii/icons/Codex_Chronos.webp",
+      "badge": "Underworld",
+      "subtitle": "Guardian of Tartarus",
+      "summary": "Base Max Health: 20,000. End-of-region Guardian encountered in Tartarus (Underworld route).",
+      "tags": [
+        "20,000 HP",
+        "Tartarus"
+      ],
+      "filterGroup": "Underworld"
+    },
+    {
+      "slug": "eris-strife-incarnate",
+      "name": "Eris, Strife Incarnate",
+      "icon": "/images/games/hades-ii/icons/Codex_Eris.webp",
+      "badge": "Surface",
+      "subtitle": "Guardian of Rift of Thessaly",
+      "summary": "Base Max Health: 16,000. End-of-region Guardian encountered in Rift of Thessaly (Surface route).",
+      "tags": [
+        "16,000 HP",
+        "Rift of Thessaly"
+      ],
+      "filterGroup": "Surface"
+    },
+    {
+      "slug": "headmistress-hecate",
+      "name": "Headmistress Hecate",
+      "icon": "/images/games/hades-ii/icons/Codex_Hecate.webp",
+      "badge": "Underworld",
+      "subtitle": "Guardian of Erebus",
+      "summary": "Base Max Health: 6,050. End-of-region Guardian encountered in Erebus (Underworld route).",
+      "tags": [
+        "6,050 HP",
+        "Erebus"
+      ],
+      "filterGroup": "Underworld"
+    },
+    {
+      "slug": "infernal-beast",
+      "name": "Infernal Beast",
+      "icon": "/images/games/hades-ii/icons/Codex_InfestedCerberus.webp",
+      "badge": "Underworld",
+      "subtitle": "Guardian of Fields of Mourning",
+      "summary": "Base Max Health: 21,500. End-of-region Guardian encountered in Fields of Mourning (Underworld route).",
+      "tags": [
+        "21,500 HP",
+        "Fields of Mourning"
+      ],
+      "filterGroup": "Underworld"
+    },
+    {
+      "slug": "prometheus-titan-of-foresight",
+      "name": "Prometheus, Titan of Foresight",
+      "icon": "/images/games/hades-ii/icons/Codex_Prometheus.webp",
+      "badge": "Surface",
+      "subtitle": "Guardian of Mount Olympus",
+      "summary": "Base Max Health: 33,000. End-of-region Guardian encountered in Mount Olympus (Surface route).",
+      "tags": [
+        "33,000 HP",
+        "Mount Olympus"
+      ],
+      "filterGroup": "Surface"
+    },
+    {
+      "slug": "scylla-and-the-sirens",
+      "name": "Scylla and the Sirens",
+      "icon": "/images/games/hades-ii/icons/Codex_Scylla.webp",
+      "badge": "Underworld",
+      "subtitle": "Guardian of Oceanus",
+      "summary": "Base Max Health: 7,750. End-of-region Guardian encountered in Oceanus (Underworld route).",
+      "tags": [
+        "7,750 HP",
+        "Oceanus"
+      ],
+      "filterGroup": "Underworld"
+    },
+    {
+      "slug": "the-cyclops-polyphemus",
+      "name": "The Cyclops Polyphemus",
+      "icon": "/images/games/hades-ii/icons/Codex_Polyphemus.webp",
+      "badge": "Surface",
+      "subtitle": "Guardian of City of Ephyra",
+      "summary": "Base Max Health: 8,400. End-of-region Guardian encountered in City of Ephyra (Surface route).",
+      "tags": [
+        "8,400 HP",
+        "City of Ephyra"
+      ],
+      "filterGroup": "Surface"
+    },
+    {
+      "slug": "typhon-father-of-all-monsters",
+      "name": "Typhon, Father of All Monsters",
+      "icon": "/images/games/hades-ii/icons/Codex_TyphonHead.webp",
+      "badge": "Surface",
+      "subtitle": "Guardian of The Summit",
+      "summary": "Base Max Health: 65,000. End-of-region Guardian encountered in The Summit (Surface route).",
+      "tags": [
+        "65,000 HP",
+        "The Summit"
+      ],
+      "filterGroup": "Surface"
+    }
+  ]
+}

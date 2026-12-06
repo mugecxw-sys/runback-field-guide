@@ -1,0 +1,759 @@
+{
+  "game": "hades-ii",
+  "version": "138174",
+  "category": "encounter-rewards",
+  "label": "Encounter Rewards",
+  "count": 50,
+  "entities": [
+    {
+      "slug": "ancestral-offering",
+      "name": "Ancestral Offering",
+      "icon": "/images/games/hades-ii/icons/Boon_Narcissus_05.webp",
+      "badge": "Encounter",
+      "subtitle": "Offered by Narcissus",
+      "summary": "Max Life: +25 Life · Max Life Amount: 1.",
+      "tags": [
+        "Narcissus"
+      ],
+      "filterGroup": "Narcissus",
+      "sources": [
+        "Narcissus"
+      ]
+    },
+    {
+      "slug": "azure-dress",
+      "name": "Azure Dress",
+      "icon": "/images/games/hades-ii/icons/Boon_Arachne_02.webp",
+      "badge": "Encounter",
+      "subtitle": "Offered by Arachne",
+      "summary": "Amount: 40 · Magick Regen: 5.",
+      "tags": [
+        "Arachne"
+      ],
+      "filterGroup": "Arachne",
+      "sources": [
+        "Arachne"
+      ]
+    },
+    {
+      "slug": "black-night-banishment",
+      "name": "Black Night Banishment",
+      "icon": "/images/games/hades-ii/icons/Boon_Circe_07.webp",
+      "badge": "Encounter",
+      "subtitle": "Offered by Circe",
+      "summary": "Count: 1.",
+      "tags": [
+        "Circe"
+      ],
+      "filterGroup": "Circe",
+      "sources": [
+        "Circe"
+      ]
+    },
+    {
+      "slug": "boon-boon-boon",
+      "name": "Boon Boon Boon",
+      "icon": "/images/games/hades-ii/icons/Boon_Echo_05.webp",
+      "badge": "Encounter",
+      "subtitle": "Offered by Echo",
+      "summary": "Special encounter reward granted by Echo during a run.",
+      "tags": [
+        "Echo"
+      ],
+      "filterGroup": "Echo",
+      "sources": [
+        "Echo"
+      ]
+    },
+    {
+      "slug": "corrosion-on-sight",
+      "name": "Corrosion on Sight",
+      "icon": "/images/games/hades-ii/icons/Boon_Medea_01.webp",
+      "badge": "Encounter",
+      "subtitle": "Offered by Medea",
+      "summary": "Multiplier: 50%.",
+      "tags": [
+        "Medea"
+      ],
+      "filterGroup": "Medea",
+      "sources": [
+        "Medea"
+      ]
+    },
+    {
+      "slug": "crimson-dress",
+      "name": "Crimson Dress",
+      "icon": "/images/games/hades-ii/icons/Boon_Arachne_04.webp",
+      "badge": "Encounter",
+      "subtitle": "Offered by Arachne",
+      "summary": "Amount: 5 · Increase Per Room: 3% · Current Bonus: 0%.",
+      "tags": [
+        "Arachne"
+      ],
+      "filterGroup": "Arachne",
+      "sources": [
+        "Arachne"
+      ]
+    },
+    {
+      "slug": "emerald-dress",
+      "name": "Emerald Dress",
+      "icon": "/images/games/hades-ii/icons/Boon_Arachne_03.webp",
+      "badge": "Encounter",
+      "subtitle": "Offered by Arachne",
+      "summary": "Amount: 50.",
+      "tags": [
+        "Arachne"
+      ],
+      "filterGroup": "Arachne",
+      "sources": [
+        "Arachne"
+      ]
+    },
+    {
+      "slug": "enfeeblement-of-cowards",
+      "name": "Enfeeblement of Cowards",
+      "icon": "/images/games/hades-ii/icons/Boon_Medea_06.webp",
+      "badge": "Encounter",
+      "subtitle": "Offered by Medea",
+      "summary": "Multiplier: 40%.",
+      "tags": [
+        "Medea"
+      ],
+      "filterGroup": "Medea",
+      "sources": [
+        "Medea"
+      ]
+    },
+    {
+      "slug": "evade-evade-evade",
+      "name": "Evade Evade Evade",
+      "icon": "/images/games/hades-ii/icons/Boon_Echo_01.webp",
+      "badge": "Encounter",
+      "subtitle": "Offered by Echo",
+      "summary": "Current Dodge: 50% · Dodge: 50% · Decay: 2%.",
+      "tags": [
+        "Echo"
+      ],
+      "filterGroup": "Echo",
+      "sources": [
+        "Echo"
+      ]
+    },
+    {
+      "slug": "explosive-intent",
+      "name": "Explosive Intent",
+      "icon": "/images/games/hades-ii/icons/Boon_Icarus_06.webp",
+      "badge": "Encounter",
+      "subtitle": "Offered by Icarus",
+      "summary": "Cost: 10.",
+      "tags": [
+        "Icarus"
+      ],
+      "filterGroup": "Icarus",
+      "sources": [
+        "Icarus"
+      ]
+    },
+    {
+      "slug": "fates-trimmings",
+      "name": "Fates' Trimmings",
+      "icon": "/images/games/hades-ii/icons/Boon_Narcissus_06.webp",
+      "badge": "Encounter",
+      "subtitle": "Offered by Narcissus",
+      "summary": "Amount: 2.",
+      "tags": [
+        "Narcissus"
+      ],
+      "filterGroup": "Narcissus",
+      "sources": [
+        "Narcissus"
+      ]
+    },
+    {
+      "slug": "fight-fight-fight",
+      "name": "Fight Fight Fight",
+      "icon": "/images/games/hades-ii/icons/Boon_Echo_02.webp",
+      "badge": "Encounter",
+      "subtitle": "Offered by Echo",
+      "summary": "Multiplier: 60% · Decay: 5% · Current Stat Bonus: 0%.",
+      "tags": [
+        "Echo"
+      ],
+      "filterGroup": "Echo",
+      "sources": [
+        "Echo"
+      ]
+    },
+    {
+      "slug": "fuchsia-dress",
+      "name": "Fuchsia Dress",
+      "icon": "/images/games/hades-ii/icons/Boon_Arachne_07.webp",
+      "badge": "Encounter",
+      "subtitle": "Offered by Arachne",
+      "summary": "Amount: 20 · Damage: +100%.",
+      "tags": [
+        "Arachne"
+      ],
+      "filterGroup": "Arachne",
+      "sources": [
+        "Arachne"
+      ]
+    },
+    {
+      "slug": "gift-gift-gift",
+      "name": "Gift Gift Gift",
+      "icon": "/images/games/hades-ii/icons/Boon_Echo_07.webp",
+      "badge": "Encounter",
+      "subtitle": "Offered by Echo",
+      "summary": "Special encounter reward granted by Echo during a run.",
+      "tags": [
+        "Echo"
+      ],
+      "filterGroup": "Echo",
+      "sources": [
+        "Echo"
+      ]
+    },
+    {
+      "slug": "gilded-dress",
+      "name": "Gilded Dress",
+      "icon": "/images/games/hades-ii/icons/Boon_Arachne_08.webp",
+      "badge": "Encounter",
+      "subtitle": "Offered by Arachne",
+      "summary": "Amount: 10 · Cash: 5.",
+      "tags": [
+        "Arachne"
+      ],
+      "filterGroup": "Arachne",
+      "sources": [
+        "Arachne"
+      ]
+    },
+    {
+      "slug": "gold-gold-gold",
+      "name": "Gold Gold Gold",
+      "icon": "/images/games/hades-ii/icons/Boon_Echo_08.webp",
+      "badge": "Encounter",
+      "subtitle": "Offered by Echo",
+      "summary": "Special encounter reward granted by Echo during a run.",
+      "tags": [
+        "Echo"
+      ],
+      "filterGroup": "Echo",
+      "sources": [
+        "Echo"
+      ]
+    },
+    {
+      "slug": "harm-for-the-afflicted",
+      "name": "Harm for the Afflicted",
+      "icon": "/images/games/hades-ii/icons/Boon_Medea_08.webp",
+      "badge": "Encounter",
+      "subtitle": "Offered by Medea",
+      "summary": "Interval: 1s.",
+      "tags": [
+        "Medea"
+      ],
+      "filterGroup": "Medea",
+      "sources": [
+        "Medea"
+      ]
+    },
+    {
+      "slug": "hazard-boom",
+      "name": "Hazard Boom",
+      "icon": "/images/games/hades-ii/icons/Boon_Icarus_03.webp",
+      "badge": "Encounter",
+      "subtitle": "Offered by Icarus",
+      "summary": "Self Damage: 20.",
+      "tags": [
+        "Icarus"
+      ],
+      "filterGroup": "Icarus",
+      "sources": [
+        "Icarus"
+      ]
+    },
+    {
+      "slug": "heartfelt-condolences",
+      "name": "Heartfelt Condolences",
+      "icon": "/images/games/hades-ii/icons/Boon_Narcissus_02.webp",
+      "badge": "Encounter",
+      "subtitle": "Offered by Narcissus",
+      "summary": "Heal Drop Amount: 1.",
+      "tags": [
+        "Narcissus"
+      ],
+      "filterGroup": "Narcissus",
+      "sources": [
+        "Narcissus"
+      ]
+    },
+    {
+      "slug": "heavenly-splendor",
+      "name": "Heavenly Splendor",
+      "icon": "/images/games/hades-ii/icons/Boon_Narcissus_07.webp",
+      "badge": "Encounter",
+      "subtitle": "Offered by Narcissus",
+      "summary": "Amount: 2.",
+      "tags": [
+        "Narcissus"
+      ],
+      "filterGroup": "Narcissus",
+      "sources": [
+        "Narcissus"
+      ]
+    },
+    {
+      "slug": "hymn-to-the-eye-of-night",
+      "name": "Hymn to the Eye of Night",
+      "icon": "/images/games/hades-ii/icons/Boon_Circe_08.webp",
+      "badge": "Encounter",
+      "subtitle": "Offered by Circe",
+      "summary": "Bonus: +30%.",
+      "tags": [
+        "Circe"
+      ],
+      "filterGroup": "Circe",
+      "sources": [
+        "Circe"
+      ]
+    },
+    {
+      "slug": "ingenious-flourish",
+      "name": "Ingenious Flourish",
+      "icon": "/images/games/hades-ii/icons/Boon_Icarus_05.webp",
+      "badge": "Encounter",
+      "subtitle": "Offered by Icarus",
+      "summary": "Cost: 35 · Bonus: 3.",
+      "tags": [
+        "Icarus"
+      ],
+      "filterGroup": "Icarus",
+      "sources": [
+        "Icarus"
+      ]
+    },
+    {
+      "slug": "ingenious-strike",
+      "name": "Ingenious Strike",
+      "icon": "/images/games/hades-ii/icons/Boon_Icarus_04.webp",
+      "badge": "Encounter",
+      "subtitle": "Offered by Icarus",
+      "summary": "Cost: 35 · Bonus: 3.",
+      "tags": [
+        "Icarus"
+      ],
+      "filterGroup": "Icarus",
+      "sources": [
+        "Icarus"
+      ]
+    },
+    {
+      "slug": "lapis-lazuli-insight",
+      "name": "Lapis Lazuli Insight",
+      "icon": "/images/games/hades-ii/icons/Boon_Circe_01.webp",
+      "badge": "Encounter",
+      "subtitle": "Offered by Circe",
+      "summary": "Count: 2.",
+      "tags": [
+        "Circe"
+      ],
+      "filterGroup": "Circe",
+      "sources": [
+        "Circe"
+      ]
+    },
+    {
+      "slug": "latest-model",
+      "name": "Latest Model",
+      "icon": "/images/games/hades-ii/icons/Boon_Icarus_08.webp",
+      "badge": "Encounter",
+      "subtitle": "Offered by Icarus",
+      "summary": "Amount: 1.",
+      "tags": [
+        "Icarus"
+      ],
+      "filterGroup": "Icarus",
+      "sources": [
+        "Icarus"
+      ]
+    },
+    {
+      "slug": "lavender-dress",
+      "name": "Lavender Dress",
+      "icon": "/images/games/hades-ii/icons/Boon_Arachne_01.webp",
+      "badge": "Encounter",
+      "subtitle": "Offered by Arachne",
+      "summary": "Amount: 30 · Speed: +40%.",
+      "tags": [
+        "Arachne"
+      ],
+      "filterGroup": "Arachne",
+      "sources": [
+        "Arachne"
+      ]
+    },
+    {
+      "slug": "life-from-the-dead",
+      "name": "Life from the Dead",
+      "icon": "/images/games/hades-ii/icons/Boon_Medea_03.webp",
+      "badge": "Encounter",
+      "subtitle": "Offered by Medea",
+      "summary": "Drop Cap: 1.",
+      "tags": [
+        "Medea"
+      ],
+      "filterGroup": "Medea",
+      "sources": [
+        "Medea"
+      ]
+    },
+    {
+      "slug": "life-savings",
+      "name": "Life Savings",
+      "icon": "/images/games/hades-ii/icons/Boon_Narcissus_08.webp",
+      "badge": "Encounter",
+      "subtitle": "Offered by Narcissus",
+      "summary": "Amount: 1.",
+      "tags": [
+        "Narcissus"
+      ],
+      "filterGroup": "Narcissus",
+      "sources": [
+        "Narcissus"
+      ]
+    },
+    {
+      "slug": "malice-in-kind",
+      "name": "Malice in Kind",
+      "icon": "/images/games/hades-ii/icons/Boon_Medea_02.webp",
+      "badge": "Encounter",
+      "subtitle": "Offered by Medea",
+      "summary": "Life Threshold: 15% · Defiance Heal: 40% · Defiance Slow Duration: 5s.",
+      "tags": [
+        "Medea"
+      ],
+      "filterGroup": "Medea",
+      "sources": [
+        "Medea"
+      ]
+    },
+    {
+      "slug": "mixed-blessings",
+      "name": "Mixed Blessings",
+      "icon": "/images/games/hades-ii/icons/Boon_Narcissus_09.webp",
+      "badge": "Encounter",
+      "subtitle": "Offered by Narcissus",
+      "summary": "Special encounter reward granted by Narcissus during a run.",
+      "tags": [
+        "Narcissus"
+      ],
+      "filterGroup": "Narcissus",
+      "sources": [
+        "Narcissus"
+      ]
+    },
+    {
+      "slug": "moonlight-dress",
+      "name": "Moonlight Dress",
+      "icon": "/images/games/hades-ii/icons/Boon_Arachne_05.webp",
+      "badge": "Encounter",
+      "subtitle": "Offered by Arachne",
+      "summary": "Amount: 55 · Multiplier: -30%.",
+      "tags": [
+        "Arachne"
+      ],
+      "filterGroup": "Arachne",
+      "sources": [
+        "Arachne"
+      ]
+    },
+    {
+      "slug": "mystic-secrets",
+      "name": "Mystic Secrets",
+      "icon": "/images/games/hades-ii/icons/Boon_Narcissus_04.webp",
+      "badge": "Encounter",
+      "subtitle": "Offered by Narcissus",
+      "summary": "Max Magick Single: +30 Magick · Max Magick Amount: 1.",
+      "tags": [
+        "Narcissus"
+      ],
+      "filterGroup": "Narcissus",
+      "sources": [
+        "Narcissus"
+      ]
+    },
+    {
+      "slug": "old-herbal-remedy",
+      "name": "Old Herbal Remedy",
+      "icon": "/images/games/hades-ii/icons/Boon_Circe_05.webp",
+      "badge": "Encounter",
+      "subtitle": "Offered by Circe",
+      "summary": "Bonus: +25%.",
+      "tags": [
+        "Circe"
+      ],
+      "filterGroup": "Circe",
+      "sources": [
+        "Circe"
+      ]
+    },
+    {
+      "slug": "onyx-dress",
+      "name": "Onyx Dress",
+      "icon": "/images/games/hades-ii/icons/Boon_Arachne_06.webp",
+      "badge": "Encounter",
+      "subtitle": "Offered by Arachne",
+      "summary": "Amount: 60 · Resource Count: 1.",
+      "tags": [
+        "Arachne"
+      ],
+      "filterGroup": "Arachne",
+      "sources": [
+        "Arachne"
+      ]
+    },
+    {
+      "slug": "pom-pom-pom",
+      "name": "Pom Pom Pom",
+      "icon": "/images/games/hades-ii/icons/Boon_Echo_06.webp",
+      "badge": "Encounter",
+      "subtitle": "Offered by Echo",
+      "summary": "Special encounter reward granted by Echo during a run.",
+      "tags": [
+        "Echo"
+      ],
+      "filterGroup": "Echo",
+      "sources": [
+        "Echo"
+      ]
+    },
+    {
+      "slug": "precious-metals",
+      "name": "Precious Metals",
+      "icon": "/images/games/hades-ii/icons/Boon_Narcissus_03.webp",
+      "badge": "Encounter",
+      "subtitle": "Offered by Narcissus",
+      "summary": "Currency: 100.",
+      "tags": [
+        "Narcissus"
+      ],
+      "filterGroup": "Narcissus",
+      "sources": [
+        "Narcissus"
+      ]
+    },
+    {
+      "slug": "primal-psychic-connection",
+      "name": "Primal Psychic Connection",
+      "icon": "/images/games/hades-ii/icons/Boon_Circe_04.webp",
+      "badge": "Encounter",
+      "subtitle": "Offered by Circe",
+      "summary": "Bonus: 100%.",
+      "tags": [
+        "Circe"
+      ],
+      "filterGroup": "Circe",
+      "sources": [
+        "Circe"
+      ]
+    },
+    {
+      "slug": "protective-coating",
+      "name": "Protective Coating",
+      "icon": "/images/games/hades-ii/icons/Boon_Icarus_02.webp",
+      "badge": "Encounter",
+      "subtitle": "Offered by Icarus",
+      "summary": "Amount: 100 · Duration: 8s.",
+      "tags": [
+        "Icarus"
+      ],
+      "filterGroup": "Icarus",
+      "sources": [
+        "Icarus"
+      ]
+    },
+    {
+      "slug": "red-citrine-divination",
+      "name": "Red Citrine Divination",
+      "icon": "/images/games/hades-ii/icons/Boon_Circe_06.webp",
+      "badge": "Encounter",
+      "subtitle": "Offered by Circe",
+      "summary": "Count: 1.",
+      "tags": [
+        "Circe"
+      ],
+      "filterGroup": "Circe",
+      "sources": [
+        "Circe"
+      ]
+    },
+    {
+      "slug": "reward-reward-reward",
+      "name": "Reward Reward Reward",
+      "icon": "/images/games/hades-ii/icons/Boon_Echo_04.webp",
+      "badge": "Encounter",
+      "subtitle": "Offered by Echo",
+      "summary": "Special encounter reward granted by Echo during a run.",
+      "tags": [
+        "Echo"
+      ],
+      "filterGroup": "Echo",
+      "sources": [
+        "Echo"
+      ]
+    },
+    {
+      "slug": "suffering-on-sight",
+      "name": "Suffering on Sight",
+      "icon": "/images/games/hades-ii/icons/Boon_Medea_07.webp",
+      "badge": "Encounter",
+      "subtitle": "Offered by Medea",
+      "summary": "Min: 1 · Max: 999.",
+      "tags": [
+        "Medea"
+      ],
+      "filterGroup": "Medea",
+      "sources": [
+        "Medea"
+      ]
+    },
+    {
+      "slug": "supply-chain",
+      "name": "Supply Chain",
+      "icon": "/images/games/hades-ii/icons/Boon_Icarus_07.webp",
+      "badge": "Encounter",
+      "subtitle": "Offered by Icarus",
+      "summary": "Amount: 7.",
+      "tags": [
+        "Icarus"
+      ],
+      "filterGroup": "Icarus",
+      "sources": [
+        "Icarus"
+      ]
+    },
+    {
+      "slug": "survive-survive-survive",
+      "name": "Survive Survive Survive",
+      "icon": "/images/games/hades-ii/icons/Boon_Echo_03.webp",
+      "badge": "Encounter",
+      "subtitle": "Offered by Echo",
+      "summary": "Initial Heal: 50% · Decay: 90% · Defiance Heal: 40%.",
+      "tags": [
+        "Echo"
+      ],
+      "filterGroup": "Echo",
+      "sources": [
+        "Echo"
+      ]
+    },
+    {
+      "slug": "traces-of-spirit",
+      "name": "Traces of Spirit",
+      "icon": "/images/games/hades-ii/icons/Boon_Medea_04.webp",
+      "badge": "Encounter",
+      "subtitle": "Offered by Medea",
+      "summary": "Growth Value: +5.",
+      "tags": [
+        "Medea"
+      ],
+      "filterGroup": "Medea",
+      "sources": [
+        "Medea"
+      ]
+    },
+    {
+      "slug": "turning-to-a-simple-form",
+      "name": "Turning to a Simple Form",
+      "icon": "/images/games/hades-ii/icons/Boon_Circe_09.webp",
+      "badge": "Encounter",
+      "subtitle": "Offered by Circe",
+      "summary": "Chance: 15% · Cooldown: 10s · Polymorph Duration: 4s.",
+      "tags": [
+        "Circe"
+      ],
+      "filterGroup": "Circe",
+      "sources": [
+        "Circe"
+      ]
+    },
+    {
+      "slug": "verdure-sampler",
+      "name": "Verdure Sampler",
+      "icon": "/images/games/hades-ii/icons/Boon_Narcissus_01.webp",
+      "badge": "Encounter",
+      "subtitle": "Offered by Narcissus",
+      "summary": "Amount: 1.",
+      "tags": [
+        "Narcissus"
+      ],
+      "filterGroup": "Narcissus",
+      "sources": [
+        "Narcissus"
+      ]
+    },
+    {
+      "slug": "volatile-coating",
+      "name": "Volatile Coating",
+      "icon": "/images/games/hades-ii/icons/Boon_Icarus_01.webp",
+      "badge": "Encounter",
+      "subtitle": "Offered by Icarus",
+      "summary": "Amount: 50.",
+      "tags": [
+        "Icarus"
+      ],
+      "filterGroup": "Icarus",
+      "sources": [
+        "Icarus"
+      ]
+    },
+    {
+      "slug": "wealth-from-the-dead",
+      "name": "Wealth from the Dead",
+      "icon": "/images/games/hades-ii/icons/Boon_Medea_05.webp",
+      "badge": "Encounter",
+      "subtitle": "Offered by Medea",
+      "summary": "Drop Count: 2 · Money: 20.",
+      "tags": [
+        "Medea"
+      ],
+      "filterGroup": "Medea",
+      "sources": [
+        "Medea"
+      ]
+    },
+    {
+      "slug": "word-of-greater-girth",
+      "name": "Word of Greater Girth",
+      "icon": "/images/games/hades-ii/icons/Boon_Circe_02.webp",
+      "badge": "Encounter",
+      "subtitle": "Offered by Circe",
+      "summary": "Bonus: +15% · Life Bonus: +15%.",
+      "tags": [
+        "Circe"
+      ],
+      "filterGroup": "Circe",
+      "sources": [
+        "Circe"
+      ]
+    },
+    {
+      "slug": "word-of-smaller-stature",
+      "name": "Word of Smaller Stature",
+      "icon": "/images/games/hades-ii/icons/Boon_Circe_03.webp",
+      "badge": "Encounter",
+      "subtitle": "Offered by Circe",
+      "summary": "Special encounter reward granted by Circe during a run.",
+      "tags": [
+        "Circe"
+      ],
+      "filterGroup": "Circe",
+      "sources": [
+        "Circe"
+      ]
+    }
+  ]
+}
