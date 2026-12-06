@@ -1,5 +1,13 @@
 import Link from 'next/link';
-import { ArrowLeft, ArrowRight, BookOpen, Compass, Swords } from 'lucide-react';
+import {
+  ArrowLeft,
+  ArrowRight,
+  BookOpen,
+  Compass,
+  Download,
+  Swords,
+  Wrench,
+} from 'lucide-react';
 import { findLibrary, type GameArticle } from '@/lib/game-articles';
 import { GameBreadcrumb, GameWikiShell } from './game-wiki';
 import {
@@ -214,12 +222,76 @@ export function HadesIIToolsPage() {
               Tools &amp; Run Planning
             </h1>
             <p className={styles.lead}>
-              Plan Fear setups, Oath of the Unseen Vows, and Surface or
+              Download our standalone single-player Sandbox Trainer (Plus 14) or
+              plan Fear setups, Oath of the Unseen Vows, and Surface or
               Underworld routes using RUNBACK’s verified data tables.
             </p>
           </header>
 
           <div className={styles.sectionStack}>
+            <section id="sandbox-trainer" className={styles.sectionCard}>
+              <h2>
+                <Wrench
+                  size={17}
+                  aria-hidden="true"
+                  style={{ display: 'inline', verticalAlign: '-2px', marginRight: 7 }}
+                />
+                Standalone Desktop Tool
+              </h2>
+              <div className="border border-[var(--stroke)] bg-[var(--surface)] p-4">
+                <div className="flex flex-wrap items-start justify-between gap-4">
+                  <div className="min-w-0 flex-1">
+                    <p className="font-mono text-[11px] font-bold uppercase tracking-[0.14em] text-[var(--mint)]">
+                      Single-Player Windows Utility · v2.1.0 · Verified Build 143476
+                    </p>
+                    <h3 className="mt-1 font-serif text-lg font-bold text-[var(--ink)]">
+                      Hades II Sandbox Trainer (Plus 14)
+                    </h3>
+                    <p className="mt-1.5 max-w-2xl text-xs leading-5 text-[var(--soft)]">
+                      Test 32 Fear encounters, Boon synergies, and weapon routes
+                      with 14 global hotkeys—God Mode, Infinite Health &amp;
+                      Mana, Movement/Game Speed, 100% Crit, One-Hit Kill,
+                      Damage/Defense Multipliers, plus Gold, Resource, and Reroll
+                      editors. Ships as a single executable with built-in
+                      ReturnOfModding setup, English/Chinese UI, and automatic
+                      ~3-second vanilla restore on close.
+                    </p>
+                    <div className={styles.statStrip}>
+                      <span className={styles.statPill}>
+                        <strong>14</strong> Hotkeys
+                      </span>
+                      <span className={styles.statPill}>
+                        <strong>3.73 MB</strong> ZIP (R2 CDN)
+                      </span>
+                      <span className={styles.statPill}>
+                        <strong>EN / 中文</strong> Bilingual UI
+                      </span>
+                      <span className={styles.statPill}>
+                        <strong>~3s</strong> Auto-Restore
+                      </span>
+                    </div>
+                  </div>
+                  <div className="flex flex-wrap gap-2.5">
+                    <Link
+                      href={hadesIIPaths.sandboxTrainer}
+                      className="inline-flex min-h-10 items-center gap-1.5 border border-[var(--mint)] bg-[var(--over)] px-4 text-xs font-semibold text-[var(--ink)] transition-colors hover:bg-[var(--inset)]"
+                    >
+                      Guide &amp; 14 Hotkeys
+                      <ArrowRight size={14} aria-hidden="true" />
+                    </Link>
+                    <a
+                      href="https://media.roguelikegame.org/downloads/hades-ii/Hades-II-Sandbox-Trainer-Plus14-v2.1.0.zip"
+                      download="Hades-II-Sandbox-Trainer-Plus14-v2.1.0.zip"
+                      className="inline-flex min-h-10 items-center gap-1.5 border border-[var(--stroke)] bg-[var(--inset)] px-4 text-xs font-semibold text-[var(--soft)] transition-colors hover:border-[var(--mint)] hover:text-[var(--ink)]"
+                    >
+                      <Download size={14} aria-hidden="true" />
+                      Download v2.1.0 ZIP
+                    </a>
+                  </div>
+                </div>
+              </div>
+            </section>
+
             <section id="run-planning" className={styles.sectionCard}>
               <h2>Run Planning</h2>
               <div className={styles.sectionLinkList}>

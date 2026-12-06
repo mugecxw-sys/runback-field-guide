@@ -205,6 +205,18 @@ const hadesIIWikiSitemapPages = [
     changeFrequency: 'monthly' as const,
     priority: 0.85,
   },
+  {
+    url: `${siteUrl}${hadesIIPaths.tools}`,
+    lastModified: hadesIIWikiLastModified,
+    changeFrequency: 'monthly' as const,
+    priority: 0.8,
+  },
+  {
+    url: `${siteUrl}${hadesIIPaths.sandboxTrainer}`,
+    lastModified: hadesIIWikiLastModified,
+    changeFrequency: 'monthly' as const,
+    priority: 0.85,
+  },
   ...hadesIIWikiCategories
     .filter(
       (category) =>

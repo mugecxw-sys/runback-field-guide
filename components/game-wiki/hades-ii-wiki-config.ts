@@ -51,6 +51,7 @@ export const hadesIIPaths = {
   wiki: `${hadesIIHubHref}/wiki`,
   builds: `${hadesIIHubHref}/builds`,
   tools: `${hadesIIHubHref}/tools`,
+  sandboxTrainer: `${hadesIIHubHref}/tools/sandbox-trainer`,
 };
 
 export const hadesIIWikiMeta = {
@@ -108,6 +109,10 @@ const buildSubLinks = hadesArticles
   }));
 
 const toolsSubLinks = [
+  {
+    label: 'Sandbox Trainer (Plus 14)',
+    href: hadesIIPaths.sandboxTrainer,
+  },
   { label: 'Run Planning', href: `${hadesIIPaths.tools}#run-planning` },
   {
     label: 'Database Lookups',
