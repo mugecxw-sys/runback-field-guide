@@ -1,9 +1,17 @@
-import { validateBagPlannerLayout, layoutToPlannerState, plannerStateToLayout, type BagPlannerLayoutV1 } from './bag-planner-layout';
+import {
+  LATEST_PLANNER_GAME_VERSION,
+  SUPPORTED_PLANNER_GAME_VERSIONS,
+  validateBagPlannerLayout,
+  layoutToPlannerState,
+  plannerStateToLayout,
+  type BagPlannerLayoutV1,
+  type PlannerSupportedGameVersion,
+} from './bag-planner-layout';
 import type { PlannerCatalogItem, PlannerItemKind, PlannerRotation, PlannerWeapon } from './data';
 import { ROTATIONS } from './engine/tablet-rule-engine.mjs';
 
 export const PLANNER_SCHEMA_VERSION = 1;
-export const PLANNER_GAME_VERSION = '1.0.33';
+export const PLANNER_GAME_VERSION: PlannerSupportedGameVersion = LATEST_PLANNER_GAME_VERSION;
 export const PLANNER_MIN_CAPACITY = 24;
 export const PLANNER_MAX_CAPACITY = 42;
 export const PLANNER_DEFAULT_CAPACITY = 42;
@@ -19,7 +27,7 @@ export type PlannerPlacement = {
 
 export type PlannerLayout = {
   schemaVersion: 1;
-  gameVersion: '1.0.33';
+  gameVersion: PlannerSupportedGameVersion;
   capacity: number;
   weapon: PlannerWeapon;
   slots: (PlannerPlacement | null)[];
@@ -118,7 +126,7 @@ export function safeRestoreLayout(
       return { layout: layoutToPlannerState(parsed as BagPlannerLayoutV1, source), recovered: false, removedCount: 0 };
     }
     const saved = parsed as Partial<PlannerLayout>;
-    if (saved.schemaVersion !== PLANNER_SCHEMA_VERSION || saved.gameVersion !== PLANNER_GAME_VERSION || !Array.isArray(saved.slots)) {
+    if (saved.schemaVersion !== PLANNER_SCHEMA_VERSION || typeof saved.gameVersion !== 'string' || !SUPPORTED_PLANNER_GAME_VERSIONS.has(saved.gameVersion) || !Array.isArray(saved.slots)) {
       return { layout: fallback, recovered: true, removedCount: 0 };
     }
     const capacity = Number.isInteger(saved.capacity) && saved.capacity! >= PLANNER_MIN_CAPACITY && saved.capacity! <= PLANNER_MAX_CAPACITY
@@ -144,7 +152,7 @@ export function safeRestoreLayout(
       slots[slot] = { placementId: value.placementId, itemId: item.id, itemKind: item.itemKind, rotation, baseLevel: 1 };
     }
     const recovered = removedCount > 0 || saved.capacity !== capacity || !validWeapons.has(String(saved.weapon));
-    const restored = { schemaVersion: PLANNER_SCHEMA_VERSION as 1, gameVersion: PLANNER_GAME_VERSION as '1.0.33', capacity, weapon, slots };
+    const restored = { schemaVersion: PLANNER_SCHEMA_VERSION as 1, gameVersion: saved.gameVersion as PlannerSupportedGameVersion, capacity, weapon, slots };
     if (!validateBagPlannerLayout(plannerStateToLayout(restored), source).valid) return { layout: fallback, recovered: true, removedCount };
     return { layout: restored, recovered, removedCount };
   } catch {

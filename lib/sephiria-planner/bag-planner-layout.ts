@@ -2,9 +2,13 @@ import { defaultPlannerWeapon, plannerItemsById, plannerTabletRulesById, planner
 import type { PlannerLayout, PlannerPlacement } from './planner-state';
 import { ROTATIONS } from './engine/tablet-rule-engine.mjs';
 
+export type PlannerSupportedGameVersion = '1.0.33' | '1.1.4';
+export const SUPPORTED_PLANNER_GAME_VERSIONS = new Set<string>(['1.0.33', '1.1.4']);
+export const LATEST_PLANNER_GAME_VERSION: PlannerSupportedGameVersion = '1.1.4';
+
 export type BagPlannerLayoutV1 = {
   schemaVersion: 1;
-  gameVersion: '1.0.33';
+  gameVersion: PlannerSupportedGameVersion;
   capacity: number;
   weapon: PlannerWeapon;
   placements: { slot: number; itemId: number; kind: PlannerItemKind; rotation?: PlannerRotation }[];
@@ -30,7 +34,7 @@ export function validateBagPlannerLayout(value: unknown, source: LayoutCatalog =
   if (!value || typeof value !== 'object' || Array.isArray(value)) return { valid: false, errors: [{ code: 'INVALID_LAYOUT' }] };
   const o = value as Record<string, unknown>;
   if (o.schemaVersion !== 1) errors.push({ code: 'SCHEMA_VERSION' });
-  if (o.gameVersion !== '1.0.33') errors.push({ code: 'GAME_VERSION' });
+  if (typeof o.gameVersion !== 'string' || !SUPPORTED_PLANNER_GAME_VERSIONS.has(o.gameVersion)) errors.push({ code: 'GAME_VERSION' });
   if (!Number.isInteger(o.capacity) || Number(o.capacity) < 24 || Number(o.capacity) > 42) errors.push({ code: 'CAPACITY' });
   if (typeof o.weapon !== 'string' || !source.validWeapons.has(o.weapon)) errors.push({ code: 'WEAPON' });
   if (!Array.isArray(o.placements) || o.placements.length > 42) errors.push({ code: 'PLACEMENTS' });
@@ -59,7 +63,7 @@ export function validateBagPlannerLayout(value: unknown, source: LayoutCatalog =
 
 export function plannerStateToLayout(state: PlannerLayout): BagPlannerLayoutV1 {
   return {
-    schemaVersion: 1, gameVersion: '1.0.33', capacity: state.capacity, weapon: state.weapon,
+    schemaVersion: 1, gameVersion: state.gameVersion, capacity: state.capacity, weapon: state.weapon,
     placements: state.slots.flatMap((p, slot) => p ? [{
       slot, itemId: p.itemId, kind: p.itemKind,
       ...(p.itemKind === 'Tablet' ? { rotation: p.rotation ?? 'UP' as PlannerRotation } : {}),
@@ -79,7 +83,7 @@ export function layoutToPlannerState(
     placementId: createPlacementId ? createPlacementId(p.slot) : (globalThis.crypto?.randomUUID?.() ?? `placement-${p.slot}-${Math.random().toString(36).slice(2)}`),
     itemId: p.itemId, itemKind: p.kind, rotation: p.kind === 'Tablet' ? p.rotation! : null, baseLevel: 1,
   };
-  return { schemaVersion: 1, gameVersion: '1.0.33', capacity: layout.capacity, weapon: layout.weapon, slots };
+  return { schemaVersion: 1, gameVersion: layout.gameVersion, capacity: layout.capacity, weapon: layout.weapon, slots };
 }
 
 export function encodeBagPlannerLayout(layout: BagPlannerLayoutV1): string {
@@ -117,5 +121,5 @@ export function getBagPlannerUrl(layout: BagPlannerLayoutV1, options: { source?:
 }
 
 export function emptyBagPlannerLayout(): BagPlannerLayoutV1 {
-  return { schemaVersion: 1, gameVersion: '1.0.33', capacity: 42, weapon: defaultPlannerWeapon, placements: [] };
+  return { schemaVersion: 1, gameVersion: LATEST_PLANNER_GAME_VERSION, capacity: 42, weapon: defaultPlannerWeapon, placements: [] };
 }

@@ -1,7 +1,7 @@
-import itemDataset from '@/public/data/sephiria-items-1.0.33.json';
-import artifactRulesDataset from './data/sephiria-artifact-constraints-public-1.0.33.json';
-import tabletRulesDataset from './data/sephiria-tablet-rules-public-1.0.33.json';
-import comboRulesDataset from './data/sephiria-combos-public-1.0.33.json';
+import itemDataset from '@/public/data/sephiria-items-1.1.4.json';
+import artifactRulesDataset from './data/sephiria-artifact-constraints-public-1.1.4.json';
+import tabletRulesDataset from './data/sephiria-tablet-rules-public-1.1.4.json';
+import comboRulesDataset from './data/sephiria-combos-public-1.1.4.json';
 import { sephiriaWeapons } from '@/lib/sephiria-wiki-data';
 
 export type PlannerItemKind = 'Artifact' | 'Tablet' | 'Consumable' | 'Item';
@@ -90,6 +90,6 @@ export const plannerWeapons = sephiriaWeapons.map((weapon) => {
 export const defaultPlannerWeapon: PlannerWeapon = plannerWeapons[0]?.value ?? 'SWORD_AND_SHIELD';
 export const rarityOrder = ['Common', 'Advanced', 'Rare', 'Legendary', 'Eternal'];
 
-if (items.length !== 419 || artifactRules.length !== 297 || tabletRules.length !== 66 || comboRules.length !== 20 || plannerWeapons.length !== 6) {
+if (items.length !== 424 || artifactRules.length !== 300 || tabletRules.length !== 68 || comboRules.length !== 20 || plannerWeapons.length !== 6) {
   throw new Error('Sephiria Planner public data gate failed.');
 }

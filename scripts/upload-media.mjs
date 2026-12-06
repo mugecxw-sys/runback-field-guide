@@ -43,6 +43,7 @@ const CONTENT_TYPES = {
   '.mp4': 'video/mp4', '.webm': 'video/webm', '.vtt': 'text/vtt',
   '.webp': 'image/webp', '.png': 'image/png', '.jpg': 'image/jpeg', '.jpeg': 'image/jpeg',
   '.gif': 'image/gif', '.svg': 'image/svg+xml', '.avif': 'image/avif', '.ico': 'image/x-icon',
+  '.zip': 'application/zip',
 };
 const CACHE_CONTROL = 'public, max-age=3600';
 
@@ -114,7 +115,7 @@ function signedHeaders(key, body, contentType) {
 }
 
 const state = fs.existsSync(stateFile) ? JSON.parse(fs.readFileSync(stateFile, 'utf8')) : {};
-const roots = target === 'all' ? ['videos', 'images'] : [target];
+const roots = target === 'all' ? ['videos', 'images', 'downloads'] : [target];
 const queue = [];
 for (const r of roots) {
   for (const file of walk(path.join(publicRoot, r))) {

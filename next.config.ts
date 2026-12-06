@@ -35,6 +35,7 @@ const nextConfig: NextConfig = {
       ...warhammerCompactSampleRedirects,
       { source: '/videos/:path*', destination: 'https://media.roguelikegame.org/videos/:path*', permanent: false },
       { source: '/images/:path*', destination: 'https://media.roguelikegame.org/images/:path*', permanent: false },
+      { source: '/downloads/:path*', destination: 'https://media.roguelikegame.org/downloads/:path*', permanent: false },
     ];
   },
 };

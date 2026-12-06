@@ -28,7 +28,7 @@ void test("default planner layout starts at 42 slots with the default weapon", (
   assert.equal(layout.capacity, 42);
   assert.equal(layout.slots.length, 42);
   assert.equal(layout.weapon, "SWORD_AND_SHIELD");
-  assert.equal(layout.gameVersion, "1.0.33");
+  assert.equal(layout.gameVersion, "1.1.4");
 });
 
 void test("placing an item creates an independent placement with base level one", () => {

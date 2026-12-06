@@ -597,7 +597,7 @@ export function SephiriaBagPlanner() {
       </div>
 
       <Panel title="Item Picker" className="min-w-0">
-        <p className="mt-1 text-xs text-[var(--secondary)]">Choose from the current 419-item Sephiria database.</p>
+        <p className="mt-1 text-xs text-[var(--secondary)]">Choose from the current 424-item Sephiria database.</p>
         <div className="mt-4 flex items-center gap-2 border border-[var(--gold-border)]/25 bg-[var(--wiki-page-bg)] px-3">
           <Search size={16} className="shrink-0 text-[var(--muted)]" />
           <input type="search" value={query} onChange={(event) => setQuery(event.target.value)} placeholder="Search name or category" aria-label="Search items by name or category" className="min-h-11 min-w-0 flex-1 bg-transparent text-sm text-[var(--text)] outline-none placeholder:text-[var(--muted)]" />
