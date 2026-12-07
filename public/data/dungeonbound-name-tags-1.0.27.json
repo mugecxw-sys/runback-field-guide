@@ -1,0 +1,1605 @@
+{
+  "game": "dungeonbound",
+  "kind": "name-tags",
+  "label": "Name Tags",
+  "version": "1.0.0",
+  "gameVersion": "1.0.27",
+  "verifiedAt": "2026-12-07",
+  "count": 44,
+  "statLabels": {},
+  "sourceFiles": [
+    "data/name_tags.json"
+  ],
+  "role": "content",
+  "entities": [
+    {
+      "id": "dungeonbound:name-tags:rank-0",
+      "game": "dungeonbound",
+      "kind": "name-tags",
+      "slug": "rank-0",
+      "name": "Fresh Recruit",
+      "gameVersion": "1.0.27",
+      "verifiedAt": "2026-12-07",
+      "provenance": {
+        "file": "data/name_tags.json",
+        "row": "array index 0"
+      },
+      "sourceData": {
+        "data_id": "rank_0",
+        "name_en": "Fresh Recruit",
+        "name_zh": "新兵",
+        "icon_id": null,
+        "id": "rank_0",
+        "name": "Fresh Recruit",
+        "source": "rank",
+        "rank": 0,
+        "style": {},
+        "value_parsed": 0,
+        "unit": "rank",
+        "scale": 1,
+        "source_file": "res://game/data/name_tags.json",
+        "source_locator": "array index 0",
+        "version": "1.0.27",
+        "note": ""
+      },
+      "nameZh": "新兵"
+    },
+    {
+      "id": "dungeonbound:name-tags:rank-1",
+      "game": "dungeonbound",
+      "kind": "name-tags",
+      "slug": "rank-1",
+      "name": "Tunnel Rat",
+      "gameVersion": "1.0.27",
+      "verifiedAt": "2026-12-07",
+      "provenance": {
+        "file": "data/name_tags.json",
+        "row": "array index 1"
+      },
+      "sourceData": {
+        "data_id": "rank_1",
+        "name_en": "Tunnel Rat",
+        "name_zh": "地道鼠",
+        "icon_id": null,
+        "id": "rank_1",
+        "name": "Tunnel Rat",
+        "source": "rank",
+        "rank": 1,
+        "style": {},
+        "value_parsed": 1,
+        "unit": "rank",
+        "scale": 1,
+        "source_file": "res://game/data/name_tags.json",
+        "source_locator": "array index 1",
+        "version": "1.0.27",
+        "note": ""
+      },
+      "nameZh": "地道鼠"
+    },
+    {
+      "id": "dungeonbound:name-tags:rank-2",
+      "game": "dungeonbound",
+      "kind": "name-tags",
+      "slug": "rank-2",
+      "name": "Lamplighter",
+      "gameVersion": "1.0.27",
+      "verifiedAt": "2026-12-07",
+      "provenance": {
+        "file": "data/name_tags.json",
+        "row": "array index 2"
+      },
+      "sourceData": {
+        "data_id": "rank_2",
+        "name_en": "Lamplighter",
+        "name_zh": "点灯人",
+        "icon_id": null,
+        "id": "rank_2",
+        "name": "Lamplighter",
+        "source": "rank",
+        "rank": 2,
+        "style": {
+          "spacing": 1
+        },
+        "value_parsed": 2,
+        "unit": "rank",
+        "scale": 1,
+        "source_file": "res://game/data/name_tags.json",
+        "source_locator": "array index 2",
+        "version": "1.0.27",
+        "note": ""
+      },
+      "nameZh": "点灯人"
+    },
+    {
+      "id": "dungeonbound:name-tags:rank-3",
+      "game": "dungeonbound",
+      "kind": "name-tags",
+      "slug": "rank-3",
+      "name": "Sellsword",
+      "gameVersion": "1.0.27",
+      "verifiedAt": "2026-12-07",
+      "provenance": {
+        "file": "data/name_tags.json",
+        "row": "array index 3"
+      },
+      "sourceData": {
+        "data_id": "rank_3",
+        "name_en": "Sellsword",
+        "name_zh": "佣兵",
+        "icon_id": null,
+        "id": "rank_3",
+        "name": "Sellsword",
+        "source": "rank",
+        "rank": 3,
+        "style": {
+          "spacing": 1
+        },
+        "value_parsed": 3,
+        "unit": "rank",
+        "scale": 1,
+        "source_file": "res://game/data/name_tags.json",
+        "source_locator": "array index 3",
+        "version": "1.0.27",
+        "note": ""
+      },
+      "nameZh": "佣兵"
+    },
+    {
+      "id": "dungeonbound:name-tags:rank-4",
+      "game": "dungeonbound",
+      "kind": "name-tags",
+      "slug": "rank-4",
+      "name": "Delver",
+      "gameVersion": "1.0.27",
+      "verifiedAt": "2026-12-07",
+      "provenance": {
+        "file": "data/name_tags.json",
+        "row": "array index 4"
+      },
+      "sourceData": {
+        "data_id": "rank_4",
+        "name_en": "Delver",
+        "name_zh": "探窟者",
+        "icon_id": null,
+        "id": "rank_4",
+        "name": "Delver",
+        "source": "rank",
+        "rank": 4,
+        "style": {
+          "upper": true
+        },
+        "value_parsed": 4,
+        "unit": "rank",
+        "scale": 1,
+        "source_file": "res://game/data/name_tags.json",
+        "source_locator": "array index 4",
+        "version": "1.0.27",
+        "note": ""
+      },
+      "nameZh": "探窟者"
+    },
+    {
+      "id": "dungeonbound:name-tags:rank-5",
+      "game": "dungeonbound",
+      "kind": "name-tags",
+      "slug": "rank-5",
+      "name": "Blade for Hire",
+      "gameVersion": "1.0.27",
+      "verifiedAt": "2026-12-07",
+      "provenance": {
+        "file": "data/name_tags.json",
+        "row": "array index 5"
+      },
+      "sourceData": {
+        "data_id": "rank_5",
+        "name_en": "Blade for Hire",
+        "name_zh": "雇佣之刃",
+        "icon_id": null,
+        "id": "rank_5",
+        "name": "Blade for Hire",
+        "source": "rank",
+        "rank": 5,
+        "style": {
+          "upper": true,
+          "spacing": 1
+        },
+        "value_parsed": 5,
+        "unit": "rank",
+        "scale": 1,
+        "source_file": "res://game/data/name_tags.json",
+        "source_locator": "array index 5",
+        "version": "1.0.27",
+        "note": ""
+      },
+      "nameZh": "雇佣之刃"
+    },
+    {
+      "id": "dungeonbound:name-tags:rank-6",
+      "game": "dungeonbound",
+      "kind": "name-tags",
+      "slug": "rank-6",
+      "name": "Gilded Veteran",
+      "gameVersion": "1.0.27",
+      "verifiedAt": "2026-12-07",
+      "provenance": {
+        "file": "data/name_tags.json",
+        "row": "array index 6"
+      },
+      "sourceData": {
+        "data_id": "rank_6",
+        "name_en": "Gilded Veteran",
+        "name_zh": "镀金老兵",
+        "icon_id": null,
+        "id": "rank_6",
+        "name": "Gilded Veteran",
+        "source": "rank",
+        "rank": 6,
+        "style": {
+          "upper": true,
+          "spacing": 2,
+          "outline": "#3a2a08"
+        },
+        "value_parsed": 6,
+        "unit": "rank",
+        "scale": 1,
+        "source_file": "res://game/data/name_tags.json",
+        "source_locator": "array index 6",
+        "version": "1.0.27",
+        "note": ""
+      },
+      "nameZh": "镀金老兵"
+    },
+    {
+      "id": "dungeonbound:name-tags:rank-7",
+      "game": "dungeonbound",
+      "kind": "name-tags",
+      "slug": "rank-7",
+      "name": "Vault Breaker",
+      "gameVersion": "1.0.27",
+      "verifiedAt": "2026-12-07",
+      "provenance": {
+        "file": "data/name_tags.json",
+        "row": "array index 7"
+      },
+      "sourceData": {
+        "data_id": "rank_7",
+        "name_en": "Vault Breaker",
+        "name_zh": "破库者",
+        "icon_id": null,
+        "id": "rank_7",
+        "name": "Vault Breaker",
+        "source": "rank",
+        "rank": 7,
+        "style": {
+          "gothic": true,
+          "outline": "#2a1a04"
+        },
+        "value_parsed": 7,
+        "unit": "rank",
+        "scale": 1,
+        "source_file": "res://game/data/name_tags.json",
+        "source_locator": "array index 7",
+        "version": "1.0.27",
+        "note": ""
+      },
+      "nameZh": "破库者"
+    },
+    {
+      "id": "dungeonbound:name-tags:rank-8",
+      "game": "dungeonbound",
+      "kind": "name-tags",
+      "slug": "rank-8",
+      "name": "Crown Seeker",
+      "gameVersion": "1.0.27",
+      "verifiedAt": "2026-12-07",
+      "provenance": {
+        "file": "data/name_tags.json",
+        "row": "array index 8"
+      },
+      "sourceData": {
+        "data_id": "rank_8",
+        "name_en": "Crown Seeker",
+        "name_zh": "寻冠者",
+        "icon_id": null,
+        "id": "rank_8",
+        "name": "Crown Seeker",
+        "source": "rank",
+        "rank": 8,
+        "style": {
+          "gothic": true,
+          "outline": "#2a1a04"
+        },
+        "value_parsed": 8,
+        "unit": "rank",
+        "scale": 1,
+        "source_file": "res://game/data/name_tags.json",
+        "source_locator": "array index 8",
+        "version": "1.0.27",
+        "note": ""
+      },
+      "nameZh": "寻冠者"
+    },
+    {
+      "id": "dungeonbound:name-tags:rank-9",
+      "game": "dungeonbound",
+      "kind": "name-tags",
+      "slug": "rank-9",
+      "name": "Rune Knight",
+      "gameVersion": "1.0.27",
+      "verifiedAt": "2026-12-07",
+      "provenance": {
+        "file": "data/name_tags.json",
+        "row": "array index 9"
+      },
+      "sourceData": {
+        "data_id": "rank_9",
+        "name_en": "Rune Knight",
+        "name_zh": "符文骑士",
+        "icon_id": null,
+        "id": "rank_9",
+        "name": "Rune Knight",
+        "source": "rank",
+        "rank": 9,
+        "style": {
+          "gothic": true,
+          "fx": "[pulse freq=0.8 color=#ffffff ease=-2.0]%s[/pulse]",
+          "outline": "#1a1030"
+        },
+        "value_parsed": 9,
+        "unit": "rank",
+        "scale": 1,
+        "source_file": "res://game/data/name_tags.json",
+        "source_locator": "array index 9",
+        "version": "1.0.27",
+        "note": ""
+      },
+      "nameZh": "符文骑士"
+    },
+    {
+      "id": "dungeonbound:name-tags:rank-10",
+      "game": "dungeonbound",
+      "kind": "name-tags",
+      "slug": "rank-10",
+      "name": "Warden of the Deep",
+      "gameVersion": "1.0.27",
+      "verifiedAt": "2026-12-07",
+      "provenance": {
+        "file": "data/name_tags.json",
+        "row": "array index 10"
+      },
+      "sourceData": {
+        "data_id": "rank_10",
+        "name_en": "Warden of the Deep",
+        "name_zh": "深渊守望者",
+        "icon_id": null,
+        "id": "rank_10",
+        "name": "Warden of the Deep",
+        "source": "rank",
+        "rank": 10,
+        "style": {
+          "upper": true,
+          "spacing": 2,
+          "fx": "[wave amp=6.0 freq=0.8 connected=1]%s[/wave]",
+          "outline": "#06202a"
+        },
+        "value_parsed": 10,
+        "unit": "rank",
+        "scale": 1,
+        "source_file": "res://game/data/name_tags.json",
+        "source_locator": "array index 10",
+        "version": "1.0.27",
+        "note": ""
+      },
+      "nameZh": "深渊守望者"
+    },
+    {
+      "id": "dungeonbound:name-tags:rank-11",
+      "game": "dungeonbound",
+      "kind": "name-tags",
+      "slug": "rank-11",
+      "name": "Abyss Strider",
+      "gameVersion": "1.0.27",
+      "verifiedAt": "2026-12-07",
+      "provenance": {
+        "file": "data/name_tags.json",
+        "row": "array index 11"
+      },
+      "sourceData": {
+        "data_id": "rank_11",
+        "name_en": "Abyss Strider",
+        "name_zh": "深渊行者",
+        "icon_id": null,
+        "id": "rank_11",
+        "name": "Abyss Strider",
+        "source": "rank",
+        "rank": 11,
+        "style": {
+          "gothic": true,
+          "fx": "[wave amp=8.0 freq=0.6 connected=1]%s[/wave]",
+          "outline": "#140828"
+        },
+        "value_parsed": 11,
+        "unit": "rank",
+        "scale": 1,
+        "source_file": "res://game/data/name_tags.json",
+        "source_locator": "array index 11",
+        "version": "1.0.27",
+        "note": ""
+      },
+      "nameZh": "深渊行者"
+    },
+    {
+      "id": "dungeonbound:name-tags:rank-12",
+      "game": "dungeonbound",
+      "kind": "name-tags",
+      "slug": "rank-12",
+      "name": "Dread Knight",
+      "gameVersion": "1.0.27",
+      "verifiedAt": "2026-12-07",
+      "provenance": {
+        "file": "data/name_tags.json",
+        "row": "array index 12"
+      },
+      "sourceData": {
+        "data_id": "rank_12",
+        "name_en": "Dread Knight",
+        "name_zh": "恐惧骑士",
+        "icon_id": null,
+        "id": "rank_12",
+        "name": "Dread Knight",
+        "source": "rank",
+        "rank": 12,
+        "style": {
+          "gothic": true,
+          "fx": "[shake rate=6.0 level=2 connected=1]%s[/shake]",
+          "outline": "#2a0000"
+        },
+        "value_parsed": 12,
+        "unit": "rank",
+        "scale": 1,
+        "source_file": "res://game/data/name_tags.json",
+        "source_locator": "array index 12",
+        "version": "1.0.27",
+        "note": ""
+      },
+      "nameZh": "恐惧骑士"
+    },
+    {
+      "id": "dungeonbound:name-tags:rank-13",
+      "game": "dungeonbound",
+      "kind": "name-tags",
+      "slug": "rank-13",
+      "name": "Dragonbane",
+      "gameVersion": "1.0.27",
+      "verifiedAt": "2026-12-07",
+      "provenance": {
+        "file": "data/name_tags.json",
+        "row": "array index 13"
+      },
+      "sourceData": {
+        "data_id": "rank_13",
+        "name_en": "Dragonbane",
+        "name_zh": "屠龙者",
+        "icon_id": null,
+        "id": "rank_13",
+        "name": "Dragonbane",
+        "source": "rank",
+        "rank": 13,
+        "style": {
+          "gothic": true,
+          "fx": "[pulse freq=1.2 color=#ffb070 ease=-2.0]%s[/pulse]",
+          "outline": "#3a1000"
+        },
+        "value_parsed": 13,
+        "unit": "rank",
+        "scale": 1,
+        "source_file": "res://game/data/name_tags.json",
+        "source_locator": "array index 13",
+        "version": "1.0.27",
+        "note": ""
+      },
+      "nameZh": "屠龙者"
+    },
+    {
+      "id": "dungeonbound:name-tags:rank-14",
+      "game": "dungeonbound",
+      "kind": "name-tags",
+      "slug": "rank-14",
+      "name": "Living Legend",
+      "gameVersion": "1.0.27",
+      "verifiedAt": "2026-12-07",
+      "provenance": {
+        "file": "data/name_tags.json",
+        "row": "array index 14"
+      },
+      "sourceData": {
+        "data_id": "rank_14",
+        "name_en": "Living Legend",
+        "name_zh": "活传奇",
+        "icon_id": null,
+        "id": "rank_14",
+        "name": "Living Legend",
+        "source": "rank",
+        "rank": 14,
+        "style": {
+          "gothic": true,
+          "upper": true,
+          "fx": "[pulse freq=1.0 color=#fff6c0 ease=-2.0]%s[/pulse]",
+          "outline": "#3a2a00"
+        },
+        "value_parsed": 14,
+        "unit": "rank",
+        "scale": 1,
+        "source_file": "res://game/data/name_tags.json",
+        "source_locator": "array index 14",
+        "version": "1.0.27",
+        "note": ""
+      },
+      "nameZh": "活传奇"
+    },
+    {
+      "id": "dungeonbound:name-tags:rank-15",
+      "game": "dungeonbound",
+      "kind": "name-tags",
+      "slug": "rank-15",
+      "name": "Champion of the Depths",
+      "gameVersion": "1.0.27",
+      "verifiedAt": "2026-12-07",
+      "provenance": {
+        "file": "data/name_tags.json",
+        "row": "array index 15"
+      },
+      "sourceData": {
+        "data_id": "rank_15",
+        "name_en": "Champion of the Depths",
+        "name_zh": "深渊冠军",
+        "icon_id": null,
+        "id": "rank_15",
+        "name": "Champion of the Depths",
+        "source": "rank",
+        "rank": 15,
+        "style": {
+          "gothic": true,
+          "fx": "[rainbow freq=0.25 sat=0.55 val=1.0]%s[/rainbow]",
+          "outline": "#1a0a2a"
+        },
+        "value_parsed": 15,
+        "unit": "rank",
+        "scale": 1,
+        "source_file": "res://game/data/name_tags.json",
+        "source_locator": "array index 15",
+        "version": "1.0.27",
+        "note": ""
+      },
+      "nameZh": "深渊冠军"
+    },
+    {
+      "id": "dungeonbound:name-tags:developer",
+      "game": "dungeonbound",
+      "kind": "name-tags",
+      "slug": "developer",
+      "name": "Developer",
+      "gameVersion": "1.0.27",
+      "verifiedAt": "2026-12-07",
+      "provenance": {
+        "file": "data/name_tags.json",
+        "row": "array index 16"
+      },
+      "sourceData": {
+        "data_id": "developer",
+        "name_en": "Developer",
+        "name_zh": "开发者",
+        "icon_id": null,
+        "id": "developer",
+        "name": "Developer",
+        "source": "developer",
+        "color": "#5ee0ff",
+        "style": {
+          "upper": true,
+          "spacing": 2,
+          "fx": "[pulse freq=0.9 color=#ffffff ease=-2.0]%s[/pulse]",
+          "outline": "#002a36"
+        },
+        "value_parsed": null,
+        "unit": "rank",
+        "scale": 1,
+        "source_file": "res://game/data/name_tags.json",
+        "source_locator": "array index 16",
+        "version": "1.0.27",
+        "note": ""
+      },
+      "nameZh": "开发者"
+    },
+    {
+      "id": "dungeonbound:name-tags:founder",
+      "game": "dungeonbound",
+      "kind": "name-tags",
+      "slug": "founder",
+      "name": "Founder",
+      "gameVersion": "1.0.27",
+      "verifiedAt": "2026-12-07",
+      "provenance": {
+        "file": "data/name_tags.json",
+        "row": "array index 17"
+      },
+      "sourceData": {
+        "data_id": "founder",
+        "name_en": "Founder",
+        "name_zh": "创始者",
+        "icon_id": null,
+        "id": "founder",
+        "name": "Founder",
+        "source": "founder",
+        "color": "#ffc94d",
+        "style": {
+          "gothic": true,
+          "fx": "[pulse freq=0.7 color=#fff3b0 ease=-2.0]%s[/pulse]",
+          "outline": "#3a2400"
+        },
+        "value_parsed": null,
+        "unit": "rank",
+        "scale": 1,
+        "source_file": "res://game/data/name_tags.json",
+        "source_locator": "array index 17",
+        "version": "1.0.27",
+        "note": ""
+      },
+      "nameZh": "创始者"
+    },
+    {
+      "id": "dungeonbound:name-tags:early-adventurer",
+      "game": "dungeonbound",
+      "kind": "name-tags",
+      "slug": "early-adventurer",
+      "name": "Early Adventurer",
+      "gameVersion": "1.0.27",
+      "verifiedAt": "2026-12-07",
+      "provenance": {
+        "file": "data/name_tags.json",
+        "row": "array index 18"
+      },
+      "sourceData": {
+        "data_id": "early_adventurer",
+        "name_en": "Early Adventurer",
+        "name_zh": "早期冒险者",
+        "icon_id": null,
+        "id": "early_adventurer",
+        "name": "Early Adventurer",
+        "source": "demo",
+        "color": "#6fd6c8",
+        "style": {
+          "spacing": 2,
+          "outline": "#062a26"
+        },
+        "value_parsed": null,
+        "unit": "rank",
+        "scale": 1,
+        "source_file": "res://game/data/name_tags.json",
+        "source_locator": "array index 18",
+        "version": "1.0.27",
+        "note": ""
+      },
+      "nameZh": "早期冒险者"
+    },
+    {
+      "id": "dungeonbound:name-tags:undisputed",
+      "game": "dungeonbound",
+      "kind": "name-tags",
+      "slug": "undisputed",
+      "name": "Undisputed",
+      "gameVersion": "1.0.27",
+      "verifiedAt": "2026-12-07",
+      "provenance": {
+        "file": "data/name_tags.json",
+        "row": "array index 19"
+      },
+      "sourceData": {
+        "data_id": "undisputed",
+        "name_en": "Undisputed",
+        "name_zh": "无可争议",
+        "icon_id": null,
+        "id": "undisputed",
+        "name": "Undisputed",
+        "source": "quest",
+        "quest": "rl_rivals_100",
+        "color": "#ff6a4d",
+        "style": {
+          "gothic": true,
+          "fx": "[shake rate=5.0 level=2 connected=1]%s[/shake]",
+          "outline": "#300800"
+        },
+        "value_parsed": null,
+        "unit": "rank",
+        "scale": 1,
+        "source_file": "res://game/data/name_tags.json",
+        "source_locator": "array index 19",
+        "version": "1.0.27",
+        "note": ""
+      },
+      "nameZh": "无可争议"
+    },
+    {
+      "id": "dungeonbound:name-tags:abyss-walker",
+      "game": "dungeonbound",
+      "kind": "name-tags",
+      "slug": "abyss-walker",
+      "name": "Abyss Walker",
+      "gameVersion": "1.0.27",
+      "verifiedAt": "2026-12-07",
+      "provenance": {
+        "file": "data/name_tags.json",
+        "row": "array index 20"
+      },
+      "sourceData": {
+        "data_id": "abyss_walker",
+        "name_en": "Abyss Walker",
+        "name_zh": "深渊行者",
+        "icon_id": null,
+        "id": "abyss_walker",
+        "name": "Abyss Walker",
+        "source": "quest",
+        "quest": "rl_floor_15",
+        "color": "#9a7bff",
+        "style": {
+          "fx": "[wave amp=7.0 freq=0.5 connected=1]%s[/wave]",
+          "outline": "#0e0428",
+          "spacing": 1
+        },
+        "value_parsed": null,
+        "unit": "rank",
+        "scale": 1,
+        "source_file": "res://game/data/name_tags.json",
+        "source_locator": "array index 20",
+        "version": "1.0.27",
+        "note": ""
+      },
+      "nameZh": "深渊行者"
+    },
+    {
+      "id": "dungeonbound:name-tags:veteran-climber",
+      "game": "dungeonbound",
+      "kind": "name-tags",
+      "slug": "veteran-climber",
+      "name": "Veteran Climber",
+      "gameVersion": "1.0.27",
+      "verifiedAt": "2026-12-07",
+      "provenance": {
+        "file": "data/name_tags.json",
+        "row": "array index 21"
+      },
+      "sourceData": {
+        "data_id": "veteran_climber",
+        "name_en": "Veteran Climber",
+        "name_zh": "资深攀登者",
+        "icon_id": null,
+        "id": "veteran_climber",
+        "name": "Veteran Climber",
+        "source": "quest",
+        "quest": "rl_wins_5",
+        "color": "#8fb8e0",
+        "style": {
+          "upper": true,
+          "spacing": 2,
+          "outline": "#0c1a2a"
+        },
+        "value_parsed": null,
+        "unit": "rank",
+        "scale": 1,
+        "source_file": "res://game/data/name_tags.json",
+        "source_locator": "array index 21",
+        "version": "1.0.27",
+        "note": ""
+      },
+      "nameZh": "资深攀登者"
+    },
+    {
+      "id": "dungeonbound:name-tags:forgemaster",
+      "game": "dungeonbound",
+      "kind": "name-tags",
+      "slug": "forgemaster",
+      "name": "Forgemaster",
+      "gameVersion": "1.0.27",
+      "verifiedAt": "2026-12-07",
+      "provenance": {
+        "file": "data/name_tags.json",
+        "row": "array index 22"
+      },
+      "sourceData": {
+        "data_id": "forgemaster",
+        "name_en": "Forgemaster",
+        "name_zh": "熔炉大师",
+        "icon_id": null,
+        "id": "forgemaster",
+        "name": "Forgemaster",
+        "source": "quest",
+        "quest": "rl_fuse_50",
+        "color": "#ff9a3c",
+        "style": {
+          "upper": true,
+          "fx": "[shake rate=12.0 level=2 connected=1]%s[/shake]",
+          "outline": "#3a1400"
+        },
+        "value_parsed": null,
+        "unit": "rank",
+        "scale": 1,
+        "source_file": "res://game/data/name_tags.json",
+        "source_locator": "array index 22",
+        "version": "1.0.27",
+        "note": ""
+      },
+      "nameZh": "熔炉大师"
+    },
+    {
+      "id": "dungeonbound:name-tags:runecarver",
+      "game": "dungeonbound",
+      "kind": "name-tags",
+      "slug": "runecarver",
+      "name": "Runecarver",
+      "gameVersion": "1.0.27",
+      "verifiedAt": "2026-12-07",
+      "provenance": {
+        "file": "data/name_tags.json",
+        "row": "array index 23"
+      },
+      "sourceData": {
+        "data_id": "runecarver",
+        "name_en": "Runecarver",
+        "name_zh": "符文雕刻师",
+        "icon_id": null,
+        "id": "runecarver",
+        "name": "Runecarver",
+        "source": "quest",
+        "quest": "rl_runes_20",
+        "color": "#7fb8ff",
+        "style": {
+          "spacing": 1,
+          "fx": "[pulse freq=0.7 color=#d0e6ff ease=-2.0]%s[/pulse]",
+          "outline": "#0a1830"
+        },
+        "value_parsed": null,
+        "unit": "rank",
+        "scale": 1,
+        "source_file": "res://game/data/name_tags.json",
+        "source_locator": "array index 23",
+        "version": "1.0.27",
+        "note": ""
+      },
+      "nameZh": "符文雕刻师"
+    },
+    {
+      "id": "dungeonbound:name-tags:deep-delver",
+      "game": "dungeonbound",
+      "kind": "name-tags",
+      "slug": "deep-delver",
+      "name": "Deep Delver",
+      "gameVersion": "1.0.27",
+      "verifiedAt": "2026-12-07",
+      "provenance": {
+        "file": "data/name_tags.json",
+        "row": "array index 24"
+      },
+      "sourceData": {
+        "data_id": "deep_delver",
+        "name_en": "Deep Delver",
+        "name_zh": "深层探索者",
+        "icon_id": null,
+        "id": "deep_delver",
+        "name": "Deep Delver",
+        "source": "quest",
+        "quest": "rl_floor_12",
+        "color": "#6fa0c8",
+        "style": {
+          "upper": true,
+          "spacing": 1,
+          "outline": "#08141e"
+        },
+        "value_parsed": null,
+        "unit": "rank",
+        "scale": 1,
+        "source_file": "res://game/data/name_tags.json",
+        "source_locator": "array index 24",
+        "version": "1.0.27",
+        "note": ""
+      },
+      "nameZh": "深层探索者"
+    },
+    {
+      "id": "dungeonbound:name-tags:community-leader",
+      "game": "dungeonbound",
+      "kind": "name-tags",
+      "slug": "community-leader",
+      "name": "Community Leader",
+      "gameVersion": "1.0.27",
+      "verifiedAt": "2026-12-07",
+      "provenance": {
+        "file": "data/name_tags.json",
+        "row": "array index 25"
+      },
+      "sourceData": {
+        "data_id": "community_leader",
+        "name_en": "Community Leader",
+        "name_zh": "社区领袖",
+        "icon_id": null,
+        "id": "community_leader",
+        "name": "Community Leader",
+        "source": "workshop_100",
+        "workshop": true,
+        "color": "#7fc4ff",
+        "style": {
+          "fx": "[pulse freq=1.0 color=#e8f6ff ease=-2.0]%s[/pulse]",
+          "outline": "#06182c"
+        },
+        "value_parsed": null,
+        "unit": "rank",
+        "scale": 1,
+        "source_file": "res://game/data/name_tags.json",
+        "source_locator": "array index 25",
+        "version": "1.0.27",
+        "note": ""
+      },
+      "nameZh": "社区领袖"
+    },
+    {
+      "id": "dungeonbound:name-tags:exterminator",
+      "game": "dungeonbound",
+      "kind": "name-tags",
+      "slug": "exterminator",
+      "name": "Exterminator",
+      "gameVersion": "1.0.27",
+      "verifiedAt": "2026-12-07",
+      "provenance": {
+        "file": "data/name_tags.json",
+        "row": "array index 26"
+      },
+      "sourceData": {
+        "data_id": "exterminator",
+        "name_en": "Exterminator",
+        "name_zh": "灭虫者",
+        "icon_id": null,
+        "id": "exterminator",
+        "name": "Exterminator",
+        "source": "quest",
+        "quest": "rl_monsters_400",
+        "color": "#e04848",
+        "style": {
+          "upper": true,
+          "spacing": 1,
+          "outline": "#2a0000"
+        },
+        "value_parsed": null,
+        "unit": "rank",
+        "scale": 1,
+        "source_file": "res://game/data/name_tags.json",
+        "source_locator": "array index 26",
+        "version": "1.0.27",
+        "note": ""
+      },
+      "nameZh": "灭虫者"
+    },
+    {
+      "id": "dungeonbound:name-tags:merchant-prince",
+      "game": "dungeonbound",
+      "kind": "name-tags",
+      "slug": "merchant-prince",
+      "name": "Merchant Prince",
+      "gameVersion": "1.0.27",
+      "verifiedAt": "2026-12-07",
+      "provenance": {
+        "file": "data/name_tags.json",
+        "row": "array index 27"
+      },
+      "sourceData": {
+        "data_id": "merchant_prince",
+        "name_en": "Merchant Prince",
+        "name_zh": "商贾王子",
+        "icon_id": null,
+        "id": "merchant_prince",
+        "name": "Merchant Prince",
+        "source": "quest",
+        "quest": "rl_sell_100",
+        "color": "#e8cf6a",
+        "style": {
+          "gothic": true,
+          "fx": "[wave amp=4.0 freq=1.0 connected=1]%s[/wave]",
+          "outline": "#2a2000"
+        },
+        "value_parsed": null,
+        "unit": "rank",
+        "scale": 1,
+        "source_file": "res://game/data/name_tags.json",
+        "source_locator": "array index 27",
+        "version": "1.0.27",
+        "note": ""
+      },
+      "nameZh": "商贾王子"
+    },
+    {
+      "id": "dungeonbound:name-tags:war-band",
+      "game": "dungeonbound",
+      "kind": "name-tags",
+      "slug": "war-band",
+      "name": "War Band",
+      "gameVersion": "1.0.27",
+      "verifiedAt": "2026-12-07",
+      "provenance": {
+        "file": "data/name_tags.json",
+        "row": "array index 28"
+      },
+      "sourceData": {
+        "data_id": "war_band",
+        "name_en": "War Band",
+        "name_zh": "战团",
+        "icon_id": null,
+        "id": "war_band",
+        "name": "War Band",
+        "source": "quest",
+        "quest": "coop_win_1",
+        "color": "#d0965a",
+        "style": {
+          "upper": true,
+          "spacing": 3,
+          "outline": "#2a1404"
+        },
+        "value_parsed": null,
+        "unit": "rank",
+        "scale": 1,
+        "source_file": "res://game/data/name_tags.json",
+        "source_locator": "array index 28",
+        "version": "1.0.27",
+        "note": ""
+      },
+      "nameZh": "战团"
+    },
+    {
+      "id": "dungeonbound:name-tags:kingslayer",
+      "game": "dungeonbound",
+      "kind": "name-tags",
+      "slug": "kingslayer",
+      "name": "Kingslayer",
+      "gameVersion": "1.0.27",
+      "verifiedAt": "2026-12-07",
+      "provenance": {
+        "file": "data/name_tags.json",
+        "row": "array index 29"
+      },
+      "sourceData": {
+        "data_id": "kingslayer",
+        "name_en": "Kingslayer",
+        "name_zh": "弑君者",
+        "icon_id": null,
+        "id": "kingslayer",
+        "name": "Kingslayer",
+        "source": "quest",
+        "quest": "rl_final_boss",
+        "color": "#ff4060",
+        "style": {
+          "gothic": true,
+          "fx": "[pulse freq=1.3 color=#ffd0d8 ease=-2.0]%s[/pulse]",
+          "outline": "#2a0008"
+        },
+        "value_parsed": null,
+        "unit": "rank",
+        "scale": 1,
+        "source_file": "res://game/data/name_tags.json",
+        "source_locator": "array index 29",
+        "version": "1.0.27",
+        "note": ""
+      },
+      "nameZh": "弑君者"
+    },
+    {
+      "id": "dungeonbound:name-tags:tinkerer",
+      "game": "dungeonbound",
+      "kind": "name-tags",
+      "slug": "tinkerer",
+      "name": "Tinkerer",
+      "gameVersion": "1.0.27",
+      "verifiedAt": "2026-12-07",
+      "provenance": {
+        "file": "data/name_tags.json",
+        "row": "array index 30"
+      },
+      "sourceData": {
+        "data_id": "tinkerer",
+        "name_en": "Tinkerer",
+        "name_zh": "巧匠",
+        "icon_id": null,
+        "id": "tinkerer",
+        "name": "Tinkerer",
+        "source": "workshop",
+        "workshop": true,
+        "color": "#d08a5a",
+        "style": {
+          "spacing": 1,
+          "fx": "[shake rate=20.0 level=1 connected=1]%s[/shake]",
+          "outline": "#24120a"
+        },
+        "value_parsed": null,
+        "unit": "rank",
+        "scale": 1,
+        "source_file": "res://game/data/name_tags.json",
+        "source_locator": "array index 30",
+        "version": "1.0.27",
+        "note": ""
+      },
+      "nameZh": "巧匠"
+    },
+    {
+      "id": "dungeonbound:name-tags:crowd-favourite",
+      "game": "dungeonbound",
+      "kind": "name-tags",
+      "slug": "crowd-favourite",
+      "name": "Crowd Favourite",
+      "gameVersion": "1.0.27",
+      "verifiedAt": "2026-12-07",
+      "provenance": {
+        "file": "data/name_tags.json",
+        "row": "array index 31"
+      },
+      "sourceData": {
+        "data_id": "crowd_favourite",
+        "name_en": "Crowd Favourite",
+        "name_zh": "人气之选",
+        "icon_id": null,
+        "id": "crowd_favourite",
+        "name": "Crowd Favourite",
+        "source": "workshop_10",
+        "workshop": true,
+        "color": "#ff9f5a",
+        "style": {
+          "fx": "[wave amp=10.0 freq=2.0 connected=1]%s[/wave]",
+          "outline": "#2e1200"
+        },
+        "value_parsed": null,
+        "unit": "rank",
+        "scale": 1,
+        "source_file": "res://game/data/name_tags.json",
+        "source_locator": "array index 31",
+        "version": "1.0.27",
+        "note": ""
+      },
+      "nameZh": "人气之选"
+    },
+    {
+      "id": "dungeonbound:name-tags:clanker",
+      "game": "dungeonbound",
+      "kind": "name-tags",
+      "slug": "clanker",
+      "name": "Clanker",
+      "gameVersion": "1.0.27",
+      "verifiedAt": "2026-12-07",
+      "provenance": {
+        "file": "data/name_tags.json",
+        "row": "array index 32"
+      },
+      "sourceData": {
+        "data_id": "clanker",
+        "name_en": "Clanker",
+        "name_zh": "铁皮罐",
+        "icon_id": null,
+        "id": "clanker",
+        "name": "Clanker",
+        "source": "bot",
+        "color": "#9aa3ad",
+        "style": {
+          "upper": true,
+          "spacing": 1,
+          "fx": "[shake rate=24.0 level=3 connected=0]%s[/shake]",
+          "outline": "#14181c"
+        },
+        "value_parsed": null,
+        "unit": "rank",
+        "scale": 1,
+        "source_file": "res://game/data/name_tags.json",
+        "source_locator": "array index 32",
+        "version": "1.0.27",
+        "note": ""
+      },
+      "nameZh": "铁皮罐"
+    },
+    {
+      "id": "dungeonbound:name-tags:hallowed",
+      "game": "dungeonbound",
+      "kind": "name-tags",
+      "slug": "hallowed",
+      "name": "Goblin Mode",
+      "gameVersion": "1.0.27",
+      "verifiedAt": "2026-12-07",
+      "provenance": {
+        "file": "data/name_tags.json",
+        "row": "array index 33"
+      },
+      "sourceData": {
+        "data_id": "hallowed",
+        "name_en": "Goblin Mode",
+        "name_zh": "哥布林模式",
+        "icon_id": null,
+        "id": "hallowed",
+        "name": "Goblin Mode",
+        "source": "halloween",
+        "color": "#8fd13a",
+        "style": {
+          "upper": true,
+          "spacing": 1,
+          "fx": "[shake rate=14.0 level=2 connected=1]%s[/shake]",
+          "outline": "#16240a"
+        },
+        "value_parsed": null,
+        "unit": "rank",
+        "scale": 1,
+        "source_file": "res://game/data/name_tags.json",
+        "source_locator": "array index 33",
+        "version": "1.0.27",
+        "note": ""
+      },
+      "nameZh": "哥布林模式"
+    },
+    {
+      "id": "dungeonbound:name-tags:pumpkin-king",
+      "game": "dungeonbound",
+      "kind": "name-tags",
+      "slug": "pumpkin-king",
+      "name": "Pumpkin King",
+      "gameVersion": "1.0.27",
+      "verifiedAt": "2026-12-07",
+      "provenance": {
+        "file": "data/name_tags.json",
+        "row": "array index 34"
+      },
+      "sourceData": {
+        "data_id": "pumpkin_king",
+        "name_en": "Pumpkin King",
+        "name_zh": "南瓜王",
+        "icon_id": null,
+        "id": "pumpkin_king",
+        "name": "Pumpkin King",
+        "source": "quest",
+        "quest": "rl_halloween_haunted",
+        "color": "#ffa040",
+        "style": {
+          "upper": true,
+          "spacing": 1,
+          "fx": "[wave amp=6.0 freq=1.5 connected=1]%s[/wave]",
+          "outline": "#2a0a3a"
+        },
+        "value_parsed": null,
+        "unit": "rank",
+        "scale": 1,
+        "source_file": "res://game/data/name_tags.json",
+        "source_locator": "array index 34",
+        "version": "1.0.27",
+        "note": ""
+      },
+      "nameZh": "南瓜王"
+    },
+    {
+      "id": "dungeonbound:name-tags:king-slayer",
+      "game": "dungeonbound",
+      "kind": "name-tags",
+      "slug": "king-slayer",
+      "name": "Reaper's Bane",
+      "gameVersion": "1.0.27",
+      "verifiedAt": "2026-12-07",
+      "provenance": {
+        "file": "data/name_tags.json",
+        "row": "array index 35"
+      },
+      "sourceData": {
+        "data_id": "king_slayer",
+        "name_en": "Reaper's Bane",
+        "name_zh": "死神克星",
+        "icon_id": null,
+        "id": "king_slayer",
+        "name": "Reaper's Bane",
+        "source": "quest",
+        "quest": "rl_king_1b",
+        "color": "#ffd24a",
+        "style": {
+          "gothic": true,
+          "upper": true,
+          "fx": "[shake rate=4.0 level=2 connected=1]%s[/shake]",
+          "outline": "#3a2400"
+        },
+        "value_parsed": null,
+        "unit": "rank",
+        "scale": 1,
+        "source_file": "res://game/data/name_tags.json",
+        "source_locator": "array index 35",
+        "version": "1.0.27",
+        "note": ""
+      },
+      "nameZh": "死神克星"
+    },
+    {
+      "id": "dungeonbound:name-tags:depth-5",
+      "game": "dungeonbound",
+      "kind": "name-tags",
+      "slug": "depth-5",
+      "name": "Depth Walker",
+      "gameVersion": "1.0.27",
+      "verifiedAt": "2026-12-07",
+      "provenance": {
+        "file": "data/name_tags.json",
+        "row": "array index 36"
+      },
+      "sourceData": {
+        "data_id": "depth_5",
+        "name_en": "Depth Walker",
+        "name_zh": "深渊行者",
+        "icon_id": null,
+        "id": "depth_5",
+        "name": "Depth Walker",
+        "source": "depth",
+        "depth": 5,
+        "style": {
+          "upper": true,
+          "spacing": 1,
+          "outline": "#0a1a30"
+        },
+        "value_parsed": null,
+        "unit": "rank",
+        "scale": 1,
+        "source_file": "res://game/data/name_tags.json",
+        "source_locator": "array index 36",
+        "version": "1.0.27",
+        "note": ""
+      },
+      "nameZh": "深渊行者"
+    },
+    {
+      "id": "dungeonbound:name-tags:depth-10",
+      "game": "dungeonbound",
+      "kind": "name-tags",
+      "slug": "depth-10",
+      "name": "Abyssal",
+      "gameVersion": "1.0.27",
+      "verifiedAt": "2026-12-07",
+      "provenance": {
+        "file": "data/name_tags.json",
+        "row": "array index 37"
+      },
+      "sourceData": {
+        "data_id": "depth_10",
+        "name_en": "Abyssal",
+        "name_zh": "深渊之主",
+        "icon_id": null,
+        "id": "depth_10",
+        "name": "Abyssal",
+        "source": "depth",
+        "depth": 10,
+        "style": {
+          "gothic": true,
+          "fx": "[pulse freq=0.6 color=#9fd0ff ease=-2.0]%s[/pulse]",
+          "outline": "#06101e"
+        },
+        "value_parsed": null,
+        "unit": "rank",
+        "scale": 1,
+        "source_file": "res://game/data/name_tags.json",
+        "source_locator": "array index 37",
+        "version": "1.0.27",
+        "note": ""
+      },
+      "nameZh": "深渊之主"
+    },
+    {
+      "id": "dungeonbound:name-tags:supporter",
+      "game": "dungeonbound",
+      "kind": "name-tags",
+      "slug": "supporter",
+      "name": "Supporter",
+      "gameVersion": "1.0.27",
+      "verifiedAt": "2026-12-07",
+      "provenance": {
+        "file": "data/name_tags.json",
+        "row": "array index 38"
+      },
+      "sourceData": {
+        "data_id": "supporter",
+        "name_en": "Supporter",
+        "name_zh": "支持者",
+        "icon_id": null,
+        "id": "supporter",
+        "name": "Supporter",
+        "source": "supporter",
+        "color": "#9a8cff",
+        "style": {
+          "upper": true,
+          "spacing": 2,
+          "fx": "[pulse freq=0.8 color=#e6e0ff ease=-2.0]%s[/pulse]",
+          "outline": "#140a36"
+        },
+        "value_parsed": null,
+        "unit": "rank",
+        "scale": 1,
+        "source_file": "res://game/data/name_tags.json",
+        "source_locator": "array index 38",
+        "version": "1.0.27",
+        "note": ""
+      },
+      "nameZh": "支持者"
+    },
+    {
+      "id": "dungeonbound:name-tags:torchbearer",
+      "game": "dungeonbound",
+      "kind": "name-tags",
+      "slug": "torchbearer",
+      "name": "Torchbearer",
+      "gameVersion": "1.0.27",
+      "verifiedAt": "2026-12-07",
+      "provenance": {
+        "file": "data/name_tags.json",
+        "row": "array index 39"
+      },
+      "sourceData": {
+        "data_id": "torchbearer",
+        "name_en": "Torchbearer",
+        "name_zh": "持炬者",
+        "icon_id": null,
+        "id": "torchbearer",
+        "name": "Torchbearer",
+        "source": "supporter",
+        "color": "#ff8a5c",
+        "style": {
+          "gothic": true,
+          "fx": "[wave amp=12.0 freq=3.0 connected=1]%s[/wave]",
+          "outline": "#2a0c00"
+        },
+        "value_parsed": null,
+        "unit": "rank",
+        "scale": 1,
+        "source_file": "res://game/data/name_tags.json",
+        "source_locator": "array index 39",
+        "version": "1.0.27",
+        "note": ""
+      },
+      "nameZh": "持炬者"
+    },
+    {
+      "id": "dungeonbound:name-tags:patron-of-the-deep",
+      "game": "dungeonbound",
+      "kind": "name-tags",
+      "slug": "patron-of-the-deep",
+      "name": "Patron of the Deep",
+      "gameVersion": "1.0.27",
+      "verifiedAt": "2026-12-07",
+      "provenance": {
+        "file": "data/name_tags.json",
+        "row": "array index 40"
+      },
+      "sourceData": {
+        "data_id": "patron_of_the_deep",
+        "name_en": "Patron of the Deep",
+        "name_zh": "深渊赞助人",
+        "icon_id": null,
+        "id": "patron_of_the_deep",
+        "name": "Patron of the Deep",
+        "source": "supporter",
+        "color": "#5ccfff",
+        "style": {
+          "spacing": 1,
+          "fx": "[pulse freq=0.5 color=#c8f0ff ease=-2.0]%s[/pulse]",
+          "outline": "#001a2a"
+        },
+        "value_parsed": null,
+        "unit": "rank",
+        "scale": 1,
+        "source_file": "res://game/data/name_tags.json",
+        "source_locator": "array index 40",
+        "version": "1.0.27",
+        "note": ""
+      },
+      "nameZh": "深渊赞助人"
+    },
+    {
+      "id": "dungeonbound:name-tags:friend-of-the-developer",
+      "game": "dungeonbound",
+      "kind": "name-tags",
+      "slug": "friend-of-the-developer",
+      "name": "Friend of the developer",
+      "gameVersion": "1.0.27",
+      "verifiedAt": "2026-12-07",
+      "provenance": {
+        "file": "data/name_tags.json",
+        "row": "array index 41"
+      },
+      "sourceData": {
+        "data_id": "friend_of_the_developer",
+        "name_en": "Friend of the developer",
+        "name_zh": "开发者的朋友",
+        "icon_id": null,
+        "id": "friend_of_the_developer",
+        "name": "Friend of the developer",
+        "source": "supporter",
+        "color": "#7de0a0",
+        "style": {
+          "spacing": 1,
+          "fx": "[wave amp=10.0 freq=2.5 connected=1]%s[/wave]",
+          "outline": "#06240f"
+        },
+        "value_parsed": null,
+        "unit": "rank",
+        "scale": 1,
+        "source_file": "res://game/data/name_tags.json",
+        "source_locator": "array index 41",
+        "version": "1.0.27",
+        "note": ""
+      },
+      "nameZh": "开发者的朋友"
+    },
+    {
+      "id": "dungeonbound:name-tags:prankster",
+      "game": "dungeonbound",
+      "kind": "name-tags",
+      "slug": "prankster",
+      "name": "The Prankster",
+      "gameVersion": "1.0.27",
+      "verifiedAt": "2026-12-07",
+      "provenance": {
+        "file": "data/name_tags.json",
+        "row": "array index 42"
+      },
+      "sourceData": {
+        "data_id": "prankster",
+        "name_en": "The Prankster",
+        "name_zh": "恶作剧者",
+        "icon_id": null,
+        "id": "prankster",
+        "name": "The Prankster",
+        "source": "quest",
+        "quest": "rl_prankster",
+        "color": "#b06aff",
+        "style": {
+          "fx": "[wave amp=5.0 freq=1.2 connected=1]%s[/wave]",
+          "outline": "#1c0638",
+          "spacing": 1
+        },
+        "value_parsed": null,
+        "unit": "rank",
+        "scale": 1,
+        "source_file": "res://game/data/name_tags.json",
+        "source_locator": "array index 42",
+        "version": "1.0.27",
+        "note": ""
+      },
+      "nameZh": "恶作剧者"
+    },
+    {
+      "id": "dungeonbound:name-tags:critikal",
+      "game": "dungeonbound",
+      "kind": "name-tags",
+      "slug": "critikal",
+      "name": "Cr1TiKaL hit",
+      "gameVersion": "1.0.27",
+      "verifiedAt": "2026-12-07",
+      "provenance": {
+        "file": "data/name_tags.json",
+        "row": "array index 43"
+      },
+      "sourceData": {
+        "data_id": "critikal",
+        "name_en": "Cr1TiKaL hit",
+        "name_zh": "Cr1TiKaL hit",
+        "icon_id": null,
+        "id": "critikal",
+        "name": "Cr1TiKaL hit",
+        "source": "quest",
+        "quest": "rl_critikal",
+        "color": "#ff5a5a",
+        "style": {
+          "fx": "[shake rate=14.0 level=4 connected=1]%s[/shake]",
+          "outline": "#2a0000",
+          "spacing": 1
+        },
+        "value_parsed": null,
+        "unit": "rank",
+        "scale": 1,
+        "source_file": "res://game/data/name_tags.json",
+        "source_locator": "array index 43",
+        "version": "1.0.27",
+        "note": ""
+      },
+      "nameZh": "Cr1TiKaL hit"
+    }
+  ]
+}

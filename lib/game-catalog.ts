@@ -29,7 +29,7 @@ export const gameLibraries: GameLibrary[] = [
     slug: 'dungeonbound',
     title: 'Dungeonbound',
     type: 'Inventory roguelike autobattler',
-    version: 'Patch 1.0.25',
+    version: 'Patch 1.0.27',
     description: 'Arrange gear on your inventory grid, fuse equipment at the forge, and build around your hero.',
     status: 'LIVE',
     guideCount: 0,

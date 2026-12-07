@@ -1,0 +1,1116 @@
+{
+  "game": "dungeonbound",
+  "kind": "patch-notes",
+  "label": "Patch Notes",
+  "version": "1.0.0",
+  "gameVersion": "1.0.27",
+  "verifiedAt": "2026-12-07",
+  "count": 44,
+  "statLabels": {},
+  "sourceFiles": [
+    "data/patch_notes.json"
+  ],
+  "role": "content",
+  "entities": [
+    {
+      "id": "dungeonbound:patch-notes:next",
+      "game": "dungeonbound",
+      "kind": "patch-notes",
+      "slug": "next",
+      "name": "next",
+      "gameVersion": "1.0.27",
+      "verifiedAt": "2026-12-07",
+      "provenance": {
+        "file": "data/patch_notes.json",
+        "row": "array index 0"
+      },
+      "sourceData": {
+        "data_id": "next",
+        "version_label": "next",
+        "date": "",
+        "title": "",
+        "sections": "[]",
+        "section_count": 0,
+        "source_file": "res://game/data/patch_notes.json",
+        "source_locator": "array index 0",
+        "version": "1.0.27",
+        "note": "in-game patch_notes.json"
+      }
+    },
+    {
+      "id": "dungeonbound:patch-notes:1-0-27",
+      "game": "dungeonbound",
+      "kind": "patch-notes",
+      "slug": "1-0-27",
+      "name": "Update",
+      "gameVersion": "1.0.27",
+      "verifiedAt": "2026-12-07",
+      "provenance": {
+        "file": "data/patch_notes.json",
+        "row": "array index 1"
+      },
+      "sourceData": {
+        "data_id": "1.0.27",
+        "version_label": "1.0.27",
+        "date": "2026-12-07",
+        "title": "Update",
+        "sections": "[{\"title\": \"Items\", \"items\": [\"The Slot Machine costs about half as much a spin and takes any item, not only weapons.\"]}]",
+        "section_count": 1,
+        "source_file": "res://game/data/patch_notes.json",
+        "source_locator": "array index 1",
+        "version": "1.0.27",
+        "note": "in-game patch_notes.json"
+      }
+    },
+    {
+      "id": "dungeonbound:patch-notes:1-0-26",
+      "game": "dungeonbound",
+      "kind": "patch-notes",
+      "slug": "1-0-26",
+      "name": "Update",
+      "gameVersion": "1.0.27",
+      "verifiedAt": "2026-12-07",
+      "provenance": {
+        "file": "data/patch_notes.json",
+        "row": "array index 2"
+      },
+      "sourceData": {
+        "data_id": "1.0.26",
+        "version_label": "1.0.26",
+        "date": "2026-12-07",
+        "title": "Update",
+        "sections": "[{\"title\": \"Changes\", \"items\": [\"The Mega Forge now takes potions, which infuse the forged item.\", \"The demo no longer has leaderboards.\"]}, {\"title\": \"Co-op\", \"items\": [\"The Co-op Forge takes potions, and an Alchemist fuses potions there as at the forge.\"]}, {\"title\": \"Items\", \"items\": [\"Granite Hammer's bonus Dmg now counts all your Block, gear included.\", \"Hoarder's Ring and Open Palm Wraps no longer count potions as trinkets.\", \"Items that grow for good stop growing after 10 triggers in a battle.\"]}, {\"title\": \"Statuses\", \"items\": [\"Poison takes twice as much Max HP a tick, up to 10%.\", \"Bleed adds half as much of the last hit a stack.\"]}, {\"title\": \"Heroes\", \"items\": [\"The Kidd, Fallen Paladin, Pumpkin Head, Black Knight, Makken, Jerry, Ashigaru and Snuffy: +10% base HP and Attack.\", \"The King and Haru: -10% base HP and Attack.\"]}, {\"title\": \"Hearts\", \"items\": [\"Losing again on the same floor now costs only 1 heart. The usual cost returns on the next floor.\"]}, {\"title\": \"Shop\", \"items\": [\"Unarmed heroes see throwing pieces like Juggler's Set less often in shops.\"]}, {\"title\": \"Rivals\", \"items\": [\"Rivals are matched to the strength of your board.\"]}, {\"title\": \"Name Tags\", \"items\": [\"Fresh Recruit is open to every player from the start.\", \"The rank title Torchbearer is now Lamplighter, so it no longer shares a name with the Supporters Pack tag.\"]}, {\"title\": \"Fixes\", \"items\": [\"Tooltips show climb growth on the hearts screen and the Mana cost of every On Attack.\", \"Curse Shrine: a Burn or Poison curse on a buff piece lands as offered, not as Speed.\", \"Draft Arena: picking a piece you already own merges it into the next level.\", \"Controller: shop items with an empty corner can be picked up again.\", \"Several languages: the General enemy is now named as the military rank.\", \"A server reply after losing to a removed rival no longer logs an error.\", \"Huge Thorns and Max HP no longer wrap around to 0 or below.\", \"Mirrorplate Shield no longer shows adjacency stars in the roguelike modes.\", \"Counterattacks and arcing bolts now set Hex off like any other hit.\", \"Cleansed pieces merge with and cost the same as their plain twins again, Colossal ones included.\", \"Pieces looted from Draft Arena rivals go on the dismantling bench again.\", \"Fusing an item with \\\"of\\\" in its name no longer makes names like \\\"of Elixir\\\".\", \"After WATCH REPLAY your board can be changed again before Death.\", \"An abandoned or ended climb no longer names an old killer on its grave.\", \"Co-op daily and Draft Arena: teammates fight with the day's modifiers too.\", \"The Multicast tooltip no longer says it stops at 6.\", \"Hummingbird Ring shows its +0.3 Speed after every battle, not only once it adds up to 1.\", \"A bow or thrown piece with a potion forged in uses whichever Ammo is larger, arrows or sips.\", \"The damage window no longer shows the last battle of a different run.\", \"Kindred Idol and a totem now give the same type bonus whichever you take first.\", \"Cleansing huge piles of debuffs no longer freezes the game.\", \"An item's tooltip no longer vanishes when the mouse rests near the edge of one of its cells.\", \"Co-op: teammates no longer see each gold drop twice in the battle log.\", \"A timed item that fires when it channels Mana no longer fires off another staff.\", \"A staff's channel effect forged onto another item now costs that staff's Mana and fires.\"]}]",
+        "section_count": 10,
+        "source_file": "res://game/data/patch_notes.json",
+        "source_locator": "array index 2",
+        "version": "1.0.27",
+        "note": "in-game patch_notes.json"
+      }
+    },
+    {
+      "id": "dungeonbound:patch-notes:1-0-25",
+      "game": "dungeonbound",
+      "kind": "patch-notes",
+      "slug": "1-0-25",
+      "name": "Update",
+      "gameVersion": "1.0.27",
+      "verifiedAt": "2026-12-07",
+      "provenance": {
+        "file": "data/patch_notes.json",
+        "row": "array index 3"
+      },
+      "sourceData": {
+        "data_id": "1.0.25",
+        "version_label": "1.0.25",
+        "date": "2026-12-02",
+        "title": "Update",
+        "sections": "[{\"title\": \"Fixes\", \"items\": [\"Small fixes and improvements.\"]}]",
+        "section_count": 1,
+        "source_file": "res://game/data/patch_notes.json",
+        "source_locator": "array index 3",
+        "version": "1.0.27",
+        "note": "in-game patch_notes.json"
+      }
+    },
+    {
+      "id": "dungeonbound:patch-notes:1-0-24",
+      "game": "dungeonbound",
+      "kind": "patch-notes",
+      "slug": "1-0-24",
+      "name": "Update",
+      "gameVersion": "1.0.27",
+      "verifiedAt": "2026-12-07",
+      "provenance": {
+        "file": "data/patch_notes.json",
+        "row": "array index 4"
+      },
+      "sourceData": {
+        "data_id": "1.0.24",
+        "version_label": "1.0.24",
+        "date": "2026-12-02",
+        "title": "Update",
+        "sections": "[{\"title\": \"Heroes\", \"items\": [\"The Kidd: two new quests unlock the Broccoli Man portrait and a rival line.\"]}, {\"title\": \"Supporters Pack\", \"items\": [\"Over 150 hero avatars, seven borders, four name tags and five rival lines.\", \"Pick avatars on the hero select or in Customise. Your border frames your side panel and bars.\", \"Supporters wear stars round their hero. Options can turn avatar, menu and name tag stars off.\"]}, {\"title\": \"Shops\", \"items\": [\"Leaving a shop is one click after a reroll, like after a buy.\"]}, {\"title\": \"Fixes\", \"items\": [\"Leaving a roguelike fight half way no longer keeps what your items grew in it.\", \"The damage window no longer shows the last battle of a different run.\", \"Heartroot Rune no longer lets a healing item grow Max HP without limit.\", \"Infused items keep their permanent growth after their potion runs out.\", \"Hex bursts now count only the HP the foe had left in damage stats.\", \"Deck of Cards now deals a card to every co-op player after a won battle.\", \"Deck of Cards, Whoopee Cushion and The Joker keep their effects after a gem, curse, merge or fusion.\", \"Socketed fusions of blessed items keep their blessing and Multicast after a reload.\", \"Items that restore your starting Block now top it up instead of stacking it.\", \"Whoopee Cushion now turns Block lost to smites, Burn and Stun into Thorns too.\", \"The Kidd's trumpet no longer grows bigger over a long run.\", \"Co-op Draft Arena: every player now meets the same rooms after a lost battle.\"]}]",
+        "section_count": 4,
+        "source_file": "res://game/data/patch_notes.json",
+        "source_locator": "array index 4",
+        "version": "1.0.27",
+        "note": "in-game patch_notes.json"
+      }
+    },
+    {
+      "id": "dungeonbound:patch-notes:1-0-23",
+      "game": "dungeonbound",
+      "kind": "patch-notes",
+      "slug": "1-0-23",
+      "name": "Update",
+      "gameVersion": "1.0.27",
+      "verifiedAt": "2026-12-07",
+      "provenance": {
+        "file": "data/patch_notes.json",
+        "row": "array index 5"
+      },
+      "sourceData": {
+        "data_id": "1.0.23",
+        "version_label": "1.0.23",
+        "date": "2026-11-30",
+        "title": "Update",
+        "sections": "[{\"title\": \"Quests\", \"items\": [\"Cr1TiKaL hit: now reach floor 8 without upgrading or merging an item.\"]}]",
+        "section_count": 1,
+        "source_file": "res://game/data/patch_notes.json",
+        "source_locator": "array index 5",
+        "version": "1.0.27",
+        "note": "in-game patch_notes.json"
+      }
+    },
+    {
+      "id": "dungeonbound:patch-notes:1-0-22",
+      "game": "dungeonbound",
+      "kind": "patch-notes",
+      "slug": "1-0-22",
+      "name": "Update",
+      "gameVersion": "1.0.27",
+      "verifiedAt": "2026-12-07",
+      "provenance": {
+        "file": "data/patch_notes.json",
+        "row": "array index 6"
+      },
+      "sourceData": {
+        "data_id": "1.0.22",
+        "version_label": "1.0.22",
+        "date": "2026-11-30",
+        "title": "Update",
+        "sections": "[{\"title\": \"New Hero: The Kidd\", \"items\": [\"New hero: The Kidd, a jester who hexes his foes. Unlock him by inflicting 6 different statuses in one battle.\", \"New status: Hex. A hit on a foe whose HP is at or below its Hex ruptures it for its stacks as damage.\", \"The Kidd starts with a Deck of Cards, and eight new jester items join the pool.\", \"New quests unlock rival lines and name tags, among them Absolutely Insane and Cr1TiKaL hit.\"]}, {\"title\": \"Balance\", \"items\": [\"Squire's Shortsword gives its Multicast once each time it fires, and fusions keep its growth window and Mana cost.\", \"Royal Blade stops growing after floor 12. Hexwood Wand puts half as much Weak.\", \"Charred Shield gives 1 Burn per Block every 8s on every level, instead of on item crits.\", \"Freeze and destroy now only stop an item's triggers. Its stats and battle start effects stay.\", \"Shops on floors 5 to 8 sell Epic items more often. Arena Plate is gone, Hemorrhage Knife shows up from Act 1.\"]}, {\"title\": \"Rivals\", \"items\": [\"Rivals always come from your own floor, and their boards show the Dmg they start a battle with.\", \"The battle log names a rival's items, and loot from a rival says whose corpse it came from.\"]}, {\"title\": \"Items and shops\", \"items\": [\"Fusions keep Venomfang and Cinderbrand bonuses and Capture Device abilities. Colossal items take their shape's name.\", \"Dropping an item one cell off now snaps it into the swap.\", \"Leaving a shop needs a hold until you buy something. Banning a fused item also bans its parts.\"]}, {\"title\": \"Co-op\", \"items\": [\"Each player keeps the same lane, the Co-op Forge waits for everyone, and a lost gift comes back with its fee.\", \"Every player sees each teammate's target pick, and the end of floor map no longer freezes.\"]}, {\"title\": \"Fixes\", \"items\": [\"Co-op Forge: an item dropped into your slot no longer pops straight back out.\", \"Many co-op and Versus fixes for gifts, damage totals, retries and resumes.\", \"Steam Cloud saves no longer cause short freezes, and battles with hundreds of Curses run smoothly.\", \"Smaller fixes to the Slot Machine, tooltips, the controller, the sell panel and hero select.\"]}]",
+        "section_count": 6,
+        "source_file": "res://game/data/patch_notes.json",
+        "source_locator": "array index 6",
+        "version": "1.0.27",
+        "note": "in-game patch_notes.json"
+      }
+    },
+    {
+      "id": "dungeonbound:patch-notes:1-0-21",
+      "game": "dungeonbound",
+      "kind": "patch-notes",
+      "slug": "1-0-21",
+      "name": "Update",
+      "gameVersion": "1.0.27",
+      "verifiedAt": "2026-12-07",
+      "provenance": {
+        "file": "data/patch_notes.json",
+        "row": "array index 7"
+      },
+      "sourceData": {
+        "data_id": "1.0.21",
+        "version_label": "1.0.21",
+        "date": "2026-11-27",
+        "title": "Update",
+        "sections": "[{\"title\": \"Fixes\", \"items\": [\"Small fixes and improvements.\"]}]",
+        "section_count": 1,
+        "source_file": "res://game/data/patch_notes.json",
+        "source_locator": "array index 7",
+        "version": "1.0.27",
+        "note": "in-game patch_notes.json"
+      }
+    },
+    {
+      "id": "dungeonbound:patch-notes:1-0-20",
+      "game": "dungeonbound",
+      "kind": "patch-notes",
+      "slug": "1-0-20",
+      "name": "Update",
+      "gameVersion": "1.0.27",
+      "verifiedAt": "2026-12-07",
+      "provenance": {
+        "file": "data/patch_notes.json",
+        "row": "array index 8"
+      },
+      "sourceData": {
+        "data_id": "1.0.20",
+        "version_label": "1.0.20",
+        "date": "2026-11-27",
+        "title": "Update",
+        "sections": "[{\"title\": \"Draft Arena\", \"items\": [\"From floor 2 each floor opens on a pick of one of four items. A new Draft Shrine deals another pick or pays Gold to skip it.\"]}, {\"title\": \"Co-op\", \"items\": [\"New Co-op Forge shrine: each player puts in an item and gets it back forged with everyone else's.\"]}, {\"title\": \"Balance\", \"items\": [\"Percent relics like Berserker's Brand now count your items too.\", \"A reflected debuff now hits with the reflector's own strength.\", \"Fused and Colossal items keep a parent's scaling ability and its breaks after N battles.\"]}, {\"title\": \"Changes\", \"items\": [\"The Paladin, King and Pumpkin Head can unlock more weapon slots. Customise is now on the main menu.\"]}, {\"title\": \"Fixes\", \"items\": [\"Abandoning a daily or Draft Arena run twice no longer brings campaign items into it.\", \"Shrine rooms and the wheel's curse: quitting or owning nothing to curse no longer traps or skips you.\", \"Co-op: several fixes for growing pieces, AUTO PICK, Draft Arena rooms and rival bubbles.\", \"Shops no longer stay face down when paused, and the map fits small windows during fights.\", \"Several item fixes for gems, Mirror of Echoes, Slime Box, mega forging and the Shortsword's Mana log.\"]}]",
+        "section_count": 5,
+        "source_file": "res://game/data/patch_notes.json",
+        "source_locator": "array index 8",
+        "version": "1.0.27",
+        "note": "in-game patch_notes.json"
+      }
+    },
+    {
+      "id": "dungeonbound:patch-notes:1-0-19",
+      "game": "dungeonbound",
+      "kind": "patch-notes",
+      "slug": "1-0-19",
+      "name": "Update",
+      "gameVersion": "1.0.27",
+      "verifiedAt": "2026-12-07",
+      "provenance": {
+        "file": "data/patch_notes.json",
+        "row": "array index 9"
+      },
+      "sourceData": {
+        "data_id": "1.0.19",
+        "version_label": "1.0.19",
+        "date": "2026-11-26",
+        "title": "Update",
+        "sections": "[{\"title\": \"Balance\", \"items\": [\"Squire's Shortsword grows +2 Dmg a hit, plus 0.25 per level.\", \"Squire's Shortsword's answer to another blade now costs 5 Mana and gives it +1 Multicast for the battle.\", \"Squire's Shortsword is sold on every floor again and grows for 2 floors after you get it.\"]}, {\"title\": \"Fixes\", \"items\": [\"Passing a forged Prism Dagger or Mirror-Twin Idol leaves its copy behind again.\", \"Luck no longer raises the chance of Infernal Pact Ring's recoil damage.\", \"Early climb floors no longer meet Draft Arena boards with every row open.\", \"Co-op: a reconnect during a retried floor no longer skips its shop and shrine.\", \"Co-op: every player sees every piece in the shared loot again.\", \"Co-op: shared loot drops pieces for every hero on the team, not only the host's.\", \"Draft Arena no longer stalls after a floor's last battle.\", \"The Back button in the Roguelite menu fits on screen again.\", \"Herald's Seal and Herald's Horn now repeat Multicast gifts like Brotherhood Blade's.\", \"A potion fused into gear keeps its level, so a level up no longer overgrows it.\"]}]",
+        "section_count": 2,
+        "source_file": "res://game/data/patch_notes.json",
+        "source_locator": "array index 9",
+        "version": "1.0.27",
+        "note": "in-game patch_notes.json"
+      }
+    },
+    {
+      "id": "dungeonbound:patch-notes:1-0-18",
+      "game": "dungeonbound",
+      "kind": "patch-notes",
+      "slug": "1-0-18",
+      "name": "Update",
+      "gameVersion": "1.0.27",
+      "verifiedAt": "2026-12-07",
+      "provenance": {
+        "file": "data/patch_notes.json",
+        "row": "array index 10"
+      },
+      "sourceData": {
+        "data_id": "1.0.18",
+        "version_label": "1.0.18",
+        "date": "2026-11-25",
+        "title": "Update",
+        "sections": "[{\"title\": \"Draft Arena\", \"items\": [\"New mode in Single Player: roll a hero, draft four starting pieces, then battle other players' drafts.\", \"A new seed each day. Three rerolls shared between the hero roll and the item picks.\", \"Co-op too: every player rolls and drafts their own hero, then the team battles rival teams.\", \"The run ends against Death. The damage you deal is your score on the day's Draft Arena leaderboard.\"]}, {\"title\": \"Balance\", \"items\": [\"Squire's Shortsword strikes for its own Dmg again and is only sold in shops on floors 1 and 2.\", \"Smite now hits Block for half its damage instead of going straight to HP.\", \"Echo Chime gains +1 Multicast every 2 levels, and forging no longer stacks it.\", \"Deep endless climbs, Jerrys past floor 100 and campaign Void Realm rivals are easier.\", \"Fusion forges are more common again from floor 11 on.\", \"In the campaign Block Chance no longer stops at 90%.\", \"Bone Dagger is now Undead as well as Haunted.\"]}, {\"title\": \"Climbs\", \"items\": [\"PvE climbs now face Jerry on rival tiles instead of monsters.\", \"Incremental now takes you straight back into a dungeon you left.\", \"Abandon Run now warns when quitting this early costs your next floor 1 relic choice.\"]}, {\"title\": \"Interface\", \"items\": [\"The map can now be opened at any time, even in battle.\", \"Forges show the result's types and the stats your items grew. Socketing a gem shows what it added.\", \"Tooltips show set count bonuses and campaign run gains, and long relic texts fit their card.\", \"The sweat effect now plays only when an attack lands.\", \"Controller: closing the pause menu now puts the cursor back where it was.\"]}, {\"title\": \"Co-op\", \"items\": [\"Reconnects keep your relic choices and first shop purchases, and a dropped player gets their seat back.\", \"Slime Box, Capture Device, Royal items and shared loot now work right for every player.\", \"Battle logs, damage reports and monster gear now match on every player's screen.\"]}, {\"title\": \"Fixes\", \"items\": [\"Rival items keep the Dmg they grew, also when they drop as loot.\", \"Quitting in a shrine room no longer swaps the room for another when you continue.\", \"Hidden hero quests like Way of the Fist grant their achievement, and kill quests count a dungeon left for later.\", \"Regen no longer heals Death, and a curse on a Regen item now costs Speed.\", \"Item texts now translate the item type they count, like Oaken Idol's.\", \"Leaderboards now show players' names instead of Player.\", \"A type picked from the +N set dots now rings the +N, so its highlight can be turned off.\"]}]",
+        "section_count": 6,
+        "source_file": "res://game/data/patch_notes.json",
+        "source_locator": "array index 10",
+        "version": "1.0.27",
+        "note": "in-game patch_notes.json"
+      }
+    },
+    {
+      "id": "dungeonbound:patch-notes:1-0-17",
+      "game": "dungeonbound",
+      "kind": "patch-notes",
+      "slug": "1-0-17",
+      "name": "Update",
+      "gameVersion": "1.0.27",
+      "verifiedAt": "2026-12-07",
+      "provenance": {
+        "file": "data/patch_notes.json",
+        "row": "array index 11"
+      },
+      "sourceData": {
+        "data_id": "1.0.17",
+        "version_label": "1.0.17",
+        "date": "2026-11-24",
+        "title": "Update",
+        "sections": "[{\"title\": \"Items\", \"items\": [\"Slime Box is now Uncommon.\", \"Echo Chime now slows down after each use, like the Overdrive Cog.\"]}, {\"title\": \"Fixes\", \"items\": [\"The Death fight shows fewer effects and runs smoother.\", \"Taking a piece back off a forge or altar no longer opens the loot panel.\", \"Holding ABANDON RUN after EXIT in the pause menu no longer breaks the game as it closes.\", \"A potion fused into an item now gives its Dmg and Speed for that battle only.\", \"Enemy damage lists reflected Burn under the piece that gave the Reflect.\", \"A Slot Machine win on a cursed weapon now keeps the blessings it already had.\", \"Incremental mode no longer counts toward the quests of an unfinished Roguelite climb.\", \"The paths of a floor no longer always hold the same shrines.\", \"Co-op: a player stuck on the last foe after a won battle now catches up with the team.\", \"Co-op: a slower player now still gets to challenge Death after the team's last heart.\", \"Forged items now grow their potion boost and similar stats when they level up.\", \"A potion forged into an every Nth lap item now sips only on the laps it fires.\", \"Jerry's Familiar Face no longer copies Death's HP, which showed huge HP numbers.\", \"Items that hurt their wearer, like Blight Censer, are now translated in every language.\", \"The mega forge now adds up every piece's Max Mana, Crit Damage and Poison and Burn resist.\"]}, {\"title\": \"Changes\", \"items\": [\"Rivals on floors 1 to 3 are a little stronger.\"]}]",
+        "section_count": 3,
+        "source_file": "res://game/data/patch_notes.json",
+        "source_locator": "array index 11",
+        "version": "1.0.27",
+        "note": "in-game patch_notes.json"
+      }
+    },
+    {
+      "id": "dungeonbound:patch-notes:1-0-16",
+      "game": "dungeonbound",
+      "kind": "patch-notes",
+      "slug": "1-0-16",
+      "name": "Update",
+      "gameVersion": "1.0.27",
+      "verifiedAt": "2026-12-07",
+      "provenance": {
+        "file": "data/patch_notes.json",
+        "row": "array index 12"
+      },
+      "sourceData": {
+        "data_id": "1.0.16",
+        "version_label": "1.0.16",
+        "date": "2026-11-23",
+        "title": "Update",
+        "sections": "[{\"title\": \"Changes\", \"items\": [\"The DAMAGE report now shows what each item dealt and how, for you and your foe.\", \"The Slot Machine hits three of a kind a little more often.\", \"A stunned item can no longer be set off by another item.\", \"Chain Lightning shows fewer bolts and damage numbers in long chains.\", \"Story intros play only the first time.\"]}, {\"title\": \"Items\", \"items\": [\"Squire's Shortsword grows +2 Dmg a trigger on floors 1 and 2 only.\"]}, {\"title\": \"Co-op\", \"items\": [\"Co-op ranked: winning a climb now ranks the team up.\", \"After cheating Death the whole team fights the same enemies again.\", \"Fixes for stuck or empty shared loot, stray gates from an old lobby, potion ammo dots and PING.\"]}, {\"title\": \"Fixes\", \"items\": [\"Multicast boosters next to each other no longer snowball and freeze long fights.\", \"Battles with lots of Chain Lightning or an open log run smoother.\", \"Items can be sold at the Slot Machine to pay for a spin.\", \"The Gambler's Forge no longer gambles a max level piece for free.\", \"Facing Death after abandoning a run no longer stalls the fight.\", \"The pause button beside battle speed now pauses outside battles too.\", \"The hearts screen breaks only the hearts you had left.\", \"A fused piece that answers another piece fires its second trigger too.\", \"The level preview shows a shorter timer in green, and the Codex no longer draws items inside a shield's hole.\", \"Void Realm rivals in the campaign change from floor to floor again.\"]}]",
+        "section_count": 4,
+        "source_file": "res://game/data/patch_notes.json",
+        "source_locator": "array index 12",
+        "version": "1.0.27",
+        "note": "in-game patch_notes.json"
+      }
+    },
+    {
+      "id": "dungeonbound:patch-notes:1-0-15",
+      "game": "dungeonbound",
+      "kind": "patch-notes",
+      "slug": "1-0-15",
+      "name": "Update",
+      "gameVersion": "1.0.27",
+      "verifiedAt": "2026-12-07",
+      "provenance": {
+        "file": "data/patch_notes.json",
+        "row": "array index 13"
+      },
+      "sourceData": {
+        "data_id": "1.0.15",
+        "version_label": "1.0.15",
+        "date": "2026-11-22",
+        "title": "Update",
+        "sections": "[{\"title\": \"Changes\", \"items\": [\"A retried floor shuffles its stops.\", \"Magic motes on foes are smaller and drift both behind and in front of them.\"]}, {\"title\": \"Items\", \"items\": [\"Status blessings now stack up to three statuses on one item.\", \"Items no longer stop at 6 triggers a pass: every Multicast and repeat fires.\", \"Ruby, Emerald, Sapphire and Onyx keep the bonus they gave when socketed.\"]}, {\"title\": \"Co-op\", \"items\": [\"TEAM DAMAGE keeps damage from before a resume.\"]}, {\"title\": \"Fixes\", \"items\": [\"Merging two copies of an item keeps the gems of both, extras go to your bag.\", \"A shop no longer comes up empty after banning most of its items.\", \"Poisoned rival Jerrys no longer flash after they transform.\"]}]",
+        "section_count": 4,
+        "source_file": "res://game/data/patch_notes.json",
+        "source_locator": "array index 13",
+        "version": "1.0.27",
+        "note": "in-game patch_notes.json"
+      }
+    },
+    {
+      "id": "dungeonbound:patch-notes:1-0-14",
+      "game": "dungeonbound",
+      "kind": "patch-notes",
+      "slug": "1-0-14",
+      "name": "Update",
+      "gameVersion": "1.0.27",
+      "verifiedAt": "2026-12-07",
+      "provenance": {
+        "file": "data/patch_notes.json",
+        "row": "array index 14"
+      },
+      "sourceData": {
+        "data_id": "1.0.14",
+        "version_label": "1.0.14",
+        "date": "2026-11-22",
+        "title": "Update",
+        "sections": "[{\"title\": \"Heroes\", \"items\": [\"New hero Jerry with six items of his own. Beat 25 Jerrys to unlock him.\", \"Rival Jerrys now arrive as Jerry and transform into their hero.\", \"Ashigaru, Relic Hunter, Snuffy, Jeiku and the Archer have more HP and Attack.\", \"New starting items for Ironclad, Atlas, Templar Knight, Midas and Gutter Rat.\"]}, {\"title\": \"Changes\", \"items\": [\"New Slot Machine shrine: put a weapon in and spin, three of a kind blesses it.\", \"New Map, Settings and Report Bug buttons next to the battle speed.\", \"New REPORT RIVAL button on the defeat screen for boards that look impossible.\", \"New setting to turn off rivals in the Void Realm.\", \"Rivals on floors 1 to 3 are weaker, and offline rivals come from real player builds.\", \"New relic Pilgrim's Map and a new Completionist quest.\", \"Status icons are centred and one hover shows them all.\", \"Click the +N next to your set icons to see every set you wear.\", \"Items the sweep reaches at the same spot fire nearest the edge first.\", \"The mega forge no longer needs its pieces to touch.\", \"The poison overlay on foes is softer.\"]}, {\"title\": \"Items\", \"items\": [\"New Herald's Horn: the item above it triggers its Battle Start effects twice.\", \"Three new Uncommon spears, and shops lean toward your hero's weapon class.\", \"34 rarely picked items buffed and 53 duplicates retired. Copies you own keep working.\", \"Common weapons hit harder, and Common and Uncommon weapons gain more per level.\", \"Multi Trigger rolls once per trigger, and Multicast repeats status chances.\", \"Reality Breaker hits Block first and, like Mirror of Echoes, ignores Multicast.\", \"Fused items keep both effects and the Mana cost of the trigger they take.\", \"A status blessing on an item that already has a status now adds the new one.\", \"Forgemaster's Seal also favours the Alchemist's forge and the mega forge.\", \"Relics that grow after encounters now say they count shops and shrines.\", \"Two quests reward new items, as their old rewards were retired.\", \"Balance changes to Squire's Shortsword, Lifeblood Plate, Bulwark Oil, poison items and more.\", \"Pendulum Mace and Chaos Orb no longer appear in roguelike modes.\"]}, {\"title\": \"Co-op\", \"items\": [\"The lobby host picks the act and the Depth.\", \"Every player sees their own DAMAGE breakdown after a battle.\", \"Versus shops from the race's act and the final shows a countdown.\", \"Fixes for Death's challenge, deep floor hearts, reconnects, resumes, gifts and hero select.\"]}, {\"title\": \"Fixes\", \"items\": [\"A new device can no longer replace your Steam Cloud save with a fresh one.\", \"Killing Death now ends the run and posts your score.\", \"Atlas now guards Act 5 floor 4 with rivals on too.\", \"Quitting and resuming no longer undoes or repeats shrines, chests or skips.\", \"Shrines and forges always use the copy you dropped, never its twin.\", \"The grave counts everything you did before a resume.\", \"Retrying a floor no longer brings rivals from deeper floors.\", \"Battle replays now play out exactly like the real fight.\", \"The daily reaches its grave after the Death fight again.\", \"Campaign: Act 2 introduces the Monk, rival fights have Fatigue, and retired items no longer drop.\", \"Many tooltip, translation and visual fixes.\"]}]",
+        "section_count": 5,
+        "source_file": "res://game/data/patch_notes.json",
+        "source_locator": "array index 14",
+        "version": "1.0.27",
+        "note": "in-game patch_notes.json"
+      }
+    },
+    {
+      "id": "dungeonbound:patch-notes:1-0-13",
+      "game": "dungeonbound",
+      "kind": "patch-notes",
+      "slug": "1-0-13",
+      "name": "Update",
+      "gameVersion": "1.0.27",
+      "verifiedAt": "2026-12-07",
+      "provenance": {
+        "file": "data/patch_notes.json",
+        "row": "array index 15"
+      },
+      "sourceData": {
+        "data_id": "1.0.13",
+        "version_label": "1.0.13",
+        "date": "2026-11-18",
+        "title": "Update",
+        "sections": "[{\"title\": \"Fixes\", \"items\": [\"Small fixes and improvements.\"]}]",
+        "section_count": 1,
+        "source_file": "res://game/data/patch_notes.json",
+        "source_locator": "array index 15",
+        "version": "1.0.27",
+        "note": "in-game patch_notes.json"
+      }
+    },
+    {
+      "id": "dungeonbound:patch-notes:1-0-12",
+      "game": "dungeonbound",
+      "kind": "patch-notes",
+      "slug": "1-0-12",
+      "name": "Update",
+      "gameVersion": "1.0.27",
+      "verifiedAt": "2026-12-07",
+      "provenance": {
+        "file": "data/patch_notes.json",
+        "row": "array index 16"
+      },
+      "sourceData": {
+        "data_id": "1.0.12",
+        "version_label": "1.0.12",
+        "date": "2026-11-18",
+        "title": "Update",
+        "sections": "[{\"title\": \"Changes\", \"items\": [\"Many items reworked: flat bonuses now scale as percentages and more items run on timers.\", \"Death lands weak hits so Thorns builds count. Death leaderboards start fresh and go past 2.1T.\", \"Co-op: if anyone beats Death's target the whole team comes back with 1 heart.\", \"Co-op: the mega forge and the Alchemist's potion forge now show up.\", \"Abandoning any run now offers to face Death.\", \"Curses grow with floors and have three new banes.\", \"Sanctifying Altar: always grants its stat and can offer Dodge or a status.\", \"The Gambler's forge AFFINITY also levels the item up.\", \"Fusing two timed items gives a timer halfway between them.\", \"Peasant's Charm: +2 Block every 6s on floors 1 to 4.\", \"Relic choices no longer offer two relics that do the same thing.\", \"Campaign and climbs: early floors and the first elites are easier.\", \"Ultrawide screen support.\", \"Drops keep their level and banning an item also bans its cursed version.\"]}, {\"title\": \"Heroes\", \"items\": [\"Albus, Ashigaru, Snuffy, Atlas and Makken are stronger. Alchemist brewing is toned down.\"]}, {\"title\": \"Fixes\", \"items\": [\"Forged items keep their gems, growth and abilities.\", \"Cursed items can no longer take more gems than they have slots.\", \"Mega forge: moving pieces no longer changes the forge bonus and the preview always matches.\", \"Ring Blades and the Undead set now work as described.\", \"The mouse no longer jumps on its own when a controller is plugged in.\", \"Many co-op, leaderboard, quest and relic fixes.\"]}]",
+        "section_count": 3,
+        "source_file": "res://game/data/patch_notes.json",
+        "source_locator": "array index 16",
+        "version": "1.0.27",
+        "note": "in-game patch_notes.json"
+      }
+    },
+    {
+      "id": "dungeonbound:patch-notes:1-0-11",
+      "game": "dungeonbound",
+      "kind": "patch-notes",
+      "slug": "1-0-11",
+      "name": "Update",
+      "gameVersion": "1.0.27",
+      "verifiedAt": "2026-12-07",
+      "provenance": {
+        "file": "data/patch_notes.json",
+        "row": "array index 17"
+      },
+      "sourceData": {
+        "data_id": "1.0.11",
+        "version_label": "1.0.11",
+        "date": "2026-11-17",
+        "title": "Update",
+        "sections": "[{\"title\": \"Heroes\", \"items\": [\"Relic Hunter's affinity is now Neutral and Arcane, no longer the same as Joshua's.\", \"Black Knight's Scorched Gauntlet is now Fire and Demon, matching his affinity.\"]}, {\"title\": \"Balance\", \"items\": [\"Act bosses now hit harder and have more HP, more so in later acts.\"]}, {\"title\": \"Changes\", \"items\": [\"Skipping a chest now pays Gold that grows with the floor, like skipping a shrine.\", \"Brewed elixirs now get the best potion's ammo plus one, up to 8.\"]}, {\"title\": \"Relics\", \"items\": [\"New legendary relic Golden Idol makes Legendary items twice as likely.\"]}, {\"title\": \"Fixes\", \"items\": [\"The Alchemist's free brew is always a potion, never food.\"]}, {\"title\": \"Co-op\", \"items\": [\"Co-op: after clearing an act the host can take the team on into the endless floors.\"]}]",
+        "section_count": 6,
+        "source_file": "res://game/data/patch_notes.json",
+        "source_locator": "array index 17",
+        "version": "1.0.27",
+        "note": "in-game patch_notes.json"
+      }
+    },
+    {
+      "id": "dungeonbound:patch-notes:1-0-10",
+      "game": "dungeonbound",
+      "kind": "patch-notes",
+      "slug": "1-0-10",
+      "name": "Update",
+      "gameVersion": "1.0.27",
+      "verifiedAt": "2026-12-07",
+      "provenance": {
+        "file": "data/patch_notes.json",
+        "row": "array index 18"
+      },
+      "sourceData": {
+        "data_id": "1.0.10",
+        "version_label": "1.0.10",
+        "date": "2026-11-17",
+        "title": "Update",
+        "sections": "[{\"title\": \"New\", \"items\": [\"Beat Death's target after losing your last heart to come back once per climb.\"]}, {\"title\": \"Heroes\", \"items\": [\"Relic Hunter now starts each climb with a random relic and 250 gold.\", \"The Alchemist brews free potions less often.\", \"Pumpkin Head and The Butcher now climb the acts like every other hero.\"]}, {\"title\": \"Co-op\", \"items\": [\"Co-op floors now play like solo climbs, with the same paths and stops.\", \"Jerry teammates now get shared loot.\", \"Team damage now counts what Jerry teammates deal.\"]}, {\"title\": \"Fixes\", \"items\": [\"Items socketed or forged after continuing a saved run no longer turn into copies of older ones that stack.\", \"In the demo, the dungeons after The Forest now say they are in the full game.\", \"On two monitors the game now opens on the screen you last played on, not across both.\", \"Ruby, Emerald and Sapphire gems now give their share or their flat bonus, whichever is more.\", \"Co-op: Speed, Dmg and Luck potions a teammate drinks now show on their own stats in battle.\", \"Players who carried their demo save into the full game now get the demo name tag.\", \"Act intro cinematics now play at the start of every climb. Hold to skip them.\"]}, {\"title\": \"Interface\", \"items\": [\"Relic and status tooltips now show what they grant right now.\", \"Status icons keep their place so they are easier to hover.\"]}]",
+        "section_count": 5,
+        "source_file": "res://game/data/patch_notes.json",
+        "source_locator": "array index 18",
+        "version": "1.0.27",
+        "note": "in-game patch_notes.json"
+      }
+    },
+    {
+      "id": "dungeonbound:patch-notes:1-0-9",
+      "game": "dungeonbound",
+      "kind": "patch-notes",
+      "slug": "1-0-9",
+      "name": "Update",
+      "gameVersion": "1.0.27",
+      "verifiedAt": "2026-12-07",
+      "provenance": {
+        "file": "data/patch_notes.json",
+        "row": "array index 19"
+      },
+      "sourceData": {
+        "data_id": "1.0.9",
+        "version_label": "1.0.9",
+        "date": "2026-11-17",
+        "title": "Update",
+        "sections": "[{\"title\": \"Relics\", \"items\": [\"New rare relic Cartographer's Lens shows what waits behind ? stops on the map.\", \"New legendary relic Forgemaster's Seal makes fusion forges 3x as likely in shrine rooms.\"]}, {\"title\": \"Fixes\", \"items\": [\"The sell area no longer covers the Gambler's Forge and other item shrines.\"]}]",
+        "section_count": 2,
+        "source_file": "res://game/data/patch_notes.json",
+        "source_locator": "array index 19",
+        "version": "1.0.27",
+        "note": "in-game patch_notes.json"
+      }
+    },
+    {
+      "id": "dungeonbound:patch-notes:1-0-8",
+      "game": "dungeonbound",
+      "kind": "patch-notes",
+      "slug": "1-0-8",
+      "name": "Update",
+      "gameVersion": "1.0.27",
+      "verifiedAt": "2026-12-07",
+      "provenance": {
+        "file": "data/patch_notes.json",
+        "row": "array index 20"
+      },
+      "sourceData": {
+        "data_id": "1.0.8",
+        "version_label": "1.0.8",
+        "date": "2026-11-17",
+        "title": "Update",
+        "sections": "[{\"title\": \"Fixes\", \"items\": [\"Fixed an item dupe when quitting after a fight and continuing.\", \"Campaign shops no longer restock after Continue Dungeon.\"]}]",
+        "section_count": 1,
+        "source_file": "res://game/data/patch_notes.json",
+        "source_locator": "array index 20",
+        "version": "1.0.27",
+        "note": "in-game patch_notes.json"
+      }
+    },
+    {
+      "id": "dungeonbound:patch-notes:1-0-7",
+      "game": "dungeonbound",
+      "kind": "patch-notes",
+      "slug": "1-0-7",
+      "name": "Update",
+      "gameVersion": "1.0.27",
+      "verifiedAt": "2026-12-07",
+      "provenance": {
+        "file": "data/patch_notes.json",
+        "row": "array index 21"
+      },
+      "sourceData": {
+        "data_id": "1.0.7",
+        "version_label": "1.0.7",
+        "date": "2026-11-17",
+        "title": "Update",
+        "sections": "[{\"title\": \"Heroes\", \"items\": [\"Relic Hunter, Fire Angel, Wyrmblood and Stonefist are back. Finish their new quests to unlock them.\", \"Heroes you have not played are locked until you finish their quest. Heroes you have already played stay unlocked.\"]}, {\"title\": \"Items\", \"items\": [\"Caster only items are gone.\", \"Brewed and fused potions now keep their Luck, Dodge and Dmg values.\", \"Hourglass Pearl and Chronite now fit into Leech Wraps and other items with a timer on their second trigger.\", \"Runes now fire on items whose only timer is their second trigger.\"]}, {\"title\": \"Co-op\", \"items\": [\"Teammates no longer end up on different paths after a resume or a reconnect.\", \"Shrines and chests can no longer be used twice after a resume.\", \"Early elite fights are more varied.\", \"Loot, tooltips and the loot dice no longer hide behind teammate names or go off screen.\", \"Team damage and bow ammo now update for every player.\"]}, {\"title\": \"Fixes\", \"items\": [\"A forge left open when you quit is offered again when you come back.\", \"Quitting a climb early no longer keeps costing you the floor 1 relic.\", \"Clicking a hero card beside the selected one in the Hub selects that hero.\", \"The sell area no longer covers the bag or the shop's BAN area.\"]}, {\"title\": \"Settings\", \"items\": [\"New Save Data tab in Options to reset your campaign, your roguelike progress or everything. Name tags, dialog lines, run history and your settings are kept.\", \"Locked menu entries now say why under their name.\"]}]",
+        "section_count": 5,
+        "source_file": "res://game/data/patch_notes.json",
+        "source_locator": "array index 21",
+        "version": "1.0.27",
+        "note": "in-game patch_notes.json"
+      }
+    },
+    {
+      "id": "dungeonbound:patch-notes:1-0-6",
+      "game": "dungeonbound",
+      "kind": "patch-notes",
+      "slug": "1-0-6",
+      "name": "Update",
+      "gameVersion": "1.0.27",
+      "verifiedAt": "2026-12-07",
+      "provenance": {
+        "file": "data/patch_notes.json",
+        "row": "array index 22"
+      },
+      "sourceData": {
+        "data_id": "1.0.6",
+        "version_label": "1.0.6",
+        "date": "2026-11-16",
+        "title": "Update",
+        "sections": "[{\"title\": \"Fixes\", \"items\": [\"Small fixes and improvements.\"]}]",
+        "section_count": 1,
+        "source_file": "res://game/data/patch_notes.json",
+        "source_locator": "array index 22",
+        "version": "1.0.27",
+        "note": "in-game patch_notes.json"
+      }
+    },
+    {
+      "id": "dungeonbound:patch-notes:1-0-5",
+      "game": "dungeonbound",
+      "kind": "patch-notes",
+      "slug": "1-0-5",
+      "name": "Update",
+      "gameVersion": "1.0.27",
+      "verifiedAt": "2026-12-07",
+      "provenance": {
+        "file": "data/patch_notes.json",
+        "row": "array index 23"
+      },
+      "sourceData": {
+        "data_id": "1.0.5",
+        "version_label": "1.0.5",
+        "date": "2026-11-16",
+        "title": "Update",
+        "sections": "[{\"title\": \"Co-op\", \"items\": [\"The act boss is now one battle for the whole team, with an elite beside the boss for every other player.\", \"A team put back at its last checkpoint keeps its battle speed.\"]}, {\"title\": \"Items\", \"items\": [\"Pitch Brand and Nightmare Blade are now Demon weapons too.\"]}, {\"title\": \"Fixes\", \"items\": [\"Items upgraded and remade many times no longer show negative Attack, Block or HP.\", \"A rune under a timed item now says it fires on that item's timer.\"]}]",
+        "section_count": 3,
+        "source_file": "res://game/data/patch_notes.json",
+        "source_locator": "array index 23",
+        "version": "1.0.27",
+        "note": "in-game patch_notes.json"
+      }
+    },
+    {
+      "id": "dungeonbound:patch-notes:1-0-4",
+      "game": "dungeonbound",
+      "kind": "patch-notes",
+      "slug": "1-0-4",
+      "name": "Update",
+      "gameVersion": "1.0.27",
+      "verifiedAt": "2026-12-07",
+      "provenance": {
+        "file": "data/patch_notes.json",
+        "row": "array index 24"
+      },
+      "sourceData": {
+        "data_id": "1.0.4",
+        "version_label": "1.0.4",
+        "date": "2026-11-16",
+        "title": "Update",
+        "sections": "[{\"title\": \"Items\", \"items\": [\"Act 1 has more variety: twice the staffs and wands, more bows and claws, and more poison, undead, vampiric and holy pieces.\"]}, {\"title\": \"Co-op\", \"items\": [\"Fixes for the act story replaying, a second climb splitting the team and the hearts screen's ready count.\"]}, {\"title\": \"Fixes\", \"items\": [\"Bows now shoot arrows and deal damage for every hero who wears them.\", \"Climb paths from floor 9 really differ: one path meets one rival fewer.\", \"Luck now raises the chance of items that give you a buff on trigger.\", \"Narwhal Horn and other run long items show what they built up in their tooltip again.\", \"The game no longer gets stuck at a low frame rate when a recorder or overlay takes focus.\", \"Fixes to picking a path on the map and to the hero panel flickering.\"]}]",
+        "section_count": 3,
+        "source_file": "res://game/data/patch_notes.json",
+        "source_locator": "array index 24",
+        "version": "1.0.27",
+        "note": "in-game patch_notes.json"
+      }
+    },
+    {
+      "id": "dungeonbound:patch-notes:1-0-3",
+      "game": "dungeonbound",
+      "kind": "patch-notes",
+      "slug": "1-0-3",
+      "name": "Update",
+      "gameVersion": "1.0.27",
+      "verifiedAt": "2026-12-07",
+      "provenance": {
+        "file": "data/patch_notes.json",
+        "row": "array index 25"
+      },
+      "sourceData": {
+        "data_id": "1.0.3",
+        "version_label": "1.0.3",
+        "date": "2026-11-16",
+        "title": "Update",
+        "sections": "[{\"title\": \"New\", \"items\": [\"Once every act is beaten, the act picker offers the Void, with every act's monsters, elites and items.\"]}, {\"title\": \"Relics\", \"items\": [\"War Band Standard and Comrade's Token now grow with every relic you hold.\"]}]",
+        "section_count": 2,
+        "source_file": "res://game/data/patch_notes.json",
+        "source_locator": "array index 25",
+        "version": "1.0.27",
+        "note": "in-game patch_notes.json"
+      }
+    },
+    {
+      "id": "dungeonbound:patch-notes:1-0-2",
+      "game": "dungeonbound",
+      "kind": "patch-notes",
+      "slug": "1-0-2",
+      "name": "Update",
+      "gameVersion": "1.0.27",
+      "verifiedAt": "2026-12-07",
+      "provenance": {
+        "file": "data/patch_notes.json",
+        "row": "array index 26"
+      },
+      "sourceData": {
+        "data_id": "1.0.2",
+        "version_label": "1.0.2",
+        "date": "2026-11-16",
+        "title": "Update",
+        "sections": "[{\"title\": \"Heroes\", \"items\": [\"The Sol Knight is back: beat 2 Act 5 elites to unlock him.\", \"New hero, the Fallen Paladin: curse 10 items while playing the Paladin.\", \"New hero, Erebus, a dark caster: win a climb with Zagreus.\"]}, {\"title\": \"The King\", \"items\": [\"The King is tougher, and his story now plays as you reach him and as you beat him.\", \"His name plate reads The King, and the ACT CLEARED card sits in the game view.\"]}, {\"title\": \"Monsters\", \"items\": [\"Several monsters are renamed, and the Archfiend of the Crypt is now Erebus.\", \"The Priestess and the Archfiend of the Infernal Court are gone.\", \"In climbs, Wind Force and Goblin Command fight with bows and the Thunder Priest with lightning items.\", \"Every thief now counts toward the thief quests.\"]}, {\"title\": \"Co-op\", \"items\": [\"Co-op climbs offer three paths from floor 2. The team picks on the map and a roll settles different picks.\", \"The act story plays at the start of a co-op climb.\", \"Team damage is always shown under your teammates, for the whole climb or the last fight.\"]}, {\"title\": \"Changes\", \"items\": [\"Placing a new rune also levels up the item it is placed on.\", \"The Fatigue panel and the RUN OVER card are tidier, and story scenes fade in and out.\"]}, {\"title\": \"Fixes\", \"items\": [\"An item on the upgrade altar no longer seems to vanish.\", \"Sanctifying a cursed fused item keeps the fusion and its rarity.\", \"Versus: the final no longer freezes when the wait runs out mid battle.\", \"Many smaller fixes.\"]}]",
+        "section_count": 6,
+        "source_file": "res://game/data/patch_notes.json",
+        "source_locator": "array index 26",
+        "version": "1.0.27",
+        "note": "in-game patch_notes.json"
+      }
+    },
+    {
+      "id": "dungeonbound:patch-notes:1-0-1",
+      "game": "dungeonbound",
+      "kind": "patch-notes",
+      "slug": "1-0-1",
+      "name": "Update",
+      "gameVersion": "1.0.27",
+      "verifiedAt": "2026-12-07",
+      "provenance": {
+        "file": "data/patch_notes.json",
+        "row": "array index 27"
+      },
+      "sourceData": {
+        "data_id": "1.0.1",
+        "version_label": "1.0.1",
+        "date": "2026-11-16",
+        "title": "Update",
+        "sections": "[{\"title\": \"New\", \"items\": [\"The Depth for a climb is now picked from a dropdown on hero select, with each Depth's rule.\", \"The Hub's dungeon picker works while a dungeon run waits. Pick the waiting dungeon again to resume it.\"]}, {\"title\": \"Heroes\", \"items\": [\"Himiko, Haru, the Valkyrie, Zagreus and the Alchemist are now earned by quests. Saves that already climbed keep them.\"]}, {\"title\": \"Changes\", \"items\": [\"Titan's Maul moved to Act 2, and the castle on the forest horizon is smaller and dimmer.\"]}]",
+        "section_count": 3,
+        "source_file": "res://game/data/patch_notes.json",
+        "source_locator": "array index 27",
+        "version": "1.0.27",
+        "note": "in-game patch_notes.json"
+      }
+    },
+    {
+      "id": "dungeonbound:patch-notes:1-0-0",
+      "game": "dungeonbound",
+      "kind": "patch-notes",
+      "slug": "1-0-0",
+      "name": "Update",
+      "gameVersion": "1.0.27",
+      "verifiedAt": "2026-12-07",
+      "provenance": {
+        "file": "data/patch_notes.json",
+        "row": "array index 28"
+      },
+      "sourceData": {
+        "data_id": "1.0.0",
+        "version_label": "1.0.0",
+        "date": "2026-11-16",
+        "title": "Update",
+        "sections": "[{\"title\": \"Acts\", \"items\": [\"Unranked climbs can pick their act on hero select, from Act 1 up to your highest.\", \"Every act has its own monsters, 60 of them new, and dragons now roam the Demon Realm.\", \"Every act opens with a short story scene, and beating the King closes the story.\", \"The King waits in his throne room at the end of Act 5. Beat him and he joins you.\", \"The Demon Realm and the Crypt have new looks, and the forest is cleaner.\", \"Floors are single shorter paths, and the choice of three paths comes at a floor's end on a new map.\", \"The damage challenge after a climb is now Death, and the daily is 15 floors long.\"]}, {\"title\": \"Depths\", \"items\": [\"Depths are a new difficulty ladder for unranked climbs, up to Depth 10, each adding one rule.\", \"Co-op has its own Depths, and new name tags reward wins at Depth 5 and Depth 10.\"]}, {\"title\": \"Heroes\", \"items\": [\"Joshua is the base hero, open from the start. The Templar Knight and the campaign Warrior are now Joshua.\", \"Heroes are now earned through the acts and quests. Every hero you already had stays yours.\", \"Fifteen heroes are retired from the roguelike modes.\"]}, {\"title\": \"Versus\", \"items\": [\"Versus races: 1v1 or 2v2 through the same act, with duels on the way and a final after the boss.\", \"Out of the race, you can watch the other side play until the final.\"]}, {\"title\": \"Mods\", \"items\": [\"Mods add or change items, relics, heroes and enemies, from a folder or the Steam Workshop.\", \"The mod editor designs items, enemies, heroes, characters and tomes in the game.\", \"The Item Workshop is gone. Your old designs become a mod called My Workshop Items.\"]}, {\"title\": \"New\", \"items\": [\"A new DAMAGE window shows your damage, the last battle, enemy damage and team damage in tabs.\", \"Auto run is now a dropdown: OFF, ON or FULL SEND.\", \"Rival dialog: your ghost says a line you pick when other players meet it.\", \"Ranking up shows a RANK UP screen, and abandoning a climb offers one last fight with Death.\", \"The Hub has a new campfire backdrop, and a new Rain option.\"]}, {\"title\": \"Balance\", \"items\": [\"Block is no longer capped at 30% of your Max HP.\", \"Monsters, elites and computer rivals have 5% less HP and damage.\", \"The holy set makes 25% of your healing smite your foe. Arcane and metal sets are retuned.\", \"A Mimic is now an elite, and leaving a shrine unused pays a little Gold.\", \"Many items retuned, and Act 1 holds pieces of every item type.\"]}, {\"title\": \"Fixes\", \"items\": [\"Going to the next floor always starts you in its shop, and ABANDON RUN always gets you out.\", \"Very large stats stop at the cap instead of breaking.\", \"Resuming a climb on a forked floor no longer starts the floor over.\", \"Battles with two full boards run smoother, and shop rerolls are much faster.\", \"Many smaller fixes.\"]}, {\"title\": \"Visuals\", \"items\": [\"The Mage, Monk, archers and Alchemist hold their own weapons in first person, with new attacks.\"]}]",
+        "section_count": 9,
+        "source_file": "res://game/data/patch_notes.json",
+        "source_locator": "array index 28",
+        "version": "1.0.27",
+        "note": "in-game patch_notes.json"
+      }
+    },
+    {
+      "id": "dungeonbound:patch-notes:0-1-60",
+      "game": "dungeonbound",
+      "kind": "patch-notes",
+      "slug": "0-1-60",
+      "name": "Update",
+      "gameVersion": "1.0.27",
+      "verifiedAt": "2026-12-07",
+      "provenance": {
+        "file": "data/patch_notes.json",
+        "row": "array index 29"
+      },
+      "sourceData": {
+        "data_id": "0.1.60",
+        "version_label": "0.1.60",
+        "date": "2026-11-15",
+        "title": "Update",
+        "sections": "[{\"title\": \"Fixes\", \"items\": [\"Small fixes and improvements.\"]}]",
+        "section_count": 1,
+        "source_file": "res://game/data/patch_notes.json",
+        "source_locator": "array index 29",
+        "version": "1.0.27",
+        "note": "in-game patch_notes.json"
+      }
+    },
+    {
+      "id": "dungeonbound:patch-notes:0-1-59",
+      "game": "dungeonbound",
+      "kind": "patch-notes",
+      "slug": "0-1-59",
+      "name": "Update",
+      "gameVersion": "1.0.27",
+      "verifiedAt": "2026-12-07",
+      "provenance": {
+        "file": "data/patch_notes.json",
+        "row": "array index 30"
+      },
+      "sourceData": {
+        "data_id": "0.1.59",
+        "version_label": "0.1.59",
+        "date": "2026-11-15",
+        "title": "Update",
+        "sections": "[{\"title\": \"Balance\", \"items\": [\"Fusion forge: the new item takes 75% of the second item's stats (was 50%), also on fused items you own.\", \"Staffs and wands with a timer now pay Mana for all of it, and more items cost Mana.\", \"Many items give a percent of Max HP, Block or Dmg instead of a flat amount.\", \"Many chance based items now work on a timer with no roll, and many timers are retuned.\", \"Healing potions heal less, and many potions have less Ammo.\", \"Many items get more Block, Dmg, Luck or status stacks, and some have new shapes.\", \"Sage's Hood no longer needs a caster, anyone can wear Pocket Alembic, and Vanguard Banner is retired.\"]}, {\"title\": \"Fixes\", \"items\": [\"The daily ends cleanly with Death, and holding END RUN always ends it.\", \"Demo: the daily is back to endless, scored by damage and floors.\", \"Rivals and resumed runs from before the shape changes keep their pieces.\", \"Mega forged items keep the timer of an effect taken from another piece.\", \"A cleansed cursed item counts as its own item again.\", \"Many smaller fixes.\"]}]",
+        "section_count": 2,
+        "source_file": "res://game/data/patch_notes.json",
+        "source_locator": "array index 30",
+        "version": "1.0.27",
+        "note": "in-game patch_notes.json"
+      }
+    },
+    {
+      "id": "dungeonbound:patch-notes:0-1-58",
+      "game": "dungeonbound",
+      "kind": "patch-notes",
+      "slug": "0-1-58",
+      "name": "Update",
+      "gameVersion": "1.0.27",
+      "verifiedAt": "2026-12-07",
+      "provenance": {
+        "file": "data/patch_notes.json",
+        "row": "array index 31"
+      },
+      "sourceData": {
+        "data_id": "0.1.58",
+        "version_label": "0.1.58",
+        "date": "2026-11-14",
+        "title": "Update",
+        "sections": "[{\"title\": \"New\", \"items\": [\"Three new statuses, Blind, Silence and Root, with six new items that inflict them.\", \"Two new Alchemist potions that transmute items for 6 seconds.\", \"Versus: race a player or a team through the same dungeon, then fight their boards in a final.\", \"Multiplayer (Co-op and Versus) is now in the PLAY menu.\", \"The daily is 10 floors long and ends with a fight against Death, scored by damage.\", \"Climbs, the daily and co-op start with 10 hearts, and a loss costs more hearts deeper in.\", \"Each path's exit pays a little Gold.\", \"Shops have a BAN area that stops an item showing for the rest of the run.\", \"Any hero can equip any weapon, bows and claws included.\", \"ENEMY DAMAGE and LAST BATTLE give every source its own row, and hovering a stat outlines its items.\", \"RESET SKILL TREE in the campaign options, and Thai language.\"]}, {\"title\": \"Balance\", \"items\": [\"Selling pays at most 70% of an item's worth, and shop discounts stop at 28%.\", \"Rerolls cost more on deeper floors, and shelves lean to your hero's types.\", \"Fusing folds gems into stats, merged potions level up, and brewing no longer grows without end.\", \"Rarities and potion types fixed, and items renamed so no two read alike.\", \"Many items retuned, and Jerrys on floors 5 to 14 are scaled less.\"]}, {\"title\": \"Changes\", \"items\": [\"Every melee hit sounds like a sword, with their own sounds for magic and bows.\", \"Replays offer REPLAY AGAIN.\", \"Status gems fit any item, and one trigger can inflict several statuses.\", \"A fusion of two timer items now has one timer.\", \"Quests moved to the main menu, and EXIT in the pause menu is now a hold.\", \"The map colours each kind of stop, and rare shrines glow.\", \"Rivals fight with their owners' gems and blessings.\"]}, {\"title\": \"Fixes\", \"items\": [\"Rival boards from before the shape changes get every item back.\", \"Abandoning a campaign run in a shop or the genie now ends the run.\", \"Thorns damage now hits Block first.\", \"Many smaller fixes.\"]}]",
+        "section_count": 4,
+        "source_file": "res://game/data/patch_notes.json",
+        "source_locator": "array index 31",
+        "version": "1.0.27",
+        "note": "in-game patch_notes.json"
+      }
+    },
+    {
+      "id": "dungeonbound:patch-notes:0-1-57",
+      "game": "dungeonbound",
+      "kind": "patch-notes",
+      "slug": "0-1-57",
+      "name": "Update",
+      "gameVersion": "1.0.27",
+      "verifiedAt": "2026-12-07",
+      "provenance": {
+        "file": "data/patch_notes.json",
+        "row": "array index 32"
+      },
+      "sourceData": {
+        "data_id": "0.1.57",
+        "version_label": "0.1.57",
+        "date": "2026-11-10",
+        "title": "Update",
+        "sections": "[{\"title\": \"New\", \"items\": [\"From floor 2 every floor starts with a choice of three paths, each with its own rooms, monsters and chests.\", \"New floor map (MAP or M) that names every stop. A \\\"?\\\" stays a mystery until you reach it.\", \"Compare items: hover one and press C to see two items side by side.\", \"The Sanctifying Altar now takes cursed items, lifting the curse and blessing the clean item.\", \"Rivals now come from the nearest floors first.\", \"A climb that ends past floor 8 shows a pile of treasure instead of a grave.\"]}, {\"title\": \"Balance\", \"items\": [\"Fusion is now base plus bonus: the base keeps its shape and stats and gains half the other's stats and an ability.\", \"Dodge, Crit and Multi Trigger are gated, so long streaks of misses or lucky hits are rarer.\", \"Climbs are won on floor 8 again, and get harder sooner after floor 10.\", \"Roguelike heroes start with 20% more Max HP, and flat Block items give 20% more Block.\", \"Common items cost and sell for 30% less, and losing a rival fight pays 80% of the floor's income.\", \"Master Synergy and Set Catalyst now add pieces toward every set you wear.\", \"Gems, poison items and many more items retuned, and 118 items have new shapes.\"]}, {\"title\": \"Fixes\", \"items\": [\"Climbs meet other players' builds on every floor again.\", \"Every item with Ammo now shows its Ammo dots.\", \"Brewing keeps the highest potion level, and forge stages show item levels.\", \"Many smaller fixes.\"]}]",
+        "section_count": 3,
+        "source_file": "res://game/data/patch_notes.json",
+        "source_locator": "array index 32",
+        "version": "1.0.27",
+        "note": "in-game patch_notes.json"
+      }
+    },
+    {
+      "id": "dungeonbound:patch-notes:0-1-56",
+      "game": "dungeonbound",
+      "kind": "patch-notes",
+      "slug": "0-1-56",
+      "name": "Update",
+      "gameVersion": "1.0.27",
+      "verifiedAt": "2026-12-07",
+      "provenance": {
+        "file": "data/patch_notes.json",
+        "row": "array index 33"
+      },
+      "sourceData": {
+        "data_id": "0.1.56",
+        "version_label": "0.1.56",
+        "date": "2026-11-09",
+        "title": "Update",
+        "sections": "[{\"title\": \"New\", \"items\": [\"Co-op hearts screen has WATCH REPLAY for everyone, and watching counts as ready.\", \"The DAMAGE window has tabs: YOUR DAMAGE, LAST BATTLE, ENEMY DAMAGE and TEAM DAMAGE in co-op.\", \"Battle speed now goes up to 4x and 5x. Right click the speed button to step it down.\"]}, {\"title\": \"Changes\", \"items\": [\"The Item Workshop is gone, and any workshop piece left is cleared when the game loads.\"]}, {\"title\": \"Fixes\", \"items\": [\"Fused potions and mega forged items keep the right level, so they no longer grow without end.\", \"Very deep climbs no longer wrap Max HP into nonsense.\", \"The Gambler's forge and the upgrade altar let you sell a piece to afford another go.\", \"A plain copy of an item merges into its blessed version, keeping the blessing.\", \"Co-op: XP potions work for guests, and teammates' relics wrap onto more rows.\", \"Many smaller fixes.\"]}]",
+        "section_count": 3,
+        "source_file": "res://game/data/patch_notes.json",
+        "source_locator": "array index 33",
+        "version": "1.0.27",
+        "note": "in-game patch_notes.json"
+      }
+    },
+    {
+      "id": "dungeonbound:patch-notes:0-1-55",
+      "game": "dungeonbound",
+      "kind": "patch-notes",
+      "slug": "0-1-55",
+      "name": "Update",
+      "gameVersion": "1.0.27",
+      "verifiedAt": "2026-12-07",
+      "provenance": {
+        "file": "data/patch_notes.json",
+        "row": "array index 34"
+      },
+      "sourceData": {
+        "data_id": "0.1.55",
+        "version_label": "0.1.55",
+        "date": "2026-11-09",
+        "title": "Update",
+        "sections": "[{\"title\": \"New\", \"items\": [\"Favourite builds: STAR a run or any build you view, and find it under FAVOURITES in Run History.\", \"A new DAMAGE button (the sword) shows what your board deals over a battle.\", \"Co-op has a TEAM DAMAGE button that ranks everyone by damage dealt this climb.\"]}, {\"title\": \"Fixes\", \"items\": [\"Co-op: a teammate rejoining no longer leaves the host stuck in a shop or duplicates items.\", \"Co-op: bars before a fight match the fight, and the hearts screen shows its buttons.\", \"Jeiku's D12 loot die is a real twelve sided die.\", \"Endless climbs no longer ask at the ladder on every floor.\", \"Arcane Conduit now gives +12 Max Mana.\", \"Many smaller fixes.\"]}]",
+        "section_count": 2,
+        "source_file": "res://game/data/patch_notes.json",
+        "source_locator": "array index 34",
+        "version": "1.0.27",
+        "note": "in-game patch_notes.json"
+      }
+    },
+    {
+      "id": "dungeonbound:patch-notes:0-1-54",
+      "game": "dungeonbound",
+      "kind": "patch-notes",
+      "slug": "0-1-54",
+      "name": "Update",
+      "gameVersion": "1.0.27",
+      "verifiedAt": "2026-12-07",
+      "provenance": {
+        "file": "data/patch_notes.json",
+        "row": "array index 35"
+      },
+      "sourceData": {
+        "data_id": "0.1.54",
+        "version_label": "0.1.54",
+        "date": "2026-11-09",
+        "title": "Update",
+        "sections": "[{\"title\": \"Fixes\", \"items\": [\"Small fixes and improvements.\"]}]",
+        "section_count": 1,
+        "source_file": "res://game/data/patch_notes.json",
+        "source_locator": "array index 35",
+        "version": "1.0.27",
+        "note": "in-game patch_notes.json"
+      }
+    },
+    {
+      "id": "dungeonbound:patch-notes:0-1-53",
+      "game": "dungeonbound",
+      "kind": "patch-notes",
+      "slug": "0-1-53",
+      "name": "Update",
+      "gameVersion": "1.0.27",
+      "verifiedAt": "2026-12-07",
+      "provenance": {
+        "file": "data/patch_notes.json",
+        "row": "array index 36"
+      },
+      "sourceData": {
+        "data_id": "0.1.53",
+        "version_label": "0.1.53",
+        "date": "2026-11-09",
+        "title": "Update",
+        "sections": "[{\"title\": \"New\", \"items\": [\"The battle log can be searched and filtered by kind of line.\", \"Four new co-op items that grow or copy themselves when you pass them to a teammate.\", \"Gravedigger's Spade: 30% Terror chance and +5 Max HP a kill.\"]}, {\"title\": \"Fixes\", \"items\": [\"Less stutter when a fight ends.\", \"Abandoning a run now shows its end screen, like a death does.\"]}]",
+        "section_count": 2,
+        "source_file": "res://game/data/patch_notes.json",
+        "source_locator": "array index 36",
+        "version": "1.0.27",
+        "note": "in-game patch_notes.json"
+      }
+    },
+    {
+      "id": "dungeonbound:patch-notes:0-1-52",
+      "game": "dungeonbound",
+      "kind": "patch-notes",
+      "slug": "0-1-52",
+      "name": "Update",
+      "gameVersion": "1.0.27",
+      "verifiedAt": "2026-12-07",
+      "provenance": {
+        "file": "data/patch_notes.json",
+        "row": "array index 37"
+      },
+      "sourceData": {
+        "data_id": "0.1.52",
+        "version_label": "0.1.52",
+        "date": "2026-11-08",
+        "title": "Update",
+        "sections": "[{\"title\": \"Changes\", \"items\": [\"The battle log text is bigger and easier to read.\", \"The co-op lobby shows each player's name tag.\", \"Co-op QUICK JOIN keeps looking for a lobby until it finds one or you CANCEL.\"]}, {\"title\": \"Fixes\", \"items\": [\"Demo: the daily no longer ends after your first lost heart when the full game's save is on the same computer.\"]}]",
+        "section_count": 2,
+        "source_file": "res://game/data/patch_notes.json",
+        "source_locator": "array index 37",
+        "version": "1.0.27",
+        "note": "in-game patch_notes.json"
+      }
+    },
+    {
+      "id": "dungeonbound:patch-notes:0-1-51",
+      "game": "dungeonbound",
+      "kind": "patch-notes",
+      "slug": "0-1-51",
+      "name": "Quality of Life Update",
+      "gameVersion": "1.0.27",
+      "verifiedAt": "2026-12-07",
+      "provenance": {
+        "file": "data/patch_notes.json",
+        "row": "array index 38"
+      },
+      "sourceData": {
+        "data_id": "0.1.51",
+        "version_label": "0.1.51",
+        "date": "2026-11-08",
+        "title": "Quality of Life Update",
+        "sections": "[{\"title\": \"New\", \"items\": [\"Every hero now has Mana, which comes back 1 a second in battle. Magic can now be dodged.\", \"Some of the strongest items now cost Mana each time they trigger.\", \"Every roguelike hero starts with a signature item of its own.\", \"New shrines: the Sanctifying Altar blesses an item, the Gemcutter's Bench takes its gems out.\", \"Lock items (L or middle click) so they are never sold by mistake, and a new SELL ALL button.\", \"Inventory search box, and click a type dot to light every item of that type.\", \"A RANDOM card on hero select, and co-op QUICK JOIN and PING.\", \"New AUTO RUN toggle in the pause menu, and PATCH NOTES on the main menu.\", \"A DAMAGE button shows the last battle's damage per item, and the grave shows a BUILD CODE.\", \"Sidebar tabs are icons, with a Battle Log tab and a co-op Chat tab.\", \"Roguelite monsters carry gear for their statuses, and Jerrys are tougher from floor 2.\", \"Steam Deck: pad support for dropdowns, Valve's button glyphs and fewer prompt swaps.\", \"Tooltips explain more keywords, and new trigger orbs and stacked Curse icons.\"]}, {\"title\": \"Changes\", \"items\": [\"Forge previews show before and after stats, and the fusion forge offers two variants.\", \"The upgrade altar keeps your item on it so you can upgrade again.\", \"Fatigue now ends stalled fights between huge builds.\", \"Panels wear the carved border, and timed items show a new charging sweep.\"]}, {\"title\": \"Fixes\", \"items\": [\"Battles with big boards and the hero select run smoother.\", \"Percent items no longer jump 100% a level once past 100%.\", \"Thorns on a killing blow no longer turn wins into draws.\", \"The fusion forge no longer resets what an item grew.\", \"Many smaller fixes, French text among them.\"]}]",
+        "section_count": 3,
+        "source_file": "res://game/data/patch_notes.json",
+        "source_locator": "array index 38",
+        "version": "1.0.27",
+        "note": "in-game patch_notes.json"
+      }
+    },
+    {
+      "id": "dungeonbound:patch-notes:0-1-50",
+      "game": "dungeonbound",
+      "kind": "patch-notes",
+      "slug": "0-1-50",
+      "name": "Potions and Deep Climbs",
+      "gameVersion": "1.0.27",
+      "verifiedAt": "2026-12-07",
+      "provenance": {
+        "file": "data/patch_notes.json",
+        "row": "array index 39"
+      },
+      "sourceData": {
+        "data_id": "0.1.50",
+        "version_label": "0.1.50",
+        "date": "2026-11-03",
+        "title": "Potions and Deep Climbs",
+        "sections": "[{\"title\": \"New\", \"items\": [\"Potions can be fused with any item, which gains the potion's effect, sipped as it triggers.\", \"The Gambler's forge takes potions too, and Ghost Gummy is a new sweet.\", \"Safe Graphics option for older graphics cards that showed no monsters in battle.\"]}, {\"title\": \"Changes\", \"items\": [\"Potions never break and refill every battle. Gold and XP potions are still used up.\", \"Potions are sized by rarity, with stronger effects to match.\", \"Every timed item fires about 30% sooner, and deep climbs attack faster and last longer.\", \"Burn, Bleed, Poison, Thorns, Regen and sets now scale so they keep up on deep floors.\", \"Mirror of Echoes is 2x2 and always makes 5 copies.\"]}, {\"title\": \"Balance\", \"items\": [\"Duelist's Pact, Ruthless Signet and Arcane Dagger toned down, and new shapes for several items.\"]}, {\"title\": \"Fixes\", \"items\": [\"Fused items keep their curse lines and timers.\", \"The game no longer saves while a shrine or forge holds your item.\", \"Rival drops and forges never give an item type you turned off.\", \"Busy late game fights flash less and run smoother.\", \"Many smaller fixes.\"]}]",
+        "section_count": 4,
+        "source_file": "res://game/data/patch_notes.json",
+        "source_locator": "array index 39",
+        "version": "1.0.27",
+        "note": "in-game patch_notes.json"
+      }
+    },
+    {
+      "id": "dungeonbound:patch-notes:0-1-49",
+      "game": "dungeonbound",
+      "kind": "patch-notes",
+      "slug": "0-1-49",
+      "name": "Fixes",
+      "gameVersion": "1.0.27",
+      "verifiedAt": "2026-12-07",
+      "provenance": {
+        "file": "data/patch_notes.json",
+        "row": "array index 40"
+      },
+      "sourceData": {
+        "data_id": "0.1.49",
+        "version_label": "0.1.49",
+        "date": "2026-11-01",
+        "title": "Fixes",
+        "sections": "[{\"title\": \"Co-op\", \"items\": [\"If a teammate quits mid climb, the host can continue with a bot or wait for them.\", \"While waiting for the team, BACK takes you into a shop or unused shrine again.\", \"Co-op saves are kept per team.\"]}, {\"title\": \"Changes\", \"items\": [\"Permanent gains now grow the item that made them, and count only while it is worn.\", \"Curses now take a share of a stat, at most 50% in all.\", \"Forged and fused items grow every stat a level grows.\"]}, {\"title\": \"Fixes\", \"items\": [\"Permanent Block grown in a climb now counts past the Block cap.\", \"Your swing matches the weapon in your hand.\", \"Many smaller item fixes.\"]}]",
+        "section_count": 3,
+        "source_file": "res://game/data/patch_notes.json",
+        "source_locator": "array index 40",
+        "version": "1.0.27",
+        "note": "in-game patch_notes.json"
+      }
+    },
+    {
+      "id": "dungeonbound:patch-notes:0-1-48",
+      "game": "dungeonbound",
+      "kind": "patch-notes",
+      "slug": "0-1-48",
+      "name": "Jeiku and the Rune Rework",
+      "gameVersion": "1.0.27",
+      "verifiedAt": "2026-12-07",
+      "provenance": {
+        "file": "data/patch_notes.json",
+        "row": "array index 41"
+      },
+      "sourceData": {
+        "data_id": "0.1.48",
+        "version_label": "0.1.48",
+        "date": "2026-10-30",
+        "title": "Jeiku and the Rune Rework",
+        "sections": "[{\"title\": \"New\", \"items\": [\"Runes are reworked: 36 new 2x2 runes, each powering the item that covers most of it.\", \"New roguelike hero Jeiku, a lucky gambler, with his own katanas and twelve Japanese items.\", \"Six new shields, and new Burn and Poison items.\", \"On Halloween every roguelike run takes place in the Hollow Patch, now with vampires.\", \"Your Steam friends list shows your mode, floor and hero.\", \"New Graphics Quality option, and toggles for control hints and keyword cards.\"]}, {\"title\": \"Changes\", \"items\": [\"Mirror of Echoes no longer breaks when it runs out, and each level adds a copy.\", \"Regen from the start of a battle waits until you take damage.\", \"Reacting items fire as many times as their Multicast, and pills show how often an item fires.\", \"Tooltips show grown stats and rune bonuses in their stat lines.\", \"Floor 1 opens on a vampire elite half the time.\", \"Many hero relics, shields and items reworked, and new art for many items.\"]}, {\"title\": \"Balance\", \"items\": [\"Relics are capped at 15 a climb, and the altar and Gambler's forge at 5 uses a visit.\", \"Curses after battles add 50% of the item's stats, down from 200%.\", \"Player rivals fight at their real strength, and deep Jerrys hit less hard.\", \"Terror is reworked, and Fatigue sets in after 60 seconds (was 40).\", \"Epic and legendary shields have far more Block.\"]}, {\"title\": \"Fixes\", \"items\": [\"Cursing an item again no longer multiplies its stats.\", \"Rivals from other players keep their runes and what their pieces grew.\", \"Co-op: rejoining players come back on the team's floor.\", \"259 French translation fixes.\", \"Many smaller fixes.\"]}]",
+        "section_count": 4,
+        "source_file": "res://game/data/patch_notes.json",
+        "source_locator": "array index 41",
+        "version": "1.0.27",
+        "note": "in-game patch_notes.json"
+      }
+    },
+    {
+      "id": "dungeonbound:patch-notes:0-1-47",
+      "game": "dungeonbound",
+      "kind": "patch-notes",
+      "slug": "0-1-47",
+      "name": "Fixes",
+      "gameVersion": "1.0.27",
+      "verifiedAt": "2026-12-07",
+      "provenance": {
+        "file": "data/patch_notes.json",
+        "row": "array index 42"
+      },
+      "sourceData": {
+        "data_id": "0.1.47",
+        "version_label": "0.1.47",
+        "date": "2026-10-26",
+        "title": "Fixes",
+        "sections": "[{\"title\": \"New\", \"items\": [\"The Codex has new Runes and Gems tabs, and a new CRT Strength slider is in Options.\", \"The upgrade altar and Gambler's forge can be used again for Gold in roguelike modes.\", \"The Gambler's forge has a new Affinity outcome.\"]}, {\"title\": \"Changes\", \"items\": [\"Dismantling an item now cracks and shatters it, its stats popping out.\", \"Gems now take gem slots, one per tile up to 5.\", \"The Affinity Forge also levels the item up.\", \"Timed items pop when they fire.\"]}, {\"title\": \"Balance\", \"items\": [\"Pumpkin Head and the Haunted set toned down.\", \"Roguelike heroes start with 30% more Max HP, and plain climb monsters are about 15% weaker.\", \"Staffs and wands rely less on Mana and also hit on a timer.\", \"Several items reworked, including Royal Sunstone, Riposte Ring and Loaded Dice.\"]}, {\"title\": \"Fixes\", \"items\": [\"You no longer face your own past climbs as rivals.\", \"Fixed bugs with status gems and mega forged timers. Items hit by the gem bug are restored.\", \"Co-op: the host can retry or bot a dropped player, and guests keep their item growth.\", \"Many smaller fixes.\"]}]",
+        "section_count": 4,
+        "source_file": "res://game/data/patch_notes.json",
+        "source_locator": "array index 42",
+        "version": "1.0.27",
+        "note": "in-game patch_notes.json"
+      }
+    },
+    {
+      "id": "dungeonbound:patch-notes:0-1-46",
+      "game": "dungeonbound",
+      "kind": "patch-notes",
+      "slug": "0-1-46",
+      "name": "Halloween Update",
+      "gameVersion": "1.0.27",
+      "verifiedAt": "2026-12-07",
+      "provenance": {
+        "file": "data/patch_notes.json",
+        "row": "array index 43"
+      },
+      "sourceData": {
+        "data_id": "0.1.46",
+        "version_label": "0.1.46",
+        "date": "2026-10-25",
+        "title": "Halloween Update",
+        "sections": "[{\"title\": \"Halloween\", \"items\": [\"New hero: Pumpkin Head, with his own dungeon, The Hollow Patch, and the Butcher as a second Halloween hero.\", \"A new Haunted item type with over 50 haunted items built around Terror, plus Halloween quests and a relic.\"]}, {\"title\": \"New\", \"items\": [\"Co-op for strangers: open lobbies, Find Lobby, team chat and kicking as host.\", \"30 new items, most of them timer based, and a new Affinity Forge shrine.\", \"Mythic relics, a new tier above Legendary.\", \"PvE Only climbs with a boss every second floor, and a Rival Fights option.\", \"Text Size option, a refresh rate frame limit, Steam achievements and stronger tomes.\"]}, {\"title\": \"Changes\", \"items\": [\"Climbs are won at floor 6, and from floor 4 rivals replace monsters.\", \"Level ups, blessings and item upgrades are stronger.\", \"Roguelike: Block Chance and Magic Resist are gone.\", \"Stun, Burn, Poison and Terror reworked, and many items now use timers.\", \"Campaign runs now survive quitting.\"]}, {\"title\": \"Balance\", \"items\": [\"Several heroes, items and relics buffed or toned down, and climb monsters are tougher.\"]}, {\"title\": \"Fixes\", \"items\": [\"Fixed co-op hangs and the battle view flashing.\", \"Plus many smaller fixes from your bug reports. Thank you!\"]}]",
+        "section_count": 5,
+        "source_file": "res://game/data/patch_notes.json",
+        "source_locator": "array index 43",
+        "version": "1.0.27",
+        "note": "in-game patch_notes.json"
+      }
+    }
+  ]
+}

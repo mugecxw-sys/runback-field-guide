@@ -74,7 +74,8 @@ const modes = [
   },
   {
     title: 'Climb',
-    description: 'Battle builds left by other players.',
+    description:
+      'Battle builds left by other players, matched to the strength of your board.',
     icon: Swords,
   },
 ];

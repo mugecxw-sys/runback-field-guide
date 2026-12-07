@@ -1,5 +1,5 @@
 import { gameLibraries } from '@/lib/game-catalog';
-import wikiIndex from '@/public/data/dungeonbound-index-1.0.25.json';
+import wikiIndex from '@/public/data/dungeonbound-index-1.0.27.json';
 import type { GameWikiConfig } from './game-wiki';
 
 export const dungeonbound = gameLibraries.find(
@@ -91,6 +91,10 @@ export const dungeonboundConfig: GameWikiConfig = {
             {
               label: 'Forge Guide',
               href: `${dungeonboundPaths.guides}#forge-guide`,
+            },
+            {
+              label: 'Patch 1.0.27 Changes',
+              href: `${dungeonboundPaths.guides}#patch-1-0-27`,
             },
           ],
         },

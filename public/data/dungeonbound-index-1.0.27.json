@@ -1,0 +1,462 @@
+{
+  "game": "dungeonbound",
+  "version": "1.0.0",
+  "gameVersion": "1.0.27",
+  "verifiedAt": "2026-12-07",
+  "tableCount": 31,
+  "recordCount": 12166,
+  "iconCount": 1290,
+  "iconManifest": "dungeonbound-icons-1.0.27.json",
+  "sourcePackage": {
+    "manifest": "manifest.md",
+    "completenessReport": "report/completeness_report.md",
+    "rawIncluded": false
+  },
+  "tables": [
+    {
+      "table": "abilities",
+      "kind": "abilities",
+      "label": "Abilities",
+      "file": "dungeonbound-abilities-1.0.25.json",
+      "count": 17,
+      "role": "content",
+      "sourceFiles": [
+        "data/abilities.json"
+      ],
+      "sourceHashes": {
+        "data/abilities.json": "e119a9c568fd9ab7309f1a218e30297eec3310cf454ccfe81bb5ee8abdd9ba26"
+      }
+    },
+    {
+      "table": "acts",
+      "kind": "acts",
+      "label": "Acts",
+      "file": "dungeonbound-acts-1.0.25.json",
+      "count": 5,
+      "role": "content",
+      "sourceFiles": [
+        "data/acts.json"
+      ],
+      "sourceHashes": {
+        "data/acts.json": "2e27b788a3e4594076f818bb204ecb0145c4688ba13d508e77b2aa41923230d1"
+      }
+    },
+    {
+      "table": "champions",
+      "kind": "champions",
+      "label": "Champions",
+      "file": "dungeonbound-champions-1.0.25.json",
+      "count": 6,
+      "role": "content",
+      "sourceFiles": [
+        "data/champions.json"
+      ],
+      "sourceHashes": {
+        "data/champions.json": "ec306510eab18c6ca7010b647e2b81ef644de4da56bf604aff6333b8dc4381f2"
+      }
+    },
+    {
+      "table": "characters",
+      "kind": "characters",
+      "label": "Campaign Characters",
+      "file": "dungeonbound-characters-1.0.25.json",
+      "count": 102,
+      "role": "content",
+      "sourceFiles": [
+        "data/characters.json"
+      ],
+      "sourceHashes": {
+        "data/characters.json": "34bf6a79422e8ffa181330120e65cae09059f1c33a43fe065fd2e5ea70c80baa"
+      }
+    },
+    {
+      "table": "classes",
+      "kind": "classes",
+      "label": "Classes",
+      "file": "dungeonbound-classes-1.0.25.json",
+      "count": 9,
+      "role": "content",
+      "sourceFiles": [
+        "data/classes.json"
+      ],
+      "sourceHashes": {
+        "data/classes.json": "eab8c55a693460f9dd57908e720fbfb4a0f144b8dcfb360395f824aa4440d2e1"
+      }
+    },
+    {
+      "table": "drop_rarity_odds",
+      "kind": "drop-rarity-odds",
+      "label": "Drop Rarity Odds",
+      "file": "dungeonbound-drop-rarity-odds-1.0.25.json",
+      "count": 6,
+      "role": "support",
+      "sourceFiles": [
+        "data/drop_rarity_odds.json"
+      ],
+      "sourceHashes": {
+        "data/drop_rarity_odds.json": "f7442e03360be2e9254776a5de20752a018eeac8df7ec7ee8f6009ff546d999a"
+      }
+    },
+    {
+      "table": "drop_rules",
+      "kind": "drop-rules",
+      "label": "Drop Rules",
+      "file": "dungeonbound-drop-rules-1.0.25.json",
+      "count": 24,
+      "role": "support",
+      "sourceFiles": [
+        "data/drop_rules.json"
+      ],
+      "sourceHashes": {
+        "data/drop_rules.json": "fdc0cda3c2a8e5848923089333b4497638f4f3c8b3c6ee3ddd385c5658d2420a"
+      }
+    },
+    {
+      "table": "dungeons",
+      "kind": "dungeons",
+      "label": "Dungeons",
+      "file": "dungeonbound-dungeons-1.0.25.json",
+      "count": 8,
+      "role": "content",
+      "sourceFiles": [
+        "data/dungeons.json"
+      ],
+      "sourceHashes": {
+        "data/dungeons.json": "eadffb1e493177ebbe08a6ae8ca7f4c60b4d381da3b7be95fb8805d456557255"
+      }
+    },
+    {
+      "table": "encounters",
+      "kind": "encounters",
+      "label": "Encounters",
+      "file": "dungeonbound-encounters-1.0.25.json",
+      "count": 6,
+      "role": "content",
+      "sourceFiles": [
+        "data/encounters.json"
+      ],
+      "sourceHashes": {
+        "data/encounters.json": "c856492933d3a51438a3a5d5c42925e93c41f53c11faae8c4a39ab16cb570267"
+      }
+    },
+    {
+      "table": "enemies",
+      "kind": "enemies",
+      "label": "Enemies",
+      "file": "dungeonbound-enemies-1.0.27.json",
+      "count": 320,
+      "role": "content",
+      "sourceFiles": [
+        "data/enemies.json"
+      ],
+      "sourceHashes": {
+        "data/enemies.json": "54463e7c7133dcff9eec9fdd1d86ec42c196947c53f19dc2b9bafa118b327c3e"
+      }
+    },
+    {
+      "table": "enemy_templates",
+      "kind": "enemy-templates",
+      "label": "Enemy Templates",
+      "file": "dungeonbound-enemy-templates-1.0.25.json",
+      "count": 154,
+      "role": "support",
+      "sourceFiles": [
+        "data/enemy_templates.json"
+      ],
+      "sourceHashes": {
+        "data/enemy_templates.json": "2cd3a3875b3aad9f0165607f4b9f4aa9744c47a7c5dad3aa3c10c48bde3b4f83"
+      }
+    },
+    {
+      "table": "formulas",
+      "kind": "formulas",
+      "label": "Combat Formulas",
+      "file": "dungeonbound-formulas-1.0.25.json",
+      "count": 30,
+      "role": "support",
+      "sourceFiles": [
+        "data/formulas.json"
+      ],
+      "sourceHashes": {
+        "data/formulas.json": "ee82595d427f5d8131c86939fae792efa5b5f269a20420c219378d2bf5b40a81"
+      }
+    },
+    {
+      "table": "item_descriptions",
+      "kind": "item-descriptions",
+      "label": "Item Descriptions",
+      "file": "dungeonbound-item-descriptions-1.0.25.json",
+      "count": 766,
+      "role": "support",
+      "sourceFiles": [
+        "data/item_descriptions.json"
+      ],
+      "sourceHashes": {
+        "data/item_descriptions.json": "907ac1d25ebe80588dabd5fef521ac8cea0e7aef3c60242ecbab7b01112a3950"
+      }
+    },
+    {
+      "table": "item_packs",
+      "kind": "item-packs",
+      "label": "Item Packs",
+      "file": "dungeonbound-item-packs-1.0.25.json",
+      "count": 6,
+      "role": "content",
+      "sourceFiles": [
+        "data/item_packs.json"
+      ],
+      "sourceHashes": {
+        "data/item_packs.json": "25b994096363aed6483d7a8baa898b01948f29d2e7167808a28ccb70876080f7"
+      }
+    },
+    {
+      "table": "item_sources",
+      "kind": "item-sources",
+      "label": "Item Sources",
+      "file": "dungeonbound-item-sources-1.0.25.json",
+      "count": 1853,
+      "role": "support",
+      "sourceFiles": [
+        "data/item_sources.json"
+      ],
+      "sourceHashes": {
+        "data/item_sources.json": "095680c8bf939ecba79073248682c8bf7cbc353f6615fbfc6c34841e248121f5"
+      }
+    },
+    {
+      "table": "item_text_templates",
+      "kind": "item-text-templates",
+      "label": "Item Text Templates",
+      "file": "dungeonbound-item-text-templates-1.0.27.json",
+      "count": 128,
+      "role": "support",
+      "sourceFiles": [
+        "data/item_text_templates.json"
+      ],
+      "sourceHashes": {
+        "data/item_text_templates.json": "698ddc5e299b06ada33f749870e13895cad0d84616fbd1523222e799cea33005"
+      }
+    },
+    {
+      "table": "items",
+      "kind": "items",
+      "label": "Items",
+      "file": "dungeonbound-items-1.0.27.json",
+      "count": 766,
+      "role": "content",
+      "sourceFiles": [
+        "data/items.json",
+        "data/item_descriptions.json",
+        "data/item_sources.json"
+      ],
+      "sourceHashes": {
+        "data/items.json": "7c8477bb7a3caec785f0c21cd4770ff6b9377a13dbe11dca8ae35ebfd4b98a09",
+        "data/item_descriptions.json": "907ac1d25ebe80588dabd5fef521ac8cea0e7aef3c60242ecbab7b01112a3950",
+        "data/item_sources.json": "095680c8bf939ecba79073248682c8bf7cbc353f6615fbfc6c34841e248121f5"
+      }
+    },
+    {
+      "table": "localization",
+      "kind": "localization",
+      "label": "Localization",
+      "file": "dungeonbound-localization-1.0.27.json",
+      "count": 6973,
+      "role": "support",
+      "sourceFiles": [
+        "data/localization.json"
+      ],
+      "sourceHashes": {
+        "data/localization.json": "56382d85679432e60198aeb383988ece25a9b92da6d4eef5a9521373ddc489ad",
+        "localization/localization.json": "b6ad2773f24631a20fb40a1af8c7b875683c19dc2612bbf85913e9a17f3cf6d6"
+      }
+    },
+    {
+      "table": "name_tags",
+      "kind": "name-tags",
+      "label": "Name Tags",
+      "file": "dungeonbound-name-tags-1.0.27.json",
+      "count": 44,
+      "role": "content",
+      "sourceFiles": [
+        "data/name_tags.json"
+      ],
+      "sourceHashes": {
+        "data/name_tags.json": "72af80ce95a078f951eaeb25c781974977992837aad023964fc33de1867bc754"
+      }
+    },
+    {
+      "table": "patch_notes",
+      "kind": "patch-notes",
+      "label": "Patch Notes",
+      "file": "dungeonbound-patch-notes-1.0.27.json",
+      "count": 44,
+      "role": "content",
+      "sourceFiles": [
+        "data/patch_notes.json"
+      ],
+      "sourceHashes": {
+        "data/patch_notes.json": "b95178827ac4ab5545f99dfff899e2efd4bd471993768f1d580bcc2ca6ad49be"
+      }
+    },
+    {
+      "table": "quests",
+      "kind": "quests",
+      "label": "Quests",
+      "file": "dungeonbound-quests-1.0.25.json",
+      "count": 28,
+      "role": "content",
+      "sourceFiles": [
+        "data/quests.json"
+      ],
+      "sourceHashes": {
+        "data/quests.json": "ebcc35fbd0d44647262954c5fafef987d9c1acce8064742c5d7fed9496adf602"
+      }
+    },
+    {
+      "table": "races",
+      "kind": "races",
+      "label": "Races",
+      "file": "dungeonbound-races-1.0.25.json",
+      "count": 10,
+      "role": "content",
+      "sourceFiles": [
+        "data/races.json"
+      ],
+      "sourceHashes": {
+        "data/races.json": "29b8c538107b93c8e2eefc6c37387259fd265b793cb82440769819ca60ad7f6b"
+      }
+    },
+    {
+      "table": "relics",
+      "kind": "relics",
+      "label": "Relics",
+      "file": "dungeonbound-relics-1.0.25.json",
+      "count": 142,
+      "role": "content",
+      "sourceFiles": [
+        "data/relics.json"
+      ],
+      "sourceHashes": {
+        "data/relics.json": "8b2454c6d74829119da9a9880a1001a0ef78ea8ceb8da5e2c26b1b082289e9f3"
+      }
+    },
+    {
+      "table": "roguelite_characters",
+      "kind": "roguelite-characters",
+      "label": "Roguelite Heroes",
+      "file": "dungeonbound-roguelite-characters-1.0.27.json",
+      "count": 43,
+      "role": "content",
+      "sourceFiles": [
+        "data/roguelite_characters.json"
+      ],
+      "sourceHashes": {
+        "data/roguelite_characters.json": "5eb0da07f35c38ddbc35d58502bd0aab41a1a2bfae5104eeb542b26c7b9ab44c"
+      }
+    },
+    {
+      "table": "roguelite_quests",
+      "kind": "roguelite-quests",
+      "label": "Roguelite Quests",
+      "file": "dungeonbound-roguelite-quests-1.0.25.json",
+      "count": 77,
+      "role": "content",
+      "sourceFiles": [
+        "data/roguelite_quests.json"
+      ],
+      "sourceHashes": {
+        "data/roguelite_quests.json": "eedd345248be892f9c349d6c88ee822a3a73be9f136788cec5d2c981a36a4ac4"
+      }
+    },
+    {
+      "table": "set_bonuses",
+      "kind": "set-bonuses",
+      "label": "Set Bonuses",
+      "file": "dungeonbound-set-bonuses-1.0.25.json",
+      "count": 17,
+      "role": "support",
+      "sourceFiles": [
+        "data/set_bonuses.json"
+      ],
+      "sourceHashes": {
+        "data/set_bonuses.json": "e65d10e7dc7f173f0e963e97a34c00d53012dd4582949caadf1add405f870c8a"
+      }
+    },
+    {
+      "table": "skill_tree_nodes",
+      "kind": "skill-tree-nodes",
+      "label": "Skill Tree Nodes",
+      "file": "dungeonbound-skill-tree-nodes-1.0.25.json",
+      "count": 504,
+      "role": "content",
+      "sourceFiles": [
+        "data/skill_tree_nodes.json"
+      ],
+      "sourceHashes": {
+        "data/skill_tree_nodes.json": "20d880cf63d034eec129338c06516dc46f537286dde6a1f39ffcb56327c3d0be"
+      }
+    },
+    {
+      "table": "status_effects",
+      "kind": "status-effects",
+      "label": "Status Effects",
+      "file": "dungeonbound-status-effects-1.0.25.json",
+      "count": 15,
+      "role": "content",
+      "sourceFiles": [
+        "data/status_effects.json"
+      ],
+      "sourceHashes": {
+        "data/status_effects.json": "490cbb4fe740d37ffb0546aec2c035c393143b72f68e2307fab5895940770de1"
+      }
+    },
+    {
+      "table": "story_shots",
+      "kind": "story-shots",
+      "label": "Story Shots",
+      "file": "dungeonbound-story-shots-1.0.25.json",
+      "count": 19,
+      "role": "support",
+      "sourceFiles": [
+        "data/story_shots.json"
+      ],
+      "sourceHashes": {
+        "data/story_shots.json": "bac9c1e22f08bf8ef89ba2e86f9ac75074efad3055eabf7fe318d340bfeed803"
+      }
+    },
+    {
+      "table": "tomes",
+      "kind": "tomes",
+      "label": "Tomes",
+      "file": "dungeonbound-tomes-1.0.25.json",
+      "count": 10,
+      "role": "content",
+      "sourceFiles": [
+        "data/tomes.json"
+      ],
+      "sourceHashes": {
+        "data/tomes.json": "d96031dc48f9e3d6450a7a390e379e9bc6ecf702b398952c1deac7add12a6f9a"
+      }
+    },
+    {
+      "table": "traits",
+      "kind": "traits",
+      "label": "Traits",
+      "file": "dungeonbound-traits-1.0.25.json",
+      "count": 34,
+      "role": "content",
+      "sourceFiles": [
+        "data/traits.json"
+      ],
+      "sourceHashes": {
+        "data/traits.json": "2edff8d6e06dce1eaaf3fa4e3943ef91efe9ff6ebb785c96fb68fd5f1cc8ffed"
+      }
+    }
+  ],
+  "notes": [
+    "Every source table is a full export for the listed game version.",
+    "sourceData retains parsed source fields; redundant raw_fields JSON strings are omitted.",
+    "Items include linked descriptions and all item acquisition rows; the original tables are also exported separately.",
+    "Icons use extracted asset mappings and supplemental Wiki images matched by data ID. Wiki badges are marked separately from game art."
+  ]
+}

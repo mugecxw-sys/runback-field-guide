@@ -1,0 +1,2549 @@
+{
+  "game": "dungeonbound",
+  "kind": "roguelite-characters",
+  "label": "Roguelite Heroes",
+  "version": "1.0.0",
+  "gameVersion": "1.0.27",
+  "verifiedAt": "2026-12-07",
+  "count": 43,
+  "statLabels": {},
+  "sourceFiles": [
+    "data/roguelite_characters.json"
+  ],
+  "role": "content",
+  "entities": [
+    {
+      "id": "dungeonbound:roguelite-characters:flame-knight",
+      "game": "dungeonbound",
+      "kind": "roguelite-characters",
+      "slug": "flame-knight",
+      "name": "Flame Knight",
+      "gameVersion": "1.0.27",
+      "verifiedAt": "2026-12-07",
+      "provenance": {
+        "file": "data/roguelite_characters.json",
+        "row": "array index 0"
+      },
+      "sourceData": {
+        "data_id": "flame_knight",
+        "name_en": "Flame Knight",
+        "name_zh": "火焰骑士",
+        "icon_id": "res://sprites/characters/The Black Hand F.png",
+        "id": "flame_knight",
+        "retired": true,
+        "display_name": "Flame Knight",
+        "description": "A crusader wreathed in embers.",
+        "base": {
+          "max_hp": 444,
+          "atk": 16,
+          "armor": 6,
+          "speed": 10,
+          "magic_resist": 0.1,
+          "block_chance": 0.3
+        },
+        "start_gold": 240,
+        "affinity_tags": [
+          "fire",
+          "metal"
+        ],
+        "start_relics": [
+          "forge_ember"
+        ],
+        "portrait": "res://sprites/characters/The Black Hand F.png",
+        "frame_position": [
+          -41,
+          -6
+        ],
+        "frame_size": 300,
+        "start_items": [
+          "ember_signet"
+        ],
+        "value_parsed": null,
+        "unit": null,
+        "scale": 1,
+        "source_file": "res://game/data/roguelite_characters.json",
+        "source_locator": "array index 0",
+        "version": "1.0.27",
+        "note": "start_items / start_relics reference items and relics by id"
+      },
+      "nameZh": "火焰骑士",
+      "iconId": "res://sprites/characters/The Black Hand F.png",
+      "icon": "/images/games/dungeonbound/icons/sprites__characters__The__Black__Hand__F.webp",
+      "description": "A crusader wreathed in embers."
+    },
+    {
+      "id": "dungeonbound:roguelite-characters:fire-angel",
+      "game": "dungeonbound",
+      "kind": "roguelite-characters",
+      "slug": "fire-angel",
+      "name": "Fire Angel",
+      "gameVersion": "1.0.27",
+      "verifiedAt": "2026-12-07",
+      "provenance": {
+        "file": "data/roguelite_characters.json",
+        "row": "array index 1"
+      },
+      "sourceData": {
+        "data_id": "fire_angel",
+        "name_en": "Fire Angel",
+        "name_zh": "火焰天使",
+        "icon_id": "res://sprites/characters/Angel.png",
+        "id": "fire_angel",
+        "display_name": "Fire Angel",
+        "description": "A radiant zealot who burns foes with holy fire.",
+        "base": {
+          "max_hp": 412,
+          "atk": 14,
+          "armor": 0,
+          "speed": 11,
+          "dmg_type": "magic",
+          "block_chance": 0.2
+        },
+        "start_gold": 200,
+        "affinity_tags": [
+          "holy",
+          "fire"
+        ],
+        "start_relics": [
+          "sacred_flame"
+        ],
+        "portrait": "res://sprites/characters/Angel.png",
+        "frame_position": [
+          -41,
+          -6
+        ],
+        "frame_size": 300,
+        "start_items": [
+          "halo_cinder"
+        ],
+        "value_parsed": null,
+        "unit": null,
+        "scale": 1,
+        "source_file": "res://game/data/roguelite_characters.json",
+        "source_locator": "array index 1",
+        "version": "1.0.27",
+        "note": "start_items / start_relics reference items and relics by id"
+      },
+      "nameZh": "火焰天使",
+      "iconId": "res://sprites/characters/Angel.png",
+      "icon": "/images/games/dungeonbound/icons/sprites__characters__Angel.webp",
+      "description": "A radiant zealot who burns foes with holy fire."
+    },
+    {
+      "id": "dungeonbound:roguelite-characters:gutter-rat",
+      "game": "dungeonbound",
+      "kind": "roguelite-characters",
+      "slug": "gutter-rat",
+      "name": "Thief",
+      "gameVersion": "1.0.27",
+      "verifiedAt": "2026-12-07",
+      "provenance": {
+        "file": "data/roguelite_characters.json",
+        "row": "array index 2"
+      },
+      "sourceData": {
+        "data_id": "gutter_rat",
+        "name_en": "Thief",
+        "name_zh": "窃贼",
+        "icon_id": "res://sprites/characters/Thief G.png",
+        "id": "gutter_rat",
+        "display_name": "Thief",
+        "description": "A sewer-born survivor who scrapes up gold everywhere.",
+        "base": {
+          "max_hp": 378,
+          "atk": 14,
+          "armor": 0,
+          "speed": 13,
+          "magic_resist": 0.1,
+          "block_chance": 0.15
+        },
+        "start_gold": 320,
+        "affinity_tags": [
+          "poison",
+          "arcane"
+        ],
+        "start_relics": [
+          "gutter_purse"
+        ],
+        "portrait": "res://sprites/characters/Thief G.png",
+        "frame_position": [
+          -41,
+          -6
+        ],
+        "frame_size": 300,
+        "start_items": [
+          "midas_coin"
+        ],
+        "value_parsed": null,
+        "unit": null,
+        "scale": 1,
+        "source_file": "res://game/data/roguelite_characters.json",
+        "source_locator": "array index 2",
+        "version": "1.0.27",
+        "note": "start_items / start_relics reference items and relics by id"
+      },
+      "nameZh": "窃贼",
+      "iconId": "res://sprites/characters/Thief G.png",
+      "icon": "/images/games/dungeonbound/icons/sprites__characters__Thief__G.webp",
+      "description": "A sewer-born survivor who scrapes up gold everywhere."
+    },
+    {
+      "id": "dungeonbound:roguelite-characters:stormcaller",
+      "game": "dungeonbound",
+      "kind": "roguelite-characters",
+      "slug": "stormcaller",
+      "name": "Stormcaller",
+      "gameVersion": "1.0.27",
+      "verifiedAt": "2026-12-07",
+      "provenance": {
+        "file": "data/roguelite_characters.json",
+        "row": "array index 3"
+      },
+      "sourceData": {
+        "data_id": "stormcaller",
+        "name_en": "Stormcaller",
+        "name_zh": "唤雷者",
+        "icon_id": "res://sprites/characters/Sorceress.png",
+        "id": "stormcaller",
+        "retired": true,
+        "display_name": "Stormcaller",
+        "description": "A conduit for the storm. Every strike lands as raw lightning.",
+        "base": {
+          "max_hp": 412,
+          "atk": 15,
+          "armor": 0,
+          "speed": 12,
+          "dmg_type": "magic",
+          "block_chance": 0.2
+        },
+        "start_gold": 180,
+        "affinity_tags": [
+          "lightning",
+          "arcane"
+        ],
+        "start_relics": [
+          "storm_feather"
+        ],
+        "portrait": "res://sprites/characters/Sorceress.png",
+        "frame_position": [
+          -41,
+          -6
+        ],
+        "frame_size": 300,
+        "start_items": [
+          "storm_bead"
+        ],
+        "value_parsed": null,
+        "unit": null,
+        "scale": 1,
+        "source_file": "res://game/data/roguelite_characters.json",
+        "source_locator": "array index 3",
+        "version": "1.0.27",
+        "note": "start_items / start_relics reference items and relics by id"
+      },
+      "nameZh": "唤雷者",
+      "iconId": "res://sprites/characters/Sorceress.png",
+      "icon": "/images/games/dungeonbound/icons/sprites__characters__Sorceress.webp",
+      "description": "A conduit for the storm. Every strike lands as raw lightning."
+    },
+    {
+      "id": "dungeonbound:roguelite-characters:gravewarden",
+      "game": "dungeonbound",
+      "kind": "roguelite-characters",
+      "slug": "gravewarden",
+      "name": "Gravewarden",
+      "gameVersion": "1.0.27",
+      "verifiedAt": "2026-12-07",
+      "provenance": {
+        "file": "data/roguelite_characters.json",
+        "row": "array index 4"
+      },
+      "sourceData": {
+        "data_id": "gravewarden",
+        "name_en": "Gravewarden",
+        "name_zh": "守墓人",
+        "icon_id": "res://sprites/characters/High Necromancer.png",
+        "id": "gravewarden",
+        "retired": true,
+        "display_name": "Gravewarden",
+        "description": "A keeper of the cold below who kills with the grave's chill.",
+        "base": {
+          "max_hp": 492,
+          "atk": 9,
+          "armor": 9,
+          "speed": 8,
+          "dmg_type": "magic",
+          "block_chance": 0.3
+        },
+        "start_gold": 220,
+        "affinity_tags": [
+          "undead",
+          "frost"
+        ],
+        "start_relics": [
+          "heartstone"
+        ],
+        "portrait": "res://sprites/characters/High Necromancer.png",
+        "frame_position": [
+          -41,
+          -6
+        ],
+        "frame_size": 300,
+        "start_items": [
+          "gravefrost_locket"
+        ],
+        "value_parsed": null,
+        "unit": null,
+        "scale": 1,
+        "source_file": "res://game/data/roguelite_characters.json",
+        "source_locator": "array index 4",
+        "version": "1.0.27",
+        "note": "start_items / start_relics reference items and relics by id"
+      },
+      "nameZh": "守墓人",
+      "iconId": "res://sprites/characters/High Necromancer.png",
+      "icon": "/images/games/dungeonbound/icons/sprites__characters__High__Necromancer.webp",
+      "description": "A keeper of the cold below who kills with the grave's chill."
+    },
+    {
+      "id": "dungeonbound:roguelite-characters:wildheart",
+      "game": "dungeonbound",
+      "kind": "roguelite-characters",
+      "slug": "wildheart",
+      "name": "Wildheart",
+      "gameVersion": "1.0.27",
+      "verifiedAt": "2026-12-07",
+      "provenance": {
+        "file": "data/roguelite_characters.json",
+        "row": "array index 5"
+      },
+      "sourceData": {
+        "data_id": "wildheart",
+        "name_en": "Wildheart",
+        "name_zh": "狂野之心",
+        "icon_id": "res://sprites/characters/City Elf A.png",
+        "id": "wildheart",
+        "retired": true,
+        "display_name": "Wildheart",
+        "description": "A druid of tooth and thorn.",
+        "base": {
+          "max_hp": 398,
+          "atk": 16,
+          "armor": 3,
+          "speed": 11,
+          "magic_resist": 0.1,
+          "block_chance": 0.25
+        },
+        "start_gold": 260,
+        "affinity_tags": [
+          "earth",
+          "beast"
+        ],
+        "start_relics": [
+          "bulwark_stone"
+        ],
+        "portrait": "res://sprites/characters/City Elf A.png",
+        "frame_position": [
+          -41,
+          -6
+        ],
+        "frame_size": 300,
+        "start_items": [
+          "wildroot_fang"
+        ],
+        "value_parsed": null,
+        "unit": null,
+        "scale": 1,
+        "source_file": "res://game/data/roguelite_characters.json",
+        "source_locator": "array index 5",
+        "version": "1.0.27",
+        "note": "start_items / start_relics reference items and relics by id"
+      },
+      "nameZh": "狂野之心",
+      "iconId": "res://sprites/characters/City Elf A.png",
+      "icon": "/images/games/dungeonbound/icons/sprites__characters__City__Elf__A.webp",
+      "description": "A druid of tooth and thorn."
+    },
+    {
+      "id": "dungeonbound:roguelite-characters:gale-dancer",
+      "game": "dungeonbound",
+      "kind": "roguelite-characters",
+      "slug": "gale-dancer",
+      "name": "Gale Dancer",
+      "gameVersion": "1.0.27",
+      "verifiedAt": "2026-12-07",
+      "provenance": {
+        "file": "data/roguelite_characters.json",
+        "row": "array index 6"
+      },
+      "sourceData": {
+        "data_id": "gale_dancer",
+        "name_en": "Gale Dancer",
+        "name_zh": "疾风舞者",
+        "icon_id": "res://sprites/characters/Fuujin.png",
+        "id": "gale_dancer",
+        "retired": true,
+        "display_name": "Gale Dancer",
+        "description": "A duelist who fights on the wind.",
+        "base": {
+          "max_hp": 378,
+          "atk": 18,
+          "armor": 0,
+          "speed": 14,
+          "magic_resist": 0.1,
+          "block_chance": 0.15
+        },
+        "start_gold": 220,
+        "affinity_tags": [
+          "wind",
+          "beast"
+        ],
+        "start_relics": [
+          "gale_silk"
+        ],
+        "portrait": "res://sprites/characters/Fuujin.png",
+        "frame_position": [
+          -41,
+          -6
+        ],
+        "frame_size": 300,
+        "start_items": [
+          "zephyr_ribbon"
+        ],
+        "value_parsed": null,
+        "unit": null,
+        "scale": 1,
+        "source_file": "res://game/data/roguelite_characters.json",
+        "source_locator": "array index 6",
+        "version": "1.0.27",
+        "note": "start_items / start_relics reference items and relics by id"
+      },
+      "nameZh": "疾风舞者",
+      "iconId": "res://sprites/characters/Fuujin.png",
+      "icon": "/images/games/dungeonbound/icons/sprites__characters__Fuujin.webp",
+      "description": "A duelist who fights on the wind."
+    },
+    {
+      "id": "dungeonbound:roguelite-characters:blood-countess",
+      "game": "dungeonbound",
+      "kind": "roguelite-characters",
+      "slug": "blood-countess",
+      "name": "Blood Countess",
+      "gameVersion": "1.0.27",
+      "verifiedAt": "2026-12-07",
+      "provenance": {
+        "file": "data/roguelite_characters.json",
+        "row": "array index 7"
+      },
+      "sourceData": {
+        "data_id": "blood_countess",
+        "name_en": "Blood Countess",
+        "name_zh": "血腥女伯爵",
+        "icon_id": "res://sprites/characters/Dark Priestess.png",
+        "id": "blood_countess",
+        "retired": true,
+        "display_name": "Blood Countess",
+        "description": "A noble who feeds on the fight.",
+        "base": {
+          "max_hp": 412,
+          "atk": 15,
+          "armor": 2,
+          "speed": 10,
+          "magic_resist": 0.1,
+          "block_chance": 0.2
+        },
+        "start_gold": 200,
+        "affinity_tags": [
+          "vampiric",
+          "arcane"
+        ],
+        "start_relics": [
+          "blood_chalice"
+        ],
+        "portrait": "res://sprites/characters/Dark Priestess.png",
+        "frame_position": [
+          -41,
+          -6
+        ],
+        "frame_size": 300,
+        "start_items": [
+          "countess_goblet"
+        ],
+        "value_parsed": null,
+        "unit": null,
+        "scale": 1,
+        "source_file": "res://game/data/roguelite_characters.json",
+        "source_locator": "array index 7",
+        "version": "1.0.27",
+        "note": "start_items / start_relics reference items and relics by id"
+      },
+      "nameZh": "血腥女伯爵",
+      "iconId": "res://sprites/characters/Dark Priestess.png",
+      "icon": "/images/games/dungeonbound/icons/sprites__characters__Dark__Priestess.webp",
+      "description": "A noble who feeds on the fight."
+    },
+    {
+      "id": "dungeonbound:roguelite-characters:wyrmblood",
+      "game": "dungeonbound",
+      "kind": "roguelite-characters",
+      "slug": "wyrmblood",
+      "name": "Wyrmblood",
+      "gameVersion": "1.0.27",
+      "verifiedAt": "2026-12-07",
+      "provenance": {
+        "file": "data/roguelite_characters.json",
+        "row": "array index 8"
+      },
+      "sourceData": {
+        "data_id": "wyrmblood",
+        "name_en": "Wyrmblood",
+        "name_zh": "龙血",
+        "icon_id": "res://sprites/characters/Dragoon.png",
+        "id": "wyrmblood",
+        "display_name": "Wyrmblood",
+        "description": "A half-dragon with a furnace heart.",
+        "base": {
+          "max_hp": 474,
+          "atk": 17,
+          "armor": 4,
+          "speed": 10,
+          "magic_resist": 0.1,
+          "block_chance": 0.25
+        },
+        "start_gold": 220,
+        "affinity_tags": [
+          "dragon",
+          "fire"
+        ],
+        "start_relics": [
+          "wyrm_ember"
+        ],
+        "portrait": "res://sprites/characters/Dragoon.png",
+        "frame_position": [
+          -41,
+          -6
+        ],
+        "frame_size": 300,
+        "start_items": [
+          "wyrm_scale"
+        ],
+        "value_parsed": null,
+        "unit": null,
+        "scale": 1,
+        "source_file": "res://game/data/roguelite_characters.json",
+        "source_locator": "array index 8",
+        "version": "1.0.27",
+        "note": "start_items / start_relics reference items and relics by id"
+      },
+      "nameZh": "龙血",
+      "iconId": "res://sprites/characters/Dragoon.png",
+      "icon": "/images/games/dungeonbound/icons/sprites__characters__Dragoon.webp",
+      "description": "A half-dragon with a furnace heart."
+    },
+    {
+      "id": "dungeonbound:roguelite-characters:ironclad",
+      "game": "dungeonbound",
+      "kind": "roguelite-characters",
+      "slug": "ironclad",
+      "name": "Ironclad",
+      "gameVersion": "1.0.27",
+      "verifiedAt": "2026-12-07",
+      "provenance": {
+        "file": "data/roguelite_characters.json",
+        "row": "array index 9"
+      },
+      "sourceData": {
+        "data_id": "ironclad",
+        "name_en": "Ironclad",
+        "name_zh": "铁甲战士",
+        "icon_id": "res://sprites/characters/Paladin.png",
+        "id": "ironclad",
+        "retired": true,
+        "display_name": "Ironclad",
+        "description": "A living bulwark of plate and stone.",
+        "base": {
+          "max_hp": 498,
+          "atk": 11,
+          "armor": 12,
+          "speed": 9,
+          "magic_resist": 0.1,
+          "block_chance": 0.35
+        },
+        "start_gold": 240,
+        "affinity_tags": [
+          "metal",
+          "earth"
+        ],
+        "start_relics": [
+          "iron_spikes"
+        ],
+        "portrait": "res://sprites/characters/Paladin.png",
+        "frame_position": [
+          -41,
+          -6
+        ],
+        "frame_size": 300,
+        "start_items": [
+          "rivet_plate"
+        ],
+        "value_parsed": null,
+        "unit": null,
+        "scale": 1,
+        "source_file": "res://game/data/roguelite_characters.json",
+        "source_locator": "array index 9",
+        "version": "1.0.27",
+        "note": "start_items / start_relics reference items and relics by id"
+      },
+      "nameZh": "铁甲战士",
+      "iconId": "res://sprites/characters/Paladin.png",
+      "icon": "/images/games/dungeonbound/icons/sprites__characters__Paladin.webp",
+      "description": "A living bulwark of plate and stone."
+    },
+    {
+      "id": "dungeonbound:roguelite-characters:relic-hunter",
+      "game": "dungeonbound",
+      "kind": "roguelite-characters",
+      "slug": "relic-hunter",
+      "name": "Relic Hunter",
+      "gameVersion": "1.0.27",
+      "verifiedAt": "2026-12-07",
+      "provenance": {
+        "file": "data/roguelite_characters.json",
+        "row": "array index 10"
+      },
+      "sourceData": {
+        "data_id": "relic_hunter",
+        "name_en": "Relic Hunter",
+        "name_zh": "遗物猎人",
+        "icon_id": "res://sprites/characters/Sword Thief D.png",
+        "id": "relic_hunter",
+        "display_name": "Relic Hunter",
+        "description": "A treasure seeker with a blessed compass.",
+        "base": {
+          "max_hp": 440,
+          "atk": 15,
+          "armor": 3,
+          "speed": 11,
+          "magic_resist": 0.1,
+          "block_chance": 0.2
+        },
+        "start_gold": 250,
+        "affinity_tags": [
+          "neutral",
+          "arcane"
+        ],
+        "start_relics": [
+          "hunters_map"
+        ],
+        "portrait": "res://sprites/characters/Sword Thief D.png",
+        "frame_position": [
+          -41,
+          -6
+        ],
+        "frame_size": 300,
+        "start_items": [
+          "hunters_lens"
+        ],
+        "value_parsed": null,
+        "unit": null,
+        "scale": 1,
+        "source_file": "res://game/data/roguelite_characters.json",
+        "source_locator": "array index 10",
+        "version": "1.0.27",
+        "note": "start_items / start_relics reference items and relics by id"
+      },
+      "nameZh": "遗物猎人",
+      "iconId": "res://sprites/characters/Sword Thief D.png",
+      "icon": "/images/games/dungeonbound/icons/sprites__characters__Sword__Thief__D.webp",
+      "description": "A treasure seeker with a blessed compass."
+    },
+    {
+      "id": "dungeonbound:roguelite-characters:revenant",
+      "game": "dungeonbound",
+      "kind": "roguelite-characters",
+      "slug": "revenant",
+      "name": "Revenant",
+      "gameVersion": "1.0.27",
+      "verifiedAt": "2026-12-07",
+      "provenance": {
+        "file": "data/roguelite_characters.json",
+        "row": "array index 11"
+      },
+      "sourceData": {
+        "data_id": "revenant",
+        "name_en": "Revenant",
+        "name_zh": "亡魂",
+        "icon_id": "res://sprites/characters/Undead Gladiator.png",
+        "id": "revenant",
+        "retired": true,
+        "display_name": "Revenant",
+        "description": "A corpse that refused the grave.",
+        "base": {
+          "max_hp": 452,
+          "atk": 16,
+          "armor": 4,
+          "speed": 10,
+          "magic_resist": 0.1,
+          "block_chance": 0.25
+        },
+        "start_gold": 200,
+        "affinity_tags": [
+          "undead",
+          "poison"
+        ],
+        "start_relics": [
+          "undying_heart"
+        ],
+        "portrait": "res://sprites/characters/Undead Gladiator.png",
+        "frame_position": [
+          -41,
+          -6
+        ],
+        "frame_size": 300,
+        "start_items": [
+          "grave_knuckle"
+        ],
+        "value_parsed": null,
+        "unit": null,
+        "scale": 1,
+        "source_file": "res://game/data/roguelite_characters.json",
+        "source_locator": "array index 11",
+        "version": "1.0.27",
+        "note": "start_items / start_relics reference items and relics by id"
+      },
+      "nameZh": "亡魂",
+      "iconId": "res://sprites/characters/Undead Gladiator.png",
+      "icon": "/images/games/dungeonbound/icons/sprites__characters__Undead__Gladiator.webp",
+      "description": "A corpse that refused the grave."
+    },
+    {
+      "id": "dungeonbound:roguelite-characters:rl-warrior",
+      "game": "dungeonbound",
+      "kind": "roguelite-characters",
+      "slug": "rl-warrior",
+      "name": "Sol Knight",
+      "gameVersion": "1.0.27",
+      "verifiedAt": "2026-12-07",
+      "provenance": {
+        "file": "data/roguelite_characters.json",
+        "row": "array index 12"
+      },
+      "sourceData": {
+        "data_id": "rl_warrior",
+        "name_en": "Sol Knight",
+        "name_zh": "太阳骑士",
+        "icon_id": "res://sprites/characters/Solar Knight E.png",
+        "id": "rl_warrior",
+        "display_name": "Sol Knight",
+        "description": "The Solar Knight, off the campaign trail.",
+        "base": {
+          "max_hp": 412,
+          "atk": 14,
+          "armor": 4,
+          "speed": 10,
+          "magic_resist": 0.1,
+          "block_chance": 0.3
+        },
+        "start_gold": 240,
+        "affinity_tags": [
+          "metal",
+          "holy"
+        ],
+        "start_relics": [
+          "keen_eye"
+        ],
+        "portrait": "res://sprites/characters/Solar Knight E.png",
+        "frame_position": [
+          -106,
+          -3
+        ],
+        "frame_size": 385,
+        "start_items": [
+          "solar_badge"
+        ],
+        "value_parsed": null,
+        "unit": null,
+        "scale": 1,
+        "source_file": "res://game/data/roguelite_characters.json",
+        "source_locator": "array index 12",
+        "version": "1.0.27",
+        "note": "start_items / start_relics reference items and relics by id"
+      },
+      "nameZh": "太阳骑士",
+      "iconId": "res://sprites/characters/Solar Knight E.png",
+      "icon": "/images/games/dungeonbound/icons/sprites__characters__Solar__Knight__E.webp",
+      "description": "The Solar Knight, off the campaign trail."
+    },
+    {
+      "id": "dungeonbound:roguelite-characters:rl-monk",
+      "game": "dungeonbound",
+      "kind": "roguelite-characters",
+      "slug": "rl-monk",
+      "name": "Stonefist",
+      "gameVersion": "1.0.27",
+      "verifiedAt": "2026-12-07",
+      "provenance": {
+        "file": "data/roguelite_characters.json",
+        "row": "array index 13"
+      },
+      "sourceData": {
+        "data_id": "rl_monk",
+        "name_en": "Stonefist",
+        "name_zh": "石拳",
+        "icon_id": "res://sprites/characters/Monk.png",
+        "id": "rl_monk",
+        "display_name": "Stonefist",
+        "description": "An unarmed martial artist with Dmg that grows every level.",
+        "base": {
+          "max_hp": 566,
+          "atk": 24,
+          "armor": 10,
+          "speed": 13,
+          "magic_resist": 0.16,
+          "block_chance": 0.25
+        },
+        "start_gold": 260,
+        "affinity_tags": [
+          "earth",
+          "neutral"
+        ],
+        "start_relics": [
+          "forge_ember"
+        ],
+        "innate_weapon_slots": 0,
+        "portrait": "res://sprites/characters/Monk.png",
+        "frame_position": [
+          -149,
+          -20
+        ],
+        "frame_size": 520,
+        "start_items": [
+          "stone_prayer_beads"
+        ],
+        "value_parsed": null,
+        "unit": null,
+        "scale": 1,
+        "source_file": "res://game/data/roguelite_characters.json",
+        "source_locator": "array index 13",
+        "version": "1.0.27",
+        "note": "start_items / start_relics reference items and relics by id"
+      },
+      "nameZh": "石拳",
+      "iconId": "res://sprites/characters/Monk.png",
+      "icon": "/images/games/dungeonbound/icons/sprites__characters__Monk.webp",
+      "description": "An unarmed martial artist with Dmg that grows every level."
+    },
+    {
+      "id": "dungeonbound:roguelite-characters:rl-archer",
+      "game": "dungeonbound",
+      "kind": "roguelite-characters",
+      "slug": "rl-archer",
+      "name": "Windrunner",
+      "gameVersion": "1.0.27",
+      "verifiedAt": "2026-12-07",
+      "provenance": {
+        "file": "data/roguelite_characters.json",
+        "row": "array index 14"
+      },
+      "sourceData": {
+        "data_id": "rl_archer",
+        "name_en": "Windrunner",
+        "name_zh": "逐风者",
+        "icon_id": "res://sprites/characters/Archer.png",
+        "id": "rl_archer",
+        "display_name": "Windrunner",
+        "description": "A ranger off the campaign trail. The bow hits hard but has limited shots each battle.",
+        "base": {
+          "max_hp": 440,
+          "atk": 13,
+          "armor": 0,
+          "speed": 11,
+          "magic_resist": 0.1,
+          "block_chance": 0.2
+        },
+        "start_gold": 200,
+        "affinity_tags": [
+          "wind",
+          "neutral"
+        ],
+        "start_relics": [
+          "quick_hands"
+        ],
+        "uses_bow": true,
+        "start_items": [
+          "windrunner_bow"
+        ],
+        "portrait": "res://sprites/characters/Archer.png",
+        "frame_position": [
+          -123,
+          -11
+        ],
+        "frame_size": 439,
+        "innate_weapon_slots": 1,
+        "value_parsed": null,
+        "unit": null,
+        "scale": 1,
+        "source_file": "res://game/data/roguelite_characters.json",
+        "source_locator": "array index 14",
+        "version": "1.0.27",
+        "note": "start_items / start_relics reference items and relics by id"
+      },
+      "nameZh": "逐风者",
+      "iconId": "res://sprites/characters/Archer.png",
+      "icon": "/images/games/dungeonbound/icons/sprites__characters__Archer.webp",
+      "description": "A ranger off the campaign trail. The bow hits hard but has limited shots each battle."
+    },
+    {
+      "id": "dungeonbound:roguelite-characters:tank",
+      "game": "dungeonbound",
+      "kind": "roguelite-characters",
+      "slug": "tank",
+      "name": "Atlas",
+      "gameVersion": "1.0.27",
+      "verifiedAt": "2026-12-07",
+      "provenance": {
+        "file": "data/roguelite_characters.json",
+        "row": "array index 15"
+      },
+      "sourceData": {
+        "data_id": "tank",
+        "name_en": "Atlas",
+        "name_zh": "阿特拉斯",
+        "icon_id": "res://sprites/characters/General C.png",
+        "id": "tank",
+        "display_name": "Atlas",
+        "description": "A walking fortress. Huge health and Block, but soft hits.",
+        "base": {
+          "max_hp": 570,
+          "atk": 16,
+          "armor": 14,
+          "speed": 8,
+          "magic_resist": 0.1,
+          "block_chance": 0.4
+        },
+        "start_gold": 240,
+        "affinity_tags": [
+          "metal",
+          "earth"
+        ],
+        "start_relics": [
+          "bulwark_stone"
+        ],
+        "portrait": "res://sprites/characters/General C.png",
+        "frame_position": [
+          -34,
+          0
+        ],
+        "frame_size": 300,
+        "start_items": [
+          "rivet_plate"
+        ],
+        "value_parsed": null,
+        "unit": null,
+        "scale": 1,
+        "source_file": "res://game/data/roguelite_characters.json",
+        "source_locator": "array index 15",
+        "version": "1.0.27",
+        "note": "start_items / start_relics reference items and relics by id"
+      },
+      "nameZh": "阿特拉斯",
+      "iconId": "res://sprites/characters/General C.png",
+      "icon": "/images/games/dungeonbound/icons/sprites__characters__General__C.webp",
+      "description": "A walking fortress. Huge health and Block, but soft hits."
+    },
+    {
+      "id": "dungeonbound:roguelite-characters:ashigaru",
+      "game": "dungeonbound",
+      "kind": "roguelite-characters",
+      "slug": "ashigaru",
+      "name": "Ashigaru",
+      "gameVersion": "1.0.27",
+      "verifiedAt": "2026-12-07",
+      "provenance": {
+        "file": "data/roguelite_characters.json",
+        "row": "array index 16"
+      },
+      "sourceData": {
+        "data_id": "ashigaru",
+        "name_en": "Ashigaru",
+        "name_zh": "足轻",
+        "icon_id": "res://sprites/characters/Ashigaru.png",
+        "id": "ashigaru",
+        "display_name": "Ashigaru",
+        "description": "A foot soldier drilled with the spear.",
+        "base": {
+          "max_hp": 561,
+          "atk": 19,
+          "armor": 4,
+          "speed": 12,
+          "magic_resist": 0.1,
+          "block_chance": 0.25
+        },
+        "start_gold": 220,
+        "affinity_tags": [
+          "wind",
+          "metal"
+        ],
+        "start_relics": [
+          "spear_drill"
+        ],
+        "start_items": [
+          "ashigaru_yari"
+        ],
+        "portrait": "res://sprites/characters/Ashigaru.png",
+        "frame_position": [
+          -22,
+          -18
+        ],
+        "frame_size": 300,
+        "value_parsed": null,
+        "unit": null,
+        "scale": 1,
+        "source_file": "res://game/data/roguelite_characters.json",
+        "source_locator": "array index 16",
+        "version": "1.0.27",
+        "note": "start_items / start_relics reference items and relics by id"
+      },
+      "nameZh": "足轻",
+      "iconId": "res://sprites/characters/Ashigaru.png",
+      "icon": "/images/games/dungeonbound/icons/sprites__characters__Ashigaru.webp",
+      "description": "A foot soldier drilled with the spear."
+    },
+    {
+      "id": "dungeonbound:roguelite-characters:boxer",
+      "game": "dungeonbound",
+      "kind": "roguelite-characters",
+      "slug": "boxer",
+      "name": "Haru",
+      "gameVersion": "1.0.27",
+      "verifiedAt": "2026-12-07",
+      "provenance": {
+        "file": "data/roguelite_characters.json",
+        "row": "array index 17"
+      },
+      "sourceData": {
+        "data_id": "boxer",
+        "name_en": "Haru",
+        "name_zh": "春",
+        "icon_id": "res://sprites/characters/Knuckle Fighter B.png",
+        "id": "boxer",
+        "display_name": "Haru",
+        "description": "A bare-knuckle brawler with very fast hands.",
+        "base": {
+          "max_hp": 432,
+          "atk": 16,
+          "armor": 4,
+          "speed": 14,
+          "magic_resist": 0.1,
+          "block_chance": 0.2
+        },
+        "start_gold": 240,
+        "affinity_tags": [
+          "neutral",
+          "beast"
+        ],
+        "start_relics": [
+          "boxing_wraps"
+        ],
+        "innate_weapon_slots": 0,
+        "portrait": "res://sprites/characters/Knuckle Fighter B.png",
+        "frame_position": [
+          -101,
+          -22
+        ],
+        "frame_size": 420,
+        "start_items": [
+          "taped_knuckles"
+        ],
+        "value_parsed": null,
+        "unit": null,
+        "scale": 1,
+        "source_file": "res://game/data/roguelite_characters.json",
+        "source_locator": "array index 17",
+        "version": "1.0.27",
+        "note": "start_items / start_relics reference items and relics by id"
+      },
+      "nameZh": "春",
+      "iconId": "res://sprites/characters/Knuckle Fighter B.png",
+      "icon": "/images/games/dungeonbound/icons/sprites__characters__Knuckle__Fighter__B.webp",
+      "description": "A bare-knuckle brawler with very fast hands."
+    },
+    {
+      "id": "dungeonbound:roguelite-characters:dark-arts-professor",
+      "game": "dungeonbound",
+      "kind": "roguelite-characters",
+      "slug": "dark-arts-professor",
+      "name": "Zagreus",
+      "gameVersion": "1.0.27",
+      "verifiedAt": "2026-12-07",
+      "provenance": {
+        "file": "data/roguelite_characters.json",
+        "row": "array index 18"
+      },
+      "sourceData": {
+        "data_id": "dark_arts_professor",
+        "name_en": "Zagreus",
+        "name_zh": "扎格列欧斯",
+        "icon_id": "res://sprites/characters/Lovecraft A.png",
+        "id": "dark_arts_professor",
+        "display_name": "Zagreus",
+        "description": "A scholar of forbidden toxins.",
+        "base": {
+          "max_hp": 430,
+          "atk": 15,
+          "armor": 0,
+          "speed": 11,
+          "magic_resist": 0.1,
+          "block_chance": 0.2,
+          "dmg_type": "magic"
+        },
+        "start_gold": 220,
+        "affinity_tags": [
+          "poison",
+          "arcane"
+        ],
+        "start_relics": [
+          "forbidden_tome"
+        ],
+        "portrait": "res://sprites/characters/Lovecraft A.png",
+        "frame_position": [
+          -50,
+          -4
+        ],
+        "frame_size": 300,
+        "start_items": [
+          "toxicology_notes"
+        ],
+        "value_parsed": null,
+        "unit": null,
+        "scale": 1,
+        "source_file": "res://game/data/roguelite_characters.json",
+        "source_locator": "array index 18",
+        "version": "1.0.27",
+        "note": "start_items / start_relics reference items and relics by id"
+      },
+      "nameZh": "扎格列欧斯",
+      "iconId": "res://sprites/characters/Lovecraft A.png",
+      "icon": "/images/games/dungeonbound/icons/sprites__characters__Lovecraft__A.webp",
+      "description": "A scholar of forbidden toxins."
+    },
+    {
+      "id": "dungeonbound:roguelite-characters:plague-doctor",
+      "game": "dungeonbound",
+      "kind": "roguelite-characters",
+      "slug": "plague-doctor",
+      "name": "Achlys",
+      "gameVersion": "1.0.27",
+      "verifiedAt": "2026-12-07",
+      "provenance": {
+        "file": "data/roguelite_characters.json",
+        "row": "array index 19"
+      },
+      "sourceData": {
+        "data_id": "plague_doctor",
+        "name_en": "Achlys",
+        "name_zh": "阿克律斯",
+        "icon_id": "res://sprites/characters/Pest Doctor G.png",
+        "id": "plague_doctor",
+        "display_name": "Achlys",
+        "description": "Spreads the sickness and sells the cure.",
+        "base": {
+          "max_hp": 430,
+          "atk": 13,
+          "armor": 3,
+          "speed": 10,
+          "magic_resist": 0.1,
+          "block_chance": 0.25
+        },
+        "start_gold": 240,
+        "affinity_tags": [
+          "poison",
+          "holy"
+        ],
+        "start_relics": [
+          "healing_tincture"
+        ],
+        "portrait": "res://sprites/characters/Pest Doctor G.png",
+        "frame_position": [
+          -40,
+          0
+        ],
+        "frame_size": 300,
+        "start_items": [
+          "plague_censer_charm"
+        ],
+        "value_parsed": null,
+        "unit": null,
+        "scale": 1,
+        "source_file": "res://game/data/roguelite_characters.json",
+        "source_locator": "array index 19",
+        "version": "1.0.27",
+        "note": "start_items / start_relics reference items and relics by id"
+      },
+      "nameZh": "阿克律斯",
+      "iconId": "res://sprites/characters/Pest Doctor G.png",
+      "icon": "/images/games/dungeonbound/icons/sprites__characters__Pest__Doctor__G.webp",
+      "description": "Spreads the sickness and sells the cure."
+    },
+    {
+      "id": "dungeonbound:roguelite-characters:snuffy",
+      "game": "dungeonbound",
+      "kind": "roguelite-characters",
+      "slug": "snuffy",
+      "name": "Snuffy",
+      "gameVersion": "1.0.27",
+      "verifiedAt": "2026-12-07",
+      "provenance": {
+        "file": "data/roguelite_characters.json",
+        "row": "array index 20"
+      },
+      "sourceData": {
+        "data_id": "snuffy",
+        "name_en": "Snuffy",
+        "name_zh": "斯纳菲",
+        "icon_id": "res://sprites/characters/Snuffy.png",
+        "id": "snuffy",
+        "display_name": "Snuffy",
+        "description": "Tiny, frantic and very fast, with almost no health or Block.",
+        "base": {
+          "max_hp": 369,
+          "atk": 12,
+          "armor": 0,
+          "speed": 17,
+          "magic_resist": 0.1,
+          "block_chance": 0.1
+        },
+        "start_gold": 260,
+        "affinity_tags": [
+          "wind",
+          "beast"
+        ],
+        "start_relics": [
+          "scamper_charm"
+        ],
+        "portrait": "res://sprites/characters/Snuffy.png",
+        "frame_position": [
+          -138,
+          -52
+        ],
+        "frame_size": 440,
+        "start_items": [
+          "lucky_acorn"
+        ],
+        "value_parsed": null,
+        "unit": null,
+        "scale": 1,
+        "source_file": "res://game/data/roguelite_characters.json",
+        "source_locator": "array index 20",
+        "version": "1.0.27",
+        "note": "start_items / start_relics reference items and relics by id"
+      },
+      "nameZh": "斯纳菲",
+      "iconId": "res://sprites/characters/Snuffy.png",
+      "icon": "/images/games/dungeonbound/icons/sprites__characters__Snuffy.webp",
+      "description": "Tiny, frantic and very fast, with almost no health or Block."
+    },
+    {
+      "id": "dungeonbound:roguelite-characters:sansara",
+      "game": "dungeonbound",
+      "kind": "roguelite-characters",
+      "slug": "sansara",
+      "name": "Sansara",
+      "gameVersion": "1.0.27",
+      "verifiedAt": "2026-12-07",
+      "provenance": {
+        "file": "data/roguelite_characters.json",
+        "row": "array index 21"
+      },
+      "sourceData": {
+        "data_id": "sansara",
+        "name_en": "Sansara",
+        "name_zh": "桑萨拉",
+        "icon_id": "res://sprites/characters/Sansara.png",
+        "id": "sansara",
+        "display_name": "Sansara",
+        "description": "A sorcerer of the old wyrms.",
+        "base": {
+          "max_hp": 430,
+          "atk": 16,
+          "armor": 0,
+          "speed": 10,
+          "magic_resist": 0.1,
+          "block_chance": 0.2,
+          "dmg_type": "magic"
+        },
+        "start_gold": 200,
+        "affinity_tags": [
+          "dragon",
+          "arcane"
+        ],
+        "start_relics": [
+          "keen_eye",
+          "dragon_eye"
+        ],
+        "portrait": "res://sprites/characters/Sansara.png",
+        "frame_position": [
+          -24,
+          -4
+        ],
+        "frame_size": 300,
+        "start_items": [
+          "wyrm_sigil"
+        ],
+        "value_parsed": null,
+        "unit": null,
+        "scale": 1,
+        "source_file": "res://game/data/roguelite_characters.json",
+        "source_locator": "array index 21",
+        "version": "1.0.27",
+        "note": "start_items / start_relics reference items and relics by id"
+      },
+      "nameZh": "桑萨拉",
+      "iconId": "res://sprites/characters/Sansara.png",
+      "icon": "/images/games/dungeonbound/icons/sprites__characters__Sansara.webp",
+      "description": "A sorcerer of the old wyrms."
+    },
+    {
+      "id": "dungeonbound:roguelite-characters:valkyrie",
+      "game": "dungeonbound",
+      "kind": "roguelite-characters",
+      "slug": "valkyrie",
+      "name": "Valkyrie",
+      "gameVersion": "1.0.27",
+      "verifiedAt": "2026-12-07",
+      "provenance": {
+        "file": "data/roguelite_characters.json",
+        "row": "array index 22"
+      },
+      "sourceData": {
+        "data_id": "valkyrie",
+        "name_en": "Valkyrie",
+        "name_zh": "女武神",
+        "icon_id": "res://sprites/characters/Valkyrie.png",
+        "id": "valkyrie",
+        "display_name": "Valkyrie",
+        "description": "A chooser of the slain.",
+        "base": {
+          "max_hp": 421,
+          "atk": 15,
+          "armor": 4,
+          "speed": 12,
+          "magic_resist": 0.1,
+          "block_chance": 0.25
+        },
+        "start_gold": 220,
+        "affinity_tags": [
+          "lightning",
+          "holy"
+        ],
+        "start_relics": [
+          "storms_favour"
+        ],
+        "portrait": "res://sprites/characters/Valkyrie.png",
+        "frame_position": [
+          -42,
+          -14
+        ],
+        "frame_size": 300,
+        "start_items": [
+          "valkyrie_feather"
+        ],
+        "value_parsed": null,
+        "unit": null,
+        "scale": 1,
+        "source_file": "res://game/data/roguelite_characters.json",
+        "source_locator": "array index 22",
+        "version": "1.0.27",
+        "note": "start_items / start_relics reference items and relics by id"
+      },
+      "nameZh": "女武神",
+      "iconId": "res://sprites/characters/Valkyrie.png",
+      "icon": "/images/games/dungeonbound/icons/sprites__characters__Valkyrie.webp",
+      "description": "A chooser of the slain."
+    },
+    {
+      "id": "dungeonbound:roguelite-characters:armored-dwarf",
+      "game": "dungeonbound",
+      "kind": "roguelite-characters",
+      "slug": "armored-dwarf",
+      "name": "Armored Dwarf",
+      "gameVersion": "1.0.27",
+      "verifiedAt": "2026-12-07",
+      "provenance": {
+        "file": "data/roguelite_characters.json",
+        "row": "array index 23"
+      },
+      "sourceData": {
+        "data_id": "armored_dwarf",
+        "name_en": "Armored Dwarf",
+        "name_zh": "重甲矮人",
+        "icon_id": "res://sprites/characters/Armor Dwarf C.png",
+        "id": "armored_dwarf",
+        "display_name": "Armored Dwarf",
+        "retired": true,
+        "description": "Slow, stubborn and plated from boot to brow.",
+        "base": {
+          "max_hp": 468,
+          "atk": 22,
+          "armor": 12,
+          "speed": 7,
+          "magic_resist": 0.1,
+          "block_chance": 0.35
+        },
+        "start_gold": 240,
+        "affinity_tags": [
+          "earth",
+          "fire"
+        ],
+        "start_relics": [
+          "hammer_blow"
+        ],
+        "portrait": "res://sprites/characters/Armor Dwarf C.png",
+        "frame_position": [
+          -14,
+          -24
+        ],
+        "frame_size": 300,
+        "start_items": [
+          "dwarven_hearthstone"
+        ],
+        "value_parsed": null,
+        "unit": null,
+        "scale": 1,
+        "source_file": "res://game/data/roguelite_characters.json",
+        "source_locator": "array index 23",
+        "version": "1.0.27",
+        "note": "start_items / start_relics reference items and relics by id"
+      },
+      "nameZh": "重甲矮人",
+      "iconId": "res://sprites/characters/Armor Dwarf C.png",
+      "icon": "/images/games/dungeonbound/icons/sprites__characters__Armor__Dwarf__C.webp",
+      "description": "Slow, stubborn and plated from boot to brow."
+    },
+    {
+      "id": "dungeonbound:roguelite-characters:alchemist",
+      "game": "dungeonbound",
+      "kind": "roguelite-characters",
+      "slug": "alchemist",
+      "name": "Alchemist",
+      "gameVersion": "1.0.27",
+      "verifiedAt": "2026-12-07",
+      "provenance": {
+        "file": "data/roguelite_characters.json",
+        "row": "array index 24"
+      },
+      "sourceData": {
+        "data_id": "alchemist",
+        "name_en": "Alchemist",
+        "name_zh": "炼金术士",
+        "icon_id": "res://sprites/characters/Alchemist Gignos A.png",
+        "id": "alchemist",
+        "display_name": "Alchemist",
+        "description": "Fights with home-brewed potions.",
+        "base": {
+          "max_hp": 452,
+          "atk": 18,
+          "armor": 4,
+          "speed": 11,
+          "magic_resist": 0.1,
+          "block_chance": 0.2
+        },
+        "start_gold": 260,
+        "affinity_tags": [
+          "arcane",
+          "earth"
+        ],
+        "start_relics": [
+          "masters_still",
+          "steady_corks"
+        ],
+        "innate_weapon_slots": 0,
+        "portrait": "res://sprites/characters/Alchemist Gignos A.png",
+        "frame_position": [
+          -41,
+          -39
+        ],
+        "frame_size": 300,
+        "start_items": [
+          "pocket_alembic"
+        ],
+        "value_parsed": null,
+        "unit": null,
+        "scale": 1,
+        "source_file": "res://game/data/roguelite_characters.json",
+        "source_locator": "array index 24",
+        "version": "1.0.27",
+        "note": "start_items / start_relics reference items and relics by id"
+      },
+      "nameZh": "炼金术士",
+      "iconId": "res://sprites/characters/Alchemist Gignos A.png",
+      "icon": "/images/games/dungeonbound/icons/sprites__characters__Alchemist__Gignos__A.webp",
+      "description": "Fights with home-brewed potions."
+    },
+    {
+      "id": "dungeonbound:roguelite-characters:grand-wizard",
+      "game": "dungeonbound",
+      "kind": "roguelite-characters",
+      "slug": "grand-wizard",
+      "name": "The King",
+      "gameVersion": "1.0.27",
+      "verifiedAt": "2026-12-07",
+      "provenance": {
+        "file": "data/roguelite_characters.json",
+        "row": "array index 25"
+      },
+      "sourceData": {
+        "data_id": "grand_wizard",
+        "name_en": "The King",
+        "name_zh": "国王",
+        "icon_id": "res://sprites/characters/Great Wizard D.png",
+        "id": "grand_wizard",
+        "retired": true,
+        "hidden_name": true,
+        "display_name": "The King",
+        "description": "The greatest caster alive, with huge magic damage.",
+        "base": {
+          "max_hp": 437,
+          "atk": 20,
+          "armor": 0,
+          "speed": 12,
+          "magic_resist": 0.2,
+          "block_chance": 0.2,
+          "dmg_type": "magic"
+        },
+        "start_gold": 260,
+        "affinity_tags": [
+          "arcane",
+          "frost"
+        ],
+        "start_relics": [
+          "forge_ember"
+        ],
+        "portrait": "res://sprites/characters/Great Wizard D.png",
+        "frame_position": [
+          -6,
+          -2
+        ],
+        "frame_size": 300,
+        "start_items": [
+          "crown_shard"
+        ],
+        "value_parsed": null,
+        "unit": null,
+        "scale": 1,
+        "source_file": "res://game/data/roguelite_characters.json",
+        "source_locator": "array index 25",
+        "version": "1.0.27",
+        "note": "start_items / start_relics reference items and relics by id"
+      },
+      "nameZh": "国王",
+      "iconId": "res://sprites/characters/Great Wizard D.png",
+      "icon": "/images/games/dungeonbound/icons/sprites__characters__Great__Wizard__D.webp",
+      "description": "The greatest caster alive, with huge magic damage."
+    },
+    {
+      "id": "dungeonbound:roguelite-characters:grand-necro",
+      "game": "dungeonbound",
+      "kind": "roguelite-characters",
+      "slug": "grand-necro",
+      "name": "Hades",
+      "gameVersion": "1.0.27",
+      "verifiedAt": "2026-12-07",
+      "provenance": {
+        "file": "data/roguelite_characters.json",
+        "row": "array index 26"
+      },
+      "sourceData": {
+        "data_id": "grand_necro",
+        "name_en": "Hades",
+        "name_zh": "哈迪斯",
+        "icon_id": "res://sprites/characters/High Necromancer.png",
+        "id": "grand_necro",
+        "display_name": "Hades",
+        "description": "Ruler of the restless dead, draining life with every strike.",
+        "base": {
+          "max_hp": 498,
+          "atk": 17,
+          "armor": 2,
+          "speed": 10,
+          "magic_resist": 0.1,
+          "block_chance": 0.2,
+          "dmg_type": "magic"
+        },
+        "start_gold": 220,
+        "affinity_tags": [
+          "undead",
+          "poison"
+        ],
+        "start_relics": [
+          "soul_drain"
+        ],
+        "portrait": "res://sprites/characters/High Necromancer.png",
+        "frame_position": [
+          -41,
+          -6
+        ],
+        "frame_size": 300,
+        "start_items": [
+          "underworld_lantern"
+        ],
+        "value_parsed": null,
+        "unit": null,
+        "scale": 1,
+        "source_file": "res://game/data/roguelite_characters.json",
+        "source_locator": "array index 26",
+        "version": "1.0.27",
+        "note": "start_items / start_relics reference items and relics by id"
+      },
+      "nameZh": "哈迪斯",
+      "iconId": "res://sprites/characters/High Necromancer.png",
+      "icon": "/images/games/dungeonbound/icons/sprites__characters__High__Necromancer.webp",
+      "description": "Ruler of the restless dead, draining life with every strike."
+    },
+    {
+      "id": "dungeonbound:roguelite-characters:himiko",
+      "game": "dungeonbound",
+      "kind": "roguelite-characters",
+      "slug": "himiko",
+      "name": "Himiko",
+      "gameVersion": "1.0.27",
+      "verifiedAt": "2026-12-07",
+      "provenance": {
+        "file": "data/roguelite_characters.json",
+        "row": "array index 27"
+      },
+      "sourceData": {
+        "data_id": "himiko",
+        "name_en": "Himiko",
+        "name_zh": "卑弥呼",
+        "icon_id": "res://sprites/characters/Himiko A.png",
+        "id": "himiko",
+        "display_name": "Himiko",
+        "description": "A shrine keeper who cannot be worn down, and shrugs off magic.",
+        "base": {
+          "max_hp": 421,
+          "atk": 13,
+          "armor": 2,
+          "speed": 10,
+          "magic_resist": 0.3,
+          "block_chance": 0.2,
+          "dmg_type": "magic"
+        },
+        "start_gold": 200,
+        "affinity_tags": [
+          "holy",
+          "arcane"
+        ],
+        "start_relics": [
+          "sacred_flame"
+        ],
+        "portrait": "res://sprites/characters/Himiko A.png",
+        "frame_position": [
+          -39,
+          0
+        ],
+        "frame_size": 300,
+        "start_items": [
+          "shrine_bell"
+        ],
+        "value_parsed": null,
+        "unit": null,
+        "scale": 1,
+        "source_file": "res://game/data/roguelite_characters.json",
+        "source_locator": "array index 27",
+        "version": "1.0.27",
+        "note": "start_items / start_relics reference items and relics by id"
+      },
+      "nameZh": "卑弥呼",
+      "iconId": "res://sprites/characters/Himiko A.png",
+      "icon": "/images/games/dungeonbound/icons/sprites__characters__Himiko__A.webp",
+      "description": "A shrine keeper who cannot be worn down, and shrugs off magic."
+    },
+    {
+      "id": "dungeonbound:roguelite-characters:black-knight",
+      "game": "dungeonbound",
+      "kind": "roguelite-characters",
+      "slug": "black-knight",
+      "name": "Black Knight",
+      "gameVersion": "1.0.27",
+      "verifiedAt": "2026-12-07",
+      "provenance": {
+        "file": "data/roguelite_characters.json",
+        "row": "array index 28"
+      },
+      "sourceData": {
+        "data_id": "black_knight",
+        "name_en": "Black Knight",
+        "name_zh": "黑骑士",
+        "icon_id": "res://sprites/characters/Black Knight.png",
+        "id": "black_knight",
+        "display_name": "Black Knight",
+        "description": "A knight in scorched plate whose blows set foes alight.",
+        "base": {
+          "max_hp": 497,
+          "atk": 18,
+          "armor": 6,
+          "speed": 10,
+          "magic_resist": 0.1,
+          "block_chance": 0.3
+        },
+        "start_gold": 240,
+        "affinity_tags": [
+          "fire",
+          "demon"
+        ],
+        "start_relics": [
+          "cinder_blade"
+        ],
+        "portrait": "res://sprites/characters/Black Knight.png",
+        "frame_position": [
+          -41,
+          -6
+        ],
+        "frame_size": 300,
+        "start_items": [
+          "scorched_gauntlet"
+        ],
+        "value_parsed": null,
+        "unit": null,
+        "scale": 1,
+        "source_file": "res://game/data/roguelite_characters.json",
+        "source_locator": "array index 28",
+        "version": "1.0.27",
+        "note": "start_items / start_relics reference items and relics by id"
+      },
+      "nameZh": "黑骑士",
+      "iconId": "res://sprites/characters/Black Knight.png",
+      "icon": "/images/games/dungeonbound/icons/sprites__characters__Black__Knight.webp",
+      "description": "A knight in scorched plate whose blows set foes alight."
+    },
+    {
+      "id": "dungeonbound:roguelite-characters:paladin",
+      "game": "dungeonbound",
+      "kind": "roguelite-characters",
+      "slug": "paladin",
+      "name": "Paladin",
+      "gameVersion": "1.0.27",
+      "verifiedAt": "2026-12-07",
+      "provenance": {
+        "file": "data/roguelite_characters.json",
+        "row": "array index 29"
+      },
+      "sourceData": {
+        "data_id": "paladin",
+        "name_en": "Paladin",
+        "name_zh": "圣骑士",
+        "icon_id": "res://sprites/characters/Paladin.png",
+        "id": "paladin",
+        "display_name": "Paladin",
+        "description": "A sworn shield of the faith, mending through every fight.",
+        "base": {
+          "max_hp": 444,
+          "atk": 17,
+          "armor": 8,
+          "speed": 10,
+          "magic_resist": 0.1,
+          "block_chance": 0.3
+        },
+        "start_gold": 220,
+        "affinity_tags": [
+          "holy",
+          "metal"
+        ],
+        "start_relics": [
+          "healing_tincture"
+        ],
+        "portrait": "res://sprites/characters/Paladin.png",
+        "frame_position": [
+          -41,
+          -6
+        ],
+        "frame_size": 300,
+        "start_items": [
+          "oathbound_locket"
+        ],
+        "value_parsed": null,
+        "unit": null,
+        "scale": 1,
+        "source_file": "res://game/data/roguelite_characters.json",
+        "source_locator": "array index 29",
+        "version": "1.0.27",
+        "note": "start_items / start_relics reference items and relics by id"
+      },
+      "nameZh": "圣骑士",
+      "iconId": "res://sprites/characters/Paladin.png",
+      "icon": "/images/games/dungeonbound/icons/sprites__characters__Paladin.webp",
+      "description": "A sworn shield of the faith, mending through every fight."
+    },
+    {
+      "id": "dungeonbound:roguelite-characters:templar-knight",
+      "game": "dungeonbound",
+      "kind": "roguelite-characters",
+      "slug": "templar-knight",
+      "name": "Joshua",
+      "gameVersion": "1.0.27",
+      "verifiedAt": "2026-12-07",
+      "provenance": {
+        "file": "data/roguelite_characters.json",
+        "row": "array index 30"
+      },
+      "sourceData": {
+        "data_id": "templar_knight",
+        "name_en": "Joshua",
+        "name_zh": "约书亚",
+        "icon_id": "res://sprites/characters/Temple Knight.png",
+        "id": "templar_knight",
+        "display_name": "Joshua",
+        "description": "A veteran of the long crusade who grows hardier every encounter.",
+        "base": {
+          "max_hp": 499,
+          "atk": 16,
+          "armor": 8,
+          "speed": 9,
+          "magic_resist": 0.1,
+          "block_chance": 0.3
+        },
+        "start_gold": 240,
+        "affinity_tags": [
+          "holy",
+          "neutral"
+        ],
+        "start_relics": [
+          "heartstone"
+        ],
+        "portrait": "res://sprites/characters/Temple Knight.png",
+        "frame_position": [
+          -80,
+          -1
+        ],
+        "frame_size": 380,
+        "start_items": [
+          "rivet_plate"
+        ],
+        "value_parsed": null,
+        "unit": null,
+        "scale": 1,
+        "source_file": "res://game/data/roguelite_characters.json",
+        "source_locator": "array index 30",
+        "version": "1.0.27",
+        "note": "start_items / start_relics reference items and relics by id"
+      },
+      "nameZh": "约书亚",
+      "iconId": "res://sprites/characters/Temple Knight.png",
+      "icon": "/images/games/dungeonbound/icons/sprites__characters__Temple__Knight.webp",
+      "description": "A veteran of the long crusade who grows hardier every encounter."
+    },
+    {
+      "id": "dungeonbound:roguelite-characters:enchanter",
+      "game": "dungeonbound",
+      "kind": "roguelite-characters",
+      "slug": "enchanter",
+      "name": "Enchanter",
+      "gameVersion": "1.0.27",
+      "verifiedAt": "2026-12-07",
+      "provenance": {
+        "file": "data/roguelite_characters.json",
+        "row": "array index 31"
+      },
+      "sourceData": {
+        "data_id": "enchanter",
+        "name_en": "Enchanter",
+        "name_zh": "附魔师",
+        "icon_id": "res://sprites/characters/Enchanter B.png",
+        "id": "enchanter",
+        "retired": true,
+        "display_name": "Enchanter",
+        "description": "A weaver of dark magic. Fragile, but the spells hit hard.",
+        "base": {
+          "max_hp": 367,
+          "atk": 19,
+          "armor": 0,
+          "speed": 11,
+          "magic_resist": 0.1,
+          "block_chance": 0.15,
+          "dmg_type": "magic"
+        },
+        "start_gold": 200,
+        "affinity_tags": [
+          "undead",
+          "vampiric"
+        ],
+        "start_relics": [
+          "keen_eye"
+        ],
+        "portrait": "res://sprites/characters/Enchanter B.png",
+        "frame_position": [
+          -47,
+          -14
+        ],
+        "frame_size": 300,
+        "start_items": [
+          "hex_thread"
+        ],
+        "value_parsed": null,
+        "unit": null,
+        "scale": 1,
+        "source_file": "res://game/data/roguelite_characters.json",
+        "source_locator": "array index 31",
+        "version": "1.0.27",
+        "note": "start_items / start_relics reference items and relics by id"
+      },
+      "nameZh": "附魔师",
+      "iconId": "res://sprites/characters/Enchanter B.png",
+      "icon": "/images/games/dungeonbound/icons/sprites__characters__Enchanter__B.webp",
+      "description": "A weaver of dark magic. Fragile, but the spells hit hard."
+    },
+    {
+      "id": "dungeonbound:roguelite-characters:makken",
+      "game": "dungeonbound",
+      "kind": "roguelite-characters",
+      "slug": "makken",
+      "name": "Makken",
+      "gameVersion": "1.0.27",
+      "verifiedAt": "2026-12-07",
+      "provenance": {
+        "file": "data/roguelite_characters.json",
+        "row": "array index 32"
+      },
+      "sourceData": {
+        "data_id": "makken",
+        "name_en": "Makken",
+        "name_zh": "马肯",
+        "icon_id": "res://sprites/characters/Makken.png",
+        "id": "makken",
+        "display_name": "Makken",
+        "description": "A vampire who feeds on every wound.",
+        "base": {
+          "max_hp": 495,
+          "atk": 19,
+          "armor": 4,
+          "speed": 11,
+          "magic_resist": 0.1,
+          "block_chance": 0.2
+        },
+        "start_gold": 200,
+        "affinity_tags": [
+          "vampiric",
+          "undead"
+        ],
+        "start_relics": [
+          "blood_thirst"
+        ],
+        "portrait": "res://sprites/characters/Makken.png",
+        "frame_position": [
+          -41,
+          -6
+        ],
+        "frame_size": 300,
+        "start_items": [
+          "blood_fang_charm"
+        ],
+        "value_parsed": null,
+        "unit": null,
+        "scale": 1,
+        "source_file": "res://game/data/roguelite_characters.json",
+        "source_locator": "array index 32",
+        "version": "1.0.27",
+        "note": "start_items / start_relics reference items and relics by id"
+      },
+      "nameZh": "马肯",
+      "iconId": "res://sprites/characters/Makken.png",
+      "icon": "/images/games/dungeonbound/icons/sprites__characters__Makken.webp",
+      "description": "A vampire who feeds on every wound."
+    },
+    {
+      "id": "dungeonbound:roguelite-characters:erebus",
+      "game": "dungeonbound",
+      "kind": "roguelite-characters",
+      "slug": "erebus",
+      "name": "Erebus",
+      "gameVersion": "1.0.27",
+      "verifiedAt": "2026-12-07",
+      "provenance": {
+        "file": "data/roguelite_characters.json",
+        "row": "array index 33"
+      },
+      "sourceData": {
+        "data_id": "erebus",
+        "name_en": "Erebus",
+        "name_zh": "厄瑞玻斯",
+        "icon_id": "res://sprites/enemies/Erebus.png",
+        "id": "erebus",
+        "display_name": "Erebus",
+        "description": "A primordial god of darkness, blinding all who face him.",
+        "base": {
+          "max_hp": 445,
+          "atk": 16,
+          "armor": 2,
+          "speed": 10,
+          "magic_resist": 0.15,
+          "block_chance": 0.2,
+          "dmg_type": "magic"
+        },
+        "start_gold": 220,
+        "affinity_tags": [
+          "demon",
+          "undead"
+        ],
+        "start_relics": [
+          "keen_eye"
+        ],
+        "portrait": "res://sprites/enemies/Erebus.png",
+        "frame_position": [
+          -41,
+          14
+        ],
+        "frame_size": 300,
+        "start_items": [
+          "umbral_shroud"
+        ],
+        "value_parsed": null,
+        "unit": null,
+        "scale": 1,
+        "source_file": "res://game/data/roguelite_characters.json",
+        "source_locator": "array index 33",
+        "version": "1.0.27",
+        "note": "start_items / start_relics reference items and relics by id"
+      },
+      "nameZh": "厄瑞玻斯",
+      "iconId": "res://sprites/enemies/Erebus.png",
+      "icon": "/images/games/dungeonbound/icons/sprites__enemies__Erebus.webp",
+      "description": "A primordial god of darkness, blinding all who face him."
+    },
+    {
+      "id": "dungeonbound:roguelite-characters:albus",
+      "game": "dungeonbound",
+      "kind": "roguelite-characters",
+      "slug": "albus",
+      "name": "Albus",
+      "gameVersion": "1.0.27",
+      "verifiedAt": "2026-12-07",
+      "provenance": {
+        "file": "data/roguelite_characters.json",
+        "row": "array index 34"
+      },
+      "sourceData": {
+        "data_id": "albus",
+        "name_en": "Albus",
+        "name_zh": "阿不思",
+        "icon_id": "res://sprites/characters/Albus.png",
+        "id": "albus",
+        "display_name": "Albus",
+        "description": "A bloated toad sage who drowns foes in venom. Huge health, but slow.",
+        "base": {
+          "max_hp": 577,
+          "atk": 14,
+          "armor": 4,
+          "speed": 8,
+          "magic_resist": 0.1,
+          "block_chance": 0.2
+        },
+        "start_gold": 200,
+        "start_runes": [
+          "venom"
+        ],
+        "affinity_tags": [
+          "poison",
+          "earth"
+        ],
+        "start_relics": [
+          "forbidden_tome"
+        ],
+        "portrait": "res://sprites/characters/Albus.png",
+        "frame_position": [
+          -54,
+          6
+        ],
+        "frame_size": 300,
+        "start_items": [
+          "toad_stone"
+        ],
+        "value_parsed": null,
+        "unit": null,
+        "scale": 1,
+        "source_file": "res://game/data/roguelite_characters.json",
+        "source_locator": "array index 34",
+        "version": "1.0.27",
+        "note": "start_items / start_relics reference items and relics by id"
+      },
+      "nameZh": "阿不思",
+      "iconId": "res://sprites/characters/Albus.png",
+      "icon": "/images/games/dungeonbound/icons/sprites__characters__Albus.webp",
+      "description": "A bloated toad sage who drowns foes in venom. Huge health, but slow."
+    },
+    {
+      "id": "dungeonbound:roguelite-characters:midas",
+      "game": "dungeonbound",
+      "kind": "roguelite-characters",
+      "slug": "midas",
+      "name": "Midas",
+      "gameVersion": "1.0.27",
+      "verifiedAt": "2026-12-07",
+      "provenance": {
+        "file": "data/roguelite_characters.json",
+        "row": "array index 35"
+      },
+      "sourceData": {
+        "data_id": "midas",
+        "name_en": "Midas",
+        "name_zh": "迈达斯",
+        "icon_id": "res://sprites/characters/Midas.png",
+        "id": "midas",
+        "display_name": "Midas",
+        "description": "A skeleton king who refuses to stay dead. Shrugs off magic.",
+        "base": {
+          "max_hp": 437,
+          "atk": 15,
+          "armor": 4,
+          "speed": 10,
+          "magic_resist": 0.35,
+          "block_chance": 0.25
+        },
+        "start_gold": 200,
+        "affinity_tags": [
+          "undead",
+          "metal"
+        ],
+        "start_relics": [
+          "undying_heart",
+          "bone_magnet"
+        ],
+        "portrait": "res://sprites/characters/Midas.png",
+        "frame_position": [
+          -41,
+          -6
+        ],
+        "frame_size": 300,
+        "start_items": [
+          "midas_coin"
+        ],
+        "value_parsed": null,
+        "unit": null,
+        "scale": 1,
+        "source_file": "res://game/data/roguelite_characters.json",
+        "source_locator": "array index 35",
+        "version": "1.0.27",
+        "note": "start_items / start_relics reference items and relics by id"
+      },
+      "nameZh": "迈达斯",
+      "iconId": "res://sprites/characters/Midas.png",
+      "icon": "/images/games/dungeonbound/icons/sprites__characters__Midas.webp",
+      "description": "A skeleton king who refuses to stay dead. Shrugs off magic."
+    },
+    {
+      "id": "dungeonbound:roguelite-characters:rl-pumpkin",
+      "game": "dungeonbound",
+      "kind": "roguelite-characters",
+      "slug": "rl-pumpkin",
+      "name": "Pumpkin Head",
+      "gameVersion": "1.0.27",
+      "verifiedAt": "2026-12-07",
+      "provenance": {
+        "file": "data/roguelite_characters.json",
+        "row": "array index 36"
+      },
+      "sourceData": {
+        "data_id": "rl_pumpkin",
+        "name_en": "Pumpkin Head",
+        "name_zh": "南瓜头",
+        "icon_id": "res://sprites/characters/Pumpkin Head.png",
+        "id": "rl_pumpkin",
+        "display_name": "Pumpkin Head",
+        "description": "A Halloween scarecrow with a candle for a brain. Burns, frightens and loves a treat.",
+        "base": {
+          "max_hp": 481,
+          "atk": 18,
+          "armor": 3,
+          "speed": 10,
+          "magic_resist": 0.1,
+          "block_chance": 0.25
+        },
+        "start_gold": 220,
+        "affinity_tags": [
+          "haunted",
+          "fire"
+        ],
+        "start_relics": [
+          "lantern_head",
+          "witchs_bargain"
+        ],
+        "start_items": [
+          "hollow_candle",
+          "jacks_ember"
+        ],
+        "portrait": "res://sprites/characters/Pumpkin Head.png",
+        "frame_position": [
+          -93,
+          -8
+        ],
+        "frame_size": 387,
+        "value_parsed": null,
+        "unit": null,
+        "scale": 1,
+        "source_file": "res://game/data/roguelite_characters.json",
+        "source_locator": "array index 36",
+        "version": "1.0.27",
+        "note": "start_items / start_relics reference items and relics by id"
+      },
+      "nameZh": "南瓜头",
+      "iconId": "res://sprites/characters/Pumpkin Head.png",
+      "icon": "/images/games/dungeonbound/icons/sprites__characters__Pumpkin__Head.webp",
+      "description": "A Halloween scarecrow with a candle for a brain. Burns, frightens and loves a treat."
+    },
+    {
+      "id": "dungeonbound:roguelite-characters:rl-butcher",
+      "game": "dungeonbound",
+      "kind": "roguelite-characters",
+      "slug": "rl-butcher",
+      "name": "The Butcher",
+      "gameVersion": "1.0.27",
+      "verifiedAt": "2026-12-07",
+      "provenance": {
+        "file": "data/roguelite_characters.json",
+        "row": "array index 37"
+      },
+      "sourceData": {
+        "data_id": "rl_butcher",
+        "name_en": "The Butcher",
+        "name_zh": "屠夫",
+        "icon_id": "res://sprites/characters/Butcher.png",
+        "id": "rl_butcher",
+        "display_name": "The Butcher",
+        "description": "A masked brute with a bloody cleaver. Slow, huge and always cutting.",
+        "base": {
+          "max_hp": 515,
+          "atk": 24,
+          "armor": 2,
+          "speed": 11,
+          "magic_resist": 0.1,
+          "block_chance": 0.2
+        },
+        "start_gold": 200,
+        "affinity_tags": [
+          "haunted",
+          "beast"
+        ],
+        "start_relics": [
+          "meat_hook",
+          "witchs_bargain"
+        ],
+        "start_items": [
+          "butchers_cleaver",
+          "butchers_hook"
+        ],
+        "portrait": "res://sprites/characters/Butcher.png",
+        "frame_position": [
+          -93,
+          -8
+        ],
+        "frame_size": 387,
+        "value_parsed": null,
+        "unit": null,
+        "scale": 1,
+        "source_file": "res://game/data/roguelite_characters.json",
+        "source_locator": "array index 37",
+        "version": "1.0.27",
+        "note": "start_items / start_relics reference items and relics by id"
+      },
+      "nameZh": "屠夫",
+      "iconId": "res://sprites/characters/Butcher.png",
+      "icon": "/images/games/dungeonbound/icons/sprites__characters__Butcher.webp",
+      "description": "A masked brute with a bloody cleaver. Slow, huge and always cutting."
+    },
+    {
+      "id": "dungeonbound:roguelite-characters:jeiku",
+      "game": "dungeonbound",
+      "kind": "roguelite-characters",
+      "slug": "jeiku",
+      "name": "Jeiku",
+      "gameVersion": "1.0.27",
+      "verifiedAt": "2026-12-07",
+      "provenance": {
+        "file": "data/roguelite_characters.json",
+        "row": "array index 38"
+      },
+      "sourceData": {
+        "data_id": "jeiku",
+        "name_en": "Jeiku",
+        "name_zh": "杰伊库",
+        "icon_id": "res://sprites/characters/Jeiku.png",
+        "id": "jeiku",
+        "display_name": "Jeiku",
+        "description": "A delinquent gambler with a wooden sword. Quick and lucky, but frail.",
+        "base": {
+          "max_hp": 385,
+          "atk": 14,
+          "armor": 1,
+          "speed": 15,
+          "magic_resist": 0.1,
+          "block_chance": 0.1,
+          "dodge_chance": 0.15
+        },
+        "start_gold": 240,
+        "affinity_tags": [],
+        "start_relics": [
+          "dice_cup",
+          "gamblers_chance"
+        ],
+        "start_items": [
+          "jeiku_bokken"
+        ],
+        "portrait": "res://sprites/characters/Jeiku.png",
+        "frame_position": [
+          -101,
+          -22
+        ],
+        "frame_size": 420,
+        "value_parsed": null,
+        "unit": null,
+        "scale": 1,
+        "source_file": "res://game/data/roguelite_characters.json",
+        "source_locator": "array index 38",
+        "version": "1.0.27",
+        "note": "start_items / start_relics reference items and relics by id"
+      },
+      "nameZh": "杰伊库",
+      "iconId": "res://sprites/characters/Jeiku.png",
+      "icon": "/images/games/dungeonbound/icons/sprites__characters__Jeiku.webp",
+      "description": "A delinquent gambler with a wooden sword. Quick and lucky, but frail."
+    },
+    {
+      "id": "dungeonbound:roguelite-characters:rl-king",
+      "game": "dungeonbound",
+      "kind": "roguelite-characters",
+      "slug": "rl-king",
+      "name": "The King",
+      "gameVersion": "1.0.27",
+      "verifiedAt": "2026-12-07",
+      "provenance": {
+        "file": "data/roguelite_characters.json",
+        "row": "array index 39"
+      },
+      "sourceData": {
+        "data_id": "rl_king",
+        "name_en": "The King",
+        "name_zh": "国王",
+        "icon_id": "res://sprites/characters/Great Wizard D.png",
+        "id": "rl_king",
+        "hidden_name": true,
+        "display_name": "The King",
+        "description": "The Void's own sovereign, crowned in holy fire and old runes.",
+        "base": {
+          "max_hp": 389,
+          "atk": 14,
+          "armor": 0,
+          "speed": 10,
+          "magic_resist": 0.15,
+          "block_chance": 0.15,
+          "dmg_type": "magic"
+        },
+        "start_gold": 220,
+        "affinity_tags": [
+          "holy",
+          "arcane"
+        ],
+        "start_relics": [
+          "sacred_flame",
+          "keen_eye"
+        ],
+        "portrait": "res://sprites/characters/Great Wizard D.png",
+        "frame_position": [
+          -6,
+          -2
+        ],
+        "frame_size": 300,
+        "start_items": [
+          "sovereigns_seal"
+        ],
+        "value_parsed": null,
+        "unit": null,
+        "scale": 1,
+        "source_file": "res://game/data/roguelite_characters.json",
+        "source_locator": "array index 39",
+        "version": "1.0.27",
+        "note": "start_items / start_relics reference items and relics by id"
+      },
+      "nameZh": "国王",
+      "iconId": "res://sprites/characters/Great Wizard D.png",
+      "icon": "/images/games/dungeonbound/icons/sprites__characters__Great__Wizard__D.webp",
+      "description": "The Void's own sovereign, crowned in holy fire and old runes."
+    },
+    {
+      "id": "dungeonbound:roguelite-characters:fallen-paladin",
+      "game": "dungeonbound",
+      "kind": "roguelite-characters",
+      "slug": "fallen-paladin",
+      "name": "Fallen Paladin",
+      "gameVersion": "1.0.27",
+      "verifiedAt": "2026-12-07",
+      "provenance": {
+        "file": "data/roguelite_characters.json",
+        "row": "array index 40"
+      },
+      "sourceData": {
+        "data_id": "fallen_paladin",
+        "name_en": "Fallen Paladin",
+        "name_zh": "堕落圣骑士",
+        "icon_id": "res://sprites/enemies/Paladin Cursed A.png",
+        "id": "fallen_paladin",
+        "display_name": "Fallen Paladin",
+        "description": "A paladin who broke his oath and wears his curses as armor.",
+        "base": {
+          "max_hp": 488,
+          "atk": 19,
+          "armor": 8,
+          "speed": 10,
+          "magic_resist": 0.1,
+          "block_chance": 0.3
+        },
+        "start_gold": 220,
+        "affinity_tags": [
+          "undead",
+          "metal"
+        ],
+        "start_relics": [
+          "witchs_bargain"
+        ],
+        "portrait": "res://sprites/enemies/Paladin Cursed A.png",
+        "frame_position": [
+          -63,
+          14
+        ],
+        "frame_size": 300,
+        "start_items": [
+          "coffin_lid_shield"
+        ],
+        "value_parsed": null,
+        "unit": null,
+        "scale": 1,
+        "source_file": "res://game/data/roguelite_characters.json",
+        "source_locator": "array index 40",
+        "version": "1.0.27",
+        "note": "start_items / start_relics reference items and relics by id"
+      },
+      "nameZh": "堕落圣骑士",
+      "iconId": "res://sprites/enemies/Paladin Cursed A.png",
+      "icon": "/images/games/dungeonbound/icons/sprites__enemies__Paladin__Cursed__A.webp",
+      "description": "A paladin who broke his oath and wears his curses as armor."
+    },
+    {
+      "id": "dungeonbound:roguelite-characters:jerry",
+      "game": "dungeonbound",
+      "kind": "roguelite-characters",
+      "slug": "jerry",
+      "name": "Jerry",
+      "gameVersion": "1.0.27",
+      "verifiedAt": "2026-12-07",
+      "provenance": {
+        "file": "data/roguelite_characters.json",
+        "row": "array index 41"
+      },
+      "sourceData": {
+        "data_id": "jerry",
+        "name_en": "Jerry",
+        "name_zh": "杰瑞",
+        "icon_id": "res://sprites/characters/Jerry.png",
+        "id": "jerry",
+        "display_name": "Jerry",
+        "description": "No relation to the other Jerrys. Probably.",
+        "base": {
+          "max_hp": 495,
+          "atk": 16,
+          "armor": 4,
+          "speed": 12,
+          "magic_resist": 0.1,
+          "block_chance": 0.2
+        },
+        "start_gold": 200,
+        "affinity_tags": [
+          "metal",
+          "arcane"
+        ],
+        "start_relics": [
+          "familiar_face"
+        ],
+        "portrait": "res://sprites/characters/Jerry.png",
+        "frame_position": [
+          -11,
+          14
+        ],
+        "frame_size": 300,
+        "start_items": [
+          "slime_repair_kit"
+        ],
+        "value_parsed": null,
+        "unit": null,
+        "scale": 1,
+        "source_file": "res://game/data/roguelite_characters.json",
+        "source_locator": "array index 41",
+        "version": "1.0.27",
+        "note": "start_items / start_relics reference items and relics by id"
+      },
+      "nameZh": "杰瑞",
+      "iconId": "res://sprites/characters/Jerry.png",
+      "icon": "/images/games/dungeonbound/icons/sprites__characters__Jerry.webp",
+      "description": "No relation to the other Jerrys. Probably."
+    },
+    {
+      "id": "dungeonbound:roguelite-characters:the-kidd",
+      "game": "dungeonbound",
+      "kind": "roguelite-characters",
+      "slug": "the-kidd",
+      "name": "The Kidd",
+      "gameVersion": "1.0.27",
+      "verifiedAt": "2026-12-07",
+      "provenance": {
+        "file": "data/roguelite_characters.json",
+        "row": "array index 42"
+      },
+      "sourceData": {
+        "data_id": "the_kidd",
+        "name_en": "The Kidd",
+        "name_zh": "基德",
+        "icon_id": "res://sprites/enemies/Bugler.png",
+        "id": "the_kidd",
+        "display_name": "The Kidd",
+        "description": "A jester who hexes his foes.",
+        "base": {
+          "max_hp": 396,
+          "atk": 18,
+          "armor": 0,
+          "speed": 13,
+          "magic_resist": 0.1,
+          "block_chance": 0.15,
+          "dodge_chance": 0.05
+        },
+        "start_gold": 200,
+        "affinity_tags": [
+          "arcane",
+          "haunted"
+        ],
+        "start_relics": [
+          "fools_curse",
+          "sleight_of_hand"
+        ],
+        "portrait": "res://sprites/enemies/Bugler.png",
+        "frame_position": [
+          -41,
+          -6
+        ],
+        "frame_size": 300,
+        "start_items": [
+          "deck_of_cards",
+          "confetti_cannon"
+        ],
+        "value_parsed": null,
+        "unit": null,
+        "scale": 1,
+        "source_file": "res://game/data/roguelite_characters.json",
+        "source_locator": "array index 42",
+        "version": "1.0.27",
+        "note": "start_items / start_relics reference items and relics by id"
+      },
+      "nameZh": "基德",
+      "iconId": "res://sprites/enemies/Bugler.png",
+      "icon": "/images/games/dungeonbound/icons/sprites__enemies__Bugler.webp",
+      "description": "A jester who hexes his foes."
+    }
+  ]
+}

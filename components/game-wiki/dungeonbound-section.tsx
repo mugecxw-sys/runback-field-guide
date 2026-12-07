@@ -18,7 +18,9 @@ function Guides() {
         <p>
           Each item occupies a shape on the grid. Placement can change what it
           does, so read the item description when you move gear to fit a new
-          piece.
+          piece. Permanent-growth items stop growing after 10 triggers in a
+          single battle, and a bow or thrown piece infused with a potion shares
+          whichever Ammo pool is larger (arrows or sips).
         </p>
       </section>
       <section id="forge-guide">
@@ -26,8 +28,44 @@ function Guides() {
         <p>
           The forge combines two items into one that keeps powers from both.
           Before confirming, check whether the result fits the board position
-          your build depends on.
+          your build depends on. As of Patch 1.0.26, both the Mega Forge and
+          Co-op Forge also accept potions to infuse the forged item, and
+          Alchemists can fuse potions at the Co-op Forge just like at a normal
+          forge.
         </p>
+      </section>
+      <section id="patch-1-0-27">
+        <h2>Patch 1.0.26 – 1.0.27 Mechanics &amp; Balance Changes</h2>
+        <ol className={styles.steps}>
+          <li>
+            <strong>Slot Machine (1.0.27):</strong> Spins cost roughly half as
+            much and now accept any item, not only weapons.
+          </li>
+          <li>
+            <strong>Statuses (1.0.26):</strong> Poison deals 0.1% of target Max
+            HP per stack per 3s tick (up to 10% per tick, doubled from 0.05% /
+            5% max). Bleed adds half as much of the last hit per stack.
+          </li>
+          <li>
+            <strong>Items (1.0.26):</strong> Granite Hammer’s bonus Dmg now
+            counts all of your Block (gear included) instead of base Block only;
+            Hoarder’s Ring and Open Palm Wraps no longer count potions as
+            trinkets; permanent-growth items cap at 10 triggers per battle.
+          </li>
+          <li>
+            <strong>Rivals &amp; Hearts (1.0.26):</strong> Climb rivals are now
+            matched to the strength of your board rather than floor alone.
+            Losing again on the same floor costs only 1 heart until you advance
+            to the next floor.
+          </li>
+          <li>
+            <strong>Heroes &amp; Name Tags (1.0.26):</strong> The Kidd, Fallen
+            Paladin, Pumpkin Head, Black Knight, Makken, Jerry, Ashigaru, and
+            Snuffy gained +10% base HP and Attack; The King and Haru received
+            -10% base HP and Attack. Fresh Recruit is unlocked from the start,
+            and the rank title Torchbearer was renamed to Lamplighter.
+          </li>
+        </ol>
       </section>
     </div>
   );

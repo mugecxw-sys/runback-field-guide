@@ -31,7 +31,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 
   return {
     title: `Dungeonbound ${category.label} | RUNBACK`,
-    description: `Browse ${category.count.toLocaleString('en-US')} ${category.label.toLowerCase()} in the Dungeonbound 1.0.25 Wiki on RUNBACK.`,
+    description: `Browse ${category.count.toLocaleString('en-US')} ${category.label.toLowerCase()} in the Dungeonbound 1.0.27 Wiki on RUNBACK.`,
     alternates: { canonical: category.href },
     robots: { index: indexable, follow: true },
   };

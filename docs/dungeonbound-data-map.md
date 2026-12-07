@@ -2,12 +2,11 @@
 
 ## 数据基线
 
-- 游戏数据版本：`1.0.25`
-- 提取包：`C:\Users\46067\Desktop\dungeonbound_wiki`
-- 本次纳入：31 张表、12,157 条记录、1,220 个图标
-- 站内索引：`public/data/dungeonbound-index-1.0.25.json`
-- 版本化表数据：`public/data/dungeonbound-<table>-1.0.25.json`
-- 图标索引：`public/data/dungeonbound-icons-1.0.25.json`
+- 游戏数据版本：`1.0.27`（基于 `1.0.25` 提取包 + `Dungeonbound_1.0.27_delta` 增量补丁，Steam build 27200292）
+- 本次纳入：31 张表、12,166 条记录、1,290 个图标（其中 7 张变化表与索引/图标清单生成 `-1.0.27.json`，其余 24 张未变化表沿用 `-1.0.25.json` 历史基线）
+- 站内索引：`public/data/dungeonbound-index-1.0.27.json`
+- 版本化表数据：`public/data/dungeonbound-<table>-1.0.27.json`（变化表）与 `public/data/dungeonbound-<table>-1.0.25.json`（未变化表）
+- 图标索引：`public/data/dungeonbound-icons-1.0.27.json`
 - 重建脚本：`scripts/prepare-dungeonbound-package.py`
 
 每张表沿用 RUNBACK board 的外层结构（`game`、`kind`、`gameVersion`、`count`、`entities`）。条目保留源表解析字段于 `sourceData`，并有统一的 `id`、`slug`、`name`、`icon`、`provenance`。冗余的 `raw_fields` 字符串未复制；其解析后的字段都保留在 `sourceData`。索引记录每张源表的 SHA-256，方便确认是否对应同一份提取数据。
