@@ -15,7 +15,9 @@
       "tags": [
         "XP Gain"
       ],
-      "filterGroup": "Base Game"
+      "filterGroup": "Base Game",
+      "actionHref": "/games/brotato/apprentice",
+      "actionLabel": "Build guide"
     },
     {
       "slug": "archaeologist",
@@ -27,7 +29,9 @@
       "tags": [
         "Base Game"
       ],
-      "filterGroup": "Base Game"
+      "filterGroup": "Base Game",
+      "actionHref": "/games/brotato/archaeologist",
+      "actionLabel": "Build guide"
     },
     {
       "slug": "arms-dealer",
@@ -53,7 +57,9 @@
       "tags": [
         "Elemental Damage"
       ],
-      "filterGroup": "Base Game"
+      "filterGroup": "Base Game",
+      "actionHref": "/games/brotato/arsonist",
+      "actionLabel": "Build guide"
     },
     {
       "slug": "artificer",
@@ -65,7 +71,9 @@
       "tags": [
         "Base Game"
       ],
-      "filterGroup": "Base Game"
+      "filterGroup": "Base Game",
+      "actionHref": "/games/brotato/artificer",
+      "actionLabel": "Build guide"
     },
     {
       "slug": "baby",
@@ -77,7 +85,9 @@
       "tags": [
         "XP Gain"
       ],
-      "filterGroup": "Base Game"
+      "filterGroup": "Base Game",
+      "actionHref": "/games/brotato/baby",
+      "actionLabel": "Build guide"
     },
     {
       "slug": "beast-master",
@@ -89,7 +99,9 @@
       "tags": [
         "Start: Lootworm"
       ],
-      "filterGroup": "Base Game"
+      "filterGroup": "Base Game",
+      "actionHref": "/games/brotato/beast-master",
+      "actionLabel": "Build guide"
     },
     {
       "slug": "brawler",
@@ -101,7 +113,9 @@
       "tags": [
         "Melee Damage"
       ],
-      "filterGroup": "Base Game"
+      "filterGroup": "Base Game",
+      "actionHref": "/games/brotato/brawler",
+      "actionLabel": "Build guide"
     },
     {
       "slug": "buccaneer",
@@ -113,7 +127,9 @@
       "tags": [
         "Abyssal Terrors"
       ],
-      "filterGroup": "Abyssal Terrors"
+      "filterGroup": "Abyssal Terrors",
+      "actionHref": "/games/brotato/buccaneer",
+      "actionLabel": "Build guide"
     },
     {
       "slug": "builder",
@@ -126,7 +142,9 @@
         "Start: Builder's Turret",
         "Engineering"
       ],
-      "filterGroup": "Abyssal Terrors"
+      "filterGroup": "Abyssal Terrors",
+      "actionHref": "/games/brotato/builder",
+      "actionLabel": "Build guide"
     },
     {
       "slug": "bull",
@@ -139,7 +157,9 @@
         "Armor",
         "HP Regeneration"
       ],
-      "filterGroup": "Base Game"
+      "filterGroup": "Base Game",
+      "actionHref": "/games/brotato/bull",
+      "actionLabel": "Build guide"
     },
     {
       "slug": "captain",
@@ -151,7 +171,9 @@
       "tags": [
         "XP Gain"
       ],
-      "filterGroup": "Abyssal Terrors"
+      "filterGroup": "Abyssal Terrors",
+      "actionHref": "/games/brotato/captain",
+      "actionLabel": "Build guide"
     },
     {
       "slug": "caveman",
@@ -163,7 +185,9 @@
       "tags": [
         "Base Game"
       ],
-      "filterGroup": "Base Game"
+      "filterGroup": "Base Game",
+      "actionHref": "/games/brotato/caveman",
+      "actionLabel": "Build guide"
     },
     {
       "slug": "chef",
@@ -175,7 +199,9 @@
       "tags": [
         "Start: Scared Sausage"
       ],
-      "filterGroup": "Abyssal Terrors"
+      "filterGroup": "Abyssal Terrors",
+      "actionHref": "/games/brotato/chef",
+      "actionLabel": "Build guide"
     },
     {
       "slug": "chunky",
@@ -187,7 +213,9 @@
       "tags": [
         "Max HP"
       ],
-      "filterGroup": "Base Game"
+      "filterGroup": "Base Game",
+      "actionHref": "/games/brotato/chunky",
+      "actionLabel": "Build guide"
     },
     {
       "slug": "crazy",
@@ -200,7 +228,9 @@
         "Crit Chance",
         "Melee Damage"
       ],
-      "filterGroup": "Base Game"
+      "filterGroup": "Base Game",
+      "actionHref": "/games/brotato/crazy",
+      "actionLabel": "Build guide"
     },
     {
       "slug": "creature",
@@ -213,7 +243,9 @@
         "Curse",
         "XP Gain"
       ],
-      "filterGroup": "Abyssal Terrors"
+      "filterGroup": "Abyssal Terrors",
+      "actionHref": "/games/brotato/creature",
+      "actionLabel": "Build guide"
     },
     {
       "slug": "cryptid",
@@ -225,7 +257,9 @@
       "tags": [
         "Dodge"
       ],
-      "filterGroup": "Base Game"
+      "filterGroup": "Base Game",
+      "actionHref": "/games/brotato/cryptid",
+      "actionLabel": "Build guide"
     },
     {
       "slug": "curious",
@@ -238,7 +272,9 @@
         "Start: Spyglass",
         "Luck"
       ],
-      "filterGroup": "Abyssal Terrors"
+      "filterGroup": "Abyssal Terrors",
+      "actionHref": "/games/brotato/curious",
+      "actionLabel": "Build guide"
     },
     {
       "slug": "cyborg",
@@ -265,7 +301,9 @@
       "tags": [
         "Base Game"
       ],
-      "filterGroup": "Base Game"
+      "filterGroup": "Base Game",
+      "actionHref": "/games/brotato/demon",
+      "actionLabel": "Build guide"
     },
     {
       "slug": "diver",
@@ -279,7 +317,9 @@
         "Crit Chance",
         "Melee Damage"
       ],
-      "filterGroup": "Abyssal Terrors"
+      "filterGroup": "Abyssal Terrors",
+      "actionHref": "/games/brotato/diver",
+      "actionLabel": "Build guide"
     },
     {
       "slug": "doctor",
@@ -291,7 +331,9 @@
       "tags": [
         "HP Regeneration"
       ],
-      "filterGroup": "Base Game"
+      "filterGroup": "Base Game",
+      "actionHref": "/games/brotato/doctor",
+      "actionLabel": "Build guide"
     },
     {
       "slug": "droid",
@@ -303,7 +345,9 @@
       "tags": [
         "Base Game"
       ],
-      "filterGroup": "Base Game"
+      "filterGroup": "Base Game",
+      "actionHref": "/games/brotato/droid",
+      "actionLabel": "Build guide"
     },
     {
       "slug": "druid",
@@ -315,7 +359,9 @@
       "tags": [
         "Luck"
       ],
-      "filterGroup": "Abyssal Terrors"
+      "filterGroup": "Abyssal Terrors",
+      "actionHref": "/games/brotato/druid",
+      "actionLabel": "Build guide"
     },
     {
       "slug": "dwarf",
@@ -327,7 +373,9 @@
       "tags": [
         "Engineering"
       ],
-      "filterGroup": "Abyssal Terrors"
+      "filterGroup": "Abyssal Terrors",
+      "actionHref": "/games/brotato/dwarf",
+      "actionLabel": "Build guide"
     },
     {
       "slug": "engineer",
@@ -339,7 +387,9 @@
       "tags": [
         "Engineering"
       ],
-      "filterGroup": "Base Game"
+      "filterGroup": "Base Game",
+      "actionHref": "/games/brotato/engineer",
+      "actionLabel": "Build guide"
     },
     {
       "slug": "entrepreneur",
@@ -351,7 +401,9 @@
       "tags": [
         "Harvesting"
       ],
-      "filterGroup": "Base Game"
+      "filterGroup": "Base Game",
+      "actionHref": "/games/brotato/entrepreneur",
+      "actionLabel": "Build guide"
     },
     {
       "slug": "explorer",
@@ -364,7 +416,9 @@
         "Start: Lumberjack Shirt",
         "Speed"
       ],
-      "filterGroup": "Base Game"
+      "filterGroup": "Base Game",
+      "actionHref": "/games/brotato/explorer",
+      "actionLabel": "Build guide"
     },
     {
       "slug": "farmer",
@@ -377,7 +431,9 @@
         "Start: Garden",
         "Harvesting"
       ],
-      "filterGroup": "Base Game"
+      "filterGroup": "Base Game",
+      "actionHref": "/games/brotato/farmer",
+      "actionLabel": "Build guide"
     },
     {
       "slug": "fisherman",
@@ -389,7 +445,9 @@
       "tags": [
         "Base Game"
       ],
-      "filterGroup": "Base Game"
+      "filterGroup": "Base Game",
+      "actionHref": "/games/brotato/fisherman",
+      "actionLabel": "Build guide"
     },
     {
       "slug": "gangster",
@@ -401,7 +459,9 @@
       "tags": [
         "Abyssal Terrors"
       ],
-      "filterGroup": "Abyssal Terrors"
+      "filterGroup": "Abyssal Terrors",
+      "actionHref": "/games/brotato/gangster",
+      "actionLabel": "Build guide"
     },
     {
       "slug": "generalist",
@@ -414,7 +474,9 @@
         "Melee Damage",
         "Ranged Damage"
       ],
-      "filterGroup": "Base Game"
+      "filterGroup": "Base Game",
+      "actionHref": "/games/brotato/generalist",
+      "actionLabel": "Build guide"
     },
     {
       "slug": "ghost",
@@ -426,7 +488,9 @@
       "tags": [
         "Dodge"
       ],
-      "filterGroup": "Base Game"
+      "filterGroup": "Base Game",
+      "actionHref": "/games/brotato/ghost",
+      "actionLabel": "Build guide"
     },
     {
       "slug": "gladiator",
@@ -438,7 +502,9 @@
       "tags": [
         "Melee Damage"
       ],
-      "filterGroup": "Base Game"
+      "filterGroup": "Base Game",
+      "actionHref": "/games/brotato/gladiator",
+      "actionLabel": "Build guide"
     },
     {
       "slug": "glutton",
@@ -450,7 +516,9 @@
       "tags": [
         "Melee Damage"
       ],
-      "filterGroup": "Base Game"
+      "filterGroup": "Base Game",
+      "actionHref": "/games/brotato/glutton",
+      "actionLabel": "Build guide"
     },
     {
       "slug": "golem",
@@ -477,7 +545,9 @@
       "tags": [
         "Speed"
       ],
-      "filterGroup": "Abyssal Terrors"
+      "filterGroup": "Abyssal Terrors",
+      "actionHref": "/games/brotato/hiker",
+      "actionLabel": "Build guide"
     },
     {
       "slug": "hunter",
@@ -490,7 +560,9 @@
         "Range",
         "Crit Chance"
       ],
-      "filterGroup": "Base Game"
+      "filterGroup": "Base Game",
+      "actionHref": "/games/brotato/hunter",
+      "actionLabel": "Build guide"
     },
     {
       "slug": "jack",
@@ -502,7 +574,9 @@
       "tags": [
         "Base Game"
       ],
-      "filterGroup": "Base Game"
+      "filterGroup": "Base Game",
+      "actionHref": "/games/brotato/jack",
+      "actionLabel": "Build guide"
     },
     {
       "slug": "king",
@@ -514,7 +588,9 @@
       "tags": [
         "Base Game"
       ],
-      "filterGroup": "Base Game"
+      "filterGroup": "Base Game",
+      "actionHref": "/games/brotato/king",
+      "actionLabel": "Build guide"
     },
     {
       "slug": "knight",
@@ -526,7 +602,9 @@
       "tags": [
         "Armor"
       ],
-      "filterGroup": "Base Game"
+      "filterGroup": "Base Game",
+      "actionHref": "/games/brotato/knight",
+      "actionLabel": "Build guide"
     },
     {
       "slug": "lich",
@@ -553,7 +631,9 @@
       "tags": [
         "Base Game"
       ],
-      "filterGroup": "Base Game"
+      "filterGroup": "Base Game",
+      "actionHref": "/games/brotato/loud",
+      "actionLabel": "Build guide"
     },
     {
       "slug": "lucky",
@@ -565,7 +645,9 @@
       "tags": [
         "Luck"
       ],
-      "filterGroup": "Base Game"
+      "filterGroup": "Base Game",
+      "actionHref": "/games/brotato/lucky",
+      "actionLabel": "Build guide"
     },
     {
       "slug": "mad-scientist",
@@ -577,7 +659,9 @@
       "tags": [
         "Base Game"
       ],
-      "filterGroup": "Base Game"
+      "filterGroup": "Base Game",
+      "actionHref": "/games/brotato/mad-scientist",
+      "actionLabel": "Build guide"
     },
     {
       "slug": "mage",
@@ -605,7 +689,9 @@
         "Max HP",
         "Armor"
       ],
-      "filterGroup": "Base Game"
+      "filterGroup": "Base Game",
+      "actionHref": "/games/brotato/masochist",
+      "actionLabel": "Build guide"
     },
     {
       "slug": "multitasker",
@@ -617,7 +703,9 @@
       "tags": [
         "Base Game"
       ],
-      "filterGroup": "Base Game"
+      "filterGroup": "Base Game",
+      "actionHref": "/games/brotato/multitasker",
+      "actionLabel": "Build guide"
     },
     {
       "slug": "mutant",
@@ -629,7 +717,9 @@
       "tags": [
         "XP Gain"
       ],
-      "filterGroup": "Base Game"
+      "filterGroup": "Base Game",
+      "actionHref": "/games/brotato/mutant",
+      "actionLabel": "Build guide"
     },
     {
       "slug": "ogre",
@@ -642,7 +732,9 @@
         "Max HP",
         "Melee Damage"
       ],
-      "filterGroup": "Abyssal Terrors"
+      "filterGroup": "Abyssal Terrors",
+      "actionHref": "/games/brotato/ogre",
+      "actionLabel": "Build guide"
     },
     {
       "slug": "old",
@@ -654,7 +746,9 @@
       "tags": [
         "Base Game"
       ],
-      "filterGroup": "Base Game"
+      "filterGroup": "Base Game",
+      "actionHref": "/games/brotato/old",
+      "actionLabel": "Build guide"
     },
     {
       "slug": "one-armed",
@@ -666,7 +760,9 @@
       "tags": [
         "Damage"
       ],
-      "filterGroup": "Base Game"
+      "filterGroup": "Base Game",
+      "actionHref": "/games/brotato/one-armed",
+      "actionLabel": "Build guide"
     },
     {
       "slug": "pacifist",
@@ -680,7 +776,9 @@
         "Max HP",
         "HP Regeneration"
       ],
-      "filterGroup": "Base Game"
+      "filterGroup": "Base Game",
+      "actionHref": "/games/brotato/pacifist",
+      "actionLabel": "Build guide"
     },
     {
       "slug": "poacher",
@@ -692,7 +790,9 @@
       "tags": [
         "Base Game"
       ],
-      "filterGroup": "Base Game"
+      "filterGroup": "Base Game",
+      "actionHref": "/games/brotato/poacher",
+      "actionLabel": "Build guide"
     },
     {
       "slug": "ranger",
@@ -705,7 +805,9 @@
         "Ranged Damage",
         "Range"
       ],
-      "filterGroup": "Base Game"
+      "filterGroup": "Base Game",
+      "actionHref": "/games/brotato/ranger",
+      "actionLabel": "Build guide"
     },
     {
       "slug": "renegade",
@@ -717,7 +819,9 @@
       "tags": [
         "Base Game"
       ],
-      "filterGroup": "Base Game"
+      "filterGroup": "Base Game",
+      "actionHref": "/games/brotato/renegade",
+      "actionLabel": "Build guide"
     },
     {
       "slug": "romantic",
@@ -729,7 +833,9 @@
       "tags": [
         "Abyssal Terrors"
       ],
-      "filterGroup": "Abyssal Terrors"
+      "filterGroup": "Abyssal Terrors",
+      "actionHref": "/games/brotato/romantic",
+      "actionLabel": "Build guide"
     },
     {
       "slug": "sailor",
@@ -741,7 +847,9 @@
       "tags": [
         "Curse"
       ],
-      "filterGroup": "Abyssal Terrors"
+      "filterGroup": "Abyssal Terrors",
+      "actionHref": "/games/brotato/sailor",
+      "actionLabel": "Build guide"
     },
     {
       "slug": "saver",
@@ -753,7 +861,9 @@
       "tags": [
         "Start: Piggy Bank"
       ],
-      "filterGroup": "Base Game"
+      "filterGroup": "Base Game",
+      "actionHref": "/games/brotato/saver",
+      "actionLabel": "Build guide"
     },
     {
       "slug": "sick",
@@ -765,7 +875,9 @@
       "tags": [
         "Life Steal"
       ],
-      "filterGroup": "Base Game"
+      "filterGroup": "Base Game",
+      "actionHref": "/games/brotato/sick",
+      "actionLabel": "Build guide"
     },
     {
       "slug": "soldier",
@@ -777,7 +889,9 @@
       "tags": [
         "Base Game"
       ],
-      "filterGroup": "Base Game"
+      "filterGroup": "Base Game",
+      "actionHref": "/games/brotato/soldier",
+      "actionLabel": "Build guide"
     },
     {
       "slug": "speedy",
@@ -789,7 +903,9 @@
       "tags": [
         "Speed"
       ],
-      "filterGroup": "Base Game"
+      "filterGroup": "Base Game",
+      "actionHref": "/games/brotato/speedy",
+      "actionLabel": "Build guide"
     },
     {
       "slug": "streamer",
@@ -801,7 +917,9 @@
       "tags": [
         "Base Game"
       ],
-      "filterGroup": "Base Game"
+      "filterGroup": "Base Game",
+      "actionHref": "/games/brotato/streamer",
+      "actionLabel": "Build guide"
     },
     {
       "slug": "survivor",
@@ -813,7 +931,9 @@
       "tags": [
         "Base Game"
       ],
-      "filterGroup": "Base Game"
+      "filterGroup": "Base Game",
+      "actionHref": "/games/brotato/survivor",
+      "actionLabel": "Build guide"
     },
     {
       "slug": "technomage",
@@ -827,7 +947,9 @@
         "Elemental Damage",
         "Engineering"
       ],
-      "filterGroup": "Base Game"
+      "filterGroup": "Base Game",
+      "actionHref": "/games/brotato/technomage",
+      "actionLabel": "Build guide"
     },
     {
       "slug": "time-shifter",
@@ -839,7 +961,9 @@
       "tags": [
         "Speed"
       ],
-      "filterGroup": "Base Game"
+      "filterGroup": "Base Game",
+      "actionHref": "/games/brotato/time-shifter",
+      "actionLabel": "Build guide"
     },
     {
       "slug": "vagabond",
@@ -851,7 +975,9 @@
       "tags": [
         "Base Game"
       ],
-      "filterGroup": "Base Game"
+      "filterGroup": "Base Game",
+      "actionHref": "/games/brotato/vagabond",
+      "actionLabel": "Build guide"
     },
     {
       "slug": "vampire",
@@ -863,7 +989,9 @@
       "tags": [
         "Life Steal"
       ],
-      "filterGroup": "Base Game"
+      "filterGroup": "Base Game",
+      "actionHref": "/games/brotato/vampire",
+      "actionLabel": "Build guide"
     },
     {
       "slug": "variant",
@@ -875,7 +1003,9 @@
       "tags": [
         "Base Game"
       ],
-      "filterGroup": "Base Game"
+      "filterGroup": "Base Game",
+      "actionHref": "/games/brotato/variant",
+      "actionLabel": "Build guide"
     },
     {
       "slug": "veteran",
@@ -887,7 +1017,9 @@
       "tags": [
         "Base Game"
       ],
-      "filterGroup": "Base Game"
+      "filterGroup": "Base Game",
+      "actionHref": "/games/brotato/veteran",
+      "actionLabel": "Build guide"
     },
     {
       "slug": "well-rounded",
@@ -899,7 +1031,9 @@
       "tags": [
         "Base Game"
       ],
-      "filterGroup": "Base Game"
+      "filterGroup": "Base Game",
+      "actionHref": "/games/brotato/well-rounded",
+      "actionLabel": "Build guide"
     },
     {
       "slug": "wildling",
@@ -911,7 +1045,9 @@
       "tags": [
         "Base Game"
       ],
-      "filterGroup": "Base Game"
+      "filterGroup": "Base Game",
+      "actionHref": "/games/brotato/wildling",
+      "actionLabel": "Build guide"
     },
     {
       "slug": "wounded",
@@ -923,7 +1059,9 @@
       "tags": [
         "Start: Tardigrade"
       ],
-      "filterGroup": "Base Game"
+      "filterGroup": "Base Game",
+      "actionHref": "/games/brotato/wounded",
+      "actionLabel": "Build guide"
     }
   ]
 }

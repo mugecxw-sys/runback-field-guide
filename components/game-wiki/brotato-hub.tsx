@@ -101,8 +101,10 @@ function ArticleLink({ article }: { article: GameArticle }) {
 }
 
 export function BrotatoHub({ library }: { library: ArticleLibrary }) {
-  const guideArticles = library.articles.filter((a) => a.category !== 'Wiki');
-  const bySlug = new Map(guideArticles.map((article) => [article.slug, article]));
+  const guideArticles = library.articles.filter(
+    (a) => a.category !== 'Wiki' && a.category !== 'Builds',
+  );
+  const bySlug = new Map(library.articles.map((article) => [article.slug, article]));
   const starterGuides = starterSlugs
     .map((slug) => bySlug.get(slug))
     .filter((article): article is GameArticle => Boolean(article));

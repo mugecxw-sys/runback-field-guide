@@ -36,7 +36,15 @@ function NavigationLinks({ links, renderLink, collapsibleSubLinks, activeHref }:
             >
               <ChevronDown size={15} aria-hidden="true" className="group-open:rotate-180" />
             </summary>
-            <div>{children}</div>
+            <div
+              className={
+                children.length > 18
+                  ? 'max-h-[min(52vh,440px)] overflow-y-auto pr-1'
+                  : undefined
+              }
+            >
+              {children}
+            </div>
           </details>
         </div>
       );

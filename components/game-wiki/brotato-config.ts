@@ -1,3 +1,4 @@
+import brotatoBuildsFile from '@/public/data/brotato-builds-1.2.0.6.json';
 import wikiIndex from '@/public/data/brotato-index-1.2.0.6.json';
 import { findLibrary } from '@/lib/game-articles';
 import type { GameWikiConfig } from './game-wiki';
@@ -53,6 +54,7 @@ export const brotatoPaths = {
   luck: `${brotatoHubHref}/luck`,
   enemies: `${brotatoHubHref}/enemies`,
   endless: `${brotatoHubHref}/endless`,
+  apprentice: `${brotatoHubHref}/apprentice`,
   armsDealer: `${brotatoHubHref}/arms-dealer`,
   cyborg: `${brotatoHubHref}/cyborg`,
   golem: `${brotatoHubHref}/golem`,
@@ -91,7 +93,7 @@ export function getBrotatoWikiCategory(
 const brotatoArticles = findLibrary('brotato')?.articles ?? [];
 const guideCategories = [
   ...new Set(brotatoArticles.map((a) => a.category)),
-].filter((category) => category !== 'Wiki');
+].filter((category) => category !== 'Wiki' && category !== 'Builds');
 
 export function brotatoGuideAnchorId(category: string): string {
   return category.toLowerCase().replace(/[^a-z0-9]+/g, '-');
@@ -102,13 +104,12 @@ const guideSubLinks = guideCategories.map((category) => ({
   href: `${brotatoPaths.guides}#${brotatoGuideAnchorId(category)}`,
 }));
 
-const buildSubLinks = [
-  { label: 'Arms Dealer', href: brotatoPaths.armsDealer },
-  { label: 'Cyborg', href: brotatoPaths.cyborg },
-  { label: 'Golem', href: brotatoPaths.golem },
-  { label: 'Lich', href: brotatoPaths.lich },
-  { label: 'Mage', href: brotatoPaths.mage },
-];
+const buildSubLinks = [...brotatoBuildsFile.builds]
+  .sort((a, b) => a.characterName.localeCompare(b.characterName))
+  .map((b) => ({
+    label: b.characterName,
+    href: b.href,
+  }));
 
 export const brotatoWikiConfig: GameWikiConfig = {
   gameName: 'Brotato',

@@ -39,6 +39,7 @@ import {
   brotatoPaths,
   brotatoWikiCategories,
 } from '@/components/game-wiki/brotato-config';
+import { brotatoBuilds } from '@/lib/brotato-builds-data';
 import {
   evaluateEntityIndexability,
   evaluateGameHubIndexability,
@@ -235,6 +236,7 @@ const hadesIIWikiSitemapPages = [
 ];
 
 const brotatoWikiLastModified = '2026-12-07T00:00:00.000Z';
+const brotatoBuildSlugSet = new Set(brotatoBuilds.map((b) => b.slug));
 const brotatoWikiSitemapPages = [
   {
     url: `${siteUrl}${brotatoPaths.guides}`,
@@ -242,6 +244,18 @@ const brotatoWikiSitemapPages = [
     changeFrequency: 'monthly' as const,
     priority: 0.85,
   },
+  {
+    url: `${siteUrl}${brotatoPaths.builds}`,
+    lastModified: brotatoWikiLastModified,
+    changeFrequency: 'monthly' as const,
+    priority: 0.9,
+  },
+  ...brotatoBuilds.map((b) => ({
+    url: `${siteUrl}${b.href}`,
+    lastModified: b.publishedAt,
+    changeFrequency: 'monthly' as const,
+    priority: 0.8,
+  })),
   {
     url: `${siteUrl}${brotatoPaths.wiki}`,
     lastModified: brotatoWikiLastModified,
@@ -286,7 +300,15 @@ export default function sitemap(): MetadataRoute.Sitemap {
         priority: 0.9,
       },
       ...game.articles
-        .filter((article) => !(game.slug === 'brotato' && article.slug === 'wiki'))
+        .filter(
+          (article) =>
+            !(
+              game.slug === 'brotato' &&
+              (article.slug === 'wiki' ||
+                article.slug === 'builds' ||
+                brotatoBuildSlugSet.has(article.slug))
+            ),
+        )
         .map((article) => ({
           url: `${siteUrl}/games/${game.slug}/${article.slug}`,
           lastModified: articleSortDate(article),

@@ -24,7 +24,7 @@ function GuideRow({ article }: { article: GameArticle }) {
 
 export function BrotatoGuidesPage() {
   const articles = (findLibrary('brotato')?.articles ?? []).filter(
-    (a) => a.category !== 'Wiki',
+    (a) => a.category !== 'Wiki' && a.category !== 'Builds',
   );
   const groups = [...new Set(articles.map((a) => a.category))];
 
@@ -65,8 +65,8 @@ export function BrotatoGuidesPage() {
               Guides
             </h1>
             <p className={styles.lead}>
-              Source-backed character builds, shop economy routes, Luck rules,
-              enemy threat responses, and Endless mode preparation.
+              Source-backed mechanics guides, Luck rules, enemy threat
+              responses, and Endless mode preparation.
             </p>
           </header>
 

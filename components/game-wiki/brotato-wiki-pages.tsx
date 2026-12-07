@@ -110,6 +110,7 @@ export function BrotatoWikiDirectoryPage() {
 
 const weaponBuildLinks = [
   { label: 'Build Paths', href: brotatoPaths.builds },
+  { label: 'Apprentice', href: brotatoPaths.apprentice },
   { label: 'Arms Dealer', href: brotatoPaths.armsDealer },
   { label: 'Cyborg', href: brotatoPaths.cyborg },
   { label: 'Golem', href: brotatoPaths.golem },
