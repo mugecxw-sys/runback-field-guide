@@ -1,0 +1,1929 @@
+{
+  "game": "brotato",
+  "version": "1.2.0.6",
+  "category": "challenges",
+  "label": "Challenges & Unlocks",
+  "count": 160,
+  "entities": [
+    {
+      "slug": "advanced-technology",
+      "name": "Advanced Technology",
+      "icon": "/images/games/brotato/icons/ic_f077e3b7a4.webp",
+      "badge": "Character",
+      "subtitle": "Reward: Cyborg",
+      "summary": "Reach 10 Ranged Damage and get 3 structures at the same time. Unlocks: Cyborg.",
+      "tags": [
+        "Character Unlock"
+      ],
+      "filterGroup": "Character Unlock"
+    },
+    {
+      "slug": "agriculture",
+      "name": "Agriculture",
+      "icon": "/images/games/brotato/icons/ic_2f1666aa54.webp",
+      "badge": "Character",
+      "subtitle": "Reward: Farmer",
+      "summary": "Reach 200 Harvesting. Unlocks: Farmer.",
+      "tags": [
+        "Character Unlock"
+      ],
+      "filterGroup": "Character Unlock"
+    },
+    {
+      "slug": "all-i-want-is-loot",
+      "name": "All I want is loot",
+      "icon": "/images/games/brotato/icons/ic_64c14e1d4d.webp",
+      "badge": "Item",
+      "subtitle": "Reward: Lootworm",
+      "summary": "Leave at least 20 materials on the ground at the end of the wave. Unlocks: Lootworm.",
+      "tags": [
+        "Item Unlock"
+      ],
+      "filterGroup": "Item Unlock"
+    },
+    {
+      "slug": "apprentice",
+      "name": "Apprentice",
+      "icon": "/images/games/brotato/icons/ic_5fc07611b1.webp",
+      "badge": "Weapon",
+      "subtitle": "Reward: Quarterstaff",
+      "summary": "Win a run with Apprentice. Unlocks: Quarterstaff.",
+      "tags": [
+        "Weapon Unlock"
+      ],
+      "filterGroup": "Weapon Unlock"
+    },
+    {
+      "slug": "archaeologist",
+      "name": "Archaeologist",
+      "icon": "/images/games/brotato/icons/ic_3e76355f6c.webp",
+      "badge": "Item",
+      "subtitle": "Reward: Dig Site",
+      "summary": "Win a run with Archaeologist. Unlocks: Dig Site.",
+      "tags": [
+        "Item Unlock"
+      ],
+      "filterGroup": "Item Unlock"
+    },
+    {
+      "slug": "arms-dealer",
+      "name": "Arms Dealer",
+      "icon": "/images/games/brotato/icons/ic_67733345e6.webp",
+      "badge": "Item",
+      "subtitle": "Reward: Anvil",
+      "summary": "Win a run with Arms Dealer. Unlocks: Anvil.",
+      "tags": [
+        "Item Unlock"
+      ],
+      "filterGroup": "Item Unlock"
+    },
+    {
+      "slug": "arsonist",
+      "name": "Arsonist",
+      "icon": "/images/games/brotato/icons/ic_ce790b0a00.webp",
+      "badge": "Item",
+      "subtitle": "Reward: Magma Boots",
+      "summary": "Win a run with Arsonist. Unlocks: Magma Boots.",
+      "tags": [
+        "Item Unlock"
+      ],
+      "filterGroup": "Item Unlock"
+    },
+    {
+      "slug": "artificer",
+      "name": "Artificer",
+      "icon": "/images/games/brotato/icons/ic_c174dd4436.webp",
+      "badge": "Item",
+      "subtitle": "Reward: Explosive Shells",
+      "summary": "Win a run with Artificer. Unlocks: Explosive Shells.",
+      "tags": [
+        "Item Unlock"
+      ],
+      "filterGroup": "Item Unlock"
+    },
+    {
+      "slug": "baby",
+      "name": "Baby",
+      "icon": "/images/games/brotato/icons/ic_402cedd383.webp",
+      "badge": "Item",
+      "subtitle": "Reward: Celery Tea",
+      "summary": "Win a run with Baby. Unlocks: Celery Tea.",
+      "tags": [
+        "Item Unlock"
+      ],
+      "filterGroup": "Item Unlock"
+    },
+    {
+      "slug": "baited",
+      "name": "Baited",
+      "icon": "/images/games/brotato/icons/ic_ffcf8c3bd7.webp",
+      "badge": "Character",
+      "subtitle": "Reward: Fisherman",
+      "summary": "Get 2 Bait during a run. Unlocks: Fisherman.",
+      "tags": [
+        "Character Unlock"
+      ],
+      "filterGroup": "Character Unlock"
+    },
+    {
+      "slug": "barbecue",
+      "name": "Barbecue",
+      "icon": "/images/games/brotato/icons/ic_c6e4e1a536.webp",
+      "badge": "Character",
+      "subtitle": "Reward: Chef",
+      "summary": "Have at least 25 enemies burning at the same time. Unlocks: Chef.",
+      "tags": [
+        "Character Unlock"
+      ],
+      "filterGroup": "Character Unlock"
+    },
+    {
+      "slug": "beast-master",
+      "name": "Beast Master",
+      "icon": "/images/games/brotato/icons/ic_a509927c0b.webp",
+      "badge": "Item",
+      "subtitle": "Reward: Scapegoat",
+      "summary": "Win a run with Beast Master. Unlocks: Scapegoat.",
+      "tags": [
+        "Item Unlock"
+      ],
+      "filterGroup": "Item Unlock"
+    },
+    {
+      "slug": "bip-bop",
+      "name": "Bip Bop!",
+      "icon": "/images/games/brotato/icons/ic_331019bec4.webp",
+      "badge": "Item",
+      "subtitle": "Reward: Bot-O-Mine",
+      "summary": "Equip at least 6 weapons that scale with Engineering. Unlocks: Bot-O-Mine.",
+      "tags": [
+        "Item Unlock"
+      ],
+      "filterGroup": "Item Unlock"
+    },
+    {
+      "slug": "blind-greed",
+      "name": "Blind Greed",
+      "icon": "/images/games/brotato/icons/ic_135eb5087c.webp",
+      "badge": "Character",
+      "subtitle": "Reward: Buccaneer",
+      "summary": "Reach 100 % Pickup Range. Unlocks: Buccaneer.",
+      "tags": [
+        "Character Unlock"
+      ],
+      "filterGroup": "Character Unlock"
+    },
+    {
+      "slug": "blood-drinker",
+      "name": "Blood Drinker",
+      "icon": "/images/games/brotato/icons/ic_a80b30d515.webp",
+      "badge": "Character",
+      "subtitle": "Reward: Vampire",
+      "summary": "Reach 40 % Life Steal. Unlocks: Vampire.",
+      "tags": [
+        "Character Unlock"
+      ],
+      "filterGroup": "Character Unlock"
+    },
+    {
+      "slug": "bone-collector",
+      "name": "Bone Collector",
+      "icon": "/images/games/brotato/icons/ic_3308fcb34d.webp",
+      "badge": "Character",
+      "subtitle": "Reward: Caveman",
+      "summary": "Equip 5 fossils in a single run. Unlocks: Caveman.",
+      "tags": [
+        "Character Unlock"
+      ],
+      "filterGroup": "Character Unlock"
+    },
+    {
+      "slug": "booooooooo",
+      "name": "BooOOooOoo~",
+      "icon": "/images/games/brotato/icons/ic_c705355b0c.webp",
+      "badge": "Item",
+      "subtitle": "Reward: Ghost Outfit",
+      "summary": "Reach 70 Dodge. Unlocks: Ghost Outfit.",
+      "tags": [
+        "Item Unlock"
+      ],
+      "filterGroup": "Item Unlock"
+    },
+    {
+      "slug": "bourgeoisie",
+      "name": "Bourgeoisie",
+      "icon": "/images/games/brotato/icons/ic_3acaf5f63d.webp",
+      "badge": "Character",
+      "subtitle": "Reward: King",
+      "summary": "Get 3 tier IV weapons at once. Unlocks: King.",
+      "tags": [
+        "Character Unlock"
+      ],
+      "filterGroup": "Character Unlock"
+    },
+    {
+      "slug": "brawler",
+      "name": "Brawler",
+      "icon": "/images/games/brotato/icons/ic_702fb57874.webp",
+      "badge": "Weapon",
+      "subtitle": "Reward: Power Fist",
+      "summary": "Win a run with Brawler. Unlocks: Power Fist.",
+      "tags": [
+        "Weapon Unlock"
+      ],
+      "filterGroup": "Weapon Unlock"
+    },
+    {
+      "slug": "buccaneer",
+      "name": "Buccaneer",
+      "icon": "/images/games/brotato/icons/ic_ddfe81ecbd.webp",
+      "badge": "Item",
+      "subtitle": "Reward: Eyepatch",
+      "summary": "Win a run with Buccaneer. Unlocks: Eyepatch.",
+      "tags": [
+        "Item Unlock"
+      ],
+      "filterGroup": "Item Unlock"
+    },
+    {
+      "slug": "builder",
+      "name": "Builder",
+      "icon": "/images/games/brotato/icons/ic_2e33426341.webp",
+      "badge": "Item",
+      "subtitle": "Reward: Lighthouse",
+      "summary": "Win a run with Builder. Unlocks: Lighthouse.",
+      "tags": [
+        "Item Unlock"
+      ],
+      "filterGroup": "Item Unlock"
+    },
+    {
+      "slug": "bull",
+      "name": "Bull",
+      "icon": "/images/games/brotato/icons/ic_390eca228a.webp",
+      "badge": "Item",
+      "subtitle": "Reward: Gnome",
+      "summary": "Win a run with Bull. Unlocks: Gnome.",
+      "tags": [
+        "Item Unlock"
+      ],
+      "filterGroup": "Item Unlock"
+    },
+    {
+      "slug": "captain",
+      "name": "Captain",
+      "icon": "/images/games/brotato/icons/ic_173bdf68f6.webp",
+      "badge": "Weapon",
+      "subtitle": "Reward: Captain’s Sword",
+      "summary": "Win a run with Captain. Unlocks: Captain’s Sword.",
+      "tags": [
+        "Weapon Unlock"
+      ],
+      "filterGroup": "Weapon Unlock"
+    },
+    {
+      "slug": "cautious",
+      "name": "Cautious",
+      "icon": "/images/games/brotato/icons/ic_21e18e7cc7.webp",
+      "badge": "Character",
+      "subtitle": "Reward: Diver",
+      "summary": "Kill 1000 enemies that are more than 700 range away from you. Unlocks: Diver.",
+      "tags": [
+        "Character Unlock"
+      ],
+      "filterGroup": "Character Unlock"
+    },
+    {
+      "slug": "caveman",
+      "name": "Caveman",
+      "icon": "/images/games/brotato/icons/ic_0845f1ab30.webp",
+      "badge": "Weapon",
+      "subtitle": "Reward: Blowgun",
+      "summary": "Win a run with Caveman. Unlocks: Blowgun.",
+      "tags": [
+        "Weapon Unlock"
+      ],
+      "filterGroup": "Weapon Unlock"
+    },
+    {
+      "slug": "chef",
+      "name": "Chef",
+      "icon": "/images/games/brotato/icons/ic_e9f568b4ef.webp",
+      "badge": "Weapon",
+      "subtitle": "Reward: Spoon",
+      "summary": "Win a run with Chef. Unlocks: Spoon.",
+      "tags": [
+        "Weapon Unlock"
+      ],
+      "filterGroup": "Weapon Unlock"
+    },
+    {
+      "slug": "chunky",
+      "name": "Chunky",
+      "icon": "/images/games/brotato/icons/ic_460bd8fd98.webp",
+      "badge": "Weapon",
+      "subtitle": "Reward: Potato Thrower",
+      "summary": "Win a run with Chunky. Unlocks: Potato Thrower.",
+      "tags": [
+        "Weapon Unlock"
+      ],
+      "filterGroup": "Weapon Unlock"
+    },
+    {
+      "slug": "clever-girl",
+      "name": "Clever Girl",
+      "icon": "/images/games/brotato/icons/ic_570de149a6.webp",
+      "badge": "Item",
+      "subtitle": "Reward: Raptor Eye",
+      "summary": "Kill 100 raptors. Unlocks: Raptor Eye.",
+      "tags": [
+        "Item Unlock"
+      ],
+      "filterGroup": "Item Unlock"
+    },
+    {
+      "slug": "crate-expectations",
+      "name": "Crate Expectations",
+      "icon": "/images/games/brotato/icons/ic_ebd9dbbc46.webp",
+      "badge": "Character",
+      "subtitle": "Reward: Survivor",
+      "summary": "Pick up 10 crates in a single run. Unlocks: Survivor.",
+      "tags": [
+        "Character Unlock"
+      ],
+      "filterGroup": "Character Unlock"
+    },
+    {
+      "slug": "crazy",
+      "name": "Crazy",
+      "icon": "/images/games/brotato/icons/ic_5d51874b11.webp",
+      "badge": "Item",
+      "subtitle": "Reward: Hunting Trophy",
+      "summary": "Win a run with Crazy. Unlocks: Hunting Trophy.",
+      "tags": [
+        "Item Unlock"
+      ],
+      "filterGroup": "Item Unlock"
+    },
+    {
+      "slug": "creature",
+      "name": "Creature",
+      "icon": "/images/games/brotato/icons/ic_ab8905d76e.webp",
+      "badge": "Item",
+      "subtitle": "Reward: Barnacle",
+      "summary": "Win a run with Creature. Unlocks: Barnacle.",
+      "tags": [
+        "Item Unlock"
+      ],
+      "filterGroup": "Item Unlock"
+    },
+    {
+      "slug": "crit-happens",
+      "name": "Crit Happens",
+      "icon": "/images/games/brotato/icons/ic_cf86c5bdde.webp",
+      "badge": "Weapon",
+      "subtitle": "Reward: Vorpal Sword",
+      "summary": "Reach 100 Crit Chance. Unlocks: Vorpal Sword.",
+      "tags": [
+        "Weapon Unlock"
+      ],
+      "filterGroup": "Weapon Unlock"
+    },
+    {
+      "slug": "cryptid",
+      "name": "Cryptid",
+      "icon": "/images/games/brotato/icons/ic_f9741e8f23.webp",
+      "badge": "Weapon",
+      "subtitle": "Reward: Claw",
+      "summary": "Win a run with Cryptid. Unlocks: Claw.",
+      "tags": [
+        "Weapon Unlock"
+      ],
+      "filterGroup": "Weapon Unlock"
+    },
+    {
+      "slug": "curious",
+      "name": "Curious",
+      "icon": "/images/games/brotato/icons/ic_3ca8d6d5fa.webp",
+      "badge": "Item",
+      "subtitle": "Reward: Pearl",
+      "summary": "Win a run with Curious. Unlocks: Pearl.",
+      "tags": [
+        "Item Unlock"
+      ],
+      "filterGroup": "Item Unlock"
+    },
+    {
+      "slug": "cyborg",
+      "name": "Cyborg",
+      "icon": "/images/games/brotato/icons/ic_05c0fe749f.webp",
+      "badge": "Item",
+      "subtitle": "Reward: Improved Tools",
+      "summary": "Win a run with Cyborg. Unlocks: Improved Tools.",
+      "tags": [
+        "Item Unlock"
+      ],
+      "filterGroup": "Item Unlock"
+    },
+    {
+      "slug": "danger-0",
+      "name": "Danger 0",
+      "icon": "/images/games/brotato/icons/ic_fc03a4d269.webp",
+      "badge": "Character",
+      "subtitle": "Reward: One-Armed",
+      "summary": "Win a run in Danger 0. Unlocks: One-Armed.",
+      "tags": [
+        "Character Unlock"
+      ],
+      "filterGroup": "Character Unlock"
+    },
+    {
+      "slug": "danger-1",
+      "name": "Danger 1",
+      "icon": "/images/games/brotato/icons/ic_cf1ca7ebe1.webp",
+      "badge": "Character",
+      "subtitle": "Reward: Bull",
+      "summary": "Win a run in Danger 1. Unlocks: Bull.",
+      "tags": [
+        "Character Unlock"
+      ],
+      "filterGroup": "Character Unlock"
+    },
+    {
+      "slug": "danger-2",
+      "name": "Danger 2",
+      "icon": "/images/games/brotato/icons/ic_518589607e.webp",
+      "badge": "Character",
+      "subtitle": "Reward: Soldier",
+      "summary": "Win a run in Danger 2. Unlocks: Soldier.",
+      "tags": [
+        "Character Unlock"
+      ],
+      "filterGroup": "Character Unlock"
+    },
+    {
+      "slug": "danger-3",
+      "name": "Danger 3",
+      "icon": "/images/games/brotato/icons/ic_50fb8acb29.webp",
+      "badge": "Character",
+      "subtitle": "Reward: Masochist",
+      "summary": "Win a run in Danger 3. Unlocks: Masochist.",
+      "tags": [
+        "Character Unlock"
+      ],
+      "filterGroup": "Character Unlock"
+    },
+    {
+      "slug": "danger-4",
+      "name": "Danger 4",
+      "icon": "/images/games/brotato/icons/ic_b8aea756e1.webp",
+      "badge": "Character",
+      "subtitle": "Reward: Knight",
+      "summary": "Win a run in Danger 4. Unlocks: Knight.",
+      "tags": [
+        "Character Unlock"
+      ],
+      "filterGroup": "Character Unlock"
+    },
+    {
+      "slug": "danger-5",
+      "name": "Danger 5",
+      "icon": "/images/games/brotato/icons/ic_911379f3a3.webp",
+      "badge": "Character",
+      "subtitle": "Reward: Demon",
+      "summary": "Win a run in Danger 5. Unlocks: Demon.",
+      "tags": [
+        "Character Unlock"
+      ],
+      "filterGroup": "Character Unlock"
+    },
+    {
+      "slug": "demon",
+      "name": "Demon",
+      "icon": "/images/games/brotato/icons/ic_59bf59a2a9.webp",
+      "badge": "Weapon",
+      "subtitle": "Reward: Obliterator",
+      "summary": "Win a run with Demon. Unlocks: Obliterator.",
+      "tags": [
+        "Weapon Unlock"
+      ],
+      "filterGroup": "Weapon Unlock"
+    },
+    {
+      "slug": "diver",
+      "name": "Diver",
+      "icon": "/images/games/brotato/icons/ic_974eae2a87.webp",
+      "badge": "Item",
+      "subtitle": "Reward: Starfish",
+      "summary": "Win a run with Diver. Unlocks: Starfish.",
+      "tags": [
+        "Item Unlock"
+      ],
+      "filterGroup": "Item Unlock"
+    },
+    {
+      "slug": "doctor",
+      "name": "Doctor",
+      "icon": "/images/games/brotato/icons/ic_391e70e044.webp",
+      "badge": "Item",
+      "subtitle": "Reward: Medikit",
+      "summary": "Win a run with Doctor. Unlocks: Medikit.",
+      "tags": [
+        "Item Unlock"
+      ],
+      "filterGroup": "Item Unlock"
+    },
+    {
+      "slug": "droid",
+      "name": "Droid",
+      "icon": "/images/games/brotato/icons/ic_bfc76ef186.webp",
+      "badge": "Item",
+      "subtitle": "Reward: Failsafe Core",
+      "summary": "Win a run with Droid. Unlocks: Failsafe Core.",
+      "tags": [
+        "Item Unlock"
+      ],
+      "filterGroup": "Item Unlock"
+    },
+    {
+      "slug": "druid",
+      "name": "Druid",
+      "icon": "/images/games/brotato/icons/ic_92c7bc7d10.webp",
+      "badge": "Item",
+      "subtitle": "Reward: Cauldron",
+      "summary": "Win a run with Druid. Unlocks: Cauldron.",
+      "tags": [
+        "Item Unlock"
+      ],
+      "filterGroup": "Item Unlock"
+    },
+    {
+      "slug": "dwarf",
+      "name": "Dwarf",
+      "icon": "/images/games/brotato/icons/ic_8ddafa172d.webp",
+      "badge": "Weapon",
+      "subtitle": "Reward: War Hammer",
+      "summary": "Win a run with Dwarf. Unlocks: War Hammer.",
+      "tags": [
+        "Weapon Unlock"
+      ],
+      "filterGroup": "Weapon Unlock"
+    },
+    {
+      "slug": "dying",
+      "name": "Dying",
+      "icon": "/images/games/brotato/icons/ic_b77bb73dca.webp",
+      "badge": "Character",
+      "subtitle": "Reward: Sick",
+      "summary": "Reach -5 HP Regeneration. Unlocks: Sick.",
+      "tags": [
+        "Character Unlock"
+      ],
+      "filterGroup": "Character Unlock"
+    },
+    {
+      "slug": "egg-hunt",
+      "name": "Egg Hunt",
+      "icon": "/images/games/brotato/icons/ic_73644db556.webp",
+      "badge": "Item",
+      "subtitle": "Reward: Dino Egg",
+      "summary": "Destroy 25 enemy Dino Eggs before they hatch. Unlocks: Dino Egg.",
+      "tags": [
+        "Item Unlock"
+      ],
+      "filterGroup": "Item Unlock"
+    },
+    {
+      "slug": "engineer",
+      "name": "Engineer",
+      "icon": "/images/games/brotato/icons/ic_7688aa8340.webp",
+      "badge": "Item",
+      "subtitle": "Reward: Robot Arm",
+      "summary": "Win a run with Engineer. Unlocks: Robot Arm.",
+      "tags": [
+        "Item Unlock"
+      ],
+      "filterGroup": "Item Unlock"
+    },
+    {
+      "slug": "entrepreneur",
+      "name": "Entrepreneur",
+      "icon": "/images/games/brotato/icons/ic_5698540df2.webp",
+      "badge": "Item",
+      "subtitle": "Reward: Bowler Hat",
+      "summary": "Win a run with Entrepreneur. Unlocks: Bowler Hat.",
+      "tags": [
+        "Item Unlock"
+      ],
+      "filterGroup": "Item Unlock"
+    },
+    {
+      "slug": "ew-what-s-that-smell",
+      "name": "Ew, what’s that smell?!",
+      "icon": "/images/games/brotato/icons/ic_0c6f7f40be.webp",
+      "badge": "Special",
+      "subtitle": "Special Unlock",
+      "summary": "Win a run in Danger 3 or more.",
+      "tags": [
+        "Special Unlock"
+      ],
+      "filterGroup": "Special Unlock"
+    },
+    {
+      "slug": "experimentation",
+      "name": "Experimentation",
+      "icon": "/images/games/brotato/icons/ic_5cf43ee50f.webp",
+      "badge": "Character",
+      "subtitle": "Reward: Vagabond",
+      "summary": "Have 6 different weapons at once. Unlocks: Vagabond.",
+      "tags": [
+        "Character Unlock"
+      ],
+      "filterGroup": "Character Unlock"
+    },
+    {
+      "slug": "explorer",
+      "name": "Explorer",
+      "icon": "/images/games/brotato/icons/ic_89d2c6a88f.webp",
+      "badge": "Item",
+      "subtitle": "Reward: Compass",
+      "summary": "Win a run with Explorer. Unlocks: Compass.",
+      "tags": [
+        "Item Unlock"
+      ],
+      "filterGroup": "Item Unlock"
+    },
+    {
+      "slug": "farmer",
+      "name": "Farmer",
+      "icon": "/images/games/brotato/icons/ic_5c06e3e4e6.webp",
+      "badge": "Item",
+      "subtitle": "Reward: Wheat",
+      "summary": "Win a run with Farmer. Unlocks: Wheat.",
+      "tags": [
+        "Item Unlock"
+      ],
+      "filterGroup": "Item Unlock"
+    },
+    {
+      "slug": "fast",
+      "name": "Fast",
+      "icon": "/images/games/brotato/icons/ic_6cf088a90d.webp",
+      "badge": "Character",
+      "subtitle": "Reward: Speedy",
+      "summary": "Reach 50 % Speed. Unlocks: Speedy.",
+      "tags": [
+        "Character Unlock"
+      ],
+      "filterGroup": "Character Unlock"
+    },
+    {
+      "slug": "fast-learner",
+      "name": "Fast Learner",
+      "icon": "/images/games/brotato/icons/ic_5f31996e2b.webp",
+      "badge": "Character",
+      "subtitle": "Reward: Baby",
+      "summary": "Reach level 10 before wave 6. Unlocks: Baby.",
+      "tags": [
+        "Character Unlock"
+      ],
+      "filterGroup": "Character Unlock"
+    },
+    {
+      "slug": "fireworks",
+      "name": "Fireworks",
+      "icon": "/images/games/brotato/icons/ic_bf8622f6b9.webp",
+      "badge": "Character",
+      "subtitle": "Reward: Artificer",
+      "summary": "Kill 15 enemies with a single explosion. Unlocks: Artificer.",
+      "tags": [
+        "Character Unlock"
+      ],
+      "filterGroup": "Character Unlock"
+    },
+    {
+      "slug": "fisherman",
+      "name": "Fisherman",
+      "icon": "/images/games/brotato/icons/ic_ef7cdd1f7a.webp",
+      "badge": "Item",
+      "subtitle": "Reward: Lure",
+      "summary": "Win a run with Fisherman. Unlocks: Lure.",
+      "tags": [
+        "Item Unlock"
+      ],
+      "filterGroup": "Item Unlock"
+    },
+    {
+      "slug": "flesh-and-steel",
+      "name": "Flesh and Steel",
+      "icon": "/images/games/brotato/icons/ic_033f1cc653.webp",
+      "badge": "Character",
+      "subtitle": "Reward: Mad Scientist",
+      "summary": "Win a run with Variant and a run with Droid. Unlocks: Mad Scientist.",
+      "tags": [
+        "Character Unlock"
+      ],
+      "filterGroup": "Character Unlock"
+    },
+    {
+      "slug": "flutter-flutter",
+      "name": "Flutter flutter",
+      "icon": "/images/games/brotato/icons/ic_e04334f606.webp",
+      "badge": "Item",
+      "subtitle": "Reward: Doc Moth",
+      "summary": "Reach at least 10 HP Regeneration and + 10% Life Steal in the same run. Unlocks: Doc Moth.",
+      "tags": [
+        "Item Unlock"
+      ],
+      "filterGroup": "Item Unlock"
+    },
+    {
+      "slug": "forest",
+      "name": "Forest",
+      "icon": "/images/games/brotato/icons/ic_7639f84053.webp",
+      "badge": "Character",
+      "subtitle": "Reward: Cryptid",
+      "summary": "Finish a wave with 10 or more living trees. Unlocks: Cryptid.",
+      "tags": [
+        "Character Unlock"
+      ],
+      "filterGroup": "Character Unlock"
+    },
+    {
+      "slug": "fsssh",
+      "name": "Fsssh!",
+      "icon": "/images/games/brotato/icons/ic_f18a756f97.webp",
+      "badge": "Item",
+      "subtitle": "Reward: Blazemander",
+      "summary": "Equip at least 6 weapons that scale with Elemental Damage. Unlocks: Blazemander.",
+      "tags": [
+        "Item Unlock"
+      ],
+      "filterGroup": "Item Unlock"
+    },
+    {
+      "slug": "gangster",
+      "name": "Gangster",
+      "icon": "/images/games/brotato/icons/ic_d8e0be2930.webp",
+      "badge": "Weapon",
+      "subtitle": "Reward: Grenade Launcher",
+      "summary": "Win a run with Gangster. Unlocks: Grenade Launcher.",
+      "tags": [
+        "Weapon Unlock"
+      ],
+      "filterGroup": "Weapon Unlock"
+    },
+    {
+      "slug": "gatherer-1",
+      "name": "Gatherer 1",
+      "icon": "/images/games/brotato/icons/ic_f52732e7c8.webp",
+      "badge": "Character",
+      "subtitle": "Reward: Lucky",
+      "summary": "Collect 300 materials. Unlocks: Lucky.",
+      "tags": [
+        "Character Unlock"
+      ],
+      "filterGroup": "Character Unlock"
+    },
+    {
+      "slug": "gatherer-2",
+      "name": "Gatherer 2",
+      "icon": "/images/games/brotato/icons/ic_f52732e7c8.webp",
+      "badge": "Character",
+      "subtitle": "Reward: Generalist",
+      "summary": "Collect 2000 materials. Unlocks: Generalist.",
+      "tags": [
+        "Character Unlock"
+      ],
+      "filterGroup": "Character Unlock"
+    },
+    {
+      "slug": "gatherer-3",
+      "name": "Gatherer 3",
+      "icon": "/images/games/brotato/icons/ic_f52732e7c8.webp",
+      "badge": "Character",
+      "subtitle": "Reward: Multitasker",
+      "summary": "Collect 5000 materials. Unlocks: Multitasker.",
+      "tags": [
+        "Character Unlock"
+      ],
+      "filterGroup": "Character Unlock"
+    },
+    {
+      "slug": "gatherer-4",
+      "name": "Gatherer 4",
+      "icon": "/images/games/brotato/icons/ic_f52732e7c8.webp",
+      "badge": "Character",
+      "subtitle": "Reward: Pacifist",
+      "summary": "Collect 10000 materials. Unlocks: Pacifist.",
+      "tags": [
+        "Character Unlock"
+      ],
+      "filterGroup": "Character Unlock"
+    },
+    {
+      "slug": "gatherer-5",
+      "name": "Gatherer 5",
+      "icon": "/images/games/brotato/icons/ic_f52732e7c8.webp",
+      "badge": "Character",
+      "subtitle": "Reward: Saver",
+      "summary": "Collect 20000 materials. Unlocks: Saver.",
+      "tags": [
+        "Character Unlock"
+      ],
+      "filterGroup": "Character Unlock"
+    },
+    {
+      "slug": "generalist",
+      "name": "Generalist",
+      "icon": "/images/games/brotato/icons/ic_9e434d6336.webp",
+      "badge": "Item",
+      "subtitle": "Reward: Big Arms",
+      "summary": "Win a run with Generalist. Unlocks: Big Arms.",
+      "tags": [
+        "Item Unlock"
+      ],
+      "filterGroup": "Item Unlock"
+    },
+    {
+      "slug": "ghost",
+      "name": "Ghost",
+      "icon": "/images/games/brotato/icons/ic_89139979ef.webp",
+      "badge": "Item",
+      "subtitle": "Reward: Ritual",
+      "summary": "Win a run with Ghost. Unlocks: Ritual.",
+      "tags": [
+        "Item Unlock"
+      ],
+      "filterGroup": "Item Unlock"
+    },
+    {
+      "slug": "giant-slayer",
+      "name": "Giant Slayer",
+      "icon": "/images/games/brotato/icons/ic_b9396bd440.webp",
+      "badge": "Character",
+      "subtitle": "Reward: Jack",
+      "summary": "Kill a boss or an elite in less than 15 seconds. Unlocks: Jack.",
+      "tags": [
+        "Character Unlock"
+      ],
+      "filterGroup": "Character Unlock"
+    },
+    {
+      "slug": "give-the-money-back",
+      "name": "Give the money back!",
+      "icon": "/images/games/brotato/icons/ic_bc95f578b2.webp",
+      "badge": "Item",
+      "subtitle": "Reward: Gobbler’s Hat",
+      "summary": "Kill the Gobbler 5 times. Unlocks: Gobbler’s Hat.",
+      "tags": [
+        "Item Unlock"
+      ],
+      "filterGroup": "Item Unlock"
+    },
+    {
+      "slug": "gladiator",
+      "name": "Gladiator",
+      "icon": "/images/games/brotato/icons/ic_0e20df2e21.webp",
+      "badge": "Item",
+      "subtitle": "Reward: Spider",
+      "summary": "Win a run with Gladiator. Unlocks: Spider.",
+      "tags": [
+        "Item Unlock"
+      ],
+      "filterGroup": "Item Unlock"
+    },
+    {
+      "slug": "glutton",
+      "name": "Glutton",
+      "icon": "/images/games/brotato/icons/ic_fde2227bd5.webp",
+      "badge": "Item",
+      "subtitle": "Reward: Spicy Sauce",
+      "summary": "Win a run with Glutton. Unlocks: Spicy Sauce.",
+      "tags": [
+        "Item Unlock"
+      ],
+      "filterGroup": "Item Unlock"
+    },
+    {
+      "slug": "golem",
+      "name": "Golem",
+      "icon": "/images/games/brotato/icons/ic_3b90548fde.webp",
+      "badge": "Item",
+      "subtitle": "Reward: Stone Skin",
+      "summary": "Win a run with Golem. Unlocks: Stone Skin.",
+      "tags": [
+        "Item Unlock"
+      ],
+      "filterGroup": "Item Unlock"
+    },
+    {
+      "slug": "hallucination",
+      "name": "Hallucination",
+      "icon": "/images/games/brotato/icons/ic_7550729a7f.webp",
+      "badge": "Character",
+      "subtitle": "Reward: Ghost",
+      "summary": "Reach 60 % Dodge. Unlocks: Ghost.",
+      "tags": [
+        "Character Unlock"
+      ],
+      "filterGroup": "Character Unlock"
+    },
+    {
+      "slug": "herbalist",
+      "name": "Herbalist",
+      "icon": "/images/games/brotato/icons/ic_53cb5e7613.webp",
+      "badge": "Character",
+      "subtitle": "Reward: Druid",
+      "summary": "Collect 250 consumables by the end of wave 20. Unlocks: Druid.",
+      "tags": [
+        "Character Unlock"
+      ],
+      "filterGroup": "Character Unlock"
+    },
+    {
+      "slug": "hiker",
+      "name": "Hiker",
+      "icon": "/images/games/brotato/icons/ic_ccdeb1caa9.webp",
+      "badge": "Item",
+      "subtitle": "Reward: Scarf",
+      "summary": "Win a run with Hiker. Unlocks: Scarf.",
+      "tags": [
+        "Item Unlock"
+      ],
+      "filterGroup": "Item Unlock"
+    },
+    {
+      "slug": "hoarder",
+      "name": "Hoarder",
+      "icon": "/images/games/brotato/icons/ic_6902669c89.webp",
+      "badge": "Character",
+      "subtitle": "Reward: Entrepreneur",
+      "summary": "Hold 3000 materials. Unlocks: Entrepreneur.",
+      "tags": [
+        "Character Unlock"
+      ],
+      "filterGroup": "Character Unlock"
+    },
+    {
+      "slug": "hungry",
+      "name": "Hungry",
+      "icon": "/images/games/brotato/icons/ic_1ecdc5b7d1.webp",
+      "badge": "Character",
+      "subtitle": "Reward: Glutton",
+      "summary": "Pick up 20 consumables during a run. Unlocks: Glutton.",
+      "tags": [
+        "Character Unlock"
+      ],
+      "filterGroup": "Character Unlock"
+    },
+    {
+      "slug": "hunter",
+      "name": "Hunter",
+      "icon": "/images/games/brotato/icons/ic_70b1ee2476.webp",
+      "badge": "Weapon",
+      "subtitle": "Reward: Sniper Gun",
+      "summary": "Win a run with Hunter. Unlocks: Sniper Gun.",
+      "tags": [
+        "Weapon Unlock"
+      ],
+      "filterGroup": "Weapon Unlock"
+    },
+    {
+      "slug": "industrialization",
+      "name": "Industrialization",
+      "icon": "/images/games/brotato/icons/ic_63b1ff1523.webp",
+      "badge": "Character",
+      "subtitle": "Reward: Engineer",
+      "summary": "Get 5 turrets on the map simultaneously. Unlocks: Engineer.",
+      "tags": [
+        "Character Unlock"
+      ],
+      "filterGroup": "Character Unlock"
+    },
+    {
+      "slug": "it-belongs-in-a-museum",
+      "name": "It Belongs in a Museum!",
+      "icon": "/images/games/brotato/icons/ic_146c11a8fc.webp",
+      "badge": "Weapon",
+      "subtitle": "Reward: Shovel",
+      "summary": "Dig up 10 Dig Sites. Unlocks: Shovel.",
+      "tags": [
+        "Weapon Unlock"
+      ],
+      "filterGroup": "Weapon Unlock"
+    },
+    {
+      "slug": "i-m-covering-you",
+      "name": "I’m covering you",
+      "icon": "/images/games/brotato/icons/ic_ec6a86ae27.webp",
+      "badge": "Item",
+      "subtitle": "Reward: Jellyshield",
+      "summary": "Get hit by 3 enemy projectiles in one wave. Unlocks: Jellyshield.",
+      "tags": [
+        "Item Unlock"
+      ],
+      "filterGroup": "Item Unlock"
+    },
+    {
+      "slug": "jack",
+      "name": "Jack",
+      "icon": "/images/games/brotato/icons/ic_935baec22a.webp",
+      "badge": "Item",
+      "subtitle": "Reward: Giant Belt",
+      "summary": "Win a run with Jack. Unlocks: Giant Belt.",
+      "tags": [
+        "Item Unlock"
+      ],
+      "filterGroup": "Item Unlock"
+    },
+    {
+      "slug": "king",
+      "name": "King",
+      "icon": "/images/games/brotato/icons/ic_9ff4c6d8c6.webp",
+      "badge": "Weapon",
+      "subtitle": "Reward: Excalibur",
+      "summary": "Win a run with King. Unlocks: Excalibur.",
+      "tags": [
+        "Weapon Unlock"
+      ],
+      "filterGroup": "Weapon Unlock"
+    },
+    {
+      "slug": "knight",
+      "name": "Knight",
+      "icon": "/images/games/brotato/icons/ic_70e13c0ca0.webp",
+      "badge": "Weapon",
+      "subtitle": "Reward: Plasma Sledge",
+      "summary": "Win a run with Knight. Unlocks: Plasma Sledge.",
+      "tags": [
+        "Weapon Unlock"
+      ],
+      "filterGroup": "Weapon Unlock"
+    },
+    {
+      "slug": "let-s-try-this-wave-again",
+      "name": "Let’s try this wave again",
+      "icon": "/images/games/brotato/icons/ic_c3761e1b5d.webp",
+      "badge": "Item",
+      "subtitle": "Reward: Hourglass",
+      "summary": "During the last 5 seconds of a wave after wave 2, press ‘Return to Main Menu’. Then press ‘Resume’ to try the wave again. Unlocks: Hourglass.",
+      "tags": [
+        "Item Unlock"
+      ],
+      "filterGroup": "Item Unlock"
+    },
+    {
+      "slug": "lich",
+      "name": "Lich",
+      "icon": "/images/games/brotato/icons/ic_ebc4ae0f84.webp",
+      "badge": "Item",
+      "subtitle": "Reward: Tentacle",
+      "summary": "Win a run with Lich. Unlocks: Tentacle.",
+      "tags": [
+        "Item Unlock"
+      ],
+      "filterGroup": "Item Unlock"
+    },
+    {
+      "slug": "loud",
+      "name": "Loud",
+      "icon": "/images/games/brotato/icons/ic_972378f157.webp",
+      "badge": "Item",
+      "subtitle": "Reward: Rip and Tear",
+      "summary": "Win a run with Loud. Unlocks: Rip and Tear.",
+      "tags": [
+        "Item Unlock"
+      ],
+      "filterGroup": "Item Unlock"
+    },
+    {
+      "slug": "lucky",
+      "name": "Lucky",
+      "icon": "/images/games/brotato/icons/ic_8b231c35d8.webp",
+      "badge": "Item",
+      "subtitle": "Reward: Lucky Charm",
+      "summary": "Win a run with Lucky. Unlocks: Lucky Charm.",
+      "tags": [
+        "Item Unlock"
+      ],
+      "filterGroup": "Item Unlock"
+    },
+    {
+      "slug": "lumberjack",
+      "name": "Lumberjack",
+      "icon": "/images/games/brotato/icons/ic_afd9a851bc.webp",
+      "badge": "Character",
+      "subtitle": "Reward: Explorer",
+      "summary": "Kill 50 trees. Unlocks: Explorer.",
+      "tags": [
+        "Character Unlock"
+      ],
+      "filterGroup": "Character Unlock"
+    },
+    {
+      "slug": "mad-scientist",
+      "name": "Mad Scientist",
+      "icon": "/images/games/brotato/icons/ic_4c068758e6.webp",
+      "badge": "Weapon",
+      "subtitle": "Reward: Light Saber",
+      "summary": "Win a run with Mad Scientist. Unlocks: Light Saber.",
+      "tags": [
+        "Weapon Unlock"
+      ],
+      "filterGroup": "Weapon Unlock"
+    },
+    {
+      "slug": "mage",
+      "name": "Mage",
+      "icon": "/images/games/brotato/icons/ic_0d9ebcc97a.webp",
+      "badge": "Weapon",
+      "subtitle": "Reward: Thunder Sword",
+      "summary": "Win a run with Mage. Unlocks: Thunder Sword.",
+      "tags": [
+        "Weapon Unlock"
+      ],
+      "filterGroup": "Weapon Unlock"
+    },
+    {
+      "slug": "magic-and-machinery",
+      "name": "Magic and Machinery",
+      "icon": "/images/games/brotato/icons/ic_b74d2d9e72.webp",
+      "badge": "Character",
+      "subtitle": "Reward: Technomage",
+      "summary": "Reach 10 Elemental Damage and get 3 structures at the same time. Unlocks: Technomage.",
+      "tags": [
+        "Character Unlock"
+      ],
+      "filterGroup": "Character Unlock"
+    },
+    {
+      "slug": "masochist",
+      "name": "Masochist",
+      "icon": "/images/games/brotato/icons/ic_9158830198.webp",
+      "badge": "Weapon",
+      "subtitle": "Reward: Spiky Shield",
+      "summary": "Win a run with Masochist. Unlocks: Spiky Shield.",
+      "tags": [
+        "Weapon Unlock"
+      ],
+      "filterGroup": "Weapon Unlock"
+    },
+    {
+      "slug": "medicine",
+      "name": "Medicine",
+      "icon": "/images/games/brotato/icons/ic_7233c6a675.webp",
+      "badge": "Character",
+      "subtitle": "Reward: Doctor",
+      "summary": "Heal 200 HP in one wave. Unlocks: Doctor.",
+      "tags": [
+        "Character Unlock"
+      ],
+      "filterGroup": "Character Unlock"
+    },
+    {
+      "slug": "meow",
+      "name": "Meow!",
+      "icon": "/images/games/brotato/icons/ic_4cf95765cb.webp",
+      "badge": "Item",
+      "subtitle": "Reward: Catling Gun",
+      "summary": "Equip at least 6 weapons that scale with Ranged Damage. Unlocks: Catling Gun.",
+      "tags": [
+        "Item Unlock"
+      ],
+      "filterGroup": "Item Unlock"
+    },
+    {
+      "slug": "mmm-so-juicy",
+      "name": "Mmm, so juicy!",
+      "icon": "/images/games/brotato/icons/ic_17b0b1c1e9.webp",
+      "badge": "Item",
+      "subtitle": "Reward: Fruit Basket",
+      "summary": "Collect 100 fruits while at maximum health. Unlocks: Fruit Basket.",
+      "tags": [
+        "Item Unlock"
+      ],
+      "filterGroup": "Item Unlock"
+    },
+    {
+      "slug": "multitasker",
+      "name": "Multitasker",
+      "icon": "/images/games/brotato/icons/ic_970f609a1c.webp",
+      "badge": "Weapon",
+      "subtitle": "Reward: Chopper",
+      "summary": "Win a run with Multitasker. Unlocks: Chopper.",
+      "tags": [
+        "Weapon Unlock"
+      ],
+      "filterGroup": "Weapon Unlock"
+    },
+    {
+      "slug": "mutant",
+      "name": "Mutant",
+      "icon": "/images/games/brotato/icons/ic_54b46493a1.webp",
+      "badge": "Item",
+      "subtitle": "Reward: Octopus",
+      "summary": "Win a run with Mutant. Unlocks: Octopus.",
+      "tags": [
+        "Item Unlock"
+      ],
+      "filterGroup": "Item Unlock"
+    },
+    {
+      "slug": "nightmare",
+      "name": "Nightmare",
+      "icon": "/images/games/brotato/icons/ic_6e4d79c564.webp",
+      "badge": "Character",
+      "subtitle": "Reward: Wounded",
+      "summary": "Win a run in difficulty Nightmare. Unlocks: Wounded.",
+      "tags": [
+        "Character Unlock"
+      ],
+      "filterGroup": "Character Unlock"
+    },
+    {
+      "slug": "nightmare-2",
+      "name": "Nightmare",
+      "icon": "/images/games/brotato/icons/ic_4fcb8aa2e3.webp",
+      "badge": "Danger",
+      "subtitle": "Danger Unlock",
+      "summary": "Win at least 10 runs in Danger 5 with various Characters or on various Zones.",
+      "tags": [
+        "Danger Unlock"
+      ],
+      "filterGroup": "Danger Unlock"
+    },
+    {
+      "slug": "ogre",
+      "name": "Ogre",
+      "icon": "/images/games/brotato/icons/ic_2f4bf442c2.webp",
+      "badge": "Weapon",
+      "subtitle": "Reward: Mace",
+      "summary": "Win a run with Ogre. Unlocks: Mace.",
+      "tags": [
+        "Weapon Unlock"
+      ],
+      "filterGroup": "Weapon Unlock"
+    },
+    {
+      "slug": "old",
+      "name": "Old",
+      "icon": "/images/games/brotato/icons/ic_efeeb782c5.webp",
+      "badge": "Item",
+      "subtitle": "Reward: Snail",
+      "summary": "Win a run with Old. Unlocks: Snail.",
+      "tags": [
+        "Item Unlock"
+      ],
+      "filterGroup": "Item Unlock"
+    },
+    {
+      "slug": "one-armed",
+      "name": "One-Armed",
+      "icon": "/images/games/brotato/icons/ic_29141d4e78.webp",
+      "badge": "Item",
+      "subtitle": "Reward: Focus",
+      "summary": "Win a run with One-Armed. Unlocks: Focus.",
+      "tags": [
+        "Item Unlock"
+      ],
+      "filterGroup": "Item Unlock"
+    },
+    {
+      "slug": "overkill",
+      "name": "Overkill",
+      "icon": "/images/games/brotato/icons/ic_030c998bac.webp",
+      "badge": "Character",
+      "subtitle": "Reward: Ogre",
+      "summary": "Deal 1000 damage to an enemy in a single hit. Unlocks: Ogre.",
+      "tags": [
+        "Character Unlock"
+      ],
+      "filterGroup": "Character Unlock"
+    },
+    {
+      "slug": "pacifist",
+      "name": "Pacifist",
+      "icon": "/images/games/brotato/icons/ic_44d903dd37.webp",
+      "badge": "Item",
+      "subtitle": "Reward: Panda",
+      "summary": "Win a run with Pacifist. Unlocks: Panda.",
+      "tags": [
+        "Item Unlock"
+      ],
+      "filterGroup": "Item Unlock"
+    },
+    {
+      "slug": "paws-n-claws-crew",
+      "name": "Paws ’n’ Claws Crew",
+      "icon": "/images/games/brotato/icons/ic_d404dadb74.webp",
+      "badge": "Character",
+      "subtitle": "Reward: Beast Master",
+      "summary": "Unlock the Catling Gun, Bonk Dog, Bot-O-Mine, Blazemander and Lootworm items. Unlocks: Beast Master.",
+      "tags": [
+        "Character Unlock"
+      ],
+      "filterGroup": "Character Unlock"
+    },
+    {
+      "slug": "perfect-vision",
+      "name": "Perfect Vision",
+      "icon": "/images/games/brotato/icons/ic_0168a78326.webp",
+      "badge": "Character",
+      "subtitle": "Reward: Hunter",
+      "summary": "Reach 300 Range. Unlocks: Hunter.",
+      "tags": [
+        "Character Unlock"
+      ],
+      "filterGroup": "Character Unlock"
+    },
+    {
+      "slug": "petting-zoo",
+      "name": "Petting Zoo",
+      "icon": "/images/games/brotato/icons/ic_47907230f4.webp",
+      "badge": "Item",
+      "subtitle": "Reward: Hungry Hungry Dinosaur",
+      "summary": "Have 3 pets at the same time. Unlocks: Hungry Hungry Dinosaur.",
+      "tags": [
+        "Item Unlock"
+      ],
+      "filterGroup": "Item Unlock"
+    },
+    {
+      "slug": "poacher",
+      "name": "Poacher",
+      "icon": "/images/games/brotato/icons/ic_22b95009b2.webp",
+      "badge": "Item",
+      "subtitle": "Reward: Mud Lover",
+      "summary": "Win a run with Poacher. Unlocks: Mud Lover.",
+      "tags": [
+        "Item Unlock"
+      ],
+      "filterGroup": "Item Unlock"
+    },
+    {
+      "slug": "ranger",
+      "name": "Ranger",
+      "icon": "/images/games/brotato/icons/ic_a52a07db6a.webp",
+      "badge": "Item",
+      "subtitle": "Reward: Night Goggles",
+      "summary": "Win a run with Ranger. Unlocks: Night Goggles.",
+      "tags": [
+        "Item Unlock"
+      ],
+      "filterGroup": "Item Unlock"
+    },
+    {
+      "slug": "reckless",
+      "name": "Reckless",
+      "icon": "/images/games/brotato/icons/ic_6701cfb460.webp",
+      "badge": "Character",
+      "subtitle": "Reward: Golem",
+      "summary": "Finish a wave with 1 HP. Unlocks: Golem.",
+      "tags": [
+        "Character Unlock"
+      ],
+      "filterGroup": "Character Unlock"
+    },
+    {
+      "slug": "recycling",
+      "name": "Recycling",
+      "icon": "/images/games/brotato/icons/ic_9c7a3ea0e6.webp",
+      "badge": "Character",
+      "subtitle": "Reward: Arms Dealer",
+      "summary": "Recycle 12 weapons during a run. Unlocks: Arms Dealer.",
+      "tags": [
+        "Character Unlock"
+      ],
+      "filterGroup": "Character Unlock"
+    },
+    {
+      "slug": "renegade",
+      "name": "Renegade",
+      "icon": "/images/games/brotato/icons/ic_66ea4bd835.webp",
+      "badge": "Item",
+      "subtitle": "Reward: Fairy",
+      "summary": "Win a run with Renegade. Unlocks: Fairy.",
+      "tags": [
+        "Item Unlock"
+      ],
+      "filterGroup": "Item Unlock"
+    },
+    {
+      "slug": "robust",
+      "name": "Robust",
+      "icon": "/images/games/brotato/icons/ic_380541dc72.webp",
+      "badge": "Character",
+      "subtitle": "Reward: Lich",
+      "summary": "Reach 100 Max HP. Unlocks: Lich.",
+      "tags": [
+        "Character Unlock"
+      ],
+      "filterGroup": "Character Unlock"
+    },
+    {
+      "slug": "romantic",
+      "name": "Romantic",
+      "icon": "/images/games/brotato/icons/ic_452bb9cdb8.webp",
+      "badge": "Weapon",
+      "subtitle": "Reward: Flute",
+      "summary": "Win a run with Romantic. Unlocks: Flute.",
+      "tags": [
+        "Weapon Unlock"
+      ],
+      "filterGroup": "Weapon Unlock"
+    },
+    {
+      "slug": "rookie",
+      "name": "Rookie",
+      "icon": "/images/games/brotato/icons/ic_97c5913289.webp",
+      "badge": "Character",
+      "subtitle": "Reward: Chunky",
+      "summary": "Die for the first time. Unlocks: Chunky.",
+      "tags": [
+        "Character Unlock"
+      ],
+      "filterGroup": "Character Unlock"
+    },
+    {
+      "slug": "sailor",
+      "name": "Sailor",
+      "icon": "/images/games/brotato/icons/ic_8469f06d3c.webp",
+      "badge": "Item",
+      "subtitle": "Reward: Treasure Map",
+      "summary": "Win a run with Sailor. Unlocks: Treasure Map.",
+      "tags": [
+        "Item Unlock"
+      ],
+      "filterGroup": "Item Unlock"
+    },
+    {
+      "slug": "saver",
+      "name": "Saver",
+      "icon": "/images/games/brotato/icons/ic_e66a471acf.webp",
+      "badge": "Item",
+      "subtitle": "Reward: Padding",
+      "summary": "Win a run with Saver. Unlocks: Padding.",
+      "tags": [
+        "Item Unlock"
+      ],
+      "filterGroup": "Item Unlock"
+    },
+    {
+      "slug": "scavenger",
+      "name": "Scavenger",
+      "icon": "/images/games/brotato/icons/ic_07c7dec151.webp",
+      "badge": "Character",
+      "subtitle": "Reward: Renegade",
+      "summary": "Get 10 different tier I items during a run. Unlocks: Renegade.",
+      "tags": [
+        "Character Unlock"
+      ],
+      "filterGroup": "Character Unlock"
+    },
+    {
+      "slug": "sick",
+      "name": "Sick",
+      "icon": "/images/games/brotato/icons/ic_04e4c6dbb6.webp",
+      "badge": "Item",
+      "subtitle": "Reward: Whetstone",
+      "summary": "Win a run with Sick. Unlocks: Whetstone.",
+      "tags": [
+        "Item Unlock"
+      ],
+      "filterGroup": "Item Unlock"
+    },
+    {
+      "slug": "slow",
+      "name": "Slow",
+      "icon": "/images/games/brotato/icons/ic_bdbe908bad.webp",
+      "badge": "Character",
+      "subtitle": "Reward: Streamer",
+      "summary": "Reach -20 % Speed. Unlocks: Streamer.",
+      "tags": [
+        "Character Unlock"
+      ],
+      "filterGroup": "Character Unlock"
+    },
+    {
+      "slug": "smells-like-something-s-burning",
+      "name": "Smells like something’s burning?",
+      "icon": "/images/games/brotato/icons/ic_1304a0a308.webp",
+      "badge": "Item",
+      "subtitle": "Reward: Will-o’-Wisp",
+      "summary": "Kill 30 enemies by burning them in a single wave. Unlocks: Will-o’-Wisp.",
+      "tags": [
+        "Item Unlock"
+      ],
+      "filterGroup": "Item Unlock"
+    },
+    {
+      "slug": "smelly-feet",
+      "name": "Smelly Feet",
+      "icon": "/images/games/brotato/icons/ic_f71347fa45.webp",
+      "badge": "Character",
+      "subtitle": "Reward: Hiker",
+      "summary": "Walk a total of 20000 steps. Unlocks: Hiker.",
+      "tags": [
+        "Character Unlock"
+      ],
+      "filterGroup": "Character Unlock"
+    },
+    {
+      "slug": "soldier",
+      "name": "Soldier",
+      "icon": "/images/games/brotato/icons/ic_bcf181f9df.webp",
+      "badge": "Weapon",
+      "subtitle": "Reward: Nuclear Launcher",
+      "summary": "Win a run with Soldier. Unlocks: Nuclear Launcher.",
+      "tags": [
+        "Weapon Unlock"
+      ],
+      "filterGroup": "Weapon Unlock"
+    },
+    {
+      "slug": "speedy",
+      "name": "Speedy",
+      "icon": "/images/games/brotato/icons/ic_18a233f389.webp",
+      "badge": "Item",
+      "subtitle": "Reward: Fin",
+      "summary": "Win a run with Speedy. Unlocks: Fin.",
+      "tags": [
+        "Item Unlock"
+      ],
+      "filterGroup": "Item Unlock"
+    },
+    {
+      "slug": "streamer",
+      "name": "Streamer",
+      "icon": "/images/games/brotato/icons/ic_b0533c86fa.webp",
+      "badge": "Item",
+      "subtitle": "Reward: Community Support",
+      "summary": "Win a run with Streamer. Unlocks: Community Support.",
+      "tags": [
+        "Item Unlock"
+      ],
+      "filterGroup": "Item Unlock"
+    },
+    {
+      "slug": "student",
+      "name": "Student",
+      "icon": "/images/games/brotato/icons/ic_db494bf758.webp",
+      "badge": "Character",
+      "subtitle": "Reward: Apprentice",
+      "summary": "Reach level 20. Unlocks: Apprentice.",
+      "tags": [
+        "Character Unlock"
+      ],
+      "filterGroup": "Character Unlock"
+    },
+    {
+      "slug": "survivor",
+      "name": "Survivor",
+      "icon": "/images/games/brotato/icons/ic_a146e57c4d.webp",
+      "badge": "Weapon",
+      "subtitle": "Reward: Boomerang",
+      "summary": "Win a run with Survivor. Unlocks: Boomerang.",
+      "tags": [
+        "Weapon Unlock"
+      ],
+      "filterGroup": "Weapon Unlock"
+    },
+    {
+      "slug": "survivor-1",
+      "name": "Survivor 1",
+      "icon": "/images/games/brotato/icons/ic_caa1b936a2.webp",
+      "badge": "Character",
+      "subtitle": "Reward: Old",
+      "summary": "Kill 300 enemies. Unlocks: Old.",
+      "tags": [
+        "Character Unlock"
+      ],
+      "filterGroup": "Character Unlock"
+    },
+    {
+      "slug": "survivor-2",
+      "name": "Survivor 2",
+      "icon": "/images/games/brotato/icons/ic_caa1b936a2.webp",
+      "badge": "Character",
+      "subtitle": "Reward: Mutant",
+      "summary": "Kill 2000 enemies. Unlocks: Mutant.",
+      "tags": [
+        "Character Unlock"
+      ],
+      "filterGroup": "Character Unlock"
+    },
+    {
+      "slug": "survivor-3",
+      "name": "Survivor 3",
+      "icon": "/images/games/brotato/icons/ic_caa1b936a2.webp",
+      "badge": "Character",
+      "subtitle": "Reward: Loud",
+      "summary": "Kill 5000 enemies. Unlocks: Loud.",
+      "tags": [
+        "Character Unlock"
+      ],
+      "filterGroup": "Character Unlock"
+    },
+    {
+      "slug": "survivor-4",
+      "name": "Survivor 4",
+      "icon": "/images/games/brotato/icons/ic_caa1b936a2.webp",
+      "badge": "Character",
+      "subtitle": "Reward: Wildling",
+      "summary": "Kill 10000 enemies. Unlocks: Wildling.",
+      "tags": [
+        "Character Unlock"
+      ],
+      "filterGroup": "Character Unlock"
+    },
+    {
+      "slug": "survivor-5",
+      "name": "Survivor 5",
+      "icon": "/images/games/brotato/icons/ic_caa1b936a2.webp",
+      "badge": "Character",
+      "subtitle": "Reward: Gladiator",
+      "summary": "Kill 20000 enemies. Unlocks: Gladiator.",
+      "tags": [
+        "Character Unlock"
+      ],
+      "filterGroup": "Character Unlock"
+    },
+    {
+      "slug": "technomage",
+      "name": "Technomage",
+      "icon": "/images/games/brotato/icons/ic_38140f4ebb.webp",
+      "badge": "Weapon",
+      "subtitle": "Reward: Particle Accelerator",
+      "summary": "Win a run with Technomage. Unlocks: Particle Accelerator.",
+      "tags": [
+        "Weapon Unlock"
+      ],
+      "filterGroup": "Weapon Unlock"
+    },
+    {
+      "slug": "the-floor-is-lava",
+      "name": "The Floor Is Lava",
+      "icon": "/images/games/brotato/icons/ic_3db55297e7.webp",
+      "badge": "Character",
+      "subtitle": "Reward: Arsonist",
+      "summary": "Have 12 fire puddles on the ground at the same time. Unlocks: Arsonist.",
+      "tags": [
+        "Character Unlock"
+      ],
+      "filterGroup": "Character Unlock"
+    },
+    {
+      "slug": "time-shifter",
+      "name": "Time Shifter",
+      "icon": "/images/games/brotato/icons/ic_d520cee79f.webp",
+      "badge": "Item",
+      "subtitle": "Reward: Pocket Watch",
+      "summary": "Win a run with Time Shifter. Unlocks: Pocket Watch.",
+      "tags": [
+        "Item Unlock"
+      ],
+      "filterGroup": "Item Unlock"
+    },
+    {
+      "slug": "trick-or-treat",
+      "name": "Trick or Treat ?",
+      "icon": "/images/games/brotato/icons/ic_3c2ef651ba.webp",
+      "badge": "Item",
+      "subtitle": "Reward: Candy Bag",
+      "summary": "Win a run without locking any items in the shop. Unlocks: Candy Bag.",
+      "tags": [
+        "Item Unlock"
+      ],
+      "filterGroup": "Item Unlock"
+    },
+    {
+      "slug": "trophy-hunter",
+      "name": "Trophy Hunter",
+      "icon": "/images/games/brotato/icons/ic_ff87616bfc.webp",
+      "badge": "Character",
+      "subtitle": "Reward: Poacher",
+      "summary": "Kill 20 different enemy types in the Jungle. Unlocks: Poacher.",
+      "tags": [
+        "Character Unlock"
+      ],
+      "filterGroup": "Character Unlock"
+    },
+    {
+      "slug": "uncorrupted",
+      "name": "Uncorrupted",
+      "icon": "/images/games/brotato/icons/ic_be3b755d88.webp",
+      "badge": "Character",
+      "subtitle": "Reward: Romantic",
+      "summary": "Finish a run with 0 Curse. Unlocks: Romantic.",
+      "tags": [
+        "Character Unlock"
+      ],
+      "filterGroup": "Character Unlock"
+    },
+    {
+      "slug": "unlock-danger-1",
+      "name": "Unlock Danger 1",
+      "icon": "/images/games/brotato/icons/ic_e9701859ae.webp",
+      "badge": "Danger",
+      "subtitle": "Danger Unlock",
+      "summary": "Win a run using the previous difficulty.",
+      "tags": [
+        "Danger Unlock"
+      ],
+      "filterGroup": "Danger Unlock"
+    },
+    {
+      "slug": "unlock-danger-2",
+      "name": "Unlock Danger 2",
+      "icon": "/images/games/brotato/icons/ic_e9701859ae.webp",
+      "badge": "Danger",
+      "subtitle": "Danger Unlock",
+      "summary": "Win a run using the previous difficulty.",
+      "tags": [
+        "Danger Unlock"
+      ],
+      "filterGroup": "Danger Unlock"
+    },
+    {
+      "slug": "unlock-danger-3",
+      "name": "Unlock Danger 3",
+      "icon": "/images/games/brotato/icons/ic_e9701859ae.webp",
+      "badge": "Danger",
+      "subtitle": "Danger Unlock",
+      "summary": "Win a run using the previous difficulty.",
+      "tags": [
+        "Danger Unlock"
+      ],
+      "filterGroup": "Danger Unlock"
+    },
+    {
+      "slug": "unlock-danger-4",
+      "name": "Unlock Danger 4",
+      "icon": "/images/games/brotato/icons/ic_e9701859ae.webp",
+      "badge": "Danger",
+      "subtitle": "Danger Unlock",
+      "summary": "Win a run using the previous difficulty.",
+      "tags": [
+        "Danger Unlock"
+      ],
+      "filterGroup": "Danger Unlock"
+    },
+    {
+      "slug": "unlock-danger-5",
+      "name": "Unlock Danger 5",
+      "icon": "/images/games/brotato/icons/ic_911379f3a3.webp",
+      "badge": "Danger",
+      "subtitle": "Danger Unlock",
+      "summary": "Win a run using the previous difficulty.",
+      "tags": [
+        "Danger Unlock"
+      ],
+      "filterGroup": "Danger Unlock"
+    },
+    {
+      "slug": "unlucky",
+      "name": "Unlucky",
+      "icon": "/images/games/brotato/icons/ic_dc72a8d2ba.webp",
+      "badge": "Character",
+      "subtitle": "Reward: Gangster",
+      "summary": "Reroll 10 times in a single shop. Unlocks: Gangster.",
+      "tags": [
+        "Character Unlock"
+      ],
+      "filterGroup": "Character Unlock"
+    },
+    {
+      "slug": "unstoppable-force",
+      "name": "Unstoppable Force",
+      "icon": "/images/games/brotato/icons/ic_dc395d856d.webp",
+      "badge": "Character",
+      "subtitle": "Reward: Dwarf",
+      "summary": "Hit at least 25 enemies with a single melee attack. Unlocks: Dwarf.",
+      "tags": [
+        "Character Unlock"
+      ],
+      "filterGroup": "Character Unlock"
+    },
+    {
+      "slug": "vagabond",
+      "name": "Vagabond",
+      "icon": "/images/games/brotato/icons/ic_b9f5f8dadf.webp",
+      "badge": "Item",
+      "subtitle": "Reward: Jelly",
+      "summary": "Win a run with Vagabond. Unlocks: Jelly.",
+      "tags": [
+        "Item Unlock"
+      ],
+      "filterGroup": "Item Unlock"
+    },
+    {
+      "slug": "vampire",
+      "name": "Vampire",
+      "icon": "/images/games/brotato/icons/ic_b48cd2cc74.webp",
+      "badge": "Item",
+      "subtitle": "Reward: Decomposing Flesh",
+      "summary": "Win a run with Vampire. Unlocks: Decomposing Flesh.",
+      "tags": [
+        "Item Unlock"
+      ],
+      "filterGroup": "Item Unlock"
+    },
+    {
+      "slug": "variant",
+      "name": "Variant",
+      "icon": "/images/games/brotato/icons/ic_3c875b0b18.webp",
+      "badge": "Item",
+      "subtitle": "Reward: Chimera Cells",
+      "summary": "Win a run with Variant. Unlocks: Chimera Cells.",
+      "tags": [
+        "Item Unlock"
+      ],
+      "filterGroup": "Item Unlock"
+    },
+    {
+      "slug": "veteran",
+      "name": "Veteran",
+      "icon": "/images/games/brotato/icons/ic_a79f945c6d.webp",
+      "badge": "Weapon",
+      "subtitle": "Reward: Carbon Bow",
+      "summary": "Win a run with Veteran. Unlocks: Carbon Bow.",
+      "tags": [
+        "Weapon Unlock"
+      ],
+      "filterGroup": "Weapon Unlock"
+    },
+    {
+      "slug": "well-done",
+      "name": "Well Done",
+      "icon": "/images/games/brotato/icons/ic_c0894057d0.webp",
+      "badge": "Item",
+      "subtitle": "Reward: Pyromaniac",
+      "summary": "Finish off an elite or a boss with burning damage. Unlocks: Pyromaniac.",
+      "tags": [
+        "Item Unlock"
+      ],
+      "filterGroup": "Item Unlock"
+    },
+    {
+      "slug": "well-rounded",
+      "name": "Well-Rounded",
+      "icon": "/images/games/brotato/icons/ic_3c7b744008.webp",
+      "badge": "Item",
+      "subtitle": "Reward: Potato",
+      "summary": "Win a run with Well-Rounded. Unlocks: Potato.",
+      "tags": [
+        "Item Unlock"
+      ],
+      "filterGroup": "Item Unlock"
+    },
+    {
+      "slug": "whip-it",
+      "name": "Whip It",
+      "icon": "/images/games/brotato/icons/ic_3267fe774a.webp",
+      "badge": "Weapon",
+      "subtitle": "Reward: Flail",
+      "summary": "Kill 200 enemies in the Jungle with the Whip. Unlocks: Flail.",
+      "tags": [
+        "Weapon Unlock"
+      ],
+      "filterGroup": "Weapon Unlock"
+    },
+    {
+      "slug": "wildling",
+      "name": "Wildling",
+      "icon": "/images/games/brotato/icons/ic_75f4bcdffa.webp",
+      "badge": "Weapon",
+      "subtitle": "Reward: Hatchet",
+      "summary": "Win a run with Wildling. Unlocks: Hatchet.",
+      "tags": [
+        "Weapon Unlock"
+      ],
+      "filterGroup": "Weapon Unlock"
+    },
+    {
+      "slug": "woof",
+      "name": "Woof!",
+      "icon": "/images/games/brotato/icons/ic_a5c377ab0e.webp",
+      "badge": "Item",
+      "subtitle": "Reward: Bonk Dog",
+      "summary": "Equip at least 6 weapons that scale with Melee Damage. Unlocks: Bonk Dog.",
+      "tags": [
+        "Item Unlock"
+      ],
+      "filterGroup": "Item Unlock"
+    },
+    {
+      "slug": "wounded",
+      "name": "Wounded",
+      "icon": "/images/games/brotato/icons/ic_e1796c11ac.webp",
+      "badge": "Weapon",
+      "subtitle": "Reward: Rail Gun",
+      "summary": "Win a run with Wounded. Unlocks: Rail Gun.",
+      "tags": [
+        "Weapon Unlock"
+      ],
+      "filterGroup": "Weapon Unlock"
+    }
+  ]
+}

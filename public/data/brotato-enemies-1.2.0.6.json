@@ -1,0 +1,2098 @@
+{
+  "game": "brotato",
+  "version": "1.2.0.6",
+  "category": "enemies",
+  "label": "Enemies",
+  "count": 123,
+  "entities": [
+    {
+      "slug": "brachiosaurus",
+      "name": "Brachiosaurus",
+      "icon": "/images/games/brotato/icons/ic_8ef6a6404a.webp",
+      "badge": "Boss",
+      "subtitle": "Jungle · Boss",
+      "summary": "Mutation 0: Stomps its foot at the player position Mutation 1: Spawns its head on the side of the map and shoots lasers. HP 15000 (+900/wave) · W20 HP 32100 · DMG 1 · Speed 275.",
+      "tags": [
+        "Jungle",
+        "HP 15000",
+        "DMG 1"
+      ],
+      "filterGroup": "Boss",
+      "sources": [
+        "Jungle"
+      ]
+    },
+    {
+      "slug": "brachiosaurus-s-foot",
+      "name": "Brachiosaurus’s foot",
+      "icon": "/images/games/brotato/icons/ic_64c78b5f9b.webp",
+      "badge": "Boss",
+      "subtitle": "Jungle · Boss",
+      "summary": "Mutation 0: Foot that follows the player and stomps on it, shooting bullets in circle as it lands.",
+      "tags": [
+        "Jungle"
+      ],
+      "filterGroup": "Boss",
+      "sources": [
+        "Jungle"
+      ]
+    },
+    {
+      "slug": "dead-whale",
+      "name": "Dead Whale",
+      "icon": "/images/games/brotato/icons/ic_553f344dc8.webp",
+      "badge": "Boss",
+      "subtitle": "Abyss · Boss",
+      "summary": "Mutation 0: Moves randomly and fires 3 waves of 6 projectiles toward the player at regular intervals. Mutation 1 (70%HP/20 sec): Chases the player, regularly charging toward them while firing numerous projectiles at varying speeds in all directions. Mutation 2 (40%HP/45 sec): Chases the player more frequently, charging more often while spawning a large circle of projectiles around itself. HP 15000 (+875/wave) · W20 HP 31625 · DMG 1 · Speed 200.",
+      "tags": [
+        "Abyss",
+        "HP 15000",
+        "DMG 1"
+      ],
+      "filterGroup": "Boss",
+      "sources": [
+        "Abyss"
+      ]
+    },
+    {
+      "slug": "eel",
+      "name": "Eel",
+      "icon": "/images/games/brotato/icons/ic_b291b9fb1d.webp",
+      "badge": "Boss",
+      "subtitle": "Abyss · Boss",
+      "summary": "Mutation 0: Chases the player, firing a stream of projectiles. Mutation 1 (70%HP/25 sec): Moves randomly and spawns a spiral of projectiles centered on the player, which then move toward them. Mutation 2 (40%HP/55 sec): Chases the player while continuing to spawn spirals of projectiles and having four lines of projectiles orbiting around it. HP 15000 (+875/wave) · W20 HP 31625 · DMG 1 · Speed 150.",
+      "tags": [
+        "Abyss",
+        "HP 15000",
+        "DMG 1"
+      ],
+      "filterGroup": "Boss",
+      "sources": [
+        "Abyss"
+      ]
+    },
+    {
+      "slug": "invoker",
+      "name": "Invoker",
+      "icon": "/images/games/brotato/icons/ic_a3d008decd.webp",
+      "badge": "Boss",
+      "subtitle": "Crash Zone · Boss",
+      "summary": "Mutation 0: Every two seconds creates a area of projectiles around the players that spawn after a second of priming. Mutation 1(75%HP/30 sec): More projectiles spawn in a much wider area around the player. Mutation 2(40%HP/60 sec): Speed increases by 150%, runs all around the area and creates a circle of projectiles around the player. HP 15000 (+750/wave) · W20 HP 29250 · DMG 1 · Speed 200.",
+      "tags": [
+        "Crash Zone",
+        "HP 15000",
+        "DMG 1"
+      ],
+      "filterGroup": "Boss",
+      "sources": [
+        "Crash Zone"
+      ]
+    },
+    {
+      "slug": "predator",
+      "name": "Predator",
+      "icon": "/images/games/brotato/icons/ic_d0bc5f639f.webp",
+      "badge": "Boss",
+      "subtitle": "Crash Zone · Boss",
+      "summary": "Mutation 0: Chases the player and dashes. It also surrounds itself in several projectiles that circle the boss. Mutation 1(50%HP/45 sec): No longer dashes but starts to emit projectiles in every direction every so often. HP 15000 (+750/wave) · W20 HP 29250 · DMG 1 · Speed 300.",
+      "tags": [
+        "Crash Zone",
+        "HP 15000",
+        "DMG 1"
+      ],
+      "filterGroup": "Boss",
+      "sources": [
+        "Crash Zone"
+      ]
+    },
+    {
+      "slug": "tyrannosaurus",
+      "name": "Tyrannosaurus",
+      "icon": "/images/games/brotato/icons/ic_b6436e51e4.webp",
+      "badge": "Boss",
+      "subtitle": "Jungle · Boss",
+      "summary": "Mutation 0: Shoots a laser at player and shoots slashes in a jaw shape in close range Mutation 1: Shoots a laser that follows the player, while still attacking the player in close range. HP 15000 (+875/wave) · W20 HP 31625 · DMG 1 · Speed 200.",
+      "tags": [
+        "Jungle",
+        "HP 15000",
+        "DMG 1"
+      ],
+      "filterGroup": "Boss",
+      "sources": [
+        "Jungle"
+      ]
+    },
+    {
+      "slug": "baryonyx",
+      "name": "Baryonyx",
+      "icon": "/images/games/brotato/icons/ic_fad435e606.webp",
+      "badge": "Elite",
+      "subtitle": "Jungle · Elite",
+      "summary": "Mutation 0: Shoots three lasers in cross pattern around itself Mutation 1: Shoots 2 parallel lasers to the player. HP 1 (+750/wave) · W20 HP 14251 · DMG 1 · Speed 275.",
+      "tags": [
+        "Jungle",
+        "HP 1",
+        "DMG 1"
+      ],
+      "filterGroup": "Elite",
+      "sources": [
+        "Jungle"
+      ]
+    },
+    {
+      "slug": "bat",
+      "name": "Bat",
+      "icon": "/images/games/brotato/icons/ic_5fa9e7e0cd.webp",
+      "badge": "Elite",
+      "subtitle": "Abyss · Elite",
+      "summary": "Mutation 0: Closes in on the player and spawns a circle of projectiles around them. These projectiles move toward the player at varying speeds before disappearing. Mutation 1 (60%HP/25 sec): Closes in on the player and fires a twisting circle of projectiles from itself toward the player. HP 1 (+750/wave) · W20 HP 14251 · DMG 1 · Speed 300.",
+      "tags": [
+        "Abyss",
+        "HP 1",
+        "DMG 1"
+      ],
+      "filterGroup": "Elite",
+      "sources": [
+        "Abyss"
+      ]
+    },
+    {
+      "slug": "butcher",
+      "name": "Butcher",
+      "icon": "/images/games/brotato/icons/ic_4674058d1e.webp",
+      "badge": "Elite",
+      "subtitle": "Crash Zone · Elite",
+      "summary": "Mutation 0: Slashes 4 times every 1.25 seconds around the player pointing to the player. Mutation 1(70%HP/25 sec): Slashes 8 times every second in a random pattern around the player in a large area. Mutation 2(40%HP/40 sec): Slashes 3 times every 0.75 seconds around the player randomly in a large area that deals 33% less damage. HP 1 (+750/wave) · W20 HP 14251 · DMG 1 · Speed 200.",
+      "tags": [
+        "Crash Zone",
+        "HP 1",
+        "DMG 1"
+      ],
+      "filterGroup": "Elite",
+      "sources": [
+        "Crash Zone"
+      ]
+    },
+    {
+      "slug": "carnotaurus",
+      "name": "Carnotaurus",
+      "icon": "/images/games/brotato/icons/ic_edd8a58df4.webp",
+      "badge": "Elite",
+      "subtitle": "Jungle · Elite",
+      "summary": "Mutation 0: Jump in the air and stomp at the player position while spawning a circle of bullets Mutation 1: Shoots laser that follows the player. HP 1 (+750/wave) · W20 HP 14251 · DMG 1 · Speed 250.",
+      "tags": [
+        "Jungle",
+        "HP 1",
+        "DMG 1"
+      ],
+      "filterGroup": "Elite",
+      "sources": [
+        "Jungle"
+      ]
+    },
+    {
+      "slug": "carnotaurus-2",
+      "name": "Carnotaurus",
+      "icon": "/images/games/brotato/icons/ic_edd8a58df4.webp",
+      "badge": "Elite",
+      "subtitle": "Jungle · Elite",
+      "summary": "Mutation 0: Jump in the air and stomp at the player position while spawning a circle of bullets Mutation 1: Shoots laser that follows the player. HP 1 (+750/wave) · W20 HP 14251 · DMG 1 · Speed 250.",
+      "tags": [
+        "Jungle",
+        "HP 1",
+        "DMG 1"
+      ],
+      "filterGroup": "Elite",
+      "sources": [
+        "Jungle"
+      ]
+    },
+    {
+      "slug": "colossus",
+      "name": "Colossus",
+      "icon": "/images/games/brotato/icons/ic_13c52fa8b1.webp",
+      "badge": "Elite",
+      "subtitle": "Crash Zone · Elite",
+      "summary": "Mutation 0: Chases the player - spawns 50 moving projectiles in a big random area every second. Mutation 1(60%HP/25 sec): Random walk pattern - spawns circle of projectiles around player that moves every 0.5 seconds. HP 1 (+750/wave) · W20 HP 14251 · DMG 1 · Speed 300.",
+      "tags": [
+        "Crash Zone",
+        "HP 1",
+        "DMG 1"
+      ],
+      "filterGroup": "Elite",
+      "sources": [
+        "Crash Zone"
+      ]
+    },
+    {
+      "slug": "croc",
+      "name": "Croc",
+      "icon": "/images/games/brotato/icons/ic_851ae0e920.webp",
+      "badge": "Elite",
+      "subtitle": "Crash Zone · Elite",
+      "summary": "Mutation 0: Charges to the player every second creating 2 slashes around itself. Mutation 1(60%HP/25 sec): Charges to the player every second creating a circle of projectiles around the player (making it harder to dodge the charge). HP 1 (+750/wave) · W20 HP 14251 · DMG 1 · Speed 350.",
+      "tags": [
+        "Crash Zone",
+        "HP 1",
+        "DMG 1"
+      ],
+      "filterGroup": "Elite",
+      "sources": [
+        "Crash Zone"
+      ]
+    },
+    {
+      "slug": "diplodocus",
+      "name": "Diplodocus",
+      "icon": "/images/games/brotato/icons/ic_c8db78196e.webp",
+      "badge": "Elite",
+      "subtitle": "Jungle · Elite",
+      "summary": "Mutation 0: Spawns alamosaurus around itself. Mutation 1: Shoots 8 slashes in front of itself in the direction of the player. HP 1 (+750/wave) · W20 HP 14251 · DMG 1 · Speed 250.",
+      "tags": [
+        "Jungle",
+        "HP 1",
+        "DMG 1"
+      ],
+      "filterGroup": "Elite",
+      "sources": [
+        "Jungle"
+      ]
+    },
+    {
+      "slug": "gargoyle",
+      "name": "Gargoyle",
+      "icon": "/images/games/brotato/icons/ic_18719c784b.webp",
+      "badge": "Elite",
+      "subtitle": "Crash Zone · Elite",
+      "summary": "Mutation 0: Random walk pattern - spawns a big circle of projectiles around itself every 0.3 seconds. Mutation 1(60%HP/30 sec): Chases the player - spawning 12 projectiles around itself in random pattern every 0.4 seconds. Mutation 2(30%HP/45 sec): Chases the player - spawns a 3 of projectiles in random directions every 0.01 - 0.15 seconds. HP 1 (+750/wave) · W20 HP 14251 · DMG 1 · Speed 350.",
+      "tags": [
+        "Crash Zone",
+        "HP 1",
+        "DMG 1"
+      ],
+      "filterGroup": "Elite",
+      "sources": [
+        "Crash Zone"
+      ]
+    },
+    {
+      "slug": "giant",
+      "name": "Giant",
+      "icon": "/images/games/brotato/icons/ic_26aab0305b.webp",
+      "badge": "Elite",
+      "subtitle": "Abyss · Elite",
+      "summary": "Mutation 0: Chases the player, with 2 lines of projectiles slowly extending and orbiting around it. Mutation 1 (70%HP/25 sec): Chases the player, still with 2 lines of projectiles orbiting around it, and fires 2 parallel spikes toward the player. Mutation 2 (40%HP/55 sec): Chases the player, charging toward them regularly. HP 1 (+750/wave) · W20 HP 14251 · DMG 1 · Speed 250.",
+      "tags": [
+        "Abyss",
+        "HP 1",
+        "DMG 1"
+      ],
+      "filterGroup": "Elite",
+      "sources": [
+        "Abyss"
+      ]
+    },
+    {
+      "slug": "giant-isopod",
+      "name": "Giant Isopod",
+      "icon": "/images/games/brotato/icons/ic_6802d6f403.webp",
+      "badge": "Elite",
+      "subtitle": "Abyss · Elite",
+      "summary": "Mutation 0: Chases the player and fires numerous projectiles forming a spiral around itself. Mutation 1 (60%HP/25 sec): Chases the player and fires a burst of projectiles toward them. HP 1 (+750/wave) · W20 HP 14251 · DMG 1 · Speed 200.",
+      "tags": [
+        "Abyss",
+        "HP 1",
+        "DMG 1"
+      ],
+      "filterGroup": "Elite",
+      "sources": [
+        "Abyss"
+      ]
+    },
+    {
+      "slug": "impaled-worn",
+      "name": "Impaled Worn",
+      "icon": "/images/games/brotato/icons/ic_6a0de4a30f.webp",
+      "badge": "Elite",
+      "subtitle": "Abyss · Elite",
+      "summary": "Mutation 0: Moves randomly and charges to a random position near the player, firing 3 consecutive spikes toward them. Mutation 1 (60%HP/25 sec): Chases the player and regularly charges toward them while firing numerous spikes in all directions from itself. HP 1 (+750/wave) · W20 HP 14251 · DMG 1 · Speed 250.",
+      "tags": [
+        "Abyss",
+        "HP 1",
+        "DMG 1"
+      ],
+      "filterGroup": "Elite",
+      "sources": [
+        "Abyss"
+      ]
+    },
+    {
+      "slug": "jellyfish",
+      "name": "Jellyfish",
+      "icon": "/images/games/brotato/icons/ic_444fe75c75.webp",
+      "badge": "Elite",
+      "subtitle": "Abyss · Elite",
+      "summary": "Mutation 0: Chases the player while having 4 projectiles orbiting around itself and regularly spawning a large circle of projectiles moving inward. Mutation 1 (60% HP / 25 sec): Remains stationary while still having 4 orbiting projectiles and spawning a larger circle of projectiles around itself. Also fires lines of projectiles toward the player. HP 1 (+750/wave) · W20 HP 14251 · DMG 1 · Speed 225.",
+      "tags": [
+        "Abyss",
+        "HP 1",
+        "DMG 1"
+      ],
+      "filterGroup": "Elite",
+      "sources": [
+        "Abyss"
+      ]
+    },
+    {
+      "slug": "mantis",
+      "name": "Mantis",
+      "icon": "/images/games/brotato/icons/ic_b26d501af5.webp",
+      "badge": "Elite",
+      "subtitle": "Crash Zone · Elite",
+      "summary": "Mutation 0: Chases the player - Slashes 6 times every 1.25 seconds around itself. Mutation 1(60%HP/25 sec): Chases the player - Charges to player every 1.3 seconds creating slashes around it. HP 1 (+750/wave) · W20 HP 14251 · DMG 1 · Speed 250.",
+      "tags": [
+        "Crash Zone",
+        "HP 1",
+        "DMG 1"
+      ],
+      "filterGroup": "Elite",
+      "sources": [
+        "Crash Zone"
+      ]
+    },
+    {
+      "slug": "megalodon",
+      "name": "Megalodon",
+      "icon": "/images/games/brotato/icons/ic_01f7c6ff54.webp",
+      "badge": "Elite",
+      "subtitle": "Abyss · Elite",
+      "summary": "Mutation 0: Chases the player and regularly charges toward them while firing bursts of projectiles. Mutation 1 (60%HP/25 sec): Chases the player and charges toward them more frequently while firing circles of projectiles from itself. HP 1 (+750/wave) · W20 HP 14251 · DMG 1 · Speed 350.",
+      "tags": [
+        "Abyss",
+        "HP 1",
+        "DMG 1"
+      ],
+      "filterGroup": "Elite",
+      "sources": [
+        "Abyss"
+      ]
+    },
+    {
+      "slug": "monk",
+      "name": "Monk",
+      "icon": "/images/games/brotato/icons/ic_ea746c3c27.webp",
+      "badge": "Elite",
+      "subtitle": "Crash Zone · Elite",
+      "summary": "Mutation 0: Spawns 15 Slasher Eggs. Mutation 1(10 sec): Shoots 5 projectiles each second to the player. Mutation 2(30 sec): Last 10 seconds, keeps a fixed distance from the player, spawning Tentacles. Returns to Mutation 1. HP 1 (+700/wave) · W20 HP 13301 · DMG 1 · Speed 350.",
+      "tags": [
+        "Crash Zone",
+        "HP 1",
+        "DMG 1"
+      ],
+      "filterGroup": "Elite",
+      "sources": [
+        "Crash Zone"
+      ]
+    },
+    {
+      "slug": "mother",
+      "name": "Mother",
+      "icon": "/images/games/brotato/icons/ic_8efd97bb9c.webp",
+      "badge": "Elite",
+      "subtitle": "Crash Zone · Elite",
+      "summary": "Mutation 0: Chases the player - Creates a 4-pronged slash moving away from themself every 1.4 seconds. Mutation 1(60%HP/25 sec): Moves away from the player - Double-slashes every 0.65 seconds in a random pattern around the player; Spawns ~9 Fin Aliens per second (a group of 6 every 0.65 seconds). HP 1 (+750/wave) · W20 HP 14251 · DMG 1 · Speed 250.",
+      "tags": [
+        "Crash Zone",
+        "HP 1",
+        "DMG 1"
+      ],
+      "filterGroup": "Elite",
+      "sources": [
+        "Crash Zone"
+      ]
+    },
+    {
+      "slug": "prisoner",
+      "name": "Prisoner",
+      "icon": "/images/games/brotato/icons/ic_544b4c1aca.webp",
+      "badge": "Elite",
+      "subtitle": "Abyss · Elite",
+      "summary": "Mutation 0: Chases the player and spawns a small circle of 6 projectiles that move inward indefinitely. Mutation 1 (75%HP/20 sec): Closes in on the player, spawning 2 consecutive circles of projectiles around them. Mutation 2 (40%HP/40 sec): Chases the player while continuing to spawn 2 consecutive circles of projectiles around them. HP 1 (+750/wave) · W20 HP 14251 · DMG 1 · Speed 200.",
+      "tags": [
+        "Abyss",
+        "HP 1",
+        "DMG 1"
+      ],
+      "filterGroup": "Elite",
+      "sources": [
+        "Abyss"
+      ]
+    },
+    {
+      "slug": "quetzalcoatlus",
+      "name": "Quetzalcoatlus",
+      "icon": "/images/games/brotato/icons/ic_6524f36686.webp",
+      "badge": "Elite",
+      "subtitle": "Jungle · Elite",
+      "summary": "Mutation 0: Shoots acid bullets to the direction of the player Mutation 1: Charges the player while shooting acid slashes to its sides. HP 1 (+750/wave) · W20 HP 14251 · DMG 1 · Speed 250.",
+      "tags": [
+        "Jungle",
+        "HP 1",
+        "DMG 1"
+      ],
+      "filterGroup": "Elite",
+      "sources": [
+        "Jungle"
+      ]
+    },
+    {
+      "slug": "rhino",
+      "name": "Rhino",
+      "icon": "/images/games/brotato/icons/ic_abaaf33e0f.webp",
+      "badge": "Elite",
+      "subtitle": "Crash Zone · Elite",
+      "summary": "Mutation 0: Charges to the player every 2 seconds, shooting projectiles to its left and right during the charge. Mutation 1(60%HP/25 sec): Charges to the player every 1.3 seconds for shorter distance, shooting projectiles to its left and right during the charge, at the start of its charge fires extra 2 projectiles. HP 1 (+750/wave) · W20 HP 14251 · DMG 1 · Speed 250.",
+      "tags": [
+        "Crash Zone",
+        "HP 1",
+        "DMG 1"
+      ],
+      "filterGroup": "Elite",
+      "sources": [
+        "Crash Zone"
+      ]
+    },
+    {
+      "slug": "silesaurus",
+      "name": "Silesaurus",
+      "icon": "/images/games/brotato/icons/ic_ebbca3b06a.webp",
+      "badge": "Elite",
+      "subtitle": "Jungle · Elite",
+      "summary": "Mutation 0: Spawns enigmacursor around itself Mutation 1: Shoots group of bullets to the player Mutation 2: Shoots even larger group of bullets. HP 1 (+750/wave) · W20 HP 14251 · DMG 1 · Speed 200.",
+      "tags": [
+        "Jungle",
+        "HP 1",
+        "DMG 1"
+      ],
+      "filterGroup": "Elite",
+      "sources": [
+        "Jungle"
+      ]
+    },
+    {
+      "slug": "spider-crab",
+      "name": "Spider Crab",
+      "icon": "/images/games/brotato/icons/ic_b63ce28d04.webp",
+      "badge": "Elite",
+      "subtitle": "Abyss · Elite",
+      "summary": "Mutation 0: Moves randomly and spawns numerous crabs. Mutation 1 (85%HP/12 sec): Closes in on the player and fires spikes toward them. Mutation 2 (50%HP/35 sec): Closes in on the player and fires 4 spikes toward them in 4 directions. HP 1 (+750/wave) · W20 HP 14251 · DMG 1 · Speed 200.",
+      "tags": [
+        "Abyss",
+        "HP 1",
+        "DMG 1"
+      ],
+      "filterGroup": "Elite",
+      "sources": [
+        "Abyss"
+      ]
+    },
+    {
+      "slug": "spinosaurus",
+      "name": "Spinosaurus",
+      "icon": "/images/games/brotato/icons/ic_1053c29734.webp",
+      "badge": "Elite",
+      "subtitle": "Jungle · Elite",
+      "summary": "Mutation 0: Dash to the player and generate slashes Mutation 1: Creates spiral of bullets around itself. HP 1 (+750/wave) · W20 HP 14251 · DMG 1 · Speed 250.",
+      "tags": [
+        "Jungle",
+        "HP 1",
+        "DMG 1"
+      ],
+      "filterGroup": "Elite",
+      "sources": [
+        "Jungle"
+      ]
+    },
+    {
+      "slug": "therizinosaurus",
+      "name": "Therizinosaurus",
+      "icon": "/images/games/brotato/icons/ic_fde423fd2b.webp",
+      "badge": "Elite",
+      "subtitle": "Jungle · Elite",
+      "summary": "Mutation 0: Spawns slashes in the direction of the player Mutation 1: Spawns rotating circles of projectiles. HP 1 (+550/wave) · W20 HP 10451 · DMG 1 · Speed 250.",
+      "tags": [
+        "Jungle",
+        "HP 1",
+        "DMG 1"
+      ],
+      "filterGroup": "Elite",
+      "sources": [
+        "Jungle"
+      ]
+    },
+    {
+      "slug": "turtle",
+      "name": "Turtle",
+      "icon": "/images/games/brotato/icons/ic_658c5b0013.webp",
+      "badge": "Elite",
+      "subtitle": "Abyss · Elite",
+      "summary": "Mutation 0: Chases the player while firing 8 spikes around them, heading inward. Mutation 1 (60%HP/25 sec): Closes in on the player, regularly firing 3 spikes toward them in a random pattern. HP 1 (+700/wave) · W20 HP 13301 · DMG 1 · Speed 200.",
+      "tags": [
+        "Abyss",
+        "HP 1",
+        "DMG 1"
+      ],
+      "filterGroup": "Elite",
+      "sources": [
+        "Abyss"
+      ]
+    },
+    {
+      "slug": "alamosaurus",
+      "name": "Alamosaurus",
+      "icon": "/images/games/brotato/icons/ic_0d6e422438.webp",
+      "badge": "Standard",
+      "subtitle": "Jungle · Standard",
+      "summary": "Spawn a baby dino egg. HP 20 (+25/wave) · W20 HP 495 · DMG 1 · Speed 200.",
+      "tags": [
+        "Jungle",
+        "HP 20",
+        "DMG 1"
+      ],
+      "filterGroup": "Standard",
+      "sources": [
+        "Jungle"
+      ]
+    },
+    {
+      "slug": "anemone",
+      "name": "Anemone",
+      "icon": "/images/games/brotato/icons/ic_4ac476420a.webp",
+      "badge": "Standard",
+      "subtitle": "Abyss · Standard",
+      "summary": "Wanders slowly and creates a circle of projectiles around that move towards itself. HP 8 (+4/wave) · W20 HP 84 · DMG 1 · Speed 100.",
+      "tags": [
+        "Abyss",
+        "HP 8",
+        "DMG 1"
+      ],
+      "filterGroup": "Standard",
+      "sources": [
+        "Abyss"
+      ]
+    },
+    {
+      "slug": "anglerfish",
+      "name": "Anglerfish",
+      "icon": "/images/games/brotato/icons/ic_b62518e517.webp",
+      "badge": "Standard",
+      "subtitle": "Abyss · Standard",
+      "summary": "Wanders slowly around until a player comes close, then will chase it charging up to 3 times before briefly stopping and charge again. HP 10 (+10/wave) · W20 HP 200 · DMG 1 · Speed 200.",
+      "tags": [
+        "Abyss",
+        "HP 10",
+        "DMG 1"
+      ],
+      "filterGroup": "Standard",
+      "sources": [
+        "Abyss"
+      ]
+    },
+    {
+      "slug": "ankylosaurus",
+      "name": "Ankylosaurus",
+      "icon": "/images/games/brotato/icons/ic_372afec3f8.webp",
+      "badge": "Standard",
+      "subtitle": "Jungle · Standard",
+      "summary": "Follows the player and charge when players get close. HP 25 (+12/wave) · W20 HP 253 · DMG 1 · Speed 275.",
+      "tags": [
+        "Jungle",
+        "HP 25",
+        "DMG 1"
+      ],
+      "filterGroup": "Standard",
+      "sources": [
+        "Jungle"
+      ]
+    },
+    {
+      "slug": "baby-alien",
+      "name": "Baby Alien",
+      "icon": "/images/games/brotato/icons/ic_5c5cbd369a.webp",
+      "badge": "Standard",
+      "subtitle": "Crash Zone · Standard",
+      "summary": "Chases the character, deals damage on touch. HP 3 (+2/wave) · W20 HP 41 · DMG 1 · Speed 250.",
+      "tags": [
+        "Crash Zone",
+        "HP 3",
+        "DMG 1"
+      ],
+      "filterGroup": "Standard",
+      "sources": [
+        "Crash Zone"
+      ]
+    },
+    {
+      "slug": "baby-pterosaur",
+      "name": "Baby Pterosaur",
+      "icon": "/images/games/brotato/icons/ic_1a32d7c8d9.webp",
+      "badge": "Standard",
+      "subtitle": "Jungle · Standard",
+      "summary": "Follows the player and inflicts damage on contact. HP 4 (+1/wave) · W20 HP 23 · DMG 1 · Speed 225.",
+      "tags": [
+        "Jungle",
+        "HP 4",
+        "DMG 1"
+      ],
+      "filterGroup": "Standard",
+      "sources": [
+        "Jungle"
+      ]
+    },
+    {
+      "slug": "baby-t-rex",
+      "name": "Baby T-Rex",
+      "icon": "/images/games/brotato/icons/ic_ec462a199a.webp",
+      "badge": "Standard",
+      "subtitle": "Jungle · Standard",
+      "summary": "Spawn from a baby dino egg, follows the player faster and faster. HP 8 (+5/wave) · W20 HP 103 · DMG 1 · Speed 250.",
+      "tags": [
+        "Jungle",
+        "HP 8",
+        "DMG 1"
+      ],
+      "filterGroup": "Standard",
+      "sources": [
+        "Jungle"
+      ]
+    },
+    {
+      "slug": "baby-triceratops",
+      "name": "Baby Triceratops",
+      "icon": "/images/games/brotato/icons/ic_46abbc4322.webp",
+      "badge": "Standard",
+      "subtitle": "Jungle · Standard",
+      "summary": "Follows the player and inflicts damage on contact. HP 2 (+2/wave) · W20 HP 40 · DMG 1 · Speed 200.",
+      "tags": [
+        "Jungle",
+        "HP 2",
+        "DMG 1"
+      ],
+      "filterGroup": "Standard",
+      "sources": [
+        "Jungle"
+      ]
+    },
+    {
+      "slug": "bloated-pufferfish",
+      "name": "Bloated Pufferfish",
+      "icon": "/images/games/brotato/icons/ic_9618f32dbb.webp",
+      "badge": "Standard",
+      "subtitle": "Abyss · Standard",
+      "summary": "Explodes into 2 burst of 8 and 5 projectiles when killed by non melee damage or when it dies after being charmed. Spawn 4 projectiles when killed by a melee damage. HP 6 (+3/wave) · W20 HP 63 · DMG 1 · Speed 175.",
+      "tags": [
+        "Abyss",
+        "HP 6",
+        "DMG 1"
+      ],
+      "filterGroup": "Standard",
+      "sources": [
+        "Abyss"
+      ]
+    },
+    {
+      "slug": "bloated-spawner",
+      "name": "Bloated Spawner",
+      "icon": "/images/games/brotato/icons/ic_07171290b4.webp",
+      "badge": "Standard",
+      "subtitle": "Crash Zone · Standard",
+      "summary": "Spawns 5 Dire Junkie Aliens on death. HP 10 (+1/wave) · W20 HP 29 · DMG 1 · Speed 120.",
+      "tags": [
+        "Crash Zone",
+        "HP 10",
+        "DMG 1"
+      ],
+      "filterGroup": "Standard",
+      "sources": [
+        "Crash Zone"
+      ]
+    },
+    {
+      "slug": "blobfish",
+      "name": "Blobfish",
+      "icon": "/images/games/brotato/icons/ic_6af25f866a.webp",
+      "badge": "Standard",
+      "subtitle": "Abyss · Standard",
+      "summary": "Slowly wanders around until killed, then spawns 4 Lampreys. If the last player weapon hit was done by a melee weapon, it spawns only 2 Lampreys. HP 10 (+8/wave) · W20 HP 162 · DMG 1 · Speed 200.",
+      "tags": [
+        "Abyss",
+        "HP 10",
+        "DMG 1"
+      ],
+      "filterGroup": "Standard",
+      "sources": [
+        "Abyss"
+      ]
+    },
+    {
+      "slug": "brainy-squid",
+      "name": "Brainy Squid",
+      "icon": "/images/games/brotato/icons/ic_984e4ff9d9.webp",
+      "badge": "Standard",
+      "subtitle": "Abyss · Standard",
+      "summary": "Chases the player while firing two projectiles in front of itself. HP 18 (+8/wave) · W20 HP 170 · DMG 1 · Speed 275.",
+      "tags": [
+        "Abyss",
+        "HP 18",
+        "DMG 1"
+      ],
+      "filterGroup": "Standard",
+      "sources": [
+        "Abyss"
+      ]
+    },
+    {
+      "slug": "bruiser",
+      "name": "Bruiser",
+      "icon": "/images/games/brotato/icons/ic_d417693312.webp",
+      "badge": "Standard",
+      "subtitle": "Crash Zone · Standard",
+      "summary": "Chases the character, can charge with cooldown of 2.5-3.5 seconds, damages on touch. HP 20 (+11/wave) · W20 HP 229 · DMG 2 · Speed 300.",
+      "tags": [
+        "Crash Zone",
+        "HP 20",
+        "DMG 2"
+      ],
+      "filterGroup": "Standard",
+      "sources": [
+        "Crash Zone"
+      ]
+    },
+    {
+      "slug": "buffer",
+      "name": "Buffer",
+      "icon": "/images/games/brotato/icons/ic_13eaed413b.webp",
+      "badge": "Standard",
+      "subtitle": "Crash Zone · Standard",
+      "summary": "Runs away from the character, Buffs other enemies' health by 150%, damage by 25%, and speed by 50%. Buffed enemies are outlined in red. HP 20 (+3/wave) · W20 HP 77 · DMG 1 · Speed 150.",
+      "tags": [
+        "Crash Zone",
+        "HP 20",
+        "DMG 1"
+      ],
+      "filterGroup": "Standard",
+      "sources": [
+        "Crash Zone"
+      ]
+    },
+    {
+      "slug": "carnivorous-plant",
+      "name": "Carnivorous plant",
+      "icon": "/images/games/brotato/icons/ic_ec52db5e8f.webp",
+      "badge": "Standard",
+      "subtitle": "Jungle · Standard",
+      "summary": "Shoots bullets in a cross pattern. HP 7 (+5/wave) · W20 HP 102 · DMG 1 · Speed 0.",
+      "tags": [
+        "Jungle",
+        "HP 7",
+        "DMG 1"
+      ],
+      "filterGroup": "Standard",
+      "sources": [
+        "Jungle"
+      ]
+    },
+    {
+      "slug": "charger",
+      "name": "Charger",
+      "icon": "/images/games/brotato/icons/ic_42282b963c.webp",
+      "badge": "Standard",
+      "subtitle": "Crash Zone · Standard",
+      "summary": "Chases the character, can charge with cooldown of 2.5-3.5 seconds, damages on touch. HP 4 (+2.5/wave) · W20 HP 51.5 · DMG 1 · Speed 400.",
+      "tags": [
+        "Crash Zone",
+        "HP 4",
+        "DMG 1"
+      ],
+      "filterGroup": "Standard",
+      "sources": [
+        "Crash Zone"
+      ]
+    },
+    {
+      "slug": "chaser",
+      "name": "Chaser",
+      "icon": "/images/games/brotato/icons/ic_3043f50627.webp",
+      "badge": "Standard",
+      "subtitle": "Crash Zone · Standard",
+      "summary": "Chases the character, deals damage on touch. HP 1 (+1/wave) · W20 HP 20 · DMG 1 · Speed 380.",
+      "tags": [
+        "Crash Zone",
+        "HP 1",
+        "DMG 1"
+      ],
+      "filterGroup": "Standard",
+      "sources": [
+        "Crash Zone"
+      ]
+    },
+    {
+      "slug": "clam",
+      "name": "Clam",
+      "icon": "/images/games/brotato/icons/ic_1a8281b4ac.webp",
+      "badge": "Standard",
+      "subtitle": "Abyss · Standard",
+      "summary": "Runs away if the player is too close, Fires a slow projectile that may directly target the player or somewhere near. HP 2 (+3/wave) · W20 HP 59 · DMG 1 · Speed 130.",
+      "tags": [
+        "Abyss",
+        "HP 2",
+        "DMG 1"
+      ],
+      "filterGroup": "Standard",
+      "sources": [
+        "Abyss"
+      ]
+    },
+    {
+      "slug": "colossal-squid",
+      "name": "Colossal Squid",
+      "icon": "/images/games/brotato/icons/ic_6aea30fb0b.webp",
+      "badge": "Standard",
+      "subtitle": "Abyss · Standard",
+      "summary": "Closes in on the player and fires two crossing spikes toward them. HP 30 (+20/wave) · W20 HP 410 · DMG 1 · Speed 200.",
+      "tags": [
+        "Abyss",
+        "HP 30",
+        "DMG 1"
+      ],
+      "filterGroup": "Standard",
+      "sources": [
+        "Abyss"
+      ]
+    },
+    {
+      "slug": "cool-walrus",
+      "name": "Cool Walrus",
+      "icon": "/images/games/brotato/icons/ic_38e9a017be.webp",
+      "badge": "Standard",
+      "subtitle": "Abyss · Standard",
+      "summary": "Charges towards the player every few seconds. HP 60 (+35/wave) · W20 HP 725 · DMG 1 · Speed 200.",
+      "tags": [
+        "Abyss",
+        "HP 60",
+        "DMG 1"
+      ],
+      "filterGroup": "Standard",
+      "sources": [
+        "Abyss"
+      ]
+    },
+    {
+      "slug": "corrupted-buffer",
+      "name": "Corrupted Buffer",
+      "icon": "/images/games/brotato/icons/ic_bfc1306012.webp",
+      "badge": "Standard",
+      "subtitle": "Crash Zone · Standard",
+      "summary": "Runs away from the player. Affects twice as many enemies as the regular buffer, increasing their health by 150%, damage by 25%, and speed by 50%. Buffed enemies are outlined in red. HP 30 (+5/wave) · W20 HP 125 · DMG 1 · Speed 150.",
+      "tags": [
+        "Crash Zone",
+        "HP 30",
+        "DMG 1"
+      ],
+      "filterGroup": "Standard",
+      "sources": [
+        "Crash Zone"
+      ]
+    },
+    {
+      "slug": "crab",
+      "name": "Crab",
+      "icon": "/images/games/brotato/icons/ic_f054bb2e26.webp",
+      "badge": "Standard",
+      "subtitle": "Abyss · Standard",
+      "summary": "Closes in on the player and then fires a spike and moves backwards. HP 4 (+3/wave) · W20 HP 61 · DMG 1 · Speed 250.",
+      "tags": [
+        "Abyss",
+        "HP 4",
+        "DMG 1"
+      ],
+      "filterGroup": "Standard",
+      "sources": [
+        "Abyss"
+      ]
+    },
+    {
+      "slug": "dilophosaurus",
+      "name": "Dilophosaurus",
+      "icon": "/images/games/brotato/icons/ic_1cc24c14bd.webp",
+      "badge": "Standard",
+      "subtitle": "Jungle · Standard",
+      "summary": "Spit bullets in front of itself. HP 5 (+7/wave) · W20 HP 138 · DMG 1 · Speed 250.",
+      "tags": [
+        "Jungle",
+        "HP 5",
+        "DMG 1"
+      ],
+      "filterGroup": "Standard",
+      "sources": [
+        "Jungle"
+      ]
+    },
+    {
+      "slug": "dimetrodon",
+      "name": "Dimetrodon",
+      "icon": "/images/games/brotato/icons/ic_a7291587b4.webp",
+      "badge": "Standard",
+      "subtitle": "Jungle · Standard",
+      "summary": "Jumps to the player and throw 8 bullets on stomp, explodes into 8 projectiles when killed by non melee damage or when it dies after being charmed. HP 5 (+2/wave) · W20 HP 43 · DMG 1 · Speed 175.",
+      "tags": [
+        "Jungle",
+        "HP 5",
+        "DMG 1"
+      ],
+      "filterGroup": "Standard",
+      "sources": [
+        "Jungle"
+      ]
+    },
+    {
+      "slug": "dino-egg",
+      "name": "Dino Egg",
+      "icon": "/images/games/brotato/icons/ic_815585be4b.webp",
+      "badge": "Standard",
+      "subtitle": "Jungle · Standard",
+      "summary": "Spawn a baby T-Rex. HP 6 (+4/wave) · W20 HP 82 · DMG 1 · Speed 0.",
+      "tags": [
+        "Jungle",
+        "HP 6",
+        "DMG 1"
+      ],
+      "filterGroup": "Standard",
+      "sources": [
+        "Jungle"
+      ]
+    },
+    {
+      "slug": "diplocaulus",
+      "name": "Diplocaulus",
+      "icon": "/images/games/brotato/icons/ic_7f7b0f6314.webp",
+      "badge": "Standard",
+      "subtitle": "Abyss · Standard",
+      "summary": "Slowly wanders the map leaving behind slasher eggs every few seconds. HP 30 (+35/wave) · W20 HP 695 · DMG 1 · Speed 200.",
+      "tags": [
+        "Abyss",
+        "HP 30",
+        "DMG 1"
+      ],
+      "filterGroup": "Standard",
+      "sources": [
+        "Abyss"
+      ]
+    },
+    {
+      "slug": "dire-junkie",
+      "name": "Dire Junkie",
+      "icon": "/images/games/brotato/icons/ic_2885014ebb.webp",
+      "badge": "Standard",
+      "subtitle": "Crash Zone · Standard",
+      "summary": "Moves around player, fires projectiles near player that deals damage. HP 15 (+8/wave) · W20 HP 167 · DMG 1 · Speed 350.",
+      "tags": [
+        "Crash Zone",
+        "HP 15",
+        "DMG 1"
+      ],
+      "filterGroup": "Standard",
+      "sources": [
+        "Crash Zone"
+      ]
+    },
+    {
+      "slug": "dragonfish",
+      "name": "Dragonfish",
+      "icon": "/images/games/brotato/icons/ic_11426628ec.webp",
+      "badge": "Standard",
+      "subtitle": "Abyss · Standard",
+      "summary": "Shoots lines of bullets in the players direction. HP 100 (+50/wave) · W20 HP 1050 · DMG 1 · Speed 300.",
+      "tags": [
+        "Abyss",
+        "HP 100",
+        "DMG 1"
+      ],
+      "filterGroup": "Standard",
+      "sources": [
+        "Abyss"
+      ]
+    },
+    {
+      "slug": "enigmacursor",
+      "name": "Enigmacursor",
+      "icon": "/images/games/brotato/icons/ic_5f44e6a3ce.webp",
+      "badge": "Standard",
+      "subtitle": "Jungle · Standard",
+      "summary": "Spit bullets within short range. HP 3 (+4/wave) · W20 HP 79 · DMG 1 · Speed 130.",
+      "tags": [
+        "Jungle",
+        "HP 3",
+        "DMG 1"
+      ],
+      "filterGroup": "Standard",
+      "sources": [
+        "Jungle"
+      ]
+    },
+    {
+      "slug": "fin-alien",
+      "name": "Fin Alien",
+      "icon": "/images/games/brotato/icons/ic_e6383bfc9d.webp",
+      "badge": "Standard",
+      "subtitle": "Crash Zone · Standard",
+      "summary": "Chases the character, deals damage on touch. HP 12 (+2/wave) · W20 HP 50 · DMG 1 · Speed 400.",
+      "tags": [
+        "Crash Zone",
+        "HP 12",
+        "DMG 1"
+      ],
+      "filterGroup": "Standard",
+      "sources": [
+        "Crash Zone"
+      ]
+    },
+    {
+      "slug": "firemane-anemone",
+      "name": "Firemane Anemone",
+      "icon": "/images/games/brotato/icons/ic_9e722aa067.webp",
+      "badge": "Standard",
+      "subtitle": "Abyss · Standard",
+      "summary": "Wanders slowly and creates a circle of projectiles around that move towards itself. HP 15 (+7/wave) · W20 HP 148 · DMG 1 · Speed 100.",
+      "tags": [
+        "Abyss",
+        "HP 15",
+        "DMG 1"
+      ],
+      "filterGroup": "Standard",
+      "sources": [
+        "Abyss"
+      ]
+    },
+    {
+      "slug": "fly",
+      "name": "Fly",
+      "icon": "/images/games/brotato/icons/ic_fe75d11e67.webp",
+      "badge": "Standard",
+      "subtitle": "Crash Zone · Standard",
+      "summary": "Moves around player. Fires projectiles in random directions when hit by the player's projectiles. Melee Weapons can safely hit the Fly without spawning Projectiles. HP 15 (+4/wave) · W20 HP 91 · DMG 1 · Speed 350.",
+      "tags": [
+        "Crash Zone",
+        "HP 15",
+        "DMG 1"
+      ],
+      "filterGroup": "Standard",
+      "sources": [
+        "Crash Zone"
+      ]
+    },
+    {
+      "slug": "gallimimus",
+      "name": "Gallimimus",
+      "icon": "/images/games/brotato/icons/ic_83649e2dbb.webp",
+      "badge": "Standard",
+      "subtitle": "Jungle · Standard",
+      "summary": "Follows the player and charges it if too close. HP 4 (+2.5/wave) · W20 HP 51.5 · DMG 1 · Speed 250.",
+      "tags": [
+        "Jungle",
+        "HP 4",
+        "DMG 1"
+      ],
+      "filterGroup": "Standard",
+      "sources": [
+        "Jungle"
+      ]
+    },
+    {
+      "slug": "giant-dragonfly",
+      "name": "Giant Dragonfly",
+      "icon": "/images/games/brotato/icons/ic_149e28c828.webp",
+      "badge": "Standard",
+      "subtitle": "Jungle · Standard",
+      "summary": "Wanders around and charge the player if too close. HP 4 (+2/wave) · W20 HP 42 · DMG 1 · Speed 200.",
+      "tags": [
+        "Jungle",
+        "HP 4",
+        "DMG 1"
+      ],
+      "filterGroup": "Standard",
+      "sources": [
+        "Jungle"
+      ]
+    },
+    {
+      "slug": "gobbler",
+      "name": "Gobbler",
+      "icon": "/images/games/brotato/icons/ic_d1663dfa5b.webp",
+      "badge": "Standard",
+      "subtitle": "Abyss · Standard",
+      "summary": "Target materials to eat them, dealing damage on touch. Eating makes it grow. Has 3% chance to spawn 10 seconds into a wave. Mutation 0: Fast but fragile. Killing it makes it drop all the materials it ate. Mutation 1: Loses speed but gains max HP. Killing it makes it drop twice the amount of materials it ate. Mutation 2: Loses more speed but gains even more max HP. Killing it makes it drop three times the amount of materials it ate. HP 5 (+30/wave) · W20 HP 575 · DMG 1 · Speed 350.",
+      "tags": [
+        "Abyss",
+        "HP 5",
+        "DMG 1"
+      ],
+      "filterGroup": "Standard",
+      "sources": [
+        "Abyss"
+      ]
+    },
+    {
+      "slug": "gobbler-2",
+      "name": "Gobbler",
+      "icon": "/images/games/brotato/icons/ic_dc23b04bb9.webp",
+      "badge": "Standard",
+      "subtitle": "Crash Zone · Standard",
+      "summary": "Target materials to eat them, dealing damage on touch. Eating makes it grow. Has 3% chance to spawn 10 seconds into a wave. Mutation 0: Fast but fragile. Killing it makes it drop all the materials it ate. Mutation 1: Loses speed but gains max HP. Killing it makes it drop twice the amount of materials it ate. Mutation 2: Loses more speed but gains even more max HP. Killing it makes it drop three times the amount of materials it ate. HP 5 (+30/wave) · W20 HP 575 · DMG 1 · Speed 350.",
+      "tags": [
+        "Crash Zone",
+        "HP 5",
+        "DMG 1"
+      ],
+      "filterGroup": "Standard",
+      "sources": [
+        "Crash Zone"
+      ]
+    },
+    {
+      "slug": "goblin-shark",
+      "name": "Goblin Shark",
+      "icon": "/images/games/brotato/icons/ic_c5a1c34c1d.webp",
+      "badge": "Standard",
+      "subtitle": "Abyss · Standard",
+      "summary": "Charges to where the player is moving. HP 12 (+10/wave) · W20 HP 202 · DMG 1 · Speed 275.",
+      "tags": [
+        "Abyss",
+        "HP 12",
+        "DMG 1"
+      ],
+      "filterGroup": "Standard",
+      "sources": [
+        "Abyss"
+      ]
+    },
+    {
+      "slug": "graciliceratops",
+      "name": "Graciliceratops",
+      "icon": "/images/games/brotato/icons/ic_2431ef87b6.webp",
+      "badge": "Standard",
+      "subtitle": "Jungle · Standard",
+      "summary": "Follows the player and inflicts damage on contact. HP 2 (+2/wave) · W20 HP 40 · DMG 1 · Speed 300.",
+      "tags": [
+        "Jungle",
+        "HP 2",
+        "DMG 1"
+      ],
+      "filterGroup": "Standard",
+      "sources": [
+        "Jungle"
+      ]
+    },
+    {
+      "slug": "harpymimus",
+      "name": "Harpymimus",
+      "icon": "/images/games/brotato/icons/ic_536d80195f.webp",
+      "badge": "Standard",
+      "subtitle": "Jungle · Standard",
+      "summary": "Runs away from the character, drops a Loot Crate and 8 materials on death. Has 10% chance to spawn 25 seconds into a wave and every 15 seconds thereafter. HP 5 (+30/wave) · W20 HP 575 · DMG 1 · Speed 350.",
+      "tags": [
+        "Jungle",
+        "HP 5",
+        "DMG 1"
+      ],
+      "filterGroup": "Standard",
+      "sources": [
+        "Jungle"
+      ]
+    },
+    {
+      "slug": "healer",
+      "name": "Healer",
+      "icon": "/images/games/brotato/icons/ic_75e80c8f9f.webp",
+      "badge": "Standard",
+      "subtitle": "Crash Zone · Standard",
+      "summary": "Moves around enemies, healing enemies around it for 100(increasing by 10 each wave). HP 10 (+8/wave) · W20 HP 162 · DMG 1 · Speed 400.",
+      "tags": [
+        "Crash Zone",
+        "HP 10",
+        "DMG 1"
+      ],
+      "filterGroup": "Standard",
+      "sources": [
+        "Crash Zone"
+      ]
+    },
+    {
+      "slug": "helmet-alien",
+      "name": "Helmet Alien",
+      "icon": "/images/games/brotato/icons/ic_eafcf2009a.webp",
+      "badge": "Standard",
+      "subtitle": "Crash Zone · Standard",
+      "summary": "Chases the character, deals damage on touch. HP 8 (+4/wave) · W20 HP 84 · DMG 1 · Speed 250.",
+      "tags": [
+        "Crash Zone",
+        "HP 8",
+        "DMG 1"
+      ],
+      "filterGroup": "Standard",
+      "sources": [
+        "Crash Zone"
+      ]
+    },
+    {
+      "slug": "hermit",
+      "name": "Hermit",
+      "icon": "/images/games/brotato/icons/ic_9c1de7568d.webp",
+      "badge": "Standard",
+      "subtitle": "Abyss · Standard",
+      "summary": "Wanders around and heals enemies. HP 5 (+5/wave) · W20 HP 100 · DMG 1 · Speed 300.",
+      "tags": [
+        "Abyss",
+        "HP 5",
+        "DMG 1"
+      ],
+      "filterGroup": "Standard",
+      "sources": [
+        "Abyss"
+      ]
+    },
+    {
+      "slug": "hesperosaurus",
+      "name": "Hesperosaurus",
+      "icon": "/images/games/brotato/icons/ic_da1501c132.webp",
+      "badge": "Standard",
+      "subtitle": "Jungle · Standard",
+      "summary": "Shoots 3 short bullets in a fan pattern. HP 25 (+12/wave) · W20 HP 253 · DMG 1 · Speed 275.",
+      "tags": [
+        "Jungle",
+        "HP 25",
+        "DMG 1"
+      ],
+      "filterGroup": "Standard",
+      "sources": [
+        "Jungle"
+      ]
+    },
+    {
+      "slug": "horned-bruiser",
+      "name": "Horned Bruiser",
+      "icon": "/images/games/brotato/icons/ic_412c8c255b.webp",
+      "badge": "Standard",
+      "subtitle": "Crash Zone · Standard",
+      "summary": "Chases the character, can charge with cooldown of 2.5-3.5 seconds, damages on touch. HP 26 (+18/wave) · W20 HP 368 · DMG 1 · Speed 300.",
+      "tags": [
+        "Crash Zone",
+        "HP 26",
+        "DMG 1"
+      ],
+      "filterGroup": "Standard",
+      "sources": [
+        "Crash Zone"
+      ]
+    },
+    {
+      "slug": "horned-charger",
+      "name": "Horned Charger",
+      "icon": "/images/games/brotato/icons/ic_c58ea020f9.webp",
+      "badge": "Standard",
+      "subtitle": "Crash Zone · Standard",
+      "summary": "Chases the character, can charge with cooldown of 2.5-3.5 seconds, damages on touch. HP 12 (+5/wave) · W20 HP 107 · DMG 1 · Speed 425.",
+      "tags": [
+        "Crash Zone",
+        "HP 12",
+        "DMG 1"
+      ],
+      "filterGroup": "Standard",
+      "sources": [
+        "Crash Zone"
+      ]
+    },
+    {
+      "slug": "horned-fly",
+      "name": "Horned Fly",
+      "icon": "/images/games/brotato/icons/ic_44f68a6074.webp",
+      "badge": "Standard",
+      "subtitle": "Crash Zone · Standard",
+      "summary": "Moves around player. Fires projectiles in random directions when hit by the player's projectiles. Melee Weapons can safely hit the Fly without spawning Projectiles. HP 20 (+6/wave) · W20 HP 134 · DMG 1 · Speed 350.",
+      "tags": [
+        "Crash Zone",
+        "HP 20",
+        "DMG 1"
+      ],
+      "filterGroup": "Standard",
+      "sources": [
+        "Crash Zone"
+      ]
+    },
+    {
+      "slug": "horned-spitter",
+      "name": "Horned Spitter",
+      "icon": "/images/games/brotato/icons/ic_6d8a1e8b60.webp",
+      "badge": "Standard",
+      "subtitle": "Crash Zone · Standard",
+      "summary": "Runs away from the character if too close, fires projectiles that deal damage on hit. HP 14 (+10/wave) · W20 HP 204 · DMG 1 · Speed 200.",
+      "tags": [
+        "Crash Zone",
+        "HP 14",
+        "DMG 1"
+      ],
+      "filterGroup": "Standard",
+      "sources": [
+        "Crash Zone"
+      ]
+    },
+    {
+      "slug": "iguanodon",
+      "name": "Iguanodon",
+      "icon": "/images/games/brotato/icons/ic_0aea395973.webp",
+      "badge": "Standard",
+      "subtitle": "Jungle · Standard",
+      "summary": "Spawns in group on the side of the area and charges through the map. HP 16 (+8/wave) · W20 HP 168 · DMG 1 · Speed 800.",
+      "tags": [
+        "Jungle",
+        "HP 16",
+        "DMG 1"
+      ],
+      "filterGroup": "Standard",
+      "sources": [
+        "Jungle"
+      ]
+    },
+    {
+      "slug": "infected-blobfish",
+      "name": "Infected Blobfish",
+      "icon": "/images/games/brotato/icons/ic_45c1c8daac.webp",
+      "badge": "Standard",
+      "subtitle": "Abyss · Standard",
+      "summary": "Slowly moves toward the player until killed, then spawns 6 Lampreys. If the last player weapon hit was done by a melee weapon, it spawns only 4 Lampreys. HP 10 (+8/wave) · W20 HP 162 · DMG 1 · Speed 70.",
+      "tags": [
+        "Abyss",
+        "HP 10",
+        "DMG 1"
+      ],
+      "filterGroup": "Standard",
+      "sources": [
+        "Abyss"
+      ]
+    },
+    {
+      "slug": "infected-slasher-egg",
+      "name": "Infected Slasher Egg",
+      "icon": "/images/games/brotato/icons/ic_c97085f055.webp",
+      "badge": "Standard",
+      "subtitle": "Crash Zone · Standard",
+      "summary": "Stays still, dies and spawns a Mad Slasher after 5 seconds unless killed. HP 5 (+3/wave) · W20 HP 62 · DMG 1 · Speed 0.",
+      "tags": [
+        "Crash Zone",
+        "HP 5",
+        "DMG 1"
+      ],
+      "filterGroup": "Standard",
+      "sources": [
+        "Crash Zone"
+      ]
+    },
+    {
+      "slug": "iron-lung",
+      "name": "Iron Lung",
+      "icon": "/images/games/brotato/icons/ic_5ba118e746.webp",
+      "badge": "Standard",
+      "subtitle": "Abyss · Standard",
+      "summary": "Iron Lung is spawned by Stargazers, who will seek it out and enter it. After a few seconds of mutation, a Dragonfish spawns. HP 5 (+4/wave) · W20 HP 81 · DMG 1 · Speed 0.",
+      "tags": [
+        "Abyss",
+        "HP 5",
+        "DMG 1"
+      ],
+      "filterGroup": "Standard",
+      "sources": [
+        "Abyss"
+      ]
+    },
+    {
+      "slug": "jeholopterus",
+      "name": "Jeholopterus",
+      "icon": "/images/games/brotato/icons/ic_97e40b87da.webp",
+      "badge": "Standard",
+      "subtitle": "Jungle · Standard",
+      "summary": "Wanders around and follows the player if too close. HP 3 (+2/wave) · W20 HP 41 · DMG 1 · Speed 150.",
+      "tags": [
+        "Jungle",
+        "HP 3",
+        "DMG 1"
+      ],
+      "filterGroup": "Standard",
+      "sources": [
+        "Jungle"
+      ]
+    },
+    {
+      "slug": "junkie",
+      "name": "Junkie",
+      "icon": "/images/games/brotato/icons/ic_4b93cd998b.webp",
+      "badge": "Standard",
+      "subtitle": "Crash Zone · Standard",
+      "summary": "Moves around player, fires projectiles near player that deals damage. HP 5 (+4/wave) · W20 HP 81 · DMG 1 · Speed 300.",
+      "tags": [
+        "Crash Zone",
+        "HP 5",
+        "DMG 1"
+      ],
+      "filterGroup": "Standard",
+      "sources": [
+        "Crash Zone"
+      ]
+    },
+    {
+      "slug": "lamprey",
+      "name": "Lamprey",
+      "icon": "/images/games/brotato/icons/ic_8a2b909b83.webp",
+      "badge": "Standard",
+      "subtitle": "Crash Zone · Standard",
+      "summary": "Spawns on the wave Bait is bought, or after killing the Blobfish. Follows the player, charges to the player every 1.5 seconds, shooting projectiles to its left and right during the charge. HP 30 (+15/wave) · W20 HP 315 · DMG 1 · Speed 350.",
+      "tags": [
+        "Crash Zone",
+        "HP 30",
+        "DMG 1"
+      ],
+      "filterGroup": "Standard",
+      "sources": [
+        "Crash Zone"
+      ]
+    },
+    {
+      "slug": "lobster",
+      "name": "Lobster",
+      "icon": "/images/games/brotato/icons/ic_c96c98ff35.webp",
+      "badge": "Standard",
+      "subtitle": "Abyss · Standard",
+      "summary": "Chases the player and takes reduced damage from all sources. HP 1 (+5/wave) · W20 HP 96 · DMG 1 · Speed 250.",
+      "tags": [
+        "Abyss",
+        "HP 1",
+        "DMG 1"
+      ],
+      "filterGroup": "Standard",
+      "sources": [
+        "Abyss"
+      ]
+    },
+    {
+      "slug": "looter",
+      "name": "Looter",
+      "icon": "/images/games/brotato/icons/ic_8d0bcdf867.webp",
+      "badge": "Standard",
+      "subtitle": "Crash Zone · Standard",
+      "summary": "Runs away from the character, drops a Loot Crate and 8 materials on death Has 10% chance to spawn 25 seconds into a wave, and every 15 seconds thereafter. HP 5 (+30/wave) · W20 HP 575 · DMG 1 · Speed 350.",
+      "tags": [
+        "Crash Zone",
+        "HP 5",
+        "DMG 1"
+      ],
+      "filterGroup": "Standard",
+      "sources": [
+        "Crash Zone"
+      ]
+    },
+    {
+      "slug": "looting-pig",
+      "name": "Looting Pig",
+      "icon": "/images/games/brotato/icons/ic_bc30050fe1.webp",
+      "badge": "Standard",
+      "subtitle": "Abyss · Standard",
+      "summary": "Runs around, drops a crate on death. HP 5 (+30/wave) · W20 HP 575 · DMG 1 · Speed 350.",
+      "tags": [
+        "Abyss",
+        "HP 5",
+        "DMG 1"
+      ],
+      "filterGroup": "Standard",
+      "sources": [
+        "Abyss"
+      ]
+    },
+    {
+      "slug": "lystrosaurus",
+      "name": "Lystrosaurus",
+      "icon": "/images/games/brotato/icons/ic_f702a84d6e.webp",
+      "badge": "Standard",
+      "subtitle": "Jungle · Standard",
+      "summary": "Follows the player and inflicts damage on contact. HP 3 (+3/wave) · W20 HP 60 · DMG 1 · Speed 175.",
+      "tags": [
+        "Jungle",
+        "HP 3",
+        "DMG 1"
+      ],
+      "filterGroup": "Standard",
+      "sources": [
+        "Jungle"
+      ]
+    },
+    {
+      "slug": "mad-dragonfish",
+      "name": "Mad Dragonfish",
+      "icon": "/images/games/brotato/icons/ic_4c2a7ed8a4.webp",
+      "badge": "Standard",
+      "subtitle": "Abyss · Standard",
+      "summary": "Shoots lines of bullets in the players direction. HP 150 (+75/wave) · W20 HP 1575 · DMG 1 · Speed 300.",
+      "tags": [
+        "Abyss",
+        "HP 150",
+        "DMG 1"
+      ],
+      "filterGroup": "Standard",
+      "sources": [
+        "Abyss"
+      ]
+    },
+    {
+      "slug": "mad-slasher",
+      "name": "Mad Slasher",
+      "icon": "/images/games/brotato/icons/ic_d850eb8df4.webp",
+      "badge": "Standard",
+      "subtitle": "Crash Zone · Standard",
+      "summary": "Follows the character, runs away if too close, slashes vertically dealing damage from medium range. HP 80 (+35/wave) · W20 HP 745 · DMG 1 · Speed 275.",
+      "tags": [
+        "Crash Zone",
+        "HP 80",
+        "DMG 1"
+      ],
+      "filterGroup": "Standard",
+      "sources": [
+        "Crash Zone"
+      ]
+    },
+    {
+      "slug": "mother-carnivorous-plant",
+      "name": "Mother Carnivorous plant",
+      "icon": "/images/games/brotato/icons/ic_30c56f98f1.webp",
+      "badge": "Standard",
+      "subtitle": "Jungle · Standard",
+      "summary": "Shoots bullets in loop in a circle pattern. HP 35 (+16/wave) · W20 HP 339 · DMG 1 · Speed 0.",
+      "tags": [
+        "Jungle",
+        "HP 35",
+        "DMG 1"
+      ],
+      "filterGroup": "Standard",
+      "sources": [
+        "Jungle"
+      ]
+    },
+    {
+      "slug": "narwhal",
+      "name": "Narwhal",
+      "icon": "/images/games/brotato/icons/ic_745ee703eb.webp",
+      "badge": "Standard",
+      "subtitle": "Abyss · Standard",
+      "summary": "Closes in on the player and can charge toward them, firing a spike in front of it. HP 10 (+8/wave) · W20 HP 162 · DMG 1 · Speed 250.",
+      "tags": [
+        "Abyss",
+        "HP 10",
+        "DMG 1"
+      ],
+      "filterGroup": "Standard",
+      "sources": [
+        "Abyss"
+      ]
+    },
+    {
+      "slug": "oviraptor",
+      "name": "Oviraptor",
+      "icon": "/images/games/brotato/icons/ic_a3329ec127.webp",
+      "badge": "Standard",
+      "subtitle": "Jungle · Standard",
+      "summary": "Spawns in group on the side of the area and charges through the map. HP 4 (+5/wave) · W20 HP 99 · DMG 1 · Speed 650.",
+      "tags": [
+        "Jungle",
+        "HP 4",
+        "DMG 1"
+      ],
+      "filterGroup": "Standard",
+      "sources": [
+        "Jungle"
+      ]
+    },
+    {
+      "slug": "pachycephalosaurus",
+      "name": "Pachycephalosaurus",
+      "icon": "/images/games/brotato/icons/ic_4c9ea5265b.webp",
+      "badge": "Standard",
+      "subtitle": "Jungle · Standard",
+      "summary": "Charges the player and deflects bullets while charging. HP 12 (+10/wave) · W20 HP 202 · DMG 1 · Speed 275.",
+      "tags": [
+        "Jungle",
+        "HP 12",
+        "DMG 1"
+      ],
+      "filterGroup": "Standard",
+      "sources": [
+        "Jungle"
+      ]
+    },
+    {
+      "slug": "pachyrhinosaurus",
+      "name": "Pachyrhinosaurus",
+      "icon": "/images/games/brotato/icons/ic_e416b6abdc.webp",
+      "badge": "Standard",
+      "subtitle": "Jungle · Standard",
+      "summary": "Chases the player in pack and spawn 2 slashes in front of them. HP 15 (+10/wave) · W20 HP 205 · DMG 1 · Speed 275.",
+      "tags": [
+        "Jungle",
+        "HP 15",
+        "DMG 1"
+      ],
+      "filterGroup": "Standard",
+      "sources": [
+        "Jungle"
+      ]
+    },
+    {
+      "slug": "parasaurolophus",
+      "name": "Parasaurolophus",
+      "icon": "/images/games/brotato/icons/ic_4ced21d824.webp",
+      "badge": "Standard",
+      "subtitle": "Jungle · Standard",
+      "summary": "Chases the player vertically and charges horizontally in a long range. HP 16 (+8/wave) · W20 HP 168 · DMG 1 · Speed 275.",
+      "tags": [
+        "Jungle",
+        "HP 16",
+        "DMG 1"
+      ],
+      "filterGroup": "Standard",
+      "sources": [
+        "Jungle"
+      ]
+    },
+    {
+      "slug": "plankton",
+      "name": "Plankton",
+      "icon": "/images/games/brotato/icons/ic_537e85ce0b.webp",
+      "badge": "Standard",
+      "subtitle": "Abyss · Standard",
+      "summary": "Chases the player and sometimes charges a small distance. HP 1 (+1/wave) · W20 HP 20 · DMG 1 · Speed 225.",
+      "tags": [
+        "Abyss",
+        "HP 1",
+        "DMG 1"
+      ],
+      "filterGroup": "Standard",
+      "sources": [
+        "Abyss"
+      ]
+    },
+    {
+      "slug": "pterosaur",
+      "name": "Pterosaur",
+      "icon": "/images/games/brotato/icons/ic_cae5761d3c.webp",
+      "badge": "Standard",
+      "subtitle": "Jungle · Standard",
+      "summary": "Spawns in numbers and charge the player in short range. HP 8 (+6/wave) · W20 HP 122 · DMG 1 · Speed 300.",
+      "tags": [
+        "Jungle",
+        "HP 8",
+        "DMG 1"
+      ],
+      "filterGroup": "Standard",
+      "sources": [
+        "Jungle"
+      ]
+    },
+    {
+      "slug": "pufferfish",
+      "name": "Pufferfish",
+      "icon": "/images/games/brotato/icons/ic_67f1a66240.webp",
+      "badge": "Standard",
+      "subtitle": "Abyss · Standard",
+      "summary": "Explodes into 8 projectiles when killed by non melee damage or when it dies after being charmed. HP 5 (+2/wave) · W20 HP 43 · DMG 1 · Speed 175.",
+      "tags": [
+        "Abyss",
+        "HP 5",
+        "DMG 1"
+      ],
+      "filterGroup": "Standard",
+      "sources": [
+        "Abyss"
+      ]
+    },
+    {
+      "slug": "pursuer",
+      "name": "Pursuer",
+      "icon": "/images/games/brotato/icons/ic_ea8bea36ad.webp",
+      "badge": "Standard",
+      "subtitle": "Crash Zone · Standard",
+      "summary": "Chases the character, damages on touch, keeps getting faster each second. HP 10 (+24/wave) · W20 HP 466 · DMG 1 · Speed 150.",
+      "tags": [
+        "Crash Zone",
+        "HP 10",
+        "DMG 1"
+      ],
+      "filterGroup": "Standard",
+      "sources": [
+        "Crash Zone"
+      ]
+    },
+    {
+      "slug": "pyroraptor",
+      "name": "Pyroraptor",
+      "icon": "/images/games/brotato/icons/ic_4a7d18488e.webp",
+      "badge": "Standard",
+      "subtitle": "Jungle · Standard",
+      "summary": "Fast dino that chases the player. HP 4 (+5/wave) · W20 HP 99 · DMG 1 · Speed 350.",
+      "tags": [
+        "Jungle",
+        "HP 4",
+        "DMG 1"
+      ],
+      "filterGroup": "Standard",
+      "sources": [
+        "Jungle"
+      ]
+    },
+    {
+      "slug": "scaled-goblin-shark",
+      "name": "Scaled Goblin Shark",
+      "icon": "/images/games/brotato/icons/ic_3f21e22658.webp",
+      "badge": "Standard",
+      "subtitle": "Abyss · Standard",
+      "summary": "Charges to where the player is moving. HP 20 (+15/wave) · W20 HP 305 · DMG 1 · Speed 275.",
+      "tags": [
+        "Abyss",
+        "HP 20",
+        "DMG 1"
+      ],
+      "filterGroup": "Standard",
+      "sources": [
+        "Abyss"
+      ]
+    },
+    {
+      "slug": "scaled-stargazer",
+      "name": "Scaled Stargazer",
+      "icon": "/images/games/brotato/icons/ic_97d0fc38a4.webp",
+      "badge": "Standard",
+      "subtitle": "Abyss · Standard",
+      "summary": "Moves toward its Spiky Lung, becomes buffed if its Spiky Lung dies. HP 60 (+25/wave) · W20 HP 535 · DMG 1 · Speed 125.",
+      "tags": [
+        "Abyss",
+        "HP 60",
+        "DMG 1"
+      ],
+      "filterGroup": "Standard",
+      "sources": [
+        "Abyss"
+      ]
+    },
+    {
+      "slug": "sea-pig",
+      "name": "Sea Pig",
+      "icon": "/images/games/brotato/icons/ic_030f88a7b7.webp",
+      "badge": "Standard",
+      "subtitle": "Abyss · Standard",
+      "summary": "Wanders around, drops a fair number of materials and gives 1 curse on death. HP 30 (+15/wave) · W20 HP 315 · DMG 1 · Speed 150.",
+      "tags": [
+        "Abyss",
+        "HP 30",
+        "DMG 1"
+      ],
+      "filterGroup": "Standard",
+      "sources": [
+        "Abyss"
+      ]
+    },
+    {
+      "slug": "shielded-diplocaulus",
+      "name": "Shielded Diplocaulus",
+      "icon": "/images/games/brotato/icons/ic_82acbf57fc.webp",
+      "badge": "Standard",
+      "subtitle": "Abyss · Standard",
+      "summary": "Slowly wanders the map leaving behind infected slasher eggs every few seconds. HP 50 (+55/wave) · W20 HP 1095 · DMG 1 · Speed 200.",
+      "tags": [
+        "Abyss",
+        "HP 50",
+        "DMG 1"
+      ],
+      "filterGroup": "Standard",
+      "sources": [
+        "Abyss"
+      ]
+    },
+    {
+      "slug": "shrimp",
+      "name": "Shrimp",
+      "icon": "/images/games/brotato/icons/ic_190eb515e3.webp",
+      "badge": "Standard",
+      "subtitle": "Abyss · Standard",
+      "summary": "Chases the character, deals damage on touch. HP 2 (+2/wave) · W20 HP 40 · DMG 1 · Speed 300.",
+      "tags": [
+        "Abyss",
+        "HP 2",
+        "DMG 1"
+      ],
+      "filterGroup": "Standard",
+      "sources": [
+        "Abyss"
+      ]
+    },
+    {
+      "slug": "slasher",
+      "name": "Slasher",
+      "icon": "/images/games/brotato/icons/ic_34e77092cf.webp",
+      "badge": "Standard",
+      "subtitle": "Crash Zone · Standard",
+      "summary": "Follows the character, runs away if too close, slashes vertically dealing damage from medium range. HP 50 (+25/wave) · W20 HP 525 · DMG 1 · Speed 275.",
+      "tags": [
+        "Crash Zone",
+        "HP 50",
+        "DMG 1"
+      ],
+      "filterGroup": "Standard",
+      "sources": [
+        "Crash Zone"
+      ]
+    },
+    {
+      "slug": "slasher-egg",
+      "name": "Slasher Egg",
+      "icon": "/images/games/brotato/icons/ic_badec94cd8.webp",
+      "badge": "Standard",
+      "subtitle": "Crash Zone · Standard",
+      "summary": "Stays still, dies and spawns a Slasher after 5 seconds unless killed. HP 5 (+3/wave) · W20 HP 62 · DMG 1 · Speed 0.",
+      "tags": [
+        "Crash Zone",
+        "HP 5",
+        "DMG 1"
+      ],
+      "filterGroup": "Standard",
+      "sources": [
+        "Crash Zone"
+      ]
+    },
+    {
+      "slug": "spawner",
+      "name": "Spawner",
+      "icon": "/images/games/brotato/icons/ic_b2db7639b5.webp",
+      "badge": "Standard",
+      "subtitle": "Crash Zone · Standard",
+      "summary": "Spawns 3 Junkie Aliens on death. HP 10 (+1/wave) · W20 HP 29 · DMG 1 · Speed 120.",
+      "tags": [
+        "Crash Zone",
+        "HP 10",
+        "DMG 1"
+      ],
+      "filterGroup": "Standard",
+      "sources": [
+        "Crash Zone"
+      ]
+    },
+    {
+      "slug": "spiky-lung",
+      "name": "Spiky Lung",
+      "icon": "/images/games/brotato/icons/ic_1a73866a07.webp",
+      "badge": "Standard",
+      "subtitle": "Abyss · Standard",
+      "summary": "Spiky Lung is spawned by Scaled Stargazers, who will seek it out and enter it. After a few seconds of mutation, a Mad Dragonfish spawns. HP 10 (+7/wave) · W20 HP 143 · DMG 1 · Speed 0.",
+      "tags": [
+        "Abyss",
+        "HP 10",
+        "DMG 1"
+      ],
+      "filterGroup": "Standard",
+      "sources": [
+        "Abyss"
+      ]
+    },
+    {
+      "slug": "spitter",
+      "name": "Spitter",
+      "icon": "/images/games/brotato/icons/ic_0a83649e1c.webp",
+      "badge": "Standard",
+      "subtitle": "Crash Zone · Standard",
+      "summary": "Runs away from the character if too close, fires projectiles that deal damage on hit. HP 8 (+1/wave) · W20 HP 27 · DMG 1 · Speed 200.",
+      "tags": [
+        "Crash Zone",
+        "HP 8",
+        "DMG 1"
+      ],
+      "filterGroup": "Standard",
+      "sources": [
+        "Crash Zone"
+      ]
+    },
+    {
+      "slug": "stargazer",
+      "name": "Stargazer",
+      "icon": "/images/games/brotato/icons/ic_125119c1b8.webp",
+      "badge": "Standard",
+      "subtitle": "Abyss · Standard",
+      "summary": "Moves toward its Iron Lung, becomes buffed if its iron lung dies. HP 30 (+15/wave) · W20 HP 315 · DMG 1 · Speed 100.",
+      "tags": [
+        "Abyss",
+        "HP 30",
+        "DMG 1"
+      ],
+      "filterGroup": "Standard",
+      "sources": [
+        "Abyss"
+      ]
+    },
+    {
+      "slug": "stegosaurus",
+      "name": "Stegosaurus",
+      "icon": "/images/games/brotato/icons/ic_e74320e3f0.webp",
+      "badge": "Standard",
+      "subtitle": "Jungle · Standard",
+      "summary": "Shoots 5 short bullets in a fan pattern. HP 50 (+20/wave) · W20 HP 430 · DMG 1 · Speed 275.",
+      "tags": [
+        "Jungle",
+        "HP 50",
+        "DMG 1"
+      ],
+      "filterGroup": "Standard",
+      "sources": [
+        "Jungle"
+      ]
+    },
+    {
+      "slug": "stonefish",
+      "name": "Stonefish",
+      "icon": "/images/games/brotato/icons/ic_e52082adb3.webp",
+      "badge": "Standard",
+      "subtitle": "Abyss · Standard",
+      "summary": "Slowly wanders around the map, buffing enemies and spawning six projectiles around the player every few seconds. Buffed enemies gain +150% health, +25% damage, and +50% speed, and are outlined in red. HP 20 (+5/wave) · W20 HP 115 · DMG 1 · Speed 150.",
+      "tags": [
+        "Abyss",
+        "HP 20",
+        "DMG 1"
+      ],
+      "filterGroup": "Standard",
+      "sources": [
+        "Abyss"
+      ]
+    },
+    {
+      "slug": "tentacle",
+      "name": "Tentacle",
+      "icon": "/images/games/brotato/icons/ic_079fb564c9.webp",
+      "badge": "Standard",
+      "subtitle": "Crash Zone · Standard",
+      "summary": "Follows the character, runs away if too close, attacks in \"V\" shape from medium range. HP 100 (+20/wave) · W20 HP 480 · DMG 1 · Speed 175.",
+      "tags": [
+        "Crash Zone",
+        "HP 100",
+        "DMG 1"
+      ],
+      "filterGroup": "Standard",
+      "sources": [
+        "Crash Zone"
+      ]
+    },
+    {
+      "slug": "triceratops",
+      "name": "Triceratops",
+      "icon": "/images/games/brotato/icons/ic_17b6d76332.webp",
+      "badge": "Standard",
+      "subtitle": "Jungle · Standard",
+      "summary": "Chases the player vertically and charges horizontally in a long range. HP 70 (+30/wave) · W20 HP 640 · DMG 1 · Speed 275.",
+      "tags": [
+        "Jungle",
+        "HP 70",
+        "DMG 1"
+      ],
+      "filterGroup": "Standard",
+      "sources": [
+        "Jungle"
+      ]
+    },
+    {
+      "slug": "tsintaosaurus",
+      "name": "Tsintaosaurus",
+      "icon": "/images/games/brotato/icons/ic_c92895b8f6.webp",
+      "badge": "Standard",
+      "subtitle": "Jungle · Standard",
+      "summary": "Moves around enemies, healing enemies around it for 100(increasing by 10 each wave). HP 20 (+15/wave) · W20 HP 305 · DMG 1 · Speed 400.",
+      "tags": [
+        "Jungle",
+        "HP 20",
+        "DMG 1"
+      ],
+      "filterGroup": "Standard",
+      "sources": [
+        "Jungle"
+      ]
+    },
+    {
+      "slug": "vampire-squid",
+      "name": "Vampire Squid",
+      "icon": "/images/games/brotato/icons/ic_9d5c242b4e.webp",
+      "badge": "Standard",
+      "subtitle": "Abyss · Standard",
+      "summary": "Chases the player while firing two projectiles in front of itself. HP 10 (+5/wave) · W20 HP 105 · DMG 1 · Speed 275.",
+      "tags": [
+        "Abyss",
+        "HP 10",
+        "DMG 1"
+      ],
+      "filterGroup": "Standard",
+      "sources": [
+        "Abyss"
+      ]
+    },
+    {
+      "slug": "velociraptor",
+      "name": "Velociraptor",
+      "icon": "/images/games/brotato/icons/ic_80376d576b.webp",
+      "badge": "Standard",
+      "subtitle": "Jungle · Standard",
+      "summary": "Spawn on the edge of the map and chase the player in target’s range. HP 6 (+8/wave) · W20 HP 158 · DMG 1 · Speed 250.",
+      "tags": [
+        "Jungle",
+        "HP 6",
+        "DMG 1"
+      ],
+      "filterGroup": "Standard",
+      "sources": [
+        "Jungle"
+      ]
+    },
+    {
+      "slug": "viperfish",
+      "name": "Viperfish",
+      "icon": "/images/games/brotato/icons/ic_363921ec5b.webp",
+      "badge": "Standard",
+      "subtitle": "Abyss · Standard",
+      "summary": "Starts growing after spawning, after a few seconds starts chasing the player. HP 1 (+3/wave) · W20 HP 58 · DMG 1 · Speed 80.",
+      "tags": [
+        "Abyss",
+        "HP 1",
+        "DMG 1"
+      ],
+      "filterGroup": "Standard",
+      "sources": [
+        "Abyss"
+      ]
+    },
+    {
+      "slug": "walrus",
+      "name": "Walrus",
+      "icon": "/images/games/brotato/icons/ic_e3ae5e0fc5.webp",
+      "badge": "Standard",
+      "subtitle": "Abyss · Standard",
+      "summary": "Charges towards the player every few seconds. HP 40 (+25/wave) · W20 HP 515 · DMG 1 · Speed 200.",
+      "tags": [
+        "Abyss",
+        "HP 40",
+        "DMG 1"
+      ],
+      "filterGroup": "Standard",
+      "sources": [
+        "Abyss"
+      ]
+    }
+  ]
+}

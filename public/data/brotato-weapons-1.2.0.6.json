@@ -1,0 +1,1550 @@
+{
+  "game": "brotato",
+  "version": "1.2.0.6",
+  "category": "weapons",
+  "label": "Weapons",
+  "count": 95,
+  "entities": [
+    {
+      "slug": "anchor",
+      "name": "Anchor",
+      "icon": "/images/games/brotato/icons/ic_14f6a54836.webp",
+      "badge": "Melee",
+      "subtitle": "Tier II–IV · Naval, Heavy",
+      "summary": "Damage 45/70/110 · Cooldown 1.33s→1.17s · Range 175–225 · Crit x1.5 (3%) · Base cost 48–175 mat.",
+      "tags": [
+        "Naval",
+        "Heavy"
+      ],
+      "filterGroup": "Melee",
+      "sources": [
+        "Naval",
+        "Heavy"
+      ]
+    },
+    {
+      "slug": "awl",
+      "name": "Awl",
+      "icon": "/images/games/brotato/icons/ic_92deaa6bf1.webp",
+      "badge": "Melee",
+      "subtitle": "Tier I–IV · Primitive, Tool",
+      "summary": "Damage 12/18/24/30 · Cooldown 0.58s→0.38s · Range 150 · Crit x2 (10%) · Base cost 15–124 mat · A dart trap spawns every 6 seconds, firing 6 darts dealing 8 (+100% Engineering) damage.",
+      "tags": [
+        "Primitive",
+        "Tool"
+      ],
+      "filterGroup": "Melee",
+      "sources": [
+        "Primitive",
+        "Tool"
+      ]
+    },
+    {
+      "slug": "blowgun",
+      "name": "Blowgun",
+      "icon": "/images/games/brotato/icons/ic_238db8d3c8.webp",
+      "badge": "Ranged",
+      "subtitle": "Tier I–IV · Precise, Primitive",
+      "summary": "Damage 5/7/9/11 · Cooldown 0.52s→0.27s · Range 600 · Crit x2 (10%) · Base cost 14–112 mat.",
+      "tags": [
+        "Precise",
+        "Primitive"
+      ],
+      "filterGroup": "Ranged",
+      "sources": [
+        "Precise",
+        "Primitive"
+      ]
+    },
+    {
+      "slug": "blunderbuss",
+      "name": "Blunderbuss",
+      "icon": "/images/games/brotato/icons/ic_998016882c.webp",
+      "badge": "Ranged",
+      "subtitle": "Tier II–IV · Naval, Gun",
+      "summary": "Damage 22/45/70 · Cooldown 5s · Range 325–375 · Crit x2 (3%) · Base cost 45–192 mat · Cooldown is reset when you pick up a material.",
+      "tags": [
+        "Naval",
+        "Gun"
+      ],
+      "filterGroup": "Ranged",
+      "sources": [
+        "Naval",
+        "Gun"
+      ]
+    },
+    {
+      "slug": "boomerang",
+      "name": "Boomerang",
+      "icon": "/images/games/brotato/icons/ic_1d51b16a42.webp",
+      "badge": "Ranged",
+      "subtitle": "Tier I–IV · Primitive",
+      "summary": "Damage 12/18/24/34 · Cooldown 0.25s→0.2s · Range 300–375 · Crit x2 (5%) · Base cost 14–115 mat · Flies back to you, hitting enemies again on the way back.",
+      "tags": [
+        "Primitive"
+      ],
+      "filterGroup": "Ranged",
+      "sources": [
+        "Primitive"
+      ]
+    },
+    {
+      "slug": "brick",
+      "name": "Brick",
+      "icon": "/images/games/brotato/icons/ic_0da1910647.webp",
+      "badge": "Melee",
+      "subtitle": "Tier I–IV · Blunt",
+      "summary": "Damage 30/60/90/120 · Cooldown 0.83s · Range 150 · Crit x1.5 (3%) · Base cost 6–40 mat.",
+      "tags": [
+        "Blunt"
+      ],
+      "filterGroup": "Melee",
+      "sources": [
+        "Blunt"
+      ]
+    },
+    {
+      "slug": "cacti-club",
+      "name": "Cacti Club",
+      "icon": "/images/games/brotato/icons/ic_55257dab68.webp",
+      "badge": "Melee",
+      "subtitle": "Tier I–IV · Primitive, Heavy",
+      "summary": "Damage 15/20/35/60 · Cooldown 1.05s→0.75s · Range 200 · Crit x2 (3%) · Base cost 20–149 mat.",
+      "tags": [
+        "Primitive",
+        "Heavy"
+      ],
+      "filterGroup": "Melee",
+      "sources": [
+        "Primitive",
+        "Heavy"
+      ]
+    },
+    {
+      "slug": "captain-s-sword",
+      "name": "Captain’s Sword",
+      "icon": "/images/games/brotato/icons/ic_7452664895.webp",
+      "badge": "Melee",
+      "subtitle": "Tier III–IV · Naval, Blade",
+      "summary": "Damage 50/80 · Cooldown 0.42s→0.33s · Range 200 · Crit x2 (3%) · Base cost 110–210 mat · +25% Damage.",
+      "tags": [
+        "Naval",
+        "Blade"
+      ],
+      "filterGroup": "Melee",
+      "sources": [
+        "Naval",
+        "Blade"
+      ]
+    },
+    {
+      "slug": "carbon-bow",
+      "name": "Carbon Bow",
+      "icon": "/images/games/brotato/icons/ic_b64cd6c95b.webp",
+      "badge": "Ranged",
+      "subtitle": "Tier I–IV · Precise",
+      "summary": "Damage 10/12/15/18 · Cooldown 0.5s→0.4s · Range 350 · Crit x1.5 (30%) · Base cost 18–145 mat · Each arrow scales with one of these stats, picked at random: the higher the stat, the more likely; ++1 piercing.",
+      "tags": [
+        "Precise"
+      ],
+      "filterGroup": "Ranged",
+      "sources": [
+        "Precise"
+      ]
+    },
+    {
+      "slug": "cestus",
+      "name": "Cestus",
+      "icon": "/images/games/brotato/icons/ic_e99cf3f57b.webp",
+      "badge": "Melee",
+      "subtitle": "Tier II–IV · Unarmed, Blunt",
+      "summary": "Damage 25/50/100 · Cooldown 0.7s→0.52s · Range 175 · Crit x1.5 (3%) · Base cost 35–134 mat.",
+      "tags": [
+        "Unarmed",
+        "Blunt"
+      ],
+      "filterGroup": "Melee",
+      "sources": [
+        "Unarmed",
+        "Blunt"
+      ]
+    },
+    {
+      "slug": "chain-gun",
+      "name": "Chain Gun",
+      "icon": "/images/games/brotato/icons/ic_1b7fcc1606.webp",
+      "badge": "Ranged",
+      "subtitle": "Tier IV · Legendary, Gun",
+      "summary": "Damage 2 · Cooldown 0.03s · Range 500 · Crit x1.5 (3%) · Base cost 300 mat.",
+      "tags": [
+        "Legendary",
+        "Gun"
+      ],
+      "filterGroup": "Ranged",
+      "sources": [
+        "Legendary",
+        "Gun"
+      ]
+    },
+    {
+      "slug": "chainsaw",
+      "name": "Chainsaw",
+      "icon": "/images/games/brotato/icons/ic_8bd4611bcc.webp",
+      "badge": "Melee",
+      "subtitle": "Tier III–IV · Blade, Tool",
+      "summary": "Damage 10/20 · Cooldown 0.03s · Range 175–200 · Crit x1.5 (3%) · Base cost 112–242 mat.",
+      "tags": [
+        "Blade",
+        "Tool"
+      ],
+      "filterGroup": "Melee",
+      "sources": [
+        "Blade",
+        "Tool"
+      ]
+    },
+    {
+      "slug": "chopper",
+      "name": "Chopper",
+      "icon": "/images/games/brotato/icons/ic_9008560980.webp",
+      "badge": "Melee",
+      "subtitle": "Tier I–IV · Blade",
+      "summary": "Damage 6/12/18/30 · Cooldown 0.45s→0.3s · Range 135–180 · Crit x2 (10%) · Base cost 15–122 mat · +1 HP recovered from consumables.",
+      "tags": [
+        "Blade"
+      ],
+      "filterGroup": "Melee",
+      "sources": [
+        "Blade"
+      ]
+    },
+    {
+      "slug": "circular-saw",
+      "name": "Circular Saw",
+      "icon": "/images/games/brotato/icons/ic_a3924f6ad6.webp",
+      "badge": "Melee",
+      "subtitle": "Tier II–IV · Blade, Medical",
+      "summary": "Damage 10/15/25 · Cooldown 0.13s→0.03s · Range 175 · Crit x2 (5%) · Base cost 46–173 mat.",
+      "tags": [
+        "Blade",
+        "Medical"
+      ],
+      "filterGroup": "Melee",
+      "sources": [
+        "Blade",
+        "Medical"
+      ]
+    },
+    {
+      "slug": "claw",
+      "name": "Claw",
+      "icon": "/images/games/brotato/icons/ic_0c7fc3c928.webp",
+      "badge": "Melee",
+      "subtitle": "Tier I–IV · Unarmed, Precise",
+      "summary": "Damage 5/10/15/25 · Cooldown 0.22s→0.05s · Range 150 · Crit x2 (10%) · Base cost 15–110 mat.",
+      "tags": [
+        "Unarmed",
+        "Precise"
+      ],
+      "filterGroup": "Melee",
+      "sources": [
+        "Unarmed",
+        "Precise"
+      ]
+    },
+    {
+      "slug": "combat-shotgun",
+      "name": "Combat Shotgun",
+      "icon": "/images/games/brotato/icons/ic_ff40faae59.webp",
+      "badge": "Ranged",
+      "subtitle": "Tier II–IV · Gun",
+      "summary": "Damage 7/10/10 · Cooldown 0.35s→0.3s · Range 350 · Crit x2 (3%) · Base cost 50–188 mat.",
+      "tags": [
+        "Gun"
+      ],
+      "filterGroup": "Ranged",
+      "sources": [
+        "Gun"
+      ]
+    },
+    {
+      "slug": "crossbow",
+      "name": "Crossbow",
+      "icon": "/images/games/brotato/icons/ic_98c4ad7d48.webp",
+      "badge": "Ranged",
+      "subtitle": "Tier I–IV · Precise, Medieval",
+      "summary": "Damage 10/12/15/18 · Cooldown 0.83s · Range 350 · Crit x1.5 (30%) · Base cost 16–132 mat · Pierces up to +1 times on critical hit.",
+      "tags": [
+        "Precise",
+        "Medieval"
+      ],
+      "filterGroup": "Ranged",
+      "sources": [
+        "Precise",
+        "Medieval"
+      ]
+    },
+    {
+      "slug": "crowbar",
+      "name": "Crowbar",
+      "icon": "/images/games/brotato/icons/ic_ed238efd34.webp",
+      "badge": "Melee",
+      "subtitle": "Tier I–IV · Tool",
+      "summary": "Damage 14/18/23/28 · Cooldown 1.2s→0.98s · Range 190 · Crit x2 (3%) · Base cost 20–149 mat · Spawns a turret that shoots bullets dealing 8 (+80% Engineering) damage. Enemies hit take 10% more damage for 5 seconds (max 30%).",
+      "tags": [
+        "Tool"
+      ],
+      "filterGroup": "Melee",
+      "sources": [
+        "Tool"
+      ]
+    },
+    {
+      "slug": "dex-troyer",
+      "name": "DEX-troyer",
+      "icon": "/images/games/brotato/icons/ic_9ad654889e.webp",
+      "badge": "Melee",
+      "subtitle": "Tier IV · Legendary, Explosive",
+      "summary": "Damage 100 · Cooldown 0.5s · Range 400 · Crit x2 (3%) · Base cost 315 mat.",
+      "tags": [
+        "Legendary",
+        "Explosive"
+      ],
+      "filterGroup": "Melee",
+      "sources": [
+        "Legendary",
+        "Explosive"
+      ]
+    },
+    {
+      "slug": "double-barrel-shotgun",
+      "name": "Double Barrel Shotgun",
+      "icon": "/images/games/brotato/icons/ic_5ac9466fa0.webp",
+      "badge": "Ranged",
+      "subtitle": "Tier I–IV · Gun",
+      "summary": "Damage 3/6/9/9 · Cooldown 1.17s→1s · Range 350 · Crit x2 (3%) · Base cost 20–149 mat.",
+      "tags": [
+        "Gun"
+      ],
+      "filterGroup": "Ranged",
+      "sources": [
+        "Gun"
+      ]
+    },
+    {
+      "slug": "drill",
+      "name": "Drill",
+      "icon": "/images/games/brotato/icons/ic_4b20a01ad3.webp",
+      "badge": "Melee",
+      "subtitle": "Tier IV · Legendary, Precise",
+      "summary": "Damage 10 · Cooldown 0.03s · Range 100 · Crit x2.5 (50%) · Base cost 250 mat · +100% chance to gain 1 material when killing an enemy with a critical hit.",
+      "tags": [
+        "Legendary",
+        "Precise"
+      ],
+      "filterGroup": "Melee",
+      "sources": [
+        "Legendary",
+        "Precise"
+      ]
+    },
+    {
+      "slug": "excalibur",
+      "name": "Excalibur",
+      "icon": "/images/games/brotato/icons/ic_88bc61b4f5.webp",
+      "badge": "Melee",
+      "subtitle": "Tier IV · Legendary, Blade",
+      "summary": "Damage 200 · Cooldown 0.05s · Range 200 · Crit x2.5 (10%) · Base cost 230 mat.",
+      "tags": [
+        "Legendary",
+        "Blade"
+      ],
+      "filterGroup": "Melee",
+      "sources": [
+        "Legendary",
+        "Blade"
+      ]
+    },
+    {
+      "slug": "fireball",
+      "name": "Fireball",
+      "icon": "/images/games/brotato/icons/ic_b1e274890b.webp",
+      "badge": "Ranged",
+      "subtitle": "Tier II–IV · Explosive, Elemental",
+      "summary": "Damage 5/10/20 · Cooldown 0.92s→0.67s · Range 400–500 · Crit x1.5 (3%) · Base cost 36–140 mat.",
+      "tags": [
+        "Explosive",
+        "Elemental"
+      ],
+      "filterGroup": "Ranged",
+      "sources": [
+        "Explosive",
+        "Elemental"
+      ]
+    },
+    {
+      "slug": "fist",
+      "name": "Fist",
+      "icon": "/images/games/brotato/icons/ic_b6a86c03d2.webp",
+      "badge": "Melee",
+      "subtitle": "Tier I–IV · Unarmed",
+      "summary": "Damage 8/16/32/64 · Cooldown 0.22s→0.03s · Range 150 · Crit x1.5 (1%) · Base cost 10–91 mat.",
+      "tags": [
+        "Unarmed"
+      ],
+      "filterGroup": "Melee",
+      "sources": [
+        "Unarmed"
+      ]
+    },
+    {
+      "slug": "flail",
+      "name": "Flail",
+      "icon": "/images/games/brotato/icons/ic_8a383bc2cd.webp",
+      "badge": "Melee",
+      "subtitle": "Tier I–IV · Heavy, Medieval",
+      "summary": "Damage 13/18/24/32 · Cooldown 0.92s→0.7s · Range 200–260 · Crit x2.5 (5%) · Base cost 15–110 mat · Enemies hit by the tip of the flail are always critically hit.",
+      "tags": [
+        "Heavy",
+        "Medieval"
+      ],
+      "filterGroup": "Melee",
+      "sources": [
+        "Heavy",
+        "Medieval"
+      ]
+    },
+    {
+      "slug": "flamethrower",
+      "name": "Flamethrower",
+      "icon": "/images/games/brotato/icons/ic_d2301747f3.webp",
+      "badge": "Ranged",
+      "subtitle": "Tier II–IV · Elemental, Heavy",
+      "summary": "Damage 1 · Cooldown 0.08s→0.05s · Range 250–400 · Crit x2 (0%) · Base cost 56–207 mat.",
+      "tags": [
+        "Elemental",
+        "Heavy"
+      ],
+      "filterGroup": "Ranged",
+      "sources": [
+        "Elemental",
+        "Heavy"
+      ]
+    },
+    {
+      "slug": "flaming-brass-knuckles",
+      "name": "Flaming Brass Knuckles",
+      "icon": "/images/games/brotato/icons/ic_860124e84a.webp",
+      "badge": "Melee",
+      "subtitle": "Tier II–IV · Unarmed, Elemental",
+      "summary": "Damage 20/40/80 · Cooldown 0.17s→0.03s · Range 150 · Crit x1.5 (1%) · Base cost 46–173 mat.",
+      "tags": [
+        "Unarmed",
+        "Elemental"
+      ],
+      "filterGroup": "Melee",
+      "sources": [
+        "Unarmed",
+        "Elemental"
+      ]
+    },
+    {
+      "slug": "flute",
+      "name": "Flute",
+      "icon": "/images/games/brotato/icons/ic_d2d2981edb.webp",
+      "badge": "Ranged",
+      "subtitle": "Tier I–IV · Musical",
+      "summary": "Damage 6/8/11/15 · Cooldown 0.83s→0.58s · Range 300–375 · Crit x1.5 (3%) · Base cost 20–165 mat.",
+      "tags": [
+        "Musical"
+      ],
+      "filterGroup": "Ranged",
+      "sources": [
+        "Musical"
+      ]
+    },
+    {
+      "slug": "gatling-laser",
+      "name": "Gatling Laser",
+      "icon": "/images/games/brotato/icons/ic_a90fc05784.webp",
+      "badge": "Ranged",
+      "subtitle": "Tier IV · Legendary, Heavy",
+      "summary": "Damage 10 · Cooldown 0.03s · Range 500 · Crit x3 (10%) · Base cost 290 mat.",
+      "tags": [
+        "Legendary",
+        "Heavy"
+      ],
+      "filterGroup": "Ranged",
+      "sources": [
+        "Legendary",
+        "Heavy"
+      ]
+    },
+    {
+      "slug": "ghost-axe",
+      "name": "Ghost Axe",
+      "icon": "/images/games/brotato/icons/ic_90092070e0.webp",
+      "badge": "Melee",
+      "subtitle": "Tier I–IV · Ethereal",
+      "summary": "Damage 12/18/24/40 · Cooldown 1.12s→0.9s · Range 200 · Crit x2 (3%) · Base cost 20–149 mat.",
+      "tags": [
+        "Ethereal"
+      ],
+      "filterGroup": "Melee",
+      "sources": [
+        "Ethereal"
+      ]
+    },
+    {
+      "slug": "ghost-flint",
+      "name": "Ghost Flint",
+      "icon": "/images/games/brotato/icons/ic_fca6c5eebc.webp",
+      "badge": "Melee",
+      "subtitle": "Tier I–IV · Ethereal",
+      "summary": "Damage 6/9/12/20 · Cooldown 0.67s→0.45s · Range 170–200 · Crit x2 (3%) · Base cost 12–105 mat.",
+      "tags": [
+        "Ethereal"
+      ],
+      "filterGroup": "Melee",
+      "sources": [
+        "Ethereal"
+      ]
+    },
+    {
+      "slug": "ghost-scepter",
+      "name": "Ghost Scepter",
+      "icon": "/images/games/brotato/icons/ic_0abfefb4af.webp",
+      "badge": "Ranged",
+      "subtitle": "Tier I–IV · Ethereal",
+      "summary": "Damage 10/15/20/30 · Cooldown 0.78s→0.63s · Range 300–450 · Crit x2 (3%) · Base cost 15–122 mat.",
+      "tags": [
+        "Ethereal"
+      ],
+      "filterGroup": "Ranged",
+      "sources": [
+        "Ethereal"
+      ]
+    },
+    {
+      "slug": "grenade-launcher",
+      "name": "Grenade Launcher",
+      "icon": "/images/games/brotato/icons/ic_2b70246509.webp",
+      "badge": "Ranged",
+      "subtitle": "Tier II–IV · Heavy, Explosive",
+      "summary": "Damage 12/18/30 · Cooldown 0.17s · Range 350–450 · Crit x2.5 (5%) · Base cost 58–212 mat.",
+      "tags": [
+        "Heavy",
+        "Explosive"
+      ],
+      "filterGroup": "Ranged",
+      "sources": [
+        "Heavy",
+        "Explosive"
+      ]
+    },
+    {
+      "slug": "hammer",
+      "name": "Hammer",
+      "icon": "/images/games/brotato/icons/ic_617ba6281f.webp",
+      "badge": "Melee",
+      "subtitle": "Tier II–IV · Blunt, Heavy",
+      "summary": "Damage 40/75/120 · Cooldown 1.08s→0.92s · Range 175 · Crit x1.75 (3%) · Base cost 46–151 mat · +2 Knockback.",
+      "tags": [
+        "Blunt",
+        "Heavy"
+      ],
+      "filterGroup": "Melee",
+      "sources": [
+        "Blunt",
+        "Heavy"
+      ]
+    },
+    {
+      "slug": "hand",
+      "name": "Hand",
+      "icon": "/images/games/brotato/icons/ic_ba1e7e4626.webp",
+      "badge": "Melee",
+      "subtitle": "Tier I–IV · Unarmed, Support",
+      "summary": "Damage 1 · Cooldown 0.45s→0.15s · Range 150 · Crit x1.5 (1%) · Base cost 10–91 mat · +3 Harvesting.",
+      "tags": [
+        "Unarmed",
+        "Support"
+      ],
+      "filterGroup": "Melee",
+      "sources": [
+        "Unarmed",
+        "Support"
+      ]
+    },
+    {
+      "slug": "harpoon-gun",
+      "name": "Harpoon Gun",
+      "icon": "/images/games/brotato/icons/ic_d0de1934dd.webp",
+      "badge": "Ranged",
+      "subtitle": "Tier II–IV · Naval, Gun",
+      "summary": "Damage 5/10/20 · Cooldown 0.42s→0.25s · Range 800–900 · Crit x1.5 (3%) · Base cost 50–220 mat.",
+      "tags": [
+        "Naval",
+        "Gun"
+      ],
+      "filterGroup": "Ranged",
+      "sources": [
+        "Naval",
+        "Gun"
+      ]
+    },
+    {
+      "slug": "hatchet",
+      "name": "Hatchet",
+      "icon": "/images/games/brotato/icons/ic_f7747b97e2.webp",
+      "badge": "Melee",
+      "subtitle": "Tier I–IV · Primitive",
+      "summary": "Damage 7/11/22/45 · Cooldown 0.15s→0.1s · Range 125 · Crit x2 (3%) · Base cost 10–91 mat.",
+      "tags": [
+        "Primitive"
+      ],
+      "filterGroup": "Melee",
+      "sources": [
+        "Primitive"
+      ]
+    },
+    {
+      "slug": "hiking-pole",
+      "name": "Hiking Pole",
+      "icon": "/images/games/brotato/icons/ic_2bc3cd6146.webp",
+      "badge": "Melee",
+      "subtitle": "Tier I–IV · Support",
+      "summary": "Damage 12/18/24/30 · Cooldown 0.83s→0.58s · Range 175 · Crit x1.5 (3%) · Base cost 17–130 mat · +1 Range.",
+      "tags": [
+        "Support"
+      ],
+      "filterGroup": "Melee",
+      "sources": [
+        "Support"
+      ]
+    },
+    {
+      "slug": "icicle",
+      "name": "Icicle",
+      "icon": "/images/games/brotato/icons/ic_29002eafe4.webp",
+      "badge": "Ranged",
+      "subtitle": "Tier I–IV · Precise, Elemental",
+      "summary": "Damage 10/20/30/40 · Cooldown 0.83s→0.5s · Range 400 · Crit x2 (5%) · Base cost 18–140 mat.",
+      "tags": [
+        "Precise",
+        "Elemental"
+      ],
+      "filterGroup": "Ranged",
+      "sources": [
+        "Precise",
+        "Elemental"
+      ]
+    },
+    {
+      "slug": "javelin",
+      "name": "Javelin",
+      "icon": "/images/games/brotato/icons/ic_e4d3ccd8ce.webp",
+      "badge": "Ranged",
+      "subtitle": "Tier I–IV · Primitive",
+      "summary": "Damage 8/12/16/20 · Cooldown 1s→0.75s · Range 350–425 · Crit x2.5 (0%) · Base cost 18–140 mat.",
+      "tags": [
+        "Primitive"
+      ],
+      "filterGroup": "Ranged",
+      "sources": [
+        "Primitive"
+      ]
+    },
+    {
+      "slug": "jousting-lance",
+      "name": "Jousting Lance",
+      "icon": "/images/games/brotato/icons/ic_c6544863a6.webp",
+      "badge": "Melee",
+      "subtitle": "Tier I–IV · Medieval",
+      "summary": "Damage 20/25/30/50 · Cooldown 0.92s→0.67s · Range 250 · Crit x2 (3%) · Base cost 20–132 mat · +2% Speed; -10% Damage while standing still.",
+      "tags": [
+        "Medieval"
+      ],
+      "filterGroup": "Melee",
+      "sources": [
+        "Medieval"
+      ]
+    },
+    {
+      "slug": "knife",
+      "name": "Knife",
+      "icon": "/images/games/brotato/icons/ic_cc17c9f0c6.webp",
+      "badge": "Melee",
+      "subtitle": "Tier I–IV · Precise",
+      "summary": "Damage 9/13/18/25 · Cooldown 0.42s→0.2s · Range 150 · Crit x2.5 (20%) · Base cost 10–91 mat.",
+      "tags": [
+        "Precise"
+      ],
+      "filterGroup": "Melee",
+      "sources": [
+        "Precise"
+      ]
+    },
+    {
+      "slug": "laser-gun",
+      "name": "Laser Gun",
+      "icon": "/images/games/brotato/icons/ic_53f5b3340d.webp",
+      "badge": "Ranged",
+      "subtitle": "Tier I–IV · Gun",
+      "summary": "Damage 40/55/70/100 · Cooldown 1.58s→1.25s · Range 500 · Crit x2 (3%) · Base cost 15–122 mat.",
+      "tags": [
+        "Gun"
+      ],
+      "filterGroup": "Ranged",
+      "sources": [
+        "Gun"
+      ]
+    },
+    {
+      "slug": "light-saber",
+      "name": "Light Saber",
+      "icon": "/images/games/brotato/icons/ic_e17060f2f0.webp",
+      "badge": "Melee",
+      "subtitle": "Tier III–IV · Blade, Precise",
+      "summary": "Damage 24/38 · Cooldown 0.55s→0.43s · Range 150 · Crit x2 (3%) · Base cost 90–182 mat.",
+      "tags": [
+        "Blade",
+        "Precise"
+      ],
+      "filterGroup": "Melee",
+      "sources": [
+        "Blade",
+        "Precise"
+      ]
+    },
+    {
+      "slug": "lightning-shiv",
+      "name": "Lightning Shiv",
+      "icon": "/images/games/brotato/icons/ic_bf875e9464.webp",
+      "badge": "Melee",
+      "subtitle": "Tier I–IV · Precise, Elemental",
+      "summary": "Damage 3/6/9/15 · Cooldown 0.45s→0.22s · Range 150 · Crit x2 (4%) · Base cost 18–142 mat.",
+      "tags": [
+        "Precise",
+        "Elemental"
+      ],
+      "filterGroup": "Melee",
+      "sources": [
+        "Precise",
+        "Elemental"
+      ]
+    },
+    {
+      "slug": "lute",
+      "name": "Lute",
+      "icon": "/images/games/brotato/icons/ic_ec2a342f06.webp",
+      "badge": "Melee",
+      "subtitle": "Tier I–IV · Musical, Support",
+      "summary": "Damage 4/8/12/16 · Cooldown 0.75s→0.5s · Range 150–225 · Crit x1.5 (3%) · Base cost 15–122 mat.",
+      "tags": [
+        "Musical",
+        "Support"
+      ],
+      "filterGroup": "Melee",
+      "sources": [
+        "Musical",
+        "Support"
+      ]
+    },
+    {
+      "slug": "mace",
+      "name": "Mace",
+      "icon": "/images/games/brotato/icons/ic_54791cd69d.webp",
+      "badge": "Melee",
+      "subtitle": "Tier II–IV · Heavy, Medieval",
+      "summary": "Damage 40/60/100 · Cooldown 0.83s→0.67s · Range 150 · Crit x1.5 (4%) · Base cost 46–185 mat · -3% Attack Speed.",
+      "tags": [
+        "Heavy",
+        "Medieval"
+      ],
+      "filterGroup": "Melee",
+      "sources": [
+        "Heavy",
+        "Medieval"
+      ]
+    },
+    {
+      "slug": "machine-gun",
+      "name": "Machine Gun",
+      "icon": "/images/games/brotato/icons/ic_19297a1e18.webp",
+      "badge": "Ranged",
+      "subtitle": "Tier I–IV · Heavy, Gun",
+      "summary": "Damage 2/3/4/6 · Cooldown 0.05s→0.03s · Range 350–450 · Crit x1.5 (1%) · Base cost 28–245 mat · -3% Speed.",
+      "tags": [
+        "Heavy",
+        "Gun"
+      ],
+      "filterGroup": "Ranged",
+      "sources": [
+        "Heavy",
+        "Gun"
+      ]
+    },
+    {
+      "slug": "meat-tenderizer",
+      "name": "Meat Tenderizer",
+      "icon": "/images/games/brotato/icons/ic_c72d7a4d5f.webp",
+      "badge": "Melee",
+      "subtitle": "Tier I–IV · Blunt, Medical",
+      "summary": "Damage 15/25/45/75 · Cooldown 0.92s→0.67s · Range 175 · Crit x1.75 (3%) · Base cost 20–149 mat.",
+      "tags": [
+        "Blunt",
+        "Medical"
+      ],
+      "filterGroup": "Melee",
+      "sources": [
+        "Blunt",
+        "Medical"
+      ]
+    },
+    {
+      "slug": "medical-gun",
+      "name": "Medical Gun",
+      "icon": "/images/games/brotato/icons/ic_52176dc349.webp",
+      "badge": "Ranged",
+      "subtitle": "Tier I–IV · Medical, Gun",
+      "summary": "Damage 10/15/20/30 · Cooldown 0.58s→0.28s · Range 400 · Crit x2 (3%) · Base cost 15–122 mat.",
+      "tags": [
+        "Medical",
+        "Gun"
+      ],
+      "filterGroup": "Ranged",
+      "sources": [
+        "Medical",
+        "Gun"
+      ]
+    },
+    {
+      "slug": "minigun",
+      "name": "Minigun",
+      "icon": "/images/games/brotato/icons/ic_c7a4f0acc0.webp",
+      "badge": "Ranged",
+      "subtitle": "Tier III–IV · Heavy, Gun",
+      "summary": "Damage 2/5 · Cooldown 0.05s · Range 400–450 · Crit x1.75 (1%) · Base cost 127–255 mat.",
+      "tags": [
+        "Heavy",
+        "Gun"
+      ],
+      "filterGroup": "Ranged",
+      "sources": [
+        "Heavy",
+        "Gun"
+      ]
+    },
+    {
+      "slug": "molotov-cocktail",
+      "name": "Molotov Cocktail",
+      "icon": "/images/games/brotato/icons/ic_6811ead649.webp",
+      "badge": "Ranged",
+      "subtitle": "Tier I–IV · Elemental",
+      "summary": "Damage 4/6/8/12 · Cooldown 1.5s→1.25s · Range 300–375 · Crit x1.5 (3%) · Base cost 12–105 mat.",
+      "tags": [
+        "Elemental"
+      ],
+      "filterGroup": "Ranged",
+      "sources": [
+        "Elemental"
+      ]
+    },
+    {
+      "slug": "nuclear-launcher",
+      "name": "Nuclear Launcher",
+      "icon": "/images/games/brotato/icons/ic_8a367d360f.webp",
+      "badge": "Ranged",
+      "subtitle": "Tier III–IV · Heavy, Explosive",
+      "summary": "Damage 60/120 · Cooldown 1.83s · Range 800 · Crit x2 (3%) · Base cost 144–289 mat.",
+      "tags": [
+        "Heavy",
+        "Explosive"
+      ],
+      "filterGroup": "Ranged",
+      "sources": [
+        "Heavy",
+        "Explosive"
+      ]
+    },
+    {
+      "slug": "obliterator",
+      "name": "Obliterator",
+      "icon": "/images/games/brotato/icons/ic_92a002be38.webp",
+      "badge": "Ranged",
+      "subtitle": "Tier III–IV · Heavy, Gun",
+      "summary": "Damage 250/400 · Cooldown 2.83s · Range 800–1000 · Crit x2 (3%) · Base cost 127–255 mat.",
+      "tags": [
+        "Heavy",
+        "Gun"
+      ],
+      "filterGroup": "Ranged",
+      "sources": [
+        "Heavy",
+        "Gun"
+      ]
+    },
+    {
+      "slug": "pan-flute",
+      "name": "Pan Flute",
+      "icon": "/images/games/brotato/icons/ic_d5c988cb0d.webp",
+      "badge": "Ranged",
+      "subtitle": "Tier I–IV · Musical",
+      "summary": "Damage 3/4/5/6 · Cooldown 1.08s→0.83s · Range 275–350 · Crit x1.5 (3%) · Base cost 20–170 mat.",
+      "tags": [
+        "Musical"
+      ],
+      "filterGroup": "Ranged",
+      "sources": [
+        "Musical"
+      ]
+    },
+    {
+      "slug": "particle-accelerator",
+      "name": "Particle Accelerator",
+      "icon": "/images/games/brotato/icons/ic_3924fca0aa.webp",
+      "badge": "Ranged",
+      "subtitle": "Tier III–IV · Heavy, Elemental",
+      "summary": "Damage 60/120 · Cooldown 1.67s→1.33s · Range 800 · Crit x2 (3%) · Base cost 144–289 mat.",
+      "tags": [
+        "Heavy",
+        "Elemental"
+      ],
+      "filterGroup": "Ranged",
+      "sources": [
+        "Heavy",
+        "Elemental"
+      ]
+    },
+    {
+      "slug": "pistol",
+      "name": "Pistol",
+      "icon": "/images/games/brotato/icons/ic_89da1e82d4.webp",
+      "badge": "Ranged",
+      "subtitle": "Tier I–IV · Gun",
+      "summary": "Damage 12/20/30/50 · Cooldown 1s→0.67s · Range 400 · Crit x2 (10%) · Base cost 10–91 mat.",
+      "tags": [
+        "Gun"
+      ],
+      "filterGroup": "Ranged",
+      "sources": [
+        "Gun"
+      ]
+    },
+    {
+      "slug": "plank",
+      "name": "Plank",
+      "icon": "/images/games/brotato/icons/ic_c8d73bb97f.webp",
+      "badge": "Melee",
+      "subtitle": "Tier I–IV · Explosive, Elemental",
+      "summary": "Damage 10/15/20/30 · Cooldown 0.67s→0.42s · Range 150 · Crit x2 (3%) · Base cost 15–122 mat.",
+      "tags": [
+        "Explosive",
+        "Elemental"
+      ],
+      "filterGroup": "Melee",
+      "sources": [
+        "Explosive",
+        "Elemental"
+      ]
+    },
+    {
+      "slug": "plasma-sledge",
+      "name": "Plasma Sledge",
+      "icon": "/images/games/brotato/icons/ic_3c98b6dd81.webp",
+      "badge": "Melee",
+      "subtitle": "Tier III–IV · Elemental, Explosive",
+      "summary": "Damage 80/120 · Cooldown 0.97s→0.9s · Range 175 · Crit x1.75 (3%) · Base cost 136–272 mat.",
+      "tags": [
+        "Elemental",
+        "Explosive"
+      ],
+      "filterGroup": "Melee",
+      "sources": [
+        "Elemental",
+        "Explosive"
+      ]
+    },
+    {
+      "slug": "potato-thrower",
+      "name": "Potato Thrower",
+      "icon": "/images/games/brotato/icons/ic_e5e4f3db09.webp",
+      "badge": "Ranged",
+      "subtitle": "Tier II–IV · Support",
+      "summary": "Damage 3/5/10 · Cooldown 0.25s→0.08s · Range 500 · Crit x1.5 (3%) · Base cost 36–139 mat.",
+      "tags": [
+        "Support"
+      ],
+      "filterGroup": "Ranged",
+      "sources": [
+        "Support"
+      ]
+    },
+    {
+      "slug": "power-fist",
+      "name": "Power Fist",
+      "icon": "/images/games/brotato/icons/ic_53ed8f4973.webp",
+      "badge": "Melee",
+      "subtitle": "Tier III–IV · Unarmed, Explosive",
+      "summary": "Damage 40/80 · Cooldown 0.13s→0.03s · Range 150 · Crit x1.5 (1%) · Base cost 110–221 mat.",
+      "tags": [
+        "Unarmed",
+        "Explosive"
+      ],
+      "filterGroup": "Melee",
+      "sources": [
+        "Unarmed",
+        "Explosive"
+      ]
+    },
+    {
+      "slug": "pruner",
+      "name": "Pruner",
+      "icon": "/images/games/brotato/icons/ic_66b8232bdc.webp",
+      "badge": "Melee",
+      "subtitle": "Tier I–IV · Support",
+      "summary": "Damage 10/15/20/25 · Cooldown 0.58s→0.33s · Range 150 · Crit x1.25 (3%) · Base cost 15–95 mat · Spawns a garden that creates a fruit every 15 seconds.",
+      "tags": [
+        "Support"
+      ],
+      "filterGroup": "Melee",
+      "sources": [
+        "Support"
+      ]
+    },
+    {
+      "slug": "quarterstaff",
+      "name": "Quarterstaff",
+      "icon": "/images/games/brotato/icons/ic_cc62967db6.webp",
+      "badge": "Melee",
+      "subtitle": "Tier I–IV · Primitive, Medieval",
+      "summary": "Damage 10/15/20/30 · Cooldown 0.83s→0.33s · Range 175 · Crit x1.5 (3%) · Base cost 15–122 mat · +2% XP Gain.",
+      "tags": [
+        "Primitive",
+        "Medieval"
+      ],
+      "filterGroup": "Melee",
+      "sources": [
+        "Primitive",
+        "Medieval"
+      ]
+    },
+    {
+      "slug": "rail-gun",
+      "name": "Rail Gun",
+      "icon": "/images/games/brotato/icons/ic_689d6e775a.webp",
+      "badge": "Ranged",
+      "subtitle": "Tier I–IV · Gun, Heavy",
+      "summary": "Damage 10/15/20/35 · Cooldown 0.87s→0.75s · Range 300 · Crit x1.5 (3%) · Base cost 20–160 mat.",
+      "tags": [
+        "Gun",
+        "Heavy"
+      ],
+      "filterGroup": "Ranged",
+      "sources": [
+        "Gun",
+        "Heavy"
+      ]
+    },
+    {
+      "slug": "revolver",
+      "name": "Revolver",
+      "icon": "/images/games/brotato/icons/ic_5d73e4de8f.webp",
+      "badge": "Ranged",
+      "subtitle": "Tier I–IV · Gun",
+      "summary": "Damage 15/20/25/40 · Cooldown 0.23s→0.18s · Range 450 · Crit x2 (3%) · Base cost 20–130 mat.",
+      "tags": [
+        "Gun"
+      ],
+      "filterGroup": "Ranged",
+      "sources": [
+        "Gun"
+      ]
+    },
+    {
+      "slug": "rock",
+      "name": "Rock",
+      "icon": "/images/games/brotato/icons/ic_fd8d6c7c93.webp",
+      "badge": "Melee",
+      "subtitle": "Tier I–IV · Primitive, Blunt",
+      "summary": "Damage 20/35/50/70 · Cooldown 1.12s→0.9s · Range 150 · Crit x1.5 (10%) · Base cost 10–91 mat.",
+      "tags": [
+        "Primitive",
+        "Blunt"
+      ],
+      "filterGroup": "Melee",
+      "sources": [
+        "Primitive",
+        "Blunt"
+      ]
+    },
+    {
+      "slug": "rocket-launcher",
+      "name": "Rocket Launcher",
+      "icon": "/images/games/brotato/icons/ic_4b6186e568.webp",
+      "badge": "Ranged",
+      "subtitle": "Tier II–IV · Heavy, Explosive",
+      "summary": "Damage 30/50/80 · Cooldown 1.5s→0.75s · Range 500–600 · Crit x2 (3%) · Base cost 56–207 mat.",
+      "tags": [
+        "Heavy",
+        "Explosive"
+      ],
+      "filterGroup": "Ranged",
+      "sources": [
+        "Heavy",
+        "Explosive"
+      ]
+    },
+    {
+      "slug": "scissors",
+      "name": "Scissors",
+      "icon": "/images/games/brotato/icons/ic_91c41b40e6.webp",
+      "badge": "Melee",
+      "subtitle": "Tier I–IV · Medical, Precise",
+      "summary": "Damage 5/10/15/20 · Cooldown 0.45s→0.3s · Range 150 · Crit x2 (10%) · Base cost 15–122 mat.",
+      "tags": [
+        "Medical",
+        "Precise"
+      ],
+      "filterGroup": "Melee",
+      "sources": [
+        "Medical",
+        "Precise"
+      ]
+    },
+    {
+      "slug": "screwdriver",
+      "name": "Screwdriver",
+      "icon": "/images/games/brotato/icons/ic_44320e924a.webp",
+      "badge": "Melee",
+      "subtitle": "Tier I–IV · Tool",
+      "summary": "Damage 8/12/16/20 · Cooldown 0.52s→0.33s · Range 135 · Crit x2 (10%) · Base cost 10–91 mat · A landmine spawns every 12 seconds dealing 10 (+100% Engineering) damage in an area.",
+      "tags": [
+        "Tool"
+      ],
+      "filterGroup": "Melee",
+      "sources": [
+        "Tool"
+      ]
+    },
+    {
+      "slug": "scythe",
+      "name": "Scythe",
+      "icon": "/images/games/brotato/icons/ic_80f618a2e5.webp",
+      "badge": "Melee",
+      "subtitle": "Tier IV · Legendary, Ethereal",
+      "summary": "Damage 150 · Cooldown 0.05s · Range 250 · Crit x2 (3%) · Base cost 285 mat · You take +3% damage per second (does not give invulnerability time); +3% Damage when you take damage until the end of the wave.",
+      "tags": [
+        "Legendary",
+        "Ethereal"
+      ],
+      "filterGroup": "Melee",
+      "sources": [
+        "Legendary",
+        "Ethereal"
+      ]
+    },
+    {
+      "slug": "sharp-tooth",
+      "name": "Sharp Tooth",
+      "icon": "/images/games/brotato/icons/ic_6229bea561.webp",
+      "badge": "Melee",
+      "subtitle": "Tier I–IV · Primitive, Precise",
+      "summary": "Damage 5/8/11/15 · Cooldown 0.58s→0.33s · Range 150–180 · Crit x2 (3%) · Base cost 12–105 mat · +1% Life Steal.",
+      "tags": [
+        "Primitive",
+        "Precise"
+      ],
+      "filterGroup": "Melee",
+      "sources": [
+        "Primitive",
+        "Precise"
+      ]
+    },
+    {
+      "slug": "shovel",
+      "name": "Shovel",
+      "icon": "/images/games/brotato/icons/ic_7dbfd97440.webp",
+      "badge": "Melee",
+      "subtitle": "Tier I–IV · Blunt, Support",
+      "summary": "Damage 12/22/42/68 · Cooldown 0.8s→0.65s · Range 150 · Crit x1.5 (5%) · Base cost 18–135 mat · +50%% chance to dig up a crate when it kills an enemy.",
+      "tags": [
+        "Blunt",
+        "Support"
+      ],
+      "filterGroup": "Melee",
+      "sources": [
+        "Blunt",
+        "Support"
+      ]
+    },
+    {
+      "slug": "shredder",
+      "name": "Shredder",
+      "icon": "/images/games/brotato/icons/ic_665fadef3a.webp",
+      "badge": "Ranged",
+      "subtitle": "Tier I–IV · Gun, Explosive",
+      "summary": "Damage 5/10/15/25 · Cooldown 1s→0.75s · Range 450 · Crit x2 (3%) · Base cost 15–122 mat.",
+      "tags": [
+        "Gun",
+        "Explosive"
+      ],
+      "filterGroup": "Ranged",
+      "sources": [
+        "Gun",
+        "Explosive"
+      ]
+    },
+    {
+      "slug": "shuriken",
+      "name": "Shuriken",
+      "icon": "/images/games/brotato/icons/ic_8f4afe4b10.webp",
+      "badge": "Ranged",
+      "subtitle": "Tier I–IV · Precise",
+      "summary": "Damage 7/9/11/15 · Cooldown 0.67s→0.5s · Range 350 · Crit x1.5 (35%) · Base cost 12–105 mat · Bounces up to +1 times on critical hit.",
+      "tags": [
+        "Precise"
+      ],
+      "filterGroup": "Ranged",
+      "sources": [
+        "Precise"
+      ]
+    },
+    {
+      "slug": "sickle",
+      "name": "Sickle",
+      "icon": "/images/games/brotato/icons/ic_dd979cf24c.webp",
+      "badge": "Melee",
+      "subtitle": "Tier I–IV · Support",
+      "summary": "Damage 5/8/12/15 · Cooldown 0.33s→0.17s · Range 125 · Crit x2 (3%) · Base cost 15–122 mat.",
+      "tags": [
+        "Support"
+      ],
+      "filterGroup": "Melee",
+      "sources": [
+        "Support"
+      ]
+    },
+    {
+      "slug": "slingshot",
+      "name": "Slingshot",
+      "icon": "/images/games/brotato/icons/ic_235dd5ad84.webp",
+      "badge": "Ranged",
+      "subtitle": "Tier I–IV · Primitive",
+      "summary": "Damage 10/13/16/20 · Cooldown 0.92s→0.8s · Range 300 · Crit x2 (3%) · Base cost 15–122 mat.",
+      "tags": [
+        "Primitive"
+      ],
+      "filterGroup": "Ranged",
+      "sources": [
+        "Primitive"
+      ]
+    },
+    {
+      "slug": "smg",
+      "name": "SMG",
+      "icon": "/images/games/brotato/icons/ic_cbfc35d9a8.webp",
+      "badge": "Ranged",
+      "subtitle": "Tier I–IV · Gun",
+      "summary": "Damage 3/4/5/8 · Cooldown 0.07s→0.05s · Range 400 · Crit x1.5 (1%) · Base cost 20–149 mat.",
+      "tags": [
+        "Gun"
+      ],
+      "filterGroup": "Ranged",
+      "sources": [
+        "Gun"
+      ]
+    },
+    {
+      "slug": "sniper-gun",
+      "name": "Sniper Gun",
+      "icon": "/images/games/brotato/icons/ic_e7d191208d.webp",
+      "badge": "Ranged",
+      "subtitle": "Tier III–IV · Gun, Precise",
+      "summary": "Damage 50/80 · Cooldown 2s · Range 800–1000 · Crit x3 (20%) · Base cost 115–245 mat.",
+      "tags": [
+        "Gun",
+        "Precise"
+      ],
+      "filterGroup": "Ranged",
+      "sources": [
+        "Gun",
+        "Precise"
+      ]
+    },
+    {
+      "slug": "spear",
+      "name": "Spear",
+      "icon": "/images/games/brotato/icons/ic_61e5b91878.webp",
+      "badge": "Melee",
+      "subtitle": "Tier I–IV · Primitive",
+      "summary": "Damage 15/25/40/60 · Cooldown 0.75s→0.3s · Range 350–500 · Crit x2 (3%) · Base cost 20–149 mat.",
+      "tags": [
+        "Primitive"
+      ],
+      "filterGroup": "Melee",
+      "sources": [
+        "Primitive"
+      ]
+    },
+    {
+      "slug": "spiky-shield",
+      "name": "Spiky Shield",
+      "icon": "/images/games/brotato/icons/ic_3e29188199.webp",
+      "badge": "Melee",
+      "subtitle": "Tier I–IV · Medieval, Blunt",
+      "summary": "Damage 10/15/20/30 · Cooldown 0.6s→0.45s · Range 150 · Crit x2 (3%) · Base cost 15–122 mat.",
+      "tags": [
+        "Medieval",
+        "Blunt"
+      ],
+      "filterGroup": "Melee",
+      "sources": [
+        "Medieval",
+        "Blunt"
+      ]
+    },
+    {
+      "slug": "spoon",
+      "name": "Spoon",
+      "icon": "/images/games/brotato/icons/ic_4661ca447c.webp",
+      "badge": "Melee",
+      "subtitle": "Tier I–IV · Blunt",
+      "summary": "Damage 10/15/20/25 · Cooldown 0.5s→0.25s · Range 150–200 · Crit x2 (0%) · Base cost 15–122 mat · Always crits when hitting burning targets.",
+      "tags": [
+        "Blunt"
+      ],
+      "filterGroup": "Melee",
+      "sources": [
+        "Blunt"
+      ]
+    },
+    {
+      "slug": "stick",
+      "name": "Stick",
+      "icon": "/images/games/brotato/icons/ic_0d42e2f261.webp",
+      "badge": "Melee",
+      "subtitle": "Tier I–IV · Primitive",
+      "summary": "Damage 8/9/10/12 · Cooldown 0.7s→0.5s · Range 175 · Crit x1.5 (3%) · Base cost 10–91 mat.",
+      "tags": [
+        "Primitive"
+      ],
+      "filterGroup": "Melee",
+      "sources": [
+        "Primitive"
+      ]
+    },
+    {
+      "slug": "sticky-grenade",
+      "name": "Sticky Grenade",
+      "icon": "/images/games/brotato/icons/ic_f07d7c9271.webp",
+      "badge": "Ranged",
+      "subtitle": "Tier I–IV · Explosive",
+      "summary": "Damage 10/15/20/35 · Cooldown 1.5s→1.25s · Range 300–375 · Crit x2 (3%) · Base cost 13–116 mat.",
+      "tags": [
+        "Explosive"
+      ],
+      "filterGroup": "Ranged",
+      "sources": [
+        "Explosive"
+      ]
+    },
+    {
+      "slug": "sword",
+      "name": "Sword",
+      "icon": "/images/games/brotato/icons/ic_0f340ee015.webp",
+      "badge": "Melee",
+      "subtitle": "Tier II–IV · Blade, Medieval",
+      "summary": "Damage 30/45/65 · Cooldown 0.67s→0.37s · Range 200 · Crit x2 (3%) · Base cost 51–190 mat.",
+      "tags": [
+        "Blade",
+        "Medieval"
+      ],
+      "filterGroup": "Melee",
+      "sources": [
+        "Blade",
+        "Medieval"
+      ]
+    },
+    {
+      "slug": "taser",
+      "name": "Taser",
+      "icon": "/images/games/brotato/icons/ic_3d3b488ffb.webp",
+      "badge": "Ranged",
+      "subtitle": "Tier I–IV · Support, Elemental",
+      "summary": "Damage 7/7/7/14 · Cooldown 0.75s · Range 200 · Crit x2 (3%) · Base cost 15–122 mat.",
+      "tags": [
+        "Support",
+        "Elemental"
+      ],
+      "filterGroup": "Ranged",
+      "sources": [
+        "Support",
+        "Elemental"
+      ]
+    },
+    {
+      "slug": "thief-dagger",
+      "name": "Thief Dagger",
+      "icon": "/images/games/brotato/icons/ic_85d3aa3a68.webp",
+      "badge": "Melee",
+      "subtitle": "Tier I–IV · Precise",
+      "summary": "Damage 6/12/18/30 · Cooldown 0.45s→0.17s · Range 150 · Crit x2 (20%) · Base cost 12–105 mat · +50% chance to gain 1 material when killing an enemy with a critical hit.",
+      "tags": [
+        "Precise"
+      ],
+      "filterGroup": "Melee",
+      "sources": [
+        "Precise"
+      ]
+    },
+    {
+      "slug": "thunder-sword",
+      "name": "Thunder Sword",
+      "icon": "/images/games/brotato/icons/ic_34300f6bde.webp",
+      "badge": "Melee",
+      "subtitle": "Tier III–IV · Blade, Elemental",
+      "summary": "Damage 40/75 · Cooldown 0.6s→0.45s · Range 200 · Crit x2 (3%) · Base cost 119–238 mat.",
+      "tags": [
+        "Blade",
+        "Elemental"
+      ],
+      "filterGroup": "Melee",
+      "sources": [
+        "Blade",
+        "Elemental"
+      ]
+    },
+    {
+      "slug": "torch",
+      "name": "Torch",
+      "icon": "/images/games/brotato/icons/ic_3432626a23.webp",
+      "badge": "Melee",
+      "subtitle": "Tier I–IV · Primitive, Elemental",
+      "summary": "Damage 1 · Cooldown 0.52s→0.22s · Range 175 · Crit x1.5 (0%) · Base cost 10–91 mat.",
+      "tags": [
+        "Primitive",
+        "Elemental"
+      ],
+      "filterGroup": "Melee",
+      "sources": [
+        "Primitive",
+        "Elemental"
+      ]
+    },
+    {
+      "slug": "tranq-rifle",
+      "name": "Tranq Rifle",
+      "icon": "/images/games/brotato/icons/ic_2a1a4103ee.webp",
+      "badge": "Ranged",
+      "subtitle": "Tier II–IV · Precise, Gun",
+      "summary": "Damage 50/80/120 · Cooldown 1.88s→1.83s · Range 600–800 · Crit x2.5 (15%) · Base cost 39–149 mat.",
+      "tags": [
+        "Precise",
+        "Gun"
+      ],
+      "filterGroup": "Ranged",
+      "sources": [
+        "Precise",
+        "Gun"
+      ]
+    },
+    {
+      "slug": "trident",
+      "name": "Trident",
+      "icon": "/images/games/brotato/icons/ic_96608712a8.webp",
+      "badge": "Melee",
+      "subtitle": "Tier II–IV · Naval, Medieval",
+      "summary": "Damage 30/50/80 · Cooldown 0.83s→0.67s · Range 325 · Crit x2 (3%) · Base cost 49–200 mat.",
+      "tags": [
+        "Naval",
+        "Medieval"
+      ],
+      "filterGroup": "Melee",
+      "sources": [
+        "Naval",
+        "Medieval"
+      ]
+    },
+    {
+      "slug": "vorpal-sword",
+      "name": "Vorpal Sword",
+      "icon": "/images/games/brotato/icons/ic_cf86c5bdde.webp",
+      "badge": "Melee",
+      "subtitle": "Tier II–IV · Blade, Medieval",
+      "summary": "Damage 20/35/55 · Cooldown 0.5s→0.33s · Range 200 · Crit x2 (3%) · Base cost 55–200 mat · +1% chance to one shot the target when hitting it.",
+      "tags": [
+        "Blade",
+        "Medieval"
+      ],
+      "filterGroup": "Melee",
+      "sources": [
+        "Blade",
+        "Medieval"
+      ]
+    },
+    {
+      "slug": "wand",
+      "name": "Wand",
+      "icon": "/images/games/brotato/icons/ic_e73d2ee403.webp",
+      "badge": "Ranged",
+      "subtitle": "Tier I–IV · Elemental",
+      "summary": "Damage 1 · Cooldown 0.67s→0.33s · Range 350–425 · Crit x2 (0%) · Base cost 10–91 mat.",
+      "tags": [
+        "Elemental"
+      ],
+      "filterGroup": "Ranged",
+      "sources": [
+        "Elemental"
+      ]
+    },
+    {
+      "slug": "war-hammer",
+      "name": "War Hammer",
+      "icon": "/images/games/brotato/icons/ic_9d6c2f173d.webp",
+      "badge": "Melee",
+      "subtitle": "Tier III–IV · Tool, Blunt",
+      "summary": "Damage 100/200 · Cooldown 1.5s→1.33s · Range 200 · Crit x1.5 (3%) · Base cost 130–255 mat · Resets the cooldown of all offensive turrets when attacking.",
+      "tags": [
+        "Tool",
+        "Blunt"
+      ],
+      "filterGroup": "Melee",
+      "sources": [
+        "Tool",
+        "Blunt"
+      ]
+    },
+    {
+      "slug": "whip",
+      "name": "Whip",
+      "icon": "/images/games/brotato/icons/ic_98c5933d47.webp",
+      "badge": "Melee",
+      "subtitle": "Tier I–IV · Primitive",
+      "summary": "Damage 8/11/15/21 · Cooldown 0.58s→0.37s · Range 200–260 · Crit x2 (20%) · Base cost 11–100 mat.",
+      "tags": [
+        "Primitive"
+      ],
+      "filterGroup": "Melee",
+      "sources": [
+        "Primitive"
+      ]
+    },
+    {
+      "slug": "wrench",
+      "name": "Wrench",
+      "icon": "/images/games/brotato/icons/ic_9be83e1a4f.webp",
+      "badge": "Melee",
+      "subtitle": "Tier I–IV · Tool",
+      "summary": "Damage 12/16/20/24 · Cooldown 1.12s→0.9s · Range 175 · Crit x2 (3%) · Base cost 20–149 mat · Spawns a turret that shoots bullets dealing 10 (+80% Engineering) damage.",
+      "tags": [
+        "Tool"
+      ],
+      "filterGroup": "Melee",
+      "sources": [
+        "Tool"
+      ]
+    }
+  ]
+}

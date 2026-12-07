@@ -36,6 +36,10 @@ import {
   hadesIIWikiCategories,
 } from '@/components/game-wiki/hades-ii-wiki-config';
 import {
+  brotatoPaths,
+  brotatoWikiCategories,
+} from '@/components/game-wiki/brotato-config';
+import {
   evaluateEntityIndexability,
   evaluateGameHubIndexability,
   evaluateKindIndexability,
@@ -230,6 +234,33 @@ const hadesIIWikiSitemapPages = [
     })),
 ];
 
+const brotatoWikiLastModified = '2026-12-07T00:00:00.000Z';
+const brotatoWikiSitemapPages = [
+  {
+    url: `${siteUrl}${brotatoPaths.guides}`,
+    lastModified: brotatoWikiLastModified,
+    changeFrequency: 'monthly' as const,
+    priority: 0.85,
+  },
+  {
+    url: `${siteUrl}${brotatoPaths.wiki}`,
+    lastModified: brotatoWikiLastModified,
+    changeFrequency: 'monthly' as const,
+    priority: 0.85,
+  },
+  ...brotatoWikiCategories
+    .filter(
+      (category) =>
+        evaluateKindIndexability({ count: category.count, entities: [] }).indexable,
+    )
+    .map((category) => ({
+      url: `${siteUrl}${category.href}`,
+      lastModified: brotatoWikiLastModified,
+      changeFrequency: 'monthly' as const,
+      priority: 0.8,
+    })),
+];
+
 export default function sitemap(): MetadataRoute.Sitemap {
   return [
     ...voidBreakerReleasePaths.map((pathname) => ({
@@ -254,12 +285,14 @@ export default function sitemap(): MetadataRoute.Sitemap {
         changeFrequency: 'monthly' as const,
         priority: 0.9,
       },
-      ...game.articles.map((article) => ({
-        url: `${siteUrl}/games/${game.slug}/${article.slug}`,
-        lastModified: articleSortDate(article),
-        changeFrequency: 'monthly' as const,
-        priority: 0.8,
-      })),
+      ...game.articles
+        .filter((article) => !(game.slug === 'brotato' && article.slug === 'wiki'))
+        .map((article) => ({
+          url: `${siteUrl}/games/${game.slug}/${article.slug}`,
+          lastModified: articleSortDate(article),
+          changeFrequency: 'monthly' as const,
+          priority: 0.8,
+        })),
     ]),
     ...wanderburgWikiPages.map((page) => ({
       url: `${siteUrl}${page.href}`,
@@ -283,6 +316,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ...nineKingsSitemapPages,
     ...dungeonboundSitemapPages,
     ...hadesIIWikiSitemapPages,
+    ...brotatoWikiSitemapPages,
     {
       url: `${siteUrl}/games/cult-of-the-lamb/systems`,
       lastModified: '2026-11-28T00:00:00.000Z',

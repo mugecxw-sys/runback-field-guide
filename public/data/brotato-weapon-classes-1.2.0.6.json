@@ -1,0 +1,247 @@
+{
+  "game": "brotato",
+  "version": "1.2.0.6",
+  "category": "weapon-classes",
+  "label": "Weapon Classes",
+  "count": 17,
+  "entities": [
+    {
+      "slug": "blade",
+      "name": "Blade",
+      "icon": "/images/games/brotato/icons/ic_7452664895.webp",
+      "badge": "9 Weapons",
+      "subtitle": "Weapon Class Bonus (2–6 Equipped)",
+      "summary": "2-pc: +1 Melee Damage, +1% Life Steal · 3-pc: +2 Melee Damage, +2% Life Steal · 4-pc: +3 Melee Damage, +3% Life Steal · 5-pc: +4 Melee Damage, +4% Life Steal · 6-pc: +5 Melee Damage, +5% Life Steal.",
+      "tags": [
+        "9 weapons",
+        "5 tiers"
+      ],
+      "actionHref": "/games/brotato/wiki/weapons?source=Blade",
+      "actionLabel": "View 9 weapons"
+    },
+    {
+      "slug": "blunt",
+      "name": "Blunt",
+      "icon": "/images/games/brotato/icons/ic_0da1910647.webp",
+      "badge": "9 Weapons",
+      "subtitle": "Weapon Class Bonus (2–6 Equipped)",
+      "summary": "2-pc: +1 Armor, -2% Speed · 3-pc: +1 Armor, +3 Max HP · 4-pc: +2 Armor, +3 Max HP · 5-pc: +2 Armor, +6 Max HP · 6-pc: +3 Armor, +6 Max HP.",
+      "tags": [
+        "9 weapons",
+        "5 tiers"
+      ],
+      "actionHref": "/games/brotato/wiki/weapons?source=Blunt",
+      "actionLabel": "View 9 weapons"
+    },
+    {
+      "slug": "elemental",
+      "name": "Elemental",
+      "icon": "/images/games/brotato/icons/ic_b1e274890b.webp",
+      "badge": "13 Weapons",
+      "subtitle": "Weapon Class Bonus (2–6 Equipped)",
+      "summary": "2-pc: +1 Elemental Damage · 3-pc: +2 Elemental Damage · 4-pc: +3 Elemental Damage · 5-pc: +4 Elemental Damage · 6-pc: +5 Elemental Damage.",
+      "tags": [
+        "13 weapons",
+        "5 tiers"
+      ],
+      "actionHref": "/games/brotato/wiki/weapons?source=Elemental",
+      "actionLabel": "View 13 weapons"
+    },
+    {
+      "slug": "ethereal",
+      "name": "Ethereal",
+      "icon": "/images/games/brotato/icons/ic_90092070e0.webp",
+      "badge": "4 Weapons",
+      "subtitle": "Weapon Class Bonus (2–6 Equipped)",
+      "summary": "2-pc: +6% Dodge, -1 Armor · 3-pc: +12% Dodge, -2 Armor · 4-pc: +18% Dodge, -3 Armor · 5-pc: +24% Dodge, -4 Armor · 6-pc: +30% Dodge, -5 Armor.",
+      "tags": [
+        "4 weapons",
+        "5 tiers"
+      ],
+      "actionHref": "/games/brotato/wiki/weapons?source=Ethereal",
+      "actionLabel": "View 4 weapons"
+    },
+    {
+      "slug": "explosive",
+      "name": "Explosive",
+      "icon": "/images/games/brotato/icons/ic_9ad654889e.webp",
+      "badge": "10 Weapons",
+      "subtitle": "Weapon Class Bonus (2–6 Equipped)",
+      "summary": "2-pc: +5% Explosion Size · 3-pc: +10% Explosion Size · 4-pc: +15% Explosion Size · 5-pc: +20% Explosion Size · 6-pc: +25% Explosion Size.",
+      "tags": [
+        "10 weapons",
+        "5 tiers"
+      ],
+      "actionHref": "/games/brotato/wiki/weapons?source=Explosive",
+      "actionLabel": "View 10 weapons"
+    },
+    {
+      "slug": "gun",
+      "name": "Gun",
+      "icon": "/images/games/brotato/icons/ic_998016882c.webp",
+      "badge": "17 Weapons",
+      "subtitle": "Weapon Class Bonus (2–6 Equipped)",
+      "summary": "2-pc: +10 Range · 3-pc: +20 Range · 4-pc: +30 Range · 5-pc: +40 Range · 6-pc: +50 Range.",
+      "tags": [
+        "17 weapons",
+        "5 tiers"
+      ],
+      "actionHref": "/games/brotato/wiki/weapons?source=Gun",
+      "actionLabel": "View 17 weapons"
+    },
+    {
+      "slug": "heavy",
+      "name": "Heavy",
+      "icon": "/images/games/brotato/icons/ic_14f6a54836.webp",
+      "badge": "15 Weapons",
+      "subtitle": "Weapon Class Bonus (2–6 Equipped)",
+      "summary": "2-pc: +5% Damage · 3-pc: +10% Damage · 4-pc: +15% Damage · 5-pc: +20% Damage · 6-pc: +25% Damage.",
+      "tags": [
+        "15 weapons",
+        "5 tiers"
+      ],
+      "actionHref": "/games/brotato/wiki/weapons?source=Heavy",
+      "actionLabel": "View 15 weapons"
+    },
+    {
+      "slug": "legendary",
+      "name": "Legendary",
+      "icon": "/images/games/brotato/icons/ic_1b7fcc1606.webp",
+      "badge": "6 Weapons",
+      "subtitle": "Weapon Class Bonus (2–6 Equipped)",
+      "summary": "2-pc: -20 Max HP · 3-pc: -40 Max HP · 4-pc: -60 Max HP · 5-pc: -80 Max HP · 6-pc: -100 Max HP.",
+      "tags": [
+        "6 weapons",
+        "5 tiers"
+      ],
+      "actionHref": "/games/brotato/wiki/weapons?source=Legendary",
+      "actionLabel": "View 6 weapons"
+    },
+    {
+      "slug": "medical",
+      "name": "Medical",
+      "icon": "/images/games/brotato/icons/ic_a3924f6ad6.webp",
+      "badge": "4 Weapons",
+      "subtitle": "Weapon Class Bonus (2–6 Equipped)",
+      "summary": "2-pc: +1 HP Regeneration · 3-pc: +2 HP Regeneration · 4-pc: +3 HP Regeneration · 5-pc: +4 HP Regeneration · 6-pc: +5 HP Regeneration.",
+      "tags": [
+        "4 weapons",
+        "5 tiers"
+      ],
+      "actionHref": "/games/brotato/wiki/weapons?source=Medical",
+      "actionLabel": "View 4 weapons"
+    },
+    {
+      "slug": "medieval",
+      "name": "Medieval",
+      "icon": "/images/games/brotato/icons/ic_98c4ad7d48.webp",
+      "badge": "9 Weapons",
+      "subtitle": "Weapon Class Bonus (2–6 Equipped)",
+      "summary": "2-pc: +1 Armor · 3-pc: +1 Armor, +3% Dodge · 4-pc: +2 Armor, +3% Dodge · 5-pc: +2 Armor, +6% Dodge · 6-pc: +3 Armor, +6% Dodge.",
+      "tags": [
+        "9 weapons",
+        "5 tiers"
+      ],
+      "actionHref": "/games/brotato/wiki/weapons?source=Medieval",
+      "actionLabel": "View 9 weapons"
+    },
+    {
+      "slug": "musical",
+      "name": "Musical",
+      "icon": "/images/games/brotato/icons/ic_d2d2981edb.webp",
+      "badge": "3 Weapons",
+      "subtitle": "Weapon Class Bonus (2–6 Equipped)",
+      "summary": "2-pc: +5 Luck · 3-pc: +10 Luck · 4-pc: +15 Luck · 5-pc: +20 Luck · 6-pc: +25 Luck.",
+      "tags": [
+        "3 weapons",
+        "5 tiers"
+      ],
+      "actionHref": "/games/brotato/wiki/weapons?source=Musical",
+      "actionLabel": "View 3 weapons"
+    },
+    {
+      "slug": "naval",
+      "name": "Naval",
+      "icon": "/images/games/brotato/icons/ic_14f6a54836.webp",
+      "badge": "5 Weapons",
+      "subtitle": "Weapon Class Bonus (2–6 Equipped)",
+      "summary": "2-pc: +1 Curse · 3-pc: +2 Curse · 4-pc: +3 Curse · 5-pc: +4 Curse · 6-pc: +5 Curse.",
+      "tags": [
+        "5 weapons",
+        "5 tiers"
+      ],
+      "actionHref": "/games/brotato/wiki/weapons?source=Naval",
+      "actionLabel": "View 5 weapons"
+    },
+    {
+      "slug": "precise",
+      "name": "Precise",
+      "icon": "/images/games/brotato/icons/ic_238db8d3c8.webp",
+      "badge": "15 Weapons",
+      "subtitle": "Weapon Class Bonus (2–6 Equipped)",
+      "summary": "2-pc: +3% Crit Chance · 3-pc: +6% Crit Chance · 4-pc: +9% Crit Chance · 5-pc: +12% Crit Chance · 6-pc: +15% Crit Chance.",
+      "tags": [
+        "15 weapons",
+        "5 tiers"
+      ],
+      "actionHref": "/games/brotato/wiki/weapons?source=Precise",
+      "actionLabel": "View 15 weapons"
+    },
+    {
+      "slug": "primitive",
+      "name": "Primitive",
+      "icon": "/images/games/brotato/icons/ic_92deaa6bf1.webp",
+      "badge": "14 Weapons",
+      "subtitle": "Weapon Class Bonus (2–6 Equipped)",
+      "summary": "2-pc: +3 Max HP · 3-pc: +6 Max HP · 4-pc: +9 Max HP · 5-pc: +12 Max HP · 6-pc: +15 Max HP.",
+      "tags": [
+        "14 weapons",
+        "5 tiers"
+      ],
+      "actionHref": "/games/brotato/wiki/weapons?source=Primitive",
+      "actionLabel": "View 14 weapons"
+    },
+    {
+      "slug": "support",
+      "name": "Support",
+      "icon": "/images/games/brotato/icons/ic_ba1e7e4626.webp",
+      "badge": "8 Weapons",
+      "subtitle": "Weapon Class Bonus (2–6 Equipped)",
+      "summary": "2-pc: +5 Harvesting · 3-pc: +10 Harvesting · 4-pc: +15 Harvesting · 5-pc: +20 Harvesting · 6-pc: +25 Harvesting.",
+      "tags": [
+        "8 weapons",
+        "5 tiers"
+      ],
+      "actionHref": "/games/brotato/wiki/weapons?source=Support",
+      "actionLabel": "View 8 weapons"
+    },
+    {
+      "slug": "tool",
+      "name": "Tool",
+      "icon": "/images/games/brotato/icons/ic_92deaa6bf1.webp",
+      "badge": "6 Weapons",
+      "subtitle": "Weapon Class Bonus (2–6 Equipped)",
+      "summary": "2-pc: +1 Engineering · 3-pc: +2 Engineering · 4-pc: +3 Engineering · 5-pc: +4 Engineering · 6-pc: +5 Engineering.",
+      "tags": [
+        "6 weapons",
+        "5 tiers"
+      ],
+      "actionHref": "/games/brotato/wiki/weapons?source=Tool",
+      "actionLabel": "View 6 weapons"
+    },
+    {
+      "slug": "unarmed",
+      "name": "Unarmed",
+      "icon": "/images/games/brotato/icons/ic_e99cf3f57b.webp",
+      "badge": "6 Weapons",
+      "subtitle": "Weapon Class Bonus (2–6 Equipped)",
+      "summary": "2-pc: +3% Dodge · 3-pc: +6% Dodge · 4-pc: +9% Dodge · 5-pc: +12% Dodge · 6-pc: +15% Dodge.",
+      "tags": [
+        "6 weapons",
+        "5 tiers"
+      ],
+      "actionHref": "/games/brotato/wiki/weapons?source=Unarmed",
+      "actionLabel": "View 6 weapons"
+    }
+  ]
+}

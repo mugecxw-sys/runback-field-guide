@@ -1,0 +1,225 @@
+{
+  "game": "brotato",
+  "version": "1.2.0.6",
+  "category": "upgrades",
+  "label": "Level-Up Upgrades",
+  "count": 18,
+  "entities": [
+    {
+      "slug": "back",
+      "name": "Back",
+      "icon": "/images/games/brotato/icons/ic_f794091f82.webp",
+      "badge": "4 Tiers",
+      "subtitle": "Between-Wave Level-Up Upgrade",
+      "summary": "Tier I: +3% Dodge · Tier II: +6% Dodge · Tier III: +9% Dodge · Tier IV: +12% Dodge.",
+      "tags": [
+        "Level-Up",
+        "Tier I–IV"
+      ]
+    },
+    {
+      "slug": "biceps",
+      "name": "Biceps",
+      "icon": "/images/games/brotato/icons/ic_70847b2361.webp",
+      "badge": "4 Tiers",
+      "subtitle": "Between-Wave Level-Up Upgrade",
+      "summary": "Stat upgrade offered on level-up between waves.",
+      "tags": [
+        "Level-Up",
+        "Tier I–IV"
+      ]
+    },
+    {
+      "slug": "brain",
+      "name": "Brain",
+      "icon": "/images/games/brotato/icons/ic_3859fede33.webp",
+      "badge": "4 Tiers",
+      "subtitle": "Between-Wave Level-Up Upgrade",
+      "summary": "Tier I: +1 Elemental Damage · Tier II: +2 Elemental Damage · Tier III: +3 Elemental Damage · Tier IV: +4 Elemental Damage.",
+      "tags": [
+        "Level-Up",
+        "Tier I–IV"
+      ]
+    },
+    {
+      "slug": "chest",
+      "name": "Chest",
+      "icon": "/images/games/brotato/icons/ic_51d95a1d0f.webp",
+      "badge": "4 Tiers",
+      "subtitle": "Between-Wave Level-Up Upgrade",
+      "summary": "Tier I: +1 Armor · Tier II: +2 Armor · Tier III: +3 Armor · Tier IV: +4 Armor.",
+      "tags": [
+        "Level-Up",
+        "Tier I–IV"
+      ]
+    },
+    {
+      "slug": "eyes",
+      "name": "Eyes",
+      "icon": "/images/games/brotato/icons/ic_5381583fc9.webp",
+      "badge": "4 Tiers",
+      "subtitle": "Between-Wave Level-Up Upgrade",
+      "summary": "Tier I: +15 Range · Tier II: +30 Range · Tier III: +45 Range · Tier IV: +60 Range.",
+      "tags": [
+        "Level-Up",
+        "Tier I–IV"
+      ]
+    },
+    {
+      "slug": "fingers",
+      "name": "Fingers",
+      "icon": "/images/games/brotato/icons/ic_998f03d3b8.webp",
+      "badge": "4 Tiers",
+      "subtitle": "Between-Wave Level-Up Upgrade",
+      "summary": "Tier I: +3% Crit Chance · Tier II: +5% Crit Chance · Tier III: +7% Crit Chance · Tier IV: +9% Crit Chance.",
+      "tags": [
+        "Level-Up",
+        "Tier I–IV"
+      ]
+    },
+    {
+      "slug": "forearms",
+      "name": "Forearms",
+      "icon": "/images/games/brotato/icons/ic_52dfee3424.webp",
+      "badge": "4 Tiers",
+      "subtitle": "Between-Wave Level-Up Upgrade",
+      "summary": "Tier I: +2 Melee Damage · Tier II: +4 Melee Damage · Tier III: +6 Melee Damage · Tier IV: +8 Melee Damage.",
+      "tags": [
+        "Level-Up",
+        "Tier I–IV"
+      ]
+    },
+    {
+      "slug": "hands",
+      "name": "Hands",
+      "icon": "/images/games/brotato/icons/ic_1dae4bb1c1.webp",
+      "badge": "4 Tiers",
+      "subtitle": "Between-Wave Level-Up Upgrade",
+      "summary": "Tier I: +5 Harvesting · Tier II: +8 Harvesting · Tier III: +10 Harvesting · Tier IV: +12 Harvesting.",
+      "tags": [
+        "Level-Up",
+        "Tier I–IV"
+      ]
+    },
+    {
+      "slug": "heart",
+      "name": "Heart",
+      "icon": "/images/games/brotato/icons/ic_fc3be5c63e.webp",
+      "badge": "4 Tiers",
+      "subtitle": "Between-Wave Level-Up Upgrade",
+      "summary": "Tier I: +3 Max HP · Tier II: +6 Max HP · Tier III: +9 Max HP · Tier IV: +12 Max HP.",
+      "tags": [
+        "Level-Up",
+        "Tier I–IV"
+      ]
+    },
+    {
+      "slug": "legs",
+      "name": "Legs",
+      "icon": "/images/games/brotato/icons/ic_64c3411e3a.webp",
+      "badge": "4 Tiers",
+      "subtitle": "Between-Wave Level-Up Upgrade",
+      "summary": "Tier I: +3% Speed · Tier II: +6% Speed · Tier III: +9% Speed · Tier IV: +12% Speed.",
+      "tags": [
+        "Level-Up",
+        "Tier I–IV"
+      ]
+    },
+    {
+      "slug": "lungs",
+      "name": "Lungs",
+      "icon": "/images/games/brotato/icons/ic_60dca98ad9.webp",
+      "badge": "4 Tiers",
+      "subtitle": "Between-Wave Level-Up Upgrade",
+      "summary": "Tier I: +2 HP Regeneration · Tier II: +3 HP Regeneration · Tier III: +4 HP Regeneration · Tier IV: +5 HP Regeneration.",
+      "tags": [
+        "Level-Up",
+        "Tier I–IV"
+      ]
+    },
+    {
+      "slug": "nose",
+      "name": "Nose",
+      "icon": "/images/games/brotato/icons/ic_abe13f3455.webp",
+      "badge": "4 Tiers",
+      "subtitle": "Between-Wave Level-Up Upgrade",
+      "summary": "Tier I: +5 Luck · Tier II: +10 Luck · Tier III: +15 Luck · Tier IV: +20 Luck.",
+      "tags": [
+        "Level-Up",
+        "Tier I–IV"
+      ]
+    },
+    {
+      "slug": "reflexes",
+      "name": "Reflexes",
+      "icon": "/images/games/brotato/icons/ic_4f81bd0477.webp",
+      "badge": "4 Tiers",
+      "subtitle": "Between-Wave Level-Up Upgrade",
+      "summary": "Tier I: +5% Attack Speed · Tier II: +10% Attack Speed · Tier III: +15% Attack Speed · Tier IV: +20% Attack Speed.",
+      "tags": [
+        "Level-Up",
+        "Tier I–IV"
+      ]
+    },
+    {
+      "slug": "shoulders",
+      "name": "Shoulders",
+      "icon": "/images/games/brotato/icons/ic_16124139c3.webp",
+      "badge": "4 Tiers",
+      "subtitle": "Between-Wave Level-Up Upgrade",
+      "summary": "Tier I: +1 Ranged Damage · Tier II: +2 Ranged Damage · Tier III: +3 Ranged Damage · Tier IV: +4 Ranged Damage.",
+      "tags": [
+        "Level-Up",
+        "Tier I–IV"
+      ]
+    },
+    {
+      "slug": "skull",
+      "name": "Skull",
+      "icon": "/images/games/brotato/icons/ic_898e100687.webp",
+      "badge": "4 Tiers",
+      "subtitle": "Between-Wave Level-Up Upgrade",
+      "summary": "Tier I: +2 Engineering · Tier II: +3 Engineering · Tier III: +4 Engineering · Tier IV: +5 Engineering.",
+      "tags": [
+        "Level-Up",
+        "Tier I–IV"
+      ]
+    },
+    {
+      "slug": "teeth",
+      "name": "Teeth",
+      "icon": "/images/games/brotato/icons/ic_681e53e64b.webp",
+      "badge": "4 Tiers",
+      "subtitle": "Between-Wave Level-Up Upgrade",
+      "summary": "Tier I: +1% Life Steal · Tier II: +2% Life Steal · Tier III: +3% Life Steal · Tier IV: +4% Life Steal.",
+      "tags": [
+        "Level-Up",
+        "Tier I–IV"
+      ]
+    },
+    {
+      "slug": "triceps",
+      "name": "Triceps",
+      "icon": "/images/games/brotato/icons/ic_0af8ba6ad1.webp",
+      "badge": "4 Tiers",
+      "subtitle": "Between-Wave Level-Up Upgrade",
+      "summary": "Tier I: +5% Damage · Tier II: +8% Damage · Tier III: +12% Damage · Tier IV: +16% Damage.",
+      "tags": [
+        "Level-Up",
+        "Tier I–IV"
+      ]
+    },
+    {
+      "slug": "weapon-slot",
+      "name": "Weapon Slot",
+      "icon": "/images/games/brotato/icons/ic_bb3f4f3f4a.webp",
+      "badge": "1 Tiers",
+      "subtitle": "Between-Wave Level-Up Upgrade",
+      "summary": "Tier I: +1 Weapon Slots.",
+      "tags": [
+        "Level-Up",
+        "Tier I–I"
+      ]
+    }
+  ]
+}

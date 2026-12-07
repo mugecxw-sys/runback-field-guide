@@ -1,0 +1,239 @@
+{
+  "game": "brotato",
+  "version": "1.2.0.6",
+  "category": "stats",
+  "label": "Core Stats",
+  "count": 19,
+  "entities": [
+    {
+      "slug": "attack-speed",
+      "name": "% Attack Speed",
+      "icon": "/images/games/brotato/icons/ic_4f81bd0477.webp",
+      "badge": "Primary",
+      "subtitle": "Primary Character Stat",
+      "summary": "Percentage modifier that shortens weapon attack cooldowns (base cooldowns run at 60 ticks per second).",
+      "tags": [
+        "Primary"
+      ],
+      "filterGroup": "Primary"
+    },
+    {
+      "slug": "crit-chance",
+      "name": "% Crit Chance",
+      "icon": "/images/games/brotato/icons/ic_998f03d3b8.webp",
+      "badge": "Primary",
+      "subtitle": "Primary Character Stat",
+      "summary": "Percentage chance for weapon hits to deal critical damage, bounded by the active Crit Chance cap.",
+      "tags": [
+        "Primary"
+      ],
+      "filterGroup": "Primary"
+    },
+    {
+      "slug": "damage",
+      "name": "% Damage",
+      "icon": "/images/games/brotato/icons/ic_0af8ba6ad1.webp",
+      "badge": "Primary",
+      "subtitle": "Primary Character Stat",
+      "summary": "Global percentage multiplier applied to weapon and effect damage after flat Melee, Ranged, or Elemental scaling.",
+      "tags": [
+        "Primary"
+      ],
+      "filterGroup": "Primary"
+    },
+    {
+      "slug": "dodge",
+      "name": "% Dodge",
+      "icon": "/images/games/brotato/icons/ic_f794091f82.webp",
+      "badge": "Primary",
+      "subtitle": "Primary Character Stat",
+      "summary": "Percentage chance to completely avoid incoming hits, bounded by the Dodge cap (default 60%, modifiable by items/characters).",
+      "tags": [
+        "Primary"
+      ],
+      "filterGroup": "Primary"
+    },
+    {
+      "slug": "life-steal",
+      "name": "% Life Steal",
+      "icon": "/images/games/brotato/icons/ic_681e53e64b.webp",
+      "badge": "Primary",
+      "subtitle": "Primary Character Stat",
+      "summary": "Percentage chance to recover 1 HP when hitting an enemy with a weapon attack (capped per second).",
+      "tags": [
+        "Primary"
+      ],
+      "filterGroup": "Primary"
+    },
+    {
+      "slug": "speed",
+      "name": "% Speed",
+      "icon": "/images/games/brotato/icons/ic_64c3411e3a.webp",
+      "badge": "Primary",
+      "subtitle": "Primary Character Stat",
+      "summary": "Percentage modifier to character movement speed in the arena, bounded by the active Speed cap.",
+      "tags": [
+        "Primary"
+      ],
+      "filterGroup": "Primary"
+    },
+    {
+      "slug": "armor",
+      "name": "Armor",
+      "icon": "/images/games/brotato/icons/ic_51d95a1d0f.webp",
+      "badge": "Primary",
+      "subtitle": "Primary Character Stat",
+      "summary": "Reduces incoming enemy damage using diminishing-returns armor mitigation.",
+      "tags": [
+        "Primary"
+      ],
+      "filterGroup": "Primary"
+    },
+    {
+      "slug": "curse",
+      "name": "Curse",
+      "icon": "/images/games/brotato/icons/ic_a2e1de9ab0.webp",
+      "badge": "Primary",
+      "subtitle": "Primary Character Stat · DLC",
+      "summary": "Abyssal Terrors stat that increases the chance for cursed enemies, cursed items, and cursed weapons to appear.",
+      "tags": [
+        "Primary",
+        "DLC Stat"
+      ],
+      "filterGroup": "Primary"
+    },
+    {
+      "slug": "elemental-damage",
+      "name": "Elemental Damage",
+      "icon": "/images/games/brotato/icons/ic_3859fede33.webp",
+      "badge": "Primary",
+      "subtitle": "Primary Character Stat",
+      "summary": "Flat damage added to Elemental weapons and burn/status effects according to their Elemental scaling coefficient.",
+      "tags": [
+        "Primary"
+      ],
+      "filterGroup": "Primary"
+    },
+    {
+      "slug": "engineering",
+      "name": "Engineering",
+      "icon": "/images/games/brotato/icons/ic_898e100687.webp",
+      "badge": "Primary",
+      "subtitle": "Primary Character Stat",
+      "summary": "Scales turrets, landmines, and other placed structures independently of regular % Damage.",
+      "tags": [
+        "Primary"
+      ],
+      "filterGroup": "Primary"
+    },
+    {
+      "slug": "evolution",
+      "name": "Evolution",
+      "icon": "/images/games/brotato/icons/ic_89067794c0.webp",
+      "badge": "Primary",
+      "subtitle": "Primary Character Stat · DLC",
+      "summary": "Special progression stat tied to Primal Dread evolution items and effects.",
+      "tags": [
+        "Primary",
+        "DLC Stat"
+      ],
+      "filterGroup": "Primary"
+    },
+    {
+      "slug": "harvesting",
+      "name": "Harvesting",
+      "icon": "/images/games/brotato/icons/ic_1dae4bb1c1.webp",
+      "badge": "Primary",
+      "subtitle": "Primary Character Stat",
+      "summary": "Grants materials and XP equal to Harvesting at the end of every wave, and grows by 5% each wave during Waves 1–20.",
+      "tags": [
+        "Primary"
+      ],
+      "filterGroup": "Primary"
+    },
+    {
+      "slug": "hp-regeneration",
+      "name": "HP Regeneration",
+      "icon": "/images/games/brotato/icons/ic_60dca98ad9.webp",
+      "badge": "Primary",
+      "subtitle": "Primary Character Stat",
+      "summary": "Restores 1 HP at decreasing intervals: 5.0s at 1 Regen, 1.8s at 10 Regen, and 1.0s at 20 Regen (no healing at 0 or below).",
+      "tags": [
+        "Primary"
+      ],
+      "filterGroup": "Primary"
+    },
+    {
+      "slug": "luck",
+      "name": "Luck",
+      "icon": "/images/games/brotato/icons/ic_abe13f3455.webp",
+      "badge": "Primary",
+      "subtitle": "Primary Character Stat",
+      "summary": "Increases higher-tier shop odds, consumable drop chance, and loot crate drop rate (with per-wave diminishing crate returns).",
+      "tags": [
+        "Primary"
+      ],
+      "filterGroup": "Primary"
+    },
+    {
+      "slug": "max-hp",
+      "name": "Max HP",
+      "icon": "/images/games/brotato/icons/ic_fc3be5c63e.webp",
+      "badge": "Primary",
+      "subtitle": "Primary Character Stat",
+      "summary": "Increases maximum health pool. Final value scales with Max HP modification bonuses and is bounded by any active HP cap.",
+      "tags": [
+        "Primary"
+      ],
+      "filterGroup": "Primary"
+    },
+    {
+      "slug": "melee-damage",
+      "name": "Melee Damage",
+      "icon": "/images/games/brotato/icons/ic_52dfee3424.webp",
+      "badge": "Primary",
+      "subtitle": "Primary Character Stat",
+      "summary": "Flat damage added to Melee weapons according to each weapon's Melee scaling coefficient.",
+      "tags": [
+        "Primary"
+      ],
+      "filterGroup": "Primary"
+    },
+    {
+      "slug": "range",
+      "name": "Range",
+      "icon": "/images/games/brotato/icons/ic_5381583fc9.webp",
+      "badge": "Primary",
+      "subtitle": "Primary Character Stat",
+      "summary": "Extends targeting and attack distance for Ranged weapons and, at reduced ratio, Melee reach.",
+      "tags": [
+        "Primary"
+      ],
+      "filterGroup": "Primary"
+    },
+    {
+      "slug": "ranged-damage",
+      "name": "Ranged Damage",
+      "icon": "/images/games/brotato/icons/ic_16124139c3.webp",
+      "badge": "Primary",
+      "subtitle": "Primary Character Stat",
+      "summary": "Flat damage added to Ranged weapons according to each weapon's Ranged scaling coefficient.",
+      "tags": [
+        "Primary"
+      ],
+      "filterGroup": "Primary"
+    },
+    {
+      "slug": "crit-damage",
+      "name": "% Crit Damage",
+      "icon": "/images/games/brotato/icons/ic_6cb4da4fd1.webp",
+      "badge": "Secondary",
+      "subtitle": "Secondary Character Stat",
+      "summary": "Secondary modifier increasing the critical hit damage multiplier on top of each weapon's base crit multiplier.",
+      "tags": [
+        "Secondary"
+      ],
+      "filterGroup": "Secondary"
+    }
+  ]
+}

@@ -1,0 +1,166 @@
+{
+  "game": "brotato",
+  "version": "1.2.0.6",
+  "extractedAt": "2026-12-04",
+  "totalCategories": 10,
+  "totalEntries": 820,
+  "groups": [
+    {
+      "id": "combat-arsenal",
+      "label": "Combat & Arsenal"
+    },
+    {
+      "id": "items-progression",
+      "label": "Items & Progression"
+    },
+    {
+      "id": "threats-modes",
+      "label": "Threats & Modes"
+    },
+    {
+      "id": "unlocks-stats",
+      "label": "Unlocks & Stats"
+    }
+  ],
+  "categories": [
+    {
+      "slug": "characters",
+      "label": "Characters",
+      "groupId": "combat-arsenal",
+      "groupLabel": "Combat & Arsenal",
+      "description": "All 74 playable potatoes across Base Game and Abyssal Terrors with starting gear, core modifiers, and build guide links.",
+      "file": "brotato-characters-1.2.0.6.json",
+      "count": 74,
+      "iconCoverage": {
+        "withIcon": 74,
+        "total": 74
+      },
+      "filterLabel": "Filter by pack"
+    },
+    {
+      "slug": "weapons",
+      "label": "Weapons",
+      "groupId": "combat-arsenal",
+      "groupLabel": "Combat & Arsenal",
+      "description": "All 95 playable Melee and Ranged weapons with Tier I–IV damage progression, scaling stats, cooldowns, range, and weapon classes.",
+      "file": "brotato-weapons-1.2.0.6.json",
+      "count": 95,
+      "iconCoverage": {
+        "withIcon": 95,
+        "total": 95
+      },
+      "filterLabel": "Combat type",
+      "sourceFilterLabel": "Weapon class"
+    },
+    {
+      "slug": "weapon-classes",
+      "label": "Weapon Classes",
+      "groupId": "combat-arsenal",
+      "groupLabel": "Combat & Arsenal",
+      "description": "All 17 weapon set bonuses unlocked by equipping 2 to 6 weapons of the same class.",
+      "file": "brotato-weapon-classes-1.2.0.6.json",
+      "count": 17,
+      "iconCoverage": {
+        "withIcon": 17,
+        "total": 17
+      }
+    },
+    {
+      "slug": "items",
+      "label": "Items",
+      "groupId": "items-progression",
+      "groupLabel": "Items & Progression",
+      "description": "All 294 passive items across Tiers I–IV with verified in-game effects, base shop prices, stack limits, and expansion tags.",
+      "file": "brotato-items-1.2.0.6.json",
+      "count": 294,
+      "iconCoverage": {
+        "withIcon": 294,
+        "total": 294
+      },
+      "filterLabel": "Filter by tier",
+      "sourceFilterLabel": "Filter by pack"
+    },
+    {
+      "slug": "upgrades",
+      "label": "Level-Up Upgrades",
+      "groupId": "items-progression",
+      "groupLabel": "Items & Progression",
+      "description": "All 18 between-wave level-up stat upgrade families showing Tier I through Tier IV rolls.",
+      "file": "brotato-upgrades-1.2.0.6.json",
+      "count": 18,
+      "iconCoverage": {
+        "withIcon": 18,
+        "total": 18
+      }
+    },
+    {
+      "slug": "pets",
+      "label": "Pets & Structures",
+      "groupId": "items-progression",
+      "groupLabel": "Items & Progression",
+      "description": "All 13 summoned companions, pets, and deployable structures with verified combat behavior and weapon stats.",
+      "file": "brotato-pets-1.2.0.6.json",
+      "count": 13,
+      "iconCoverage": {
+        "withIcon": 13,
+        "total": 13
+      }
+    },
+    {
+      "slug": "enemies",
+      "label": "Enemies",
+      "groupId": "threats-modes",
+      "groupLabel": "Threats & Modes",
+      "description": "All 123 Standard, Elite, and Boss enemies with combat behaviors, base HP, Wave 20 scaling, damage, and speed.",
+      "file": "brotato-enemies-1.2.0.6.json",
+      "count": 123,
+      "iconCoverage": {
+        "withIcon": 123,
+        "total": 123
+      },
+      "filterLabel": "Threat class",
+      "sourceFilterLabel": "Filter by zone"
+    },
+    {
+      "slug": "difficulties",
+      "label": "Difficulties",
+      "groupId": "threats-modes",
+      "groupLabel": "Threats & Modes",
+      "description": "All 7 playable difficulty settings from Danger 0 through Danger 5 and Nightmare with enemy modifiers.",
+      "file": "brotato-difficulties-1.2.0.6.json",
+      "count": 7,
+      "iconCoverage": {
+        "withIcon": 7,
+        "total": 7
+      }
+    },
+    {
+      "slug": "challenges",
+      "label": "Challenges & Unlocks",
+      "groupId": "unlocks-stats",
+      "groupLabel": "Unlocks & Stats",
+      "description": "All 160 in-game unlock challenges with exact completion requirements and unlocked characters, weapons, or items.",
+      "file": "brotato-challenges-1.2.0.6.json",
+      "count": 160,
+      "iconCoverage": {
+        "withIcon": 160,
+        "total": 160
+      },
+      "filterLabel": "Reward type"
+    },
+    {
+      "slug": "stats",
+      "label": "Core Stats",
+      "groupId": "unlocks-stats",
+      "groupLabel": "Unlocks & Stats",
+      "description": "All 19 localized Primary and Secondary character stats with verified mechanical formulas and cap rules.",
+      "file": "brotato-stats-1.2.0.6.json",
+      "count": 19,
+      "iconCoverage": {
+        "withIcon": 19,
+        "total": 19
+      },
+      "filterLabel": "Stat tier"
+    }
+  ]
+}

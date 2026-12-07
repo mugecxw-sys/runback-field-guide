@@ -1,0 +1,929 @@
+{
+  "game": "brotato",
+  "version": "1.2.0.6",
+  "category": "characters",
+  "label": "Characters",
+  "count": 74,
+  "entities": [
+    {
+      "slug": "apprentice",
+      "name": "Apprentice",
+      "icon": "/images/games/brotato/icons/ic_5fc07611b1.webp",
+      "badge": "Base",
+      "subtitle": "Base Game Character",
+      "summary": "+2 Melee Damage when you level up · +1 Ranged Damage when you level up · +1 Elemental Damage when you level up · +1 Engineering when you level up · -2 Max HP when you level up.",
+      "tags": [
+        "XP Gain"
+      ],
+      "filterGroup": "Base Game"
+    },
+    {
+      "slug": "archaeologist",
+      "name": "Archaeologist",
+      "icon": "/images/games/brotato/icons/ic_3e76355f6c.webp",
+      "badge": "Base",
+      "subtitle": "Base Game Character",
+      "summary": "+4 dig sites appear on the map each wave, stay on one for 5 to 6 seconds to dig up a crate · Gain 75% more materials from recycling crates · +3% XP Gain · +25 pickup range · -50 materials dropped from enemies.",
+      "tags": [
+        "Base Game"
+      ],
+      "filterGroup": "Base Game"
+    },
+    {
+      "slug": "arms-dealer",
+      "name": "Arms Dealer",
+      "icon": "/images/games/brotato/icons/ic_67733345e6.webp",
+      "badge": "Base",
+      "subtitle": "Base Game Character",
+      "summary": "Starts with Dangerous Bunny. -95% Weapon Price · +30 Harvesting · +33% Damage modifications · Shops always sell at least one weapon · All of your weapons are destroyed when entering a shop.",
+      "tags": [
+        "Start: Dangerous Bunny"
+      ],
+      "filterGroup": "Base Game",
+      "actionHref": "/games/brotato/arms-dealer",
+      "actionLabel": "Build guide"
+    },
+    {
+      "slug": "arsonist",
+      "name": "Arsonist",
+      "icon": "/images/games/brotato/icons/ic_ce790b0a00.webp",
+      "badge": "Base",
+      "subtitle": "Base Game Character",
+      "summary": "+5% Speed · -100% Melee Damage modifications · -100% Ranged Damage modifications · -100% Engineering modifications.",
+      "tags": [
+        "Elemental Damage"
+      ],
+      "filterGroup": "Base Game"
+    },
+    {
+      "slug": "artificer",
+      "name": "Artificer",
+      "icon": "/images/games/brotato/icons/ic_c174dd4436.webp",
+      "badge": "Base",
+      "subtitle": "Base Game Character",
+      "summary": "+175% Explosion Damage · +4% Explosion Size · -100% Damage · -50% Armor modifications.",
+      "tags": [
+        "Base Game"
+      ],
+      "filterGroup": "Base Game"
+    },
+    {
+      "slug": "baby",
+      "name": "Baby",
+      "icon": "/images/games/brotato/icons/ic_402cedd383.webp",
+      "badge": "Base",
+      "subtitle": "Base Game Character",
+      "summary": "+12 Harvesting · -20% Item Price · You gain a weapon slot when you level up instead of a stat upgrade (max: +24) · You start with one weapon slot · Shops always sell at least one weapon.",
+      "tags": [
+        "XP Gain"
+      ],
+      "filterGroup": "Base Game"
+    },
+    {
+      "slug": "beast-master",
+      "name": "Beast Master",
+      "icon": "/images/games/brotato/icons/ic_a509927c0b.webp",
+      "badge": "Base",
+      "subtitle": "Base Game Character",
+      "summary": "Starts with Lootworm, Ratzilla. You can’t equip weapons · +2% Speed · Pet damage also scales with Melee Damage, Ranged Damage, Elemental Damage, and Engineering · +10 Luck.",
+      "tags": [
+        "Start: Lootworm"
+      ],
+      "filterGroup": "Base Game"
+    },
+    {
+      "slug": "brawler",
+      "name": "Brawler",
+      "icon": "/images/games/brotato/icons/ic_702fb57874.webp",
+      "badge": "Base",
+      "subtitle": "Base Game Character",
+      "summary": "Choose +1% additional starting weapon · +15% Dodge · -50 Range · -50 Ranged Damage.",
+      "tags": [
+        "Melee Damage"
+      ],
+      "filterGroup": "Base Game"
+    },
+    {
+      "slug": "buccaneer",
+      "name": "Buccaneer",
+      "icon": "/images/games/brotato/icons/ic_ddfe81ecbd.webp",
+      "badge": "DLC",
+      "subtitle": "Abyssal Terrors Character",
+      "summary": "Picked up materials have 100% value · Picking up a material resets the cooldown of all your weapons · -100% Attack Speed · -50 materials dropped from enemies.",
+      "tags": [
+        "Abyssal Terrors"
+      ],
+      "filterGroup": "Abyssal Terrors"
+    },
+    {
+      "slug": "builder",
+      "name": "Builder",
+      "icon": "/images/games/brotato/icons/ic_2e33426341.webp",
+      "badge": "DLC",
+      "subtitle": "Abyssal Terrors Character",
+      "summary": "Starts with Builder's Turret. +50% Engineering modifications · +20 Harvesting · You can't have structures · -30 pickup range · -75% Damage modifications.",
+      "tags": [
+        "Start: Builder's Turret",
+        "Engineering"
+      ],
+      "filterGroup": "Abyssal Terrors"
+    },
+    {
+      "slug": "bull",
+      "name": "Bull",
+      "icon": "/images/games/brotato/icons/ic_390eca228a.webp",
+      "badge": "Base",
+      "subtitle": "Base Game Character",
+      "summary": "+20 Max HP · +15 HP Regeneration · +10 Armor · +50% HP Regeneration modifications · You explode for 30 (+300% Melee Damage, +300% Ranged Damage, +300% Elemental Damage) damage when you take damage.",
+      "tags": [
+        "Armor",
+        "HP Regeneration"
+      ],
+      "filterGroup": "Base Game"
+    },
+    {
+      "slug": "captain",
+      "name": "Captain",
+      "icon": "/images/games/brotato/icons/ic_173bdf68f6.webp",
+      "badge": "DLC",
+      "subtitle": "Abyssal Terrors Character",
+      "summary": "+60% XP Gain · +100% stats gained from level upgrades · +2% Enemy Health at the end of a wave · +2% Enemy Damage at the end of a wave.",
+      "tags": [
+        "XP Gain"
+      ],
+      "filterGroup": "Abyssal Terrors"
+    },
+    {
+      "slug": "caveman",
+      "name": "Caveman",
+      "icon": "/images/games/brotato/icons/ic_0845f1ab30.webp",
+      "badge": "Base",
+      "subtitle": "Base Game Character",
+      "summary": "There is a permanent obscuring fog increasing each wave · You can burn your weapons to increase the visibility of the obscuring fog · You can't equip ranged weapons · Burning weapon gives bonus damage on primitive weapons based on tiers [1,2,4,8].",
+      "tags": [
+        "Base Game"
+      ],
+      "filterGroup": "Base Game"
+    },
+    {
+      "slug": "chef",
+      "name": "Chef",
+      "icon": "/images/games/brotato/icons/ic_e9f568b4ef.webp",
+      "badge": "DLC",
+      "subtitle": "Abyssal Terrors Character",
+      "summary": "Starts with Scared Sausage. +35 Luck · +200% damage from non elemental sources against burning targets · +100% Enemy Health · -75% Elemental Damage modifications.",
+      "tags": [
+        "Start: Scared Sausage"
+      ],
+      "filterGroup": "Abyssal Terrors"
+    },
+    {
+      "slug": "chunky",
+      "name": "Chunky",
+      "icon": "/images/games/brotato/icons/ic_460bd8fd98.webp",
+      "badge": "Base",
+      "subtitle": "Base Game Character",
+      "summary": "+25% Max HP modifications · +1% Damage · +3 HP recovered from consumables · -100% Life Steal · -50% HP Regeneration modifications.",
+      "tags": [
+        "Max HP"
+      ],
+      "filterGroup": "Base Game"
+    },
+    {
+      "slug": "crazy",
+      "name": "Crazy",
+      "icon": "/images/games/brotato/icons/ic_5d51874b11.webp",
+      "badge": "Base",
+      "subtitle": "Base Game Character",
+      "summary": "+25% Attack Speed · Choose +1% additional starting weapon · -30% Dodge · -10 Engineering · -10 Ranged Damage.",
+      "tags": [
+        "Crit Chance",
+        "Melee Damage"
+      ],
+      "filterGroup": "Base Game"
+    },
+    {
+      "slug": "creature",
+      "name": "Creature",
+      "icon": "/images/games/brotato/icons/ic_ab8905d76e.webp",
+      "badge": "DLC",
+      "subtitle": "Abyssal Terrors Character",
+      "summary": "Weapon and pet damage additionally scales with +35 Curse · +1 Curse when you level up · -10 Range at the end of a wave · -5% XP Gain at the end of a wave.",
+      "tags": [
+        "Curse",
+        "XP Gain"
+      ],
+      "filterGroup": "Abyssal Terrors"
+    },
+    {
+      "slug": "cryptid",
+      "name": "Cryptid",
+      "icon": "/images/games/brotato/icons/ic_f9741e8f23.webp",
+      "badge": "Base",
+      "subtitle": "Base Game Character",
+      "summary": "More trees spawn · Gain 12 material and XP for every living tree at the end of a wave · +3 HP Regeneration · Dodge is capped at +70 · +3% Attack Speed until the end of the wave when you dodge an attack.",
+      "tags": [
+        "Dodge"
+      ],
+      "filterGroup": "Base Game"
+    },
+    {
+      "slug": "curious",
+      "name": "Curious",
+      "icon": "/images/games/brotato/icons/ic_3ca8d6d5fa.webp",
+      "badge": "DLC",
+      "subtitle": "Abyssal Terrors Character",
+      "summary": "Starts with Spyglass. +2% additional loot aliens appear every wave · All future loot aliens become stronger when you kill a loot alien · +2% XP Gain · -10% Damage · +25% Enemy Health.",
+      "tags": [
+        "Start: Spyglass",
+        "Luck"
+      ],
+      "filterGroup": "Abyssal Terrors"
+    },
+    {
+      "slug": "cyborg",
+      "name": "Cyborg",
+      "icon": "/images/games/brotato/icons/ic_05c0fe749f.webp",
+      "badge": "Base",
+      "subtitle": "Base Game Character",
+      "summary": "Starts with Minigun. +200% Ranged Damage modifications · 100% of Ranged Damage converts into Engineering halfway through a wave (1 Ranged Damage = 2 Engineering) · -75% Engineering modifications · -100% Melee Damage modifications · -100% Elemental Damage modifications.",
+      "tags": [
+        "Start: Minigun",
+        "Ranged Damage"
+      ],
+      "filterGroup": "Base Game",
+      "actionHref": "/games/brotato/cyborg",
+      "actionLabel": "Build guide"
+    },
+    {
+      "slug": "demon",
+      "name": "Demon",
+      "icon": "/images/games/brotato/icons/ic_59bf59a2a9.webp",
+      "badge": "Base",
+      "subtitle": "Base Game Character",
+      "summary": "50% of materials are converted into Max HP at the end of a wave (13 materials = +1 Max HP) · You buy items using Max HP instead of materials.",
+      "tags": [
+        "Base Game"
+      ],
+      "filterGroup": "Base Game"
+    },
+    {
+      "slug": "diver",
+      "name": "Diver",
+      "icon": "/images/games/brotato/icons/ic_974eae2a87.webp",
+      "badge": "DLC",
+      "subtitle": "Abyssal Terrors Character",
+      "summary": "Starts with Harpoon Gun. +25% Crit Chance modifications · +1 HP Regeneration · -100 Ranged Damage · +200% Enemy Health.",
+      "tags": [
+        "Start: Harpoon Gun",
+        "Crit Chance",
+        "Melee Damage"
+      ],
+      "filterGroup": "Abyssal Terrors"
+    },
+    {
+      "slug": "doctor",
+      "name": "Doctor",
+      "icon": "/images/games/brotato/icons/ic_391e70e044.webp",
+      "badge": "Base",
+      "subtitle": "Base Game Character",
+      "summary": "+5 HP Regeneration · +5 Harvesting · +100% HP Regeneration modifications · -100% Attack Speed · -50% Armor modifications.",
+      "tags": [
+        "HP Regeneration"
+      ],
+      "filterGroup": "Base Game"
+    },
+    {
+      "slug": "droid",
+      "name": "Droid",
+      "icon": "/images/games/brotato/icons/ic_bfc76ef186.webp",
+      "badge": "Base",
+      "subtitle": "Base Game Character",
+      "summary": "Damage taken removes materials instead of HP. You die when you run out of materials · Can only evolve on the Mecha side · ++1 mecha part when you level up · +6% Enemy Damage when you level up · No upgrade when leveling up.",
+      "tags": [
+        "Base Game"
+      ],
+      "filterGroup": "Base Game"
+    },
+    {
+      "slug": "druid",
+      "name": "Druid",
+      "icon": "/images/games/brotato/icons/ic_92c7bc7d10.webp",
+      "badge": "DLC",
+      "subtitle": "Abyssal Terrors Character",
+      "summary": "+5 Max HP · +15 Luck · Enemies have a higher chance of dropping fruits · +33 of fruits are poisoned and hurt you (ignores Dodge and Armor) · -100 HP Regeneration.",
+      "tags": [
+        "Luck"
+      ],
+      "filterGroup": "Abyssal Terrors"
+    },
+    {
+      "slug": "dwarf",
+      "name": "Dwarf",
+      "icon": "/images/games/brotato/icons/ic_8ddafa172d.webp",
+      "badge": "DLC",
+      "subtitle": "Abyssal Terrors Character",
+      "summary": "+1 Melee Damage · You can't equip ranged weapons · -20% Dodge · -100% Attack Speed · -50% Attack Speed modifications.",
+      "tags": [
+        "Engineering"
+      ],
+      "filterGroup": "Abyssal Terrors"
+    },
+    {
+      "slug": "engineer",
+      "name": "Engineer",
+      "icon": "/images/games/brotato/icons/ic_7688aa8340.webp",
+      "badge": "Base",
+      "subtitle": "Base Game Character",
+      "summary": "+10 Engineering · +25% Engineering modifications · Choose +1% additional starting weapon · Structures spawn close to each other · -50% Damage modifications.",
+      "tags": [
+        "Engineering"
+      ],
+      "filterGroup": "Base Game"
+    },
+    {
+      "slug": "entrepreneur",
+      "name": "Entrepreneur",
+      "icon": "/images/games/brotato/icons/ic_5698540df2.webp",
+      "badge": "Base",
+      "subtitle": "Base Game Character",
+      "summary": "-25% Item Price · +50% Harvesting modifications · Gain 25% more materials from recycling items · -100 of your materials at the start of waves.",
+      "tags": [
+        "Harvesting"
+      ],
+      "filterGroup": "Base Game"
+    },
+    {
+      "slug": "explorer",
+      "name": "Explorer",
+      "icon": "/images/games/brotato/icons/ic_89d2c6a88f.webp",
+      "badge": "Base",
+      "subtitle": "Base Game Character",
+      "summary": "Starts with Lumberjack Shirt. More trees spawn · +10% Speed · +50 pickup range · -50 materials dropped from enemies · +10% Enemy Speed.",
+      "tags": [
+        "Start: Lumberjack Shirt",
+        "Speed"
+      ],
+      "filterGroup": "Base Game"
+    },
+    {
+      "slug": "farmer",
+      "name": "Farmer",
+      "icon": "/images/games/brotato/icons/ic_5c06e3e4e6.webp",
+      "badge": "Base",
+      "subtitle": "Base Game Character",
+      "summary": "Starts with Garden. +20 Harvesting · Harvesting increases by an additional 3% at the end of a wave · +1 Harvesting when picking up a consumable while at maximum health · -50 materials dropped.",
+      "tags": [
+        "Start: Garden",
+        "Harvesting"
+      ],
+      "filterGroup": "Base Game"
+    },
+    {
+      "slug": "fisherman",
+      "name": "Fisherman",
+      "icon": "/images/games/brotato/icons/ic_ef7cdd1f7a.webp",
+      "badge": "Base",
+      "subtitle": "Base Game Character",
+      "summary": "+5 Max HP · +20 Harvesting · Shops always sell a +1 · +2 Harvesting · Baits make some special enemies spawn throughout all future waves.",
+      "tags": [
+        "Base Game"
+      ],
+      "filterGroup": "Base Game"
+    },
+    {
+      "slug": "gangster",
+      "name": "Gangster",
+      "icon": "/images/games/brotato/icons/ic_d8e0be2930.webp",
+      "badge": "DLC",
+      "subtitle": "Abyssal Terrors Character",
+      "summary": "Can steal +1 item per shop · Stealing from the shop can spawn an elite · All future elites and bosses become stronger when you kill an elite or a boss · +20% Item Price · Can't lock items.",
+      "tags": [
+        "Abyssal Terrors"
+      ],
+      "filterGroup": "Abyssal Terrors"
+    },
+    {
+      "slug": "generalist",
+      "name": "Generalist",
+      "icon": "/images/games/brotato/icons/ic_9e434d6336.webp",
+      "badge": "Base",
+      "subtitle": "Base Game Character",
+      "summary": "+2 Melee Damage · +1 Ranged Damage · You can only equip +3 melee weapons and +3 ranged weapons at a time.",
+      "tags": [
+        "Melee Damage",
+        "Ranged Damage"
+      ],
+      "filterGroup": "Base Game"
+    },
+    {
+      "slug": "ghost",
+      "name": "Ghost",
+      "icon": "/images/games/brotato/icons/ic_89139979ef.webp",
+      "badge": "Base",
+      "subtitle": "Base Game Character",
+      "summary": "+30% Dodge · Dodge is capped at +90 · -100 Armor.",
+      "tags": [
+        "Dodge"
+      ],
+      "filterGroup": "Base Game"
+    },
+    {
+      "slug": "gladiator",
+      "name": "Gladiator",
+      "icon": "/images/games/brotato/icons/ic_0e20df2e21.webp",
+      "badge": "Base",
+      "subtitle": "Base Game Character",
+      "summary": "+20% Attack Speed for every different weapon you have · +5 Melee Damage · You can't equip ranged weapons · -40% Attack Speed · -30 Luck.",
+      "tags": [
+        "Melee Damage"
+      ],
+      "filterGroup": "Base Game"
+    },
+    {
+      "slug": "glutton",
+      "name": "Glutton",
+      "icon": "/images/games/brotato/icons/ic_fde2227bd5.webp",
+      "badge": "Base",
+      "subtitle": "Base Game Character",
+      "summary": "+50 Luck · +1% Explosion Damage when picking up a consumable while at maximum health · Consumables have a 100% chance to explode for 10 (+500% Melee Damage) damage when picked up · +25% Item Price · -25% XP Gain.",
+      "tags": [
+        "Melee Damage"
+      ],
+      "filterGroup": "Base Game"
+    },
+    {
+      "slug": "golem",
+      "name": "Golem",
+      "icon": "/images/games/brotato/icons/ic_3b90548fde.webp",
+      "badge": "Base",
+      "subtitle": "Base Game Character",
+      "summary": "+20 Max HP · +33% Max HP modifications · +33% Armor modifications · +40% Attack Speed when you have less than 50% health · +20% Speed when you have less than 50% health.",
+      "tags": [
+        "Max HP",
+        "Armor"
+      ],
+      "filterGroup": "Base Game",
+      "actionHref": "/games/brotato/golem",
+      "actionLabel": "Build guide"
+    },
+    {
+      "slug": "hiker",
+      "name": "Hiker",
+      "icon": "/images/games/brotato/icons/ic_ccdeb1caa9.webp",
+      "badge": "DLC",
+      "subtitle": "Abyssal Terrors Character",
+      "summary": "Earn +6 materials per 5 steps during a wave · +1 Max HP per 5 steps during a wave · +10% Speed modifications · -50 materials dropped.",
+      "tags": [
+        "Speed"
+      ],
+      "filterGroup": "Abyssal Terrors"
+    },
+    {
+      "slug": "hunter",
+      "name": "Hunter",
+      "icon": "/images/games/brotato/icons/ic_70b1ee2476.webp",
+      "badge": "Base",
+      "subtitle": "Base Game Character",
+      "summary": "+100 Range · +1% Damage · +25% Crit Chance modifications · -100% Harvesting modifications · -33% Max HP modifications.",
+      "tags": [
+        "Range",
+        "Crit Chance"
+      ],
+      "filterGroup": "Base Game"
+    },
+    {
+      "slug": "jack",
+      "name": "Jack",
+      "icon": "/images/games/brotato/icons/ic_935baec22a.webp",
+      "badge": "Base",
+      "subtitle": "Base Game Character",
+      "summary": "+125% damage against bosses and elites · +200 materials dropped · +175% Enemy Health · +35% Enemy Damage.",
+      "tags": [
+        "Base Game"
+      ],
+      "filterGroup": "Base Game"
+    },
+    {
+      "slug": "king",
+      "name": "King",
+      "icon": "/images/games/brotato/icons/ic_9ff4c6d8c6.webp",
+      "badge": "Base",
+      "subtitle": "Base Game Character",
+      "summary": "+50 Luck · +5 Max HP · -2 Max HP.",
+      "tags": [
+        "Base Game"
+      ],
+      "filterGroup": "Base Game"
+    },
+    {
+      "slug": "knight",
+      "name": "Knight",
+      "icon": "/images/games/brotato/icons/ic_70e13c0ca0.webp",
+      "badge": "Base",
+      "subtitle": "Base Game Character",
+      "summary": "+2 Melee Damage · +3 Armor · You can't equip ranged weapons · You can only equip tier +1 weapons or above · -50% Attack Speed modifications.",
+      "tags": [
+        "Armor"
+      ],
+      "filterGroup": "Base Game"
+    },
+    {
+      "slug": "lich",
+      "name": "Lich",
+      "icon": "/images/games/brotato/icons/ic_ebc4ae0f84.webp",
+      "badge": "Base",
+      "subtitle": "Base Game Character",
+      "summary": "+10 HP Regeneration · +10% Life Steal · 100% chance to deal 1 (+100% Max HP) damage to a random enemy when you heal · -50% Damage modifications.",
+      "tags": [
+        "Max HP",
+        "HP Regeneration"
+      ],
+      "filterGroup": "Base Game",
+      "actionHref": "/games/brotato/lich",
+      "actionLabel": "Build guide"
+    },
+    {
+      "slug": "loud",
+      "name": "Loud",
+      "icon": "/images/games/brotato/icons/ic_972378f157.webp",
+      "badge": "Base",
+      "subtitle": "Base Game Character",
+      "summary": "+30% Damage · -3 Harvesting at the end of a wave.",
+      "tags": [
+        "Base Game"
+      ],
+      "filterGroup": "Base Game"
+    },
+    {
+      "slug": "lucky",
+      "name": "Lucky",
+      "icon": "/images/games/brotato/icons/ic_8b231c35d8.webp",
+      "badge": "Base",
+      "subtitle": "Base Game Character",
+      "summary": "+100 Luck · +25% Luck modifications · 75% chance to deal 1 (+15% Luck) damage to a random enemy when you pick up a material · -60% Attack Speed · -50% XP Gain.",
+      "tags": [
+        "Luck"
+      ],
+      "filterGroup": "Base Game"
+    },
+    {
+      "slug": "mad-scientist",
+      "name": "Mad Scientist",
+      "icon": "/images/games/brotato/icons/ic_4c068758e6.webp",
+      "badge": "Base",
+      "subtitle": "Base Game Character",
+      "summary": "Every Evolution change counts as positive and feeds both the Mecha and the Mutant side. Enemies can evolve into either camp with equal chance · +2 Evolution at the end of a wave · -5% XP Gain at the end of a wave.",
+      "tags": [
+        "Base Game"
+      ],
+      "filterGroup": "Base Game"
+    },
+    {
+      "slug": "mage",
+      "name": "Mage",
+      "icon": "/images/games/brotato/icons/ic_0d9ebcc97a.webp",
+      "badge": "Base",
+      "subtitle": "Base Game Character",
+      "summary": "Starts with Scared Sausage, Snake. +25% Elemental Damage modifications · -100% Melee Damage modifications · -100% Ranged Damage modifications · -50% Engineering modifications.",
+      "tags": [
+        "Start: Scared Sausage",
+        "Elemental Damage"
+      ],
+      "filterGroup": "Base Game",
+      "actionHref": "/games/brotato/mage",
+      "actionLabel": "Build guide"
+    },
+    {
+      "slug": "masochist",
+      "name": "Masochist",
+      "icon": "/images/games/brotato/icons/ic_9158830198.webp",
+      "badge": "Base",
+      "subtitle": "Base Game Character",
+      "summary": "+5% Damage when you take damage until the end of the wave · +10 Max HP · +20 HP Regeneration · +8 Armor · -100% Damage.",
+      "tags": [
+        "Max HP",
+        "Armor"
+      ],
+      "filterGroup": "Base Game"
+    },
+    {
+      "slug": "multitasker",
+      "name": "Multitasker",
+      "icon": "/images/games/brotato/icons/ic_970f609a1c.webp",
+      "badge": "Base",
+      "subtitle": "Base Game Character",
+      "summary": "+20% Damage · You can equip up to +12 weapons at a time.",
+      "tags": [
+        "Base Game"
+      ],
+      "filterGroup": "Base Game"
+    },
+    {
+      "slug": "mutant",
+      "name": "Mutant",
+      "icon": "/images/games/brotato/icons/ic_54b46493a1.webp",
+      "badge": "Base",
+      "subtitle": "Base Game Character",
+      "summary": "+50% Item Price.",
+      "tags": [
+        "XP Gain"
+      ],
+      "filterGroup": "Base Game"
+    },
+    {
+      "slug": "ogre",
+      "name": "Ogre",
+      "icon": "/images/games/brotato/icons/ic_2f4bf442c2.webp",
+      "badge": "DLC",
+      "subtitle": "Abyssal Terrors Character",
+      "summary": "Enemies taking double their max health as damage explode for 10 (+50% Max HP, +-50% Attack Speed) damage · +10 Melee Damage · You can't equip ranged weapons · -50% Attack Speed · -10% Speed.",
+      "tags": [
+        "Max HP",
+        "Melee Damage"
+      ],
+      "filterGroup": "Abyssal Terrors"
+    },
+    {
+      "slug": "old",
+      "name": "Old",
+      "icon": "/images/games/brotato/icons/ic_efeeb782c5.webp",
+      "badge": "Base",
+      "subtitle": "Base Game Character",
+      "summary": "-25% Enemy Speed · +10 Harvesting · -10% Speed.",
+      "tags": [
+        "Base Game"
+      ],
+      "filterGroup": "Base Game"
+    },
+    {
+      "slug": "one-armed",
+      "name": "One-Armed",
+      "icon": "/images/games/brotato/icons/ic_29141d4e78.webp",
+      "badge": "Base",
+      "subtitle": "Base Game Character",
+      "summary": "+200% Attack Speed · +100% Damage modifications · You can only equip one weapon at a time · Your weapon has +3 set bonus for its weapon category.",
+      "tags": [
+        "Damage"
+      ],
+      "filterGroup": "Base Game"
+    },
+    {
+      "slug": "pacifist",
+      "name": "Pacifist",
+      "icon": "/images/games/brotato/icons/ic_44d903dd37.webp",
+      "badge": "Base",
+      "subtitle": "Base Game Character",
+      "summary": "Starts with Lumberjack Shirt. Gain 65 material and XP for every living enemy at the end of a wave · -100% Damage · -100 Engineering.",
+      "tags": [
+        "Start: Lumberjack Shirt",
+        "Max HP",
+        "HP Regeneration"
+      ],
+      "filterGroup": "Base Game"
+    },
+    {
+      "slug": "poacher",
+      "name": "Poacher",
+      "icon": "/images/games/brotato/icons/ic_22b95009b2.webp",
+      "badge": "Base",
+      "subtitle": "Base Game Character",
+      "summary": "-50%% materials dropped by enemies killed inside the hunting area.",
+      "tags": [
+        "Base Game"
+      ],
+      "filterGroup": "Base Game"
+    },
+    {
+      "slug": "ranger",
+      "name": "Ranger",
+      "icon": "/images/games/brotato/icons/ic_a52a07db6a.webp",
+      "badge": "Base",
+      "subtitle": "Base Game Character",
+      "summary": "+50 Range · Choose +1% additional starting weapon · +50% Ranged Damage modifications · You can't equip melee weapons · -25% Max HP modifications.",
+      "tags": [
+        "Ranged Damage",
+        "Range"
+      ],
+      "filterGroup": "Base Game"
+    },
+    {
+      "slug": "renegade",
+      "name": "Renegade",
+      "icon": "/images/games/brotato/icons/ic_66ea4bd835.webp",
+      "badge": "Base",
+      "subtitle": "Base Game Character",
+      "summary": "+2 projectiles · Projectiles pierce through +1% additional target · +10% Damage · You can't equip melee weapons · -400% Damage.",
+      "tags": [
+        "Base Game"
+      ],
+      "filterGroup": "Base Game"
+    },
+    {
+      "slug": "romantic",
+      "name": "Romantic",
+      "icon": "/images/games/brotato/icons/ic_452bb9cdb8.webp",
+      "badge": "DLC",
+      "subtitle": "Abyssal Terrors Character",
+      "summary": "-3% Damage · -1 Armor · +1 Curse at the end of a wave.",
+      "tags": [
+        "Abyssal Terrors"
+      ],
+      "filterGroup": "Abyssal Terrors"
+    },
+    {
+      "slug": "sailor",
+      "name": "Sailor",
+      "icon": "/images/games/brotato/icons/ic_8469f06d3c.webp",
+      "badge": "DLC",
+      "subtitle": "Abyssal Terrors Character",
+      "summary": "+25 Curse · -25% Damage · You can only equip tier +1 weapons or above · Dodge is capped at +20 · -100% Harvesting modifications.",
+      "tags": [
+        "Curse"
+      ],
+      "filterGroup": "Abyssal Terrors"
+    },
+    {
+      "slug": "saver",
+      "name": "Saver",
+      "icon": "/images/games/brotato/icons/ic_e66a471acf.webp",
+      "badge": "Base",
+      "subtitle": "Base Game Character",
+      "summary": "Starts with Piggy Bank. +15 Harvesting · +1% Damage · +50% Item Price.",
+      "tags": [
+        "Start: Piggy Bank"
+      ],
+      "filterGroup": "Base Game"
+    },
+    {
+      "slug": "sick",
+      "name": "Sick",
+      "icon": "/images/games/brotato/icons/ic_04e4c6dbb6.webp",
+      "badge": "Base",
+      "subtitle": "Base Game Character",
+      "summary": "+12 Max HP · +25% Life Steal · You take +1% damage per second (does not give invulnerability time) · -100 HP Regeneration.",
+      "tags": [
+        "Life Steal"
+      ],
+      "filterGroup": "Base Game"
+    },
+    {
+      "slug": "soldier",
+      "name": "Soldier",
+      "icon": "/images/games/brotato/icons/ic_bcf181f9df.webp",
+      "badge": "Base",
+      "subtitle": "Base Game Character",
+      "summary": "+50% Damage · +50% Attack Speed · +10% Speed · +200 pickup range · +15 Knockback.",
+      "tags": [
+        "Base Game"
+      ],
+      "filterGroup": "Base Game"
+    },
+    {
+      "slug": "speedy",
+      "name": "Speedy",
+      "icon": "/images/games/brotato/icons/ic_18a233f389.webp",
+      "badge": "Base",
+      "subtitle": "Base Game Character",
+      "summary": "+30% Speed · +1 Melee Damage · -100 Armor while standing still · -3 Armor.",
+      "tags": [
+        "Speed"
+      ],
+      "filterGroup": "Base Game"
+    },
+    {
+      "slug": "streamer",
+      "name": "Streamer",
+      "icon": "/images/games/brotato/icons/ic_b0533c86fa.webp",
+      "badge": "Base",
+      "subtitle": "Base Game Character",
+      "summary": "+40% Damage while moving · +40% Attack Speed while moving · +2 Armor · -50 materials dropped · -1% Damage.",
+      "tags": [
+        "Base Game"
+      ],
+      "filterGroup": "Base Game"
+    },
+    {
+      "slug": "survivor",
+      "name": "Survivor",
+      "icon": "/images/games/brotato/icons/ic_a146e57c4d.webp",
+      "badge": "Base",
+      "subtitle": "Base Game Character",
+      "summary": "Crate loot gives weapon · No weapon in the shop · You can equip up to +8 weapons at a time · More trees spawn · +25% chance to find crates.",
+      "tags": [
+        "Base Game"
+      ],
+      "filterGroup": "Base Game"
+    },
+    {
+      "slug": "technomage",
+      "name": "Technomage",
+      "icon": "/images/games/brotato/icons/ic_38140f4ebb.webp",
+      "badge": "Base",
+      "subtitle": "Base Game Character",
+      "summary": "Starts with 2x Turret. +5% Structure Attack Speed · +2 Elemental Damage · -100% Melee Damage modifications · -100% Ranged Damage modifications.",
+      "tags": [
+        "Start: 2x Turret",
+        "Elemental Damage",
+        "Engineering"
+      ],
+      "filterGroup": "Base Game"
+    },
+    {
+      "slug": "time-shifter",
+      "name": "Time Shifter",
+      "icon": "/images/games/brotato/icons/ic_d520cee79f.webp",
+      "badge": "Base",
+      "subtitle": "Base Game Character",
+      "summary": "You can shift time when you take damage · Some waves come out of order (the first and final waves never move) · +5% Speed · -100% Dodge modifications · -50% HP Regeneration modifications.",
+      "tags": [
+        "Speed"
+      ],
+      "filterGroup": "Base Game"
+    },
+    {
+      "slug": "vagabond",
+      "name": "Vagabond",
+      "icon": "/images/games/brotato/icons/ic_b9f5f8dadf.webp",
+      "badge": "Base",
+      "subtitle": "Base Game Character",
+      "summary": "Equipped weapons always contribute to the class bonuses of other equipped weapons · You can't equip two of the same weapon at the same time · -5 Armor · -5% Dodge · -50% Luck modifications.",
+      "tags": [
+        "Base Game"
+      ],
+      "filterGroup": "Base Game"
+    },
+    {
+      "slug": "vampire",
+      "name": "Vampire",
+      "icon": "/images/games/brotato/icons/ic_b48cd2cc74.webp",
+      "badge": "Base",
+      "subtitle": "Base Game Character",
+      "summary": "+2% Damage · +1% Life Steal · +1 Armor · -60% Damage · -100 HP Regeneration.",
+      "tags": [
+        "Life Steal"
+      ],
+      "filterGroup": "Base Game"
+    },
+    {
+      "slug": "variant",
+      "name": "Variant",
+      "icon": "/images/games/brotato/icons/ic_3c875b0b18.webp",
+      "badge": "Base",
+      "subtitle": "Base Game Character",
+      "summary": "-25% XP Gain · Can only evolve on the Mutant side · Automatically mutate once at the end of each wave · +25% chance for an item to mutate when you equip it.",
+      "tags": [
+        "Base Game"
+      ],
+      "filterGroup": "Base Game"
+    },
+    {
+      "slug": "veteran",
+      "name": "Veteran",
+      "icon": "/images/games/brotato/icons/ic_a79f945c6d.webp",
+      "badge": "Base",
+      "subtitle": "Base Game Character",
+      "summary": "+1% Damage · +2 Horde waves every 10 waves · HP is not restored between waves · -100 HP Regeneration · -100% Life Steal.",
+      "tags": [
+        "Base Game"
+      ],
+      "filterGroup": "Base Game"
+    },
+    {
+      "slug": "well-rounded",
+      "name": "Well-Rounded",
+      "icon": "/images/games/brotato/icons/ic_3c7b744008.webp",
+      "badge": "Base",
+      "subtitle": "Base Game Character",
+      "summary": "+5 Max HP · +5% Speed · +8 Harvesting.",
+      "tags": [
+        "Base Game"
+      ],
+      "filterGroup": "Base Game"
+    },
+    {
+      "slug": "wildling",
+      "name": "Wildling",
+      "icon": "/images/games/brotato/icons/ic_75f4bcdffa.webp",
+      "badge": "Base",
+      "subtitle": "Base Game Character",
+      "summary": "Choose +1% additional starting weapon · You can’t equip weapons above tier +1.",
+      "tags": [
+        "Base Game"
+      ],
+      "filterGroup": "Base Game"
+    },
+    {
+      "slug": "wounded",
+      "name": "Wounded",
+      "icon": "/images/games/brotato/icons/ic_e1796c11ac.webp",
+      "badge": "Base",
+      "subtitle": "Base Game Character",
+      "summary": "Starts with Tardigrade. This character dies in One Hit · +5% Speed · +8 Harvesting · Shop items and crates are cleared of items focusing on Max HP, HP Regeneration, % Life Steal and Armor.",
+      "tags": [
+        "Start: Tardigrade"
+      ],
+      "filterGroup": "Base Game"
+    }
+  ]
+}

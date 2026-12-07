@@ -46,9 +46,9 @@ export const metadata: Metadata = {
 };
 
 function Inline({ text }: { text: string }) {
-  const parts = text.split(/(\*\*[^*]+\*\*|\[[^\]]+\]\([^\)]+\))/g);
+  const parts = text.split(/(\*\*[^*]+\*\*|\[[^\]]+\]\([^)]+\))/g);
   return parts.map((part, index) => {
-    const link = part.match(/^\[([^\]]+)\]\(([^\)]+)\)$/);
+    const link = part.match(/^\[([^\]]+)\]\(([^)]+)\)$/);
     if (link) {
       return (
         <a key={index} href={link[2]} className="text-[var(--orange-hover)] underline underline-offset-4">
@@ -92,13 +92,14 @@ function MarkdownBody() {
       index += 1;
       continue;
     }
-    const image = line.match(/^!\[([^\]]+)\]\(([^\)]+)\)$/);
+    const image = line.match(/^!\[([^\]]+)\]\(([^)]+)\)$/);
     if (image) {
       const asset = images[image[2] as keyof typeof images];
       const caption = lines[index + 2]?.match(/^\*(.+)\*$/)?.[1];
       if (asset) {
         blocks.push(
           <figure key={index} className="mt-6">
+            {/* oxlint-disable-next-line next/no-img-element */}
             <img src={'/images/brotato/mage/' + image[2]} alt={asset.alt} width={asset.width} height={asset.height} loading="lazy" decoding="async" className="h-auto w-full rounded-xl" />
             {caption && <figcaption className="mt-3 text-sm leading-6 text-[var(--muted)]">{caption}</figcaption>}
           </figure>,

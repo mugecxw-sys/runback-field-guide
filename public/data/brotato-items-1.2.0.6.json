@@ -1,0 +1,4555 @@
+{
+  "game": "brotato",
+  "version": "1.2.0.6",
+  "category": "items",
+  "label": "Items",
+  "count": 294,
+  "entities": [
+    {
+      "slug": "acid",
+      "name": "Acid",
+      "icon": "/images/games/brotato/icons/ic_7233c6a675.webp",
+      "badge": "Uncommon",
+      "subtitle": "Tier II · Uncommon · 65 mat",
+      "summary": "+8 Max HP · -2% Dodge · -2 Knockback. Base cost 65 mat.",
+      "tags": [
+        "Base Game"
+      ],
+      "filterGroup": "Uncommon",
+      "sources": [
+        "Base Game"
+      ]
+    },
+    {
+      "slug": "adrenaline",
+      "name": "Adrenaline",
+      "icon": "/images/games/brotato/icons/ic_85ca954e33.webp",
+      "badge": "Rare",
+      "subtitle": "Tier III · Rare · 60 mat",
+      "summary": "+5% Dodge · 50% chance to heal 1 HP when dodging an attack. Base cost 60 mat · Limit 1.",
+      "tags": [
+        "Base Game",
+        "Max 1"
+      ],
+      "filterGroup": "Rare",
+      "sources": [
+        "Base Game"
+      ]
+    },
+    {
+      "slug": "alien-baby",
+      "name": "Alien Baby",
+      "icon": "/images/games/brotato/icons/ic_befbc13cc4.webp",
+      "badge": "Rare",
+      "subtitle": "Tier III · Rare · 80 mat",
+      "summary": "+15 Max HP · +10% Enemy Health. Base cost 80 mat.",
+      "tags": [
+        "Base Game"
+      ],
+      "filterGroup": "Rare",
+      "sources": [
+        "Base Game"
+      ]
+    },
+    {
+      "slug": "alien-eyes",
+      "name": "Alien Eyes",
+      "icon": "/images/games/brotato/icons/ic_7621329fa8.webp",
+      "badge": "Uncommon",
+      "subtitle": "Tier II · Uncommon · 50 mat",
+      "summary": "Shoots 6 alien eyes around you every 3 seconds dealing 1 (+50% Max HP) damage each. Base cost 50 mat.",
+      "tags": [
+        "Base Game"
+      ],
+      "filterGroup": "Uncommon",
+      "sources": [
+        "Base Game"
+      ]
+    },
+    {
+      "slug": "alien-magic",
+      "name": "Alien Magic",
+      "icon": "/images/games/brotato/icons/ic_4f4cb5c3af.webp",
+      "badge": "Rare",
+      "subtitle": "Tier III · Rare · 85 mat",
+      "summary": "+8 Max HP · +3 HP Regeneration · -8 Luck. Base cost 85 mat.",
+      "tags": [
+        "Base Game"
+      ],
+      "filterGroup": "Rare",
+      "sources": [
+        "Base Game"
+      ]
+    },
+    {
+      "slug": "alien-tongue",
+      "name": "Alien Tongue",
+      "icon": "/images/games/brotato/icons/ic_f52732e7c8.webp",
+      "badge": "Common",
+      "subtitle": "Tier I · Common · 25 mat",
+      "summary": "+30 pickup range · +1 Knockback. Base cost 25 mat.",
+      "tags": [
+        "Base Game"
+      ],
+      "filterGroup": "Common",
+      "sources": [
+        "Base Game"
+      ]
+    },
+    {
+      "slug": "alien-worm",
+      "name": "Alien Worm",
+      "icon": "/images/games/brotato/icons/ic_bebb710f50.webp",
+      "badge": "Common",
+      "subtitle": "Tier I · Common · 15 mat",
+      "summary": "+3 Max HP · +2 HP Regeneration · -1 HP recovered from consumables. Base cost 15 mat.",
+      "tags": [
+        "Base Game"
+      ],
+      "filterGroup": "Common",
+      "sources": [
+        "Base Game"
+      ]
+    },
+    {
+      "slug": "alloy",
+      "name": "Alloy",
+      "icon": "/images/games/brotato/icons/ic_fc8ddd2279.webp",
+      "badge": "Rare",
+      "subtitle": "Tier III · Rare · 80 mat",
+      "summary": "+3 Melee Damage · +3 Ranged Damage · +3 Elemental Damage · +3 Engineering · +5% Crit Chance. Base cost 80 mat.",
+      "tags": [
+        "Base Game"
+      ],
+      "filterGroup": "Rare",
+      "sources": [
+        "Base Game"
+      ]
+    },
+    {
+      "slug": "ammosaurus",
+      "name": "Ammosaurus",
+      "icon": "/images/games/brotato/icons/ic_1ad9e34195.webp",
+      "badge": "Rare",
+      "subtitle": "Tier III · Rare · 90 mat",
+      "summary": "Spawns an Ammosaurus pet wielding a copy of your best weapon. Base cost 90 mat · Special / non-shop.",
+      "tags": [
+        "Primal Dread",
+        "Special"
+      ],
+      "filterGroup": "Rare",
+      "sources": [
+        "Primal Dread"
+      ]
+    },
+    {
+      "slug": "anvil",
+      "name": "Anvil",
+      "icon": "/images/games/brotato/icons/ic_f94796b90c.webp",
+      "badge": "Legendary",
+      "subtitle": "Tier IV · Legendary · 120 mat",
+      "summary": "A random weapon is upgraded when entering a shop. If you have no weapon to upgrade, you gain +2 Armor instead. Base cost 120 mat · Limit 1.",
+      "tags": [
+        "Base Game",
+        "Max 1"
+      ],
+      "filterGroup": "Legendary",
+      "sources": [
+        "Base Game"
+      ]
+    },
+    {
+      "slug": "ashes",
+      "name": "Ashes",
+      "icon": "/images/games/brotato/icons/ic_b4658d480b.webp",
+      "badge": "Legendary",
+      "subtitle": "Tier IV · Legendary · 100 mat",
+      "summary": "+20% Damage · +20% Attack Speed · +100 Range · -1 Armor at the end of a wave. Base cost 100 mat.",
+      "tags": [
+        "Abyssal Terrors"
+      ],
+      "filterGroup": "Legendary",
+      "sources": [
+        "Abyssal Terrors"
+      ]
+    },
+    {
+      "slug": "axolotl",
+      "name": "Axolotl",
+      "icon": "/images/games/brotato/icons/ic_e9a3107db1.webp",
+      "badge": "Legendary",
+      "subtitle": "Tier IV · Legendary · 130 mat",
+      "summary": "Swaps your highest and lowest positive primary stats when picked up. Base cost 130 mat · Limit 1.",
+      "tags": [
+        "Abyssal Terrors",
+        "Max 1"
+      ],
+      "filterGroup": "Legendary",
+      "sources": [
+        "Abyssal Terrors"
+      ]
+    },
+    {
+      "slug": "baby-elephant",
+      "name": "Baby Elephant",
+      "icon": "/images/games/brotato/icons/ic_97c5913289.webp",
+      "badge": "Common",
+      "subtitle": "Tier I · Common · 22 mat",
+      "summary": "25% chance to deal 1 (+25% Luck) damage to a random enemy when you pick up a material. Base cost 22 mat.",
+      "tags": [
+        "Base Game"
+      ],
+      "filterGroup": "Common",
+      "sources": [
+        "Base Game"
+      ]
+    },
+    {
+      "slug": "baby-gecko",
+      "name": "Baby Gecko",
+      "icon": "/images/games/brotato/icons/ic_7c5ec13126.webp",
+      "badge": "Common",
+      "subtitle": "Tier I · Common · 18 mat",
+      "summary": "+10 Range · +25% chance to instantly attract a material when it’s dropped. Base cost 18 mat · Limit 4.",
+      "tags": [
+        "Base Game",
+        "Max 4"
+      ],
+      "filterGroup": "Common",
+      "sources": [
+        "Base Game"
+      ]
+    },
+    {
+      "slug": "baby-squid",
+      "name": "Baby Squid",
+      "icon": "/images/games/brotato/icons/ic_f444e64ca6.webp",
+      "badge": "Uncommon",
+      "subtitle": "Tier II · Uncommon · 55 mat",
+      "summary": "+1 HP Regeneration when you level up · -3% Attack Speed. Base cost 55 mat.",
+      "tags": [
+        "Abyssal Terrors"
+      ],
+      "filterGroup": "Uncommon",
+      "sources": [
+        "Abyssal Terrors"
+      ]
+    },
+    {
+      "slug": "baby-with-a-beard",
+      "name": "Baby with a Beard",
+      "icon": "/images/games/brotato/icons/ic_aa3b96c132.webp",
+      "badge": "Rare",
+      "subtitle": "Tier III · Rare · 100 mat",
+      "summary": "One bullet dealing 1 (+100% Ranged Damage) damage is fired from an enemy corpse when they die · -50 Range. Base cost 100 mat.",
+      "tags": [
+        "Base Game"
+      ],
+      "filterGroup": "Rare",
+      "sources": [
+        "Base Game"
+      ]
+    },
+    {
+      "slug": "bag",
+      "name": "Bag",
+      "icon": "/images/games/brotato/icons/ic_31a4e7d5bd.webp",
+      "badge": "Common",
+      "subtitle": "Tier I · Common · 15 mat",
+      "summary": "+15 materials when you pick up a crate · -1% Speed. Base cost 15 mat · Limit 3.",
+      "tags": [
+        "Base Game",
+        "Max 3"
+      ],
+      "filterGroup": "Common",
+      "sources": [
+        "Base Game"
+      ]
+    },
+    {
+      "slug": "bait",
+      "name": "Bait",
+      "icon": "/images/games/brotato/icons/ic_ffcf8c3bd7.webp",
+      "badge": "Uncommon",
+      "subtitle": "Tier II · Uncommon · 25 mat",
+      "summary": "+8% Damage · Special enemies appear at the beginning of the next wave. Base cost 25 mat.",
+      "tags": [
+        "Base Game"
+      ],
+      "filterGroup": "Uncommon",
+      "sources": [
+        "Base Game"
+      ]
+    },
+    {
+      "slug": "ball-and-chain",
+      "name": "Ball and Chain",
+      "icon": "/images/games/brotato/icons/ic_fc9f5494dc.webp",
+      "badge": "Rare",
+      "subtitle": "Tier III · Rare · 75 mat",
+      "summary": "+15% Damage · +3 Armor · +5 Knockback · -3% Speed · Weapons have a minimum cooldown of +45 seconds between attacks. Base cost 75 mat · Limit 1.",
+      "tags": [
+        "Base Game",
+        "Max 1"
+      ],
+      "filterGroup": "Rare",
+      "sources": [
+        "Base Game"
+      ]
+    },
+    {
+      "slug": "bandana",
+      "name": "Bandana",
+      "icon": "/images/games/brotato/icons/ic_b85909b72b.webp",
+      "badge": "Rare",
+      "subtitle": "Tier III · Rare · 75 mat",
+      "summary": "Projectiles pierce through +1% additional target · -10% Damage. Base cost 75 mat.",
+      "tags": [
+        "Base Game"
+      ],
+      "filterGroup": "Rare",
+      "sources": [
+        "Base Game"
+      ]
+    },
+    {
+      "slug": "banner",
+      "name": "Banner",
+      "icon": "/images/games/brotato/icons/ic_370b95f5fd.webp",
+      "badge": "Uncommon",
+      "subtitle": "Tier II · Uncommon · 55 mat",
+      "summary": "+20 Range · +10% Attack Speed · -5 Knockback. Base cost 55 mat.",
+      "tags": [
+        "Base Game"
+      ],
+      "filterGroup": "Uncommon",
+      "sources": [
+        "Base Game"
+      ]
+    },
+    {
+      "slug": "barnacle",
+      "name": "Barnacle",
+      "icon": "/images/games/brotato/icons/ic_2c88273056.webp",
+      "badge": "Rare",
+      "subtitle": "Tier III · Rare · 80 mat",
+      "summary": "+35% stats gained from level upgrades · +1 Curse when you level up. Base cost 80 mat · Limit 1.",
+      "tags": [
+        "Abyssal Terrors",
+        "Max 1"
+      ],
+      "filterGroup": "Rare",
+      "sources": [
+        "Abyssal Terrors"
+      ]
+    },
+    {
+      "slug": "barricade",
+      "name": "Barricade",
+      "icon": "/images/games/brotato/icons/ic_3d8a9d84e8.webp",
+      "badge": "Rare",
+      "subtitle": "Tier III · Rare · 75 mat",
+      "summary": "+3 Knockback · +8 Armor while standing still · -5% Speed. Base cost 75 mat.",
+      "tags": [
+        "Base Game"
+      ],
+      "filterGroup": "Rare",
+      "sources": [
+        "Base Game"
+      ]
+    },
+    {
+      "slug": "bat",
+      "name": "Bat",
+      "icon": "/images/games/brotato/icons/ic_6e48146848.webp",
+      "badge": "Common",
+      "subtitle": "Tier I · Common · 20 mat",
+      "summary": "+2% Life Steal · -2 Harvesting. Base cost 20 mat.",
+      "tags": [
+        "Base Game"
+      ],
+      "filterGroup": "Common",
+      "sources": [
+        "Base Game"
+      ]
+    },
+    {
+      "slug": "bean-teacher",
+      "name": "Bean Teacher",
+      "icon": "/images/games/brotato/icons/ic_e63bdd79ac.webp",
+      "badge": "Rare",
+      "subtitle": "Tier III · Rare · 70 mat",
+      "summary": "+50% XP Gain · -2% Life Steal. Base cost 70 mat.",
+      "tags": [
+        "Base Game"
+      ],
+      "filterGroup": "Rare",
+      "sources": [
+        "Base Game"
+      ]
+    },
+    {
+      "slug": "beanie",
+      "name": "Beanie",
+      "icon": "/images/games/brotato/icons/ic_79e4042f6b.webp",
+      "badge": "Common",
+      "subtitle": "Tier I · Common · 20 mat",
+      "summary": "+4% Speed · -6 Range. Base cost 20 mat.",
+      "tags": [
+        "Base Game"
+      ],
+      "filterGroup": "Common",
+      "sources": [
+        "Base Game"
+      ]
+    },
+    {
+      "slug": "big-arms",
+      "name": "Big Arms",
+      "icon": "/images/games/brotato/icons/ic_030c998bac.webp",
+      "badge": "Legendary",
+      "subtitle": "Tier IV · Legendary · 105 mat",
+      "summary": "+12 Melee Damage · +6 Ranged Damage · +3 Knockback · -3% Attack Speed · -3% Speed. Base cost 105 mat.",
+      "tags": [
+        "Base Game"
+      ],
+      "filterGroup": "Legendary",
+      "sources": [
+        "Base Game"
+      ]
+    },
+    {
+      "slug": "black-belt",
+      "name": "Black Belt",
+      "icon": "/images/games/brotato/icons/ic_46e98bad9a.webp",
+      "badge": "Uncommon",
+      "subtitle": "Tier II · Uncommon · 50 mat",
+      "summary": "+25% XP Gain · +3 Melee Damage · +3 Knockback · -8 Luck. Base cost 50 mat.",
+      "tags": [
+        "Base Game"
+      ],
+      "filterGroup": "Uncommon",
+      "sources": [
+        "Base Game"
+      ]
+    },
+    {
+      "slug": "black-flag",
+      "name": "Black Flag",
+      "icon": "/images/games/brotato/icons/ic_d3f5072acb.webp",
+      "badge": "Rare",
+      "subtitle": "Tier III · Rare · 60 mat",
+      "summary": "+1 material when you kill a cursed enemy · +10% Enemy Health · +10% Enemy Damage · +5 Curse. Base cost 60 mat · Limit 1.",
+      "tags": [
+        "Abyssal Terrors",
+        "Max 1"
+      ],
+      "filterGroup": "Rare",
+      "sources": [
+        "Abyssal Terrors"
+      ]
+    },
+    {
+      "slug": "blazemander",
+      "name": "Blazemander",
+      "icon": "/images/games/brotato/icons/ic_1131916ecc.webp",
+      "badge": "Uncommon",
+      "subtitle": "Tier II · Uncommon · 40 mat",
+      "summary": "Spawns a Blazemander pet that deals 1 (+1% Elemental Damage) damage. Every 4 seconds, it shoots burning projectiles in all directions, each dealing 1 (+1% Elemental Damage) damage. Enemies hit by any of these attacks take 3x5 (+50% Elemental Damage) burning damage. Base cost 40 mat.",
+      "tags": [
+        "Paws & Claws"
+      ],
+      "filterGroup": "Uncommon",
+      "sources": [
+        "Paws & Claws"
+      ]
+    },
+    {
+      "slug": "bleeding-turret",
+      "name": "Bleeding Turret",
+      "icon": "/images/games/brotato/icons/ic_04f42fb871.webp",
+      "badge": "Common",
+      "subtitle": "Tier I · Common · 16 mat",
+      "summary": "Spawns a turret that shoots bullets dealing 8 (+80% Engineering) damage. Enemies hit take 10% more damage for 5 seconds (max 30%). Base cost 16 mat.",
+      "tags": [
+        "Primal Dread"
+      ],
+      "filterGroup": "Common",
+      "sources": [
+        "Primal Dread"
+      ]
+    },
+    {
+      "slug": "blindfold",
+      "name": "Blindfold",
+      "icon": "/images/games/brotato/icons/ic_96137295be.webp",
+      "badge": "Uncommon",
+      "subtitle": "Tier II · Uncommon · 45 mat",
+      "summary": "+5% Crit Chance · +5% Dodge · -15 Range. Base cost 45 mat.",
+      "tags": [
+        "Base Game"
+      ],
+      "filterGroup": "Uncommon",
+      "sources": [
+        "Base Game"
+      ]
+    },
+    {
+      "slug": "blood-donation",
+      "name": "Blood Donation",
+      "icon": "/images/games/brotato/icons/ic_ce4798092f.webp",
+      "badge": "Rare",
+      "subtitle": "Tier III · Rare · 50 mat",
+      "summary": "+40 Harvesting · You take +1% damage per second (does not give invulnerability time). Base cost 50 mat.",
+      "tags": [
+        "Base Game"
+      ],
+      "filterGroup": "Rare",
+      "sources": [
+        "Base Game"
+      ]
+    },
+    {
+      "slug": "blood-leech",
+      "name": "Blood Leech",
+      "icon": "/images/games/brotato/icons/ic_a80b30d515.webp",
+      "badge": "Uncommon",
+      "subtitle": "Tier II · Uncommon · 45 mat",
+      "summary": "+2% Life Steal · +2 HP Regeneration · -3 Harvesting. Base cost 45 mat.",
+      "tags": [
+        "Base Game"
+      ],
+      "filterGroup": "Uncommon",
+      "sources": [
+        "Base Game"
+      ]
+    },
+    {
+      "slug": "bloody-hand",
+      "name": "Bloody Hand",
+      "icon": "/images/games/brotato/icons/ic_173e9d059b.webp",
+      "badge": "Legendary",
+      "subtitle": "Tier IV · Legendary · 110 mat",
+      "summary": "+10% Life Steal · +2% Damage · You take +1% damage per second (does not give invulnerability time). Base cost 110 mat · Limit 1.",
+      "tags": [
+        "Base Game",
+        "Max 1"
+      ],
+      "filterGroup": "Legendary",
+      "sources": [
+        "Base Game"
+      ]
+    },
+    {
+      "slug": "boiling-water",
+      "name": "Boiling Water",
+      "icon": "/images/games/brotato/icons/ic_0c699d132b.webp",
+      "badge": "Common",
+      "subtitle": "Tier I · Common · 30 mat",
+      "summary": "+2 Elemental Damage · -1 Max HP. Base cost 30 mat.",
+      "tags": [
+        "Base Game"
+      ],
+      "filterGroup": "Common",
+      "sources": [
+        "Base Game"
+      ]
+    },
+    {
+      "slug": "bone-dice",
+      "name": "Bone Dice",
+      "icon": "/images/games/brotato/icons/ic_dc72a8d2ba.webp",
+      "badge": "Uncommon",
+      "subtitle": "Tier II · Uncommon · 30 mat",
+      "summary": "50% chance to get +1% Damage when rerolling in the shop · 10% chance to get -1 Max HP when rerolling in the shop. Base cost 30 mat · Limit 2.",
+      "tags": [
+        "Abyssal Terrors",
+        "Max 2"
+      ],
+      "filterGroup": "Uncommon",
+      "sources": [
+        "Abyssal Terrors"
+      ]
+    },
+    {
+      "slug": "bonk-dog",
+      "name": "Bonk Dog",
+      "icon": "/images/games/brotato/icons/ic_43ac389a3e.webp",
+      "badge": "Uncommon",
+      "subtitle": "Tier II · Uncommon · 40 mat",
+      "summary": "Spawns a Bonk Dog pet that deals 10 (+60% Melee Damage) damage. Every 5 seconds, it performs a dash attack that deals 8 (+40% Melee Damage) explosive damage in an area. Base cost 40 mat.",
+      "tags": [
+        "Paws & Claws"
+      ],
+      "filterGroup": "Uncommon",
+      "sources": [
+        "Paws & Claws"
+      ]
+    },
+    {
+      "slug": "book",
+      "name": "Book",
+      "icon": "/images/games/brotato/icons/ic_db494bf758.webp",
+      "badge": "Common",
+      "subtitle": "Tier I · Common · 15 mat",
+      "summary": "+2 Engineering · +1 Elemental Damage · -1 Luck. Base cost 15 mat.",
+      "tags": [
+        "Base Game"
+      ],
+      "filterGroup": "Common",
+      "sources": [
+        "Base Game"
+      ]
+    },
+    {
+      "slug": "boosted-mitosis",
+      "name": "Boosted Mitosis",
+      "icon": "/images/games/brotato/icons/ic_276e54a474.webp",
+      "badge": "Uncommon",
+      "subtitle": "Tier II · Uncommon · 30 mat",
+      "summary": "+50% chance for mutated enemies to drop a mutation fruit · -1 Armor · -3 Evolution. Base cost 30 mat · Limit 1.",
+      "tags": [
+        "Primal Dread",
+        "Max 1"
+      ],
+      "filterGroup": "Uncommon",
+      "sources": [
+        "Primal Dread"
+      ]
+    },
+    {
+      "slug": "bot-o-mine",
+      "name": "Bot-O-Mine",
+      "icon": "/images/games/brotato/icons/ic_d7fc5e3355.webp",
+      "badge": "Uncommon",
+      "subtitle": "Tier II · Uncommon · 55 mat",
+      "summary": "Spawns a Bot-O-Mine structure that shoots bullets dealing 10 (+100% Engineering) damage. It also spawns a landmine every 12 seconds dealing 10 (+100% Engineering) damage in an area. Base cost 55 mat.",
+      "tags": [
+        "Paws & Claws"
+      ],
+      "filterGroup": "Uncommon",
+      "sources": [
+        "Paws & Claws"
+      ]
+    },
+    {
+      "slug": "bowler-hat",
+      "name": "Bowler Hat",
+      "icon": "/images/games/brotato/icons/ic_f8ac7880e2.webp",
+      "badge": "Rare",
+      "subtitle": "Tier III · Rare · 75 mat",
+      "summary": "+15 Luck · +18 Harvesting · -5% Attack Speed · -3% Crit Chance. Base cost 75 mat.",
+      "tags": [
+        "Base Game"
+      ],
+      "filterGroup": "Rare",
+      "sources": [
+        "Base Game"
+      ]
+    },
+    {
+      "slug": "boxing-glove",
+      "name": "Boxing Glove",
+      "icon": "/images/games/brotato/icons/ic_387c8f276c.webp",
+      "badge": "Common",
+      "subtitle": "Tier I · Common · 18 mat",
+      "summary": "+1 Melee Damage · +3 Knockback. Base cost 18 mat.",
+      "tags": [
+        "Base Game"
+      ],
+      "filterGroup": "Common",
+      "sources": [
+        "Base Game"
+      ]
+    },
+    {
+      "slug": "broken-hourglass",
+      "name": "Broken Hourglass",
+      "icon": "/images/games/brotato/icons/ic_31308ee693.webp",
+      "badge": "Legendary",
+      "subtitle": "Tier IV · Legendary · 1 mat",
+      "summary": "This hourglass broke after resetting the wave counter, also losing all its effects. · Start the next wave with 1 HP. Base cost 1 mat · Special / non-shop.",
+      "tags": [
+        "New Dawn",
+        "Special"
+      ],
+      "filterGroup": "Legendary",
+      "sources": [
+        "New Dawn"
+      ]
+    },
+    {
+      "slug": "broken-mirror",
+      "name": "Broken Mirror",
+      "icon": "/images/games/brotato/icons/ic_7e29e5bee2.webp",
+      "badge": "Rare",
+      "subtitle": "Tier III · Rare · 1 mat",
+      "summary": "This mirror duplicated an item. Base cost 1 mat · Special / non-shop.",
+      "tags": [
+        "Abyssal Terrors",
+        "Special"
+      ],
+      "filterGroup": "Rare",
+      "sources": [
+        "Abyssal Terrors"
+      ]
+    },
+    {
+      "slug": "broken-mouth",
+      "name": "Broken Mouth",
+      "icon": "/images/games/brotato/icons/ic_12a0d050fb.webp",
+      "badge": "Common",
+      "subtitle": "Tier I · Common · 25 mat",
+      "summary": "+5 Max HP · -1 HP Regeneration. Base cost 25 mat.",
+      "tags": [
+        "Base Game"
+      ],
+      "filterGroup": "Common",
+      "sources": [
+        "Base Game"
+      ]
+    },
+    {
+      "slug": "builder-s-turret-i",
+      "name": "Builder's Turret I",
+      "icon": "/images/games/brotato/icons/ic_2ed0ca74ad.webp",
+      "badge": "Common",
+      "subtitle": "Tier I · Common · 1 mat",
+      "summary": "+1 Engineering. Base cost 1 mat · Limit 1 · Special / non-shop.",
+      "tags": [
+        "Abyssal Terrors",
+        "Max 1",
+        "Special"
+      ],
+      "filterGroup": "Common",
+      "sources": [
+        "Abyssal Terrors"
+      ]
+    },
+    {
+      "slug": "builder-s-turret-ii",
+      "name": "Builder's Turret II",
+      "icon": "/images/games/brotato/icons/ic_2a97bbe0d5.webp",
+      "badge": "Uncommon",
+      "subtitle": "Tier II · Uncommon · 1 mat",
+      "summary": "+1 Engineering · +1 projectile. Base cost 1 mat · Limit 1 · Special / non-shop.",
+      "tags": [
+        "Abyssal Terrors",
+        "Max 1",
+        "Special"
+      ],
+      "filterGroup": "Uncommon",
+      "sources": [
+        "Abyssal Terrors"
+      ]
+    },
+    {
+      "slug": "builder-s-turret-iii",
+      "name": "Builder's Turret III",
+      "icon": "/images/games/brotato/icons/ic_998fe82f68.webp",
+      "badge": "Rare",
+      "subtitle": "Tier III · Rare · 1 mat",
+      "summary": "+1 Engineering · +2 projectiles. Base cost 1 mat · Limit 1 · Special / non-shop.",
+      "tags": [
+        "Abyssal Terrors",
+        "Max 1",
+        "Special"
+      ],
+      "filterGroup": "Rare",
+      "sources": [
+        "Abyssal Terrors"
+      ]
+    },
+    {
+      "slug": "builder-s-turret-iv",
+      "name": "Builder's Turret IV",
+      "icon": "/images/games/brotato/icons/ic_8e40609d94.webp",
+      "badge": "Legendary",
+      "subtitle": "Tier IV · Legendary · 1 mat",
+      "summary": "+1 Engineering · +3 projectiles. Base cost 1 mat · Limit 1 · Special / non-shop.",
+      "tags": [
+        "Abyssal Terrors",
+        "Max 1",
+        "Special"
+      ],
+      "filterGroup": "Legendary",
+      "sources": [
+        "Abyssal Terrors"
+      ]
+    },
+    {
+      "slug": "butterfly",
+      "name": "Butterfly",
+      "icon": "/images/games/brotato/icons/ic_edf9b64e90.webp",
+      "badge": "Common",
+      "subtitle": "Tier I · Common · 30 mat",
+      "summary": "+2% Life Steal · -1 Elemental Damage. Base cost 30 mat.",
+      "tags": [
+        "Base Game"
+      ],
+      "filterGroup": "Common",
+      "sources": [
+        "Base Game"
+      ]
+    },
+    {
+      "slug": "cake",
+      "name": "Cake",
+      "icon": "/images/games/brotato/icons/ic_1ecdc5b7d1.webp",
+      "badge": "Common",
+      "subtitle": "Tier I · Common · 15 mat",
+      "summary": "+3 Max HP · -1% Damage. Base cost 15 mat.",
+      "tags": [
+        "Base Game"
+      ],
+      "filterGroup": "Common",
+      "sources": [
+        "Base Game"
+      ]
+    },
+    {
+      "slug": "campfire",
+      "name": "Campfire",
+      "icon": "/images/games/brotato/icons/ic_c6e4e1a536.webp",
+      "badge": "Uncommon",
+      "subtitle": "Tier II · Uncommon · 40 mat",
+      "summary": "+2 Elemental Damage · +2 HP Regeneration · -2% Speed · Fog visibility increases by +50. Base cost 40 mat.",
+      "tags": [
+        "Base Game"
+      ],
+      "filterGroup": "Uncommon",
+      "sources": [
+        "Base Game"
+      ]
+    },
+    {
+      "slug": "candle",
+      "name": "Candle",
+      "icon": "/images/games/brotato/icons/ic_769d1a7776.webp",
+      "badge": "Rare",
+      "subtitle": "Tier III · Rare · 65 mat",
+      "summary": "+4 Elemental Damage · +1 HP Regeneration · -5% Damage · Fog visibility increases by +25. Base cost 65 mat · Limit 1.",
+      "tags": [
+        "Base Game",
+        "Max 1"
+      ],
+      "filterGroup": "Rare",
+      "sources": [
+        "Base Game"
+      ]
+    },
+    {
+      "slug": "candy-bag",
+      "name": "Candy Bag",
+      "icon": "/images/games/brotato/icons/ic_3c2ef651ba.webp",
+      "badge": "Rare",
+      "subtitle": "Tier III · Rare · 70 mat",
+      "summary": "Each wave grants +8 points randomly split between your primary stats · Each wave, +10% chance to spawn an additional elite. Base cost 70 mat · Limit 1.",
+      "tags": [
+        "New Dawn",
+        "Max 1"
+      ],
+      "filterGroup": "Rare",
+      "sources": [
+        "New Dawn"
+      ]
+    },
+    {
+      "slug": "cape",
+      "name": "Cape",
+      "icon": "/images/games/brotato/icons/ic_b93ca9cbfb.webp",
+      "badge": "Legendary",
+      "subtitle": "Tier IV · Legendary · 110 mat",
+      "summary": "+5% Life Steal · +20% Dodge · -2 Melee Damage · -2 Ranged Damage · -2 Elemental Damage. Base cost 110 mat.",
+      "tags": [
+        "Base Game"
+      ],
+      "filterGroup": "Legendary",
+      "sources": [
+        "Base Game"
+      ]
+    },
+    {
+      "slug": "catling-gun",
+      "name": "Catling Gun",
+      "icon": "/images/games/brotato/icons/ic_afa9cbe848.webp",
+      "badge": "Uncommon",
+      "subtitle": "Tier II · Uncommon · 34 mat",
+      "summary": "Spawns a Catling Gun pet that shoots bullets dealing 10 (+60% Ranged Damage) damage. Its attack speed increases when the player or pets stay close. Base cost 34 mat.",
+      "tags": [
+        "Paws & Claws"
+      ],
+      "filterGroup": "Uncommon",
+      "sources": [
+        "Paws & Claws"
+      ]
+    },
+    {
+      "slug": "cauldron",
+      "name": "Cauldron",
+      "icon": "/images/games/brotato/icons/ic_e430fde1c8.webp",
+      "badge": "Uncommon",
+      "subtitle": "Tier II · Uncommon · 35 mat",
+      "summary": "+50 pickup range · -2 HP Regeneration. Base cost 35 mat · Limit 1.",
+      "tags": [
+        "Abyssal Terrors",
+        "Max 1"
+      ],
+      "filterGroup": "Uncommon",
+      "sources": [
+        "Abyssal Terrors"
+      ]
+    },
+    {
+      "slug": "celery-tea",
+      "name": "Celery Tea",
+      "icon": "/images/games/brotato/icons/ic_502fd6ebb6.webp",
+      "badge": "Uncommon",
+      "subtitle": "Tier II · Uncommon · 35 mat",
+      "summary": "+5% XP Gain at the end of a wave · +50% XP Gain during the next wave · +100% Enemy Health during the next wave. Base cost 35 mat.",
+      "tags": [
+        "Base Game"
+      ],
+      "filterGroup": "Uncommon",
+      "sources": [
+        "Base Game"
+      ]
+    },
+    {
+      "slug": "chameleon",
+      "name": "Chameleon",
+      "icon": "/images/games/brotato/icons/ic_0ccbbc96c3.webp",
+      "badge": "Rare",
+      "subtitle": "Tier III · Rare · 70 mat",
+      "summary": "+3% Dodge · +20% Dodge while standing still · -4% Damage. Base cost 70 mat.",
+      "tags": [
+        "Base Game"
+      ],
+      "filterGroup": "Rare",
+      "sources": [
+        "Base Game"
+      ]
+    },
+    {
+      "slug": "charcoal",
+      "name": "Charcoal",
+      "icon": "/images/games/brotato/icons/ic_d0c21e73e1.webp",
+      "badge": "Common",
+      "subtitle": "Tier I · Common · 20 mat",
+      "summary": "+1 Elemental Damage · +2 Melee Damage · -2 Harvesting. Base cost 20 mat.",
+      "tags": [
+        "Base Game"
+      ],
+      "filterGroup": "Common",
+      "sources": [
+        "Base Game"
+      ]
+    },
+    {
+      "slug": "chimera-cells",
+      "name": "Chimera Cells",
+      "icon": "/images/games/brotato/icons/ic_d72765243e.webp",
+      "badge": "Uncommon",
+      "subtitle": "Tier II · Uncommon · 30 mat",
+      "summary": "+15% chance for an item to mutate when you equip it. Base cost 30 mat · Limit 4.",
+      "tags": [
+        "Primal Dread",
+        "Max 4"
+      ],
+      "filterGroup": "Uncommon",
+      "sources": [
+        "Primal Dread"
+      ]
+    },
+    {
+      "slug": "claw-tree",
+      "name": "Claw Tree",
+      "icon": "/images/games/brotato/icons/ic_856a1692df.webp",
+      "badge": "Common",
+      "subtitle": "Tier I · Common · 20 mat",
+      "summary": "+1 Melee Damage · +3% Crit Chance · -1 Max HP. Base cost 20 mat.",
+      "tags": [
+        "Base Game"
+      ],
+      "filterGroup": "Common",
+      "sources": [
+        "Base Game"
+      ]
+    },
+    {
+      "slug": "clockwork-wasp",
+      "name": "Clockwork Wasp",
+      "icon": "/images/games/brotato/icons/ic_be67589234.webp",
+      "badge": "Uncommon",
+      "subtitle": "Tier II · Uncommon · 45 mat",
+      "summary": "+10% Structure Attack Speed · +5% Speed. Base cost 45 mat.",
+      "tags": [
+        "Base Game"
+      ],
+      "filterGroup": "Uncommon",
+      "sources": [
+        "Base Game"
+      ]
+    },
+    {
+      "slug": "clover",
+      "name": "Clover",
+      "icon": "/images/games/brotato/icons/ic_53cb5e7613.webp",
+      "badge": "Rare",
+      "subtitle": "Tier III · Rare · 65 mat",
+      "summary": "+20 Luck · +6% Dodge · -2% Life Steal. Base cost 65 mat.",
+      "tags": [
+        "Base Game"
+      ],
+      "filterGroup": "Rare",
+      "sources": [
+        "Base Game"
+      ]
+    },
+    {
+      "slug": "coffee",
+      "name": "Coffee",
+      "icon": "/images/games/brotato/icons/ic_8483ae0614.webp",
+      "badge": "Common",
+      "subtitle": "Tier I · Common · 20 mat",
+      "summary": "+10% Attack Speed · -2% Damage. Base cost 20 mat.",
+      "tags": [
+        "Base Game"
+      ],
+      "filterGroup": "Common",
+      "sources": [
+        "Base Game"
+      ]
+    },
+    {
+      "slug": "cog",
+      "name": "Cog",
+      "icon": "/images/games/brotato/icons/ic_60d6caa804.webp",
+      "badge": "Uncommon",
+      "subtitle": "Tier II · Uncommon · 35 mat",
+      "summary": "+4 Engineering · +1 Knockback · -4% Damage. Base cost 35 mat.",
+      "tags": [
+        "Base Game"
+      ],
+      "filterGroup": "Uncommon",
+      "sources": [
+        "Base Game"
+      ]
+    },
+    {
+      "slug": "coil",
+      "name": "Coil",
+      "icon": "/images/games/brotato/icons/ic_dc9d214f1c.webp",
+      "badge": "Rare",
+      "subtitle": "Tier III · Rare · 70 mat",
+      "summary": "+5 Knockback · +1% Damage. Base cost 70 mat · Limit 3.",
+      "tags": [
+        "Base Game",
+        "Max 3"
+      ],
+      "filterGroup": "Rare",
+      "sources": [
+        "Base Game"
+      ]
+    },
+    {
+      "slug": "community-support",
+      "name": "Community Support",
+      "icon": "/images/games/brotato/icons/ic_3c27a57843.webp",
+      "badge": "Rare",
+      "subtitle": "Tier III · Rare · 75 mat",
+      "summary": "+1% Attack Speed · -2 Armor. Base cost 75 mat · Limit 1.",
+      "tags": [
+        "Base Game",
+        "Max 1"
+      ],
+      "filterGroup": "Rare",
+      "sources": [
+        "Base Game"
+      ]
+    },
+    {
+      "slug": "compass",
+      "name": "Compass",
+      "icon": "/images/games/brotato/icons/ic_75db1bf73a.webp",
+      "badge": "Uncommon",
+      "subtitle": "Tier II · Uncommon · 40 mat",
+      "summary": "+5% Speed · +3 Engineering · -3% Crit Chance. Base cost 40 mat.",
+      "tags": [
+        "Base Game"
+      ],
+      "filterGroup": "Uncommon",
+      "sources": [
+        "Base Game"
+      ]
+    },
+    {
+      "slug": "coral",
+      "name": "Coral",
+      "icon": "/images/games/brotato/icons/ic_9f784c2195.webp",
+      "badge": "Uncommon",
+      "subtitle": "Tier II · Uncommon · 40 mat",
+      "summary": "+10 HP Regeneration while standing still · -10 Range. Base cost 40 mat.",
+      "tags": [
+        "Abyssal Terrors"
+      ],
+      "filterGroup": "Uncommon",
+      "sources": [
+        "Abyssal Terrors"
+      ]
+    },
+    {
+      "slug": "corrupted-shard",
+      "name": "Corrupted Shard",
+      "icon": "/images/games/brotato/icons/ic_1146715f24.webp",
+      "badge": "Common",
+      "subtitle": "Tier I · Common · 12 mat",
+      "summary": "+3% Damage · +1 Curse. Base cost 12 mat.",
+      "tags": [
+        "Abyssal Terrors"
+      ],
+      "filterGroup": "Common",
+      "sources": [
+        "Abyssal Terrors"
+      ]
+    },
+    {
+      "slug": "coupon",
+      "name": "Coupon",
+      "icon": "/images/games/brotato/icons/ic_dba2f1a111.webp",
+      "badge": "Common",
+      "subtitle": "Tier I · Common · 15 mat",
+      "summary": "-5% Item Price. Base cost 15 mat · Limit 5.",
+      "tags": [
+        "Base Game",
+        "Max 5"
+      ],
+      "filterGroup": "Common",
+      "sources": [
+        "Base Game"
+      ]
+    },
+    {
+      "slug": "crown",
+      "name": "Crown",
+      "icon": "/images/games/brotato/icons/ic_3acaf5f63d.webp",
+      "badge": "Rare",
+      "subtitle": "Tier III · Rare · 70 mat",
+      "summary": "Harvesting increases by an additional 8% at the end of a wave. Base cost 70 mat · Limit 1.",
+      "tags": [
+        "Base Game",
+        "Max 1"
+      ],
+      "filterGroup": "Rare",
+      "sources": [
+        "Base Game"
+      ]
+    },
+    {
+      "slug": "crystal",
+      "name": "Crystal",
+      "icon": "/images/games/brotato/icons/ic_90ecef7365.webp",
+      "badge": "Rare",
+      "subtitle": "Tier III · Rare · 65 mat",
+      "summary": "+5% Attack Speed · Bonus is lost when taking damage · -2 Engineering. Base cost 65 mat.",
+      "tags": [
+        "Abyssal Terrors"
+      ],
+      "filterGroup": "Rare",
+      "sources": [
+        "Abyssal Terrors"
+      ]
+    },
+    {
+      "slug": "cute-monkey",
+      "name": "Cute Monkey",
+      "icon": "/images/games/brotato/icons/ic_b4c180a443.webp",
+      "badge": "Common",
+      "subtitle": "Tier I · Common · 25 mat",
+      "summary": "+8% chance to heal 1 HP when picking up a material · -1 Ranged Damage. Base cost 25 mat · Limit 13.",
+      "tags": [
+        "Base Game",
+        "Max 13"
+      ],
+      "filterGroup": "Common",
+      "sources": [
+        "Base Game"
+      ]
+    },
+    {
+      "slug": "cyberball",
+      "name": "Cyberball",
+      "icon": "/images/games/brotato/icons/ic_f65fbdafe1.webp",
+      "badge": "Uncommon",
+      "subtitle": "Tier II · Uncommon · 30 mat",
+      "summary": "25% chance to deal 1 (+25% Luck) damage to a random enemy when an enemy dies. Base cost 30 mat.",
+      "tags": [
+        "Base Game"
+      ],
+      "filterGroup": "Uncommon",
+      "sources": [
+        "Base Game"
+      ]
+    },
+    {
+      "slug": "cybernetic-arm",
+      "name": "Cybernetic Arm",
+      "icon": "/images/games/brotato/icons/ic_0186f55ffb.webp",
+      "badge": "Legendary",
+      "subtitle": "Tier IV · Legendary · 100 mat",
+      "summary": "+1 Weapon Slots. Base cost 100 mat · Limit 1.",
+      "tags": [
+        "Primal Dread",
+        "Max 1"
+      ],
+      "filterGroup": "Legendary",
+      "sources": [
+        "Primal Dread"
+      ]
+    },
+    {
+      "slug": "cyclops-worm",
+      "name": "Cyclops Worm",
+      "icon": "/images/games/brotato/icons/ic_74add572f0.webp",
+      "badge": "Uncommon",
+      "subtitle": "Tier II · Uncommon · 45 mat",
+      "summary": "+12% Damage · -12 Range. Base cost 45 mat.",
+      "tags": [
+        "Base Game"
+      ],
+      "filterGroup": "Uncommon",
+      "sources": [
+        "Base Game"
+      ]
+    },
+    {
+      "slug": "dangerous-bunny",
+      "name": "Dangerous Bunny",
+      "icon": "/images/games/brotato/icons/ic_3469b03c41.webp",
+      "badge": "Uncommon",
+      "subtitle": "Tier II · Uncommon · 30 mat",
+      "summary": "+1 free reroll in the shop. Base cost 30 mat · Limit 3.",
+      "tags": [
+        "Base Game",
+        "Max 3"
+      ],
+      "filterGroup": "Uncommon",
+      "sources": [
+        "Base Game"
+      ]
+    },
+    {
+      "slug": "dart-trap",
+      "name": "Dart Trap",
+      "icon": "/images/games/brotato/icons/ic_7203b7668c.webp",
+      "badge": "Common",
+      "subtitle": "Tier I · Common · 15 mat",
+      "summary": "A dart trap spawns every 6 seconds, firing 6 darts dealing 8 (+100% Engineering) damage. Base cost 15 mat.",
+      "tags": [
+        "Primal Dread"
+      ],
+      "filterGroup": "Common",
+      "sources": [
+        "Primal Dread"
+      ]
+    },
+    {
+      "slug": "decomposing-flesh",
+      "name": "Decomposing Flesh",
+      "icon": "/images/games/brotato/icons/ic_f71347fa45.webp",
+      "badge": "Uncommon",
+      "subtitle": "Tier II · Uncommon · 30 mat",
+      "summary": "+1% Life Steal when you level up · -1 Max HP when you level up. Base cost 30 mat.",
+      "tags": [
+        "Base Game"
+      ],
+      "filterGroup": "Uncommon",
+      "sources": [
+        "Base Game"
+      ]
+    },
+    {
+      "slug": "defective-steroids",
+      "name": "Defective Steroids",
+      "icon": "/images/games/brotato/icons/ic_d402ba09b5.webp",
+      "badge": "Common",
+      "subtitle": "Tier I · Common · 20 mat",
+      "summary": "+2 Max HP · +2 Melee Damage · -3% Attack Speed. Base cost 20 mat.",
+      "tags": [
+        "Base Game"
+      ],
+      "filterGroup": "Common",
+      "sources": [
+        "Base Game"
+      ]
+    },
+    {
+      "slug": "dig-site",
+      "name": "Dig Site",
+      "icon": "/images/games/brotato/icons/ic_f5555fa0a5.webp",
+      "badge": "Uncommon",
+      "subtitle": "Tier II · Uncommon · 45 mat",
+      "summary": "-3 Luck. Base cost 45 mat · Limit 2.",
+      "tags": [
+        "Primal Dread",
+        "Max 2"
+      ],
+      "filterGroup": "Uncommon",
+      "sources": [
+        "Primal Dread"
+      ]
+    },
+    {
+      "slug": "dino-egg",
+      "name": "Dino Egg",
+      "icon": "/images/games/brotato/icons/ic_afaaa417c3.webp",
+      "badge": "Rare",
+      "subtitle": "Tier III · Rare · 65 mat",
+      "summary": "Spawns an egg on the map. Defend it for 3 more waves and it hatches into an Ammosaurus. Base cost 65 mat · Limit 1.",
+      "tags": [
+        "Primal Dread",
+        "Max 1"
+      ],
+      "filterGroup": "Rare",
+      "sources": [
+        "Primal Dread"
+      ]
+    },
+    {
+      "slug": "dino-egg-stage-1",
+      "name": "Dino Egg (Stage 1)",
+      "icon": "/images/games/brotato/icons/ic_0e5203444b.webp",
+      "badge": "Rare",
+      "subtitle": "Tier III · Rare · 65 mat",
+      "summary": "Spawns an egg on the map. Defend it for 1 more wave and it hatches into an Ammosaurus. Base cost 65 mat · Limit 1 · Special / non-shop.",
+      "tags": [
+        "Primal Dread",
+        "Max 1",
+        "Special"
+      ],
+      "filterGroup": "Rare",
+      "sources": [
+        "Primal Dread"
+      ]
+    },
+    {
+      "slug": "dino-egg-stage-2",
+      "name": "Dino Egg (Stage 2)",
+      "icon": "/images/games/brotato/icons/ic_c0f09c5b54.webp",
+      "badge": "Rare",
+      "subtitle": "Tier III · Rare · 65 mat",
+      "summary": "Spawns an egg on the map. Defend it for 2 more waves and it hatches into an Ammosaurus. Base cost 65 mat · Limit 1 · Special / non-shop.",
+      "tags": [
+        "Primal Dread",
+        "Max 1",
+        "Special"
+      ],
+      "filterGroup": "Rare",
+      "sources": [
+        "Primal Dread"
+      ]
+    },
+    {
+      "slug": "diploma",
+      "name": "Diploma",
+      "icon": "/images/games/brotato/icons/ic_e4991b47f2.webp",
+      "badge": "Legendary",
+      "subtitle": "Tier IV · Legendary · 90 mat",
+      "summary": "+10 Engineering · +50% XP Gain · -3 Max HP. Base cost 90 mat.",
+      "tags": [
+        "Base Game"
+      ],
+      "filterGroup": "Legendary",
+      "sources": [
+        "Base Game"
+      ]
+    },
+    {
+      "slug": "doc-moth",
+      "name": "Doc Moth",
+      "icon": "/images/games/brotato/icons/ic_5f63c45c35.webp",
+      "badge": "Uncommon",
+      "subtitle": "Tier II · Uncommon · 55 mat",
+      "summary": "Spawns a Doc Moth pet that flies around the map. When the player is inside its aura, their HP regeneration and Life Steal are doubled. Base cost 55 mat · Limit 4.",
+      "tags": [
+        "Paws & Claws",
+        "Max 4"
+      ],
+      "filterGroup": "Uncommon",
+      "sources": [
+        "Paws & Claws"
+      ]
+    },
+    {
+      "slug": "duct-tape",
+      "name": "Duct Tape",
+      "icon": "/images/games/brotato/icons/ic_33b3d5fb04.webp",
+      "badge": "Common",
+      "subtitle": "Tier I · Common · 20 mat",
+      "summary": "+1 Armor · +1 Engineering · -2 Max HP. Base cost 20 mat.",
+      "tags": [
+        "Base Game"
+      ],
+      "filterGroup": "Common",
+      "sources": [
+        "Base Game"
+      ]
+    },
+    {
+      "slug": "dynamite",
+      "name": "Dynamite",
+      "icon": "/images/games/brotato/icons/ic_bf8622f6b9.webp",
+      "badge": "Common",
+      "subtitle": "Tier I · Common · 20 mat",
+      "summary": "+15% Explosion Damage. Base cost 20 mat.",
+      "tags": [
+        "Base Game"
+      ],
+      "filterGroup": "Common",
+      "sources": [
+        "Base Game"
+      ]
+    },
+    {
+      "slug": "eldritch-figurine",
+      "name": "Eldritch Figurine",
+      "icon": "/images/games/brotato/icons/ic_705e5265d0.webp",
+      "badge": "Uncommon",
+      "subtitle": "Tier II · Uncommon · 30 mat",
+      "summary": "-5 Evolution · +50% chance to heal 1 HP when killing a mutated enemy. Base cost 30 mat · Limit 2.",
+      "tags": [
+        "Primal Dread",
+        "Max 2"
+      ],
+      "filterGroup": "Uncommon",
+      "sources": [
+        "Primal Dread"
+      ]
+    },
+    {
+      "slug": "energy-bracelet",
+      "name": "Energy Bracelet",
+      "icon": "/images/games/brotato/icons/ic_8a967990b6.webp",
+      "badge": "Uncommon",
+      "subtitle": "Tier II · Uncommon · 55 mat",
+      "summary": "+4% Crit Chance · +2 Elemental Damage · -2 Ranged Damage. Base cost 55 mat.",
+      "tags": [
+        "Base Game"
+      ],
+      "filterGroup": "Uncommon",
+      "sources": [
+        "Base Game"
+      ]
+    },
+    {
+      "slug": "esty-s-couch",
+      "name": "Esty’s Couch",
+      "icon": "/images/games/brotato/icons/ic_bdbe908bad.webp",
+      "badge": "Legendary",
+      "subtitle": "Tier IV · Legendary · 100 mat",
+      "summary": "+5 Max HP · +2 HP Regeneration · -20% Speed. Base cost 100 mat · Limit 1.",
+      "tags": [
+        "Base Game",
+        "Max 1"
+      ],
+      "filterGroup": "Legendary",
+      "sources": [
+        "Base Game"
+      ]
+    },
+    {
+      "slug": "evolved-leap",
+      "name": "Evolved Leap",
+      "icon": "/images/games/brotato/icons/ic_10f84f224e.webp",
+      "badge": "Uncommon",
+      "subtitle": "Tier II · Uncommon · 30 mat",
+      "summary": "+2 gets multiplied by Evolution when equipping · +2 Evolution · +50% chance to attract a Mecha Fruit at end of wave. Base cost 30 mat · Limit 2.",
+      "tags": [
+        "Primal Dread",
+        "Max 2"
+      ],
+      "filterGroup": "Uncommon",
+      "sources": [
+        "Primal Dread"
+      ]
+    },
+    {
+      "slug": "evolved-leap-2",
+      "name": "Evolved Leap",
+      "icon": "/images/games/brotato/icons/ic_1b5c48c779.webp",
+      "badge": "Uncommon",
+      "subtitle": "Tier II · Uncommon · 30 mat",
+      "summary": "+2 gets multiplied by Evolution when equipping · -2 Evolution · +50% chance to attract a Mutant Fruit at end of wave. Base cost 30 mat · Limit 2.",
+      "tags": [
+        "Primal Dread",
+        "Max 2"
+      ],
+      "filterGroup": "Uncommon",
+      "sources": [
+        "Primal Dread"
+      ]
+    },
+    {
+      "slug": "exoskeleton",
+      "name": "Exoskeleton",
+      "icon": "/images/games/brotato/icons/ic_f077e3b7a4.webp",
+      "badge": "Legendary",
+      "subtitle": "Tier IV · Legendary · 90 mat",
+      "summary": "+3 Armor · +5% Crit Chance · +5 Engineering · +5% Speed · -2 HP Regeneration. Base cost 90 mat.",
+      "tags": [
+        "Base Game"
+      ],
+      "filterGroup": "Legendary",
+      "sources": [
+        "Base Game"
+      ]
+    },
+    {
+      "slug": "exothermic-reaction",
+      "name": "Exothermic Reaction",
+      "icon": "/images/games/brotato/icons/ic_f28e1f1b22.webp",
+      "badge": "Rare",
+      "subtitle": "Tier III · Rare · 80 mat",
+      "summary": "Evolved (mecha and mutated) enemies have a 33% chance to explode for 10 (+100% Evolution) damage when they die. Base cost 80 mat · Limit 3.",
+      "tags": [
+        "Primal Dread",
+        "Max 3"
+      ],
+      "filterGroup": "Rare",
+      "sources": [
+        "Primal Dread"
+      ]
+    },
+    {
+      "slug": "explosive-shells",
+      "name": "Explosive Shells",
+      "icon": "/images/games/brotato/icons/ic_228f2cd02c.webp",
+      "badge": "Legendary",
+      "subtitle": "Tier IV · Legendary · 100 mat",
+      "summary": "+60% Explosion Damage · +15% Explosion Size · -15% Damage. Base cost 100 mat.",
+      "tags": [
+        "Base Game"
+      ],
+      "filterGroup": "Legendary",
+      "sources": [
+        "Base Game"
+      ]
+    },
+    {
+      "slug": "explosive-turret",
+      "name": "Explosive Turret",
+      "icon": "/images/games/brotato/icons/ic_ec66f0b120.webp",
+      "badge": "Legendary",
+      "subtitle": "Tier IV · Legendary · 80 mat",
+      "summary": "Spawns a turret that shoots explosive bullets dealing 25 (+150% Engineering) damage in an area. Base cost 80 mat.",
+      "tags": [
+        "Base Game"
+      ],
+      "filterGroup": "Legendary",
+      "sources": [
+        "Base Game"
+      ]
+    },
+    {
+      "slug": "extra-stomach",
+      "name": "Extra Stomach",
+      "icon": "/images/games/brotato/icons/ic_b8d2b112fe.webp",
+      "badge": "Legendary",
+      "subtitle": "Tier IV · Legendary · 100 mat",
+      "summary": "+1 Max HP when picking up a consumable while at maximum health (max 8 per wave). Base cost 100 mat · Limit 1.",
+      "tags": [
+        "Base Game",
+        "Max 1"
+      ],
+      "filterGroup": "Legendary",
+      "sources": [
+        "Base Game"
+      ]
+    },
+    {
+      "slug": "eyepatch",
+      "name": "Eyepatch",
+      "icon": "/images/games/brotato/icons/ic_135eb5087c.webp",
+      "badge": "Uncommon",
+      "subtitle": "Tier II · Uncommon · 55 mat",
+      "summary": "Projectiles get +1 piercing on critical hit · +3% Crit Chance · -10 Accuracy. Base cost 55 mat.",
+      "tags": [
+        "Abyssal Terrors"
+      ],
+      "filterGroup": "Uncommon",
+      "sources": [
+        "Abyssal Terrors"
+      ]
+    },
+    {
+      "slug": "eyes-surgery",
+      "name": "Eyes Surgery",
+      "icon": "/images/games/brotato/icons/ic_b17a255da7.webp",
+      "badge": "Uncommon",
+      "subtitle": "Tier II · Uncommon · 60 mat",
+      "summary": "Burning activates +20 faster · +1 Elemental Damage · -10 Range. Base cost 60 mat · Limit 2.",
+      "tags": [
+        "Base Game",
+        "Max 2"
+      ],
+      "filterGroup": "Uncommon",
+      "sources": [
+        "Base Game"
+      ]
+    },
+    {
+      "slug": "failsafe-core",
+      "name": "Failsafe Core",
+      "icon": "/images/games/brotato/icons/ic_f5fbb7dd7d.webp",
+      "badge": "Legendary",
+      "subtitle": "Tier IV · Legendary · 150 mat",
+      "summary": "You do not die when your life reaches 0. Damage is taken on your materials instead, and you die if they reach 0. Base cost 150 mat · Limit 1.",
+      "tags": [
+        "Primal Dread",
+        "Max 1"
+      ],
+      "filterGroup": "Legendary",
+      "sources": [
+        "Primal Dread"
+      ]
+    },
+    {
+      "slug": "fairy",
+      "name": "Fairy",
+      "icon": "/images/games/brotato/icons/ic_12012de19f.webp",
+      "badge": "Rare",
+      "subtitle": "Tier III · Rare · 85 mat",
+      "summary": "+1 HP Regeneration · -3 HP Regeneration. Base cost 85 mat · Limit 1.",
+      "tags": [
+        "Base Game",
+        "Max 1"
+      ],
+      "filterGroup": "Rare",
+      "sources": [
+        "Base Game"
+      ]
+    },
+    {
+      "slug": "feather",
+      "name": "Feather",
+      "icon": "/images/games/brotato/icons/ic_ca2d29105f.webp",
+      "badge": "Common",
+      "subtitle": "Tier I · Common · 18 mat",
+      "summary": "+1 Ranged Damage · +3% Dodge · -3% XP Gain. Base cost 18 mat.",
+      "tags": [
+        "Abyssal Terrors"
+      ],
+      "filterGroup": "Common",
+      "sources": [
+        "Abyssal Terrors"
+      ]
+    },
+    {
+      "slug": "fertilizer",
+      "name": "Fertilizer",
+      "icon": "/images/games/brotato/icons/ic_5eb9b45603.webp",
+      "badge": "Common",
+      "subtitle": "Tier I · Common · 15 mat",
+      "summary": "+8 Harvesting · -1 Melee Damage. Base cost 15 mat.",
+      "tags": [
+        "Base Game"
+      ],
+      "filterGroup": "Common",
+      "sources": [
+        "Base Game"
+      ]
+    },
+    {
+      "slug": "fin",
+      "name": "Fin",
+      "icon": "/images/games/brotato/icons/ic_2040fa3004.webp",
+      "badge": "Rare",
+      "subtitle": "Tier III · Rare · 65 mat",
+      "summary": "+10% Speed · +3% Life Steal · -8 Luck. Base cost 65 mat.",
+      "tags": [
+        "Base Game"
+      ],
+      "filterGroup": "Rare",
+      "sources": [
+        "Base Game"
+      ]
+    },
+    {
+      "slug": "fish-hook",
+      "name": "Fish Hook",
+      "icon": "/images/games/brotato/icons/ic_59e614d957.webp",
+      "badge": "Uncommon",
+      "subtitle": "Tier II · Uncommon · 35 mat",
+      "summary": "Locked items and weapons have a +20% chance to become cursed when leaving the shop · +1 Curse. Base cost 35 mat · Limit 3.",
+      "tags": [
+        "Abyssal Terrors",
+        "Max 3"
+      ],
+      "filterGroup": "Uncommon",
+      "sources": [
+        "Abyssal Terrors"
+      ]
+    },
+    {
+      "slug": "flare",
+      "name": "Flare",
+      "icon": "/images/games/brotato/icons/ic_e289a16352.webp",
+      "badge": "Rare",
+      "subtitle": "Tier III · Rare · 65 mat",
+      "summary": "+1 material when you kill evolved (mecha and mutated) enemies · +3% Life Steal · +20% Enemy Damage. Base cost 65 mat · Limit 1.",
+      "tags": [
+        "Primal Dread",
+        "Max 1"
+      ],
+      "filterGroup": "Rare",
+      "sources": [
+        "Primal Dread"
+      ]
+    },
+    {
+      "slug": "focus",
+      "name": "Focus",
+      "icon": "/images/games/brotato/icons/ic_c7ce4108d1.webp",
+      "badge": "Legendary",
+      "subtitle": "Tier IV · Legendary · 110 mat",
+      "summary": "+30% Damage · -3% Attack Speed for every different weapon you have. Base cost 110 mat.",
+      "tags": [
+        "Base Game"
+      ],
+      "filterGroup": "Legendary",
+      "sources": [
+        "Base Game"
+      ]
+    },
+    {
+      "slug": "fossil-jaw",
+      "name": "Fossil: Jaw",
+      "icon": "/images/games/brotato/icons/ic_596efaa57e.webp",
+      "badge": "Uncommon",
+      "subtitle": "Tier II · Uncommon · 35 mat",
+      "summary": "+3% Life Steal · -2 HP Regeneration · +1% Life Steal. Base cost 35 mat · Limit 1.",
+      "tags": [
+        "Primal Dread",
+        "Max 1"
+      ],
+      "filterGroup": "Uncommon",
+      "sources": [
+        "Primal Dread"
+      ]
+    },
+    {
+      "slug": "fossil-left-arm",
+      "name": "Fossil: Left Arm",
+      "icon": "/images/games/brotato/icons/ic_a7e7602b07.webp",
+      "badge": "Rare",
+      "subtitle": "Tier III · Rare · 60 mat",
+      "summary": "+2 Armor · -3% Speed · +1 Armor. Base cost 60 mat · Limit 1.",
+      "tags": [
+        "Primal Dread",
+        "Max 1"
+      ],
+      "filterGroup": "Rare",
+      "sources": [
+        "Primal Dread"
+      ]
+    },
+    {
+      "slug": "fossil-left-leg",
+      "name": "Fossil: Left Leg",
+      "icon": "/images/games/brotato/icons/ic_d80c9c2be3.webp",
+      "badge": "Uncommon",
+      "subtitle": "Tier II · Uncommon · 30 mat",
+      "summary": "+3% Speed · -3% Crit Chance. Base cost 30 mat · Limit 1.",
+      "tags": [
+        "Primal Dread",
+        "Max 1"
+      ],
+      "filterGroup": "Uncommon",
+      "sources": [
+        "Primal Dread"
+      ]
+    },
+    {
+      "slug": "fossil-right-arm",
+      "name": "Fossil: Right Arm",
+      "icon": "/images/games/brotato/icons/ic_8ba7a85eea.webp",
+      "badge": "Uncommon",
+      "subtitle": "Tier II · Uncommon · 30 mat",
+      "summary": "+3 Max HP · -2% Dodge · +2 Max HP. Base cost 30 mat · Limit 1.",
+      "tags": [
+        "Primal Dread",
+        "Max 1"
+      ],
+      "filterGroup": "Uncommon",
+      "sources": [
+        "Primal Dread"
+      ]
+    },
+    {
+      "slug": "fossil-right-leg",
+      "name": "Fossil: Right Leg",
+      "icon": "/images/games/brotato/icons/ic_53f513cf40.webp",
+      "badge": "Uncommon",
+      "subtitle": "Tier II · Uncommon · 30 mat",
+      "summary": "+20 Range · -4% Attack Speed · +10 Range. Base cost 30 mat · Limit 1.",
+      "tags": [
+        "Primal Dread",
+        "Max 1"
+      ],
+      "filterGroup": "Uncommon",
+      "sources": [
+        "Primal Dread"
+      ]
+    },
+    {
+      "slug": "fossil-skull",
+      "name": "Fossil: Skull",
+      "icon": "/images/games/brotato/icons/ic_94b971f4fe.webp",
+      "badge": "Rare",
+      "subtitle": "Tier III · Rare · 70 mat",
+      "summary": "+8% Damage · -3% Dodge · +4% Damage. Base cost 70 mat · Limit 1.",
+      "tags": [
+        "Primal Dread",
+        "Max 1"
+      ],
+      "filterGroup": "Rare",
+      "sources": [
+        "Primal Dread"
+      ]
+    },
+    {
+      "slug": "fossil-spine",
+      "name": "Fossil: Spine",
+      "icon": "/images/games/brotato/icons/ic_08e52355e6.webp",
+      "badge": "Uncommon",
+      "subtitle": "Tier II · Uncommon · 35 mat",
+      "summary": "+3 HP Regeneration · -5% Damage · +2 HP Regeneration. Base cost 35 mat · Limit 1.",
+      "tags": [
+        "Primal Dread",
+        "Max 1"
+      ],
+      "filterGroup": "Uncommon",
+      "sources": [
+        "Primal Dread"
+      ]
+    },
+    {
+      "slug": "fossil-tail",
+      "name": "Fossil: Tail",
+      "icon": "/images/games/brotato/icons/ic_37e07929fd.webp",
+      "badge": "Uncommon",
+      "subtitle": "Tier II · Uncommon · 45 mat",
+      "summary": "+5 Harvesting · -3 Max HP · +3 Harvesting. Base cost 45 mat · Limit 1.",
+      "tags": [
+        "Primal Dread",
+        "Max 1"
+      ],
+      "filterGroup": "Uncommon",
+      "sources": [
+        "Primal Dread"
+      ]
+    },
+    {
+      "slug": "fossil-tooth",
+      "name": "Fossil: Tooth",
+      "icon": "/images/games/brotato/icons/ic_143ddb0352.webp",
+      "badge": "Common",
+      "subtitle": "Tier I · Common · 25 mat",
+      "summary": "Counts as a fossil · -1 Max HP. Base cost 25 mat.",
+      "tags": [
+        "Primal Dread"
+      ],
+      "filterGroup": "Common",
+      "sources": [
+        "Primal Dread"
+      ]
+    },
+    {
+      "slug": "fresh-meat",
+      "name": "Fresh Meat",
+      "icon": "/images/games/brotato/icons/ic_b1d61e161f.webp",
+      "badge": "Common",
+      "subtitle": "Tier I · Common · 25 mat",
+      "summary": "+2% Life Steal · -1 HP Regeneration. Base cost 25 mat.",
+      "tags": [
+        "New Dawn"
+      ],
+      "filterGroup": "Common",
+      "sources": [
+        "New Dawn"
+      ]
+    },
+    {
+      "slug": "fried-rice",
+      "name": "Fried Rice",
+      "icon": "/images/games/brotato/icons/ic_084db4498c.webp",
+      "badge": "Rare",
+      "subtitle": "Tier III · Rare · 60 mat",
+      "summary": "+1 HP Regeneration. Base cost 60 mat · Limit 1.",
+      "tags": [
+        "Base Game",
+        "Max 1"
+      ],
+      "filterGroup": "Rare",
+      "sources": [
+        "Base Game"
+      ]
+    },
+    {
+      "slug": "frozen-heart",
+      "name": "Frozen Heart",
+      "icon": "/images/games/brotato/icons/ic_63feb6736e.webp",
+      "badge": "Rare",
+      "subtitle": "Tier III · Rare · 90 mat",
+      "summary": "+8 Elemental Damage · +5% Crit Chance · Weapon and pet damage additionally scales with +10 Elemental Damage · Burning activates -100 slower. Base cost 90 mat · Limit 1.",
+      "tags": [
+        "Base Game",
+        "Max 1"
+      ],
+      "filterGroup": "Rare",
+      "sources": [
+        "Base Game"
+      ]
+    },
+    {
+      "slug": "fruit-basket",
+      "name": "Fruit Basket",
+      "icon": "/images/games/brotato/icons/ic_17b0b1c1e9.webp",
+      "badge": "Uncommon",
+      "subtitle": "Tier II · Uncommon · 45 mat",
+      "summary": "Enemies have a higher chance of dropping fruits · -3 HP Regeneration. Base cost 45 mat · Limit 4.",
+      "tags": [
+        "New Dawn",
+        "Max 4"
+      ],
+      "filterGroup": "Uncommon",
+      "sources": [
+        "New Dawn"
+      ]
+    },
+    {
+      "slug": "fuel-tank",
+      "name": "Fuel Tank",
+      "icon": "/images/games/brotato/icons/ic_3a7fc0c631.webp",
+      "badge": "Uncommon",
+      "subtitle": "Tier II · Uncommon · 45 mat",
+      "summary": "+4 Elemental Damage · -1 Melee Damage · -1 Ranged Damage. Base cost 45 mat.",
+      "tags": [
+        "Base Game"
+      ],
+      "filterGroup": "Uncommon",
+      "sources": [
+        "Base Game"
+      ]
+    },
+    {
+      "slug": "gambling-token",
+      "name": "Gambling Token",
+      "icon": "/images/games/brotato/icons/ic_3ba606f8d7.webp",
+      "badge": "Uncommon",
+      "subtitle": "Tier II · Uncommon · 50 mat",
+      "summary": "+8% Dodge · -1 Armor. Base cost 50 mat.",
+      "tags": [
+        "Base Game"
+      ],
+      "filterGroup": "Uncommon",
+      "sources": [
+        "Base Game"
+      ]
+    },
+    {
+      "slug": "garden",
+      "name": "Garden",
+      "icon": "/images/games/brotato/icons/ic_b471f5c9cc.webp",
+      "badge": "Uncommon",
+      "subtitle": "Tier II · Uncommon · 50 mat",
+      "summary": "Spawns a garden that creates a fruit every 15 seconds. Base cost 50 mat.",
+      "tags": [
+        "Base Game"
+      ],
+      "filterGroup": "Uncommon",
+      "sources": [
+        "Base Game"
+      ]
+    },
+    {
+      "slug": "gentle-alien",
+      "name": "Gentle Alien",
+      "icon": "/images/games/brotato/icons/ic_aea8465a0a.webp",
+      "badge": "Common",
+      "subtitle": "Tier I · Common · 30 mat",
+      "summary": "+2 Max HP · +5% Damage. Base cost 30 mat · Limit 10.",
+      "tags": [
+        "Base Game",
+        "Max 10"
+      ],
+      "filterGroup": "Common",
+      "sources": [
+        "Base Game"
+      ]
+    },
+    {
+      "slug": "ghost-outfit",
+      "name": "Ghost Outfit",
+      "icon": "/images/games/brotato/icons/ic_c705355b0c.webp",
+      "badge": "Rare",
+      "subtitle": "Tier III · Rare · 80 mat",
+      "summary": "Dodge is capped at +70 · +10% Dodge · -5% Speed · -3 Armor. Base cost 80 mat · Limit 1.",
+      "tags": [
+        "New Dawn",
+        "Max 1"
+      ],
+      "filterGroup": "Rare",
+      "sources": [
+        "New Dawn"
+      ]
+    },
+    {
+      "slug": "giant-belt",
+      "name": "Giant Belt",
+      "icon": "/images/games/brotato/icons/ic_08700a9ef3.webp",
+      "badge": "Legendary",
+      "subtitle": "Tier IV · Legendary · 110 mat",
+      "summary": "Critical hits deal 10% of an enemy’s current health as bonus damage (1% for bosses and elites). Base cost 110 mat · Limit 1.",
+      "tags": [
+        "Base Game",
+        "Max 1"
+      ],
+      "filterGroup": "Legendary",
+      "sources": [
+        "Base Game"
+      ]
+    },
+    {
+      "slug": "glass-cannon",
+      "name": "Glass Cannon",
+      "icon": "/images/games/brotato/icons/ic_25214b7a3c.webp",
+      "badge": "Rare",
+      "subtitle": "Tier III · Rare · 75 mat",
+      "summary": "+25% Damage · -3 Armor. Base cost 75 mat.",
+      "tags": [
+        "Base Game"
+      ],
+      "filterGroup": "Rare",
+      "sources": [
+        "Base Game"
+      ]
+    },
+    {
+      "slug": "glasses",
+      "name": "Glasses",
+      "icon": "/images/games/brotato/icons/ic_0168a78326.webp",
+      "badge": "Common",
+      "subtitle": "Tier I · Common · 20 mat",
+      "summary": "+20 Range. Base cost 20 mat.",
+      "tags": [
+        "Base Game"
+      ],
+      "filterGroup": "Common",
+      "sources": [
+        "Base Game"
+      ]
+    },
+    {
+      "slug": "gnome",
+      "name": "Gnome",
+      "icon": "/images/games/brotato/icons/ic_0b5aa4c593.webp",
+      "badge": "Legendary",
+      "subtitle": "Tier IV · Legendary · 100 mat",
+      "summary": "+10 Melee Damage · +10 Elemental Damage · -20 Range · -20 pickup range. Base cost 100 mat.",
+      "tags": [
+        "Base Game"
+      ],
+      "filterGroup": "Legendary",
+      "sources": [
+        "Base Game"
+      ]
+    },
+    {
+      "slug": "goat-skull",
+      "name": "Goat Skull",
+      "icon": "/images/games/brotato/icons/ic_9c242c0b65.webp",
+      "badge": "Common",
+      "subtitle": "Tier I · Common · 25 mat",
+      "summary": "+3 Melee Damage · -2% Crit Chance. Base cost 25 mat.",
+      "tags": [
+        "Base Game"
+      ],
+      "filterGroup": "Common",
+      "sources": [
+        "Base Game"
+      ]
+    },
+    {
+      "slug": "gobbler-s-hat",
+      "name": "Gobbler’s Hat",
+      "icon": "/images/games/brotato/icons/ic_bc95f578b2.webp",
+      "badge": "Legendary",
+      "subtitle": "Tier IV · Legendary · 130 mat",
+      "summary": "+70 materials dropped · -15% Speed · -10% Dodge. Base cost 130 mat · Limit 1.",
+      "tags": [
+        "New Dawn",
+        "Max 1"
+      ],
+      "filterGroup": "Legendary",
+      "sources": [
+        "New Dawn"
+      ]
+    },
+    {
+      "slug": "goblet",
+      "name": "Goblet",
+      "icon": "/images/games/brotato/icons/ic_bd1ba0a3f3.webp",
+      "badge": "Rare",
+      "subtitle": "Tier III · Rare · 70 mat",
+      "summary": "+15% chance to heal 1 HP when killing an enemy · -3 HP Regeneration. Base cost 70 mat · Limit 3.",
+      "tags": [
+        "Abyssal Terrors",
+        "Max 3"
+      ],
+      "filterGroup": "Rare",
+      "sources": [
+        "Abyssal Terrors"
+      ]
+    },
+    {
+      "slug": "goldfish",
+      "name": "Goldfish",
+      "icon": "/images/games/brotato/icons/ic_fb82206ad9.webp",
+      "badge": "Rare",
+      "subtitle": "Tier III · Rare · 23 mat",
+      "summary": "Items will be +1 tier higher after the next reroll. Base cost 23 mat.",
+      "tags": [
+        "Abyssal Terrors"
+      ],
+      "filterGroup": "Rare",
+      "sources": [
+        "Abyssal Terrors"
+      ]
+    },
+    {
+      "slug": "greek-fire",
+      "name": "Greek Fire",
+      "icon": "/images/games/brotato/icons/ic_d774edb516.webp",
+      "badge": "Legendary",
+      "subtitle": "Tier IV · Legendary · 100 mat",
+      "summary": "Fog visibility increases by +75. Base cost 100 mat · Limit 1.",
+      "tags": [
+        "Base Game",
+        "Max 1"
+      ],
+      "filterGroup": "Legendary",
+      "sources": [
+        "Base Game"
+      ]
+    },
+    {
+      "slug": "grind-s-magical-leaf",
+      "name": "Grind's Magical Leaf",
+      "icon": "/images/games/brotato/icons/ic_8da55f2a2b.webp",
+      "badge": "Legendary",
+      "subtitle": "Tier IV · Legendary · 110 mat",
+      "summary": "+3 Max HP at the end of a wave · +1 HP Regeneration at the end of a wave · +1% Life Steal at the end of a wave. Base cost 110 mat.",
+      "tags": [
+        "Base Game"
+      ],
+      "filterGroup": "Legendary",
+      "sources": [
+        "Base Game"
+      ]
+    },
+    {
+      "slug": "gummy-berserker",
+      "name": "Gummy Berserker",
+      "icon": "/images/games/brotato/icons/ic_6701cfb460.webp",
+      "badge": "Common",
+      "subtitle": "Tier I · Common · 25 mat",
+      "summary": "+5% Attack Speed · +25 Range · -1 Armor. Base cost 25 mat.",
+      "tags": [
+        "Base Game"
+      ],
+      "filterGroup": "Common",
+      "sources": [
+        "Base Game"
+      ]
+    },
+    {
+      "slug": "handcuffs",
+      "name": "Handcuffs",
+      "icon": "/images/games/brotato/icons/ic_9ebcb225ba.webp",
+      "badge": "Rare",
+      "subtitle": "Tier III · Rare · 80 mat",
+      "summary": "+8 Melee Damage · +8 Ranged Damage · +8 Elemental Damage · Your Max HP is capped at its current value [0%]. Base cost 80 mat · Limit 1.",
+      "tags": [
+        "Base Game",
+        "Max 1"
+      ],
+      "filterGroup": "Rare",
+      "sources": [
+        "Base Game"
+      ]
+    },
+    {
+      "slug": "head-injury",
+      "name": "Head Injury",
+      "icon": "/images/games/brotato/icons/ic_661758dfef.webp",
+      "badge": "Common",
+      "subtitle": "Tier I · Common · 25 mat",
+      "summary": "+6% Damage · -8 Range. Base cost 25 mat.",
+      "tags": [
+        "Base Game"
+      ],
+      "filterGroup": "Common",
+      "sources": [
+        "Base Game"
+      ]
+    },
+    {
+      "slug": "heavy-bullets",
+      "name": "Heavy Bullets",
+      "icon": "/images/games/brotato/icons/ic_f7e975373f.webp",
+      "badge": "Legendary",
+      "subtitle": "Tier IV · Legendary · 100 mat",
+      "summary": "+5 Ranged Damage · +10% Damage · +10 Range · -5% Attack Speed · -5% Crit Chance. Base cost 100 mat.",
+      "tags": [
+        "Base Game"
+      ],
+      "filterGroup": "Legendary",
+      "sources": [
+        "Base Game"
+      ]
+    },
+    {
+      "slug": "hedgehog",
+      "name": "Hedgehog",
+      "icon": "/images/games/brotato/icons/ic_4cd1b32a9f.webp",
+      "badge": "Common",
+      "subtitle": "Tier I · Common · 30 mat",
+      "summary": "+2 Melee Damage · +1 Ranged Damage · -1 HP Regeneration. Base cost 30 mat.",
+      "tags": [
+        "Base Game"
+      ],
+      "filterGroup": "Common",
+      "sources": [
+        "Base Game"
+      ]
+    },
+    {
+      "slug": "helmet",
+      "name": "Helmet",
+      "icon": "/images/games/brotato/icons/ic_2736f05d46.webp",
+      "badge": "Common",
+      "subtitle": "Tier I · Common · 15 mat",
+      "summary": "+1 Armor · -2% Speed. Base cost 15 mat.",
+      "tags": [
+        "Base Game"
+      ],
+      "filterGroup": "Common",
+      "sources": [
+        "Base Game"
+      ]
+    },
+    {
+      "slug": "honey",
+      "name": "Honey",
+      "icon": "/images/games/brotato/icons/ic_f71cc77194.webp",
+      "badge": "Rare",
+      "subtitle": "Tier III · Rare · 70 mat",
+      "summary": "+3 Ranged Damage · +10% Explosion Damage · +5% Explosion Size · -3% Speed · -3% Dodge. Base cost 70 mat.",
+      "tags": [
+        "Base Game"
+      ],
+      "filterGroup": "Rare",
+      "sources": [
+        "Base Game"
+      ]
+    },
+    {
+      "slug": "hourglass",
+      "name": "Hourglass",
+      "icon": "/images/games/brotato/icons/ic_c3761e1b5d.webp",
+      "badge": "Legendary",
+      "subtitle": "Tier IV · Legendary · 100 mat",
+      "summary": "Turns back time, decreasing the current wave count by +1 · Start the next wave with 1 HP. Base cost 100 mat · Limit 1.",
+      "tags": [
+        "New Dawn",
+        "Max 1"
+      ],
+      "filterGroup": "Legendary",
+      "sources": [
+        "New Dawn"
+      ]
+    },
+    {
+      "slug": "hungry-hungry-dinosaur",
+      "name": "Hungry Hungry Dinosaur",
+      "icon": "/images/games/brotato/icons/ic_9c841fa30c.webp",
+      "badge": "Rare",
+      "subtitle": "Tier III · Rare · 80 mat",
+      "summary": "Spawns a Hungry Hungry Dinosaur pet that deals 12 (+25% Max HP) damage. It hunts down and eats the fruits it sees, permanently gaining +1 damage with each one. Base cost 80 mat.",
+      "tags": [
+        "Primal Dread"
+      ],
+      "filterGroup": "Rare",
+      "sources": [
+        "Primal Dread"
+      ]
+    },
+    {
+      "slug": "hunting-trophy",
+      "name": "Hunting Trophy",
+      "icon": "/images/games/brotato/icons/ic_ff2449a29c.webp",
+      "badge": "Rare",
+      "subtitle": "Tier III · Rare · 55 mat",
+      "summary": "+33% chance to gain 1 material when killing an enemy with a critical hit. Base cost 55 mat · Limit 3.",
+      "tags": [
+        "Base Game",
+        "Max 3"
+      ],
+      "filterGroup": "Rare",
+      "sources": [
+        "Base Game"
+      ]
+    },
+    {
+      "slug": "ice-cube",
+      "name": "Ice Cube",
+      "icon": "/images/games/brotato/icons/ic_7643f156ba.webp",
+      "badge": "Uncommon",
+      "subtitle": "Tier II · Uncommon · 50 mat",
+      "summary": "+10 Elemental Damage. Base cost 50 mat · Limit 1.",
+      "tags": [
+        "Base Game",
+        "Max 1"
+      ],
+      "filterGroup": "Uncommon",
+      "sources": [
+        "Base Game"
+      ]
+    },
+    {
+      "slug": "improved-tools",
+      "name": "Improved Tools",
+      "icon": "/images/games/brotato/icons/ic_5cf43ee50f.webp",
+      "badge": "Rare",
+      "subtitle": "Tier III · Rare · 70 mat",
+      "summary": "+10% Attack Speed · Increases the attack speed of your structures by +50% (Attack Speed). Base cost 70 mat · Limit 1.",
+      "tags": [
+        "Base Game",
+        "Max 1"
+      ],
+      "filterGroup": "Rare",
+      "sources": [
+        "Base Game"
+      ]
+    },
+    {
+      "slug": "incendiary-turret",
+      "name": "Incendiary Turret",
+      "icon": "/images/games/brotato/icons/ic_23b6c7e82e.webp",
+      "badge": "Uncommon",
+      "subtitle": "Tier II · Uncommon · 40 mat",
+      "summary": "Spawns a turret that shoots flames dealing 5x8 (+33% Engineering) burning damage. Base cost 40 mat.",
+      "tags": [
+        "Base Game"
+      ],
+      "filterGroup": "Uncommon",
+      "sources": [
+        "Base Game"
+      ]
+    },
+    {
+      "slug": "infected-skin",
+      "name": "Infected Skin",
+      "icon": "/images/games/brotato/icons/ic_5759835f72.webp",
+      "badge": "Rare",
+      "subtitle": "Tier III · Rare · 80 mat",
+      "summary": "+3 Armor · -1 HP recovered from consumables. Base cost 80 mat · Limit 3.",
+      "tags": [
+        "Primal Dread",
+        "Max 3"
+      ],
+      "filterGroup": "Rare",
+      "sources": [
+        "Primal Dread"
+      ]
+    },
+    {
+      "slug": "injection",
+      "name": "Injection",
+      "icon": "/images/games/brotato/icons/ic_fd37b3b402.webp",
+      "badge": "Common",
+      "subtitle": "Tier I · Common · 20 mat",
+      "summary": "+7% Damage · -2 Max HP. Base cost 20 mat.",
+      "tags": [
+        "Base Game"
+      ],
+      "filterGroup": "Common",
+      "sources": [
+        "Base Game"
+      ]
+    },
+    {
+      "slug": "insanity",
+      "name": "Insanity",
+      "icon": "/images/games/brotato/icons/ic_11e569017c.webp",
+      "badge": "Common",
+      "subtitle": "Tier I · Common · 20 mat",
+      "summary": "+6% Crit Chance · -3% Damage. Base cost 20 mat.",
+      "tags": [
+        "Base Game"
+      ],
+      "filterGroup": "Common",
+      "sources": [
+        "Base Game"
+      ]
+    },
+    {
+      "slug": "jamming-backpack",
+      "name": "Jamming Backpack",
+      "icon": "/images/games/brotato/icons/ic_06950cf43b.webp",
+      "badge": "Uncommon",
+      "subtitle": "Tier II · Uncommon · 30 mat",
+      "summary": "+5 Evolution. Base cost 30 mat · Limit 1.",
+      "tags": [
+        "Primal Dread",
+        "Max 1"
+      ],
+      "filterGroup": "Uncommon",
+      "sources": [
+        "Primal Dread"
+      ]
+    },
+    {
+      "slug": "jelly",
+      "name": "Jelly",
+      "icon": "/images/games/brotato/icons/ic_4501af3f12.webp",
+      "badge": "Common",
+      "subtitle": "Tier I · Common · 15 mat",
+      "summary": "+1 Max HP for every different weapon you have. Base cost 15 mat.",
+      "tags": [
+        "Base Game"
+      ],
+      "filterGroup": "Common",
+      "sources": [
+        "Base Game"
+      ]
+    },
+    {
+      "slug": "jellyshield",
+      "name": "Jellyshield",
+      "icon": "/images/games/brotato/icons/ic_8722a839e5.webp",
+      "badge": "Rare",
+      "subtitle": "Tier III · Rare · 50 mat",
+      "summary": "Spawns a Jellyshield pet that orbits around the player. It can block projectiles. Base cost 50 mat · Limit 3.",
+      "tags": [
+        "Paws & Claws",
+        "Max 3"
+      ],
+      "filterGroup": "Rare",
+      "sources": [
+        "Paws & Claws"
+      ]
+    },
+    {
+      "slug": "jerky",
+      "name": "Jerky",
+      "icon": "/images/games/brotato/icons/ic_abde40c66a.webp",
+      "badge": "Uncommon",
+      "subtitle": "Tier II · Uncommon · 50 mat",
+      "summary": "+3 HP recovered from consumables · Consumables heal you over +4 seconds instead of instantly. Base cost 50 mat · Limit 1.",
+      "tags": [
+        "Abyssal Terrors",
+        "Max 1"
+      ],
+      "filterGroup": "Uncommon",
+      "sources": [
+        "Abyssal Terrors"
+      ]
+    },
+    {
+      "slug": "jet-pack",
+      "name": "Jet Pack",
+      "icon": "/images/games/brotato/icons/ic_6cf088a90d.webp",
+      "badge": "Legendary",
+      "subtitle": "Tier IV · Legendary · 100 mat",
+      "summary": "+15% Speed · +10% Dodge · -5 Max HP · -1 Armor. Base cost 100 mat.",
+      "tags": [
+        "Base Game"
+      ],
+      "filterGroup": "Legendary",
+      "sources": [
+        "Base Game"
+      ]
+    },
+    {
+      "slug": "knot",
+      "name": "Knot",
+      "icon": "/images/games/brotato/icons/ic_6e961e23fb.webp",
+      "badge": "Rare",
+      "subtitle": "Tier III · Rare · 80 mat",
+      "summary": "+15% Damage · +15 Max HP · Weapons can no longer be upgraded or recycled. Base cost 80 mat · Limit 1.",
+      "tags": [
+        "Abyssal Terrors",
+        "Max 1"
+      ],
+      "filterGroup": "Rare",
+      "sources": [
+        "Abyssal Terrors"
+      ]
+    },
+    {
+      "slug": "kraken-s-eye",
+      "name": "Kraken’s Eye",
+      "icon": "/images/games/brotato/icons/ic_a2e1de9ab0.webp",
+      "badge": "Legendary",
+      "subtitle": "Tier IV · Legendary · 110 mat",
+      "summary": "You have a 50% chance to explode for 10 (+500% Curse) damage when you get hit · +15 Max HP · +15 Curse. Base cost 110 mat · Limit 1.",
+      "tags": [
+        "Abyssal Terrors",
+        "Max 1"
+      ],
+      "filterGroup": "Legendary",
+      "sources": [
+        "Abyssal Terrors"
+      ]
+    },
+    {
+      "slug": "landmines",
+      "name": "Landmines",
+      "icon": "/images/games/brotato/icons/ic_041fe972ef.webp",
+      "badge": "Common",
+      "subtitle": "Tier I · Common · 13 mat",
+      "summary": "A landmine spawns every 12 seconds dealing 10 (+100% Engineering) damage in an area. Base cost 13 mat.",
+      "tags": [
+        "Base Game"
+      ],
+      "filterGroup": "Common",
+      "sources": [
+        "Base Game"
+      ]
+    },
+    {
+      "slug": "lantern",
+      "name": "Lantern",
+      "icon": "/images/games/brotato/icons/ic_21e18e7cc7.webp",
+      "badge": "Legendary",
+      "subtitle": "Tier IV · Legendary · 100 mat",
+      "summary": "+10% Damage · +50 Range · +15 Knockback · Knocks nearby enemies back every +3 seconds · Fog visibility increases by +75. Base cost 100 mat · Limit 1.",
+      "tags": [
+        "Abyssal Terrors",
+        "Max 1"
+      ],
+      "filterGroup": "Legendary",
+      "sources": [
+        "Abyssal Terrors"
+      ]
+    },
+    {
+      "slug": "laser-turret",
+      "name": "Laser Turret",
+      "icon": "/images/games/brotato/icons/ic_02c72a4efd.webp",
+      "badge": "Rare",
+      "subtitle": "Tier III · Rare · 65 mat",
+      "summary": "Spawns a turret that shoots piercing bullets dealing 20 (+125% Engineering) damage. Base cost 65 mat.",
+      "tags": [
+        "Base Game"
+      ],
+      "filterGroup": "Rare",
+      "sources": [
+        "Base Game"
+      ]
+    },
+    {
+      "slug": "leather-vest",
+      "name": "Leather Vest",
+      "icon": "/images/games/brotato/icons/ic_90325f1601.webp",
+      "badge": "Uncommon",
+      "subtitle": "Tier II · Uncommon · 45 mat",
+      "summary": "+2 Armor · +6% Dodge · -3 Max HP. Base cost 45 mat.",
+      "tags": [
+        "Base Game"
+      ],
+      "filterGroup": "Uncommon",
+      "sources": [
+        "Base Game"
+      ]
+    },
+    {
+      "slug": "lemonade",
+      "name": "Lemonade",
+      "icon": "/images/games/brotato/icons/ic_1b45de3fff.webp",
+      "badge": "Common",
+      "subtitle": "Tier I · Common · 15 mat",
+      "summary": "+1 HP recovered from consumables. Base cost 15 mat.",
+      "tags": [
+        "Base Game"
+      ],
+      "filterGroup": "Common",
+      "sources": [
+        "Base Game"
+      ]
+    },
+    {
+      "slug": "lens",
+      "name": "Lens",
+      "icon": "/images/games/brotato/icons/ic_c1715d2a68.webp",
+      "badge": "Common",
+      "subtitle": "Tier I · Common · 20 mat",
+      "summary": "+1 Ranged Damage · -5 Range. Base cost 20 mat.",
+      "tags": [
+        "Base Game"
+      ],
+      "filterGroup": "Common",
+      "sources": [
+        "Base Game"
+      ]
+    },
+    {
+      "slug": "lifeform-scanner",
+      "name": "Lifeform Scanner",
+      "icon": "/images/games/brotato/icons/ic_5a3b545747.webp",
+      "badge": "Rare",
+      "subtitle": "Tier III · Rare · 50 mat",
+      "summary": "When leaving a shop, the next planned elite event is replaced by a horde event · +3 Knockback. Base cost 50 mat.",
+      "tags": [
+        "Primal Dread"
+      ],
+      "filterGroup": "Rare",
+      "sources": [
+        "Primal Dread"
+      ]
+    },
+    {
+      "slug": "lighthouse",
+      "name": "Lighthouse",
+      "icon": "/images/games/brotato/icons/ic_32c114e1c9.webp",
+      "badge": "Rare",
+      "subtitle": "Tier III · Rare · 80 mat",
+      "summary": "+20 Engineering · -1 Engineering · Fog visibility increases by +100. Base cost 80 mat · Limit 1.",
+      "tags": [
+        "Abyssal Terrors",
+        "Max 1"
+      ],
+      "filterGroup": "Rare",
+      "sources": [
+        "Abyssal Terrors"
+      ]
+    },
+    {
+      "slug": "little-frog",
+      "name": "Little Frog",
+      "icon": "/images/games/brotato/icons/ic_1848e39887.webp",
+      "badge": "Uncommon",
+      "subtitle": "Tier II · Uncommon · 45 mat",
+      "summary": "+20 pickup range · +10 Harvesting · -3% Dodge. Base cost 45 mat.",
+      "tags": [
+        "Base Game"
+      ],
+      "filterGroup": "Uncommon",
+      "sources": [
+        "Base Game"
+      ]
+    },
+    {
+      "slug": "little-muscley-dude",
+      "name": "Little Muscley Dude",
+      "icon": "/images/games/brotato/icons/ic_380541dc72.webp",
+      "badge": "Uncommon",
+      "subtitle": "Tier II · Uncommon · 50 mat",
+      "summary": "+3 Melee Damage · +5 Max HP · -15 Range. Base cost 50 mat.",
+      "tags": [
+        "Base Game"
+      ],
+      "filterGroup": "Uncommon",
+      "sources": [
+        "Base Game"
+      ]
+    },
+    {
+      "slug": "lootworm",
+      "name": "Lootworm",
+      "icon": "/images/games/brotato/icons/ic_b4c4f4ce03.webp",
+      "badge": "Common",
+      "subtitle": "Tier I · Common · 30 mat",
+      "summary": "Spawns a Lootworm pet that collects materials and destroys trees for the player. Each time it picks up a material, it has a +1% chance to double it. Base cost 30 mat · Limit 1.",
+      "tags": [
+        "Paws & Claws",
+        "Max 1"
+      ],
+      "filterGroup": "Common",
+      "sources": [
+        "Paws & Claws"
+      ]
+    },
+    {
+      "slug": "lost-duck",
+      "name": "Lost Duck",
+      "icon": "/images/games/brotato/icons/ic_c5ca614991.webp",
+      "badge": "Common",
+      "subtitle": "Tier I · Common · 25 mat",
+      "summary": "+8 Luck · -1 Elemental Damage. Base cost 25 mat.",
+      "tags": [
+        "Base Game"
+      ],
+      "filterGroup": "Common",
+      "sources": [
+        "Base Game"
+      ]
+    },
+    {
+      "slug": "lost-organ",
+      "name": "Lost Organ",
+      "icon": "/images/games/brotato/icons/ic_f0dc3eabef.webp",
+      "badge": "Common",
+      "subtitle": "Tier I · Common · 15 mat",
+      "summary": "+8 Harvesting · -1 HP recovered from consumables. Base cost 15 mat.",
+      "tags": [
+        "Primal Dread"
+      ],
+      "filterGroup": "Common",
+      "sources": [
+        "Primal Dread"
+      ]
+    },
+    {
+      "slug": "lucky-charm",
+      "name": "Lucky Charm",
+      "icon": "/images/games/brotato/icons/ic_ecef814659.webp",
+      "badge": "Rare",
+      "subtitle": "Tier III · Rare · 75 mat",
+      "summary": "+30 Luck · -2 Melee Damage · -1 Ranged Damage. Base cost 75 mat.",
+      "tags": [
+        "Base Game"
+      ],
+      "filterGroup": "Rare",
+      "sources": [
+        "Base Game"
+      ]
+    },
+    {
+      "slug": "lucky-coin",
+      "name": "Lucky Coin",
+      "icon": "/images/games/brotato/icons/ic_37163684ac.webp",
+      "badge": "Legendary",
+      "subtitle": "Tier IV · Legendary · 105 mat",
+      "summary": "+2 Luck · -2 Armor. Base cost 105 mat · Limit 1.",
+      "tags": [
+        "Base Game",
+        "Max 1"
+      ],
+      "filterGroup": "Legendary",
+      "sources": [
+        "Base Game"
+      ]
+    },
+    {
+      "slug": "lumberjack-shirt",
+      "name": "Lumberjack Shirt",
+      "icon": "/images/games/brotato/icons/ic_afd9a851bc.webp",
+      "badge": "Common",
+      "subtitle": "Tier I · Common · 15 mat",
+      "summary": "Trees die in one hit. Base cost 15 mat · Limit 1.",
+      "tags": [
+        "Base Game",
+        "Max 1"
+      ],
+      "filterGroup": "Common",
+      "sources": [
+        "Base Game"
+      ]
+    },
+    {
+      "slug": "lure",
+      "name": "Lure",
+      "icon": "/images/games/brotato/icons/ic_721c7014bb.webp",
+      "badge": "Uncommon",
+      "subtitle": "Tier II · Uncommon · 34 mat",
+      "summary": "+2 HP Regeneration · +2% additional loot aliens appear during the next wave. Base cost 34 mat.",
+      "tags": [
+        "Base Game"
+      ],
+      "filterGroup": "Uncommon",
+      "sources": [
+        "Base Game"
+      ]
+    },
+    {
+      "slug": "magma-boots",
+      "name": "Magma Boots",
+      "icon": "/images/games/brotato/icons/ic_47b45d7f3e.webp",
+      "badge": "Legendary",
+      "subtitle": "Tier IV · Legendary · 100 mat",
+      "summary": "+9% Speed · You take +1% damage per second (does not give invulnerability time). Base cost 100 mat · Limit 1.",
+      "tags": [
+        "Primal Dread",
+        "Max 1"
+      ],
+      "filterGroup": "Legendary",
+      "sources": [
+        "Primal Dread"
+      ]
+    },
+    {
+      "slug": "mammoth",
+      "name": "Mammoth",
+      "icon": "/images/games/brotato/icons/ic_b9396bd440.webp",
+      "badge": "Legendary",
+      "subtitle": "Tier IV · Legendary · 110 mat",
+      "summary": "+20 Melee Damage · +5 HP Regeneration · +5 Knockback · -8% Damage · -3% Speed. Base cost 110 mat.",
+      "tags": [
+        "Base Game"
+      ],
+      "filterGroup": "Legendary",
+      "sources": [
+        "Base Game"
+      ]
+    },
+    {
+      "slug": "mastery",
+      "name": "Mastery",
+      "icon": "/images/games/brotato/icons/ic_81ffc3d435.webp",
+      "badge": "Uncommon",
+      "subtitle": "Tier II · Uncommon · 55 mat",
+      "summary": "+6 Melee Damage · -3 Ranged Damage. Base cost 55 mat.",
+      "tags": [
+        "Base Game"
+      ],
+      "filterGroup": "Uncommon",
+      "sources": [
+        "Base Game"
+      ]
+    },
+    {
+      "slug": "medal",
+      "name": "Medal",
+      "icon": "/images/games/brotato/icons/ic_b4c028e2ad.webp",
+      "badge": "Uncommon",
+      "subtitle": "Tier II · Uncommon · 55 mat",
+      "summary": "+3 Max HP · +3% Damage · +1 Armor · +3% Speed · -4% Crit Chance. Base cost 55 mat.",
+      "tags": [
+        "Base Game"
+      ],
+      "filterGroup": "Uncommon",
+      "sources": [
+        "Base Game"
+      ]
+    },
+    {
+      "slug": "medical-turret",
+      "name": "Medical Turret",
+      "icon": "/images/games/brotato/icons/ic_5d07b8fdd9.webp",
+      "badge": "Uncommon",
+      "subtitle": "Tier II · Uncommon · 40 mat",
+      "summary": "Spawns a medical turret that shoots bullets healing 3 (+5% Engineering) HP. Base cost 40 mat.",
+      "tags": [
+        "Base Game"
+      ],
+      "filterGroup": "Uncommon",
+      "sources": [
+        "Base Game"
+      ]
+    },
+    {
+      "slug": "medikit",
+      "name": "Medikit",
+      "icon": "/images/games/brotato/icons/ic_64115cfc97.webp",
+      "badge": "Legendary",
+      "subtitle": "Tier IV · Legendary · 95 mat",
+      "summary": "+10 HP Regeneration · -10 Luck. Base cost 95 mat.",
+      "tags": [
+        "Base Game"
+      ],
+      "filterGroup": "Legendary",
+      "sources": [
+        "Base Game"
+      ]
+    },
+    {
+      "slug": "metal-detector",
+      "name": "Metal Detector",
+      "icon": "/images/games/brotato/icons/ic_07c7dec151.webp",
+      "badge": "Uncommon",
+      "subtitle": "Tier II · Uncommon · 40 mat",
+      "summary": "+5% chance to double the value of picked up materials · +6 Luck · +2 Engineering · -5% Damage. Base cost 40 mat · Limit 20.",
+      "tags": [
+        "Base Game",
+        "Max 20"
+      ],
+      "filterGroup": "Uncommon",
+      "sources": [
+        "Base Game"
+      ]
+    },
+    {
+      "slug": "metal-plate",
+      "name": "Metal Plate",
+      "icon": "/images/games/brotato/icons/ic_afb22ef795.webp",
+      "badge": "Uncommon",
+      "subtitle": "Tier II · Uncommon · 40 mat",
+      "summary": "+2 Armor · -3% Damage. Base cost 40 mat.",
+      "tags": [
+        "Base Game"
+      ],
+      "filterGroup": "Uncommon",
+      "sources": [
+        "Base Game"
+      ]
+    },
+    {
+      "slug": "mirror",
+      "name": "Mirror",
+      "icon": "/images/games/brotato/icons/ic_be3b755d88.webp",
+      "badge": "Rare",
+      "subtitle": "Tier III · Rare · 60 mat",
+      "summary": "Duplicates the next item you get from the shop (item limits can't be exceeded). Base cost 60 mat.",
+      "tags": [
+        "Abyssal Terrors"
+      ],
+      "filterGroup": "Rare",
+      "sources": [
+        "Abyssal Terrors"
+      ]
+    },
+    {
+      "slug": "missile",
+      "name": "Missile",
+      "icon": "/images/games/brotato/icons/ic_04bfcbe35d.webp",
+      "badge": "Uncommon",
+      "subtitle": "Tier II · Uncommon · 45 mat",
+      "summary": "+10% Damage · -4% Attack Speed. Base cost 45 mat.",
+      "tags": [
+        "Base Game"
+      ],
+      "filterGroup": "Uncommon",
+      "sources": [
+        "Base Game"
+      ]
+    },
+    {
+      "slug": "mosquitor",
+      "name": "Mosquitor",
+      "icon": "/images/games/brotato/icons/ic_4190c2b7d5.webp",
+      "badge": "Uncommon",
+      "subtitle": "Tier II · Uncommon · 40 mat",
+      "summary": "Spawns a Mosquitor pet that flies around you and shoots enemies for 5 (+75% Ranged Damage) damage. Enemies hit take 30% more damage for 5s. It avoids enemies that are already affected. Base cost 40 mat.",
+      "tags": [
+        "Primal Dread"
+      ],
+      "filterGroup": "Uncommon",
+      "sources": [
+        "Primal Dread"
+      ]
+    },
+    {
+      "slug": "mouse",
+      "name": "Mouse",
+      "icon": "/images/games/brotato/icons/ic_a3d38f3978.webp",
+      "badge": "Rare",
+      "subtitle": "Tier III · Rare · 55 mat",
+      "summary": "+5% Life Steal · -5 Harvesting. Base cost 55 mat · Limit 5.",
+      "tags": [
+        "Base Game",
+        "Max 5"
+      ],
+      "filterGroup": "Rare",
+      "sources": [
+        "Base Game"
+      ]
+    },
+    {
+      "slug": "mud-lover",
+      "name": "Mud Lover",
+      "icon": "/images/games/brotato/icons/ic_2f539cf65e.webp",
+      "badge": "Legendary",
+      "subtitle": "Tier IV · Legendary · 80 mat",
+      "summary": "+100% Damage while being in a puddle. Base cost 80 mat · Limit 1.",
+      "tags": [
+        "Primal Dread",
+        "Max 1"
+      ],
+      "filterGroup": "Legendary",
+      "sources": [
+        "Primal Dread"
+      ]
+    },
+    {
+      "slug": "mushroom",
+      "name": "Mushroom",
+      "icon": "/images/games/brotato/icons/ic_bc7551423f.webp",
+      "badge": "Common",
+      "subtitle": "Tier I · Common · 25 mat",
+      "summary": "+3 HP Regeneration · -2 Luck. Base cost 25 mat.",
+      "tags": [
+        "Base Game"
+      ],
+      "filterGroup": "Common",
+      "sources": [
+        "Base Game"
+      ]
+    },
+    {
+      "slug": "mutation",
+      "name": "Mutation",
+      "icon": "/images/games/brotato/icons/ic_36190e27e4.webp",
+      "badge": "Common",
+      "subtitle": "Tier I · Common · 25 mat",
+      "summary": "+1 Ranged Damage · +1 Elemental Damage · -3 Knockback. Base cost 25 mat.",
+      "tags": [
+        "Base Game"
+      ],
+      "filterGroup": "Common",
+      "sources": [
+        "Base Game"
+      ]
+    },
+    {
+      "slug": "nail",
+      "name": "Nail",
+      "icon": "/images/games/brotato/icons/ic_1eba657e60.webp",
+      "badge": "Rare",
+      "subtitle": "Tier III · Rare · 65 mat",
+      "summary": "+5 Engineering · Weapon and pet damage additionally scales with +20 Engineering · -2 Ranged Damage. Base cost 65 mat · Limit 1.",
+      "tags": [
+        "Base Game",
+        "Max 1"
+      ],
+      "filterGroup": "Rare",
+      "sources": [
+        "Base Game"
+      ]
+    },
+    {
+      "slug": "night-goggles",
+      "name": "Night Goggles",
+      "icon": "/images/games/brotato/icons/ic_81510c502a.webp",
+      "badge": "Legendary",
+      "subtitle": "Tier IV · Legendary · 95 mat",
+      "summary": "+15% Crit Chance · +50 Range · -3 Max HP · -1 Armor. Base cost 95 mat.",
+      "tags": [
+        "Base Game"
+      ],
+      "filterGroup": "Legendary",
+      "sources": [
+        "Base Game"
+      ]
+    },
+    {
+      "slug": "octopus",
+      "name": "Octopus",
+      "icon": "/images/games/brotato/icons/ic_59f329ec51.webp",
+      "badge": "Legendary",
+      "subtitle": "Tier IV · Legendary · 105 mat",
+      "summary": "+12 Max HP · +5 HP Regeneration · +3% Life Steal · -8% Crit Chance. Base cost 105 mat.",
+      "tags": [
+        "Base Game"
+      ],
+      "filterGroup": "Legendary",
+      "sources": [
+        "Base Game"
+      ]
+    },
+    {
+      "slug": "padding",
+      "name": "Padding",
+      "icon": "/images/games/brotato/icons/ic_56c2daa8f1.webp",
+      "badge": "Uncommon",
+      "subtitle": "Tier II · Uncommon · 45 mat",
+      "summary": "+3 Max HP · +1 Max HP. Base cost 45 mat · Limit 1.",
+      "tags": [
+        "Base Game",
+        "Max 1"
+      ],
+      "filterGroup": "Uncommon",
+      "sources": [
+        "Base Game"
+      ]
+    },
+    {
+      "slug": "panda",
+      "name": "Panda",
+      "icon": "/images/games/brotato/icons/ic_e758dad9dc.webp",
+      "badge": "Legendary",
+      "subtitle": "Tier IV · Legendary · 100 mat",
+      "summary": "+12 Max HP · +25 Luck · -5% Damage. Base cost 100 mat.",
+      "tags": [
+        "Base Game"
+      ],
+      "filterGroup": "Legendary",
+      "sources": [
+        "Base Game"
+      ]
+    },
+    {
+      "slug": "peaceful-bee",
+      "name": "Peaceful Bee",
+      "icon": "/images/games/brotato/icons/ic_b321a2c06c.webp",
+      "badge": "Common",
+      "subtitle": "Tier I · Common · 18 mat",
+      "summary": "+4% Dodge · +4 Harvesting · -1 Melee Damage · -1 Ranged Damage. Base cost 18 mat.",
+      "tags": [
+        "Base Game"
+      ],
+      "filterGroup": "Common",
+      "sources": [
+        "Base Game"
+      ]
+    },
+    {
+      "slug": "peacock",
+      "name": "Peacock",
+      "icon": "/images/games/brotato/icons/ic_5efa32ae92.webp",
+      "badge": "Rare",
+      "subtitle": "Tier III · Rare · 50 mat",
+      "summary": "+25% XP Gain · +100% XP Gain during the next wave · +50% Enemy Damage during the next wave. Base cost 50 mat.",
+      "tags": [
+        "Base Game"
+      ],
+      "filterGroup": "Rare",
+      "sources": [
+        "Base Game"
+      ]
+    },
+    {
+      "slug": "pearl",
+      "name": "Pearl",
+      "icon": "/images/games/brotato/icons/ic_ca77a27e69.webp",
+      "badge": "Uncommon",
+      "subtitle": "Tier II · Uncommon · 60 mat",
+      "summary": "+1% Damage. Base cost 60 mat · Limit 20.",
+      "tags": [
+        "Abyssal Terrors",
+        "Max 20"
+      ],
+      "filterGroup": "Uncommon",
+      "sources": [
+        "Abyssal Terrors"
+      ]
+    },
+    {
+      "slug": "pencil",
+      "name": "Pencil",
+      "icon": "/images/games/brotato/icons/ic_f6349be1bf.webp",
+      "badge": "Common",
+      "subtitle": "Tier I · Common · 8 mat",
+      "summary": "+1 Engineering. Base cost 8 mat.",
+      "tags": [
+        "Base Game"
+      ],
+      "filterGroup": "Common",
+      "sources": [
+        "Base Game"
+      ]
+    },
+    {
+      "slug": "penguin",
+      "name": "Penguin",
+      "icon": "/images/games/brotato/icons/ic_f2f551fe14.webp",
+      "badge": "Common",
+      "subtitle": "Tier I · Common · 25 mat",
+      "summary": "+1 HP Regeneration · +1 HP Regeneration until the end of the wave when picking up a consumable while at maximum health. Base cost 25 mat · Limit 3.",
+      "tags": [
+        "Abyssal Terrors",
+        "Max 3"
+      ],
+      "filterGroup": "Common",
+      "sources": [
+        "Abyssal Terrors"
+      ]
+    },
+    {
+      "slug": "piggy-bank",
+      "name": "Piggy Bank",
+      "icon": "/images/games/brotato/icons/ic_66838d7a24.webp",
+      "badge": "Uncommon",
+      "subtitle": "Tier II · Uncommon · 40 mat",
+      "summary": "+20% of your materials at the start of waves (stops working at wave 20). Base cost 40 mat · Limit 1.",
+      "tags": [
+        "Base Game",
+        "Max 1"
+      ],
+      "filterGroup": "Uncommon",
+      "sources": [
+        "Base Game"
+      ]
+    },
+    {
+      "slug": "pile-of-books",
+      "name": "Pile of Books",
+      "icon": "/images/games/brotato/icons/ic_5f31996e2b.webp",
+      "badge": "Uncommon",
+      "subtitle": "Tier II · Uncommon · 60 mat",
+      "summary": "Your structures can crit · +5% Crit Chance · +3 Engineering. Base cost 60 mat · Limit 1.",
+      "tags": [
+        "Base Game",
+        "Max 1"
+      ],
+      "filterGroup": "Uncommon",
+      "sources": [
+        "Base Game"
+      ]
+    },
+    {
+      "slug": "plant",
+      "name": "Plant",
+      "icon": "/images/games/brotato/icons/ic_7c15fd8655.webp",
+      "badge": "Common",
+      "subtitle": "Tier I · Common · 15 mat",
+      "summary": "+3 HP Regeneration · -1% Life Steal. Base cost 15 mat.",
+      "tags": [
+        "Base Game"
+      ],
+      "filterGroup": "Common",
+      "sources": [
+        "Base Game"
+      ]
+    },
+    {
+      "slug": "plastic-boots",
+      "name": "Plastic Boots",
+      "icon": "/images/games/brotato/icons/ic_e0ee6ebba2.webp",
+      "badge": "Rare",
+      "subtitle": "Tier III · Rare · 50 mat",
+      "summary": "You are no longer affected by puddles · -3% Speed. Base cost 50 mat · Limit 1.",
+      "tags": [
+        "Primal Dread",
+        "Max 1"
+      ],
+      "filterGroup": "Rare",
+      "sources": [
+        "Primal Dread"
+      ]
+    },
+    {
+      "slug": "plastic-explosive",
+      "name": "Plastic Explosive",
+      "icon": "/images/games/brotato/icons/ic_52c58cad10.webp",
+      "badge": "Rare",
+      "subtitle": "Tier III · Rare · 60 mat",
+      "summary": "+25% Explosion Size. Base cost 60 mat.",
+      "tags": [
+        "Base Game"
+      ],
+      "filterGroup": "Rare",
+      "sources": [
+        "Base Game"
+      ]
+    },
+    {
+      "slug": "pocket-factory",
+      "name": "Pocket Factory",
+      "icon": "/images/games/brotato/icons/ic_2110cdd663.webp",
+      "badge": "Uncommon",
+      "subtitle": "Tier II · Uncommon · 75 mat",
+      "summary": "+2 Engineering · Killing a tree spawns a turret. Base cost 75 mat · Limit 1.",
+      "tags": [
+        "Base Game",
+        "Max 1"
+      ],
+      "filterGroup": "Uncommon",
+      "sources": [
+        "Base Game"
+      ]
+    },
+    {
+      "slug": "pocket-watch",
+      "name": "Pocket Watch",
+      "icon": "/images/games/brotato/icons/ic_fef469fe62.webp",
+      "badge": "Rare",
+      "subtitle": "Tier III · Rare · 60 mat",
+      "summary": "-4% Dodge. Base cost 60 mat · Limit 1.",
+      "tags": [
+        "Primal Dread",
+        "Max 1"
+      ],
+      "filterGroup": "Rare",
+      "sources": [
+        "Primal Dread"
+      ]
+    },
+    {
+      "slug": "poisonous-tonic",
+      "name": "Poisonous Tonic",
+      "icon": "/images/games/brotato/icons/ic_aaa18d6232.webp",
+      "badge": "Rare",
+      "subtitle": "Tier III · Rare · 80 mat",
+      "summary": "+10% Attack Speed · +5% Crit Chance · +15 Range · -2 HP Regeneration. Base cost 80 mat.",
+      "tags": [
+        "Base Game"
+      ],
+      "filterGroup": "Rare",
+      "sources": [
+        "Base Game"
+      ]
+    },
+    {
+      "slug": "potato",
+      "name": "Potato",
+      "icon": "/images/games/brotato/icons/ic_215f8be8be.webp",
+      "badge": "Legendary",
+      "subtitle": "Tier IV · Legendary · 95 mat",
+      "summary": "+3 Max HP · +2 HP Regeneration · +1% Life Steal · +5% Damage · +5% Attack Speed. Base cost 95 mat.",
+      "tags": [
+        "Base Game"
+      ],
+      "filterGroup": "Legendary",
+      "sources": [
+        "Base Game"
+      ]
+    },
+    {
+      "slug": "power-generator",
+      "name": "Power Generator",
+      "icon": "/images/games/brotato/icons/ic_ac914a9de6.webp",
+      "badge": "Rare",
+      "subtitle": "Tier III · Rare · 65 mat",
+      "summary": "+1% Damage · -5% Damage. Base cost 65 mat · Limit 1.",
+      "tags": [
+        "Base Game",
+        "Max 1"
+      ],
+      "filterGroup": "Rare",
+      "sources": [
+        "Base Game"
+      ]
+    },
+    {
+      "slug": "predator-s-claw",
+      "name": "Predator’s Claw",
+      "icon": "/images/games/brotato/icons/ic_55a883cd9e.webp",
+      "badge": "Uncommon",
+      "subtitle": "Tier II · Uncommon · 40 mat",
+      "summary": "+11% Attack Speed · +4% Speed · -1 HP recovered from consumables. Base cost 40 mat.",
+      "tags": [
+        "Primal Dread"
+      ],
+      "filterGroup": "Uncommon",
+      "sources": [
+        "Primal Dread"
+      ]
+    },
+    {
+      "slug": "propeller-hat",
+      "name": "Propeller Hat",
+      "icon": "/images/games/brotato/icons/ic_3840cc426d.webp",
+      "badge": "Common",
+      "subtitle": "Tier I · Common · 28 mat",
+      "summary": "+10 Luck · -2% Damage. Base cost 28 mat.",
+      "tags": [
+        "Base Game"
+      ],
+      "filterGroup": "Common",
+      "sources": [
+        "Base Game"
+      ]
+    },
+    {
+      "slug": "pumpkin",
+      "name": "Pumpkin",
+      "icon": "/images/games/brotato/icons/ic_635ed50a7a.webp",
+      "badge": "Uncommon",
+      "subtitle": "Tier II · Uncommon · 40 mat",
+      "summary": "+15% Piercing Damage. Can't go above base damage · -2% Damage. Base cost 40 mat.",
+      "tags": [
+        "Base Game"
+      ],
+      "filterGroup": "Uncommon",
+      "sources": [
+        "Base Game"
+      ]
+    },
+    {
+      "slug": "pyromaniac",
+      "name": "Pyromaniac",
+      "icon": "/images/games/brotato/icons/ic_60ba62004a.webp",
+      "badge": "Legendary",
+      "subtitle": "Tier IV · Legendary · 100 mat",
+      "summary": "Burning from each of your weapons, pets and turrets stacks instead of only keeping the strongest one · -13% Crit Chance. Base cost 100 mat · Limit 1.",
+      "tags": [
+        "Primal Dread",
+        "Max 1"
+      ],
+      "filterGroup": "Legendary",
+      "sources": [
+        "Primal Dread"
+      ]
+    },
+    {
+      "slug": "raptor-eye",
+      "name": "Raptor Eye",
+      "icon": "/images/games/brotato/icons/ic_da72fd260b.webp",
+      "badge": "Legendary",
+      "subtitle": "Tier IV · Legendary · 100 mat",
+      "summary": "+50%x Critical Damage Multiplier · -13 Luck. Base cost 100 mat · Limit 1.",
+      "tags": [
+        "Primal Dread",
+        "Max 1"
+      ],
+      "filterGroup": "Legendary",
+      "sources": [
+        "Primal Dread"
+      ]
+    },
+    {
+      "slug": "ratzilla",
+      "name": "Ratzilla",
+      "icon": "/images/games/brotato/icons/ic_61a6845cdd.webp",
+      "badge": "Common",
+      "subtitle": "Tier I · Common · 30 mat",
+      "summary": "Spawns a Ratzilla pet that deals 4 (+10% Max HP) damage. Base cost 30 mat.",
+      "tags": [
+        "Paws & Claws"
+      ],
+      "filterGroup": "Common",
+      "sources": [
+        "Paws & Claws"
+      ]
+    },
+    {
+      "slug": "recycling-machine",
+      "name": "Recycling Machine",
+      "icon": "/images/games/brotato/icons/ic_9c7a3ea0e6.webp",
+      "badge": "Uncommon",
+      "subtitle": "Tier II · Uncommon · 35 mat",
+      "summary": "Gain 35% more materials from recycling items. Base cost 35 mat · Limit 1.",
+      "tags": [
+        "Base Game",
+        "Max 1"
+      ],
+      "filterGroup": "Uncommon",
+      "sources": [
+        "Base Game"
+      ]
+    },
+    {
+      "slug": "regeneration-potion",
+      "name": "Regeneration Potion",
+      "icon": "/images/games/brotato/icons/ic_818f7b7b9a.webp",
+      "badge": "Legendary",
+      "subtitle": "Tier IV · Legendary · 90 mat",
+      "summary": "+3 HP Regeneration. Base cost 90 mat · Limit 1.",
+      "tags": [
+        "Base Game",
+        "Max 1"
+      ],
+      "filterGroup": "Legendary",
+      "sources": [
+        "Base Game"
+      ]
+    },
+    {
+      "slug": "reinforced-steel",
+      "name": "Reinforced Steel",
+      "icon": "/images/games/brotato/icons/ic_0b640feeb3.webp",
+      "badge": "Uncommon",
+      "subtitle": "Tier II · Uncommon · 50 mat",
+      "summary": "+2 Ranged Damage · +3 Engineering · -3% Speed. Base cost 50 mat.",
+      "tags": [
+        "Base Game"
+      ],
+      "filterGroup": "Uncommon",
+      "sources": [
+        "Base Game"
+      ]
+    },
+    {
+      "slug": "resting-goldfish",
+      "name": "Resting Goldfish",
+      "icon": "/images/games/brotato/icons/ic_d563b80246.webp",
+      "badge": "Rare",
+      "subtitle": "Tier III · Rare · 30 mat",
+      "summary": "This goldfish is resting after a hard day's work. Base cost 30 mat · Special / non-shop.",
+      "tags": [
+        "Abyssal Terrors",
+        "Special"
+      ],
+      "filterGroup": "Rare",
+      "sources": [
+        "Abyssal Terrors"
+      ]
+    },
+    {
+      "slug": "retromation-s-hoodie",
+      "name": "Retromation’s Hoodie",
+      "icon": "/images/games/brotato/icons/ic_6a3bc64c3b.webp",
+      "badge": "Legendary",
+      "subtitle": "Tier IV · Legendary · 110 mat",
+      "summary": "+2% Attack Speed · -80 Range. Base cost 110 mat · Limit 1.",
+      "tags": [
+        "Base Game",
+        "Max 1"
+      ],
+      "filterGroup": "Legendary",
+      "sources": [
+        "Base Game"
+      ]
+    },
+    {
+      "slug": "ricochet",
+      "name": "Ricochet",
+      "icon": "/images/games/brotato/icons/ic_7624e6cfac.webp",
+      "badge": "Legendary",
+      "subtitle": "Tier IV · Legendary · 110 mat",
+      "summary": "Your projectiles gain +1 bounce · -25% Damage. Base cost 110 mat.",
+      "tags": [
+        "Base Game"
+      ],
+      "filterGroup": "Legendary",
+      "sources": [
+        "Base Game"
+      ]
+    },
+    {
+      "slug": "rip-and-tear",
+      "name": "Rip and Tear",
+      "icon": "/images/games/brotato/icons/ic_781c2bc89d.webp",
+      "badge": "Rare",
+      "subtitle": "Tier III · Rare · 65 mat",
+      "summary": "Enemies have a 20% chance to explode for 10 (+50% Melee Damage) damage when they die · -5% Crit Chance. Base cost 65 mat · Limit 5.",
+      "tags": [
+        "Base Game",
+        "Max 5"
+      ],
+      "filterGroup": "Rare",
+      "sources": [
+        "Base Game"
+      ]
+    },
+    {
+      "slug": "riposte",
+      "name": "Riposte",
+      "icon": "/images/games/brotato/icons/ic_148e4e7ffe.webp",
+      "badge": "Uncommon",
+      "subtitle": "Tier II · Uncommon · 40 mat",
+      "summary": "+2 Melee Damage · 100% chance to deal 1 (+300% Melee Damage) damage to an enemy when dodging their attack. Base cost 40 mat.",
+      "tags": [
+        "Base Game"
+      ],
+      "filterGroup": "Uncommon",
+      "sources": [
+        "Base Game"
+      ]
+    },
+    {
+      "slug": "ritual",
+      "name": "Ritual",
+      "icon": "/images/games/brotato/icons/ic_b0b6fbb450.webp",
+      "badge": "Uncommon",
+      "subtitle": "Tier II · Uncommon · 60 mat",
+      "summary": "+6% Damage · +2% Life Steal · -2 Engineering. Base cost 60 mat.",
+      "tags": [
+        "Base Game"
+      ],
+      "filterGroup": "Uncommon",
+      "sources": [
+        "Base Game"
+      ]
+    },
+    {
+      "slug": "robot-arm",
+      "name": "Robot Arm",
+      "icon": "/images/games/brotato/icons/ic_69ae8434ab.webp",
+      "badge": "Legendary",
+      "subtitle": "Tier IV · Legendary · 100 mat",
+      "summary": "+3 Melee Damage at the end of a wave · +3 Engineering at the end of a wave · -1 Max HP at the end of a wave. Base cost 100 mat.",
+      "tags": [
+        "Base Game"
+      ],
+      "filterGroup": "Legendary",
+      "sources": [
+        "Base Game"
+      ]
+    },
+    {
+      "slug": "rusty-antenna",
+      "name": "Rusty Antenna",
+      "icon": "/images/games/brotato/icons/ic_0684f30d44.webp",
+      "badge": "Common",
+      "subtitle": "Tier I · Common · 12 mat",
+      "summary": "+20 Structure Range · +1 Engineering · -1 HP Regeneration. Base cost 12 mat.",
+      "tags": [
+        "Primal Dread"
+      ],
+      "filterGroup": "Common",
+      "sources": [
+        "Primal Dread"
+      ]
+    },
+    {
+      "slug": "sad-tomato",
+      "name": "Sad Tomato",
+      "icon": "/images/games/brotato/icons/ic_204bb289d6.webp",
+      "badge": "Rare",
+      "subtitle": "Tier III · Rare · 50 mat",
+      "summary": "+8 HP Regeneration · Start waves with -50 HP. Base cost 50 mat · Limit 1.",
+      "tags": [
+        "Base Game",
+        "Max 1"
+      ],
+      "filterGroup": "Rare",
+      "sources": [
+        "Base Game"
+      ]
+    },
+    {
+      "slug": "saltwater",
+      "name": "Saltwater",
+      "icon": "/images/games/brotato/icons/ic_3a323657b2.webp",
+      "badge": "Uncommon",
+      "subtitle": "Tier II · Uncommon · 50 mat",
+      "summary": "+2 Melee Damage · +3% Attack Speed · -1 Elemental Damage. Base cost 50 mat · Limit 1.",
+      "tags": [
+        "Abyssal Terrors",
+        "Max 1"
+      ],
+      "filterGroup": "Uncommon",
+      "sources": [
+        "Abyssal Terrors"
+      ]
+    },
+    {
+      "slug": "scapegoat",
+      "name": "Scapegoat",
+      "icon": "/images/games/brotato/icons/ic_ebd019ba3e.webp",
+      "badge": "Legendary",
+      "subtitle": "Tier IV · Legendary · 110 mat",
+      "summary": "Spawns a Scapegoat pet that moves around the map and gets targeted by enemies instead of the player. When it dies, the player can revive it by standing next to it. Base cost 110 mat · Limit 1.",
+      "tags": [
+        "Paws & Claws",
+        "Max 1"
+      ],
+      "filterGroup": "Legendary",
+      "sources": [
+        "Paws & Claws"
+      ]
+    },
+    {
+      "slug": "scar",
+      "name": "Scar",
+      "icon": "/images/games/brotato/icons/ic_caa1b936a2.webp",
+      "badge": "Common",
+      "subtitle": "Tier I · Common · 25 mat",
+      "summary": "+20% XP Gain · -8 Range. Base cost 25 mat.",
+      "tags": [
+        "Base Game"
+      ],
+      "filterGroup": "Common",
+      "sources": [
+        "Base Game"
+      ]
+    },
+    {
+      "slug": "scared-sausage",
+      "name": "Scared Sausage",
+      "icon": "/images/games/brotato/icons/ic_7c71154145.webp",
+      "badge": "Common",
+      "subtitle": "Tier I · Common · 25 mat",
+      "summary": "Attacks have a 25% chance to deal 1x3 (+100% Elemental Damage) burning damage. Base cost 25 mat · Limit 4.",
+      "tags": [
+        "Base Game",
+        "Max 4"
+      ],
+      "filterGroup": "Common",
+      "sources": [
+        "Base Game"
+      ]
+    },
+    {
+      "slug": "scarf",
+      "name": "Scarf",
+      "icon": "/images/games/brotato/icons/ic_43c67b0e3a.webp",
+      "badge": "Rare",
+      "subtitle": "Tier III · Rare · 80 mat",
+      "summary": "+4 HP Regeneration · +4 Melee Damage · +4% Speed · +25% Enemy Speed during the next wave. Base cost 80 mat.",
+      "tags": [
+        "Abyssal Terrors"
+      ],
+      "filterGroup": "Rare",
+      "sources": [
+        "Abyssal Terrors"
+      ]
+    },
+    {
+      "slug": "scope",
+      "name": "Scope",
+      "icon": "/images/games/brotato/icons/ic_27ed9a0ba6.webp",
+      "badge": "Uncommon",
+      "subtitle": "Tier II · Uncommon · 48 mat",
+      "summary": "+2 Ranged Damage · +25 Range · -7% Attack Speed. Base cost 48 mat.",
+      "tags": [
+        "Base Game"
+      ],
+      "filterGroup": "Uncommon",
+      "sources": [
+        "Base Game"
+      ]
+    },
+    {
+      "slug": "seashell",
+      "name": "Seashell",
+      "icon": "/images/games/brotato/icons/ic_a0aea761a8.webp",
+      "badge": "Legendary",
+      "subtitle": "Tier IV · Legendary · 100 mat",
+      "summary": "-10% Damage. Base cost 100 mat · Limit 1.",
+      "tags": [
+        "Abyssal Terrors",
+        "Max 1"
+      ],
+      "filterGroup": "Legendary",
+      "sources": [
+        "Abyssal Terrors"
+      ]
+    },
+    {
+      "slug": "shackles",
+      "name": "Shackles",
+      "icon": "/images/games/brotato/icons/ic_8e67ad1729.webp",
+      "badge": "Rare",
+      "subtitle": "Tier III · Rare · 80 mat",
+      "summary": "+8 HP Regeneration · +8 Engineering · +80 Range · Your Speed is capped at its current value [0%]. Base cost 80 mat · Limit 1.",
+      "tags": [
+        "Base Game",
+        "Max 1"
+      ],
+      "filterGroup": "Rare",
+      "sources": [
+        "Base Game"
+      ]
+    },
+    {
+      "slug": "shady-potion",
+      "name": "Shady Potion",
+      "icon": "/images/games/brotato/icons/ic_64a9338461.webp",
+      "badge": "Uncommon",
+      "subtitle": "Tier II · Uncommon · 48 mat",
+      "summary": "+20 Luck · -2 HP Regeneration. Base cost 48 mat.",
+      "tags": [
+        "Base Game"
+      ],
+      "filterGroup": "Uncommon",
+      "sources": [
+        "Base Game"
+      ]
+    },
+    {
+      "slug": "sharp-bullet",
+      "name": "Sharp Bullet",
+      "icon": "/images/games/brotato/icons/ic_0ab89de4e1.webp",
+      "badge": "Common",
+      "subtitle": "Tier I · Common · 25 mat",
+      "summary": "Projectiles pierce through +1% additional target · -20% Piercing Damage · -5% Damage · -3 Knockback. Base cost 25 mat · Limit 1.",
+      "tags": [
+        "Base Game",
+        "Max 1"
+      ],
+      "filterGroup": "Common",
+      "sources": [
+        "Base Game"
+      ]
+    },
+    {
+      "slug": "shaving-foam-can",
+      "name": "Shaving Foam Can",
+      "icon": "/images/games/brotato/icons/ic_9a9741b5fc.webp",
+      "badge": "Rare",
+      "subtitle": "Tier III · Rare · 65 mat",
+      "summary": "+1 Evolution · Enemies have more chance to spawn mecha. Base cost 65 mat · Limit 1.",
+      "tags": [
+        "Primal Dread",
+        "Max 1"
+      ],
+      "filterGroup": "Rare",
+      "sources": [
+        "Primal Dread"
+      ]
+    },
+    {
+      "slug": "shaving-foam-can-2",
+      "name": "Shaving Foam Can",
+      "icon": "/images/games/brotato/icons/ic_9a9741b5fc.webp",
+      "badge": "Rare",
+      "subtitle": "Tier III · Rare · 65 mat",
+      "summary": "-1 Evolution · Enemies have more chance to spawn mutated. Base cost 65 mat · Limit 1.",
+      "tags": [
+        "Primal Dread",
+        "Max 1"
+      ],
+      "filterGroup": "Rare",
+      "sources": [
+        "Primal Dread"
+      ]
+    },
+    {
+      "slug": "shmoop",
+      "name": "Shmoop",
+      "icon": "/images/games/brotato/icons/ic_b77bb73dca.webp",
+      "badge": "Rare",
+      "subtitle": "Tier III · Rare · 60 mat",
+      "summary": "+6 Max HP · +2 HP Regeneration · -2 Melee Damage · -1 Ranged Damage. Base cost 60 mat.",
+      "tags": [
+        "Base Game"
+      ],
+      "filterGroup": "Rare",
+      "sources": [
+        "Base Game"
+      ]
+    },
+    {
+      "slug": "sifd-s-relic",
+      "name": "Sifd’s Relic",
+      "icon": "/images/games/brotato/icons/ic_ce95db3caf.webp",
+      "badge": "Legendary",
+      "subtitle": "Tier IV · Legendary · 100 mat",
+      "summary": "+3 Armor · +100% chance to instantly attract a material when it’s dropped. Base cost 100 mat · Limit 1.",
+      "tags": [
+        "Base Game",
+        "Max 1"
+      ],
+      "filterGroup": "Legendary",
+      "sources": [
+        "Base Game"
+      ]
+    },
+    {
+      "slug": "silver-bullet",
+      "name": "Silver Bullet",
+      "icon": "/images/games/brotato/icons/ic_05d51bb9a3.webp",
+      "badge": "Rare",
+      "subtitle": "Tier III · Rare · 70 mat",
+      "summary": "+25% damage against bosses and elites. Base cost 70 mat.",
+      "tags": [
+        "Base Game"
+      ],
+      "filterGroup": "Rare",
+      "sources": [
+        "Base Game"
+      ]
+    },
+    {
+      "slug": "small-fish",
+      "name": "Small Fish",
+      "icon": "/images/games/brotato/icons/ic_95c3083a31.webp",
+      "badge": "Common",
+      "subtitle": "Tier I · Common · 18 mat",
+      "summary": "-3% Attack Speed. Base cost 18 mat.",
+      "tags": [
+        "Abyssal Terrors"
+      ],
+      "filterGroup": "Common",
+      "sources": [
+        "Abyssal Terrors"
+      ]
+    },
+    {
+      "slug": "small-magazine",
+      "name": "Small Magazine",
+      "icon": "/images/games/brotato/icons/ic_2ba91097dc.webp",
+      "badge": "Uncommon",
+      "subtitle": "Tier II · Uncommon · 60 mat",
+      "summary": "+2 Ranged Damage · +10% Attack Speed · -6% Damage. Base cost 60 mat.",
+      "tags": [
+        "Base Game"
+      ],
+      "filterGroup": "Uncommon",
+      "sources": [
+        "Base Game"
+      ]
+    },
+    {
+      "slug": "smelly-rafflesia",
+      "name": "Smelly Rafflesia",
+      "icon": "/images/games/brotato/icons/ic_492ff9e69c.webp",
+      "badge": "Rare",
+      "subtitle": "Tier III · Rare · 80 mat",
+      "summary": "Attacks have a 10% chance to make enemies take 25% more damage for 5 seconds. Base cost 80 mat · Limit 4.",
+      "tags": [
+        "Primal Dread",
+        "Max 4"
+      ],
+      "filterGroup": "Rare",
+      "sources": [
+        "Primal Dread"
+      ]
+    },
+    {
+      "slug": "snail",
+      "name": "Snail",
+      "icon": "/images/games/brotato/icons/ic_3402bc26fe.webp",
+      "badge": "Uncommon",
+      "subtitle": "Tier II · Uncommon · 40 mat",
+      "summary": "-8% Enemy Speed · -3% Speed. Base cost 40 mat · Limit 1.",
+      "tags": [
+        "Base Game",
+        "Max 1"
+      ],
+      "filterGroup": "Uncommon",
+      "sources": [
+        "Base Game"
+      ]
+    },
+    {
+      "slug": "snake",
+      "name": "Snake",
+      "icon": "/images/games/brotato/icons/ic_c8384a002a.webp",
+      "badge": "Common",
+      "subtitle": "Tier I · Common · 25 mat",
+      "summary": "Burning spreads to an additional nearby enemy · -1 Max HP. Base cost 25 mat.",
+      "tags": [
+        "Base Game"
+      ],
+      "filterGroup": "Common",
+      "sources": [
+        "Base Game"
+      ]
+    },
+    {
+      "slug": "snowball",
+      "name": "Snowball",
+      "icon": "/images/games/brotato/icons/ic_e60e44a910.webp",
+      "badge": "Uncommon",
+      "subtitle": "Tier II · Uncommon · 50 mat",
+      "summary": "+1 Elemental Damage every time you get an item that increases Elemental Damage. Base cost 50 mat · Limit 1.",
+      "tags": [
+        "Base Game",
+        "Max 1"
+      ],
+      "filterGroup": "Uncommon",
+      "sources": [
+        "Base Game"
+      ]
+    },
+    {
+      "slug": "spicy-sauce",
+      "name": "Spicy Sauce",
+      "icon": "/images/games/brotato/icons/ic_23a5496c02.webp",
+      "badge": "Uncommon",
+      "subtitle": "Tier II · Uncommon · 40 mat",
+      "summary": "+3 Max HP · Consumables have a 50% chance to explode for 0 (+100% Max HP) damage when picked up. Base cost 40 mat · Limit 2.",
+      "tags": [
+        "Base Game",
+        "Max 2"
+      ],
+      "filterGroup": "Uncommon",
+      "sources": [
+        "Base Game"
+      ]
+    },
+    {
+      "slug": "spider",
+      "name": "Spider",
+      "icon": "/images/games/brotato/icons/ic_2e50232c2e.webp",
+      "badge": "Legendary",
+      "subtitle": "Tier IV · Legendary · 110 mat",
+      "summary": "+12% Damage · +6% Attack Speed for every different weapon you have · -3% Dodge · -5 Harvesting. Base cost 110 mat.",
+      "tags": [
+        "Base Game"
+      ],
+      "filterGroup": "Legendary",
+      "sources": [
+        "Base Game"
+      ]
+    },
+    {
+      "slug": "spyglass",
+      "name": "Spyglass",
+      "icon": "/images/games/brotato/icons/ic_795fcb56ba.webp",
+      "badge": "Uncommon",
+      "subtitle": "Tier II · Uncommon · 30 mat",
+      "summary": "+10 Range · -25% Reroll Price. Base cost 30 mat · Limit 2.",
+      "tags": [
+        "Abyssal Terrors",
+        "Max 2"
+      ],
+      "filterGroup": "Uncommon",
+      "sources": [
+        "Abyssal Terrors"
+      ]
+    },
+    {
+      "slug": "starfish",
+      "name": "Starfish",
+      "icon": "/images/games/brotato/icons/ic_90e1d5ab3f.webp",
+      "badge": "Rare",
+      "subtitle": "Tier III · Rare · 75 mat",
+      "summary": "+20 materials dropped from enemies · +10 Harvesting · +15% Enemy Damage. Base cost 75 mat · Limit 3.",
+      "tags": [
+        "Abyssal Terrors",
+        "Max 3"
+      ],
+      "filterGroup": "Rare",
+      "sources": [
+        "Abyssal Terrors"
+      ]
+    },
+    {
+      "slug": "statue",
+      "name": "Statue",
+      "icon": "/images/games/brotato/icons/ic_27ae568e22.webp",
+      "badge": "Rare",
+      "subtitle": "Tier III · Rare · 60 mat",
+      "summary": "+40% Attack Speed while standing still · -10% Speed. Base cost 60 mat.",
+      "tags": [
+        "Base Game"
+      ],
+      "filterGroup": "Rare",
+      "sources": [
+        "Base Game"
+      ]
+    },
+    {
+      "slug": "stone-skin",
+      "name": "Stone Skin",
+      "icon": "/images/games/brotato/icons/ic_d302dc3084.webp",
+      "badge": "Rare",
+      "subtitle": "Tier III · Rare · 85 mat",
+      "summary": "+1 Max HP · -6% Attack Speed. Base cost 85 mat · Limit 1.",
+      "tags": [
+        "Base Game",
+        "Max 1"
+      ],
+      "filterGroup": "Rare",
+      "sources": [
+        "Base Game"
+      ]
+    },
+    {
+      "slug": "strange-book",
+      "name": "Strange Book",
+      "icon": "/images/games/brotato/icons/ic_b74d2d9e72.webp",
+      "badge": "Rare",
+      "subtitle": "Tier III · Rare · 70 mat",
+      "summary": "+1 Engineering · -1 Melee Damage · -1 Ranged Damage. Base cost 70 mat · Limit 1.",
+      "tags": [
+        "Base Game",
+        "Max 1"
+      ],
+      "filterGroup": "Rare",
+      "sources": [
+        "Base Game"
+      ]
+    },
+    {
+      "slug": "sunglasses",
+      "name": "Sunglasses",
+      "icon": "/images/games/brotato/icons/ic_e293b54eb3.webp",
+      "badge": "Uncommon",
+      "subtitle": "Tier II · Uncommon · 50 mat",
+      "summary": "+10% Crit Chance · -1 Armor. Base cost 50 mat.",
+      "tags": [
+        "Base Game"
+      ],
+      "filterGroup": "Uncommon",
+      "sources": [
+        "Base Game"
+      ]
+    },
+    {
+      "slug": "sunken-bell",
+      "name": "Sunken Bell",
+      "icon": "/images/games/brotato/icons/ic_1abc284c78.webp",
+      "badge": "Rare",
+      "subtitle": "Tier III · Rare · 50 mat",
+      "summary": "Once per wave, you explode for 100 (+500% Melee Damage, +500% Ranged Damage, +500% Elemental Damage, +500% Engineering) damage when you fall below 40% health. Base cost 50 mat · Limit 1.",
+      "tags": [
+        "Abyssal Terrors",
+        "Max 1"
+      ],
+      "filterGroup": "Rare",
+      "sources": [
+        "Abyssal Terrors"
+      ]
+    },
+    {
+      "slug": "tardigrade",
+      "name": "Tardigrade",
+      "icon": "/images/games/brotato/icons/ic_32b5c0709b.webp",
+      "badge": "Rare",
+      "subtitle": "Tier III · Rare · 50 mat",
+      "summary": "Nullifies the damage of one hit taken every wave. Base cost 50 mat.",
+      "tags": [
+        "Base Game"
+      ],
+      "filterGroup": "Rare",
+      "sources": [
+        "Base Game"
+      ]
+    },
+    {
+      "slug": "tentacle",
+      "name": "Tentacle",
+      "icon": "/images/games/brotato/icons/ic_426c71c2e2.webp",
+      "badge": "Uncommon",
+      "subtitle": "Tier II · Uncommon · 35 mat",
+      "summary": "+3% Crit Chance · +20% chance to heal 1 HP when killing an enemy with a critical hit. Base cost 35 mat · Limit 5.",
+      "tags": [
+        "Base Game",
+        "Max 5"
+      ],
+      "filterGroup": "Uncommon",
+      "sources": [
+        "Base Game"
+      ]
+    },
+    {
+      "slug": "terrified-onion",
+      "name": "Terrified Onion",
+      "icon": "/images/games/brotato/icons/ic_8c39d3efb2.webp",
+      "badge": "Common",
+      "subtitle": "Tier I · Common · 15 mat",
+      "summary": "+4% Speed · -5 Luck. Base cost 15 mat.",
+      "tags": [
+        "Base Game"
+      ],
+      "filterGroup": "Common",
+      "sources": [
+        "Base Game"
+      ]
+    },
+    {
+      "slug": "titanium-excess",
+      "name": "Titanium Excess",
+      "icon": "/images/games/brotato/icons/ic_d9b1486058.webp",
+      "badge": "Uncommon",
+      "subtitle": "Tier II · Uncommon · 30 mat",
+      "summary": "-33% Dismantle price · -3% Dodge. Base cost 30 mat · Limit 2.",
+      "tags": [
+        "Primal Dread",
+        "Max 2"
+      ],
+      "filterGroup": "Uncommon",
+      "sources": [
+        "Primal Dread"
+      ]
+    },
+    {
+      "slug": "toolbox",
+      "name": "Toolbox",
+      "icon": "/images/games/brotato/icons/ic_e76c3d5030.webp",
+      "badge": "Rare",
+      "subtitle": "Tier III · Rare · 55 mat",
+      "summary": "+6 Engineering · -8% Attack Speed. Base cost 55 mat.",
+      "tags": [
+        "Base Game"
+      ],
+      "filterGroup": "Rare",
+      "sources": [
+        "Base Game"
+      ]
+    },
+    {
+      "slug": "torture",
+      "name": "Torture",
+      "icon": "/images/games/brotato/icons/ic_06b0d65d42.webp",
+      "badge": "Legendary",
+      "subtitle": "Tier IV · Legendary · 100 mat",
+      "summary": "+15 Max HP · Restore +5 HP per second. Cannot heal any other way. Base cost 100 mat · Limit 1.",
+      "tags": [
+        "Base Game",
+        "Max 1"
+      ],
+      "filterGroup": "Legendary",
+      "sources": [
+        "Base Game"
+      ]
+    },
+    {
+      "slug": "toxic-sludge",
+      "name": "Toxic Sludge",
+      "icon": "/images/games/brotato/icons/ic_33b9142262.webp",
+      "badge": "Common",
+      "subtitle": "Tier I · Common · 20 mat",
+      "summary": "+2 Elemental Damage · -2% Dodge. Base cost 20 mat.",
+      "tags": [
+        "Base Game"
+      ],
+      "filterGroup": "Common",
+      "sources": [
+        "Base Game"
+      ]
+    },
+    {
+      "slug": "tractor",
+      "name": "Tractor",
+      "icon": "/images/games/brotato/icons/ic_2f1666aa54.webp",
+      "badge": "Rare",
+      "subtitle": "Tier III · Rare · 70 mat",
+      "summary": "+40 Harvesting · -8% Damage. Base cost 70 mat.",
+      "tags": [
+        "Base Game"
+      ],
+      "filterGroup": "Rare",
+      "sources": [
+        "Base Game"
+      ]
+    },
+    {
+      "slug": "treasure-map",
+      "name": "Treasure Map",
+      "icon": "/images/games/brotato/icons/ic_6513064490.webp",
+      "badge": "Uncommon",
+      "subtitle": "Tier II · Uncommon · 35 mat",
+      "summary": "+20% chance of finding an extra item in a crate. Base cost 35 mat · Limit 5.",
+      "tags": [
+        "Abyssal Terrors",
+        "Max 5"
+      ],
+      "filterGroup": "Uncommon",
+      "sources": [
+        "Abyssal Terrors"
+      ]
+    },
+    {
+      "slug": "tree",
+      "name": "Tree",
+      "icon": "/images/games/brotato/icons/ic_7639f84053.webp",
+      "badge": "Common",
+      "subtitle": "Tier I · Common · 15 mat",
+      "summary": "More trees spawn. Base cost 15 mat.",
+      "tags": [
+        "Base Game"
+      ],
+      "filterGroup": "Common",
+      "sources": [
+        "Base Game"
+      ]
+    },
+    {
+      "slug": "triangle-of-power",
+      "name": "Triangle of Power",
+      "icon": "/images/games/brotato/icons/ic_aedcbef2d0.webp",
+      "badge": "Rare",
+      "subtitle": "Tier III · Rare · 65 mat",
+      "summary": "+20% Damage · +1 Armor · -2% Damage when you take damage until the end of the wave. Base cost 65 mat.",
+      "tags": [
+        "Base Game"
+      ],
+      "filterGroup": "Rare",
+      "sources": [
+        "Base Game"
+      ]
+    },
+    {
+      "slug": "tumor",
+      "name": "Tumor",
+      "icon": "/images/games/brotato/icons/ic_cfbc7f2124.webp",
+      "badge": "Common",
+      "subtitle": "Tier I · Common · 1 mat",
+      "summary": "Non-shop placeholder item with no stat modifiers (occupies an inventory slot in Primal Dread). Base cost 1 mat · Special / non-shop.",
+      "tags": [
+        "Primal Dread",
+        "Special"
+      ],
+      "filterGroup": "Common",
+      "sources": [
+        "Primal Dread"
+      ]
+    },
+    {
+      "slug": "turret",
+      "name": "Turret",
+      "icon": "/images/games/brotato/icons/ic_63b1ff1523.webp",
+      "badge": "Common",
+      "subtitle": "Tier I · Common · 13 mat",
+      "summary": "Spawns a turret that shoots bullets dealing 10 (+80% Engineering) damage. Base cost 13 mat.",
+      "tags": [
+        "Base Game"
+      ],
+      "filterGroup": "Common",
+      "sources": [
+        "Base Game"
+      ]
+    },
+    {
+      "slug": "tyler",
+      "name": "Tyler",
+      "icon": "/images/games/brotato/icons/ic_8406580e84.webp",
+      "badge": "Uncommon",
+      "subtitle": "Tier II · Uncommon · 62 mat",
+      "summary": "Spawns a little guy that slowly shoots 10 piercing lightning projectiles around him for 12 (+90% Engineering, +90% Elemental Damage) damage each. Base cost 62 mat.",
+      "tags": [
+        "Base Game"
+      ],
+      "filterGroup": "Uncommon",
+      "sources": [
+        "Base Game"
+      ]
+    },
+    {
+      "slug": "ugly-tooth",
+      "name": "Ugly Tooth",
+      "icon": "/images/games/brotato/icons/ic_d4bf27413d.webp",
+      "badge": "Common",
+      "subtitle": "Tier I · Common · 25 mat",
+      "summary": "-3% Speed. Base cost 25 mat · Limit 1.",
+      "tags": [
+        "Base Game",
+        "Max 1"
+      ],
+      "filterGroup": "Common",
+      "sources": [
+        "Base Game"
+      ]
+    },
+    {
+      "slug": "used-lifeform-scanner",
+      "name": "Used Lifeform Scanner",
+      "icon": "/images/games/brotato/icons/ic_65926a1697.webp",
+      "badge": "Rare",
+      "subtitle": "Tier III · Rare · 50 mat",
+      "summary": "This item has been used to replace an Elite event by a Horde event · +3 Knockback. Base cost 50 mat · Special / non-shop.",
+      "tags": [
+        "Primal Dread",
+        "Special"
+      ],
+      "filterGroup": "Rare",
+      "sources": [
+        "Primal Dread"
+      ]
+    },
+    {
+      "slug": "vigilante-ring",
+      "name": "Vigilante Ring",
+      "icon": "/images/games/brotato/icons/ic_18d62e3a82.webp",
+      "badge": "Rare",
+      "subtitle": "Tier III · Rare · 92 mat",
+      "summary": "+3% Damage at the end of a wave. Base cost 92 mat.",
+      "tags": [
+        "Base Game"
+      ],
+      "filterGroup": "Rare",
+      "sources": [
+        "Base Game"
+      ]
+    },
+    {
+      "slug": "virus",
+      "name": "Virus",
+      "icon": "/images/games/brotato/icons/ic_e37d1d0219.webp",
+      "badge": "Rare",
+      "subtitle": "Tier III · Rare · 65 mat",
+      "summary": "Evolved (mecha and mutated) enemies have a +25% chance to be charmed instead of dying · -5% Attack Speed. Base cost 65 mat · Limit 1.",
+      "tags": [
+        "Primal Dread",
+        "Max 1"
+      ],
+      "filterGroup": "Rare",
+      "sources": [
+        "Primal Dread"
+      ]
+    },
+    {
+      "slug": "wandering-bot",
+      "name": "Wandering Bot",
+      "icon": "/images/games/brotato/icons/ic_4efe04c4ce.webp",
+      "badge": "Rare",
+      "subtitle": "Tier III · Rare · 60 mat",
+      "summary": "Spawns a little bot that slows down nearby enemies. Base cost 60 mat.",
+      "tags": [
+        "Base Game"
+      ],
+      "filterGroup": "Rare",
+      "sources": [
+        "Base Game"
+      ]
+    },
+    {
+      "slug": "warrior-helmet",
+      "name": "Warrior Helmet",
+      "icon": "/images/games/brotato/icons/ic_467a0271ea.webp",
+      "badge": "Rare",
+      "subtitle": "Tier III · Rare · 80 mat",
+      "summary": "+3 Armor · +5 Max HP · -5% Speed. Base cost 80 mat.",
+      "tags": [
+        "Base Game"
+      ],
+      "filterGroup": "Rare",
+      "sources": [
+        "Base Game"
+      ]
+    },
+    {
+      "slug": "weird-food",
+      "name": "Weird Food",
+      "icon": "/images/games/brotato/icons/ic_e49710cd7f.webp",
+      "badge": "Common",
+      "subtitle": "Tier I · Common · 20 mat",
+      "summary": "+2 HP recovered from consumables · -2% Dodge. Base cost 20 mat.",
+      "tags": [
+        "Base Game"
+      ],
+      "filterGroup": "Common",
+      "sources": [
+        "Base Game"
+      ]
+    },
+    {
+      "slug": "weird-ghost",
+      "name": "Weird Ghost",
+      "icon": "/images/games/brotato/icons/ic_7550729a7f.webp",
+      "badge": "Common",
+      "subtitle": "Tier I · Common · 12 mat",
+      "summary": "+3 Max HP · Start the next wave with 1 HP. Base cost 12 mat.",
+      "tags": [
+        "Base Game"
+      ],
+      "filterGroup": "Common",
+      "sources": [
+        "Base Game"
+      ]
+    },
+    {
+      "slug": "wheat",
+      "name": "Wheat",
+      "icon": "/images/games/brotato/icons/ic_ffd48d63a0.webp",
+      "badge": "Rare",
+      "subtitle": "Tier III · Rare · 85 mat",
+      "summary": "+4 Melee Damage · +2 Ranged Damage · +10 Harvesting · -2 Elemental Damage. Base cost 85 mat.",
+      "tags": [
+        "Base Game"
+      ],
+      "filterGroup": "Rare",
+      "sources": [
+        "Base Game"
+      ]
+    },
+    {
+      "slug": "wheelbarrow",
+      "name": "Wheelbarrow",
+      "icon": "/images/games/brotato/icons/ic_c4a6d72f51.webp",
+      "badge": "Uncommon",
+      "subtitle": "Tier II · Uncommon · 40 mat",
+      "summary": "+16 Harvesting · -1 Armor. Base cost 40 mat.",
+      "tags": [
+        "Base Game"
+      ],
+      "filterGroup": "Uncommon",
+      "sources": [
+        "Base Game"
+      ]
+    },
+    {
+      "slug": "whetstone",
+      "name": "Whetstone",
+      "icon": "/images/games/brotato/icons/ic_4d087561f8.webp",
+      "badge": "Uncommon",
+      "subtitle": "Tier II · Uncommon · 40 mat",
+      "summary": "+4% Life Steal · -3 Knockback. Base cost 40 mat.",
+      "tags": [
+        "Base Game"
+      ],
+      "filterGroup": "Uncommon",
+      "sources": [
+        "Base Game"
+      ]
+    },
+    {
+      "slug": "whistle",
+      "name": "Whistle",
+      "icon": "/images/games/brotato/icons/ic_309c0e1427.webp",
+      "badge": "Common",
+      "subtitle": "Tier I · Common · 25 mat",
+      "summary": "+50% chance for loot aliens to appear · +20% movement speed for loot aliens · Whistles when a loot alien spawns. Base cost 25 mat · Limit 1.",
+      "tags": [
+        "Abyssal Terrors",
+        "Max 1"
+      ],
+      "filterGroup": "Common",
+      "sources": [
+        "Abyssal Terrors"
+      ]
+    },
+    {
+      "slug": "white-flag",
+      "name": "White Flag",
+      "icon": "/images/games/brotato/icons/ic_262310be7d.webp",
+      "badge": "Uncommon",
+      "subtitle": "Tier II · Uncommon · 40 mat",
+      "summary": "+5 Harvesting. Base cost 40 mat · Limit 1.",
+      "tags": [
+        "Base Game",
+        "Max 1"
+      ],
+      "filterGroup": "Uncommon",
+      "sources": [
+        "Base Game"
+      ]
+    },
+    {
+      "slug": "wildfire-mutation",
+      "name": "Wildfire Mutation",
+      "icon": "/images/games/brotato/icons/ic_1eea50f79c.webp",
+      "badge": "Legendary",
+      "subtitle": "Tier IV · Legendary · 140 mat",
+      "summary": "+25% chance that a mutating item is replaced by a mutated item of a better tier. One of the replaced item's effects is then copied onto the Tumor. Base cost 140 mat · Limit 1.",
+      "tags": [
+        "Primal Dread",
+        "Max 1"
+      ],
+      "filterGroup": "Legendary",
+      "sources": [
+        "Primal Dread"
+      ]
+    },
+    {
+      "slug": "will-o-wisp",
+      "name": "Will-o’-Wisp",
+      "icon": "/images/games/brotato/icons/ic_1304a0a308.webp",
+      "badge": "Rare",
+      "subtitle": "Tier III · Rare · 80 mat",
+      "summary": "-7% Attack Speed. Base cost 80 mat.",
+      "tags": [
+        "New Dawn"
+      ],
+      "filterGroup": "Rare",
+      "sources": [
+        "New Dawn"
+      ]
+    },
+    {
+      "slug": "wings",
+      "name": "Wings",
+      "icon": "/images/games/brotato/icons/ic_f6e5d8348e.webp",
+      "badge": "Rare",
+      "subtitle": "Tier III · Rare · 85 mat",
+      "summary": "+10% Speed · +30 Range · -2 Elemental Damage. Base cost 85 mat.",
+      "tags": [
+        "Base Game"
+      ],
+      "filterGroup": "Rare",
+      "sources": [
+        "Base Game"
+      ]
+    },
+    {
+      "slug": "wisdom",
+      "name": "Wisdom",
+      "icon": "/images/games/brotato/icons/ic_7ce3a74c7b.webp",
+      "badge": "Rare",
+      "subtitle": "Tier III · Rare · 85 mat",
+      "summary": "-15% Damage. Base cost 85 mat · Limit 1.",
+      "tags": [
+        "Base Game",
+        "Max 1"
+      ],
+      "filterGroup": "Rare",
+      "sources": [
+        "Base Game"
+      ]
+    },
+    {
+      "slug": "wolf-helmet",
+      "name": "Wolf Helmet",
+      "icon": "/images/games/brotato/icons/ic_dc395d856d.webp",
+      "badge": "Legendary",
+      "subtitle": "Tier IV · Legendary · 90 mat",
+      "summary": "+10 Elemental Damage · +20 Luck · -5 Engineering. Base cost 90 mat.",
+      "tags": [
+        "Base Game"
+      ],
+      "filterGroup": "Legendary",
+      "sources": [
+        "Base Game"
+      ]
+    }
+  ]
+}

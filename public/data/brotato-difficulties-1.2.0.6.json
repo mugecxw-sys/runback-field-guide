@@ -1,0 +1,86 @@
+{
+  "game": "brotato",
+  "version": "1.2.0.6",
+  "category": "difficulties",
+  "label": "Difficulties",
+  "count": 7,
+  "entities": [
+    {
+      "slug": "danger-0",
+      "name": "Danger 0",
+      "icon": "/images/games/brotato/icons/ic_fc03a4d269.webp",
+      "badge": "Tier 0",
+      "subtitle": "Playable Difficulty Setting",
+      "summary": "No difficulty modifiers.",
+      "tags": [
+        "Danger 0"
+      ]
+    },
+    {
+      "slug": "danger-1",
+      "name": "Danger 1",
+      "icon": "/images/games/brotato/icons/ic_cf1ca7ebe1.webp",
+      "badge": "Tier 1",
+      "subtitle": "Playable Difficulty Setting",
+      "summary": "New enemies appear.",
+      "tags": [
+        "Danger 1"
+      ]
+    },
+    {
+      "slug": "danger-2",
+      "name": "Danger 2",
+      "icon": "/images/games/brotato/icons/ic_518589607e.webp",
+      "badge": "Tier 2",
+      "subtitle": "Playable Difficulty Setting",
+      "summary": "New enemies appear · Elites and hordes appear.",
+      "tags": [
+        "Danger 2"
+      ]
+    },
+    {
+      "slug": "danger-3",
+      "name": "Danger 3",
+      "icon": "/images/games/brotato/icons/ic_50fb8acb29.webp",
+      "badge": "Tier 3",
+      "subtitle": "Playable Difficulty Setting",
+      "summary": "Enemy damage: +12% · Enemy health: +12% · New enemies appear · Elites and hordes appear.",
+      "tags": [
+        "Danger 3"
+      ]
+    },
+    {
+      "slug": "danger-4",
+      "name": "Danger 4",
+      "icon": "/images/games/brotato/icons/ic_b8aea756e1.webp",
+      "badge": "Tier 4",
+      "subtitle": "Playable Difficulty Setting",
+      "summary": "Enemy damage: +26% · Enemy health: +26% · New enemies appear · Elites and hordes appear · More elites and hordes appear.",
+      "tags": [
+        "Danger 4"
+      ]
+    },
+    {
+      "slug": "danger-5",
+      "name": "Danger 5",
+      "icon": "/images/games/brotato/icons/ic_911379f3a3.webp",
+      "badge": "Tier 5",
+      "subtitle": "Playable Difficulty Setting",
+      "summary": "Enemy damage: +40% · Enemy health: +40% · New enemies appear · Elites and hordes appear · More elites and hordes appear · Two bosses spawn on Wave 20.",
+      "tags": [
+        "Danger 5"
+      ]
+    },
+    {
+      "slug": "nightmare",
+      "name": "Nightmare",
+      "icon": "/images/games/brotato/icons/ic_6e4d79c564.webp",
+      "badge": "Tier 6",
+      "subtitle": "Playable Difficulty Setting",
+      "summary": "Enemy damage: +60% · Enemy health: +60% · Enemy speed: +10% · +10% shop price inflation · Everything from Danger 5 · Elites and hordes appear · More elites and hordes appear · Two bosses spawn on Wave 20 · Environmental projectiles appear · Obscuring fog appears.",
+      "tags": [
+        "Special Mode"
+      ]
+    }
+  ]
+}

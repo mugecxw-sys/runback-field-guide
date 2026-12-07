@@ -1,0 +1,151 @@
+.section {
+  --ink: #f0ede4;
+  --soft: #bbb4a4;
+  --accent: #e56b55;
+  --material: #7be088;
+  --stroke: #403931;
+  --surface: #171512;
+  --inset: #100f0d;
+  --over: #231f1a;
+  --display: 'Bahnschrift', 'DIN Alternate', 'Arial Narrow', system-ui, sans-serif;
+  color: var(--ink);
+}
+
+:global(html[data-theme='day']) .section {
+  --ink: #221d18;
+  --soft: #575046;
+  --accent: #b83724;
+  --material: #1d6b38;
+  --stroke: #c7bfb2;
+  --surface: #f5f2ec;
+  --inset: #eae4d9;
+  --over: #e2dacd;
+}
+
+.panel {
+  border: 1px solid var(--stroke);
+  background: var(--surface);
+  padding: 20px 22px 24px;
+}
+
+.header {
+  padding-bottom: 16px;
+  border-bottom: 1px solid var(--stroke);
+}
+
+.eyebrowRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.eyebrow {
+  margin: 0;
+  color: var(--material);
+  font-size: 0.74rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.backLink {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  color: var(--accent);
+  font-size: 0.8rem;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.backLink:hover {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.header h1 {
+  margin: 8px 0 0;
+  font: 700 clamp(1.7rem, 3.2vw, 2.25rem)/1.12 var(--display);
+  color: var(--ink);
+}
+
+.lead {
+  margin: 10px 0 0;
+  max-width: 66ch;
+  color: var(--soft);
+  font-size: 0.9rem;
+  line-height: 1.58;
+}
+
+.sectionGrid {
+  display: grid;
+  gap: 14px;
+  margin-top: 18px;
+}
+
+.sectionCard {
+  border: 1px solid var(--stroke);
+  background: var(--inset);
+  padding: 14px 16px;
+  scroll-margin-top: 24px;
+}
+
+.sectionCard h2 {
+  margin: 0 0 10px;
+  padding-bottom: 8px;
+  border-bottom: 1px solid var(--stroke);
+  font: 700 1.15rem/1.18 var(--display);
+  color: var(--ink);
+}
+
+.sectionLinkList {
+  display: flex;
+  flex-direction: column;
+}
+
+.sectionLink {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 10px 4px;
+  color: inherit;
+  text-decoration: none;
+}
+
+.sectionLink + .sectionLink {
+  border-top: 1px solid var(--stroke);
+}
+
+.sectionLink:hover {
+  background: var(--over);
+}
+
+.sectionLink > span {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  min-width: 0;
+}
+
+.sectionLink strong {
+  color: var(--ink);
+  font-size: 0.9rem;
+  font-weight: 650;
+}
+
+.sectionLink:hover strong {
+  color: var(--accent);
+}
+
+.sectionLink > span > span {
+  color: var(--soft);
+  font-size: 0.79rem;
+  line-height: 1.48;
+}
+
+.sectionLink svg {
+  flex: none;
+  color: var(--accent);
+}

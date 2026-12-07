@@ -1,0 +1,152 @@
+{
+  "game": "brotato",
+  "version": "1.2.0.6",
+  "category": "pets",
+  "label": "Pets & Structures",
+  "count": 13,
+  "entities": [
+    {
+      "slug": "ammosaurus",
+      "name": "Ammosaurus",
+      "icon": "/images/games/brotato/icons/ic_234d9354d6.webp",
+      "badge": "Companion",
+      "subtitle": "Companion & Structure",
+      "summary": "Spawns an Ammosaurus pet wielding a copy of your best weapon.",
+      "tags": [
+        "Companion"
+      ]
+    },
+    {
+      "slug": "blazemander",
+      "name": "Blazemander",
+      "icon": "/images/games/brotato/icons/ic_f18a756f97.webp",
+      "badge": "Companion",
+      "subtitle": "Companion & Structure",
+      "summary": "Spawns a Blazemander pet that deals 1 (+1% Elemental Damage) damage. Every 4 seconds, it shoots burning projectiles in all directions, each dealing 1 (+1% Elemental Damage) damage. Enemies hit by any of these attacks take 3x5 (+50% Elemental Damage) burning damage.",
+      "tags": [
+        "Companion"
+      ]
+    },
+    {
+      "slug": "bonk-dog",
+      "name": "Bonk Dog",
+      "icon": "/images/games/brotato/icons/ic_a5c377ab0e.webp",
+      "badge": "Companion",
+      "subtitle": "Companion & Structure",
+      "summary": "Spawns a Bonk Dog pet that deals 10 (+60% Melee Damage) damage. Every 5 seconds, it performs a dash attack that deals 8 (+40% Melee Damage) explosive damage in an area.",
+      "tags": [
+        "Companion"
+      ]
+    },
+    {
+      "slug": "bot-o-mine",
+      "name": "Bot-O-Mine",
+      "icon": "/images/games/brotato/icons/ic_331019bec4.webp",
+      "badge": "Structure",
+      "subtitle": "Companion & Structure",
+      "summary": "Spawns a Bot-O-Mine structure that shoots bullets dealing 10 (+100% Engineering) damage. It also spawns a landmine every 12 seconds dealing 10 (+100% Engineering) damage in an area.",
+      "tags": [
+        "Structure"
+      ]
+    },
+    {
+      "slug": "catling-gun",
+      "name": "Catling Gun",
+      "icon": "/images/games/brotato/icons/ic_4cf95765cb.webp",
+      "badge": "Companion",
+      "subtitle": "Companion & Structure",
+      "summary": "Spawns a Catling Gun pet that shoots bullets dealing 10 (+60% Ranged Damage) damage. Its attack speed increases when the player or pets stay close.",
+      "tags": [
+        "Companion"
+      ]
+    },
+    {
+      "slug": "doc-moth",
+      "name": "Doc Moth",
+      "icon": "/images/games/brotato/icons/ic_e04334f606.webp",
+      "badge": "Companion",
+      "subtitle": "Companion & Structure",
+      "summary": "Spawns a Doc Moth pet that flies around the map. When the player is inside its aura, their HP regeneration and Life Steal are doubled.",
+      "tags": [
+        "Companion"
+      ]
+    },
+    {
+      "slug": "hungry-hungry-dinosaur",
+      "name": "Hungry Hungry Dinosaur",
+      "icon": "/images/games/brotato/icons/ic_2bee1fe79a.webp",
+      "badge": "Companion",
+      "subtitle": "Companion & Structure",
+      "summary": "Spawns a Hungry Hungry Dinosaur pet that deals 12 (+25% Max HP) damage. It hunts down and eats the fruits it sees, permanently gaining +1 damage with each one.",
+      "tags": [
+        "Companion"
+      ]
+    },
+    {
+      "slug": "jellyshield",
+      "name": "Jellyshield",
+      "icon": "/images/games/brotato/icons/ic_ec6a86ae27.webp",
+      "badge": "Companion",
+      "subtitle": "Companion & Structure",
+      "summary": "Spawns a Jellyshield pet that orbits around the player. It can block projectiles.",
+      "tags": [
+        "Companion"
+      ]
+    },
+    {
+      "slug": "lootworm",
+      "name": "Lootworm",
+      "icon": "/images/games/brotato/icons/ic_64c14e1d4d.webp",
+      "badge": "Companion",
+      "subtitle": "Companion & Structure",
+      "summary": "Spawns a Lootworm pet that collects materials and destroys trees for the player. Each time it picks up a material, it has a +1% chance to double it.",
+      "tags": [
+        "Companion"
+      ]
+    },
+    {
+      "slug": "mosquitor",
+      "name": "Mosquitor",
+      "icon": "/images/games/brotato/icons/ic_a04cef4ff8.webp",
+      "badge": "Companion",
+      "subtitle": "Companion & Structure",
+      "summary": "Spawns a Mosquitor pet that flies around you and shoots enemies for 5 (+75% Ranged Damage) damage. Enemies hit take 30% more damage for 5s. It avoids enemies that are already affected. Cooldown 0.75s · Range 400.",
+      "tags": [
+        "Companion"
+      ]
+    },
+    {
+      "slug": "ratzilla",
+      "name": "Ratzilla",
+      "icon": "/images/games/brotato/icons/ic_32d3ccd21a.webp",
+      "badge": "Companion",
+      "subtitle": "Companion & Structure",
+      "summary": "Spawns a Ratzilla pet that deals 4 (+10% Max HP) damage. Cooldown 0.42s · Range 150.",
+      "tags": [
+        "Companion"
+      ]
+    },
+    {
+      "slug": "scapegoat",
+      "name": "Scapegoat",
+      "icon": "/images/games/brotato/icons/ic_ba623dbc0a.webp",
+      "badge": "Companion",
+      "subtitle": "Companion & Structure",
+      "summary": "Spawns a Scapegoat pet that moves around the map and gets targeted by enemies instead of the player. When it dies, the player can revive it by standing next to it.",
+      "tags": [
+        "Companion"
+      ]
+    },
+    {
+      "slug": "wandering-bot",
+      "name": "Wandering Bot",
+      "icon": "/images/games/brotato/icons/ic_4efe04c4ce.webp",
+      "badge": "Companion",
+      "subtitle": "Companion & Structure",
+      "summary": "Spawns a little bot that slows down nearby enemies.",
+      "tags": [
+        "Companion"
+      ]
+    }
+  ]
+}
