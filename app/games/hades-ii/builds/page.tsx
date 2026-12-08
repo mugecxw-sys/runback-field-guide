@@ -4,11 +4,10 @@ import { HadesIIBuildsPage } from '@/components/game-wiki/hades-ii-section-pages
 import { siteUrl } from '@/lib/repo-guide-pages';
 
 export const metadata: Metadata = {
-  title: 'Hades II Builds | RUNBACK',
+  title: 'Hades II Best Builds (V1.143476): All 24 Aspects & 6 Nocturnal Arms | RUNBACK',
   description:
-    'Weapon build plans, 32 Fear setups, and quick links to Hades II Weapons, Aspects, Boons, and Arcana.',
+    'Complete meta loadouts for all 24 Aspects across all 6 Nocturnal Arms in Hades II V1.143476 — exact Boon priorities, Daedalus Hammers, 30-Grasp Arcana, Selene Hex, and Keepsake paths.',
   alternates: { canonical: siteUrl + hadesIIPaths.builds },
-  robots: { index: false, follow: true },
 };
 
 export default function Page() {

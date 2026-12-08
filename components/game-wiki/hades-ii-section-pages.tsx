@@ -9,7 +9,17 @@ import {
   Wrench,
 } from 'lucide-react';
 import { findLibrary, type GameArticle } from '@/lib/game-articles';
+import {
+  hadesIIBuilds,
+  hadesIIBuildsFaq,
+  hadesIIBuildsVersion,
+} from '@/lib/hades-ii-builds-data';
+import { getHadesIIWikiIcon } from '@/lib/hades-ii-image-manifest';
 import { GameBreadcrumb, GameWikiShell } from './game-wiki';
+import {
+  HadesIIBuildsBrowser,
+  type HadesIIBuildSummaryRow,
+} from './hades-ii-builds-browser';
 import {
   guideAnchorId,
   hadesIIHubHref,
@@ -17,6 +27,7 @@ import {
   hadesIIWikiCategories,
   hadesIIWikiConfig,
 } from './hades-ii-wiki-config';
+import buildStyles from './hades-ii-build.module.css';
 import styles from './hades-ii-wiki.module.css';
 
 function GuideRow({ article }: { article: GameArticle }) {
@@ -106,6 +117,23 @@ export function HadesIIBuildsPage() {
     .map((slug) => hadesIIWikiCategories.find((c) => c.slug === slug))
     .filter((c): c is (typeof hadesIIWikiCategories)[number] => Boolean(c));
 
+  const buildSummaryRows: HadesIIBuildSummaryRow[] = hadesIIBuilds.map((b) => {
+    const iconAsset =
+      getHadesIIWikiIcon(b.aspectIcon) ?? getHadesIIWikiIcon(b.weaponIcon);
+    return {
+      buildId: b.buildId,
+      slug: b.slug,
+      href: b.href,
+      weaponName: b.weaponName,
+      aspectName: b.aspectName,
+      iconSrc: iconAsset?.src,
+      archetypeTag: b.archetypeTag,
+      coreGods: b.coreGods,
+      signatureDuo: b.signatureDuo,
+      tldr: b.tldr,
+    };
+  });
+
   return (
     <GameWikiShell
       config={hadesIIWikiConfig}
@@ -125,7 +153,9 @@ export function HadesIIBuildsPage() {
         <section className={styles.panel}>
           <header className={styles.header}>
             <div className={styles.eyebrowRow}>
-              <p className={styles.eyebrow}>Hades II Builds</p>
+              <p className={styles.eyebrow}>
+                Hades II Builds · {hadesIIBuildsVersion}
+              </p>
               <Link className={styles.backLink} href={hadesIIPaths.overview}>
                 <ArrowLeft size={14} aria-hidden="true" /> Overview
               </Link>
@@ -136,15 +166,76 @@ export function HadesIIBuildsPage() {
                 aria-hidden="true"
                 style={{ display: 'inline', verticalAlign: '-3px', marginRight: 8 }}
               />
-              Builds
+              Hades II Best Builds ({hadesIIBuilds.length} Aspects · 6 Nocturnal Arms)
             </h1>
             <p className={styles.lead}>
-              Starting weapon plans, 32 Fear build setups, and the Wiki
-              databases you need to assemble a consistent loadout.
+              Complete meta loadouts for all {hadesIIBuilds.length} Aspects
+              across all 6 Nocturnal Arms in {hadesIIBuildsVersion} — with Boon
+              priorities, Daedalus Hammers, 30-Grasp Arcana, Selene Hex
+              synergies, and Region 1–4 Keepsake paths for Underworld and
+              Surface runs.
             </p>
           </header>
 
           <div className={styles.sectionStack}>
+            <div className={buildStyles.build}>
+              <section className={buildStyles.blockSection} style={{ marginTop: 0 }}>
+                <h2 className={buildStyles.blockHeading}>
+                  Nocturnal Arms Meta Builds ({hadesIIBuildsVersion})
+                </h2>
+                <HadesIIBuildsBrowser items={buildSummaryRows} />
+              </section>
+
+              <section className={buildStyles.blockSection}>
+                <h2 className={buildStyles.blockHeading}>
+                  Quick Navigation Index
+                </h2>
+                <div className={buildStyles.tableWrap}>
+                  <table>
+                    <thead>
+                      <tr>
+                        <th>Weapon &amp; Aspect</th>
+                        <th>Archetype</th>
+                        <th>Core Gods</th>
+                        <th>Signature Duo / Legendary</th>
+                      </tr>
+                    </thead>
+                    <tbody>
+                      {hadesIIBuilds.map((build) => (
+                        <tr key={build.slug}>
+                          <td>
+                            <a
+                              href={build.href}
+                              className={buildStyles.backLink}
+                            >
+                              {build.weaponName} — {build.aspectName}
+                            </a>
+                          </td>
+                          <td>{build.archetypeTag}</td>
+                          <td>{build.coreGods.join(' + ')}</td>
+                          <td>{build.signatureDuo}</td>
+                        </tr>
+                      ))}
+                    </tbody>
+                  </table>
+                </div>
+              </section>
+
+              <section className={buildStyles.blockSection}>
+                <h2 className={buildStyles.blockHeading}>
+                  Frequently Asked Questions
+                </h2>
+                <div className={buildStyles.faqList}>
+                  {hadesIIBuildsFaq.map((item) => (
+                    <div key={item.question} className={buildStyles.faqItem}>
+                      <h3>{item.question}</h3>
+                      <p>{item.answer}</p>
+                    </div>
+                  ))}
+                </div>
+              </section>
+            </div>
+
             <section className={styles.sectionCard}>
               <h2>Build &amp; Fear Guides</h2>
               <div className={styles.sectionLinkList}>

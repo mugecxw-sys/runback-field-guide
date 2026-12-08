@@ -1,0 +1,921 @@
+.build {
+  --ink: #eef0dd;
+  --soft: #bbcabe;
+  --mint: #a5e4d0;
+  --accent: #74c9ad;
+  --gold: #e8b959;
+  --rec: #b79ced;
+  --bad: #ef7467;
+  --good: #7be0a8;
+  --stroke: #34554a;
+  --surface: #0c1d19;
+  --inset: #081512;
+  --over: #142e25;
+  --serif: 'Palatino Linotype', Palatino, Georgia, serif;
+  display: grid;
+  gap: 16px;
+  min-width: 0;
+  color: var(--ink);
+  container: hades-build / inline-size;
+}
+
+:global(html[data-theme='day']) .build {
+  --ink: #18362c;
+  --soft: #415c50;
+  --mint: #1d5849;
+  --accent: #184d3f;
+  --gold: #8c5c0c;
+  --rec: #5f3ca3;
+  --bad: #b53528;
+  --good: #1b6b42;
+  --stroke: #9ab8a9;
+  --surface: #f2f6ef;
+  --inset: #e5eee2;
+  --over: #dbe8d9;
+}
+
+.build a:focus-visible {
+  outline: 2px solid var(--mint);
+  outline-offset: 2px;
+}
+
+.panel {
+  min-width: 0;
+  border: 1px solid var(--stroke);
+  background: var(--surface);
+  padding: 18px 20px 24px;
+}
+
+/* Header */
+.header {
+  padding-bottom: 16px;
+  border-bottom: 1px solid var(--stroke);
+}
+
+.eyebrowRow {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 10px;
+}
+
+.eyebrow {
+  margin: 0;
+  color: var(--mint);
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+.backLink {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  color: var(--mint);
+  font-size: 0.78rem;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.backLink:hover {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.titleRow {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.heroIconFrame {
+  display: grid;
+  place-items: center;
+  width: 58px;
+  height: 58px;
+  flex: none;
+  border: 1px solid color-mix(in srgb, var(--gold) 55%, var(--stroke));
+  background: var(--inset);
+}
+
+.heroIconFrame img {
+  width: 48px;
+  height: 48px;
+  object-fit: contain;
+}
+
+.header h1 {
+  margin: 0;
+  color: var(--ink);
+  font: 700 clamp(1.55rem, 3vw, 2.15rem)/1.14 var(--serif);
+}
+
+.published {
+  margin: 6px 0 0;
+  color: var(--soft);
+  font-size: 0.74rem;
+}
+
+/* TL;DR / Core Idea */
+.tldr {
+  margin-top: 16px;
+  border: 1px solid var(--stroke);
+  border-left: 4px solid var(--gold);
+  background: color-mix(in srgb, var(--gold) 8%, var(--inset));
+  padding: 12px 15px;
+  color: var(--ink);
+  font-size: 0.88rem;
+  line-height: 1.58;
+}
+
+.tldr strong {
+  color: var(--gold);
+  font-weight: 700;
+}
+
+/* Meta 4-stat grid */
+.metaGrid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 10px;
+  margin-top: 14px;
+}
+
+.metaItem {
+  border: 1px solid var(--stroke);
+  background: var(--inset);
+  padding: 10px 12px;
+}
+
+.metaItem span {
+  display: block;
+  color: var(--soft);
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.metaItem strong {
+  display: block;
+  margin-top: 4px;
+  color: var(--ink);
+  font-size: 0.84rem;
+  font-weight: 650;
+  line-height: 1.35;
+  font-variant-numeric: tabular-nums;
+}
+
+/* Modular Blocks */
+.blockSection {
+  margin-top: 24px;
+}
+
+.blockHeadingRow {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 12px;
+  padding-bottom: 6px;
+  border-bottom: 1px solid var(--stroke);
+}
+
+.blockHeading {
+  margin: 0 0 12px;
+  padding-bottom: 6px;
+  border-bottom: 1px solid var(--stroke);
+  color: var(--ink);
+  font: 700 1.2rem/1.2 var(--serif);
+}
+
+.blockHeadingRow .blockHeading {
+  margin: 0;
+  padding-bottom: 0;
+  border-bottom: 0;
+}
+
+.graspPill {
+  border: 1px solid color-mix(in srgb, var(--mint) 55%, var(--stroke));
+  background: color-mix(in srgb, var(--mint) 12%, var(--inset));
+  color: var(--mint);
+  padding: 2px 8px;
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  font-variant-numeric: tabular-nums;
+}
+
+/* Block 1: Boons & Hammers Cards */
+.cardGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(185px, 1fr));
+  gap: 10px;
+}
+
+.itemCard {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-width: 0;
+  border: 1px solid var(--stroke);
+  background: var(--inset);
+  padding: 30px 14px 14px;
+  text-align: center;
+  text-decoration: none;
+  color: inherit;
+  transition: background-color 120ms ease, border-color 120ms ease;
+}
+
+.itemCard:hover {
+  background: var(--over);
+  border-color: var(--mint);
+}
+
+.tierCore {
+  border-color: color-mix(in srgb, var(--gold) 65%, var(--stroke));
+}
+
+.tierRec {
+  border-color: color-mix(in srgb, var(--rec) 60%, var(--stroke));
+}
+
+.badge {
+  position: absolute;
+  top: 8px;
+  left: 8px;
+  border: 1px solid var(--stroke);
+  padding: 1px 6px;
+  font-size: 0.62rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.tierCore .badge {
+  border-color: color-mix(in srgb, var(--gold) 55%, transparent);
+  background: color-mix(in srgb, var(--gold) 14%, transparent);
+  color: var(--gold);
+}
+
+.tierRec .badge {
+  border-color: color-mix(in srgb, var(--rec) 55%, transparent);
+  background: color-mix(in srgb, var(--rec) 14%, transparent);
+  color: var(--rec);
+}
+
+.tierAlt .badge {
+  border-color: var(--stroke);
+  background: var(--surface);
+  color: var(--soft);
+}
+
+.iconBox {
+  display: grid;
+  place-items: center;
+  width: 56px;
+  height: 56px;
+  margin-bottom: 10px;
+  border: 1px solid var(--stroke);
+  background: var(--surface);
+  overflow: hidden;
+}
+
+.iconBox img {
+  width: 48px;
+  height: 48px;
+  object-fit: contain;
+}
+
+.cardSlot {
+  margin: 0 0 3px;
+  color: var(--mint);
+  font-size: 0.67rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.itemCard h3 {
+  margin: 0;
+  color: var(--ink);
+  font: 700 1rem/1.2 var(--serif);
+}
+
+.itemCard p {
+  margin: 6px 0 0;
+  color: var(--soft);
+  font-size: 0.77rem;
+  line-height: 1.46;
+}
+
+/* Block 2: 30-Grasp Arcana Loadout Grid */
+.arcanaGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 8px;
+}
+
+.arcanaCard {
+  display: grid;
+  grid-template-columns: 42px minmax(0, 1fr);
+  gap: 10px;
+  align-items: start;
+  border: 1px solid var(--stroke);
+  background: var(--inset);
+  padding: 10px 11px;
+  text-decoration: none;
+  color: inherit;
+  transition: background-color 120ms ease, border-color 120ms ease;
+}
+
+.arcanaCard:hover {
+  background: var(--over);
+  border-color: var(--mint);
+}
+
+.arcanaIconBox {
+  display: grid;
+  place-items: center;
+  width: 42px;
+  height: 62px;
+  border: 1px solid var(--stroke);
+  background: var(--surface);
+  overflow: hidden;
+}
+
+.arcanaIconBox img {
+  width: 38px;
+  height: 58px;
+  object-fit: contain;
+}
+
+.arcanaTop {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 6px;
+}
+
+.arcanaTop strong {
+  color: var(--ink);
+  font: 700 0.9rem/1.2 var(--serif);
+}
+
+.graspCost {
+  flex: none;
+  border: 1px solid color-mix(in srgb, var(--gold) 50%, var(--stroke));
+  background: color-mix(in srgb, var(--gold) 12%, transparent);
+  color: var(--gold);
+  padding: 1px 5px;
+  font-size: 0.64rem;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+}
+
+.arcanaCard p {
+  margin: 4px 0 0;
+  color: var(--soft);
+  font-size: 0.74rem;
+  line-height: 1.42;
+}
+
+.arcanaNote {
+  margin: 10px 0 0;
+  color: var(--soft);
+  font-size: 0.77rem;
+  line-height: 1.5;
+}
+
+/* Block 3: Selene Hex & Path of Stars Spotlight */
+.hexCard {
+  display: grid;
+  grid-template-columns: 64px minmax(0, 1fr);
+  gap: 14px;
+  align-items: start;
+  border: 1px solid color-mix(in srgb, var(--rec) 55%, var(--stroke));
+  background: color-mix(in srgb, var(--rec) 7%, var(--inset));
+  padding: 14px 16px;
+}
+
+.hexIconBox {
+  display: grid;
+  place-items: center;
+  width: 64px;
+  height: 64px;
+  border: 1px solid color-mix(in srgb, var(--rec) 50%, var(--stroke));
+  background: var(--surface);
+}
+
+.hexIconBox img {
+  width: 52px;
+  height: 52px;
+  object-fit: contain;
+}
+
+.hexHeader {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.hexHeader h3 {
+  margin: 0;
+  color: var(--ink);
+  font: 700 1.06rem/1.2 var(--serif);
+}
+
+.hexTag {
+  color: var(--rec);
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.hexSummary {
+  margin: 6px 0 0;
+  color: var(--ink);
+  font-size: 0.83rem;
+  line-height: 1.52;
+}
+
+.hexNodes {
+  margin: 10px 0 0;
+  padding-left: 18px;
+  color: var(--soft);
+  font-size: 0.78rem;
+  line-height: 1.48;
+}
+
+.hexNodes li + li {
+  margin-top: 4px;
+}
+
+/* Block 4: Keepsake Progression Path */
+.keepsakeGrid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 10px;
+}
+
+.keepsakeCard {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  border: 1px solid var(--stroke);
+  background: var(--inset);
+  padding: 12px;
+  text-decoration: none;
+  color: inherit;
+  transition: background-color 120ms ease, border-color 120ms ease;
+}
+
+.keepsakeCard:hover {
+  background: var(--over);
+  border-color: var(--mint);
+}
+
+.keepsakeHead {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.keepsakeIconBox {
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  flex: none;
+  border: 1px solid var(--stroke);
+  background: var(--surface);
+}
+
+.keepsakeIconBox img {
+  width: 38px;
+  height: 38px;
+  object-fit: contain;
+}
+
+.keepsakeRegion {
+  display: block;
+  color: var(--gold);
+  font-size: 0.66rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.keepsakeCard h3 {
+  margin: 2px 0 0;
+  color: var(--ink);
+  font: 700 0.92rem/1.2 var(--serif);
+}
+
+.keepsakeOwner {
+  display: block;
+  margin-top: 2px;
+  color: var(--mint);
+  font-size: 0.7rem;
+  font-weight: 600;
+}
+
+.keepsakeCard p {
+  margin: 0;
+  color: var(--soft);
+  font-size: 0.75rem;
+  line-height: 1.45;
+}
+
+/* Block 5: Combat Rotation Steps */
+.steps {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.stepRow {
+  display: flex;
+  align-items: baseline;
+  gap: 12px;
+  border: 1px solid var(--stroke);
+  background: var(--inset);
+  padding: 12px 14px;
+}
+
+.stepNum {
+  display: grid;
+  place-items: center;
+  width: 24px;
+  height: 24px;
+  flex: none;
+  border: 1px solid var(--gold);
+  background: color-mix(in srgb, var(--gold) 14%, transparent);
+  color: var(--gold);
+  font-size: 0.76rem;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+}
+
+.stepTitle {
+  width: 140px;
+  flex: none;
+  color: var(--ink);
+  font: 700 0.92rem/1.3 var(--serif);
+}
+
+.stepDesc {
+  color: var(--soft);
+  font-size: 0.83rem;
+  line-height: 1.52;
+}
+
+/* Block 6: Warning / Tip Callout */
+.callout {
+  border: 1px solid var(--stroke);
+  border-left: 4px solid;
+  padding: 12px 15px;
+  font-size: 0.84rem;
+  line-height: 1.56;
+  color: var(--ink);
+}
+
+.calloutDanger {
+  border-left-color: var(--bad);
+  background: color-mix(in srgb, var(--bad) 9%, var(--inset));
+}
+
+.calloutDanger strong {
+  color: var(--bad);
+}
+
+.calloutGood {
+  border-left-color: var(--good);
+  background: color-mix(in srgb, var(--good) 9%, var(--inset));
+}
+
+.calloutGood strong {
+  color: var(--good);
+}
+
+/* Block 7: Structured Reference Table */
+.tableWrap {
+  overflow-x: auto;
+  border: 1px solid var(--stroke);
+  background: var(--inset);
+}
+
+.tableWrap table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.8rem;
+  font-variant-numeric: tabular-nums;
+}
+
+.tableWrap th,
+.tableWrap td {
+  padding: 9px 12px;
+  text-align: left;
+  border-bottom: 1px solid var(--stroke);
+  line-height: 1.42;
+}
+
+.tableWrap tr:last-child td {
+  border-bottom: 0;
+}
+
+.tableWrap th {
+  background: var(--over);
+  color: var(--soft);
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+}
+
+.tableWrap td {
+  color: var(--ink);
+}
+
+/* Related Builds Strip */
+.relatedStrip {
+  margin-top: 24px;
+  padding-top: 14px;
+  border-top: 1px solid var(--stroke);
+}
+
+.relatedStrip h2 {
+  margin: 0 0 10px;
+  color: var(--soft);
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.relatedLinks {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.relatedLinks a {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  border: 1px solid var(--stroke);
+  background: var(--inset);
+  padding: 6px 10px;
+  color: var(--ink);
+  font-size: 0.78rem;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.relatedLinks a:hover {
+  border-color: var(--mint);
+  background: var(--over);
+  color: var(--mint);
+}
+
+/* Builds Index Filter Bar & Directory Cards */
+.filterBar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 14px;
+  padding: 10px 12px;
+  border: 1px solid var(--stroke);
+  background: var(--inset);
+}
+
+.weaponTabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.weaponTab {
+  border: 1px solid var(--stroke);
+  background: var(--surface);
+  color: var(--soft);
+  padding: 5px 10px;
+  font-size: 0.74rem;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+  cursor: pointer;
+  transition: border-color 120ms ease, color 120ms ease, background-color 120ms ease;
+}
+
+.weaponTab:hover {
+  border-color: var(--mint);
+  color: var(--ink);
+}
+
+.weaponTabActive {
+  border-color: var(--mint);
+  background: color-mix(in srgb, var(--mint) 16%, var(--surface));
+  color: var(--ink);
+}
+
+.searchWrap {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex: 1 1 220px;
+  max-width: 320px;
+}
+
+.searchInput {
+  width: 100%;
+  border: 1px solid var(--stroke);
+  background: var(--surface);
+  color: var(--ink);
+  padding: 6px 10px;
+  font-size: 0.8rem;
+}
+
+.searchInput::placeholder {
+  color: var(--soft);
+}
+
+.searchInput:focus {
+  outline: 2px solid var(--mint);
+  outline-offset: -1px;
+}
+
+.filterStatus {
+  margin: 0 0 10px;
+  color: var(--soft);
+  font-size: 0.76rem;
+}
+
+.emptyState {
+  border: 1px dashed var(--stroke);
+  background: var(--inset);
+  padding: 20px 16px;
+  color: var(--soft);
+  font-size: 0.84rem;
+  text-align: center;
+}
+
+.buildIndexGrid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+}
+
+.buildIndexCard {
+  display: grid;
+  grid-template-columns: 56px minmax(0, 1fr);
+  gap: 12px;
+  min-width: 0;
+  border: 1px solid var(--stroke);
+  background: var(--inset);
+  padding: 13px 14px;
+  text-decoration: none;
+  color: inherit;
+  transition: background-color 120ms ease, border-color 120ms ease;
+}
+
+.buildIndexCard:hover {
+  background: var(--over);
+  border-color: var(--mint);
+}
+
+.buildIndexCard .iconBox {
+  margin-bottom: 0;
+}
+
+.buildIndexTop {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 6px;
+}
+
+.buildIndexCard h3 {
+  margin: 0;
+  color: var(--ink);
+  font: 700 0.98rem/1.22 var(--serif);
+}
+
+.buildIndexTag {
+  color: var(--gold);
+  font-size: 0.66rem;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+.buildIndexGods {
+  margin: 4px 0 0;
+  color: var(--mint);
+  font-size: 0.73rem;
+  font-weight: 600;
+}
+
+.buildIndexCard p:not(.buildIndexGods) {
+  margin: 5px 0 0;
+  color: var(--soft);
+  font-size: 0.77rem;
+  line-height: 1.46;
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.buildIndexFoot {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  margin-top: 8px;
+  color: var(--mint);
+  font-size: 0.74rem;
+  font-weight: 600;
+}
+
+/* FAQ List */
+.faqList {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.faqItem {
+  border: 1px solid var(--stroke);
+  background: var(--inset);
+  padding: 12px 15px;
+}
+
+.faqItem h3 {
+  margin: 0;
+  color: var(--ink);
+  font: 700 0.96rem/1.3 var(--serif);
+}
+
+.faqItem p {
+  margin: 6px 0 0;
+  color: var(--soft);
+  font-size: 0.82rem;
+  line-height: 1.54;
+}
+
+/* Responsive container queries */
+@container hades-build (max-width: 760px) {
+  .metaGrid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .keepsakeGrid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .cardGrid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .buildIndexGrid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+@container hades-build (max-width: 520px) {
+  .panel {
+    padding: 14px 13px 18px;
+  }
+
+  .cardGrid,
+  .keepsakeGrid,
+  .arcanaGrid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .hexCard {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .stepRow {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 6px;
+  }
+
+  .stepTitle {
+    width: auto;
+  }
+}

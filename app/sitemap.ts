@@ -35,6 +35,7 @@ import {
   hadesIIPaths,
   hadesIIWikiCategories,
 } from '@/components/game-wiki/hades-ii-wiki-config';
+import { hadesIIBuilds } from '@/lib/hades-ii-builds-data';
 import {
   brotatoPaths,
   brotatoWikiCategories,
@@ -202,6 +203,7 @@ const dungeonboundSitemapPages = dungeonboundHubSeo.indexable
   : [];
 
 const hadesIIWikiLastModified = '2026-12-06T00:00:00.000Z';
+const hadesIIBuildsLastModified = '2026-12-08T00:00:00.000Z';
 const hadesIIWikiSitemapPages = [
   {
     url: `${siteUrl}${hadesIIPaths.guides}`,
@@ -209,6 +211,18 @@ const hadesIIWikiSitemapPages = [
     changeFrequency: 'monthly' as const,
     priority: 0.85,
   },
+  {
+    url: `${siteUrl}${hadesIIPaths.builds}`,
+    lastModified: hadesIIBuildsLastModified,
+    changeFrequency: 'monthly' as const,
+    priority: 0.9,
+  },
+  ...hadesIIBuilds.map((b) => ({
+    url: `${siteUrl}${b.href}`,
+    lastModified: b.publishedAt,
+    changeFrequency: 'monthly' as const,
+    priority: 0.85,
+  })),
   {
     url: `${siteUrl}${hadesIIPaths.wiki}`,
     lastModified: hadesIIWikiLastModified,

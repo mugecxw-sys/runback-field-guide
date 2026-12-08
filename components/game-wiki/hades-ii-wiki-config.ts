@@ -1,5 +1,6 @@
 import wikiIndex from '@/public/data/hades-ii-index-138174.json';
 import { findLibrary } from '@/lib/game-articles';
+import { hadesIIBuilds } from '@/lib/hades-ii-builds-data';
 import type { GameWikiConfig } from './game-wiki';
 
 export type HadesIIWikiCard = {
@@ -94,19 +95,37 @@ const guideSubLinks = guideCategories.map((category) => ({
   href: `${hadesIIPaths.guides}#${guideAnchorId(category)}`,
 }));
 
-const buildSubLinks = hadesArticles
-  .filter(({ category }) => category === 'Weapons' || category === 'Fear')
-  .map((article) => ({
-    label:
-      article.id === 'P0-5'
-        ? 'Weapon Builds'
-        : article.id === 'P0-6'
-          ? '32 Fear Preparation'
-          : article.id === 'P0-7'
-            ? 'Surface 32 Fear'
-            : article.title,
-    href: `${hadesIIHubHref}/${article.slug}`,
-  }));
+const flagshipBuildSlugs = new Set([
+  'witchs-staff-aspect-of-momus',
+  'sister-blades-aspect-of-pan',
+  'umbral-flames-aspect-of-moros',
+  'moonstone-axe-aspect-of-charon',
+  'argent-skull-aspect-of-medea',
+  'black-coat-aspect-of-melinoe',
+]);
+
+const buildSubLinks = [
+  { label: `All ${hadesIIBuilds.length} Aspect Builds`, href: hadesIIPaths.builds },
+  ...hadesIIBuilds
+    .filter((b) => flagshipBuildSlugs.has(b.slug))
+    .map((b) => ({
+      label: `${b.weaponName} (${b.aspectName.replace(/^Aspect of /, '')})`,
+      href: b.href,
+    })),
+  ...hadesArticles
+    .filter(({ category }) => category === 'Weapons' || category === 'Fear')
+    .map((article) => ({
+      label:
+        article.id === 'P0-5'
+          ? 'Weapon Builds'
+          : article.id === 'P0-6'
+            ? '32 Fear Preparation'
+            : article.id === 'P0-7'
+              ? 'Surface 32 Fear'
+              : article.title,
+      href: `${hadesIIHubHref}/${article.slug}`,
+    })),
+];
 
 const toolsSubLinks = [
   {
