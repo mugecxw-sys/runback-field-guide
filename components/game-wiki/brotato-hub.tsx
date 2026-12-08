@@ -1,5 +1,4 @@
 import Image from 'next/image';
-import Link from 'next/link';
 import {
   ArrowRight,
   BookOpen,
@@ -173,19 +172,19 @@ export function BrotatoHub({ library }: { library: ArticleLibrary }) {
               {brotatoWikiMeta.version}, and plan runs into Endless mode.
             </p>
             <div className={styles.heroActions}>
-              <Link className={styles.heroLink} href={brotatoPaths.wiki}>
+              <a className={styles.heroLink} href={brotatoPaths.wiki}>
                 Explore the Wiki <ArrowRight size={16} aria-hidden="true" />
-              </Link>
-              <Link className={styles.heroLinkSecondary} href={brotatoPaths.guides}>
+              </a>
+              <a className={styles.heroLinkSecondary} href={brotatoPaths.guides}>
                 Read Guides <ArrowRight size={16} aria-hidden="true" />
-              </Link>
+              </a>
             </div>
           </div>
         </header>
 
         <nav className={styles.topics} aria-label="Brotato featured topics">
           {topics.map((topic) => (
-            <Link className={styles.card} key={topic.title} href={topic.href}>
+            <a className={styles.card} key={topic.title} href={topic.href}>
               <span className={styles.cardArt}>
                 <Image
                   src={topic.image}
@@ -200,7 +199,7 @@ export function BrotatoHub({ library }: { library: ArticleLibrary }) {
                 <p>{topic.copy}</p>
                 <ArrowRight size={15} aria-hidden="true" />
               </div>
-            </Link>
+            </a>
           ))}
         </nav>
 
@@ -209,10 +208,10 @@ export function BrotatoHub({ library }: { library: ArticleLibrary }) {
           <ul>
             {quickSystems.map(({ slug, title, icon: Icon }) => (
               <li key={slug}>
-                <Link href={`${brotatoPaths.wiki}/${slug}`}>
+                <a href={`${brotatoPaths.wiki}/${slug}`}>
                   <Icon size={15} strokeWidth={1.6} aria-hidden="true" />
                   {title}
-                </Link>
+                </a>
               </li>
             ))}
           </ul>
@@ -274,10 +273,10 @@ export function BrotatoHub({ library }: { library: ArticleLibrary }) {
                 <ArticleLink key={article.id} article={article} />
               ))}
             </div>
-            <Link className={styles.panelMore} href={brotatoPaths.guides}>
+            <a className={styles.panelMore} href={brotatoPaths.guides}>
               Browse all {guideArticles.length} guides{' '}
               <ArrowRight size={14} aria-hidden="true" />
-            </Link>
+            </a>
           </section>
         </div>
 
@@ -289,15 +288,15 @@ export function BrotatoHub({ library }: { library: ArticleLibrary }) {
             <h2 id="brotato-database-title">
               <Crosshair size={20} aria-hidden="true" /> Core Wiki Databases
             </h2>
-            <Link className={styles.panelMore} href={brotatoPaths.wiki}>
+            <a className={styles.panelMore} href={brotatoPaths.wiki}>
               All {brotatoWikiMeta.totalCategories} categories (
               {brotatoWikiMeta.totalEntries.toLocaleString('en-US')} entries){' '}
               <ArrowRight size={14} aria-hidden="true" />
-            </Link>
+            </a>
           </div>
           <div className={styles.databaseGrid}>
             {coreCategories.map((category) => (
-              <Link
+              <a
                 key={category.slug}
                 href={category.href}
                 className={styles.databaseCard}
@@ -307,7 +306,7 @@ export function BrotatoHub({ library }: { library: ArticleLibrary }) {
                   <span>{category.count.toLocaleString('en-US')}</span>
                 </div>
                 <p>{category.description}</p>
-              </Link>
+              </a>
             ))}
           </div>
         </section>

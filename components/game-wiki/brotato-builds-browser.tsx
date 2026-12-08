@@ -1,7 +1,6 @@
 'use client';
 
 import Image from 'next/image';
-import Link from 'next/link';
 import { useMemo, useState } from 'react';
 import { ArrowRight } from 'lucide-react';
 import styles from './brotato-build.module.css';
@@ -129,7 +128,7 @@ export function BrotatoBuildsBrowser({
         ) : (
           <div className={styles.buildIndexGrid}>
             {filtered.map((b) => (
-              <Link key={b.slug} href={b.href} className={styles.buildIndexCard}>
+              <a key={b.slug} href={b.href} className={styles.buildIndexCard}>
                 <div className={styles.heroIconFrame}>
                   {b.iconSrc && (
                     <Image
@@ -151,7 +150,7 @@ export function BrotatoBuildsBrowser({
                     Open build guide <ArrowRight size={13} aria-hidden="true" />
                   </span>
                 </div>
-              </Link>
+              </a>
             ))}
           </div>
         )}
@@ -176,9 +175,9 @@ export function BrotatoBuildsBrowser({
               {filtered.map((b) => (
                 <tr key={b.slug}>
                   <td>
-                    <Link href={b.href} className={styles.backLink}>
+                    <a href={b.href} className={styles.backLink}>
                       {b.characterName}
-                    </Link>
+                    </a>
                   </td>
                   <td>{b.pack}</td>
                   <td>{b.archetypeTag}</td>

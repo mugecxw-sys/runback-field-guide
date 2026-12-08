@@ -1,5 +1,4 @@
 import Image from 'next/image';
-import Link from 'next/link';
 import { ArrowLeft, ArrowRight } from 'lucide-react';
 import { GameDisclosure } from '@/components/game-disclosure';
 import { getBrotatoWikiIcon } from '@/lib/brotato-image-manifest';
@@ -103,7 +102,7 @@ function renderBlock(block: BrotatoBuildBlock, index: number) {
                   : styles.tierAlt;
             const iconAsset = getBrotatoWikiIcon(item.icon);
             return (
-              <Link
+              <a
                 key={`${item.name}-${item.href}`}
                 href={item.href}
                 className={`${styles.itemCard} ${tierClass}`}
@@ -122,7 +121,7 @@ function renderBlock(block: BrotatoBuildBlock, index: number) {
                 </div>
                 <h3>{item.name}</h3>
                 <p>{item.desc}</p>
-              </Link>
+              </a>
             );
           })}
         </div>
@@ -292,9 +291,9 @@ export function BrotatoBuildTemplate({
               <p className={styles.eyebrow}>
                 Brotato Build · {data.archetypeTag}
               </p>
-              <Link className={styles.backLink} href={brotatoPaths.builds}>
+              <a className={styles.backLink} href={brotatoPaths.builds}>
                 <ArrowLeft size={14} aria-hidden="true" /> All Builds
-              </Link>
+              </a>
             </div>
             <div className={styles.titleRow}>
               {heroIcon && (
@@ -338,17 +337,17 @@ export function BrotatoBuildTemplate({
           <nav className={styles.relatedStrip} aria-label="More Brotato builds">
             <h2>Explore More Brotato Builds</h2>
             <div className={styles.relatedLinks}>
-              <Link href={brotatoPaths.builds}>
+              <a href={brotatoPaths.builds}>
                 All 74 Builds <ArrowRight size={13} aria-hidden="true" />
-              </Link>
+              </a>
               {otherBuilds.map((item) => (
-                <Link key={item.href} href={item.href}>
+                <a key={item.href} href={item.href}>
                   {item.label} <ArrowRight size={13} aria-hidden="true" />
-                </Link>
+                </a>
               ))}
-              <Link href={brotatoPaths.wiki}>
+              <a href={brotatoPaths.wiki}>
                 Brotato Wiki <ArrowRight size={13} aria-hidden="true" />
-              </Link>
+              </a>
             </div>
           </nav>
 
@@ -423,9 +422,9 @@ export function BrotatoBuildsIndexPage({
               <p className={styles.eyebrow}>
                 Brotato Builds · Patch 1.2.0.6
               </p>
-              <Link className={styles.backLink} href={brotatoPaths.overview}>
+              <a className={styles.backLink} href={brotatoPaths.overview}>
                 <ArrowLeft size={14} aria-hidden="true" /> Overview
-              </Link>
+              </a>
             </div>
             <h1>Brotato Builds ({builds.length} Characters)</h1>
             <div className={styles.tldr}>
@@ -444,19 +443,19 @@ export function BrotatoBuildsIndexPage({
               <strong>Adapt to Your Shop:</strong> Brotato runs reward pivoting
               into functional weapon classes over burning all materials on
               early rerolls. Pair these routes with the{' '}
-              <Link
+              <a
                 href={`${brotatoPaths.wiki}/weapons`}
                 className={styles.backLink}
               >
                 Weapons
-              </Link>{' '}
+              </a>{' '}
               and{' '}
-              <Link
+              <a
                 href={`${brotatoPaths.wiki}/items`}
                 className={styles.backLink}
               >
                 Items
-              </Link>{' '}
+              </a>{' '}
               databases to adjust on the fly.
             </div>
           </section>

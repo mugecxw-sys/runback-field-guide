@@ -1,4 +1,3 @@
-import Link from 'next/link';
 import { ArrowLeft, ArrowRight, BookOpen } from 'lucide-react';
 import { findLibrary, type GameArticle } from '@/lib/game-articles';
 import { GameBreadcrumb, GameWikiShell } from './game-wiki';
@@ -48,9 +47,9 @@ export function BrotatoGuidesPage() {
           <header className={styles.header}>
             <div className={styles.eyebrowRow}>
               <p className={styles.eyebrow}>Brotato Guides</p>
-              <Link className={styles.backLink} href={brotatoPaths.overview}>
+              <a className={styles.backLink} href={brotatoPaths.overview}>
                 <ArrowLeft size={14} aria-hidden="true" /> Overview
-              </Link>
+              </a>
             </div>
             <h1>
               <BookOpen

@@ -1,7 +1,6 @@
 'use client';
 
 import Image from 'next/image';
-import Link from 'next/link';
 import {
   useEffect,
   useMemo,
@@ -116,9 +115,9 @@ function EntryCard({ card }: { card: BrotatoWikiCard }) {
             <span />
           )}
           {card.actionHref && card.actionLabel && !(clipped || expanded) && (
-            <Link className={styles.cardActionLink} href={card.actionHref}>
+            <a className={styles.cardActionLink} href={card.actionHref}>
               {card.actionLabel} →
-            </Link>
+            </a>
           )}
           {(clipped || expanded) && (
             <button

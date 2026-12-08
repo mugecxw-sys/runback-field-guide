@@ -1,4 +1,3 @@
-import Link from 'next/link';
 import { ArrowLeft, ArrowRight } from 'lucide-react';
 import { GameBreadcrumb, GameWikiShell } from './game-wiki';
 import { BrotatoWikiBrowser } from './brotato-wiki-browser';
@@ -35,9 +34,9 @@ export function BrotatoWikiDirectoryPage() {
               <p className={styles.eyebrow}>
                 Brotato Wiki · Patch {brotatoWikiMeta.version}
               </p>
-              <Link className={styles.backLink} href={brotatoPaths.overview}>
+              <a className={styles.backLink} href={brotatoPaths.overview}>
                 <ArrowLeft size={14} aria-hidden="true" /> Overview
-              </Link>
+              </a>
             </div>
             <h1>Brotato Wiki</h1>
             <p className={styles.lead}>
@@ -79,7 +78,7 @@ export function BrotatoWikiDirectoryPage() {
 
                 <div className={styles.categoryGrid}>
                   {group.categories.map((category) => (
-                    <Link
+                    <a
                       key={category.slug}
                       href={category.href}
                       className={styles.categoryCard}
@@ -96,7 +95,7 @@ export function BrotatoWikiDirectoryPage() {
                         </span>
                         <ArrowRight size={14} aria-hidden="true" />
                       </div>
-                    </Link>
+                    </a>
                   ))}
                 </div>
               </section>
@@ -146,9 +145,9 @@ export function BrotatoWikiCategoryPage({
           <header className={styles.header}>
             <div className={styles.eyebrowRow}>
               <p className={styles.eyebrow}>{category.groupLabel}</p>
-              <Link className={styles.backLink} href={brotatoPaths.wiki}>
+              <a className={styles.backLink} href={brotatoPaths.wiki}>
                 <ArrowLeft size={14} aria-hidden="true" /> All Wiki Categories
-              </Link>
+              </a>
             </div>
             <h1>{category.label}</h1>
             <p className={styles.lead}>{category.description}</p>
@@ -170,7 +169,7 @@ export function BrotatoWikiCategoryPage({
                 {weaponBuildLinks.map((item, idx) => (
                   <span key={item.href}>
                     {idx > 0 && ' · '}
-                    <Link href={item.href}>{item.label}</Link>
+                    <a href={item.href}>{item.label}</a>
                   </span>
                 ))}
               </p>
