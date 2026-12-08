@@ -1,0 +1,1852 @@
+{
+  "game": "slotbound",
+  "version": "1.0.4",
+  "hotfix": 2,
+  "steamBuild": "27012123",
+  "category": "upgrades",
+  "label": "Meta Upgrades",
+  "totalCount": 115,
+  "count": 115,
+  "entities": [
+    {
+      "name": "Battle Haste",
+      "emblem": {
+        "top": "D02",
+        "bottom": "UPG"
+      },
+      "badge": "Cost 60",
+      "subtitle": "Cost 60 · Requires Command Limit III",
+      "summary": "In Endless Mode, Fast Forward can go up to x3. (Top speed x2 -> x3)",
+      "tags": [
+        "Split Space"
+      ],
+      "filterGroup": "Stage 6: Split Space",
+      "sources": [],
+      "slug": "battle-haste"
+    },
+    {
+      "name": "Blast Slot Machine Unlock",
+      "emblem": {
+        "top": "X01",
+        "bottom": "UPG"
+      },
+      "badge": "Cost 60",
+      "subtitle": "Cost 60 · Requires Sigil of Unsealing",
+      "summary": "Unlocks the new Blast Slot Machine. (Locked -> In machine select)",
+      "tags": [
+        "Deep Cave"
+      ],
+      "filterGroup": "Stage 2: Deep Cave",
+      "sources": [],
+      "slug": "blast-slot-machine-unlock"
+    },
+    {
+      "name": "Blast Mastery",
+      "emblem": {
+        "top": "X02",
+        "bottom": "UPG"
+      },
+      "badge": "Cost 30",
+      "subtitle": "Cost 30 · Requires Blast Slot Machine Unlock",
+      "summary": "If a blast creates no new win, the next spin costs Gold 50 less. (Blast spin cost reduction)",
+      "tags": [
+        "Deep Cave"
+      ],
+      "filterGroup": "Stage 2: Deep Cave",
+      "sources": [],
+      "slug": "blast-mastery"
+    },
+    {
+      "name": "Collection",
+      "emblem": {
+        "top": "D01",
+        "bottom": "UPG"
+      },
+      "badge": "Cost 3",
+      "subtitle": "Cost 3 · Requires Sigil of Unsealing",
+      "summary": "Unlocks the Collection. (Locked -> Unlocked)",
+      "tags": [
+        "Base Tree"
+      ],
+      "filterGroup": "Base Tree",
+      "sources": [],
+      "slug": "collection"
+    },
+    {
+      "name": "Retry Supply",
+      "emblem": {
+        "top": "A05",
+        "bottom": "UPG"
+      },
+      "badge": "Cost 9",
+      "subtitle": "Cost 9",
+      "summary": "Gain Gold 100 after a defeat if the run continues. (After defeat Gold 0 -> 100)",
+      "tags": [
+        "Base Tree"
+      ],
+      "filterGroup": "Base Tree",
+      "sources": [],
+      "slug": "retry-supply"
+    },
+    {
+      "name": "Retry Supply II",
+      "emblem": {
+        "top": "A16",
+        "bottom": "UPG"
+      },
+      "badge": "Cost 35",
+      "subtitle": "Cost 35 · Requires Retry Supply",
+      "summary": "The Gold gained after a defeat, if the run continues, becomes 150. (After defeat Gold 100 -> 150)",
+      "tags": [
+        "Deep Cave"
+      ],
+      "filterGroup": "Stage 2: Deep Cave",
+      "sources": [],
+      "slug": "retry-supply-ii"
+    },
+    {
+      "name": "Comeback Lever",
+      "emblem": {
+        "top": "A06",
+        "bottom": "UPG"
+      },
+      "badge": "Cost 20",
+      "subtitle": "Cost 20",
+      "summary": "After losing life, guarantee the next spin wins. Once per run. (First spin guaranteed win)",
+      "tags": [
+        "Base Tree"
+      ],
+      "filterGroup": "Base Tree",
+      "sources": [],
+      "slug": "comeback-lever"
+    },
+    {
+      "name": "Core Rate-Up",
+      "emblem": {
+        "top": "K06",
+        "bottom": "UPG"
+      },
+      "badge": "Cost 20",
+      "subtitle": "Cost 20 · Requires Core Reroll II",
+      "summary": "Choose 1 rate-up core before a run. It shows up far more often. (Rate-ups 0 -> 1)",
+      "tags": [
+        "Open Forest"
+      ],
+      "filterGroup": "Stage 1: Open Forest",
+      "sources": [],
+      "slug": "core-rate-up"
+    },
+    {
+      "name": "Core Rate-Up II",
+      "emblem": {
+        "top": "K07",
+        "bottom": "UPG"
+      },
+      "badge": "Cost 150",
+      "subtitle": "Cost 150 · Requires Core Reroll II",
+      "summary": "Choose 1 more rate-up core. (Rate-ups 1 -> 2)",
+      "tags": [
+        "Crimson Hell"
+      ],
+      "filterGroup": "Stage 5: Crimson Hell",
+      "sources": [],
+      "slug": "core-rate-up-ii"
+    },
+    {
+      "name": "Core Reroll",
+      "emblem": {
+        "top": "K01",
+        "bottom": "UPG"
+      },
+      "badge": "Cost 10",
+      "subtitle": "Cost 10",
+      "summary": "You can reroll core choices once per run for free. (Free reroll 0 -> 1)",
+      "tags": [
+        "Base Tree"
+      ],
+      "filterGroup": "Base Tree",
+      "sources": [],
+      "slug": "core-reroll"
+    },
+    {
+      "name": "Core Reroll II",
+      "emblem": {
+        "top": "K04",
+        "bottom": "UPG"
+      },
+      "badge": "Cost 24",
+      "subtitle": "Cost 24 · Requires Core Reroll",
+      "summary": "You can reroll core choices one more time per run for free. (Free rerolls 1 -> 2)",
+      "tags": [
+        "Open Forest"
+      ],
+      "filterGroup": "Stage 1: Open Forest",
+      "sources": [],
+      "slug": "core-reroll-ii"
+    },
+    {
+      "name": "Dormant Power",
+      "emblem": {
+        "top": "B04",
+        "bottom": "UPG"
+      },
+      "badge": "Cost 12",
+      "subtitle": "Cost 12 · Requires Command Limit II",
+      "summary": "Unlocks the unit Awakening system. (Awakening disabled -> enabled)",
+      "tags": [
+        "Base Tree"
+      ],
+      "filterGroup": "Base Tree",
+      "sources": [],
+      "slug": "dormant-power"
+    },
+    {
+      "name": "Crest of Alliance",
+      "emblem": {
+        "top": "B10",
+        "bottom": "UPG"
+      },
+      "badge": "Cost 15",
+      "subtitle": "Cost 15 · Requires Sigil of Unsealing",
+      "summary": "Unlocks the Faction Synergy system. (Disabled -> Enabled)",
+      "tags": [
+        "Base Tree"
+      ],
+      "filterGroup": "Base Tree",
+      "sources": [],
+      "slug": "crest-of-alliance"
+    },
+    {
+      "name": "Fate Stone Unlock",
+      "emblem": {
+        "top": "F01",
+        "bottom": "UPG"
+      },
+      "badge": "Cost 90",
+      "subtitle": "Cost 90 · Requires Legendary Unlock",
+      "summary": "Unlocks the Fate Stone system. (Disabled -> Enabled)",
+      "tags": [
+        "Base Tree"
+      ],
+      "filterGroup": "Base Tree",
+      "sources": [],
+      "slug": "fate-stone-unlock"
+    },
+    {
+      "name": "Early Pick",
+      "emblem": {
+        "top": "K02",
+        "bottom": "UPG"
+      },
+      "badge": "Cost 30",
+      "subtitle": "Cost 30",
+      "summary": "Reduces the spins required for the first core choice by 1. (First core required spins 0 -> -1)",
+      "tags": [
+        "Base Tree"
+      ],
+      "filterGroup": "Base Tree",
+      "sources": [],
+      "slug": "early-pick"
+    },
+    {
+      "name": "Radiant First Pick",
+      "emblem": {
+        "top": "K03",
+        "bottom": "UPG"
+      },
+      "badge": "Cost 60",
+      "subtitle": "Cost 60",
+      "summary": "Guarantees 1 uncommon-or-higher core in the first core choices. (Uncommon core appears)",
+      "tags": [
+        "Base Tree"
+      ],
+      "filterGroup": "Base Tree",
+      "sources": [],
+      "slug": "radiant-first-pick"
+    },
+    {
+      "name": "Gate Recovery",
+      "emblem": {
+        "top": "A09",
+        "bottom": "UPG"
+      },
+      "badge": "Cost 48",
+      "subtitle": "Cost 48",
+      "summary": "Recover 1 life after clearing a Judgement or Boss wave. (Life recovery)",
+      "tags": [
+        "Base Tree"
+      ],
+      "filterGroup": "Base Tree",
+      "sources": [],
+      "slug": "gate-recovery"
+    },
+    {
+      "name": "Growth Branch",
+      "emblem": {
+        "top": "B05",
+        "bottom": "UPG"
+      },
+      "badge": "Cost 45",
+      "subtitle": "Cost 45 · Requires Command Limit I",
+      "summary": "On 3-star promotion, choose one of three candidates with different traits. (3-star trait choice disabled -> enabled)",
+      "tags": [
+        "Base Tree"
+      ],
+      "filterGroup": "Base Tree",
+      "sources": [],
+      "slug": "growth-branch"
+    },
+    {
+      "name": "Tactical Interest",
+      "emblem": {
+        "top": "B03",
+        "bottom": "UPG"
+      },
+      "badge": "Cost 8",
+      "subtitle": "Cost 8 · Requires Supply Warehouse",
+      "summary": "At battle start, gain Gold 10 per Gold 100 held, up to Gold 50. (Interest Gold 0 -> 50)",
+      "tags": [
+        "Base Tree"
+      ],
+      "filterGroup": "Base Tree",
+      "sources": [],
+      "slug": "tactical-interest"
+    },
+    {
+      "name": "Item Slot Expansion I",
+      "emblem": {
+        "top": "M03",
+        "bottom": "UPG"
+      },
+      "badge": "Cost 45",
+      "subtitle": "Cost 45",
+      "summary": "Item slots increase by 1. (Item slots 6 -> 7)",
+      "tags": [
+        "Base Tree"
+      ],
+      "filterGroup": "Base Tree",
+      "sources": [],
+      "slug": "item-slot-expansion-i"
+    },
+    {
+      "name": "Item Slot Expansion II",
+      "emblem": {
+        "top": "M12",
+        "bottom": "UPG"
+      },
+      "badge": "Cost 160",
+      "subtitle": "Cost 160",
+      "summary": "Item slots increase by 1. (Item slots 7 -> 8)",
+      "tags": [
+        "Base Tree"
+      ],
+      "filterGroup": "Base Tree",
+      "sources": [],
+      "slug": "item-slot-expansion-ii"
+    },
+    {
+      "name": "Recycling Ledger",
+      "emblem": {
+        "top": "M04",
+        "bottom": "UPG"
+      },
+      "badge": "Cost 35",
+      "subtitle": "Cost 35 · Requires Dust Cloak",
+      "summary": "Item deletion refund rate increases from 50% to 80%. (Refund rate 50% -> 80%)",
+      "tags": [
+        "Base Tree"
+      ],
+      "filterGroup": "Base Tree",
+      "sources": [],
+      "slug": "recycling-ledger"
+    },
+    {
+      "name": "Specialist Item Research I",
+      "emblem": {
+        "top": "M05",
+        "bottom": "UPG"
+      },
+      "badge": "Cost 24",
+      "subtitle": "Cost 24",
+      "summary": "Piercing Manual and Arcane Training can appear in the shop. (2 specialist items added)",
+      "tags": [
+        "Base Tree"
+      ],
+      "filterGroup": "Base Tree",
+      "sources": [],
+      "slug": "specialist-item-research-i"
+    },
+    {
+      "name": "Spare Change Spin",
+      "emblem": {
+        "top": "A15",
+        "bottom": "UPG"
+      },
+      "badge": "Cost 70",
+      "subtitle": "Cost 70 · Requires Victory Bonus",
+      "summary": "The last spin of each wave costs Gold 50 less. (Last spin Gold -0 -> -50)",
+      "tags": [
+        "Wasteland"
+      ],
+      "filterGroup": "Stage 3: Wasteland",
+      "sources": [],
+      "slug": "spare-change-spin"
+    },
+    {
+      "name": "Extra Life I",
+      "emblem": {
+        "top": "A01",
+        "bottom": "UPG"
+      },
+      "badge": "Cost 1",
+      "subtitle": "Cost 1",
+      "summary": "Increases maximum lives by 1.",
+      "tags": [
+        "Base Tree"
+      ],
+      "filterGroup": "Base Tree",
+      "sources": [],
+      "slug": "extra-life-i"
+    },
+    {
+      "name": "Extra Life II",
+      "emblem": {
+        "top": "A11",
+        "bottom": "UPG"
+      },
+      "badge": "Cost 22",
+      "subtitle": "Cost 22",
+      "summary": "Increases maximum lives by 1. (6 -> 7)",
+      "tags": [
+        "Base Tree"
+      ],
+      "filterGroup": "Base Tree",
+      "sources": [],
+      "slug": "extra-life-ii"
+    },
+    {
+      "name": "Command Limit I",
+      "emblem": {
+        "top": "B01",
+        "bottom": "UPG"
+      },
+      "badge": "Cost 6",
+      "subtitle": "Cost 6",
+      "summary": "Increases the maximum number of deployed units by 1.",
+      "tags": [
+        "Base Tree"
+      ],
+      "filterGroup": "Base Tree",
+      "sources": [],
+      "slug": "command-limit-i"
+    },
+    {
+      "name": "Command Limit II",
+      "emblem": {
+        "top": "B06",
+        "bottom": "UPG"
+      },
+      "badge": "Cost 70",
+      "subtitle": "Cost 70",
+      "summary": "Increases the maximum deployed unit count by 1 more. (6 -> 7)",
+      "tags": [
+        "Base Tree"
+      ],
+      "filterGroup": "Base Tree",
+      "sources": [],
+      "slug": "command-limit-ii"
+    },
+    {
+      "name": "Command Limit III",
+      "emblem": {
+        "top": "B09",
+        "bottom": "UPG"
+      },
+      "badge": "Cost 180",
+      "subtitle": "Cost 180",
+      "summary": "Increases the maximum deployed unit count by 1 more. (7 -> 8)",
+      "tags": [
+        "Base Tree"
+      ],
+      "filterGroup": "Base Tree",
+      "sources": [],
+      "slug": "command-limit-iii"
+    },
+    {
+      "name": "Contract Extension",
+      "emblem": {
+        "top": "A12",
+        "bottom": "UPG"
+      },
+      "badge": "Cost 18",
+      "subtitle": "Cost 18 · Requires Expedition Supply",
+      "summary": "Merc Contract can be used one more time. (Uses 2 -> 3)",
+      "tags": [
+        "Open Forest"
+      ],
+      "filterGroup": "Stage 1: Open Forest",
+      "sources": [],
+      "slug": "contract-extension"
+    },
+    {
+      "name": "Novice Shield",
+      "emblem": {
+        "top": "A03",
+        "bottom": "UPG"
+      },
+      "badge": "Cost 4",
+      "subtitle": "Cost 4",
+      "summary": "Prevents the first life loss once during waves 1~4. (First life loss 0 -> 1)",
+      "tags": [
+        "Base Tree"
+      ],
+      "filterGroup": "Base Tree",
+      "sources": [],
+      "slug": "novice-shield"
+    },
+    {
+      "name": "Quest Reroll",
+      "emblem": {
+        "top": "F11",
+        "bottom": "UPG"
+      },
+      "badge": "Cost 60",
+      "subtitle": "Cost 60 · Requires Fate Stone Unlock",
+      "summary": "Reroll 1 stone quest. Recharges after every boss kill. (Rerolls 0 -> 1)",
+      "tags": [
+        "Lost Ruins"
+      ],
+      "filterGroup": "Stage 4: Lost Ruins",
+      "sources": [],
+      "slug": "quest-reroll"
+    },
+    {
+      "name": "Lingering Radiance",
+      "emblem": {
+        "top": "K05",
+        "bottom": "UPG"
+      },
+      "badge": "Cost 80",
+      "subtitle": "Cost 80 · Requires Radiant First Pick",
+      "summary": "The second core choices also guarantee 1 uncommon-or-higher core. (Uncommon+ guarantees 1 -> 2)",
+      "tags": [
+        "Wasteland"
+      ],
+      "filterGroup": "Stage 3: Wasteland",
+      "sources": [],
+      "slug": "lingering-radiance"
+    },
+    {
+      "name": "Regular's Discount",
+      "emblem": {
+        "top": "M06",
+        "bottom": "UPG"
+      },
+      "badge": "Cost 50",
+      "subtitle": "Cost 50 · Requires Recycling Ledger",
+      "summary": "Once per run, one shop item costs Essence 1 less. (Discounts 0 -> 1)",
+      "tags": [
+        "Wasteland"
+      ],
+      "filterGroup": "Stage 3: Wasteland",
+      "sources": [],
+      "slug": "regulars-discount"
+    },
+    {
+      "name": "Product Pin",
+      "emblem": {
+        "top": "M02",
+        "bottom": "UPG"
+      },
+      "badge": "Cost 30",
+      "subtitle": "Cost 30",
+      "summary": "Keep 1 shop item through the next refresh. Once per run. (Pin product)",
+      "tags": [
+        "Base Tree"
+      ],
+      "filterGroup": "Base Tree",
+      "sources": [],
+      "slug": "product-pin"
+    },
+    {
+      "name": "Shop Reroll",
+      "emblem": {
+        "top": "M01",
+        "bottom": "UPG"
+      },
+      "badge": "Cost 6",
+      "subtitle": "Cost 6",
+      "summary": "Shop reroll cost is reduced by 1. (Shop reroll cost reduction 0 -> 1)",
+      "tags": [
+        "Base Tree"
+      ],
+      "filterGroup": "Base Tree",
+      "sources": [],
+      "slug": "shop-reroll"
+    },
+    {
+      "name": "Advanced Unlock",
+      "emblem": {
+        "top": "R01",
+        "bottom": "UPG"
+      },
+      "badge": "Cost 4",
+      "subtitle": "Cost 4",
+      "summary": "Advanced units begin to appear. (Advanced 0% -> 5%)",
+      "tags": [
+        "Base Tree"
+      ],
+      "filterGroup": "Base Tree",
+      "sources": [],
+      "slug": "advanced-unlock"
+    },
+    {
+      "name": "Advanced Research I",
+      "emblem": {
+        "top": "R02",
+        "bottom": "UPG"
+      },
+      "badge": "Cost 12",
+      "subtitle": "Cost 12",
+      "summary": "Increases the appearance chance of advanced units. (Advanced 5% -> 10%)",
+      "tags": [
+        "Base Tree"
+      ],
+      "filterGroup": "Base Tree",
+      "sources": [],
+      "slug": "advanced-research-i"
+    },
+    {
+      "name": "Advanced Research II",
+      "emblem": {
+        "top": "R03",
+        "bottom": "UPG"
+      },
+      "badge": "Cost 28",
+      "subtitle": "Cost 28",
+      "summary": "Further increases the appearance chance of advanced units. (Advanced 10% -> 15%)",
+      "tags": [
+        "Base Tree"
+      ],
+      "filterGroup": "Base Tree",
+      "sources": [],
+      "slug": "advanced-research-ii"
+    },
+    {
+      "name": "Legendary Unlock",
+      "emblem": {
+        "top": "R07",
+        "bottom": "UPG"
+      },
+      "badge": "Cost 120",
+      "subtitle": "Cost 120 · Requires Rare Unlock",
+      "summary": "Legendary units begin to appear. (Legendary 0% -> 0.1%)",
+      "tags": [
+        "Lost Ruins"
+      ],
+      "filterGroup": "Stage 4: Lost Ruins",
+      "sources": [],
+      "slug": "legendary-unlock"
+    },
+    {
+      "name": "Legendary Research I",
+      "emblem": {
+        "top": "R08",
+        "bottom": "UPG"
+      },
+      "badge": "Cost 170",
+      "subtitle": "Cost 170 · Requires Legendary Unlock",
+      "summary": "Increases the appearance chance of legendary units. (Legendary 0.1% -> 0.2%)",
+      "tags": [
+        "Base Tree"
+      ],
+      "filterGroup": "Base Tree",
+      "sources": [],
+      "slug": "legendary-research-i"
+    },
+    {
+      "name": "Legendary Research II",
+      "emblem": {
+        "top": "R09",
+        "bottom": "UPG"
+      },
+      "badge": "Cost 230",
+      "subtitle": "Cost 230 · Requires Legendary Research I",
+      "summary": "Further increases the appearance chance of legendary units. (Legendary 0.2% -> 0.4%)",
+      "tags": [
+        "Base Tree"
+      ],
+      "filterGroup": "Base Tree",
+      "sources": [],
+      "slug": "legendary-research-ii"
+    },
+    {
+      "name": "Nudge Mastery",
+      "emblem": {
+        "top": "B02",
+        "bottom": "UPG"
+      },
+      "badge": "Cost 3",
+      "subtitle": "Cost 3 · Requires Early Pick",
+      "summary": "If a nudge creates no new win, the next spin costs Gold 50 less. (Nudge spin cost reduction)",
+      "tags": [
+        "Base Tree"
+      ],
+      "filterGroup": "Base Tree",
+      "sources": [],
+      "slug": "nudge-mastery"
+    },
+    {
+      "name": "Sigil of Unsealing",
+      "emblem": {
+        "top": "S01",
+        "bottom": "UPG"
+      },
+      "badge": "Cost 1",
+      "subtitle": "Cost 1",
+      "summary": "The seal on upgrades is broken. (Locked -> Unsealed)",
+      "tags": [
+        "Base Tree"
+      ],
+      "filterGroup": "Base Tree",
+      "sources": [],
+      "slug": "sigil-of-unsealing"
+    },
+    {
+      "name": "Prism Unlock",
+      "emblem": {
+        "top": "R10",
+        "bottom": "UPG"
+      },
+      "badge": "Cost 200",
+      "subtitle": "Cost 200 · Requires Legendary Unlock",
+      "summary": "Prism units begin to appear. (Prism 0% -> 0.02%)",
+      "tags": [
+        "Crimson Hell"
+      ],
+      "filterGroup": "Stage 5: Crimson Hell",
+      "sources": [],
+      "slug": "prism-unlock"
+    },
+    {
+      "name": "Prism Research I",
+      "emblem": {
+        "top": "R11",
+        "bottom": "UPG"
+      },
+      "badge": "Cost 280",
+      "subtitle": "Cost 280 · Requires Prism Unlock",
+      "summary": "Increases the appearance chance of prism units. (Prism 0.02% -> 0.05%)",
+      "tags": [
+        "Base Tree"
+      ],
+      "filterGroup": "Base Tree",
+      "sources": [],
+      "slug": "prism-research-i"
+    },
+    {
+      "name": "Prism Research II",
+      "emblem": {
+        "top": "R12",
+        "bottom": "UPG"
+      },
+      "badge": "Cost 380",
+      "subtitle": "Cost 380 · Requires Prism Research I",
+      "summary": "Further increases the appearance chance of prism units. (Prism 0.05% -> 0.1%)",
+      "tags": [
+        "Base Tree"
+      ],
+      "filterGroup": "Base Tree",
+      "sources": [],
+      "slug": "prism-research-ii"
+    },
+    {
+      "name": "Rare Unlock",
+      "emblem": {
+        "top": "R04",
+        "bottom": "UPG"
+      },
+      "badge": "Cost 70",
+      "subtitle": "Cost 70",
+      "summary": "Rare units begin to appear. (Rare 0% -> 2%)",
+      "tags": [
+        "Deep Cave"
+      ],
+      "filterGroup": "Stage 2: Deep Cave",
+      "sources": [],
+      "slug": "rare-unlock"
+    },
+    {
+      "name": "Rare Research I",
+      "emblem": {
+        "top": "R05",
+        "bottom": "UPG"
+      },
+      "badge": "Cost 100",
+      "subtitle": "Cost 100 · Requires Rare Unlock",
+      "summary": "Increases the appearance chance of rare units. (Rare 2% -> 3%)",
+      "tags": [
+        "Base Tree"
+      ],
+      "filterGroup": "Base Tree",
+      "sources": [],
+      "slug": "rare-research-i"
+    },
+    {
+      "name": "Rare Research II",
+      "emblem": {
+        "top": "R06",
+        "bottom": "UPG"
+      },
+      "badge": "Cost 140",
+      "subtitle": "Cost 140 · Requires Rare Research I",
+      "summary": "Further increases the appearance chance of rare units. (Rare 3% -> 4.5%)",
+      "tags": [
+        "Base Tree"
+      ],
+      "filterGroup": "Base Tree",
+      "sources": [],
+      "slug": "rare-research-ii"
+    },
+    {
+      "name": "Emergency Essence",
+      "emblem": {
+        "top": "A13",
+        "bottom": "UPG"
+      },
+      "badge": "Cost 30",
+      "subtitle": "Cost 30 · Requires Extra Life I",
+      "summary": "Start each run with Essence 2. (Starting Essence 0 -> 2)",
+      "tags": [
+        "Deep Cave"
+      ],
+      "filterGroup": "Stage 2: Deep Cave",
+      "sources": [],
+      "slug": "emergency-essence"
+    },
+    {
+      "name": "Initial Supply",
+      "emblem": {
+        "top": "A02",
+        "bottom": "UPG"
+      },
+      "badge": "Cost 2",
+      "subtitle": "Cost 2",
+      "summary": "Start with an additional Gold 50. (Starting Gold 450 -> 500)",
+      "tags": [
+        "Base Tree"
+      ],
+      "filterGroup": "Base Tree",
+      "sources": [],
+      "slug": "initial-supply"
+    },
+    {
+      "name": "Supply Warehouse",
+      "emblem": {
+        "top": "A04",
+        "bottom": "UPG"
+      },
+      "badge": "Cost 7",
+      "subtitle": "Cost 7",
+      "summary": "Start with an additional Gold 50. (Starting Gold 500 -> 550)",
+      "tags": [
+        "Base Tree"
+      ],
+      "filterGroup": "Base Tree",
+      "sources": [],
+      "slug": "supply-warehouse"
+    },
+    {
+      "name": "Expedition Supply",
+      "emblem": {
+        "top": "A07",
+        "bottom": "UPG"
+      },
+      "badge": "Cost 12",
+      "subtitle": "Cost 12",
+      "summary": "Start each run with the expedition core \"Merc Contract\".",
+      "tags": [
+        "Base Tree"
+      ],
+      "filterGroup": "Base Tree",
+      "sources": [],
+      "slug": "expedition-supply"
+    },
+    {
+      "name": "Breeze Stone",
+      "emblem": {
+        "top": "F03",
+        "bottom": "UPG"
+      },
+      "badge": "Cost 90",
+      "subtitle": "Cost 90 · Requires Twin Stone",
+      "summary": "Breeze Stone can now appear on the C card. It skips Advanced to aim for Rare. (Locked -> Unlocked)",
+      "tags": [
+        "Crimson Hell"
+      ],
+      "filterGroup": "Stage 5: Crimson Hell",
+      "sources": [],
+      "slug": "breeze-stone"
+    },
+    {
+      "name": "Constellation Stone",
+      "emblem": {
+        "top": "F08",
+        "bottom": "UPG"
+      },
+      "badge": "Cost 110",
+      "subtitle": "Cost 110 · Requires Fate Stone Unlock",
+      "summary": "Constellation Stone can now appear on the A card. It grants 3 units. (Locked -> Unlocked)",
+      "tags": [
+        "Base Tree"
+      ],
+      "filterGroup": "Base Tree",
+      "sources": [],
+      "slug": "constellation-stone"
+    },
+    {
+      "name": "Gambit Stone",
+      "emblem": {
+        "top": "F10",
+        "bottom": "UPG"
+      },
+      "badge": "Cost 230",
+      "subtitle": "Cost 230 · Requires Sanctum Stone",
+      "summary": "Gambit Stone can now appear on the A card. Advanced, or Legendary / Prism! (Locked -> Unlocked)",
+      "tags": [
+        "Crimson Hell"
+      ],
+      "filterGroup": "Stage 5: Crimson Hell",
+      "sources": [],
+      "slug": "gambit-stone"
+    },
+    {
+      "name": "Mastery Stone",
+      "emblem": {
+        "top": "F06",
+        "bottom": "UPG"
+      },
+      "badge": "Cost 130",
+      "subtitle": "Cost 130 · Requires Special Stone",
+      "summary": "Mastery Stone can now appear on the B card. The unit arrives at 2-Star. (Locked -> Unlocked)",
+      "tags": [
+        "Crimson Hell"
+      ],
+      "filterGroup": "Stage 5: Crimson Hell",
+      "sources": [],
+      "slug": "mastery-stone"
+    },
+    {
+      "name": "Omen Stone",
+      "emblem": {
+        "top": "F04",
+        "bottom": "UPG"
+      },
+      "badge": "Cost 120",
+      "subtitle": "Cost 120 · Requires Breeze Stone",
+      "summary": "Omen Stone can now appear on the C card. Pick 1 of 3 candidates. (Locked -> Unlocked)",
+      "tags": [
+        "Crimson Hell"
+      ],
+      "filterGroup": "Stage 5: Crimson Hell",
+      "sources": [],
+      "slug": "omen-stone"
+    },
+    {
+      "name": "Rift Stone",
+      "emblem": {
+        "top": "F07",
+        "bottom": "UPG"
+      },
+      "badge": "Cost 170",
+      "subtitle": "Cost 170 · Requires Mastery Stone",
+      "summary": "Rift Stone can now appear on the B card. Normal, or Legendary / Prism! (Locked -> Unlocked)",
+      "tags": [
+        "Crimson Hell"
+      ],
+      "filterGroup": "Stage 5: Crimson Hell",
+      "sources": [],
+      "slug": "rift-stone"
+    },
+    {
+      "name": "Sanctum Stone",
+      "emblem": {
+        "top": "F09",
+        "bottom": "UPG"
+      },
+      "badge": "Cost 180",
+      "subtitle": "Cost 180 · Requires Constellation Stone",
+      "summary": "Sanctum Stone can now appear on the A card. Rare or better guaranteed. (Locked -> Unlocked)",
+      "tags": [
+        "Crimson Hell"
+      ],
+      "filterGroup": "Stage 5: Crimson Hell",
+      "sources": [],
+      "slug": "sanctum-stone"
+    },
+    {
+      "name": "Stone Stand",
+      "emblem": {
+        "top": "F12",
+        "bottom": "UPG"
+      },
+      "badge": "Cost 60",
+      "subtitle": "Cost 60 · Requires Fate Stone Unlock",
+      "summary": "Before each run, buy 1 Fate Stone on the machine select screen. (Stones on sale 0 -> 3)",
+      "tags": [
+        "Crimson Hell"
+      ],
+      "filterGroup": "Stage 5: Crimson Hell",
+      "sources": [],
+      "slug": "stone-stand"
+    },
+    {
+      "name": "Stone Stand +1",
+      "emblem": {
+        "top": "F13",
+        "bottom": "UPG"
+      },
+      "badge": "Cost 150",
+      "subtitle": "Cost 150 · Requires Stone Stand",
+      "summary": "The Stone Stand offers 1 more stone of any grade. (Stones on sale 3 -> 4)",
+      "tags": [
+        "Crimson Hell"
+      ],
+      "filterGroup": "Stage 5: Crimson Hell",
+      "sources": [],
+      "slug": "stone-stand-1"
+    },
+    {
+      "name": "Special Stone",
+      "emblem": {
+        "top": "F05",
+        "bottom": "UPG"
+      },
+      "badge": "Cost 70",
+      "subtitle": "Cost 70 · Requires Fate Stone Unlock",
+      "summary": "Special Stone can now appear on the B card. 15% chance of a Special unit. (Locked -> Unlocked)",
+      "tags": [
+        "Base Tree"
+      ],
+      "filterGroup": "Base Tree",
+      "sources": [],
+      "slug": "special-stone"
+    },
+    {
+      "name": "Twin Stone",
+      "emblem": {
+        "top": "F02",
+        "bottom": "UPG"
+      },
+      "badge": "Cost 45",
+      "subtitle": "Cost 45 · Requires Fate Stone Unlock",
+      "summary": "Twin Stone can now appear on the C card. It grants 2 units. (Locked -> Unlocked)",
+      "tags": [
+        "Base Tree"
+      ],
+      "filterGroup": "Base Tree",
+      "sources": [],
+      "slug": "twin-stone"
+    },
+    {
+      "name": "Black Note",
+      "emblem": {
+        "top": "C19",
+        "bottom": "UPG"
+      },
+      "badge": "Cost 12",
+      "subtitle": "Cost 12 · Requires Gold Tooth",
+      "summary": "This core can now appear in core choices. (Locked -> In core choices)",
+      "tags": [
+        "Base Tree"
+      ],
+      "filterGroup": "Base Tree",
+      "sources": [],
+      "slug": "black-note"
+    },
+    {
+      "name": "Resonant Anvil",
+      "emblem": {
+        "top": "C20",
+        "bottom": "UPG"
+      },
+      "badge": "Cost 12",
+      "subtitle": "Cost 12 · Requires Black Note",
+      "summary": "This core can now appear in core choices. (Locked -> In core choices)",
+      "tags": [
+        "Base Tree"
+      ],
+      "filterGroup": "Base Tree",
+      "sources": [],
+      "slug": "resonant-anvil"
+    },
+    {
+      "name": "Crooked Fang",
+      "emblem": {
+        "top": "C21",
+        "bottom": "UPG"
+      },
+      "badge": "Cost 20",
+      "subtitle": "Cost 20 · Requires Resonant Anvil",
+      "summary": "This core can now appear in core choices. (Locked -> In core choices)",
+      "tags": [
+        "Open Forest"
+      ],
+      "filterGroup": "Stage 1: Open Forest",
+      "sources": [],
+      "slug": "crooked-fang"
+    },
+    {
+      "name": "Wildcard",
+      "emblem": {
+        "top": "C22",
+        "bottom": "UPG"
+      },
+      "badge": "Cost 40",
+      "subtitle": "Cost 40 · Requires Black Note",
+      "summary": "This core can now appear in core choices. (Locked -> In core choices)",
+      "tags": [
+        "Open Forest"
+      ],
+      "filterGroup": "Stage 1: Open Forest",
+      "sources": [],
+      "slug": "wildcard"
+    },
+    {
+      "name": "Golden Lever",
+      "emblem": {
+        "top": "C23",
+        "bottom": "UPG"
+      },
+      "badge": "Cost 45",
+      "subtitle": "Cost 45 · Requires Wildcard",
+      "summary": "This core can now appear in core choices. (Locked -> In core choices)",
+      "tags": [
+        "Open Forest"
+      ],
+      "filterGroup": "Stage 1: Open Forest",
+      "sources": [],
+      "slug": "golden-lever"
+    },
+    {
+      "name": "Magic Lamp",
+      "emblem": {
+        "top": "C24",
+        "bottom": "UPG"
+      },
+      "badge": "Cost 40",
+      "subtitle": "Cost 40 · Requires Trickster's Cube",
+      "summary": "This core can now appear in core choices. (Locked -> In core choices)",
+      "tags": [
+        "Deep Cave"
+      ],
+      "filterGroup": "Stage 2: Deep Cave",
+      "sources": [],
+      "slug": "magic-lamp"
+    },
+    {
+      "name": "Trickster's Cube",
+      "emblem": {
+        "top": "C25",
+        "bottom": "UPG"
+      },
+      "badge": "Cost 40",
+      "subtitle": "Cost 40 · Requires Crooked Fang",
+      "summary": "This core can now appear in core choices. (Locked -> In core choices)",
+      "tags": [
+        "Deep Cave"
+      ],
+      "filterGroup": "Stage 2: Deep Cave",
+      "sources": [],
+      "slug": "tricksters-cube"
+    },
+    {
+      "name": "Hammer of Fate",
+      "emblem": {
+        "top": "C26",
+        "bottom": "UPG"
+      },
+      "badge": "Cost 60",
+      "subtitle": "Cost 60 · Requires Four-Leaf Clover",
+      "summary": "This core can now appear in core choices. (Locked -> In core choices)",
+      "tags": [
+        "Wasteland"
+      ],
+      "filterGroup": "Stage 3: Wasteland",
+      "sources": [],
+      "slug": "hammer-of-fate"
+    },
+    {
+      "name": "Witch's Torch",
+      "emblem": {
+        "top": "C27",
+        "bottom": "UPG"
+      },
+      "badge": "Cost 14",
+      "subtitle": "Cost 14 · Requires Joker's Grin",
+      "summary": "This core can now appear in core choices. (Locked -> In core choices)",
+      "tags": [
+        "Open Forest"
+      ],
+      "filterGroup": "Stage 1: Open Forest",
+      "sources": [],
+      "slug": "witchs-torch"
+    },
+    {
+      "name": "Chalice of Greed",
+      "emblem": {
+        "top": "C28",
+        "bottom": "UPG"
+      },
+      "badge": "Cost 8",
+      "subtitle": "Cost 8 · Requires Gold Tooth",
+      "summary": "This core can now appear in core choices. (Locked -> In core choices)",
+      "tags": [
+        "Base Tree"
+      ],
+      "filterGroup": "Base Tree",
+      "sources": [],
+      "slug": "chalice-of-greed"
+    },
+    {
+      "name": "Joker's Grin",
+      "emblem": {
+        "top": "C29",
+        "bottom": "UPG"
+      },
+      "badge": "Cost 12",
+      "subtitle": "Cost 12 · Requires Chalice of Greed",
+      "summary": "This core can now appear in core choices. (Locked -> In core choices)",
+      "tags": [
+        "Open Forest"
+      ],
+      "filterGroup": "Stage 1: Open Forest",
+      "sources": [],
+      "slug": "jokers-grin"
+    },
+    {
+      "name": "Four-Leaf Clover",
+      "emblem": {
+        "top": "C30",
+        "bottom": "UPG"
+      },
+      "badge": "Cost 45",
+      "subtitle": "Cost 45 · Requires Magic Lamp",
+      "summary": "This core can now appear in core choices. (Locked -> In core choices)",
+      "tags": [
+        "Deep Cave"
+      ],
+      "filterGroup": "Stage 2: Deep Cave",
+      "sources": [],
+      "slug": "four-leaf-clover"
+    },
+    {
+      "name": "Gold Tooth",
+      "emblem": {
+        "top": "C31",
+        "bottom": "UPG"
+      },
+      "badge": "Cost 8",
+      "subtitle": "Cost 8 · Requires Core Reroll",
+      "summary": "This core can now appear in core choices. (Locked -> In core choices)",
+      "tags": [
+        "Base Tree"
+      ],
+      "filterGroup": "Base Tree",
+      "sources": [],
+      "slug": "gold-tooth"
+    },
+    {
+      "name": "Echo Shell",
+      "emblem": {
+        "top": "C32",
+        "bottom": "UPG"
+      },
+      "badge": "Cost 150",
+      "subtitle": "Cost 150 · Requires Golden Lever",
+      "summary": "This core can now appear in core choices. (Locked -> In core choices)",
+      "tags": [
+        "Lost Ruins"
+      ],
+      "filterGroup": "Stage 4: Lost Ruins",
+      "sources": [],
+      "slug": "echo-shell"
+    },
+    {
+      "name": "Rebound Axis",
+      "emblem": {
+        "top": "C35",
+        "bottom": "UPG"
+      },
+      "badge": "Cost 16",
+      "subtitle": "Cost 16 · Requires Cycle Bell",
+      "summary": "This core can now appear in core choices. (Locked -> In core choices)",
+      "tags": [
+        "Open Forest"
+      ],
+      "filterGroup": "Stage 1: Open Forest",
+      "sources": [],
+      "slug": "rebound-axis"
+    },
+    {
+      "name": "Reverse Axis",
+      "emblem": {
+        "top": "C36",
+        "bottom": "UPG"
+      },
+      "badge": "Cost 10",
+      "subtitle": "Cost 10 · Requires Greedy Pearl",
+      "summary": "This core can now appear in core choices. (Locked -> In core choices)",
+      "tags": [
+        "Open Forest"
+      ],
+      "filterGroup": "Stage 1: Open Forest",
+      "sources": [],
+      "slug": "reverse-axis"
+    },
+    {
+      "name": "Cycle Bell",
+      "emblem": {
+        "top": "C37",
+        "bottom": "UPG"
+      },
+      "badge": "Cost 12",
+      "subtitle": "Cost 12 · Requires Reverse Axis",
+      "summary": "This core can now appear in core choices. (Locked -> In core choices)",
+      "tags": [
+        "Open Forest"
+      ],
+      "filterGroup": "Stage 1: Open Forest",
+      "sources": [],
+      "slug": "cycle-bell"
+    },
+    {
+      "name": "Greedy Pearl",
+      "emblem": {
+        "top": "C38",
+        "bottom": "UPG"
+      },
+      "badge": "Cost 5",
+      "subtitle": "Cost 5 · Requires Nudge Mastery",
+      "summary": "This core can now appear in core choices. (Locked -> In core choices)",
+      "tags": [
+        "Base Tree"
+      ],
+      "filterGroup": "Base Tree",
+      "sources": [],
+      "slug": "greedy-pearl"
+    },
+    {
+      "name": "Jester's Candle",
+      "emblem": {
+        "top": "C39",
+        "bottom": "UPG"
+      },
+      "badge": "Cost 36",
+      "subtitle": "Cost 36 · Requires Rebound Axis",
+      "summary": "This core can now appear in core choices. (Locked -> In core choices)",
+      "tags": [
+        "Deep Cave"
+      ],
+      "filterGroup": "Stage 2: Deep Cave",
+      "sources": [],
+      "slug": "jesters-candle"
+    },
+    {
+      "name": "Golden Crest",
+      "emblem": {
+        "top": "C40",
+        "bottom": "UPG"
+      },
+      "badge": "Cost 110",
+      "subtitle": "Cost 110 · Requires Jester's Candle",
+      "summary": "This core can now appear in core choices. (Locked -> In core choices)",
+      "tags": [
+        "Wasteland"
+      ],
+      "filterGroup": "Stage 3: Wasteland",
+      "sources": [],
+      "slug": "golden-crest"
+    },
+    {
+      "name": "Blast Cart",
+      "emblem": {
+        "top": "C43",
+        "bottom": "UPG"
+      },
+      "badge": "Cost 20",
+      "subtitle": "Cost 20 · Requires Blast Slot Machine Unlock",
+      "summary": "This core can now appear in core choices. (Locked -> In core choices)",
+      "tags": [
+        "Deep Cave"
+      ],
+      "filterGroup": "Stage 2: Deep Cave",
+      "sources": [],
+      "slug": "blast-cart"
+    },
+    {
+      "name": "Updraft Feather",
+      "emblem": {
+        "top": "C44",
+        "bottom": "UPG"
+      },
+      "badge": "Cost 20",
+      "subtitle": "Cost 20 · Requires Blast Cart",
+      "summary": "This core can now appear in core choices. (Locked -> In core choices)",
+      "tags": [
+        "Deep Cave"
+      ],
+      "filterGroup": "Stage 2: Deep Cave",
+      "sources": [],
+      "slug": "updraft-feather"
+    },
+    {
+      "name": "Spore Shroom",
+      "emblem": {
+        "top": "C45",
+        "bottom": "UPG"
+      },
+      "badge": "Cost 22",
+      "subtitle": "Cost 22 · Requires Updraft Feather",
+      "summary": "This core can now appear in core choices. (Locked -> In core choices)",
+      "tags": [
+        "Deep Cave"
+      ],
+      "filterGroup": "Stage 2: Deep Cave",
+      "sources": [],
+      "slug": "spore-shroom"
+    },
+    {
+      "name": "Arsonist's Lighter",
+      "emblem": {
+        "top": "C46",
+        "bottom": "UPG"
+      },
+      "badge": "Cost 50",
+      "subtitle": "Cost 50 · Requires Spore Shroom",
+      "summary": "This core can now appear in core choices. (Locked -> In core choices)",
+      "tags": [
+        "Wasteland"
+      ],
+      "filterGroup": "Stage 3: Wasteland",
+      "sources": [],
+      "slug": "arsonists-lighter"
+    },
+    {
+      "name": "Powder Keg",
+      "emblem": {
+        "top": "C47",
+        "bottom": "UPG"
+      },
+      "badge": "Cost 55",
+      "subtitle": "Cost 55 · Requires Arsonist's Lighter",
+      "summary": "This core can now appear in core choices. (Locked -> In core choices)",
+      "tags": [
+        "Wasteland"
+      ],
+      "filterGroup": "Stage 3: Wasteland",
+      "sources": [],
+      "slug": "powder-keg"
+    },
+    {
+      "name": "Burstberry",
+      "emblem": {
+        "top": "C48",
+        "bottom": "UPG"
+      },
+      "badge": "Cost 150",
+      "subtitle": "Cost 150 · Requires Powder Keg",
+      "summary": "This core can now appear in core choices. (Locked -> In core choices)",
+      "tags": [
+        "Lost Ruins"
+      ],
+      "filterGroup": "Stage 4: Lost Ruins",
+      "sources": [],
+      "slug": "burstberry"
+    },
+    {
+      "name": "Abyss",
+      "emblem": {
+        "top": "P02",
+        "bottom": "UPG"
+      },
+      "badge": "Cost 70",
+      "subtitle": "Cost 70 · Requires Arcane",
+      "summary": "Unlocks the Abyss faction. (Locked -> Unlocked)",
+      "tags": [
+        "Wasteland"
+      ],
+      "filterGroup": "Stage 3: Wasteland",
+      "sources": [],
+      "slug": "abyss"
+    },
+    {
+      "name": "Arcane",
+      "emblem": {
+        "top": "P01",
+        "bottom": "UPG"
+      },
+      "badge": "Cost 40",
+      "subtitle": "Cost 40 · Requires Crest of Alliance",
+      "summary": "Unlocks the Arcane faction. (Locked -> Unlocked)",
+      "tags": [
+        "Deep Cave"
+      ],
+      "filterGroup": "Stage 2: Deep Cave",
+      "sources": [],
+      "slug": "arcane"
+    },
+    {
+      "name": "Celestial",
+      "emblem": {
+        "top": "P04",
+        "bottom": "UPG"
+      },
+      "badge": "Cost 120",
+      "subtitle": "Cost 120 · Requires Undead",
+      "summary": "Unlocks the Celestial faction. (Locked -> Unlocked)",
+      "tags": [
+        "Lost Ruins"
+      ],
+      "filterGroup": "Stage 4: Lost Ruins",
+      "sources": [],
+      "slug": "celestial"
+    },
+    {
+      "name": "Undead",
+      "emblem": {
+        "top": "P03",
+        "bottom": "UPG"
+      },
+      "badge": "Cost 70",
+      "subtitle": "Cost 70 · Requires Abyss",
+      "summary": "Unlocks the Undead faction. (Locked -> Unlocked)",
+      "tags": [
+        "Wasteland"
+      ],
+      "filterGroup": "Stage 3: Wasteland",
+      "sources": [],
+      "slug": "undead"
+    },
+    {
+      "name": "Dust Cloak",
+      "emblem": {
+        "top": "I07",
+        "bottom": "UPG"
+      },
+      "badge": "Cost 5",
+      "subtitle": "Cost 5 · Requires Shop Reroll",
+      "summary": "This item can now appear in the shop. (Locked -> In the shop)",
+      "tags": [
+        "Base Tree"
+      ],
+      "filterGroup": "Base Tree",
+      "sources": [],
+      "slug": "dust-cloak"
+    },
+    {
+      "name": "Cursed Mushroom",
+      "emblem": {
+        "top": "I08",
+        "bottom": "UPG"
+      },
+      "badge": "Cost 8",
+      "subtitle": "Cost 8 · Requires Dust Cloak",
+      "summary": "This item can now appear in the shop. (Locked -> In the shop)",
+      "tags": [
+        "Open Forest"
+      ],
+      "filterGroup": "Stage 1: Open Forest",
+      "sources": [],
+      "slug": "cursed-mushroom"
+    },
+    {
+      "name": "Healing Spring",
+      "emblem": {
+        "top": "I11",
+        "bottom": "UPG"
+      },
+      "badge": "Cost 28",
+      "subtitle": "Cost 28 · Requires Shield Manual",
+      "summary": "This item can now appear in the shop. (Locked -> In the shop)",
+      "tags": [
+        "Deep Cave"
+      ],
+      "filterGroup": "Stage 2: Deep Cave",
+      "sources": [],
+      "slug": "healing-spring"
+    },
+    {
+      "name": "Ricochet Stone",
+      "emblem": {
+        "top": "I17",
+        "bottom": "UPG"
+      },
+      "badge": "Cost 24",
+      "subtitle": "Cost 24 · Requires Cursed Mushroom",
+      "summary": "This item can now appear in the shop. (Locked -> In the shop)",
+      "tags": [
+        "Deep Cave"
+      ],
+      "filterGroup": "Stage 2: Deep Cave",
+      "sources": [],
+      "slug": "ricochet-stone"
+    },
+    {
+      "name": "Overflowing Chalice",
+      "emblem": {
+        "top": "I23",
+        "bottom": "UPG"
+      },
+      "badge": "Cost 55",
+      "subtitle": "Cost 55 · Requires Shield Manual",
+      "summary": "This item can now appear in the shop. (Locked -> In the shop)",
+      "tags": [
+        "Wasteland"
+      ],
+      "filterGroup": "Stage 3: Wasteland",
+      "sources": [],
+      "slug": "overflowing-chalice"
+    },
+    {
+      "name": "Guardian Totem",
+      "emblem": {
+        "top": "I24",
+        "bottom": "UPG"
+      },
+      "badge": "Cost 80",
+      "subtitle": "Cost 80 · Requires Tunnel",
+      "summary": "This item can now appear in the shop. (Locked -> In the shop)",
+      "tags": [
+        "Lost Ruins"
+      ],
+      "filterGroup": "Stage 4: Lost Ruins",
+      "sources": [],
+      "slug": "guardian-totem"
+    },
+    {
+      "name": "Tunnel",
+      "emblem": {
+        "top": "I27",
+        "bottom": "UPG"
+      },
+      "badge": "Cost 50",
+      "subtitle": "Cost 50 · Requires Ricochet Stone",
+      "summary": "This item can now appear in the shop. (Locked -> In the shop)",
+      "tags": [
+        "Wasteland"
+      ],
+      "filterGroup": "Stage 3: Wasteland",
+      "sources": [],
+      "slug": "tunnel"
+    },
+    {
+      "name": "Reaper’s Hourglass",
+      "emblem": {
+        "top": "I28",
+        "bottom": "UPG"
+      },
+      "badge": "Cost 55",
+      "subtitle": "Cost 55 · Requires Magic Circle",
+      "summary": "This item can now appear in the shop. (Locked -> In the shop)",
+      "tags": [
+        "Wasteland"
+      ],
+      "filterGroup": "Stage 3: Wasteland",
+      "sources": [],
+      "slug": "reapers-hourglass"
+    },
+    {
+      "name": "Shield Manual",
+      "emblem": {
+        "top": "I37",
+        "bottom": "UPG"
+      },
+      "badge": "Cost 10",
+      "subtitle": "Cost 10 · Requires Cursed Mushroom",
+      "summary": "This item can now appear in the shop. (Locked -> In the shop)",
+      "tags": [
+        "Open Forest"
+      ],
+      "filterGroup": "Stage 1: Open Forest",
+      "sources": [],
+      "slug": "shield-manual"
+    },
+    {
+      "name": "Magic Circle",
+      "emblem": {
+        "top": "I40",
+        "bottom": "UPG"
+      },
+      "badge": "Cost 28",
+      "subtitle": "Cost 28 · Requires Healing Spring",
+      "summary": "This item can now appear in the shop. (Locked -> In the shop)",
+      "tags": [
+        "Deep Cave"
+      ],
+      "filterGroup": "Stage 2: Deep Cave",
+      "sources": [],
+      "slug": "magic-circle"
+    },
+    {
+      "name": "Peddler’s Pack",
+      "emblem": {
+        "top": "I45",
+        "bottom": "UPG"
+      },
+      "badge": "Cost 160",
+      "subtitle": "Cost 160 · Requires Reaper’s Hourglass",
+      "summary": "This item can now appear in the shop. (Locked -> In the shop)",
+      "tags": [
+        "Lost Ruins"
+      ],
+      "filterGroup": "Stage 4: Lost Ruins",
+      "sources": [],
+      "slug": "peddlers-pack"
+    },
+    {
+      "name": "Burning Heart",
+      "emblem": {
+        "top": "I48",
+        "bottom": "UPG"
+      },
+      "badge": "Cost 140",
+      "subtitle": "Cost 140 · Requires Overflowing Chalice",
+      "summary": "This item can now appear in the shop. (Locked -> In the shop)",
+      "tags": [
+        "Lost Ruins"
+      ],
+      "filterGroup": "Stage 4: Lost Ruins",
+      "sources": [],
+      "slug": "burning-heart"
+    },
+    {
+      "name": "Bloodbath",
+      "emblem": {
+        "top": "T11",
+        "bottom": "UPG"
+      },
+      "badge": "Cost 24",
+      "subtitle": "Cost 24 · Requires Calculated Luck",
+      "summary": "Units can now roll this trait. (Locked -> Can appear)",
+      "tags": [
+        "Deep Cave"
+      ],
+      "filterGroup": "Stage 2: Deep Cave",
+      "sources": [],
+      "slug": "bloodbath"
+    },
+    {
+      "name": "Calculated Luck",
+      "emblem": {
+        "top": "T23",
+        "bottom": "UPG"
+      },
+      "badge": "Cost 12",
+      "subtitle": "Cost 12 · Requires Dormant Power",
+      "summary": "Units can now roll this trait. (Locked -> Can appear)",
+      "tags": [
+        "Open Forest"
+      ],
+      "filterGroup": "Stage 1: Open Forest",
+      "sources": [],
+      "slug": "calculated-luck"
+    },
+    {
+      "name": "Predatory Instinct",
+      "emblem": {
+        "top": "T25",
+        "bottom": "UPG"
+      },
+      "badge": "Cost 28",
+      "subtitle": "Cost 28 · Requires Bloodbath",
+      "summary": "Units can now roll this trait. (Locked -> Can appear)",
+      "tags": [
+        "Deep Cave"
+      ],
+      "filterGroup": "Stage 2: Deep Cave",
+      "sources": [],
+      "slug": "predatory-instinct"
+    },
+    {
+      "name": "Versatile",
+      "emblem": {
+        "top": "T26",
+        "bottom": "UPG"
+      },
+      "badge": "Cost 130",
+      "subtitle": "Cost 130 · Requires Rapid Strikes",
+      "summary": "Units can now roll this trait. (Locked -> Can appear)",
+      "tags": [
+        "Lost Ruins"
+      ],
+      "filterGroup": "Stage 4: Lost Ruins",
+      "sources": [],
+      "slug": "versatile"
+    },
+    {
+      "name": "Rapid Strikes",
+      "emblem": {
+        "top": "T28",
+        "bottom": "UPG"
+      },
+      "badge": "Cost 40",
+      "subtitle": "Cost 40 · Requires Predatory Instinct",
+      "summary": "Units can now roll this trait. (Locked -> Can appear)",
+      "tags": [
+        "Wasteland"
+      ],
+      "filterGroup": "Stage 3: Wasteland",
+      "sources": [],
+      "slug": "rapid-strikes"
+    },
+    {
+      "name": "Anchored Stance",
+      "emblem": {
+        "top": "T29",
+        "bottom": "UPG"
+      },
+      "badge": "Cost 28",
+      "subtitle": "Cost 28 · Requires Calculated Luck",
+      "summary": "Units can now roll this trait. (Locked -> Can appear)",
+      "tags": [
+        "Deep Cave"
+      ],
+      "filterGroup": "Stage 2: Deep Cave",
+      "sources": [],
+      "slug": "anchored-stance"
+    },
+    {
+      "name": "Heavyweight",
+      "emblem": {
+        "top": "T32",
+        "bottom": "UPG"
+      },
+      "badge": "Cost 48",
+      "subtitle": "Cost 48 · Requires Anchored Stance",
+      "summary": "Units can now roll this trait. (Locked -> Can appear)",
+      "tags": [
+        "Wasteland"
+      ],
+      "filterGroup": "Stage 3: Wasteland",
+      "sources": [],
+      "slug": "heavyweight"
+    },
+    {
+      "name": "Victory Bonus",
+      "emblem": {
+        "top": "A14",
+        "bottom": "UPG"
+      },
+      "badge": "Cost 45",
+      "subtitle": "Cost 45 · Requires Tactical Interest",
+      "summary": "Gain Gold 5 more each time you win a wave. (Wave win Gold +0 -> +5)",
+      "tags": [
+        "Deep Cave"
+      ],
+      "filterGroup": "Stage 2: Deep Cave",
+      "sources": [],
+      "slug": "victory-bonus"
+    }
+  ]
+}

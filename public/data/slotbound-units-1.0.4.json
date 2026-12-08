@@ -1,0 +1,2952 @@
+{
+  "game": "slotbound",
+  "version": "1.0.4",
+  "hotfix": 2,
+  "steamBuild": "27012123",
+  "category": "units",
+  "label": "Units",
+  "totalCount": 155,
+  "count": 155,
+  "entities": [
+    {
+      "name": "Warrior",
+      "icon": "/images/games/slotbound/icons/png-3a3ddd8431ab050d62a96940.webp",
+      "badge": "Normal",
+      "subtitle": "Warrior",
+      "summary": "HP 70 · ATK 9 · ASPD 30 · Range 50 · Evolves to Soldier, Pirate",
+      "tags": [
+        "Warrior"
+      ],
+      "filterGroup": "Normal",
+      "sources": [
+        "Warrior"
+      ],
+      "slug": "warrior"
+    },
+    {
+      "name": "Soldier",
+      "icon": "/images/games/slotbound/icons/png-acac0ba6e8db8711848a99e8.webp",
+      "badge": "Normal",
+      "subtitle": "Warrior · Empire",
+      "summary": "HP 120 · ATK 15 · ASPD 32 · Range 50 · Skill: Guard Stance · Evolves from Warrior · Evolves to Knight",
+      "tags": [
+        "Warrior",
+        "Empire",
+        "Guard Stance"
+      ],
+      "filterGroup": "Normal",
+      "sources": [
+        "Warrior",
+        "Empire"
+      ],
+      "actionHref": "/games/slotbound/wiki/skills?q=Guard%20Stance",
+      "actionLabel": "View skill",
+      "slug": "soldier"
+    },
+    {
+      "name": "Knight",
+      "icon": "/images/games/slotbound/icons/png-fdac292edd835a80a0674067.webp",
+      "badge": "Normal",
+      "subtitle": "Warrior · Empire",
+      "summary": "HP 300 · ATK 25 · ASPD 26 · Range 50 · Skill: Counter Stance · Evolves from Soldier",
+      "tags": [
+        "Warrior",
+        "Empire",
+        "Counter Stance"
+      ],
+      "filterGroup": "Normal",
+      "sources": [
+        "Warrior",
+        "Empire"
+      ],
+      "actionHref": "/games/slotbound/wiki/skills?q=Counter%20Stance",
+      "actionLabel": "View skill",
+      "slug": "knight"
+    },
+    {
+      "name": "Pirate",
+      "icon": "/images/games/slotbound/icons/png-58d5eee2c31c9ef5d15ee928.webp",
+      "badge": "Normal",
+      "subtitle": "Warrior · Outlaw",
+      "summary": "HP 90 · ATK 22 · ASPD 34 · Range 50 · Skill: Blade Wave · Evolves from Warrior · Evolves to Pirate King",
+      "tags": [
+        "Warrior",
+        "Outlaw",
+        "Blade Wave"
+      ],
+      "filterGroup": "Normal",
+      "sources": [
+        "Warrior",
+        "Outlaw"
+      ],
+      "actionHref": "/games/slotbound/wiki/skills?q=Blade%20Wave",
+      "actionLabel": "View skill",
+      "slug": "pirate"
+    },
+    {
+      "name": "Pirate King",
+      "icon": "/images/games/slotbound/icons/png-1cc10e536e316baedff0dd48.webp",
+      "badge": "Normal",
+      "subtitle": "Warrior · Outlaw",
+      "summary": "HP 160 · ATK 36 · ASPD 36 · Range 50 · Skill: Storm Blade · Evolves from Pirate",
+      "tags": [
+        "Warrior",
+        "Outlaw",
+        "Storm Blade"
+      ],
+      "filterGroup": "Normal",
+      "sources": [
+        "Warrior",
+        "Outlaw"
+      ],
+      "actionHref": "/games/slotbound/wiki/skills?q=Storm%20Blade",
+      "actionLabel": "View skill",
+      "slug": "pirate-king"
+    },
+    {
+      "name": "Mace Soldier",
+      "icon": "/images/games/slotbound/icons/png-1382bb25ee7b7d6f6011a2ba.webp",
+      "badge": "Advanced",
+      "subtitle": "Warrior",
+      "summary": "HP 100 · ATK 16 · ASPD 28 · Range 50 · Evolves to Elf Soldier, Bowman",
+      "tags": [
+        "Warrior"
+      ],
+      "filterGroup": "Advanced",
+      "sources": [
+        "Warrior"
+      ],
+      "slug": "mace-soldier"
+    },
+    {
+      "name": "Elf Soldier",
+      "icon": "/images/games/slotbound/icons/png-e5e97790035dfe23e41fc228.webp",
+      "badge": "Advanced",
+      "subtitle": "Warrior · Forest",
+      "summary": "HP 160 · ATK 26 · ASPD 32 · Range 50 · Skill: Guard Thrust · Evolves from Mace Soldier · Evolves to Elf Knight",
+      "tags": [
+        "Warrior",
+        "Forest",
+        "Guard Thrust"
+      ],
+      "filterGroup": "Advanced",
+      "sources": [
+        "Warrior",
+        "Forest"
+      ],
+      "actionHref": "/games/slotbound/wiki/skills?q=Guard%20Thrust",
+      "actionLabel": "View skill",
+      "slug": "elf-soldier"
+    },
+    {
+      "name": "Elf Knight",
+      "icon": "/images/games/slotbound/icons/png-76e589cd7ecae4e646e2faf0.webp",
+      "badge": "Advanced",
+      "subtitle": "Warrior · Forest",
+      "summary": "HP 320 · ATK 32 · ASPD 30 · Range 50 · Skill: Guardblade · Evolves from Elf Soldier",
+      "tags": [
+        "Warrior",
+        "Forest",
+        "Guardblade"
+      ],
+      "filterGroup": "Advanced",
+      "sources": [
+        "Warrior",
+        "Forest"
+      ],
+      "actionHref": "/games/slotbound/wiki/skills?q=Guardblade",
+      "actionLabel": "View skill",
+      "slug": "elf-knight"
+    },
+    {
+      "name": "Bowman",
+      "icon": "/images/games/slotbound/icons/png-d72baabf82c808915bc073f5.webp",
+      "badge": "Advanced",
+      "subtitle": "Warrior · Tribe",
+      "summary": "HP 150 · ATK 24 · ASPD 36 · Range 50 · Skill: Heavy Kick · Evolves from Mace Soldier · Evolves to Bagg",
+      "tags": [
+        "Warrior",
+        "Tribe",
+        "Heavy Kick"
+      ],
+      "filterGroup": "Advanced",
+      "sources": [
+        "Warrior",
+        "Tribe"
+      ],
+      "actionHref": "/games/slotbound/wiki/skills?q=Heavy%20Kick",
+      "actionLabel": "View skill",
+      "slug": "bowman"
+    },
+    {
+      "name": "Bagg",
+      "icon": "/images/games/slotbound/icons/png-32e280d80252819b174bd9a1.webp",
+      "badge": "Advanced",
+      "subtitle": "Warrior · Tribe",
+      "summary": "HP 280 · ATK 40 · ASPD 30 · Range 50 · Skill: Beast Kick · Evolves from Bowman",
+      "tags": [
+        "Warrior",
+        "Tribe",
+        "Beast Kick"
+      ],
+      "filterGroup": "Advanced",
+      "sources": [
+        "Warrior",
+        "Tribe"
+      ],
+      "actionHref": "/games/slotbound/wiki/skills?q=Beast%20Kick",
+      "actionLabel": "View skill",
+      "slug": "bagg"
+    },
+    {
+      "name": "Fighter",
+      "icon": "/images/games/slotbound/icons/png-4fcc91843755643ac8d1566b.webp",
+      "badge": "Rare",
+      "subtitle": "Warrior",
+      "summary": "HP 140 · ATK 25 · ASPD 30 · Range 50 · Evolves to Holy Knight, Flame Fighter",
+      "tags": [
+        "Warrior"
+      ],
+      "filterGroup": "Rare",
+      "sources": [
+        "Warrior"
+      ],
+      "slug": "fighter"
+    },
+    {
+      "name": "Holy Knight",
+      "icon": "/images/games/slotbound/icons/png-cb96682d794d20787cc79f43.webp",
+      "badge": "Rare",
+      "subtitle": "Warrior · Holy",
+      "summary": "HP 240 · ATK 32 · ASPD 30 · Range 50 · Skill: Holy Barrier · Evolves from Fighter · Evolves to Templar",
+      "tags": [
+        "Warrior",
+        "Holy",
+        "Holy Barrier"
+      ],
+      "filterGroup": "Rare",
+      "sources": [
+        "Warrior",
+        "Holy"
+      ],
+      "actionHref": "/games/slotbound/wiki/skills?q=Holy%20Barrier",
+      "actionLabel": "View skill",
+      "slug": "holy-knight"
+    },
+    {
+      "name": "Templar",
+      "icon": "/images/games/slotbound/icons/png-803083882e1ca63b9d499bfa.webp",
+      "badge": "Rare",
+      "subtitle": "Warrior · Holy",
+      "summary": "HP 420 · ATK 44 · ASPD 28 · Range 50 · Skill: Guardian Oath · Evolves from Holy Knight",
+      "tags": [
+        "Warrior",
+        "Holy",
+        "Guardian Oath"
+      ],
+      "filterGroup": "Rare",
+      "sources": [
+        "Warrior",
+        "Holy"
+      ],
+      "actionHref": "/games/slotbound/wiki/skills?q=Guardian%20Oath",
+      "actionLabel": "View skill",
+      "slug": "templar"
+    },
+    {
+      "name": "Flame Fighter",
+      "icon": "/images/games/slotbound/icons/png-6277e49d71d5e9ef46d02e3a.webp",
+      "badge": "Rare",
+      "subtitle": "Warrior · Arcane",
+      "summary": "HP 190 · ATK 40 · ASPD 34 · Range 50 · Skill: Flame Eruption · Evolves from Fighter · Evolves to Flare",
+      "tags": [
+        "Warrior",
+        "Arcane",
+        "Flame Eruption"
+      ],
+      "filterGroup": "Rare",
+      "sources": [
+        "Warrior",
+        "Arcane"
+      ],
+      "actionHref": "/games/slotbound/wiki/skills?q=Flame%20Eruption",
+      "actionLabel": "View skill",
+      "slug": "flame-fighter"
+    },
+    {
+      "name": "Flare",
+      "icon": "/images/games/slotbound/icons/png-459821501a0062dd74a79604.webp",
+      "badge": "Rare",
+      "subtitle": "Warrior · Arcane",
+      "summary": "HP 260 · ATK 64 · ASPD 34 · Range 50 · Skill: Combustion Blast · Evolves from Flame Fighter",
+      "tags": [
+        "Warrior",
+        "Arcane",
+        "Combustion Blast"
+      ],
+      "filterGroup": "Rare",
+      "sources": [
+        "Warrior",
+        "Arcane"
+      ],
+      "actionHref": "/games/slotbound/wiki/skills?q=Combustion%20Blast",
+      "actionLabel": "View skill",
+      "slug": "flare"
+    },
+    {
+      "name": "Skull Fighter",
+      "icon": "/images/games/slotbound/icons/png-4e7782e851b6a7246667ab11.webp",
+      "badge": "Legendary",
+      "subtitle": "Warrior",
+      "summary": "HP 180 · ATK 38 · ASPD 30 · Range 50 · Evolves to Spellblade, Dark Swordsman",
+      "tags": [
+        "Warrior"
+      ],
+      "filterGroup": "Legendary",
+      "sources": [
+        "Warrior"
+      ],
+      "slug": "skull-fighter"
+    },
+    {
+      "name": "Spellblade",
+      "icon": "/images/games/slotbound/icons/png-16f8464c371c74135f0be0a8.webp",
+      "badge": "Legendary",
+      "subtitle": "Warrior · Abyss",
+      "summary": "HP 280 · ATK 50 · ASPD 32 · Range 50 · Skill: Spellblade Vortex · Evolves from Skull Fighter · Evolves to Gaze",
+      "tags": [
+        "Warrior",
+        "Abyss",
+        "Spellblade Vortex"
+      ],
+      "filterGroup": "Legendary",
+      "sources": [
+        "Warrior",
+        "Abyss"
+      ],
+      "actionHref": "/games/slotbound/wiki/skills?q=Spellblade%20Vortex",
+      "actionLabel": "View skill",
+      "slug": "spellblade"
+    },
+    {
+      "name": "Gaze",
+      "icon": "/images/games/slotbound/icons/png-19080403a4400ab814a9525b.webp",
+      "badge": "Legendary",
+      "subtitle": "Warrior · Abyss",
+      "summary": "HP 340 · ATK 78 · ASPD 34 · Range 50 · Skill: Arcane Collapse · Evolves from Spellblade",
+      "tags": [
+        "Warrior",
+        "Abyss",
+        "Arcane Collapse"
+      ],
+      "filterGroup": "Legendary",
+      "sources": [
+        "Warrior",
+        "Abyss"
+      ],
+      "actionHref": "/games/slotbound/wiki/skills?q=Arcane%20Collapse",
+      "actionLabel": "View skill",
+      "slug": "gaze"
+    },
+    {
+      "name": "Dark Swordsman",
+      "icon": "/images/games/slotbound/icons/png-3c69b8cfe4ec69c18f9fb6e9.webp",
+      "badge": "Legendary",
+      "subtitle": "Warrior · Abyss",
+      "summary": "HP 240 · ATK 76 · ASPD 24 · Range 50 · Skill: Shadow Harvest · Evolves from Skull Fighter · Evolves to Magnus",
+      "tags": [
+        "Warrior",
+        "Abyss",
+        "Shadow Harvest"
+      ],
+      "filterGroup": "Legendary",
+      "sources": [
+        "Warrior",
+        "Abyss"
+      ],
+      "actionHref": "/games/slotbound/wiki/skills?q=Shadow%20Harvest",
+      "actionLabel": "View skill",
+      "slug": "dark-swordsman"
+    },
+    {
+      "name": "Magnus",
+      "icon": "/images/games/slotbound/icons/png-293e8492427a2af1192fd051.webp",
+      "badge": "Legendary",
+      "subtitle": "Warrior · Abyss",
+      "summary": "HP 500 · ATK 135 · ASPD 12 · Range 55 · Skill: Ruin Tremor · Evolves from Dark Swordsman",
+      "tags": [
+        "Warrior",
+        "Abyss",
+        "Ruin Tremor"
+      ],
+      "filterGroup": "Legendary",
+      "sources": [
+        "Warrior",
+        "Abyss"
+      ],
+      "actionHref": "/games/slotbound/wiki/skills?q=Ruin%20Tremor",
+      "actionLabel": "View skill",
+      "slug": "magnus"
+    },
+    {
+      "name": "Slayer",
+      "icon": "/images/games/slotbound/icons/png-ef83eea225803eb9e04f0059.webp",
+      "badge": "Prism",
+      "subtitle": "Warrior",
+      "summary": "HP 240 · ATK 46 · ASPD 32 · Range 50 · Evolves to Dullahan, White Knight",
+      "tags": [
+        "Warrior"
+      ],
+      "filterGroup": "Prism",
+      "sources": [
+        "Warrior"
+      ],
+      "slug": "slayer"
+    },
+    {
+      "name": "Dullahan",
+      "icon": "/images/games/slotbound/icons/png-b1744fcc274fa1f684a92392.webp",
+      "badge": "Prism",
+      "subtitle": "Warrior · Undead",
+      "summary": "HP 300 · ATK 56 · ASPD 44 · Range 50 · Skill: Flash Slash · Evolves from Slayer · Evolves to Phantom",
+      "tags": [
+        "Warrior",
+        "Undead",
+        "Flash Slash"
+      ],
+      "filterGroup": "Prism",
+      "sources": [
+        "Warrior",
+        "Undead"
+      ],
+      "actionHref": "/games/slotbound/wiki/skills?q=Flash%20Slash",
+      "actionLabel": "View skill",
+      "slug": "dullahan"
+    },
+    {
+      "name": "Phantom",
+      "icon": "/images/games/slotbound/icons/png-93d9de89e0717af622ab346d.webp",
+      "badge": "Prism",
+      "subtitle": "Warrior · Undead",
+      "summary": "HP 520 · ATK 72 · ASPD 52 · Range 50 · Skill: Flash Barrage · Evolves from Dullahan",
+      "tags": [
+        "Warrior",
+        "Undead",
+        "Flash Barrage"
+      ],
+      "filterGroup": "Prism",
+      "sources": [
+        "Warrior",
+        "Undead"
+      ],
+      "actionHref": "/games/slotbound/wiki/skills?q=Flash%20Barrage",
+      "actionLabel": "View skill",
+      "slug": "phantom"
+    },
+    {
+      "name": "White Knight",
+      "icon": "/images/games/slotbound/icons/png-5bf6738c830d6b9dcad263a3.webp",
+      "badge": "Prism",
+      "subtitle": "Warrior · Holy",
+      "summary": "HP 430 · ATK 64 · ASPD 28 · Range 50 · Skill: Guardian Swordfall · Evolves from Slayer · Evolves to Grail Knight",
+      "tags": [
+        "Warrior",
+        "Holy",
+        "Guardian Swordfall"
+      ],
+      "filterGroup": "Prism",
+      "sources": [
+        "Warrior",
+        "Holy"
+      ],
+      "actionHref": "/games/slotbound/wiki/skills?q=Guardian%20Swordfall",
+      "actionLabel": "View skill",
+      "slug": "white-knight"
+    },
+    {
+      "name": "Grail Knight",
+      "icon": "/images/games/slotbound/icons/png-ac09ae239d5fc66f28bea048.webp",
+      "badge": "Prism",
+      "subtitle": "Warrior · Holy",
+      "summary": "HP 780 · ATK 88 · ASPD 24 · Range 50 · Skill: Grail Swordfall · Evolves from White Knight",
+      "tags": [
+        "Warrior",
+        "Holy",
+        "Grail Swordfall"
+      ],
+      "filterGroup": "Prism",
+      "sources": [
+        "Warrior",
+        "Holy"
+      ],
+      "actionHref": "/games/slotbound/wiki/skills?q=Grail%20Swordfall",
+      "actionLabel": "View skill",
+      "slug": "grail-knight"
+    },
+    {
+      "name": "Archer",
+      "icon": "/images/games/slotbound/icons/png-4598fca53b2cc0d8628f2fea.webp",
+      "badge": "Normal",
+      "subtitle": "Archer",
+      "summary": "HP 40 · ATK 8 · ASPD 26 · Range 150 · Evolves to Crossbowman, Patroller",
+      "tags": [
+        "Archer"
+      ],
+      "filterGroup": "Normal",
+      "sources": [
+        "Archer"
+      ],
+      "slug": "archer"
+    },
+    {
+      "name": "Crossbowman",
+      "icon": "/images/games/slotbound/icons/png-02a2f19bfb4e0497cf9a73c2.webp",
+      "badge": "Normal",
+      "subtitle": "Archer · Empire",
+      "summary": "HP 70 · ATK 16 · ASPD 22 · Range 150 · Skill: Multishot · Evolves from Archer · Evolves to Longbowman",
+      "tags": [
+        "Archer",
+        "Empire",
+        "Multishot"
+      ],
+      "filterGroup": "Normal",
+      "sources": [
+        "Archer",
+        "Empire"
+      ],
+      "actionHref": "/games/slotbound/wiki/skills?q=Multishot",
+      "actionLabel": "View skill",
+      "slug": "crossbowman"
+    },
+    {
+      "name": "Longbowman",
+      "icon": "/images/games/slotbound/icons/png-1038f99ddc489cb432e901c5.webp",
+      "badge": "Normal",
+      "subtitle": "Archer · Empire",
+      "summary": "HP 120 · ATK 26 · ASPD 24 · Range 150 · Skill: TripleShot · Evolves from Crossbowman",
+      "tags": [
+        "Archer",
+        "Empire",
+        "TripleShot"
+      ],
+      "filterGroup": "Normal",
+      "sources": [
+        "Archer",
+        "Empire"
+      ],
+      "actionHref": "/games/slotbound/wiki/skills?q=TripleShot",
+      "actionLabel": "View skill",
+      "slug": "longbowman"
+    },
+    {
+      "name": "Patroller",
+      "icon": "/images/games/slotbound/icons/png-11d7463b81191dd54c2bafef.webp",
+      "badge": "Normal",
+      "subtitle": "Archer · Tribe",
+      "summary": "HP 60 · ATK 12 · ASPD 32 · Range 150 · Skill: Precision Shot · Evolves from Archer · Evolves to Marksman",
+      "tags": [
+        "Archer",
+        "Tribe",
+        "Precision Shot"
+      ],
+      "filterGroup": "Normal",
+      "sources": [
+        "Archer",
+        "Tribe"
+      ],
+      "actionHref": "/games/slotbound/wiki/skills?q=Precision%20Shot",
+      "actionLabel": "View skill",
+      "slug": "patroller"
+    },
+    {
+      "name": "Marksman",
+      "icon": "/images/games/slotbound/icons/png-4ecafd1806ff94ebe3d9e66d.webp",
+      "badge": "Normal",
+      "subtitle": "Archer · Tribe",
+      "summary": "HP 110 · ATK 24 · ASPD 30 · Range 150 · Skill: Headshot · Evolves from Patroller",
+      "tags": [
+        "Archer",
+        "Tribe",
+        "Headshot"
+      ],
+      "filterGroup": "Normal",
+      "sources": [
+        "Archer",
+        "Tribe"
+      ],
+      "actionHref": "/games/slotbound/wiki/skills?q=Headshot",
+      "actionLabel": "View skill",
+      "slug": "marksman"
+    },
+    {
+      "name": "Scout",
+      "icon": "/images/games/slotbound/icons/png-42d2fc42ebc207fb7d55c72e.webp",
+      "badge": "Advanced",
+      "subtitle": "Archer",
+      "summary": "HP 60 · ATK 14 · ASPD 24 · Range 150 · Evolves to Elf Archer, Ranger",
+      "tags": [
+        "Archer"
+      ],
+      "filterGroup": "Advanced",
+      "sources": [
+        "Archer"
+      ],
+      "slug": "scout"
+    },
+    {
+      "name": "Elf Archer",
+      "icon": "/images/games/slotbound/icons/png-58fd680793e8016304a640d3.webp",
+      "badge": "Advanced",
+      "subtitle": "Archer · Forest",
+      "summary": "HP 90 · ATK 18 · ASPD 34 · Range 150 · Skill: Shackle Arrow · Evolves from Scout · Evolves to High Elf",
+      "tags": [
+        "Archer",
+        "Forest",
+        "Shackle Arrow"
+      ],
+      "filterGroup": "Advanced",
+      "sources": [
+        "Archer",
+        "Forest"
+      ],
+      "actionHref": "/games/slotbound/wiki/skills?q=Shackle%20Arrow",
+      "actionLabel": "View skill",
+      "slug": "elf-archer"
+    },
+    {
+      "name": "High Elf",
+      "icon": "/images/games/slotbound/icons/png-7be4a0e05ce4982bba342251.webp",
+      "badge": "Advanced",
+      "subtitle": "Archer · Forest",
+      "summary": "HP 170 · ATK 26 · ASPD 38 · Range 150 · Skill: Gale Bow · Evolves from Elf Archer",
+      "tags": [
+        "Archer",
+        "Forest",
+        "Gale Bow"
+      ],
+      "filterGroup": "Advanced",
+      "sources": [
+        "Archer",
+        "Forest"
+      ],
+      "actionHref": "/games/slotbound/wiki/skills?q=Gale%20Bow",
+      "actionLabel": "View skill",
+      "slug": "high-elf"
+    },
+    {
+      "name": "Ranger",
+      "icon": "/images/games/slotbound/icons/png-659df03f2223e0c56f74d455.webp",
+      "badge": "Advanced",
+      "subtitle": "Archer · Outlaw",
+      "summary": "HP 85 · ATK 32 · ASPD 16 · Range 110 · Skill: Piercing Bullet · Evolves from Scout · Evolves to Deadeye",
+      "tags": [
+        "Archer",
+        "Outlaw",
+        "Piercing Bullet"
+      ],
+      "filterGroup": "Advanced",
+      "sources": [
+        "Archer",
+        "Outlaw"
+      ],
+      "actionHref": "/games/slotbound/wiki/skills?q=Piercing%20Bullet",
+      "actionLabel": "View skill",
+      "slug": "ranger"
+    },
+    {
+      "name": "Deadeye",
+      "icon": "/images/games/slotbound/icons/png-f4b9072978e0b023c8ce80cc.webp",
+      "badge": "Advanced",
+      "subtitle": "Archer · Outlaw",
+      "summary": "HP 150 · ATK 62 · ASPD 17 · Range 110 · Skill: Deadly Bullet · Evolves from Ranger",
+      "tags": [
+        "Archer",
+        "Outlaw",
+        "Deadly Bullet"
+      ],
+      "filterGroup": "Advanced",
+      "sources": [
+        "Archer",
+        "Outlaw"
+      ],
+      "actionHref": "/games/slotbound/wiki/skills?q=Deadly%20Bullet",
+      "actionLabel": "View skill",
+      "slug": "deadeye"
+    },
+    {
+      "name": "Gunslinger",
+      "icon": "/images/games/slotbound/icons/png-5b08faa72d64be66d824c0fa.webp",
+      "badge": "Rare",
+      "subtitle": "Archer",
+      "summary": "HP 70 · ATK 26 · ASPD 16 · Range 145 · Evolves to Artillerist, Grenadier",
+      "tags": [
+        "Archer"
+      ],
+      "filterGroup": "Rare",
+      "sources": [
+        "Archer"
+      ],
+      "slug": "gunslinger"
+    },
+    {
+      "name": "Artillerist",
+      "icon": "/images/games/slotbound/icons/png-ddeebe89732a9e746200bc85.webp",
+      "badge": "Rare",
+      "subtitle": "Archer · Outlaw",
+      "summary": "HP 95 · ATK 38 · ASPD 16 · Range 160 · Skill: Suppressive Round · Evolves from Gunslinger · Evolves to Cannoneer",
+      "tags": [
+        "Archer",
+        "Outlaw",
+        "Suppressive Round"
+      ],
+      "filterGroup": "Rare",
+      "sources": [
+        "Archer",
+        "Outlaw"
+      ],
+      "actionHref": "/games/slotbound/wiki/skills?q=Suppressive%20Round",
+      "actionLabel": "View skill",
+      "slug": "artillerist"
+    },
+    {
+      "name": "Cannoneer",
+      "icon": "/images/games/slotbound/icons/png-000a5b48d84b6429d4c77bc0.webp",
+      "badge": "Rare",
+      "subtitle": "Archer · Outlaw",
+      "summary": "HP 125 · ATK 52 · ASPD 16 · Range 160 · Skill: Shatter Cannon · Evolves from Artillerist",
+      "tags": [
+        "Archer",
+        "Outlaw",
+        "Shatter Cannon"
+      ],
+      "filterGroup": "Rare",
+      "sources": [
+        "Archer",
+        "Outlaw"
+      ],
+      "actionHref": "/games/slotbound/wiki/skills?q=Shatter%20Cannon",
+      "actionLabel": "View skill",
+      "slug": "cannoneer"
+    },
+    {
+      "name": "Grenadier",
+      "icon": "/images/games/slotbound/icons/png-7278ae63c414c82da92012b6.webp",
+      "badge": "Rare",
+      "subtitle": "Archer · Engineer",
+      "summary": "HP 85 · ATK 28 · ASPD 8 · Range 140 · Skill: Timed Keg · Evolves from Gunslinger · Evolves to Demolitionist",
+      "tags": [
+        "Archer",
+        "Engineer",
+        "Timed Keg"
+      ],
+      "filterGroup": "Rare",
+      "sources": [
+        "Archer",
+        "Engineer"
+      ],
+      "actionHref": "/games/slotbound/wiki/skills?q=Timed%20Keg",
+      "actionLabel": "View skill",
+      "slug": "grenadier"
+    },
+    {
+      "name": "Demolitionist",
+      "icon": "/images/games/slotbound/icons/png-9a4194d9d668983c5559c416.webp",
+      "badge": "Rare",
+      "subtitle": "Archer · Engineer",
+      "summary": "HP 115 · ATK 36 · ASPD 9 · Range 140 · Skill: Concussion Bomb · Evolves from Grenadier",
+      "tags": [
+        "Archer",
+        "Engineer",
+        "Concussion Bomb"
+      ],
+      "filterGroup": "Rare",
+      "sources": [
+        "Archer",
+        "Engineer"
+      ],
+      "actionHref": "/games/slotbound/wiki/skills?q=Concussion%20Bomb",
+      "actionLabel": "View skill",
+      "slug": "demolitionist"
+    },
+    {
+      "name": "Skeleton Archer",
+      "icon": "/images/games/slotbound/icons/png-69b2bc5b333883ade24941ef.webp",
+      "badge": "Legendary",
+      "subtitle": "Archer",
+      "summary": "HP 95 · ATK 36 · ASPD 22 · Range 150 · Evolves to Dark Archer, Illusion Archer",
+      "tags": [
+        "Archer"
+      ],
+      "filterGroup": "Legendary",
+      "sources": [
+        "Archer"
+      ],
+      "slug": "skeleton-archer"
+    },
+    {
+      "name": "Dark Archer",
+      "icon": "/images/games/slotbound/icons/png-e2ec781c04c32e1000c9ca0d.webp",
+      "badge": "Legendary",
+      "subtitle": "Archer · Abyss",
+      "summary": "HP 135 · ATK 44 · ASPD 28 · Range 150 · Skill: Arrow Rain · Evolves from Skeleton Archer · Evolves to Raven",
+      "tags": [
+        "Archer",
+        "Abyss",
+        "Arrow Rain"
+      ],
+      "filterGroup": "Legendary",
+      "sources": [
+        "Archer",
+        "Abyss"
+      ],
+      "actionHref": "/games/slotbound/wiki/skills?q=Arrow%20Rain",
+      "actionLabel": "View skill",
+      "slug": "dark-archer"
+    },
+    {
+      "name": "Raven",
+      "icon": "/images/games/slotbound/icons/png-4ebb211824503b929f45b520.webp",
+      "badge": "Legendary",
+      "subtitle": "Archer · Abyss",
+      "summary": "HP 210 · ATK 60 · ASPD 34 · Range 150 · Skill: Twilight Barrage · Evolves from Dark Archer",
+      "tags": [
+        "Archer",
+        "Abyss",
+        "Twilight Barrage"
+      ],
+      "filterGroup": "Legendary",
+      "sources": [
+        "Archer",
+        "Abyss"
+      ],
+      "actionHref": "/games/slotbound/wiki/skills?q=Twilight%20Barrage",
+      "actionLabel": "View skill",
+      "slug": "raven"
+    },
+    {
+      "name": "Illusion Archer",
+      "icon": "/images/games/slotbound/icons/png-ec1562bfcbe4324683eed8ec.webp",
+      "badge": "Legendary",
+      "subtitle": "Archer · Undead",
+      "summary": "HP 115 · ATK 72 · ASPD 16 · Range 160 · Skill: Hollow Arrow · Evolves from Skeleton Archer · Evolves to Mirage",
+      "tags": [
+        "Archer",
+        "Undead",
+        "Hollow Arrow"
+      ],
+      "filterGroup": "Legendary",
+      "sources": [
+        "Archer",
+        "Undead"
+      ],
+      "actionHref": "/games/slotbound/wiki/skills?q=Hollow%20Arrow",
+      "actionLabel": "View skill",
+      "slug": "illusion-archer"
+    },
+    {
+      "name": "Mirage",
+      "icon": "/images/games/slotbound/icons/png-0d6f101c9b2157578706642c.webp",
+      "badge": "Legendary",
+      "subtitle": "Archer · Undead",
+      "summary": "HP 175 · ATK 112 · ASPD 16 · Range 160 · Skill: Devouring Arrow · Evolves from Illusion Archer",
+      "tags": [
+        "Archer",
+        "Undead",
+        "Devouring Arrow"
+      ],
+      "filterGroup": "Legendary",
+      "sources": [
+        "Archer",
+        "Undead"
+      ],
+      "actionHref": "/games/slotbound/wiki/skills?q=Devouring%20Arrow",
+      "actionLabel": "View skill",
+      "slug": "mirage"
+    },
+    {
+      "name": "Sharpshooter",
+      "icon": "/images/games/slotbound/icons/png-071287a7af493de240848ef0.webp",
+      "badge": "Prism",
+      "subtitle": "Archer",
+      "summary": "HP 130 · ATK 46 · ASPD 24 · Range 150 · Evolves to Cupid, Silver Sniper",
+      "tags": [
+        "Archer"
+      ],
+      "filterGroup": "Prism",
+      "sources": [
+        "Archer"
+      ],
+      "slug": "sharpshooter"
+    },
+    {
+      "name": "Cupid",
+      "icon": "/images/games/slotbound/icons/png-52da9d3917f72651ee45234e.webp",
+      "badge": "Prism",
+      "subtitle": "Archer · Celestial",
+      "summary": "HP 190 · ATK 58 · ASPD 28 · Range 150 · Skill: Salvation Arrow · Evolves from Sharpshooter · Evolves to Seraph",
+      "tags": [
+        "Archer",
+        "Celestial",
+        "Salvation Arrow"
+      ],
+      "filterGroup": "Prism",
+      "sources": [
+        "Archer",
+        "Celestial"
+      ],
+      "actionHref": "/games/slotbound/wiki/skills?q=Salvation%20Arrow",
+      "actionLabel": "View skill",
+      "slug": "cupid"
+    },
+    {
+      "name": "Seraph",
+      "icon": "/images/games/slotbound/icons/png-fd8404a9301b4d69486b8754.webp",
+      "badge": "Prism",
+      "subtitle": "Archer · Celestial",
+      "summary": "HP 280 · ATK 84 · ASPD 30 · Range 150 · Skill: Celestial Return · Evolves from Cupid",
+      "tags": [
+        "Archer",
+        "Celestial",
+        "Celestial Return"
+      ],
+      "filterGroup": "Prism",
+      "sources": [
+        "Archer",
+        "Celestial"
+      ],
+      "actionHref": "/games/slotbound/wiki/skills?q=Celestial%20Return",
+      "actionLabel": "View skill",
+      "slug": "seraph"
+    },
+    {
+      "name": "Silver Sniper",
+      "icon": "/images/games/slotbound/icons/png-02338535f76f177c0b0a4eb6.webp",
+      "badge": "Prism",
+      "subtitle": "Archer · Engineer",
+      "summary": "HP 160 · ATK 104 · ASPD 16 · Range 200 · Skill: Chain Snipe · Evolves from Sharpshooter · Evolves to Eclipse",
+      "tags": [
+        "Archer",
+        "Engineer",
+        "Chain Snipe"
+      ],
+      "filterGroup": "Prism",
+      "sources": [
+        "Archer",
+        "Engineer"
+      ],
+      "actionHref": "/games/slotbound/wiki/skills?q=Chain%20Snipe",
+      "actionLabel": "View skill",
+      "slug": "silver-sniper"
+    },
+    {
+      "name": "Eclipse",
+      "icon": "/images/games/slotbound/icons/png-951a5aef7f053628723d46ca.webp",
+      "badge": "Prism",
+      "subtitle": "Archer · Engineer",
+      "summary": "HP 220 · ATK 130 · ASPD 16 · Range 250 · Skill: Eclipse Snipe · Evolves from Silver Sniper",
+      "tags": [
+        "Archer",
+        "Engineer",
+        "Eclipse Snipe"
+      ],
+      "filterGroup": "Prism",
+      "sources": [
+        "Archer",
+        "Engineer"
+      ],
+      "actionHref": "/games/slotbound/wiki/skills?q=Eclipse%20Snipe",
+      "actionLabel": "View skill",
+      "slug": "eclipse"
+    },
+    {
+      "name": "Spearman",
+      "icon": "/images/games/slotbound/icons/png-eb8c791a65ab9bb2829364e9.webp",
+      "badge": "Normal",
+      "subtitle": "Spear",
+      "summary": "HP 65 · ATK 12 · ASPD 25 · Range 55 · Evolves to Spearguard, Raider",
+      "tags": [
+        "Spear"
+      ],
+      "filterGroup": "Normal",
+      "sources": [
+        "Spear"
+      ],
+      "slug": "spearman"
+    },
+    {
+      "name": "Spearguard",
+      "icon": "/images/games/slotbound/icons/png-59dd31ea23b9291306bd400b.webp",
+      "badge": "Normal",
+      "subtitle": "Spear · Empire",
+      "summary": "HP 120 · ATK 18 · ASPD 27 · Range 55 · Skill: Down Strike · Evolves from Spearman · Evolves to Guard",
+      "tags": [
+        "Spear",
+        "Empire",
+        "Down Strike"
+      ],
+      "filterGroup": "Normal",
+      "sources": [
+        "Spear",
+        "Empire"
+      ],
+      "actionHref": "/games/slotbound/wiki/skills?q=Down%20Strike",
+      "actionLabel": "View skill",
+      "slug": "spearguard"
+    },
+    {
+      "name": "Guard",
+      "icon": "/images/games/slotbound/icons/png-cdbe7ae30662b50212f70dfb.webp",
+      "badge": "Normal",
+      "subtitle": "Spear · Empire",
+      "summary": "HP 240 · ATK 26 · ASPD 25 · Range 55 · Skill: Impact Strike · Evolves from Spearguard",
+      "tags": [
+        "Spear",
+        "Empire",
+        "Impact Strike"
+      ],
+      "filterGroup": "Normal",
+      "sources": [
+        "Spear",
+        "Empire"
+      ],
+      "actionHref": "/games/slotbound/wiki/skills?q=Impact%20Strike",
+      "actionLabel": "View skill",
+      "slug": "guard"
+    },
+    {
+      "name": "Raider",
+      "icon": "/images/games/slotbound/icons/png-c4027474eea93b3052ec693f.webp",
+      "badge": "Normal",
+      "subtitle": "Spear · Outlaw",
+      "summary": "HP 95 · ATK 20 · ASPD 30 · Range 55 · Skill: Bleeding Strike · Evolves from Spearman · Evolves to Outlaw",
+      "tags": [
+        "Spear",
+        "Outlaw",
+        "Bleeding Strike"
+      ],
+      "filterGroup": "Normal",
+      "sources": [
+        "Spear",
+        "Outlaw"
+      ],
+      "actionHref": "/games/slotbound/wiki/skills?q=Bleeding%20Strike",
+      "actionLabel": "View skill",
+      "slug": "raider"
+    },
+    {
+      "name": "Outlaw",
+      "icon": "/images/games/slotbound/icons/png-ee76ec69a5c0dec84e5b336e.webp",
+      "badge": "Normal",
+      "subtitle": "Spear · Outlaw",
+      "summary": "HP 180 · ATK 34 · ASPD 30 · Range 55 · Skill: Savage Slash · Evolves from Raider",
+      "tags": [
+        "Spear",
+        "Outlaw",
+        "Savage Slash"
+      ],
+      "filterGroup": "Normal",
+      "sources": [
+        "Spear",
+        "Outlaw"
+      ],
+      "actionHref": "/games/slotbound/wiki/skills?q=Savage%20Slash",
+      "actionLabel": "View skill",
+      "slug": "outlaw"
+    },
+    {
+      "name": "Infantry",
+      "icon": "/images/games/slotbound/icons/png-3934f86e71cf7982173f2b7c.webp",
+      "badge": "Advanced",
+      "subtitle": "Spear",
+      "summary": "HP 90 · ATK 21 · ASPD 24 · Range 55 · Evolves to Elf Infantry, Viking",
+      "tags": [
+        "Spear"
+      ],
+      "filterGroup": "Advanced",
+      "sources": [
+        "Spear"
+      ],
+      "slug": "infantry"
+    },
+    {
+      "name": "Elf Infantry",
+      "icon": "/images/games/slotbound/icons/png-6cc50d2a0106a1082423d837.webp",
+      "badge": "Advanced",
+      "subtitle": "Spear · Forest",
+      "summary": "HP 165 · ATK 24 · ASPD 28 · Range 55 · Skill: Guardian Challenge · Evolves from Infantry · Evolves to High Elf Infantry",
+      "tags": [
+        "Spear",
+        "Forest",
+        "Guardian Challenge"
+      ],
+      "filterGroup": "Advanced",
+      "sources": [
+        "Spear",
+        "Forest"
+      ],
+      "actionHref": "/games/slotbound/wiki/skills?q=Guardian%20Challenge",
+      "actionLabel": "View skill",
+      "slug": "elf-infantry"
+    },
+    {
+      "name": "High Elf Infantry",
+      "icon": "/images/games/slotbound/icons/png-964f97d9bbb2e0cb79bec98b.webp",
+      "badge": "Advanced",
+      "subtitle": "Spear · Forest",
+      "summary": "HP 290 · ATK 30 · ASPD 32 · Range 55 · Skill: Ironwall Challenge · Evolves from Elf Infantry",
+      "tags": [
+        "Spear",
+        "Forest",
+        "Ironwall Challenge"
+      ],
+      "filterGroup": "Advanced",
+      "sources": [
+        "Spear",
+        "Forest"
+      ],
+      "actionHref": "/games/slotbound/wiki/skills?q=Ironwall%20Challenge",
+      "actionLabel": "View skill",
+      "slug": "high-elf-infantry"
+    },
+    {
+      "name": "Viking",
+      "icon": "/images/games/slotbound/icons/png-248ccf6987eeafc0833a2e42.webp",
+      "badge": "Advanced",
+      "subtitle": "Spear · Tribe",
+      "summary": "HP 135 · ATK 36 · ASPD 24 · Range 55 · Skill: Battle Cry · Evolves from Infantry · Evolves to Barbarian",
+      "tags": [
+        "Spear",
+        "Tribe",
+        "Battle Cry"
+      ],
+      "filterGroup": "Advanced",
+      "sources": [
+        "Spear",
+        "Tribe"
+      ],
+      "actionHref": "/games/slotbound/wiki/skills?q=Battle%20Cry",
+      "actionLabel": "View skill",
+      "slug": "viking"
+    },
+    {
+      "name": "Barbarian",
+      "icon": "/images/games/slotbound/icons/png-7a1f29cbc41a00033642d5fc.webp",
+      "badge": "Advanced",
+      "subtitle": "Spear · Tribe",
+      "summary": "HP 200 · ATK 60 · ASPD 24 · Range 55 · Skill: Berserk Axe · Evolves from Viking",
+      "tags": [
+        "Spear",
+        "Tribe",
+        "Berserk Axe"
+      ],
+      "filterGroup": "Advanced",
+      "sources": [
+        "Spear",
+        "Tribe"
+      ],
+      "actionHref": "/games/slotbound/wiki/skills?q=Berserk%20Axe",
+      "actionLabel": "View skill",
+      "slug": "barbarian"
+    },
+    {
+      "name": "Spear Fighter",
+      "icon": "/images/games/slotbound/icons/png-22788268c288985f1e137a31.webp",
+      "badge": "Rare",
+      "subtitle": "Spear",
+      "summary": "HP 130 · ATK 30 · ASPD 26 · Range 60 · Evolves to Elder Spearman, Arena Spearman",
+      "tags": [
+        "Spear"
+      ],
+      "filterGroup": "Rare",
+      "sources": [
+        "Spear"
+      ],
+      "slug": "spear-fighter"
+    },
+    {
+      "name": "Elder Spearman",
+      "icon": "/images/games/slotbound/icons/png-be94fd15856acde5bf8fe0cc.webp",
+      "badge": "Rare",
+      "subtitle": "Spear · Empire",
+      "summary": "HP 210 · ATK 38 · ASPD 26 · Range 60 · Skill: Burst Thrust · Evolves from Spear Fighter · Evolves to Spartan",
+      "tags": [
+        "Spear",
+        "Empire",
+        "Burst Thrust"
+      ],
+      "filterGroup": "Rare",
+      "sources": [
+        "Spear",
+        "Empire"
+      ],
+      "actionHref": "/games/slotbound/wiki/skills?q=Burst%20Thrust",
+      "actionLabel": "View skill",
+      "slug": "elder-spearman"
+    },
+    {
+      "name": "Spartan",
+      "icon": "/images/games/slotbound/icons/png-4ec13487292a08492b2cfde8.webp",
+      "badge": "Rare",
+      "subtitle": "Spear · Empire",
+      "summary": "HP 380 · ATK 64 · ASPD 16 · Range 60 · Skill: Crushing Counter · Evolves from Elder Spearman",
+      "tags": [
+        "Spear",
+        "Empire",
+        "Crushing Counter"
+      ],
+      "filterGroup": "Rare",
+      "sources": [
+        "Spear",
+        "Empire"
+      ],
+      "actionHref": "/games/slotbound/wiki/skills?q=Crushing%20Counter",
+      "actionLabel": "View skill",
+      "slug": "spartan"
+    },
+    {
+      "name": "Arena Spearman",
+      "icon": "/images/games/slotbound/icons/png-0f8bea0d900d78819fd8c266.webp",
+      "badge": "Rare",
+      "subtitle": "Spear · Outlaw",
+      "summary": "HP 185 · ATK 44 · ASPD 28 · Range 60 · Skill: Collision Drive · Evolves from Spear Fighter · Evolves to Gladiator",
+      "tags": [
+        "Spear",
+        "Outlaw",
+        "Collision Drive"
+      ],
+      "filterGroup": "Rare",
+      "sources": [
+        "Spear",
+        "Outlaw"
+      ],
+      "actionHref": "/games/slotbound/wiki/skills?q=Collision%20Drive",
+      "actionLabel": "View skill",
+      "slug": "arena-spearman"
+    },
+    {
+      "name": "Gladiator",
+      "icon": "/images/games/slotbound/icons/png-653eb48dd9d4cd316ea0f9ee.webp",
+      "badge": "Rare",
+      "subtitle": "Spear · Outlaw",
+      "summary": "HP 250 · ATK 58 · ASPD 30 · Range 60 · Skill: Spear Cyclone · Evolves from Arena Spearman",
+      "tags": [
+        "Spear",
+        "Outlaw",
+        "Spear Cyclone"
+      ],
+      "filterGroup": "Rare",
+      "sources": [
+        "Spear",
+        "Outlaw"
+      ],
+      "actionHref": "/games/slotbound/wiki/skills?q=Spear%20Cyclone",
+      "actionLabel": "View skill",
+      "slug": "gladiator"
+    },
+    {
+      "name": "Bone Spearman",
+      "icon": "/images/games/slotbound/icons/png-b9103169efc8e4f52b7a8d91.webp",
+      "badge": "Legendary",
+      "subtitle": "Spear",
+      "summary": "HP 175 · ATK 42 · ASPD 24 · Range 60 · Evolves to Black Guard, Wraithspear",
+      "tags": [
+        "Spear"
+      ],
+      "filterGroup": "Legendary",
+      "sources": [
+        "Spear"
+      ],
+      "slug": "bone-spearman"
+    },
+    {
+      "name": "Black Guard",
+      "icon": "/images/games/slotbound/icons/png-bd241aaa4f5873328e192e63.webp",
+      "badge": "Legendary",
+      "subtitle": "Spear · Abyss",
+      "summary": "HP 300 · ATK 56 · ASPD 22 · Range 75 · Skill: Chain Spear · Evolves from Bone Spearman · Evolves to Executioner",
+      "tags": [
+        "Spear",
+        "Abyss",
+        "Chain Spear"
+      ],
+      "filterGroup": "Legendary",
+      "sources": [
+        "Spear",
+        "Abyss"
+      ],
+      "actionHref": "/games/slotbound/wiki/skills?q=Chain%20Spear",
+      "actionLabel": "View skill",
+      "slug": "black-guard"
+    },
+    {
+      "name": "Executioner",
+      "icon": "/images/games/slotbound/icons/png-4f1578b8cd364ea3e34b2145.webp",
+      "badge": "Legendary",
+      "subtitle": "Spear · Abyss",
+      "summary": "HP 460 · ATK 82 · ASPD 24 · Range 80 · Skill: Execution Chain · Evolves from Black Guard",
+      "tags": [
+        "Spear",
+        "Abyss",
+        "Execution Chain"
+      ],
+      "filterGroup": "Legendary",
+      "sources": [
+        "Spear",
+        "Abyss"
+      ],
+      "actionHref": "/games/slotbound/wiki/skills?q=Execution%20Chain",
+      "actionLabel": "View skill",
+      "slug": "executioner"
+    },
+    {
+      "name": "Wraithspear",
+      "icon": "/images/games/slotbound/icons/png-0db9e13c726a94ee91677873.webp",
+      "badge": "Legendary",
+      "subtitle": "Spear · Undead",
+      "summary": "HP 220 · ATK 68 · ASPD 28 · Range 60 · Skill: Spectral Rush · Evolves from Bone Spearman · Evolves to Revenant",
+      "tags": [
+        "Spear",
+        "Undead",
+        "Spectral Rush"
+      ],
+      "filterGroup": "Legendary",
+      "sources": [
+        "Spear",
+        "Undead"
+      ],
+      "actionHref": "/games/slotbound/wiki/skills?q=Spectral%20Rush",
+      "actionLabel": "View skill",
+      "slug": "wraithspear"
+    },
+    {
+      "name": "Revenant",
+      "icon": "/images/games/slotbound/icons/png-afe10a686a760cf6bfe389de.webp",
+      "badge": "Legendary",
+      "subtitle": "Spear · Undead",
+      "summary": "HP 300 · ATK 90 · ASPD 30 · Range 65 · Skill: Spectral Return · Evolves from Wraithspear",
+      "tags": [
+        "Spear",
+        "Undead",
+        "Spectral Return"
+      ],
+      "filterGroup": "Legendary",
+      "sources": [
+        "Spear",
+        "Undead"
+      ],
+      "actionHref": "/games/slotbound/wiki/skills?q=Spectral%20Return",
+      "actionLabel": "View skill",
+      "slug": "revenant"
+    },
+    {
+      "name": "Lancer",
+      "icon": "/images/games/slotbound/icons/png-975cf5c26e14a8dfc0150eb6.webp",
+      "badge": "Prism",
+      "subtitle": "Spear",
+      "summary": "HP 220 · ATK 52 · ASPD 28 · Range 60 · Evolves to Sky Spearman, Spear Adept",
+      "tags": [
+        "Spear"
+      ],
+      "filterGroup": "Prism",
+      "sources": [
+        "Spear"
+      ],
+      "slug": "lancer"
+    },
+    {
+      "name": "Sky Spearman",
+      "icon": "/images/games/slotbound/icons/png-63e19f57604274e75be49113.webp",
+      "badge": "Prism",
+      "subtitle": "Spear · Celestial",
+      "summary": "HP 320 · ATK 68 · ASPD 28 · Range 65 · Skill: Rift Arsenal · Evolves from Lancer · Evolves to Valkyrie",
+      "tags": [
+        "Spear",
+        "Celestial",
+        "Rift Arsenal"
+      ],
+      "filterGroup": "Prism",
+      "sources": [
+        "Spear",
+        "Celestial"
+      ],
+      "actionHref": "/games/slotbound/wiki/skills?q=Rift%20Arsenal",
+      "actionLabel": "View skill",
+      "slug": "sky-spearman"
+    },
+    {
+      "name": "Valkyrie",
+      "icon": "/images/games/slotbound/icons/png-a4df7832b5cbf43ce265eaa4.webp",
+      "badge": "Prism",
+      "subtitle": "Spear · Celestial",
+      "summary": "HP 480 · ATK 104 · ASPD 30 · Range 70 · Skill: Celestial Arsenal · Evolves from Sky Spearman",
+      "tags": [
+        "Spear",
+        "Celestial",
+        "Celestial Arsenal"
+      ],
+      "filterGroup": "Prism",
+      "sources": [
+        "Spear",
+        "Celestial"
+      ],
+      "actionHref": "/games/slotbound/wiki/skills?q=Celestial%20Arsenal",
+      "actionLabel": "View skill",
+      "slug": "valkyrie"
+    },
+    {
+      "name": "Spear Adept",
+      "icon": "/images/games/slotbound/icons/png-f3b9ad804e5917c271164361.webp",
+      "badge": "Prism",
+      "subtitle": "Spear · Empire",
+      "summary": "HP 290 · ATK 68 · ASPD 22 · Range 80 · Skill: Lance Extension · Evolves from Lancer · Evolves to Lance Master",
+      "tags": [
+        "Spear",
+        "Empire",
+        "Lance Extension"
+      ],
+      "filterGroup": "Prism",
+      "sources": [
+        "Spear",
+        "Empire"
+      ],
+      "actionHref": "/games/slotbound/wiki/skills?q=Lance%20Extension",
+      "actionLabel": "View skill",
+      "slug": "spear-adept"
+    },
+    {
+      "name": "Lance Master",
+      "icon": "/images/games/slotbound/icons/png-cadcf619d72e6580c2abae9a.webp",
+      "badge": "Prism",
+      "subtitle": "Spear · Empire",
+      "summary": "HP 380 · ATK 110 · ASPD 22 · Range 90 · Skill: Peerless Spear · Evolves from Spear Adept",
+      "tags": [
+        "Spear",
+        "Empire",
+        "Peerless Spear"
+      ],
+      "filterGroup": "Prism",
+      "sources": [
+        "Spear",
+        "Empire"
+      ],
+      "actionHref": "/games/slotbound/wiki/skills?q=Peerless%20Spear",
+      "actionLabel": "View skill",
+      "slug": "lance-master"
+    },
+    {
+      "name": "Mage",
+      "icon": "/images/games/slotbound/icons/png-32ff8e4b34c5ec8393c8932c.webp",
+      "badge": "Normal",
+      "subtitle": "Mage",
+      "summary": "HP 55 · ATK 17 · ASPD 23 · Range 140 · Evolves to Shaman, Healer",
+      "tags": [
+        "Mage"
+      ],
+      "filterGroup": "Normal",
+      "sources": [
+        "Mage"
+      ],
+      "slug": "mage"
+    },
+    {
+      "name": "Shaman",
+      "icon": "/images/games/slotbound/icons/png-30190911c1305801eb5113c6.webp",
+      "badge": "Normal",
+      "subtitle": "Mage · Tribe",
+      "summary": "HP 80 · ATK 25 · ASPD 24 · Range 140 · Skill: Arcane Orb · Evolves from Mage · Evolves to Arch-Shaman",
+      "tags": [
+        "Mage",
+        "Tribe",
+        "Arcane Orb"
+      ],
+      "filterGroup": "Normal",
+      "sources": [
+        "Mage",
+        "Tribe"
+      ],
+      "actionHref": "/games/slotbound/wiki/skills?q=Arcane%20Orb",
+      "actionLabel": "View skill",
+      "slug": "shaman"
+    },
+    {
+      "name": "Arch-Shaman",
+      "icon": "/images/games/slotbound/icons/png-1ba1186e671d163feb853e31.webp",
+      "badge": "Normal",
+      "subtitle": "Mage · Tribe",
+      "summary": "HP 140 · ATK 36 · ASPD 24 · Range 140 · Skill: Arcane Core · Evolves from Shaman",
+      "tags": [
+        "Mage",
+        "Tribe",
+        "Arcane Core"
+      ],
+      "filterGroup": "Normal",
+      "sources": [
+        "Mage",
+        "Tribe"
+      ],
+      "actionHref": "/games/slotbound/wiki/skills?q=Arcane%20Core",
+      "actionLabel": "View skill",
+      "slug": "arch-shaman"
+    },
+    {
+      "name": "Healer",
+      "icon": "/images/games/slotbound/icons/png-7daeba42099028e3fbd79721.webp",
+      "badge": "Normal",
+      "subtitle": "Mage · Holy",
+      "summary": "HP 90 · ATK 18 · ASPD 26 · Range 115 · Skill: Healing Field · Evolves from Mage · Evolves to High Priest",
+      "tags": [
+        "Mage",
+        "Holy",
+        "Healing Field"
+      ],
+      "filterGroup": "Normal",
+      "sources": [
+        "Mage",
+        "Holy"
+      ],
+      "actionHref": "/games/slotbound/wiki/skills?q=Healing%20Field",
+      "actionLabel": "View skill",
+      "slug": "healer"
+    },
+    {
+      "name": "High Priest",
+      "icon": "/images/games/slotbound/icons/png-6cfad7506778c158169c1587.webp",
+      "badge": "Normal",
+      "subtitle": "Mage · Holy",
+      "summary": "HP 160 · ATK 30 · ASPD 26 · Range 115 · Skill: Healing Sanctuary · Evolves from Healer",
+      "tags": [
+        "Mage",
+        "Holy",
+        "Healing Sanctuary"
+      ],
+      "filterGroup": "Normal",
+      "sources": [
+        "Mage",
+        "Holy"
+      ],
+      "actionHref": "/games/slotbound/wiki/skills?q=Healing%20Sanctuary",
+      "actionLabel": "View skill",
+      "slug": "high-priest"
+    },
+    {
+      "name": "Sorcerer",
+      "icon": "/images/games/slotbound/icons/png-fa3f0291685877e6cd2ca742.webp",
+      "badge": "Advanced",
+      "subtitle": "Mage",
+      "summary": "HP 80 · ATK 25 · ASPD 24 · Range 140 · Evolves to Elf Mage, Wild Mage",
+      "tags": [
+        "Mage"
+      ],
+      "filterGroup": "Advanced",
+      "sources": [
+        "Mage"
+      ],
+      "slug": "sorcerer"
+    },
+    {
+      "name": "Elf Mage",
+      "icon": "/images/games/slotbound/icons/png-07a84b997a10b94136ace96f.webp",
+      "badge": "Advanced",
+      "subtitle": "Mage · Forest",
+      "summary": "HP 100 · ATK 30 · ASPD 27 · Range 140 · Skill: Binding Bolt · Evolves from Sorcerer · Evolves to Elf Sage",
+      "tags": [
+        "Mage",
+        "Forest",
+        "Binding Bolt"
+      ],
+      "filterGroup": "Advanced",
+      "sources": [
+        "Mage",
+        "Forest"
+      ],
+      "actionHref": "/games/slotbound/wiki/skills?q=Binding%20Bolt",
+      "actionLabel": "View skill",
+      "slug": "elf-mage"
+    },
+    {
+      "name": "Elf Sage",
+      "icon": "/images/games/slotbound/icons/png-2e98bd0c8ff6da38893faf75.webp",
+      "badge": "Advanced",
+      "subtitle": "Mage · Forest",
+      "summary": "HP 150 · ATK 40 · ASPD 32 · Range 140 · Skill: Binding Circle · Evolves from Elf Mage",
+      "tags": [
+        "Mage",
+        "Forest",
+        "Binding Circle"
+      ],
+      "filterGroup": "Advanced",
+      "sources": [
+        "Mage",
+        "Forest"
+      ],
+      "actionHref": "/games/slotbound/wiki/skills?q=Binding%20Circle",
+      "actionLabel": "View skill",
+      "slug": "elf-sage"
+    },
+    {
+      "name": "Wild Mage",
+      "icon": "/images/games/slotbound/icons/png-7fed2af962ef78054fc0bfc5.webp",
+      "badge": "Advanced",
+      "subtitle": "Mage · Tribe",
+      "summary": "HP 130 · ATK 42 · ASPD 20 · Range 50 · Skill: Savage Tusk · Evolves from Sorcerer · Evolves to Primitive Mage",
+      "tags": [
+        "Mage",
+        "Tribe",
+        "Savage Tusk"
+      ],
+      "filterGroup": "Advanced",
+      "sources": [
+        "Mage",
+        "Tribe"
+      ],
+      "actionHref": "/games/slotbound/wiki/skills?q=Savage%20Tusk",
+      "actionLabel": "View skill",
+      "slug": "wild-mage"
+    },
+    {
+      "name": "Primitive Mage",
+      "icon": "/images/games/slotbound/icons/png-550fc0578dcaacec540d24f3.webp",
+      "badge": "Advanced",
+      "subtitle": "Mage · Tribe",
+      "summary": "HP 230 · ATK 75 · ASPD 18 · Range 50 · Skill: Mountain Roar · Evolves from Wild Mage",
+      "tags": [
+        "Mage",
+        "Tribe",
+        "Mountain Roar"
+      ],
+      "filterGroup": "Advanced",
+      "sources": [
+        "Mage",
+        "Tribe"
+      ],
+      "actionHref": "/games/slotbound/wiki/skills?q=Mountain%20Roar",
+      "actionLabel": "View skill",
+      "slug": "primitive-mage"
+    },
+    {
+      "name": "Arcanist",
+      "icon": "/images/games/slotbound/icons/png-2f479a20c939fa546de0fc22.webp",
+      "badge": "Rare",
+      "subtitle": "Mage",
+      "summary": "HP 105 · ATK 36 · ASPD 24 · Range 140 · Evolves to Crystal Mage, Flamecaller",
+      "tags": [
+        "Mage"
+      ],
+      "filterGroup": "Rare",
+      "sources": [
+        "Mage"
+      ],
+      "slug": "arcanist"
+    },
+    {
+      "name": "Crystal Mage",
+      "icon": "/images/games/slotbound/icons/png-4cf89df760cd4268149f3c71.webp",
+      "badge": "Rare",
+      "subtitle": "Mage · Forest",
+      "summary": "HP 140 · ATK 44 · ASPD 24 · Range 140 · Skill: Cleansing Wave · Evolves from Arcanist · Evolves to Undine",
+      "tags": [
+        "Mage",
+        "Forest",
+        "Cleansing Wave"
+      ],
+      "filterGroup": "Rare",
+      "sources": [
+        "Mage",
+        "Forest"
+      ],
+      "actionHref": "/games/slotbound/wiki/skills?q=Cleansing%20Wave",
+      "actionLabel": "View skill",
+      "slug": "crystal-mage"
+    },
+    {
+      "name": "Undine",
+      "icon": "/images/games/slotbound/icons/png-453cbb35bb11fb1a583ad14f.webp",
+      "badge": "Rare",
+      "subtitle": "Mage · Forest",
+      "summary": "HP 190 · ATK 58 · ASPD 25 · Range 140 · Skill: Triple Tide · Evolves from Crystal Mage",
+      "tags": [
+        "Mage",
+        "Forest",
+        "Triple Tide"
+      ],
+      "filterGroup": "Rare",
+      "sources": [
+        "Mage",
+        "Forest"
+      ],
+      "actionHref": "/games/slotbound/wiki/skills?q=Triple%20Tide",
+      "actionLabel": "View skill",
+      "slug": "undine"
+    },
+    {
+      "name": "Flamecaller",
+      "icon": "/images/games/slotbound/icons/png-8cff2a0fddee3e171e416943.webp",
+      "badge": "Rare",
+      "subtitle": "Mage · Arcane",
+      "summary": "HP 125 · ATK 38 · ASPD 22 · Range 140 · Skill: Flame Call · Evolves from Arcanist · Evolves to Salamander",
+      "tags": [
+        "Mage",
+        "Arcane",
+        "Flame Call"
+      ],
+      "filterGroup": "Rare",
+      "sources": [
+        "Mage",
+        "Arcane"
+      ],
+      "actionHref": "/games/slotbound/wiki/skills?q=Flame%20Call",
+      "actionLabel": "View skill",
+      "slug": "flamecaller"
+    },
+    {
+      "name": "Salamander",
+      "icon": "/images/games/slotbound/icons/png-3b56061b2a3f9d5fa8d7d6e7.webp",
+      "badge": "Rare",
+      "subtitle": "Mage · Arcane",
+      "summary": "HP 165 · ATK 48 · ASPD 22 · Range 140 · Skill: Flame Descent · Evolves from Flamecaller",
+      "tags": [
+        "Mage",
+        "Arcane",
+        "Flame Descent"
+      ],
+      "filterGroup": "Rare",
+      "sources": [
+        "Mage",
+        "Arcane"
+      ],
+      "actionHref": "/games/slotbound/wiki/skills?q=Flame%20Descent",
+      "actionLabel": "View skill",
+      "slug": "salamander"
+    },
+    {
+      "name": "Bone Mage",
+      "icon": "/images/games/slotbound/icons/png-d50b687fdf1db354772325b1.webp",
+      "badge": "Legendary",
+      "subtitle": "Mage",
+      "summary": "HP 125 · ATK 46 · ASPD 24 · Range 140 · Evolves to Abyss Mage, Dark Mage",
+      "tags": [
+        "Mage"
+      ],
+      "filterGroup": "Legendary",
+      "sources": [
+        "Mage"
+      ],
+      "slug": "bone-mage"
+    },
+    {
+      "name": "Abyss Mage",
+      "icon": "/images/games/slotbound/icons/png-cb6e1764ca18833ac259ea8c.webp",
+      "badge": "Legendary",
+      "subtitle": "Mage · Abyss",
+      "summary": "HP 150 · ATK 72 · ASPD 18 · Range 140 · Skill: Abyssal Ray · Evolves from Bone Mage · Evolves to Archmage",
+      "tags": [
+        "Mage",
+        "Abyss",
+        "Abyssal Ray"
+      ],
+      "filterGroup": "Legendary",
+      "sources": [
+        "Mage",
+        "Abyss"
+      ],
+      "actionHref": "/games/slotbound/wiki/skills?q=Abyssal%20Ray",
+      "actionLabel": "View skill",
+      "slug": "abyss-mage"
+    },
+    {
+      "name": "Archmage",
+      "icon": "/images/games/slotbound/icons/png-31b780e97932d3660edcb3e4.webp",
+      "badge": "Legendary",
+      "subtitle": "Mage · Abyss",
+      "summary": "HP 220 · ATK 110 · ASPD 20 · Range 140 · Skill: Arcane Unleashing · Evolves from Abyss Mage",
+      "tags": [
+        "Mage",
+        "Abyss",
+        "Arcane Unleashing"
+      ],
+      "filterGroup": "Legendary",
+      "sources": [
+        "Mage",
+        "Abyss"
+      ],
+      "actionHref": "/games/slotbound/wiki/skills?q=Arcane%20Unleashing",
+      "actionLabel": "View skill",
+      "slug": "archmage"
+    },
+    {
+      "name": "Dark Mage",
+      "icon": "/images/games/slotbound/icons/png-6f8d39d550a15b8ae970baf0.webp",
+      "badge": "Legendary",
+      "subtitle": "Mage · Undead",
+      "summary": "HP 175 · ATK 48 · ASPD 24 · Range 140 · Skill: Life Siphon · Evolves from Bone Mage · Evolves to Warlock",
+      "tags": [
+        "Mage",
+        "Undead",
+        "Life Siphon"
+      ],
+      "filterGroup": "Legendary",
+      "sources": [
+        "Mage",
+        "Undead"
+      ],
+      "actionHref": "/games/slotbound/wiki/skills?q=Life%20Siphon",
+      "actionLabel": "View skill",
+      "slug": "dark-mage"
+    },
+    {
+      "name": "Warlock",
+      "icon": "/images/games/slotbound/icons/png-62ff6aac6339269b8694a430.webp",
+      "badge": "Legendary",
+      "subtitle": "Mage · Undead",
+      "summary": "HP 245 · ATK 72 · ASPD 24 · Range 140 · Skill: Soul Feast · Evolves from Dark Mage",
+      "tags": [
+        "Mage",
+        "Undead",
+        "Soul Feast"
+      ],
+      "filterGroup": "Legendary",
+      "sources": [
+        "Mage",
+        "Undead"
+      ],
+      "actionHref": "/games/slotbound/wiki/skills?q=Soul%20Feast",
+      "actionLabel": "View skill",
+      "slug": "warlock"
+    },
+    {
+      "name": "Forbidden Mage",
+      "icon": "/images/games/slotbound/icons/png-3e9e3bbd78eb9e9694d988a7.webp",
+      "badge": "Prism",
+      "subtitle": "Mage",
+      "summary": "HP 160 · ATK 62 · ASPD 24 · Range 140 · Evolves to Diviner, Lich",
+      "tags": [
+        "Mage"
+      ],
+      "filterGroup": "Prism",
+      "sources": [
+        "Mage"
+      ],
+      "slug": "forbidden-mage"
+    },
+    {
+      "name": "Diviner",
+      "icon": "/images/games/slotbound/icons/png-b7e1c273c35e6723a63b65ad.webp",
+      "badge": "Prism",
+      "subtitle": "Mage · Arcane",
+      "summary": "HP 220 · ATK 80 · ASPD 24 · Range 150 · Skill: Spell Echo · Evolves from Forbidden Mage · Evolves to Oracle",
+      "tags": [
+        "Mage",
+        "Arcane",
+        "Spell Echo"
+      ],
+      "filterGroup": "Prism",
+      "sources": [
+        "Mage",
+        "Arcane"
+      ],
+      "actionHref": "/games/slotbound/wiki/skills?q=Spell%20Echo",
+      "actionLabel": "View skill",
+      "slug": "diviner"
+    },
+    {
+      "name": "Oracle",
+      "icon": "/images/games/slotbound/icons/png-7e02d0e12fff064e3c5405d4.webp",
+      "badge": "Prism",
+      "subtitle": "Mage · Arcane",
+      "summary": "HP 320 · ATK 112 · ASPD 24 · Range 150 · Skill: Prophetic Mirror · Evolves from Diviner",
+      "tags": [
+        "Mage",
+        "Arcane",
+        "Prophetic Mirror"
+      ],
+      "filterGroup": "Prism",
+      "sources": [
+        "Mage",
+        "Arcane"
+      ],
+      "actionHref": "/games/slotbound/wiki/skills?q=Prophetic%20Mirror",
+      "actionLabel": "View skill",
+      "slug": "oracle"
+    },
+    {
+      "name": "Lich",
+      "icon": "/images/games/slotbound/icons/png-07c1a68fbd29f8b2e3a04448.webp",
+      "badge": "Prism",
+      "subtitle": "Mage · Undead",
+      "summary": "HP 200 · ATK 68 · ASPD 22 · Range 150 · Skill: Call of the Dead · Evolves from Forbidden Mage · Evolves to Lich Lord",
+      "tags": [
+        "Mage",
+        "Undead",
+        "Call of the Dead"
+      ],
+      "filterGroup": "Prism",
+      "sources": [
+        "Mage",
+        "Undead"
+      ],
+      "actionHref": "/games/slotbound/wiki/skills?q=Call%20of%20the%20Dead",
+      "actionLabel": "View skill",
+      "slug": "lich"
+    },
+    {
+      "name": "Lich Lord",
+      "icon": "/images/games/slotbound/icons/png-a8ea8bf5aff7981d1481045e.webp",
+      "badge": "Prism",
+      "subtitle": "Mage · Undead",
+      "summary": "HP 280 · ATK 96 · ASPD 22 · Range 150 · Skill: Legion of the Dead · Evolves from Lich",
+      "tags": [
+        "Mage",
+        "Undead",
+        "Legion of the Dead"
+      ],
+      "filterGroup": "Prism",
+      "sources": [
+        "Mage",
+        "Undead"
+      ],
+      "actionHref": "/games/slotbound/wiki/skills?q=Legion%20of%20the%20Dead",
+      "actionLabel": "View skill",
+      "slug": "lich-lord"
+    },
+    {
+      "name": "Cavalry",
+      "icon": "/images/games/slotbound/icons/png-258f25efffb6114b796679b0.webp",
+      "badge": "Normal",
+      "subtitle": "Cavalry",
+      "summary": "HP 90 · ATK 17 · ASPD 23 · Range 55 · Evolves to Charger, Axe Cavalry",
+      "tags": [
+        "Cavalry"
+      ],
+      "filterGroup": "Normal",
+      "sources": [
+        "Cavalry"
+      ],
+      "slug": "cavalry"
+    },
+    {
+      "name": "Charger",
+      "icon": "/images/games/slotbound/icons/png-45a24b923c579927a6a4b7b5.webp",
+      "badge": "Normal",
+      "subtitle": "Cavalry · Empire",
+      "summary": "HP 150 · ATK 28 · ASPD 24 · Range 55 · Skill: Ground Slam · Evolves from Cavalry · Evolves to Heavy Cavalry",
+      "tags": [
+        "Cavalry",
+        "Empire",
+        "Ground Slam"
+      ],
+      "filterGroup": "Normal",
+      "sources": [
+        "Cavalry",
+        "Empire"
+      ],
+      "actionHref": "/games/slotbound/wiki/skills?q=Ground%20Slam",
+      "actionLabel": "View skill",
+      "slug": "charger"
+    },
+    {
+      "name": "Heavy Cavalry",
+      "icon": "/images/games/slotbound/icons/png-13ad3fc8f80982941de878a9.webp",
+      "badge": "Normal",
+      "subtitle": "Cavalry · Empire",
+      "summary": "HP 320 · ATK 34 · ASPD 22 · Range 55 · Skill: Crushing Slam · Evolves from Charger",
+      "tags": [
+        "Cavalry",
+        "Empire",
+        "Crushing Slam"
+      ],
+      "filterGroup": "Normal",
+      "sources": [
+        "Cavalry",
+        "Empire"
+      ],
+      "actionHref": "/games/slotbound/wiki/skills?q=Crushing%20Slam",
+      "actionLabel": "View skill",
+      "slug": "heavy-cavalry"
+    },
+    {
+      "name": "Axe Cavalry",
+      "icon": "/images/games/slotbound/icons/png-5aa40d7ef815247df8a5c0af.webp",
+      "badge": "Normal",
+      "subtitle": "Cavalry · Outlaw",
+      "summary": "HP 110 · ATK 38 · ASPD 24 · Range 55 · Skill: Blood Price · Evolves from Cavalry · Evolves to Outlaw Cavalry",
+      "tags": [
+        "Cavalry",
+        "Outlaw",
+        "Blood Price"
+      ],
+      "filterGroup": "Normal",
+      "sources": [
+        "Cavalry",
+        "Outlaw"
+      ],
+      "actionHref": "/games/slotbound/wiki/skills?q=Blood%20Price",
+      "actionLabel": "View skill",
+      "slug": "axe-cavalry"
+    },
+    {
+      "name": "Outlaw Cavalry",
+      "icon": "/images/games/slotbound/icons/png-060af79c31faee4c6f10c2cc.webp",
+      "badge": "Normal",
+      "subtitle": "Cavalry · Outlaw",
+      "summary": "HP 180 · ATK 58 · ASPD 24 · Range 55 · Skill: Blood Rampage · Evolves from Axe Cavalry",
+      "tags": [
+        "Cavalry",
+        "Outlaw",
+        "Blood Rampage"
+      ],
+      "filterGroup": "Normal",
+      "sources": [
+        "Cavalry",
+        "Outlaw"
+      ],
+      "actionHref": "/games/slotbound/wiki/skills?q=Blood%20Rampage",
+      "actionLabel": "View skill",
+      "slug": "outlaw-cavalry"
+    },
+    {
+      "name": "Iron Cavalry",
+      "icon": "/images/games/slotbound/icons/png-64a2a5fb4eb35c7c1100b80e.webp",
+      "badge": "Advanced",
+      "subtitle": "Cavalry",
+      "summary": "HP 125 · ATK 25 · ASPD 24 · Range 55 · Evolves to Elf Cavalry, Savage Cavalry",
+      "tags": [
+        "Cavalry"
+      ],
+      "filterGroup": "Advanced",
+      "sources": [
+        "Cavalry"
+      ],
+      "slug": "iron-cavalry"
+    },
+    {
+      "name": "Elf Cavalry",
+      "icon": "/images/games/slotbound/icons/png-624a765a67d67a62e7687928.webp",
+      "badge": "Advanced",
+      "subtitle": "Cavalry · Forest",
+      "summary": "HP 190 · ATK 30 · ASPD 28 · Range 55 · Skill: Assault Guard · Evolves from Iron Cavalry · Evolves to High Elf Cavalry",
+      "tags": [
+        "Cavalry",
+        "Forest",
+        "Assault Guard"
+      ],
+      "filterGroup": "Advanced",
+      "sources": [
+        "Cavalry",
+        "Forest"
+      ],
+      "actionHref": "/games/slotbound/wiki/skills?q=Assault%20Guard",
+      "actionLabel": "View skill",
+      "slug": "elf-cavalry"
+    },
+    {
+      "name": "High Elf Cavalry",
+      "icon": "/images/games/slotbound/icons/png-fb7caabf068ca38d2fef8de6.webp",
+      "badge": "Advanced",
+      "subtitle": "Cavalry · Forest",
+      "summary": "HP 340 · ATK 38 · ASPD 30 · Range 55 · Skill: Assault Barrier · Evolves from Elf Cavalry",
+      "tags": [
+        "Cavalry",
+        "Forest",
+        "Assault Barrier"
+      ],
+      "filterGroup": "Advanced",
+      "sources": [
+        "Cavalry",
+        "Forest"
+      ],
+      "actionHref": "/games/slotbound/wiki/skills?q=Assault%20Barrier",
+      "actionLabel": "View skill",
+      "slug": "high-elf-cavalry"
+    },
+    {
+      "name": "Savage Cavalry",
+      "icon": "/images/games/slotbound/icons/png-d95b7383e6b39bdd7034f618.webp",
+      "badge": "Advanced",
+      "subtitle": "Cavalry · Tribe",
+      "summary": "HP 150 · ATK 50 · ASPD 23 · Range 55 · Skill: Assault Strike · Evolves from Iron Cavalry · Evolves to Raging Cavalry",
+      "tags": [
+        "Cavalry",
+        "Tribe",
+        "Assault Strike"
+      ],
+      "filterGroup": "Advanced",
+      "sources": [
+        "Cavalry",
+        "Tribe"
+      ],
+      "actionHref": "/games/slotbound/wiki/skills?q=Assault%20Strike",
+      "actionLabel": "View skill",
+      "slug": "savage-cavalry"
+    },
+    {
+      "name": "Raging Cavalry",
+      "icon": "/images/games/slotbound/icons/png-5dad50e0a6ee179c59268e66.webp",
+      "badge": "Advanced",
+      "subtitle": "Cavalry · Tribe",
+      "summary": "HP 220 · ATK 75 · ASPD 24 · Range 55 · Skill: Frenzied Assault · Evolves from Savage Cavalry",
+      "tags": [
+        "Cavalry",
+        "Tribe",
+        "Frenzied Assault"
+      ],
+      "filterGroup": "Advanced",
+      "sources": [
+        "Cavalry",
+        "Tribe"
+      ],
+      "actionHref": "/games/slotbound/wiki/skills?q=Frenzied%20Assault",
+      "actionLabel": "View skill",
+      "slug": "raging-cavalry"
+    },
+    {
+      "name": "Light Cavalry",
+      "icon": "/images/games/slotbound/icons/png-1beb6a7182cb27004be0e2f8.webp",
+      "badge": "Rare",
+      "subtitle": "Cavalry",
+      "summary": "HP 170 · ATK 32 · ASPD 24 · Range 55 · Evolves to Steppe Cavalry, Hussar",
+      "tags": [
+        "Cavalry"
+      ],
+      "filterGroup": "Rare",
+      "sources": [
+        "Cavalry"
+      ],
+      "slug": "light-cavalry"
+    },
+    {
+      "name": "Steppe Cavalry",
+      "icon": "/images/games/slotbound/icons/png-a82bd8c0cb525db6f2610e79.webp",
+      "badge": "Rare",
+      "subtitle": "Cavalry · Tribe",
+      "summary": "HP 210 · ATK 48 · ASPD 14 · Range 55 · Skill: Call of the Plains · Evolves from Light Cavalry · Evolves to Centaur",
+      "tags": [
+        "Cavalry",
+        "Tribe",
+        "Call of the Plains"
+      ],
+      "filterGroup": "Rare",
+      "sources": [
+        "Cavalry",
+        "Tribe"
+      ],
+      "actionHref": "/games/slotbound/wiki/skills?q=Call%20of%20the%20Plains",
+      "actionLabel": "View skill",
+      "slug": "steppe-cavalry"
+    },
+    {
+      "name": "Centaur",
+      "icon": "/images/games/slotbound/icons/png-926610825bbc62b871c39fa8.webp",
+      "badge": "Rare",
+      "subtitle": "Cavalry · Tribe",
+      "summary": "HP 300 · ATK 68 · ASPD 16 · Range 60 · Skill: Wild Stampede · Evolves from Steppe Cavalry",
+      "tags": [
+        "Cavalry",
+        "Tribe",
+        "Wild Stampede"
+      ],
+      "filterGroup": "Rare",
+      "sources": [
+        "Cavalry",
+        "Tribe"
+      ],
+      "actionHref": "/games/slotbound/wiki/skills?q=Wild%20Stampede",
+      "actionLabel": "View skill",
+      "slug": "centaur"
+    },
+    {
+      "name": "Hussar",
+      "icon": "/images/games/slotbound/icons/png-187ba8e9d776559a99fdeda5.webp",
+      "badge": "Rare",
+      "subtitle": "Cavalry · Empire",
+      "summary": "HP 260 · ATK 34 · ASPD 28 · Range 55 · Skill: Victory Signal · Evolves from Light Cavalry · Evolves to Winged Hussar",
+      "tags": [
+        "Cavalry",
+        "Empire",
+        "Victory Signal"
+      ],
+      "filterGroup": "Rare",
+      "sources": [
+        "Cavalry",
+        "Empire"
+      ],
+      "actionHref": "/games/slotbound/wiki/skills?q=Victory%20Signal",
+      "actionLabel": "View skill",
+      "slug": "hussar"
+    },
+    {
+      "name": "Winged Hussar",
+      "icon": "/images/games/slotbound/icons/png-11134be27297f6b6d2ca5644.webp",
+      "badge": "Rare",
+      "subtitle": "Cavalry · Empire",
+      "summary": "HP 400 · ATK 44 · ASPD 28 · Range 55 · Skill: Wings of Victory · Evolves from Hussar",
+      "tags": [
+        "Cavalry",
+        "Empire",
+        "Wings of Victory"
+      ],
+      "filterGroup": "Rare",
+      "sources": [
+        "Cavalry",
+        "Empire"
+      ],
+      "actionHref": "/games/slotbound/wiki/skills?q=Wings%20of%20Victory",
+      "actionLabel": "View skill",
+      "slug": "winged-hussar"
+    },
+    {
+      "name": "Dread Cavalry",
+      "icon": "/images/games/slotbound/icons/png-b6a35b230860fb66604d6f19.webp",
+      "badge": "Legendary",
+      "subtitle": "Cavalry",
+      "summary": "HP 220 · ATK 46 · ASPD 24 · Range 55 · Evolves to Nightmare, Moon Priestess",
+      "tags": [
+        "Cavalry"
+      ],
+      "filterGroup": "Legendary",
+      "sources": [
+        "Cavalry"
+      ],
+      "slug": "dread-cavalry"
+    },
+    {
+      "name": "Nightmare",
+      "icon": "/images/games/slotbound/icons/png-5b722b525d193f246da271dd.webp",
+      "badge": "Legendary",
+      "subtitle": "Cavalry · Undead",
+      "summary": "HP 300 · ATK 72 · ASPD 22 · Range 55 · Skill: Nightmare Flurry · Evolves from Dread Cavalry · Evolves to Apocalypse",
+      "tags": [
+        "Cavalry",
+        "Undead",
+        "Nightmare Flurry"
+      ],
+      "filterGroup": "Legendary",
+      "sources": [
+        "Cavalry",
+        "Undead"
+      ],
+      "actionHref": "/games/slotbound/wiki/skills?q=Nightmare%20Flurry",
+      "actionLabel": "View skill",
+      "slug": "nightmare"
+    },
+    {
+      "name": "Apocalypse",
+      "icon": "/images/games/slotbound/icons/png-66be923e286603fd0d968ccc.webp",
+      "badge": "Legendary",
+      "subtitle": "Cavalry · Undead",
+      "summary": "HP 430 · ATK 104 · ASPD 22 · Range 55 · Skill: Cataclysm Flurry · Evolves from Nightmare",
+      "tags": [
+        "Cavalry",
+        "Undead",
+        "Cataclysm Flurry"
+      ],
+      "filterGroup": "Legendary",
+      "sources": [
+        "Cavalry",
+        "Undead"
+      ],
+      "actionHref": "/games/slotbound/wiki/skills?q=Cataclysm%20Flurry",
+      "actionLabel": "View skill",
+      "slug": "apocalypse"
+    },
+    {
+      "name": "Moon Priestess",
+      "icon": "/images/games/slotbound/icons/png-728bd4ad1de29c0f81a6d96c.webp",
+      "badge": "Legendary",
+      "subtitle": "Cavalry · Celestial",
+      "summary": "HP 230 · ATK 50 · ASPD 24 · Range 150 · Skill: Moonlit Memory · Evolves from Dread Cavalry · Evolves to Crescent Queen",
+      "tags": [
+        "Cavalry",
+        "Celestial",
+        "Moonlit Memory"
+      ],
+      "filterGroup": "Legendary",
+      "sources": [
+        "Cavalry",
+        "Celestial"
+      ],
+      "actionHref": "/games/slotbound/wiki/skills?q=Moonlit%20Memory",
+      "actionLabel": "View skill",
+      "slug": "moon-priestess"
+    },
+    {
+      "name": "Crescent Queen",
+      "icon": "/images/games/slotbound/icons/png-0298c0b0b5b54f52355c54ee.webp",
+      "badge": "Legendary",
+      "subtitle": "Cavalry · Celestial",
+      "summary": "HP 320 · ATK 70 · ASPD 26 · Range 160 · Skill: Crescent Requital · Evolves from Moon Priestess",
+      "tags": [
+        "Cavalry",
+        "Celestial",
+        "Crescent Requital"
+      ],
+      "filterGroup": "Legendary",
+      "sources": [
+        "Cavalry",
+        "Celestial"
+      ],
+      "actionHref": "/games/slotbound/wiki/skills?q=Crescent%20Requital",
+      "actionLabel": "View skill",
+      "slug": "crescent-queen"
+    },
+    {
+      "name": "Beast Cavalry",
+      "icon": "/images/games/slotbound/icons/png-290ec00017ce363a8c68ab00.webp",
+      "badge": "Prism",
+      "subtitle": "Cavalry",
+      "summary": "HP 280 · ATK 54 · ASPD 26 · Range 55 · Evolves to Sylvan, Phase",
+      "tags": [
+        "Cavalry"
+      ],
+      "filterGroup": "Prism",
+      "sources": [
+        "Cavalry"
+      ],
+      "slug": "beast-cavalry"
+    },
+    {
+      "name": "Sylvan",
+      "icon": "/images/games/slotbound/icons/png-a06f29e94d7365eea756785c.webp",
+      "badge": "Prism",
+      "subtitle": "Cavalry · Forest",
+      "summary": "HP 420 · ATK 66 · ASPD 24 · Range 55 · Skill: Bramble Prison · Evolves from Beast Cavalry · Evolves to Wildheart",
+      "tags": [
+        "Cavalry",
+        "Forest",
+        "Bramble Prison"
+      ],
+      "filterGroup": "Prism",
+      "sources": [
+        "Cavalry",
+        "Forest"
+      ],
+      "actionHref": "/games/slotbound/wiki/skills?q=Bramble%20Prison",
+      "actionLabel": "View skill",
+      "slug": "sylvan"
+    },
+    {
+      "name": "Wildheart",
+      "icon": "/images/games/slotbound/icons/png-4b33a11fd0b07904b162ba1d.webp",
+      "badge": "Prism",
+      "subtitle": "Cavalry · Forest",
+      "summary": "HP 680 · ATK 94 · ASPD 24 · Range 60 · Skill: Elderwood Prison · Evolves from Sylvan",
+      "tags": [
+        "Cavalry",
+        "Forest",
+        "Elderwood Prison"
+      ],
+      "filterGroup": "Prism",
+      "sources": [
+        "Cavalry",
+        "Forest"
+      ],
+      "actionHref": "/games/slotbound/wiki/skills?q=Elderwood%20Prison",
+      "actionLabel": "View skill",
+      "slug": "wildheart"
+    },
+    {
+      "name": "Phase",
+      "icon": "/images/games/slotbound/icons/png-e60671e43f4bf2ad095a8f43.webp",
+      "badge": "Prism",
+      "subtitle": "Cavalry · Arcane",
+      "summary": "HP 320 · ATK 78 · ASPD 28 · Range 55 · Skill: Dimensional Duel · Evolves from Beast Cavalry · Evolves to Chrono Walker",
+      "tags": [
+        "Cavalry",
+        "Arcane",
+        "Dimensional Duel"
+      ],
+      "filterGroup": "Prism",
+      "sources": [
+        "Cavalry",
+        "Arcane"
+      ],
+      "actionHref": "/games/slotbound/wiki/skills?q=Dimensional%20Duel",
+      "actionLabel": "View skill",
+      "slug": "phase"
+    },
+    {
+      "name": "Chrono Walker",
+      "icon": "/images/games/slotbound/icons/png-3611fe8ec0d3c716f13c8410.webp",
+      "badge": "Prism",
+      "subtitle": "Cavalry · Arcane",
+      "summary": "HP 440 · ATK 108 · ASPD 28 · Range 60 · Skill: Temporal Assault · Evolves from Phase",
+      "tags": [
+        "Cavalry",
+        "Arcane",
+        "Temporal Assault"
+      ],
+      "filterGroup": "Prism",
+      "sources": [
+        "Cavalry",
+        "Arcane"
+      ],
+      "actionHref": "/games/slotbound/wiki/skills?q=Temporal%20Assault",
+      "actionLabel": "View skill",
+      "slug": "chrono-walker"
+    },
+    {
+      "name": "Duelist",
+      "icon": "/images/games/slotbound/icons/png-cb62103744777cd0a4b2afca.webp",
+      "badge": "Normal",
+      "subtitle": "Duelist",
+      "summary": "HP 120 · ATK 23 · ASPD 24 · Range 60 · Evolves to Emperor, Veteran",
+      "tags": [
+        "Duelist"
+      ],
+      "filterGroup": "Normal",
+      "sources": [
+        "Duelist"
+      ],
+      "slug": "duelist"
+    },
+    {
+      "name": "Emperor",
+      "icon": "/images/games/slotbound/icons/png-4578fbf4d526ddeaac92945c.webp",
+      "badge": "Normal",
+      "subtitle": "Duelist · Empire",
+      "summary": "HP 180 · ATK 34 · ASPD 25 · Range 60 · Skill: Blood Surge · Evolves from Duelist · Evolves to Sword Emperor",
+      "tags": [
+        "Duelist",
+        "Empire",
+        "Blood Surge"
+      ],
+      "filterGroup": "Normal",
+      "sources": [
+        "Duelist",
+        "Empire"
+      ],
+      "actionHref": "/games/slotbound/wiki/skills?q=Blood%20Surge",
+      "actionLabel": "View skill",
+      "slug": "emperor"
+    },
+    {
+      "name": "Sword Emperor",
+      "icon": "/images/games/slotbound/icons/png-49ccc7d118606e035d165a1e.webp",
+      "badge": "Normal",
+      "subtitle": "Duelist · Empire",
+      "summary": "HP 260 · ATK 44 · ASPD 28 · Range 60 · Skill: Emperor's Roar · Evolves from Emperor",
+      "tags": [
+        "Duelist",
+        "Empire",
+        "Emperor's Roar"
+      ],
+      "filterGroup": "Normal",
+      "sources": [
+        "Duelist",
+        "Empire"
+      ],
+      "actionHref": "/games/slotbound/wiki/skills?q=Emperor%27s%20Roar",
+      "actionLabel": "View skill",
+      "slug": "sword-emperor"
+    },
+    {
+      "name": "Veteran",
+      "icon": "/images/games/slotbound/icons/png-6945fa648bb322a669f15175.webp",
+      "badge": "Normal",
+      "subtitle": "Duelist · Outlaw",
+      "summary": "HP 210 · ATK 30 · ASPD 24 · Range 60 · Skill: Piercing Thrust · Evolves from Duelist · Evolves to General",
+      "tags": [
+        "Duelist",
+        "Outlaw",
+        "Piercing Thrust"
+      ],
+      "filterGroup": "Normal",
+      "sources": [
+        "Duelist",
+        "Outlaw"
+      ],
+      "actionHref": "/games/slotbound/wiki/skills?q=Piercing%20Thrust",
+      "actionLabel": "View skill",
+      "slug": "veteran"
+    },
+    {
+      "name": "General",
+      "icon": "/images/games/slotbound/icons/png-7a62b09a9fd8c391149d3ceb.webp",
+      "badge": "Normal",
+      "subtitle": "Duelist · Outlaw",
+      "summary": "HP 360 · ATK 40 · ASPD 24 · Range 60 · Skill: Earth Crush · Evolves from Veteran",
+      "tags": [
+        "Duelist",
+        "Outlaw",
+        "Earth Crush"
+      ],
+      "filterGroup": "Normal",
+      "sources": [
+        "Duelist",
+        "Outlaw"
+      ],
+      "actionHref": "/games/slotbound/wiki/skills?q=Earth%20Crush",
+      "actionLabel": "View skill",
+      "slug": "general"
+    },
+    {
+      "name": "Druid",
+      "icon": "/images/games/slotbound/icons/png-f5a7acb22b5e40f14c58ac64.webp",
+      "badge": "Advanced",
+      "subtitle": "Duelist",
+      "summary": "HP 160 · ATK 34 · ASPD 26 · Range 60 · Evolves to Ent, Victor",
+      "tags": [
+        "Duelist"
+      ],
+      "filterGroup": "Advanced",
+      "sources": [
+        "Duelist"
+      ],
+      "slug": "druid"
+    },
+    {
+      "name": "Ent",
+      "icon": "/images/games/slotbound/icons/png-a722cbc17c9594cbd8613689.webp",
+      "badge": "Advanced",
+      "subtitle": "Duelist · Forest",
+      "summary": "HP 300 · ATK 48 · ASPD 22 · Range 60 · Skill: Life Sap · Evolves from Druid · Evolves to Ent Lord",
+      "tags": [
+        "Duelist",
+        "Forest",
+        "Life Sap"
+      ],
+      "filterGroup": "Advanced",
+      "sources": [
+        "Duelist",
+        "Forest"
+      ],
+      "actionHref": "/games/slotbound/wiki/skills?q=Life%20Sap",
+      "actionLabel": "View skill",
+      "slug": "ent"
+    },
+    {
+      "name": "Ent Lord",
+      "icon": "/images/games/slotbound/icons/png-7ee7e608fdfe507dfe7388b4.webp",
+      "badge": "Advanced",
+      "subtitle": "Duelist · Forest",
+      "summary": "HP 480 · ATK 58 · ASPD 22 · Range 60 · Skill: Root Drain · Evolves from Ent",
+      "tags": [
+        "Duelist",
+        "Forest",
+        "Root Drain"
+      ],
+      "filterGroup": "Advanced",
+      "sources": [
+        "Duelist",
+        "Forest"
+      ],
+      "actionHref": "/games/slotbound/wiki/skills?q=Root%20Drain",
+      "actionLabel": "View skill",
+      "slug": "ent-lord"
+    },
+    {
+      "name": "Victor",
+      "icon": "/images/games/slotbound/icons/png-03dd41a5aae63840ef1713fd.webp",
+      "badge": "Advanced",
+      "subtitle": "Duelist · Engineer",
+      "summary": "HP 180 · ATK 40 · ASPD 24 · Range 60 · Skill: Volt Saw · Evolves from Druid · Evolves to Frankenstein",
+      "tags": [
+        "Duelist",
+        "Engineer",
+        "Volt Saw"
+      ],
+      "filterGroup": "Advanced",
+      "sources": [
+        "Duelist",
+        "Engineer"
+      ],
+      "actionHref": "/games/slotbound/wiki/skills?q=Volt%20Saw",
+      "actionLabel": "View skill",
+      "slug": "victor"
+    },
+    {
+      "name": "Frankenstein",
+      "icon": "/images/games/slotbound/icons/png-a84d54546585ec0bd8640894.webp",
+      "badge": "Advanced",
+      "subtitle": "Duelist · Engineer",
+      "summary": "HP 280 · ATK 65 · ASPD 24 · Range 60 · Skill: Overload Discharge · Evolves from Victor",
+      "tags": [
+        "Duelist",
+        "Engineer",
+        "Overload Discharge"
+      ],
+      "filterGroup": "Advanced",
+      "sources": [
+        "Duelist",
+        "Engineer"
+      ],
+      "actionHref": "/games/slotbound/wiki/skills?q=Overload%20Discharge",
+      "actionLabel": "View skill",
+      "slug": "frankenstein"
+    },
+    {
+      "name": "Guardian",
+      "icon": "/images/games/slotbound/icons/png-d0353373a2fb12dc685b8561.webp",
+      "badge": "Rare",
+      "subtitle": "Duelist",
+      "summary": "HP 220 · ATK 46 · ASPD 26 · Range 60 · Evolves to Paladin, Frostblade",
+      "tags": [
+        "Duelist"
+      ],
+      "filterGroup": "Rare",
+      "sources": [
+        "Duelist"
+      ],
+      "slug": "guardian"
+    },
+    {
+      "name": "Paladin",
+      "icon": "/images/games/slotbound/icons/png-d40c6560fbef7cac84ea18e7.webp",
+      "badge": "Rare",
+      "subtitle": "Duelist · Holy",
+      "summary": "HP 340 · ATK 60 · ASPD 22 · Range 60 · Skill: Condemning Strike · Evolves from Guardian · Evolves to Arbiter",
+      "tags": [
+        "Duelist",
+        "Holy",
+        "Condemning Strike"
+      ],
+      "filterGroup": "Rare",
+      "sources": [
+        "Duelist",
+        "Holy"
+      ],
+      "actionHref": "/games/slotbound/wiki/skills?q=Condemning%20Strike",
+      "actionLabel": "View skill",
+      "slug": "paladin"
+    },
+    {
+      "name": "Arbiter",
+      "icon": "/images/games/slotbound/icons/png-e3495f456d17f2771070ae5a.webp",
+      "badge": "Rare",
+      "subtitle": "Duelist · Holy",
+      "summary": "HP 520 · ATK 84 · ASPD 22 · Range 60 · Skill: Judgment’s Radiance · Evolves from Paladin",
+      "tags": [
+        "Duelist",
+        "Holy",
+        "Judgment’s Radiance"
+      ],
+      "filterGroup": "Rare",
+      "sources": [
+        "Duelist",
+        "Holy"
+      ],
+      "actionHref": "/games/slotbound/wiki/skills?q=Judgment%E2%80%99s%20Radiance",
+      "actionLabel": "View skill",
+      "slug": "arbiter"
+    },
+    {
+      "name": "Frostblade",
+      "icon": "/images/games/slotbound/icons/png-a03a8a663c5af6582ed7466e.webp",
+      "badge": "Rare",
+      "subtitle": "Duelist · Arcane",
+      "summary": "HP 260 · ATK 54 · ASPD 28 · Range 60 · Skill: Frost Spike · Evolves from Guardian · Evolves to Frost Empress",
+      "tags": [
+        "Duelist",
+        "Arcane",
+        "Frost Spike"
+      ],
+      "filterGroup": "Rare",
+      "sources": [
+        "Duelist",
+        "Arcane"
+      ],
+      "actionHref": "/games/slotbound/wiki/skills?q=Frost%20Spike",
+      "actionLabel": "View skill",
+      "slug": "frostblade"
+    },
+    {
+      "name": "Frost Empress",
+      "icon": "/images/games/slotbound/icons/png-2eb47781c48878f33cc5a02e.webp",
+      "badge": "Rare",
+      "subtitle": "Duelist · Arcane",
+      "summary": "HP 360 · ATK 74 · ASPD 28 · Range 60 · Skill: Glacial Shatter · Evolves from Frostblade",
+      "tags": [
+        "Duelist",
+        "Arcane",
+        "Glacial Shatter"
+      ],
+      "filterGroup": "Rare",
+      "sources": [
+        "Duelist",
+        "Arcane"
+      ],
+      "actionHref": "/games/slotbound/wiki/skills?q=Glacial%20Shatter",
+      "actionLabel": "View skill",
+      "slug": "frost-empress"
+    },
+    {
+      "name": "Shade",
+      "icon": "/images/games/slotbound/icons/png-f9544cb027d7fe85e42f84ef.webp",
+      "badge": "Legendary",
+      "subtitle": "Duelist",
+      "summary": "HP 250 · ATK 54 · ASPD 26 · Range 60 · Evolves to Specter, Reaper",
+      "tags": [
+        "Duelist"
+      ],
+      "filterGroup": "Legendary",
+      "sources": [
+        "Duelist"
+      ],
+      "slug": "shade"
+    },
+    {
+      "name": "Specter",
+      "icon": "/images/games/slotbound/icons/png-2eeeb1cd46bf911bc58d3f54.webp",
+      "badge": "Legendary",
+      "subtitle": "Duelist · Undead",
+      "summary": "HP 430 · ATK 86 · ASPD 18 · Range 60 · Skill: Shrink Ray · Evolves from Shade · Evolves to Titan",
+      "tags": [
+        "Duelist",
+        "Undead",
+        "Shrink Ray"
+      ],
+      "filterGroup": "Legendary",
+      "sources": [
+        "Duelist",
+        "Undead"
+      ],
+      "actionHref": "/games/slotbound/wiki/skills?q=Shrink%20Ray",
+      "actionLabel": "View skill",
+      "slug": "specter"
+    },
+    {
+      "name": "Titan",
+      "icon": "/images/games/slotbound/icons/png-9501b6c92ef49933660e871c.webp",
+      "badge": "Legendary",
+      "subtitle": "Duelist · Undead",
+      "summary": "HP 650 · ATK 124 · ASPD 16 · Range 60 · Skill: Titan's Gaze · Evolves from Specter",
+      "tags": [
+        "Duelist",
+        "Undead",
+        "Titan's Gaze"
+      ],
+      "filterGroup": "Legendary",
+      "sources": [
+        "Duelist",
+        "Undead"
+      ],
+      "actionHref": "/games/slotbound/wiki/skills?q=Titan%27s%20Gaze",
+      "actionLabel": "View skill",
+      "slug": "titan"
+    },
+    {
+      "name": "Reaper",
+      "icon": "/images/games/slotbound/icons/png-a2cc756d038438c09b4487a9.webp",
+      "badge": "Legendary",
+      "subtitle": "Duelist · Abyss",
+      "summary": "HP 300 · ATK 90 · ASPD 22 · Range 60 · Skill: Reaper's Dance · Evolves from Shade · Evolves to Soul Reaper",
+      "tags": [
+        "Duelist",
+        "Abyss",
+        "Reaper's Dance"
+      ],
+      "filterGroup": "Legendary",
+      "sources": [
+        "Duelist",
+        "Abyss"
+      ],
+      "actionHref": "/games/slotbound/wiki/skills?q=Reaper%27s%20Dance",
+      "actionLabel": "View skill",
+      "slug": "reaper"
+    },
+    {
+      "name": "Soul Reaper",
+      "icon": "/images/games/slotbound/icons/png-bbd733bcd7789942377eab17.webp",
+      "badge": "Legendary",
+      "subtitle": "Duelist · Abyss",
+      "summary": "HP 430 · ATK 128 · ASPD 22 · Range 60 · Skill: Soul Severance · Evolves from Reaper",
+      "tags": [
+        "Duelist",
+        "Abyss",
+        "Soul Severance"
+      ],
+      "filterGroup": "Legendary",
+      "sources": [
+        "Duelist",
+        "Abyss"
+      ],
+      "actionHref": "/games/slotbound/wiki/skills?q=Soul%20Severance",
+      "actionLabel": "View skill",
+      "slug": "soul-reaper"
+    },
+    {
+      "name": "Angel",
+      "icon": "/images/games/slotbound/icons/png-2ccf685f7d16417ec0e48364.webp",
+      "badge": "Prism",
+      "subtitle": "Duelist",
+      "summary": "HP 320 · ATK 66 · ASPD 26 · Range 60 · Evolves to Archangel, Fallen Angel",
+      "tags": [
+        "Duelist"
+      ],
+      "filterGroup": "Prism",
+      "sources": [
+        "Duelist"
+      ],
+      "slug": "angel"
+    },
+    {
+      "name": "Archangel",
+      "icon": "/images/games/slotbound/icons/png-e3942eaa3aeaf67fde6926a2.webp",
+      "badge": "Prism",
+      "subtitle": "Duelist · Celestial",
+      "summary": "HP 460 · ATK 92 · ASPD 24 · Range 60 · Skill: Heaven's Judgment · Evolves from Angel · Evolves to Dominion",
+      "tags": [
+        "Duelist",
+        "Celestial",
+        "Heaven's Judgment"
+      ],
+      "filterGroup": "Prism",
+      "sources": [
+        "Duelist",
+        "Celestial"
+      ],
+      "actionHref": "/games/slotbound/wiki/skills?q=Heaven%27s%20Judgment",
+      "actionLabel": "View skill",
+      "slug": "archangel"
+    },
+    {
+      "name": "Dominion",
+      "icon": "/images/games/slotbound/icons/png-509f7d925cca7aa1864582c4.webp",
+      "badge": "Prism",
+      "subtitle": "Duelist · Celestial",
+      "summary": "HP 700 · ATK 124 · ASPD 24 · Range 65 · Skill: Absolute Judgment · Evolves from Archangel",
+      "tags": [
+        "Duelist",
+        "Celestial",
+        "Absolute Judgment"
+      ],
+      "filterGroup": "Prism",
+      "sources": [
+        "Duelist",
+        "Celestial"
+      ],
+      "actionHref": "/games/slotbound/wiki/skills?q=Absolute%20Judgment",
+      "actionLabel": "View skill",
+      "slug": "dominion"
+    },
+    {
+      "name": "Fallen Angel",
+      "icon": "/images/games/slotbound/icons/png-9f3cd4265a842def07132f70.webp",
+      "badge": "Prism",
+      "subtitle": "Duelist · Abyss",
+      "summary": "HP 350 · ATK 72 · ASPD 20 · Range 60 · Skill: Rupturing Descent · Evolves from Angel · Evolves to Angel of Ruin",
+      "tags": [
+        "Duelist",
+        "Abyss",
+        "Rupturing Descent"
+      ],
+      "filterGroup": "Prism",
+      "sources": [
+        "Duelist",
+        "Abyss"
+      ],
+      "actionHref": "/games/slotbound/wiki/skills?q=Rupturing%20Descent",
+      "actionLabel": "View skill",
+      "slug": "fallen-angel"
+    },
+    {
+      "name": "Angel of Ruin",
+      "icon": "/images/games/slotbound/icons/png-0f147b7614944422c934b1ef.webp",
+      "badge": "Prism",
+      "subtitle": "Duelist · Abyss",
+      "summary": "HP 560 · ATK 108 · ASPD 18 · Range 65 · Skill: Doom Resonance · Evolves from Fallen Angel",
+      "tags": [
+        "Duelist",
+        "Abyss",
+        "Doom Resonance"
+      ],
+      "filterGroup": "Prism",
+      "sources": [
+        "Duelist",
+        "Abyss"
+      ],
+      "actionHref": "/games/slotbound/wiki/skills?q=Doom%20Resonance",
+      "actionLabel": "View skill",
+      "slug": "angel-of-ruin"
+    },
+    {
+      "name": "Jester",
+      "icon": "/images/games/slotbound/icons/png-a2e9117ff15dc0e014d3d9bf.webp",
+      "badge": "Special",
+      "subtitle": "Jester",
+      "summary": "HP 90 · ATK 32 · ASPD 20 · Range 140 · Skill: Two Faced Card · Evolves to Trickster, Ferret Tamer",
+      "tags": [
+        "Jester",
+        "Two Faced Card"
+      ],
+      "filterGroup": "Special",
+      "sources": [
+        "Jester"
+      ],
+      "actionHref": "/games/slotbound/wiki/skills?q=Two%20Faced%20Card",
+      "actionLabel": "View skill",
+      "slug": "jester"
+    },
+    {
+      "name": "Trickster",
+      "icon": "/images/games/slotbound/icons/png-8e8f0ac1b04e5a74e23be961.webp",
+      "badge": "Special",
+      "subtitle": "Jester",
+      "summary": "HP 125 · ATK 42 · ASPD 19 · Range 145 · Skill: Charm · Evolves from Jester · Evolves to Illusionist",
+      "tags": [
+        "Jester",
+        "Charm"
+      ],
+      "filterGroup": "Special",
+      "sources": [
+        "Jester"
+      ],
+      "actionHref": "/games/slotbound/wiki/skills?q=Charm",
+      "actionLabel": "View skill",
+      "slug": "trickster"
+    },
+    {
+      "name": "Illusionist",
+      "icon": "/images/games/slotbound/icons/png-bc5043c7530f4c6677c4b472.webp",
+      "badge": "Special",
+      "subtitle": "Jester",
+      "summary": "HP 210 · ATK 66 · ASPD 19 · Range 150 · Skill: Mass Charm · Evolves from Trickster",
+      "tags": [
+        "Jester",
+        "Mass Charm"
+      ],
+      "filterGroup": "Special",
+      "sources": [
+        "Jester"
+      ],
+      "actionHref": "/games/slotbound/wiki/skills?q=Mass%20Charm",
+      "actionLabel": "View skill",
+      "slug": "illusionist"
+    },
+    {
+      "name": "Ferret Tamer",
+      "icon": "/images/games/slotbound/icons/png-6d70912f35431e6aca59e41f.webp",
+      "badge": "Special",
+      "subtitle": "Jester",
+      "summary": "HP 155 · ATK 34 · ASPD 20 · Range 140 · Skill: Ferret Courier · Evolves from Jester · Evolves to Ringmaster",
+      "tags": [
+        "Jester",
+        "Ferret Courier"
+      ],
+      "filterGroup": "Special",
+      "sources": [
+        "Jester"
+      ],
+      "actionHref": "/games/slotbound/wiki/skills?q=Ferret%20Courier",
+      "actionLabel": "View skill",
+      "slug": "ferret-tamer"
+    },
+    {
+      "name": "Ringmaster",
+      "icon": "/images/games/slotbound/icons/png-0c0bd82e9afe442b24b7362f.webp",
+      "badge": "Special",
+      "subtitle": "Jester",
+      "summary": "HP 275 · ATK 50 · ASPD 20 · Range 140 · Skill: Ferret Express · Evolves from Ferret Tamer",
+      "tags": [
+        "Jester",
+        "Ferret Express"
+      ],
+      "filterGroup": "Special",
+      "sources": [
+        "Jester"
+      ],
+      "actionHref": "/games/slotbound/wiki/skills?q=Ferret%20Express",
+      "actionLabel": "View skill",
+      "slug": "ringmaster"
+    }
+  ]
+}

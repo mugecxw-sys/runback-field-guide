@@ -1,0 +1,2844 @@
+{
+  "game": "slotbound",
+  "version": "1.0.4",
+  "hotfix": 2,
+  "steamBuild": "27012123",
+  "category": "awakening-effects",
+  "label": "Awakening Effects",
+  "totalCount": 177,
+  "count": 177,
+  "entities": [
+    {
+      "name": "Long Shot",
+      "emblem": {
+        "top": "A01",
+        "bottom": "AWK"
+      },
+      "badge": "Passive",
+      "subtitle": "Awakening · 5 Tiers",
+      "summary": "Lv.1: Deal 5% more basic attack damage to distant enemies. → Lv.5: Deal 14% more basic attack damage to distant enemies.",
+      "tags": [
+        "Passive"
+      ],
+      "filterGroup": "Passive",
+      "sources": [],
+      "slug": "long-shot"
+    },
+    {
+      "name": "Close Shot",
+      "emblem": {
+        "top": "A02",
+        "bottom": "AWK"
+      },
+      "badge": "Passive",
+      "subtitle": "Awakening · 5 Tiers",
+      "summary": "Lv.1: Deal 16% more basic attack damage to enemies beside you. → Lv.5: Deal 36% more basic attack damage to enemies beside you.",
+      "tags": [
+        "Passive"
+      ],
+      "filterGroup": "Passive",
+      "sources": [],
+      "slug": "close-shot"
+    },
+    {
+      "name": "Focus Fire",
+      "emblem": {
+        "top": "A04",
+        "bottom": "AWK"
+      },
+      "badge": "Passive",
+      "subtitle": "Awakening · 5 Tiers",
+      "summary": "Lv.1: Deal 6% more basic attack damage to enemies an ally is also attacking. → Lv.5: Deal 16% more basic attack damage to enemies an ally is also attacking.",
+      "tags": [
+        "Passive"
+      ],
+      "filterGroup": "Passive",
+      "sources": [],
+      "slug": "focus-fire"
+    },
+    {
+      "name": "Solo Shot",
+      "emblem": {
+        "top": "A05",
+        "bottom": "AWK"
+      },
+      "badge": "Passive",
+      "subtitle": "Awakening · 5 Tiers",
+      "summary": "Lv.1: Deal 8% more basic attack damage while no other ally is beside you. → Lv.5: Deal 18% more basic attack damage while no other ally is beside you.",
+      "tags": [
+        "Passive"
+      ],
+      "filterGroup": "Passive",
+      "sources": [],
+      "slug": "solo-shot"
+    },
+    {
+      "name": "Range Pressure",
+      "emblem": {
+        "top": "A07",
+        "bottom": "AWK"
+      },
+      "badge": "Passive",
+      "subtitle": "Awakening · 5 Tiers",
+      "summary": "Lv.1: Your basic attacks reduce the ranged target’s basic attack Range by 18. → Lv.5: Your basic attacks reduce the ranged target’s basic attack Range by 44.",
+      "tags": [
+        "Passive"
+      ],
+      "filterGroup": "Passive",
+      "sources": [],
+      "slug": "range-pressure"
+    },
+    {
+      "name": "Long Reach",
+      "emblem": {
+        "top": "A08",
+        "bottom": "AWK"
+      },
+      "badge": "Passive",
+      "subtitle": "Awakening · 5 Tiers",
+      "summary": "Lv.1: Basic attack Range +12. → Lv.5: Basic attack Range +25.",
+      "tags": [
+        "Passive"
+      ],
+      "filterGroup": "Passive",
+      "sources": [],
+      "slug": "long-reach"
+    },
+    {
+      "name": "Heavy Shot",
+      "emblem": {
+        "top": "A09",
+        "bottom": "AWK"
+      },
+      "badge": "Passive",
+      "subtitle": "Awakening · 5 Tiers",
+      "summary": "Lv.1: Basic attack damage +15%. ASPD -10%. → Lv.5: Basic attack damage +30%. ASPD -10%.",
+      "tags": [
+        "Passive"
+      ],
+      "filterGroup": "Passive",
+      "sources": [],
+      "slug": "heavy-shot"
+    },
+    {
+      "name": "Extra Volley",
+      "emblem": {
+        "top": "A11",
+        "bottom": "AWK"
+      },
+      "badge": "Unique",
+      "subtitle": "Awakening · 5 Tiers",
+      "summary": "Lv.1: Shooting skills hit 1 additional enemy. Additional shot damage: 30% of one original shot. → Lv.5: Shooting skills hit 1 additional enemy. Additional shot damage: 60% of one original shot.",
+      "tags": [
+        "Unique Ability"
+      ],
+      "filterGroup": "Unique Ability",
+      "sources": [],
+      "slug": "extra-volley"
+    },
+    {
+      "name": "Spread Out",
+      "emblem": {
+        "top": "A12",
+        "bottom": "AWK"
+      },
+      "badge": "Passive",
+      "subtitle": "Awakening · 5 Tiers",
+      "summary": "Lv.1: Take 12% less area damage while no other ally is beside you. → Lv.5: Take 30% less area damage while no other ally is beside you.",
+      "tags": [
+        "Passive"
+      ],
+      "filterGroup": "Passive",
+      "sources": [],
+      "slug": "spread-out"
+    },
+    {
+      "name": "Follow-up Shot",
+      "emblem": {
+        "top": "A13",
+        "bottom": "AWK"
+      },
+      "badge": "Unique",
+      "subtitle": "Awakening · 5 Tiers",
+      "summary": "Lv.1: Fire 1 additional projectile at an enemy hit by your skill. Additional damage: 30% of your ATK. → Lv.5: Fire 1 additional projectile at an enemy hit by your skill. Additional damage: 80% of your ATK.",
+      "tags": [
+        "Unique Ability"
+      ],
+      "filterGroup": "Unique Ability",
+      "sources": [],
+      "slug": "follow-up-shot"
+    },
+    {
+      "name": "Spread Fire",
+      "emblem": {
+        "top": "A14",
+        "bottom": "AWK"
+      },
+      "badge": "Unique",
+      "subtitle": "Awakening · 5 Tiers",
+      "summary": "Lv.1: Skills that attack multiple enemies deal 8% more damage. → Lv.5: Skills that attack multiple enemies deal 20% more damage.",
+      "tags": [
+        "Unique Ability"
+      ],
+      "filterGroup": "Unique Ability",
+      "sources": [],
+      "slug": "spread-fire"
+    },
+    {
+      "name": "Double Blast",
+      "emblem": {
+        "top": "A15",
+        "bottom": "AWK"
+      },
+      "badge": "Unique",
+      "subtitle": "Awakening · 5 Tiers",
+      "summary": "Lv.1: Skill explosions detonate once more. The extra blast hits 2 nearby enemies for 15% of your ATK. → Lv.5: Skill explosions detonate once more. The extra blast hits 2 nearby enemies for 35% of your ATK.",
+      "tags": [
+        "Unique Ability"
+      ],
+      "filterGroup": "Unique Ability",
+      "sources": [],
+      "slug": "double-blast"
+    },
+    {
+      "name": "Cannon Pursuit",
+      "emblem": {
+        "top": "A16",
+        "bottom": "AWK"
+      },
+      "badge": "Unique",
+      "subtitle": "Awakening · 5 Tiers",
+      "summary": "Lv.1: Prioritize enemies suppressed by Shatter Cannon. Basic attack damage against them +10%. → Lv.5: Prioritize enemies suppressed by Shatter Cannon. Basic attack damage against them +25%.",
+      "tags": [
+        "Unique Ability"
+      ],
+      "filterGroup": "Unique Ability",
+      "sources": [],
+      "slug": "cannon-pursuit"
+    },
+    {
+      "name": "Piercing Shell",
+      "emblem": {
+        "top": "A17",
+        "bottom": "AWK"
+      },
+      "badge": "Unique",
+      "subtitle": "Awakening · 5 Tiers",
+      "summary": "Lv.1: Before reaching its target, Shatter Cannon deals 50% ATK damage to 1 other enemy in its path. → Lv.5: Before reaching its target, Shatter Cannon deals 120% ATK damage to 1 other enemy in its path.",
+      "tags": [
+        "Unique Ability"
+      ],
+      "filterGroup": "Unique Ability",
+      "sources": [],
+      "slug": "piercing-shell"
+    },
+    {
+      "name": "Repelling Bomb",
+      "emblem": {
+        "top": "A18",
+        "bottom": "AWK"
+      },
+      "badge": "Unique",
+      "subtitle": "Awakening · 5 Tiers",
+      "summary": "Lv.1: Concussion Bomb knocks enemies back. Bosses and knockback-immune enemies only take damage. → Lv.5: Concussion Bomb knocks enemies back. Bosses and knockback-immune enemies only take damage.",
+      "tags": [
+        "Unique Ability"
+      ],
+      "filterGroup": "Unique Ability",
+      "sources": [],
+      "slug": "repelling-bomb"
+    },
+    {
+      "name": "Scatter Charge",
+      "emblem": {
+        "top": "A19",
+        "bottom": "AWK"
+      },
+      "badge": "Unique",
+      "subtitle": "Awakening · 5 Tiers",
+      "summary": "Lv.1: Concussion Bomb hits 5 enemies instead of 3. Each takes 115% ATK damage. → Lv.5: Concussion Bomb hits 5 enemies instead of 3. Each takes 135% ATK damage.",
+      "tags": [
+        "Unique Ability"
+      ],
+      "filterGroup": "Unique Ability",
+      "sources": [],
+      "slug": "scatter-charge"
+    },
+    {
+      "name": "Focused Barrage",
+      "emblem": {
+        "top": "A20",
+        "bottom": "AWK"
+      },
+      "badge": "Unique",
+      "subtitle": "Awakening · 5 Tiers",
+      "summary": "Lv.1: Twilight Barrage focuses on the enemy with the most HP. Total damage +8%. → Lv.5: Twilight Barrage focuses on the enemy with the most HP. Total damage +20%.",
+      "tags": [
+        "Unique Ability"
+      ],
+      "filterGroup": "Unique Ability",
+      "sources": [],
+      "slug": "focused-barrage"
+    },
+    {
+      "name": "Rapid Descent",
+      "emblem": {
+        "top": "A21",
+        "bottom": "AWK"
+      },
+      "badge": "Unique",
+      "subtitle": "Awakening · 5 Tiers",
+      "summary": "Lv.1: Twilight Barrage: casting and falling speed +20%. Damage +5%. → Lv.5: Twilight Barrage: casting and falling speed +60%. Damage +15%.",
+      "tags": [
+        "Unique Ability"
+      ],
+      "filterGroup": "Unique Ability",
+      "sources": [],
+      "slug": "rapid-descent"
+    },
+    {
+      "name": "Devouring Ward",
+      "emblem": {
+        "top": "A22",
+        "bottom": "AWK"
+      },
+      "badge": "Unique",
+      "subtitle": "Awakening · 5 Tiers",
+      "summary": "Lv.1: When Devouring Arrow hits an enemy, gain a shield equal to 8% of your max HP. → Lv.5: When Devouring Arrow hits an enemy, gain a shield equal to 16% of your max HP.",
+      "tags": [
+        "Unique Ability"
+      ],
+      "filterGroup": "Unique Ability",
+      "sources": [],
+      "slug": "devouring-ward"
+    },
+    {
+      "name": "Void Pierce",
+      "emblem": {
+        "top": "A23",
+        "bottom": "AWK"
+      },
+      "badge": "Unique",
+      "subtitle": "Awakening · 5 Tiers",
+      "summary": "Lv.1: Devouring Arrow pierces its first enemy and deals 50% ATK damage to 1 enemy behind it. → Lv.5: Devouring Arrow pierces its first enemy and deals 130% ATK damage to 1 enemy behind it.",
+      "tags": [
+        "Unique Ability"
+      ],
+      "filterGroup": "Unique Ability",
+      "sources": [],
+      "slug": "void-pierce"
+    },
+    {
+      "name": "Return Ward",
+      "emblem": {
+        "top": "A24",
+        "bottom": "AWK"
+      },
+      "badge": "Unique",
+      "subtitle": "Awakening · 5 Tiers",
+      "summary": "Lv.1: An ally revived by Celestial Return gains a shield equal to 12% of their max HP. → Lv.5: An ally revived by Celestial Return gains a shield equal to 25% of their max HP.",
+      "tags": [
+        "Unique Ability"
+      ],
+      "filterGroup": "Unique Ability",
+      "sources": [],
+      "slug": "return-ward"
+    },
+    {
+      "name": "Hymn of the Living",
+      "emblem": {
+        "top": "A25",
+        "bottom": "AWK"
+      },
+      "badge": "Unique",
+      "subtitle": "Awakening · 5 Tiers",
+      "summary": "Lv.1: While Celestial Return remains unused, basic attack damage +8%. → Lv.5: While Celestial Return remains unused, basic attack damage +18%.",
+      "tags": [
+        "Unique Ability"
+      ],
+      "filterGroup": "Unique Ability",
+      "sources": [],
+      "slug": "hymn-of-the-living"
+    },
+    {
+      "name": "Duel Snipe",
+      "emblem": {
+        "top": "A26",
+        "bottom": "AWK"
+      },
+      "badge": "Unique",
+      "subtitle": "Awakening · 5 Tiers",
+      "summary": "Lv.1: Eclipse Snipe deals 390% ATK damage to 1 enemy, with no follow-up shots. → Lv.5: Eclipse Snipe deals 510% ATK damage to 1 enemy, with no follow-up shots.",
+      "tags": [
+        "Unique Ability"
+      ],
+      "filterGroup": "Unique Ability",
+      "sources": [],
+      "slug": "duel-snipe"
+    },
+    {
+      "name": "Loaded Aftershot",
+      "emblem": {
+        "top": "A27",
+        "bottom": "AWK"
+      },
+      "badge": "Unique",
+      "subtitle": "Awakening · 5 Tiers",
+      "summary": "Lv.1: A snipe kill adds 30% ATK damage to your next basic attack. Stores only 1 charge. → Lv.5: A snipe kill adds 80% ATK damage to your next basic attack. Stores only 1 charge.",
+      "tags": [
+        "Unique Ability"
+      ],
+      "filterGroup": "Unique Ability",
+      "sources": [],
+      "slug": "loaded-aftershot"
+    },
+    {
+      "name": "Focus",
+      "emblem": {
+        "top": "D01",
+        "bottom": "AWK"
+      },
+      "badge": "Passive",
+      "subtitle": "Awakening · 5 Tiers",
+      "summary": "Lv.1: Each consecutive basic attack against the same enemy increases basic attack damage by 2%. Stacks up to 5 times. → Lv.5: Each consecutive basic attack against the same enemy increases basic attack damage by 5%. Stacks up to 5 times.",
+      "tags": [
+        "Passive"
+      ],
+      "filterGroup": "Passive",
+      "sources": [],
+      "slug": "focus"
+    },
+    {
+      "name": "Exploit Opening",
+      "emblem": {
+        "top": "D02",
+        "bottom": "AWK"
+      },
+      "badge": "Passive",
+      "subtitle": "Awakening · 5 Tiers",
+      "summary": "Lv.1: Deal 20% more basic attack damage to enemies using a skill. → Lv.5: Deal 45% more basic attack damage to enemies using a skill.",
+      "tags": [
+        "Passive"
+      ],
+      "filterGroup": "Passive",
+      "sources": [],
+      "slug": "exploit-opening"
+    },
+    {
+      "name": "Isolation",
+      "emblem": {
+        "top": "D03",
+        "bottom": "AWK"
+      },
+      "badge": "Passive",
+      "subtitle": "Awakening · 5 Tiers",
+      "summary": "Lv.1: Deal 8% more basic attack damage to enemies separated from other enemies. → Lv.5: Deal 20% more basic attack damage to enemies separated from other enemies.",
+      "tags": [
+        "Passive"
+      ],
+      "filterGroup": "Passive",
+      "sources": [],
+      "slug": "isolation"
+    },
+    {
+      "name": "Paired Strike",
+      "emblem": {
+        "top": "D04",
+        "bottom": "AWK"
+      },
+      "badge": "Passive",
+      "subtitle": "Awakening · 5 Tiers",
+      "summary": "Lv.1: When using basic attacks against the same enemy as a melee ally beside you, deal extra damage equal to 8% of your ATK to that enemy. → Lv.5: When using basic attacks against the same enemy as a melee ally beside you, deal extra damage equal to 20% of your ATK to that enemy.",
+      "tags": [
+        "Passive"
+      ],
+      "filterGroup": "Passive",
+      "sources": [],
+      "slug": "paired-strike"
+    },
+    {
+      "name": "Face-off",
+      "emblem": {
+        "top": "D05",
+        "bottom": "AWK"
+      },
+      "badge": "Passive",
+      "subtitle": "Awakening · 5 Tiers",
+      "summary": "Lv.1: Deal 6% more basic attack damage to enemies attacking you. → Lv.5: Deal 16% more basic attack damage to enemies attacking you.",
+      "tags": [
+        "Passive"
+      ],
+      "filterGroup": "Passive",
+      "sources": [],
+      "slug": "face-off"
+    },
+    {
+      "name": "Impact Guard",
+      "emblem": {
+        "top": "D06",
+        "bottom": "AWK"
+      },
+      "badge": "Passive",
+      "subtitle": "Awakening · 5 Tiers",
+      "summary": "Lv.1: If a single hit would deal at least 10% of your max HP, reduce that hit's damage by 10%. → Lv.5: If a single hit would deal at least 10% of your max HP, reduce that hit's damage by 25%.",
+      "tags": [
+        "Passive"
+      ],
+      "filterGroup": "Passive",
+      "sources": [],
+      "slug": "impact-guard"
+    },
+    {
+      "name": "Blade Focus",
+      "emblem": {
+        "top": "D08",
+        "bottom": "AWK"
+      },
+      "badge": "Passive",
+      "subtitle": "Awakening · 5 Tiers",
+      "summary": "Lv.1: Basic attack damage +5%. → Lv.5: Basic attack damage +14%.",
+      "tags": [
+        "Passive"
+      ],
+      "filterGroup": "Passive",
+      "sources": [],
+      "slug": "blade-focus"
+    },
+    {
+      "name": "Isolated Guard",
+      "emblem": {
+        "top": "D10",
+        "bottom": "AWK"
+      },
+      "badge": "Passive",
+      "subtitle": "Awakening · 5 Tiers",
+      "summary": "Lv.1: Take 8% less damage from enemies separated from other enemies. → Lv.5: Take 20% less damage from enemies separated from other enemies.",
+      "tags": [
+        "Passive"
+      ],
+      "filterGroup": "Passive",
+      "sources": [],
+      "slug": "isolated-guard"
+    },
+    {
+      "name": "Back to Back",
+      "emblem": {
+        "top": "D11",
+        "bottom": "AWK"
+      },
+      "badge": "Passive",
+      "subtitle": "Awakening · 5 Tiers",
+      "summary": "Lv.1: With an ally right behind you, take 10% less melee damage. → Lv.5: With an ally right behind you, take 20% less melee damage.",
+      "tags": [
+        "Passive"
+      ],
+      "filterGroup": "Passive",
+      "sources": [],
+      "slug": "back-to-back"
+    },
+    {
+      "name": "Ranged Guard",
+      "emblem": {
+        "top": "D12",
+        "bottom": "AWK"
+      },
+      "badge": "Passive",
+      "subtitle": "Awakening · 5 Tiers",
+      "summary": "Lv.1: Take 10% less projectile damage. → Lv.5: Take 25% less projectile damage.",
+      "tags": [
+        "Passive"
+      ],
+      "filterGroup": "Passive",
+      "sources": [],
+      "slug": "ranged-guard"
+    },
+    {
+      "name": "Shared Roots",
+      "emblem": {
+        "top": "D13",
+        "bottom": "AWK"
+      },
+      "badge": "Unique",
+      "subtitle": "Awakening · 5 Tiers",
+      "summary": "Lv.1: Share 10% of the healing you would receive from Root Drain with 1 injured ally beside you. → Lv.5: Share 25% of the healing you would receive from Root Drain with 1 injured ally beside you.",
+      "tags": [
+        "Unique Ability"
+      ],
+      "filterGroup": "Unique Ability",
+      "sources": [],
+      "slug": "shared-roots"
+    },
+    {
+      "name": "Long Arc",
+      "emblem": {
+        "top": "D14",
+        "bottom": "AWK"
+      },
+      "badge": "Unique",
+      "subtitle": "Awakening · 5 Tiers",
+      "summary": "Lv.1: Attack skills gain 10 Range. → Lv.5: Attack skills gain 25 Range.",
+      "tags": [
+        "Unique Ability"
+      ],
+      "filterGroup": "Unique Ability",
+      "sources": [],
+      "slug": "long-arc"
+    },
+    {
+      "name": "Seal Assault",
+      "emblem": {
+        "top": "D15",
+        "bottom": "AWK"
+      },
+      "badge": "Unique",
+      "subtitle": "Awakening · 5 Tiers",
+      "summary": "Lv.1: Allies deal 5% more damage to enemies you have silenced or frozen. → Lv.5: Allies deal 12% more damage to enemies you have silenced or frozen.",
+      "tags": [
+        "Unique Ability"
+      ],
+      "filterGroup": "Unique Ability",
+      "sources": [],
+      "slug": "seal-assault"
+    },
+    {
+      "name": "Weight of Silence",
+      "emblem": {
+        "top": "D16",
+        "bottom": "AWK"
+      },
+      "badge": "Unique",
+      "subtitle": "Awakening · 5 Tiers",
+      "summary": "Lv.1: Enemies silenced by your judgment also deal 15% less basic attack damage. → Lv.5: Enemies silenced by your judgment also deal 40% less basic attack damage.",
+      "tags": [
+        "Unique Ability"
+      ],
+      "filterGroup": "Unique Ability",
+      "sources": [],
+      "slug": "weight-of-silence"
+    },
+    {
+      "name": "Stern Judgment",
+      "emblem": {
+        "top": "D17",
+        "bottom": "AWK"
+      },
+      "badge": "Unique",
+      "subtitle": "Awakening · 5 Tiers",
+      "summary": "Lv.1: Judgment’s Radiance: damage +15%. → Lv.5: Judgment’s Radiance: damage +35%.",
+      "tags": [
+        "Unique Ability"
+      ],
+      "filterGroup": "Unique Ability",
+      "sources": [],
+      "slug": "stern-judgment"
+    },
+    {
+      "name": "Glacial Armor",
+      "emblem": {
+        "top": "D18",
+        "bottom": "AWK"
+      },
+      "badge": "Unique",
+      "subtitle": "Awakening · 5 Tiers",
+      "summary": "Lv.1: When Glacial Shatter bursts on an enemy, gain a shield equal to 6% of your max HP. Triggers 1 time per cast. → Lv.5: When Glacial Shatter bursts on an enemy, gain a shield equal to 12% of your max HP. Triggers 1 time per cast.",
+      "tags": [
+        "Unique Ability"
+      ],
+      "filterGroup": "Unique Ability",
+      "sources": [],
+      "slug": "glacial-armor"
+    },
+    {
+      "name": "Instant Shatter",
+      "emblem": {
+        "top": "D19",
+        "bottom": "AWK"
+      },
+      "badge": "Unique",
+      "subtitle": "Awakening · 5 Tiers",
+      "summary": "Lv.1: The second hit of Glacial Shatter triggers immediately. → Lv.5: The second hit of Glacial Shatter triggers immediately. Second-hit damage +30%.",
+      "tags": [
+        "Unique Ability"
+      ],
+      "filterGroup": "Unique Ability",
+      "sources": [],
+      "slug": "instant-shatter"
+    },
+    {
+      "name": "Lingering Gaze",
+      "emblem": {
+        "top": "D20",
+        "bottom": "AWK"
+      },
+      "badge": "Unique",
+      "subtitle": "Awakening · 5 Tiers",
+      "summary": "Lv.1: Titan's Gaze: shrink duration becomes 3.5 seconds. → Lv.5: Titan's Gaze: shrink duration becomes 5.5 seconds.",
+      "tags": [
+        "Unique Ability"
+      ],
+      "filterGroup": "Unique Ability",
+      "sources": [],
+      "slug": "lingering-gaze"
+    },
+    {
+      "name": "Gaze Hunt",
+      "emblem": {
+        "top": "D21",
+        "bottom": "AWK"
+      },
+      "badge": "Unique",
+      "subtitle": "Awakening · 5 Tiers",
+      "summary": "Lv.1: Prioritize enemies you shrank. Basic attack damage against them +8%. → Lv.5: Prioritize enemies you shrank. Basic attack damage against them +20%.",
+      "tags": [
+        "Unique Ability"
+      ],
+      "filterGroup": "Unique Ability",
+      "sources": [],
+      "slug": "gaze-hunt"
+    },
+    {
+      "name": "Inner Harvest",
+      "emblem": {
+        "top": "D22",
+        "bottom": "AWK"
+      },
+      "badge": "Unique",
+      "subtitle": "Awakening · 5 Tiers",
+      "summary": "Lv.1: Soul Severance hits only the 2 nearest enemies. Each takes 220% ATK damage. → Lv.5: Soul Severance hits only the 2 nearest enemies. Each takes 300% ATK damage.",
+      "tags": [
+        "Unique Ability"
+      ],
+      "filterGroup": "Unique Ability",
+      "sources": [],
+      "slug": "inner-harvest"
+    },
+    {
+      "name": "Soul Draw",
+      "emblem": {
+        "top": "D23",
+        "bottom": "AWK"
+      },
+      "badge": "Unique",
+      "subtitle": "Awakening · 5 Tiers",
+      "summary": "Lv.1: Soul Severance pulls enemies it hits toward you. Bosses are not moved. → Lv.5: Soul Severance pulls enemies it hits toward you. Bosses are not moved.",
+      "tags": [
+        "Unique Ability"
+      ],
+      "filterGroup": "Unique Ability",
+      "sources": [],
+      "slug": "soul-draw"
+    },
+    {
+      "name": "Opening Verdict",
+      "emblem": {
+        "top": "D24",
+        "bottom": "AWK"
+      },
+      "badge": "Unique",
+      "subtitle": "Awakening · 5 Tiers",
+      "summary": "Lv.1: Absolute Judgment: first damage tier +10%. → Lv.5: Absolute Judgment: first damage tier +25%.",
+      "tags": [
+        "Unique Ability"
+      ],
+      "filterGroup": "Unique Ability",
+      "sources": [],
+      "slug": "opening-verdict"
+    },
+    {
+      "name": "Shared Verdict",
+      "emblem": {
+        "top": "D25",
+        "bottom": "AWK"
+      },
+      "badge": "Unique",
+      "subtitle": "Awakening · 5 Tiers",
+      "summary": "Lv.1: Absolute Judgment also deals 60% ATK damage to 1 nearby enemy. → Lv.5: Absolute Judgment also deals 150% ATK damage to 1 nearby enemy.",
+      "tags": [
+        "Unique Ability"
+      ],
+      "filterGroup": "Unique Ability",
+      "sources": [],
+      "slug": "shared-verdict"
+    },
+    {
+      "name": "Empowered Descent",
+      "emblem": {
+        "top": "D26",
+        "bottom": "AWK"
+      },
+      "badge": "Unique",
+      "subtitle": "Awakening · 5 Tiers",
+      "summary": "Lv.1: Doom Resonance: landing slam damage +15%. → Lv.5: Doom Resonance: landing slam damage +35%.",
+      "tags": [
+        "Unique Ability"
+      ],
+      "filterGroup": "Unique Ability",
+      "sources": [],
+      "slug": "empowered-descent"
+    },
+    {
+      "name": "Ruinous Landing",
+      "emblem": {
+        "top": "D27",
+        "bottom": "AWK"
+      },
+      "badge": "Unique",
+      "subtitle": "Awakening · 5 Tiers",
+      "summary": "Lv.1: Doom Resonance landing slam area +5%. → Lv.5: Doom Resonance landing slam area +20%.",
+      "tags": [
+        "Unique Ability"
+      ],
+      "filterGroup": "Unique Ability",
+      "sources": [],
+      "slug": "ruinous-landing"
+    },
+    {
+      "name": "Mobile Vanguard",
+      "emblem": {
+        "top": "H01",
+        "bottom": "AWK"
+      },
+      "badge": "Passive",
+      "subtitle": "Awakening · 5 Tiers",
+      "summary": "Lv.1: Gain 10% Move Speed. → Lv.5: Gain 25% Move Speed.",
+      "tags": [
+        "Passive"
+      ],
+      "filterGroup": "Passive",
+      "sources": [],
+      "slug": "mobile-vanguard"
+    },
+    {
+      "name": "Steady Charge",
+      "emblem": {
+        "top": "H02",
+        "bottom": "AWK"
+      },
+      "badge": "Passive",
+      "subtitle": "Awakening · 5 Tiers",
+      "summary": "Lv.1: You cannot be knocked back while moving. Take 4% less damage while moving. → Lv.5: You cannot be knocked back while moving. Take 10% less damage while moving.",
+      "tags": [
+        "Passive"
+      ],
+      "filterGroup": "Passive",
+      "sources": [],
+      "slug": "steady-charge"
+    },
+    {
+      "name": "Lead Guard",
+      "emblem": {
+        "top": "H03",
+        "bottom": "AWK"
+      },
+      "badge": "Passive",
+      "subtitle": "Awakening · 5 Tiers",
+      "summary": "Lv.1: With an ally right behind you, take 6% less damage. → Lv.5: With an ally right behind you, take 16% less damage.",
+      "tags": [
+        "Passive"
+      ],
+      "filterGroup": "Passive",
+      "sources": [],
+      "slug": "lead-guard"
+    },
+    {
+      "name": "Ranged Hunter",
+      "emblem": {
+        "top": "H04",
+        "bottom": "AWK"
+      },
+      "badge": "Passive",
+      "subtitle": "Awakening · 5 Tiers",
+      "summary": "Lv.1: Deal 10% more basic attack damage to ranged enemies. → Lv.5: Deal 25% more basic attack damage to ranged enemies.",
+      "tags": [
+        "Passive"
+      ],
+      "filterGroup": "Passive",
+      "sources": [],
+      "slug": "ranged-hunter"
+    },
+    {
+      "name": "Trample",
+      "emblem": {
+        "top": "H05",
+        "bottom": "AWK"
+      },
+      "badge": "Passive",
+      "subtitle": "Awakening · 5 Tiers",
+      "summary": "Lv.1: After moving, your basic attack also hits 1 other enemy beside the target for extra damage equal to 20% of your ATK. → Lv.5: After moving, your basic attack also hits 1 other enemy beside the target for extra damage equal to 50% of your ATK.",
+      "tags": [
+        "Passive"
+      ],
+      "filterGroup": "Passive",
+      "sources": [],
+      "slug": "trample"
+    },
+    {
+      "name": "Side by Side",
+      "emblem": {
+        "top": "H07",
+        "bottom": "AWK"
+      },
+      "badge": "Passive",
+      "subtitle": "Awakening · 5 Tiers",
+      "summary": "Lv.1: Deal 5% more basic attack damage while another ally is beside you. → Lv.5: Deal 14% more basic attack damage while another ally is beside you.",
+      "tags": [
+        "Passive"
+      ],
+      "filterGroup": "Passive",
+      "sources": [],
+      "slug": "side-by-side"
+    },
+    {
+      "name": "Pursuit",
+      "emblem": {
+        "top": "H08",
+        "bottom": "AWK"
+      },
+      "badge": "Passive",
+      "subtitle": "Awakening · 5 Tiers",
+      "summary": "Lv.1: Basic attacks aimed at moving enemies deal 20% more damage. → Lv.5: Basic attacks aimed at moving enemies deal 40% more damage.",
+      "tags": [
+        "Passive"
+      ],
+      "filterGroup": "Passive",
+      "sources": [],
+      "slug": "pursuit"
+    },
+    {
+      "name": "Mobility",
+      "emblem": {
+        "top": "H09",
+        "bottom": "AWK"
+      },
+      "badge": "Passive",
+      "subtitle": "Awakening · 5 Tiers",
+      "summary": "Lv.1: Movement slows on you are 20% weaker. → Lv.5: Movement slows on you are 50% weaker.",
+      "tags": [
+        "Passive"
+      ],
+      "filterGroup": "Passive",
+      "sources": [],
+      "slug": "mobility"
+    },
+    {
+      "name": "Pathfinder",
+      "emblem": {
+        "top": "H10",
+        "bottom": "AWK"
+      },
+      "badge": "Passive",
+      "subtitle": "Awakening · 5 Tiers",
+      "summary": "Lv.1: 1 ally right behind you: Move Speed +15%. → Lv.5: 1 ally right behind you: Move Speed +38%.",
+      "tags": [
+        "Passive"
+      ],
+      "filterGroup": "Passive",
+      "sources": [],
+      "slug": "pathfinder"
+    },
+    {
+      "name": "Restraint",
+      "emblem": {
+        "top": "H11",
+        "bottom": "AWK"
+      },
+      "badge": "Unique",
+      "subtitle": "Awakening · 5 Tiers",
+      "summary": "Lv.1: Skills cost 10% less HP. → Lv.5: Skills cost 25% less HP.",
+      "tags": [
+        "Unique Ability"
+      ],
+      "filterGroup": "Unique Ability",
+      "sources": [],
+      "slug": "restraint"
+    },
+    {
+      "name": "Wing Guard",
+      "emblem": {
+        "top": "H12",
+        "bottom": "AWK"
+      },
+      "badge": "Unique",
+      "subtitle": "Awakening · 5 Tiers",
+      "summary": "Lv.1: Allies buffed by your wings take 6% less area damage. → Lv.5: Allies buffed by your wings take 16% less area damage.",
+      "tags": [
+        "Unique Ability"
+      ],
+      "filterGroup": "Unique Ability",
+      "sources": [],
+      "slug": "wing-guard"
+    },
+    {
+      "name": "Breakthrough",
+      "emblem": {
+        "top": "H13",
+        "bottom": "AWK"
+      },
+      "badge": "Passive",
+      "subtitle": "Awakening · 5 Tiers",
+      "summary": "Lv.1: Your first basic attack against each enemy deals 15% more damage. That attack also slightly knocks the enemy back. → Lv.5: Your first basic attack against each enemy deals 38% more damage. That attack also slightly knocks the enemy back.",
+      "tags": [
+        "Passive"
+      ],
+      "filterGroup": "Passive",
+      "sources": [],
+      "slug": "breakthrough"
+    },
+    {
+      "name": "Wing Charge",
+      "emblem": {
+        "top": "H14",
+        "bottom": "AWK"
+      },
+      "badge": "Passive",
+      "subtitle": "Awakening · 5 Tiers",
+      "summary": "Lv.1: Gain 1 wing segment for every 7 basic attacks against non-boss enemies. → Lv.5: Gain 1 wing segment for every 3 basic attacks against non-boss enemies.",
+      "tags": [
+        "Passive"
+      ],
+      "filterGroup": "Passive",
+      "sources": [],
+      "slug": "wing-charge"
+    },
+    {
+      "name": "Formation Guard",
+      "emblem": {
+        "top": "H15",
+        "bottom": "AWK"
+      },
+      "badge": "Passive",
+      "subtitle": "Awakening · 5 Tiers",
+      "summary": "Lv.1: You and 1 melee ally beside you take 6% less projectile damage. → Lv.5: You and 1 melee ally beside you take 16% less projectile damage.",
+      "tags": [
+        "Passive"
+      ],
+      "filterGroup": "Passive",
+      "sources": [],
+      "slug": "formation-guard"
+    },
+    {
+      "name": "Fivefold Stampede",
+      "emblem": {
+        "top": "H16",
+        "bottom": "AWK"
+      },
+      "badge": "Unique",
+      "subtitle": "Awakening · 5 Tiers",
+      "summary": "Lv.1: Summon 1 more wild horse and hit up to 5 enemies. → Lv.5: Summon 1 more wild horse and hit up to 5 enemies. Stampede damage +15%.",
+      "tags": [
+        "Unique Ability"
+      ],
+      "filterGroup": "Unique Ability",
+      "sources": [],
+      "slug": "fivefold-stampede"
+    },
+    {
+      "name": "Heavy Breakthrough",
+      "emblem": {
+        "top": "H17",
+        "bottom": "AWK"
+      },
+      "badge": "Unique",
+      "subtitle": "Awakening · 5 Tiers",
+      "summary": "Lv.1: Wild horses deal an extra 50% ATK damage to enemies immune to their knockback. → Lv.5: Wild horses deal an extra 110% ATK damage to enemies immune to their knockback.",
+      "tags": [
+        "Unique Ability"
+      ],
+      "filterGroup": "Unique Ability",
+      "sources": [],
+      "slug": "heavy-breakthrough"
+    },
+    {
+      "name": "Quick Signal",
+      "emblem": {
+        "top": "H18",
+        "bottom": "AWK"
+      },
+      "badge": "Unique",
+      "subtitle": "Awakening · 5 Tiers",
+      "summary": "Lv.1: Send the signal at 2 wing charges. Its attack speed bonus becomes 12%. → Lv.5: Send the signal at 2 wing charges. Its attack speed bonus becomes 20%.",
+      "tags": [
+        "Unique Ability"
+      ],
+      "filterGroup": "Unique Ability",
+      "sources": [],
+      "slug": "quick-signal"
+    },
+    {
+      "name": "Rallying Signal",
+      "emblem": {
+        "top": "H19",
+        "bottom": "AWK"
+      },
+      "badge": "Unique",
+      "subtitle": "Awakening · 5 Tiers",
+      "summary": "Lv.1: When you send the signal, remove 1 stun, silence or fear from each of 1 allies receiving it. → Lv.5: When you send the signal, remove 1 stun, silence or fear from each of 5 allies receiving it.",
+      "tags": [
+        "Unique Ability"
+      ],
+      "filterGroup": "Unique Ability",
+      "sources": [],
+      "slug": "rallying-signal"
+    },
+    {
+      "name": "Relentless Thrust",
+      "emblem": {
+        "top": "H20",
+        "bottom": "AWK"
+      },
+      "badge": "Unique",
+      "subtitle": "Awakening · 5 Tiers",
+      "summary": "Lv.1: If your flurry kills its target, transfer the remaining hits to 1 nearby enemy, once. Transferred damage: 50%. → Lv.5: If your flurry kills its target, transfer the remaining hits to 1 nearby enemy, once. Transferred damage: 80%.",
+      "tags": [
+        "Unique Ability"
+      ],
+      "filterGroup": "Unique Ability",
+      "sources": [],
+      "slug": "relentless-thrust"
+    },
+    {
+      "name": "Opening Cataclysm",
+      "emblem": {
+        "top": "H21",
+        "bottom": "AWK"
+      },
+      "badge": "Unique",
+      "subtitle": "Awakening · 5 Tiers",
+      "summary": "Lv.1: Your first basic attack each battle always becomes Cataclysm Flurry. → Lv.5: Your first basic attack each battle always becomes Cataclysm Flurry. That flurry deals 20% more damage.",
+      "tags": [
+        "Unique Ability"
+      ],
+      "filterGroup": "Unique Ability",
+      "sources": [],
+      "slug": "opening-cataclysm"
+    },
+    {
+      "name": "Lunar Veil",
+      "emblem": {
+        "top": "H22",
+        "bottom": "AWK"
+      },
+      "badge": "Unique",
+      "subtitle": "Awakening · 5 Tiers",
+      "summary": "Lv.1: Crescent Requital divides 15% of its stored amount into shields for its healing targets. → Lv.5: Crescent Requital divides 35% of its stored amount into shields for its healing targets.",
+      "tags": [
+        "Unique Ability"
+      ],
+      "filterGroup": "Unique Ability",
+      "sources": [],
+      "slug": "lunar-veil"
+    },
+    {
+      "name": "Cradled Moon",
+      "emblem": {
+        "top": "H23",
+        "bottom": "AWK"
+      },
+      "badge": "Unique",
+      "subtitle": "Awakening · 5 Tiers",
+      "summary": "Lv.1: Crescent Requital heals only 1 ally: the one with the lowest HP percentage. Total healing: 110%. → Lv.5: Crescent Requital heals only 1 ally: the one with the lowest HP percentage. Total healing: 130%.",
+      "tags": [
+        "Unique Ability"
+      ],
+      "filterGroup": "Unique Ability",
+      "sources": [],
+      "slug": "cradled-moon"
+    },
+    {
+      "name": "Thick Roots",
+      "emblem": {
+        "top": "H24",
+        "bottom": "AWK"
+      },
+      "badge": "Unique",
+      "subtitle": "Awakening · 5 Tiers",
+      "summary": "Lv.1: Cage durability becomes 20% of your max HP. → Lv.5: Cage durability becomes 40% of your max HP.",
+      "tags": [
+        "Unique Ability"
+      ],
+      "filterGroup": "Unique Ability",
+      "sources": [],
+      "slug": "thick-roots"
+    },
+    {
+      "name": "Spreading Roots",
+      "emblem": {
+        "top": "H25",
+        "bottom": "AWK"
+      },
+      "badge": "Unique",
+      "subtitle": "Awakening · 5 Tiers",
+      "summary": "Lv.1: Elderwood Prison imprisons 3 enemies. Each takes 110% ATK damage. → Lv.5: Elderwood Prison imprisons 3 enemies. Each takes 130% ATK damage.",
+      "tags": [
+        "Unique Ability"
+      ],
+      "filterGroup": "Unique Ability",
+      "sources": [],
+      "slug": "spreading-roots"
+    },
+    {
+      "name": "Shared Time",
+      "emblem": {
+        "top": "H26",
+        "bottom": "AWK"
+      },
+      "badge": "Unique",
+      "subtitle": "Awakening · 5 Tiers",
+      "summary": "Lv.1: During Temporal Assault, your companion's ASPD +15%. → Lv.5: During Temporal Assault, your companion's ASPD +40%.",
+      "tags": [
+        "Unique Ability"
+      ],
+      "filterGroup": "Unique Ability",
+      "sources": [],
+      "slug": "shared-time"
+    },
+    {
+      "name": "Expedition Ward",
+      "emblem": {
+        "top": "H27",
+        "bottom": "AWK"
+      },
+      "badge": "Unique",
+      "subtitle": "Awakening · 5 Tiers",
+      "summary": "Lv.1: Starting Temporal Assault shields you and your companion for 40% of your ATK each. → Lv.5: Starting Temporal Assault shields you and your companion for 90% of your ATK each.",
+      "tags": [
+        "Unique Ability"
+      ],
+      "filterGroup": "Unique Ability",
+      "sources": [],
+      "slug": "expedition-ward"
+    },
+    {
+      "name": "Mischief",
+      "emblem": {
+        "top": "J01",
+        "bottom": "AWK"
+      },
+      "badge": "Passive",
+      "subtitle": "Awakening · 5 Tiers",
+      "summary": "Lv.1: Enemies attacking you lose 10% ASPD. → Lv.5: Enemies attacking you lose 25% ASPD.",
+      "tags": [
+        "Passive"
+      ],
+      "filterGroup": "Passive",
+      "sources": [],
+      "slug": "mischief"
+    },
+    {
+      "name": "Weakening Card",
+      "emblem": {
+        "top": "J02",
+        "bottom": "AWK"
+      },
+      "badge": "Passive",
+      "subtitle": "Awakening · 5 Tiers",
+      "summary": "Lv.1: Basic attacks reduce the target’s next attack damage by 5%. Also affects attack skills. → Lv.5: Basic attacks reduce the target’s next attack damage by 12%. Also affects attack skills.",
+      "tags": [
+        "Passive"
+      ],
+      "filterGroup": "Passive",
+      "sources": [],
+      "slug": "weakening-card"
+    },
+    {
+      "name": "Support Card",
+      "emblem": {
+        "top": "J04",
+        "bottom": "AWK"
+      },
+      "badge": "Passive",
+      "subtitle": "Awakening · 5 Tiers",
+      "summary": "Lv.1: Follow up the basic attacks of 1 ally of a different class beside you. Additional projectile damage: 5% of that ally's basic attack damage. → Lv.5: Follow up the basic attacks of 1 ally of a different class beside you. Additional projectile damage: 15% of that ally's basic attack damage.",
+      "tags": [
+        "Passive"
+      ],
+      "filterGroup": "Passive",
+      "sources": [],
+      "slug": "support-card"
+    },
+    {
+      "name": "Rear Card",
+      "emblem": {
+        "top": "J05",
+        "bottom": "AWK"
+      },
+      "badge": "Passive",
+      "subtitle": "Awakening · 5 Tiers",
+      "summary": "Lv.1: With an ally right in front of you, basic attack Range +10. → Lv.5: With an ally right in front of you, basic attack Range +25.",
+      "tags": [
+        "Passive"
+      ],
+      "filterGroup": "Passive",
+      "sources": [],
+      "slug": "rear-card"
+    },
+    {
+      "name": "Return to Sender",
+      "emblem": {
+        "top": "J06",
+        "bottom": "AWK"
+      },
+      "badge": "Passive",
+      "subtitle": "Awakening · 5 Tiers",
+      "summary": "Lv.1: When hit by an enemy projectile, reflect 15% of the damage taken back to the attacker. → Lv.5: When hit by an enemy projectile, reflect 30% of the damage taken back to the attacker.",
+      "tags": [
+        "Passive"
+      ],
+      "filterGroup": "Passive",
+      "sources": [],
+      "slug": "return-to-sender"
+    },
+    {
+      "name": "Trick Cloak",
+      "emblem": {
+        "top": "J07",
+        "bottom": "AWK"
+      },
+      "badge": "Passive",
+      "subtitle": "Awakening · 5 Tiers",
+      "summary": "Lv.1: Take 20% less poison, bleed, and burn damage. → Lv.5: Take 40% less poison, bleed, and burn damage.",
+      "tags": [
+        "Passive"
+      ],
+      "filterGroup": "Passive",
+      "sources": [],
+      "slug": "trick-cloak"
+    },
+    {
+      "name": "Misdirection",
+      "emblem": {
+        "top": "J08",
+        "bottom": "AWK"
+      },
+      "badge": "Passive",
+      "subtitle": "Awakening · 5 Tiers",
+      "summary": "Lv.1: Basic attacks redirect the target’s next basic attack toward another enemy. Power: 60%. 1 time per enemy. Excludes bosses. → Lv.5: Basic attacks redirect the target’s next basic attack toward another enemy. Power: 100%. 1 time per enemy. Excludes bosses.",
+      "tags": [
+        "Passive"
+      ],
+      "filterGroup": "Passive",
+      "sources": [],
+      "slug": "misdirection"
+    },
+    {
+      "name": "Betrayal",
+      "emblem": {
+        "top": "J09",
+        "bottom": "AWK"
+      },
+      "badge": "Unique",
+      "subtitle": "Awakening · 5 Tiers",
+      "summary": "Lv.1: Enemies you charm deal 10% more basic attack damage. → Lv.5: Enemies you charm deal 25% more basic attack damage.",
+      "tags": [
+        "Unique Ability"
+      ],
+      "filterGroup": "Unique Ability",
+      "sources": [],
+      "slug": "betrayal"
+    },
+    {
+      "name": "Puppet",
+      "emblem": {
+        "top": "J10",
+        "bottom": "AWK"
+      },
+      "badge": "Unique",
+      "subtitle": "Awakening · 5 Tiers",
+      "summary": "Lv.1: Enemies you charm take 15% less damage. → Lv.5: Enemies you charm take 30% less damage.",
+      "tags": [
+        "Unique Ability"
+      ],
+      "filterGroup": "Unique Ability",
+      "sources": [],
+      "slug": "puppet"
+    },
+    {
+      "name": "Spite",
+      "emblem": {
+        "top": "J11",
+        "bottom": "AWK"
+      },
+      "badge": "Unique",
+      "subtitle": "Awakening · 5 Tiers",
+      "summary": "Lv.1: Against enemies immune to charm, deal 60% of your ATK as damage instead. → Lv.5: Against enemies immune to charm, deal 150% of your ATK as damage instead.",
+      "tags": [
+        "Unique Ability"
+      ],
+      "filterGroup": "Unique Ability",
+      "sources": [],
+      "slug": "spite"
+    },
+    {
+      "name": "Parting Trick",
+      "emblem": {
+        "top": "J12",
+        "bottom": "AWK"
+      },
+      "badge": "Unique",
+      "subtitle": "Awakening · 5 Tiers",
+      "summary": "Lv.1: When your charm ends, deal 50% of your ATK as damage to that enemy. → Lv.5: When your charm ends, deal 130% of your ATK as damage to that enemy.",
+      "tags": [
+        "Unique Ability"
+      ],
+      "filterGroup": "Unique Ability",
+      "sources": [],
+      "slug": "parting-trick"
+    },
+    {
+      "name": "Express Delivery",
+      "emblem": {
+        "top": "J13",
+        "bottom": "AWK"
+      },
+      "badge": "Unique",
+      "subtitle": "Awakening · 5 Tiers",
+      "summary": "Lv.1: Your delivery ferret gains 20% Move Speed. → Lv.5: Your delivery ferret gains 80% Move Speed.",
+      "tags": [
+        "Unique Ability"
+      ],
+      "filterGroup": "Unique Ability",
+      "sources": [],
+      "slug": "express-delivery"
+    },
+    {
+      "name": "Extra Delivery",
+      "emblem": {
+        "top": "J14",
+        "bottom": "AWK"
+      },
+      "badge": "Unique",
+      "subtitle": "Awakening · 5 Tiers",
+      "summary": "Lv.1: Deliveries reach 1 additional ally. Additional delivery effect: 30% of the original. → Lv.5: Deliveries reach 1 additional ally. Additional delivery effect: 60% of the original.",
+      "tags": [
+        "Unique Ability"
+      ],
+      "filterGroup": "Unique Ability",
+      "sources": [],
+      "slug": "extra-delivery"
+    },
+    {
+      "name": "Send-off",
+      "emblem": {
+        "top": "J15",
+        "bottom": "AWK"
+      },
+      "badge": "Passive",
+      "subtitle": "Awakening · 5 Tiers",
+      "summary": "Lv.1: At the start of battle, grant 1 ally of a different class beside you a shield equal to 8% of their max HP. → Lv.5: At the start of battle, grant 1 ally of a different class beside you a shield equal to 18% of their max HP.",
+      "tags": [
+        "Passive"
+      ],
+      "filterGroup": "Passive",
+      "sources": [],
+      "slug": "send-off"
+    },
+    {
+      "name": "Encourage",
+      "emblem": {
+        "top": "J16",
+        "bottom": "AWK"
+      },
+      "badge": "Passive",
+      "subtitle": "Awakening · 5 Tiers",
+      "summary": "Lv.1: 1 ally of a different class beside you has stuns last 30% less time. → Lv.5: 1 ally of a different class beside you has stuns last 60% less time.",
+      "tags": [
+        "Passive"
+      ],
+      "filterGroup": "Passive",
+      "sources": [],
+      "slug": "encourage"
+    },
+    {
+      "name": "Clear Mind",
+      "emblem": {
+        "top": "M01",
+        "bottom": "AWK"
+      },
+      "badge": "Passive",
+      "subtitle": "Awakening · 5 Tiers",
+      "summary": "Lv.1: Stuns and silences on you last 10% less time. → Lv.5: Stuns and silences on you last 25% less time.",
+      "tags": [
+        "Passive"
+      ],
+      "filterGroup": "Passive",
+      "sources": [],
+      "slug": "clear-mind"
+    },
+    {
+      "name": "Shelter",
+      "emblem": {
+        "top": "M02",
+        "bottom": "AWK"
+      },
+      "badge": "Passive",
+      "subtitle": "Awakening · 5 Tiers",
+      "summary": "Lv.1: With an ally right in front of you, take 8% less projectile damage. → Lv.5: With an ally right in front of you, take 20% less projectile damage.",
+      "tags": [
+        "Passive"
+      ],
+      "filterGroup": "Passive",
+      "sources": [],
+      "slug": "shelter"
+    },
+    {
+      "name": "Spell Ward",
+      "emblem": {
+        "top": "M03",
+        "bottom": "AWK"
+      },
+      "badge": "Passive",
+      "subtitle": "Awakening · 5 Tiers",
+      "summary": "Lv.1: 1 ally beside you takes 8% less skill damage. → Lv.5: 1 ally beside you takes 20% less skill damage.",
+      "tags": [
+        "Passive"
+      ],
+      "filterGroup": "Passive",
+      "sources": [],
+      "slug": "spell-ward"
+    },
+    {
+      "name": "Unbind",
+      "emblem": {
+        "top": "M04",
+        "bottom": "AWK"
+      },
+      "badge": "Passive",
+      "subtitle": "Awakening · 5 Tiers",
+      "summary": "Lv.1: 1 ally of a different class beside you suffers 25% weaker movement slows. → Lv.5: 1 ally of a different class beside you suffers 55% weaker movement slows.",
+      "tags": [
+        "Passive"
+      ],
+      "filterGroup": "Passive",
+      "sources": [],
+      "slug": "unbind"
+    },
+    {
+      "name": "Magic Wall",
+      "emblem": {
+        "top": "M05",
+        "bottom": "AWK"
+      },
+      "badge": "Passive",
+      "subtitle": "Awakening · 5 Tiers",
+      "summary": "Lv.1: Take 6% less projectile damage. Projectiles cannot pierce through you. → Lv.5: Take 16% less projectile damage. Projectiles cannot pierce through you.",
+      "tags": [
+        "Passive"
+      ],
+      "filterGroup": "Passive",
+      "sources": [],
+      "slug": "magic-wall"
+    },
+    {
+      "name": "Frontline Aid",
+      "emblem": {
+        "top": "M06",
+        "bottom": "AWK"
+      },
+      "badge": "Passive",
+      "subtitle": "Awakening · 5 Tiers",
+      "summary": "Lv.1: 1 melee ally of another class beside you deals 5% more basic attack damage. → Lv.5: 1 melee ally of another class beside you deals 15% more basic attack damage.",
+      "tags": [
+        "Passive"
+      ],
+      "filterGroup": "Passive",
+      "sources": [],
+      "slug": "frontline-aid"
+    },
+    {
+      "name": "Wide Spell",
+      "emblem": {
+        "top": "M08",
+        "bottom": "AWK"
+      },
+      "badge": "Unique",
+      "subtitle": "Awakening · 5 Tiers",
+      "summary": "Lv.1: Attack skill area +10%. → Lv.5: Attack skill area +30%.",
+      "tags": [
+        "Unique Ability"
+      ],
+      "filterGroup": "Unique Ability",
+      "sources": [],
+      "slug": "wide-spell"
+    },
+    {
+      "name": "Mixed Magic",
+      "emblem": {
+        "top": "M10",
+        "bottom": "AWK"
+      },
+      "badge": "Passive",
+      "subtitle": "Awakening · 5 Tiers",
+      "summary": "Lv.1: Skill damage +3% for each other class beside you, up to 3 classes. → Lv.5: Skill damage +7% for each other class beside you, up to 3 classes.",
+      "tags": [
+        "Passive"
+      ],
+      "filterGroup": "Passive",
+      "sources": [],
+      "slug": "mixed-magic"
+    },
+    {
+      "name": "Core Burst",
+      "emblem": {
+        "top": "M11",
+        "bottom": "AWK"
+      },
+      "badge": "Unique",
+      "subtitle": "Awakening · 5 Tiers",
+      "summary": "Lv.1: When the Arcane Core disappears, it explodes. The blast hits 2 enemies near the core for 25% of your ATK. → Lv.5: When the Arcane Core disappears, it explodes. The blast hits 2 enemies near the core for 50% of your ATK.",
+      "tags": [
+        "Unique Ability"
+      ],
+      "filterGroup": "Unique Ability",
+      "sources": [],
+      "slug": "core-burst"
+    },
+    {
+      "name": "Spell Weaken",
+      "emblem": {
+        "top": "M12",
+        "bottom": "AWK"
+      },
+      "badge": "Passive",
+      "subtitle": "Awakening · 5 Tiers",
+      "summary": "Lv.1: Basic attacks reduce the target’s next skill damage by 6%. → Lv.5: Basic attacks reduce the target’s next skill damage by 16%.",
+      "tags": [
+        "Passive"
+      ],
+      "filterGroup": "Passive",
+      "sources": [],
+      "slug": "spell-weaken"
+    },
+    {
+      "name": "Healing Relay",
+      "emblem": {
+        "top": "M13",
+        "bottom": "AWK"
+      },
+      "badge": "Unique",
+      "subtitle": "Awakening · 5 Tiers",
+      "summary": "Lv.1: Transfer 60% of a fully healed ally's remaining healing to an injured ally beside you. → Lv.5: Transfer 100% of a fully healed ally's remaining healing to an injured ally beside you.",
+      "tags": [
+        "Unique Ability"
+      ],
+      "filterGroup": "Unique Ability",
+      "sources": [],
+      "slug": "healing-relay"
+    },
+    {
+      "name": "Shared Healing",
+      "emblem": {
+        "top": "M14",
+        "bottom": "AWK"
+      },
+      "badge": "Unique",
+      "subtitle": "Awakening · 5 Tiers",
+      "summary": "Lv.1: Share 20% of excess healing with 1 injured ally beside you. → Lv.5: Share 45% of excess healing with 1 injured ally beside you.",
+      "tags": [
+        "Unique Ability"
+      ],
+      "filterGroup": "Unique Ability",
+      "sources": [],
+      "slug": "shared-healing"
+    },
+    {
+      "name": "Focused Heal",
+      "emblem": {
+        "top": "M15",
+        "bottom": "AWK"
+      },
+      "badge": "Unique",
+      "subtitle": "Awakening · 5 Tiers",
+      "summary": "Lv.1: Heal 1 fewer ally. Healing per ally +30%. → Lv.5: Heal 1 fewer ally. Healing per ally +60%.",
+      "tags": [
+        "Unique Ability"
+      ],
+      "filterGroup": "Unique Ability",
+      "sources": [],
+      "slug": "focused-heal"
+    },
+    {
+      "name": "Wound Guard",
+      "emblem": {
+        "top": "M16",
+        "bottom": "AWK"
+      },
+      "badge": "Passive",
+      "subtitle": "Awakening · 5 Tiers",
+      "summary": "Lv.1: 1 most injured ally beside you takes 20% less poison, bleed, and burn damage. → Lv.5: 1 most injured ally beside you takes 40% less poison, bleed, and burn damage.",
+      "tags": [
+        "Passive"
+      ],
+      "filterGroup": "Passive",
+      "sources": [],
+      "slug": "wound-guard"
+    },
+    {
+      "name": "Shared Ward",
+      "emblem": {
+        "top": "M17",
+        "bottom": "AWK"
+      },
+      "badge": "Passive",
+      "subtitle": "Awakening · 5 Tiers",
+      "summary": "Lv.1: 2 allies beside you take 6% less area damage. → Lv.5: 2 allies beside you take 16% less area damage.",
+      "tags": [
+        "Passive"
+      ],
+      "filterGroup": "Passive",
+      "sources": [],
+      "slug": "shared-ward"
+    },
+    {
+      "name": "Wide Healing",
+      "emblem": {
+        "top": "M18",
+        "bottom": "AWK"
+      },
+      "badge": "Unique",
+      "subtitle": "Awakening · 5 Tiers",
+      "summary": "Lv.1: Heal 1 additional ally. Healing per ally -20%. → Lv.5: Heal 1 additional ally. Healing per ally -10%.",
+      "tags": [
+        "Unique Ability"
+      ],
+      "filterGroup": "Unique Ability",
+      "sources": [],
+      "slug": "wide-healing"
+    },
+    {
+      "name": "Successor",
+      "emblem": {
+        "top": "M19",
+        "bottom": "AWK"
+      },
+      "badge": "Summon",
+      "subtitle": "Awakening · 5 Tiers",
+      "summary": "Lv.1: Your next summon appears where the previous summon fell. It gains a shield equal to 8% of its max HP. → Lv.5: Your next summon appears where the previous summon fell. It gains a shield equal to 20% of its max HP.",
+      "tags": [
+        "Summon Passive"
+      ],
+      "filterGroup": "Summon Passive",
+      "sources": [],
+      "slug": "successor"
+    },
+    {
+      "name": "Quick Arrival",
+      "emblem": {
+        "top": "M20",
+        "bottom": "AWK"
+      },
+      "badge": "Summon",
+      "subtitle": "Awakening · 5 Tiers",
+      "summary": "Lv.1: Your summons gain 15% Move Speed. → Lv.5: Your summons gain 38% Move Speed.",
+      "tags": [
+        "Summon Passive"
+      ],
+      "filterGroup": "Summon Passive",
+      "sources": [],
+      "slug": "quick-arrival"
+    },
+    {
+      "name": "Summoned Guard",
+      "emblem": {
+        "top": "M22",
+        "bottom": "AWK"
+      },
+      "badge": "Summon",
+      "subtitle": "Awakening · 5 Tiers",
+      "summary": "Lv.1: 1 of your summons prioritizes enemies attacking you. It deals 6% more basic attack damage to those enemies. → Lv.5: 1 of your summons prioritizes enemies attacking you. It deals 16% more basic attack damage to those enemies.",
+      "tags": [
+        "Summon Passive"
+      ],
+      "filterGroup": "Summon Passive",
+      "sources": [],
+      "slug": "summoned-guard"
+    },
+    {
+      "name": "Pack Defense",
+      "emblem": {
+        "top": "M23",
+        "bottom": "AWK"
+      },
+      "badge": "Summon",
+      "subtitle": "Awakening · 5 Tiers",
+      "summary": "Lv.1: A summon takes 10% less damage while at least 2 enemies are beside it. → Lv.5: A summon takes 24% less damage while at least 2 enemies are beside it.",
+      "tags": [
+        "Summon Passive"
+      ],
+      "filterGroup": "Summon Passive",
+      "sources": [],
+      "slug": "pack-defense"
+    },
+    {
+      "name": "Close Guard",
+      "emblem": {
+        "top": "M24",
+        "bottom": "AWK"
+      },
+      "badge": "Summon",
+      "subtitle": "Awakening · 5 Tiers",
+      "summary": "Lv.1: Take 8% less damage while your summon is beside you. → Lv.5: Take 20% less damage while your summon is beside you.",
+      "tags": [
+        "Summon Passive"
+      ],
+      "filterGroup": "Summon Passive",
+      "sources": [],
+      "slug": "close-guard"
+    },
+    {
+      "name": "Deep Cleansing",
+      "emblem": {
+        "top": "M25",
+        "bottom": "AWK"
+      },
+      "badge": "Unique",
+      "subtitle": "Awakening · 5 Tiers",
+      "summary": "Lv.1: Triple Tide removes 1 additional debuff. Healing +15%. → Lv.5: Triple Tide removes 1 additional debuff. Healing +35%.",
+      "tags": [
+        "Unique Ability"
+      ],
+      "filterGroup": "Unique Ability",
+      "sources": [],
+      "slug": "deep-cleansing"
+    },
+    {
+      "name": "Forceful Tide",
+      "emblem": {
+        "top": "M26",
+        "bottom": "AWK"
+      },
+      "badge": "Unique",
+      "subtitle": "Awakening · 5 Tiers",
+      "summary": "Lv.1: Triple Tide: damage +5%. Knocks enemies farther back. → Lv.5: Triple Tide: damage +15%. Knocks enemies farther back.",
+      "tags": [
+        "Unique Ability"
+      ],
+      "filterGroup": "Unique Ability",
+      "sources": [],
+      "slug": "forceful-tide"
+    },
+    {
+      "name": "Undying Ember",
+      "emblem": {
+        "top": "M27",
+        "bottom": "AWK"
+      },
+      "badge": "Unique",
+      "subtitle": "Awakening · 5 Tiers",
+      "summary": "Lv.1: Your Flame Spirit gains max HP equal to 20% of your max HP. → Lv.5: Your Flame Spirit gains max HP equal to 50% of your max HP.",
+      "tags": [
+        "Unique Ability"
+      ],
+      "filterGroup": "Unique Ability",
+      "sources": [],
+      "slug": "undying-ember"
+    },
+    {
+      "name": "Flaming Arrival",
+      "emblem": {
+        "top": "M28",
+        "bottom": "AWK"
+      },
+      "badge": "Unique",
+      "subtitle": "Awakening · 5 Tiers",
+      "summary": "Lv.1: Summoning a Flame Spirit also fires a fireball, dealing 50% of its usual damage. → Lv.5: Summoning a Flame Spirit also fires a fireball, dealing 90% of its usual damage.",
+      "tags": [
+        "Unique Ability"
+      ],
+      "filterGroup": "Unique Ability",
+      "sources": [],
+      "slug": "flaming-arrival"
+    },
+    {
+      "name": "Reversed Beam",
+      "emblem": {
+        "top": "M29",
+        "bottom": "AWK"
+      },
+      "badge": "Unique",
+      "subtitle": "Awakening · 5 Tiers",
+      "summary": "Lv.1: Arcane Unleashing starts at full strength and grows weaker. Total damage +5%. → Lv.5: Arcane Unleashing starts at full strength and grows weaker. Total damage +15%.",
+      "tags": [
+        "Unique Ability"
+      ],
+      "filterGroup": "Unique Ability",
+      "sources": [],
+      "slug": "reversed-beam"
+    },
+    {
+      "name": "Fourfold Unleashing",
+      "emblem": {
+        "top": "M30",
+        "bottom": "AWK"
+      },
+      "badge": "Unique",
+      "subtitle": "Awakening · 5 Tiers",
+      "summary": "Lv.1: Arcane Unleashing splits into four beams. Total damage +5%. With fewer enemies, multiple beams focus on the same target. → Lv.5: Arcane Unleashing splits into four beams. Total damage +15%. With fewer enemies, multiple beams focus on the same target.",
+      "tags": [
+        "Unique Ability"
+      ],
+      "filterGroup": "Unique Ability",
+      "sources": [],
+      "slug": "fourfold-unleashing"
+    },
+    {
+      "name": "Soul Armor",
+      "emblem": {
+        "top": "M31",
+        "bottom": "AWK"
+      },
+      "badge": "Unique",
+      "subtitle": "Awakening · 5 Tiers",
+      "summary": "Lv.1: An ally receiving a life orb gains a shield equal to 20% of your ATK. → Lv.5: An ally receiving a life orb gains a shield equal to 45% of your ATK.",
+      "tags": [
+        "Unique Ability"
+      ],
+      "filterGroup": "Unique Ability",
+      "sources": [],
+      "slug": "soul-armor"
+    },
+    {
+      "name": "Lone Feast",
+      "emblem": {
+        "top": "M32",
+        "bottom": "AWK"
+      },
+      "badge": "Unique",
+      "subtitle": "Awakening · 5 Tiers",
+      "summary": "Lv.1: Soul Feast deals 220% ATK damage to 1 enemy and creates 1 life orb. → Lv.5: Soul Feast deals 300% ATK damage to 1 enemy and creates 1 life orb.",
+      "tags": [
+        "Unique Ability"
+      ],
+      "filterGroup": "Unique Ability",
+      "sources": [],
+      "slug": "lone-feast"
+    },
+    {
+      "name": "Single Prophecy",
+      "emblem": {
+        "top": "M33",
+        "bottom": "AWK"
+      },
+      "badge": "Unique",
+      "subtitle": "Awakening · 5 Tiers",
+      "summary": "Lv.1: Copy an attack spell from 1 ally: the nearest. Copy power: 120%, based on your ATK. → Lv.5: Copy an attack spell from 1 ally: the nearest. Copy power: 160%, based on your ATK.",
+      "tags": [
+        "Unique Ability"
+      ],
+      "filterGroup": "Unique Ability",
+      "sources": [],
+      "slug": "single-prophecy"
+    },
+    {
+      "name": "Swift Prophecy",
+      "emblem": {
+        "top": "M34",
+        "bottom": "AWK"
+      },
+      "badge": "Unique",
+      "subtitle": "Awakening · 5 Tiers",
+      "summary": "Lv.1: Prophetic Mirror: cooldown becomes 8 seconds. → Lv.5: Prophetic Mirror: cooldown becomes 6 seconds.",
+      "tags": [
+        "Unique Ability"
+      ],
+      "filterGroup": "Unique Ability",
+      "sources": [],
+      "slug": "swift-prophecy"
+    },
+    {
+      "name": "Relentless Legion",
+      "emblem": {
+        "top": "M35",
+        "bottom": "AWK"
+      },
+      "badge": "Unique",
+      "subtitle": "Awakening · 5 Tiers",
+      "summary": "Lv.1: Legion of the Dead: cooldown becomes 7 seconds. → Lv.5: Legion of the Dead: cooldown becomes 5.5 seconds.",
+      "tags": [
+        "Unique Ability"
+      ],
+      "filterGroup": "Unique Ability",
+      "sources": [],
+      "slug": "relentless-legion"
+    },
+    {
+      "name": "Focus Order",
+      "emblem": {
+        "top": "M36",
+        "bottom": "AWK"
+      },
+      "badge": "Unique",
+      "subtitle": "Awakening · 5 Tiers",
+      "summary": "Lv.1: Your undead prioritize your attack target. Their basic attack damage against it +8%. → Lv.5: Your undead prioritize your attack target. Their basic attack damage against it +20%.",
+      "tags": [
+        "Unique Ability"
+      ],
+      "filterGroup": "Unique Ability",
+      "sources": [],
+      "slug": "focus-order"
+    },
+    {
+      "name": "Spear Tip",
+      "emblem": {
+        "top": "S01",
+        "bottom": "AWK"
+      },
+      "badge": "Passive",
+      "subtitle": "Awakening · 5 Tiers",
+      "summary": "Lv.1: Deal 6% more basic attack damage to enemies not beside you. → Lv.5: Deal 16% more basic attack damage to enemies not beside you.",
+      "tags": [
+        "Passive"
+      ],
+      "filterGroup": "Passive",
+      "sources": [],
+      "slug": "spear-tip"
+    },
+    {
+      "name": "Second Rank",
+      "emblem": {
+        "top": "S03",
+        "bottom": "AWK"
+      },
+      "badge": "Passive",
+      "subtitle": "Awakening · 5 Tiers",
+      "summary": "Lv.1: With an ally right in front of you, deal 5% more basic attack damage. → Lv.5: With an ally right in front of you, deal 14% more basic attack damage.",
+      "tags": [
+        "Passive"
+      ],
+      "filterGroup": "Passive",
+      "sources": [],
+      "slug": "second-rank"
+    },
+    {
+      "name": "Brace for Impact",
+      "emblem": {
+        "top": "S04",
+        "bottom": "AWK"
+      },
+      "badge": "Passive",
+      "subtitle": "Awakening · 5 Tiers",
+      "summary": "Lv.1: Take 20% less damage from each enemy's first melee attack. Slightly knock that attacker back. → Lv.5: Take 50% less damage from each enemy's first melee attack. Slightly knock that attacker back.",
+      "tags": [
+        "Passive"
+      ],
+      "filterGroup": "Passive",
+      "sources": [],
+      "slug": "brace-for-impact"
+    },
+    {
+      "name": "Slowing Presence",
+      "emblem": {
+        "top": "S05",
+        "bottom": "AWK"
+      },
+      "badge": "Passive",
+      "subtitle": "Awakening · 5 Tiers",
+      "summary": "Lv.1: Enemies beside you lose 10% Move Speed. → Lv.5: Enemies beside you lose 25% Move Speed.",
+      "tags": [
+        "Passive"
+      ],
+      "filterGroup": "Passive",
+      "sources": [],
+      "slug": "slowing-presence"
+    },
+    {
+      "name": "Pierce",
+      "emblem": {
+        "top": "S06",
+        "bottom": "AWK"
+      },
+      "badge": "Passive",
+      "subtitle": "Awakening · 5 Tiers",
+      "summary": "Lv.1: Basic attacks also hit 1 enemy behind the target for 10% of your ATK. → Lv.5: Basic attacks also hit 1 enemy behind the target for 25% of your ATK.",
+      "tags": [
+        "Passive"
+      ],
+      "filterGroup": "Passive",
+      "sources": [],
+      "slug": "pierce"
+    },
+    {
+      "name": "Break the Front",
+      "emblem": {
+        "top": "S07",
+        "bottom": "AWK"
+      },
+      "badge": "Passive",
+      "subtitle": "Awakening · 5 Tiers",
+      "summary": "Lv.1: Deal 20% more basic attack damage to enemies at 70% HP or higher. → Lv.5: Deal 40% more basic attack damage to enemies at 70% HP or higher.",
+      "tags": [
+        "Passive"
+      ],
+      "filterGroup": "Passive",
+      "sources": [],
+      "slug": "break-the-front"
+    },
+    {
+      "name": "Rear Cover",
+      "emblem": {
+        "top": "S08",
+        "bottom": "AWK"
+      },
+      "badge": "Passive",
+      "subtitle": "Awakening · 5 Tiers",
+      "summary": "Lv.1: 1 ally right behind you takes 6% less melee damage. → Lv.5: 1 ally right behind you takes 16% less melee damage.",
+      "tags": [
+        "Passive"
+      ],
+      "filterGroup": "Passive",
+      "sources": [],
+      "slug": "rear-cover"
+    },
+    {
+      "name": "Long Thrust",
+      "emblem": {
+        "top": "S09",
+        "bottom": "AWK"
+      },
+      "badge": "Passive",
+      "subtitle": "Awakening · 5 Tiers",
+      "summary": "Lv.1: With an ally right in front of you, basic attack Range +8. → Lv.5: With an ally right in front of you, basic attack Range +20.",
+      "tags": [
+        "Passive"
+      ],
+      "filterGroup": "Passive",
+      "sources": [],
+      "slug": "long-thrust"
+    },
+    {
+      "name": "Ally Guard",
+      "emblem": {
+        "top": "S10",
+        "bottom": "AWK"
+      },
+      "badge": "Passive",
+      "subtitle": "Awakening · 5 Tiers",
+      "summary": "Lv.1: 1 melee ally beside you takes 12% less projectile damage. → Lv.5: 1 melee ally beside you takes 30% less projectile damage.",
+      "tags": [
+        "Passive"
+      ],
+      "filterGroup": "Passive",
+      "sources": [],
+      "slug": "ally-guard"
+    },
+    {
+      "name": "Guard Piercer",
+      "emblem": {
+        "top": "S11",
+        "bottom": "AWK"
+      },
+      "badge": "Passive",
+      "subtitle": "Awakening · 5 Tiers",
+      "summary": "Lv.1: Basic attacks ignore 40% of enemy defenses. → Lv.5: Basic attacks ignore 100% of enemy defenses.",
+      "tags": [
+        "Passive"
+      ],
+      "filterGroup": "Passive",
+      "sources": [],
+      "slug": "guard-piercer"
+    },
+    {
+      "name": "Side Thrust",
+      "emblem": {
+        "top": "S12",
+        "bottom": "AWK"
+      },
+      "badge": "Passive",
+      "subtitle": "Awakening · 5 Tiers",
+      "summary": "Lv.1: Basic attacks also hit 1 other enemy beside the target for extra damage equal to 8% of your ATK. → Lv.5: Basic attacks also hit 1 other enemy beside the target for extra damage equal to 20% of your ATK.",
+      "tags": [
+        "Passive"
+      ],
+      "filterGroup": "Passive",
+      "sources": [],
+      "slug": "side-thrust"
+    },
+    {
+      "name": "Shield Riposte",
+      "emblem": {
+        "top": "S13",
+        "bottom": "AWK"
+      },
+      "badge": "Unique",
+      "subtitle": "Awakening · 5 Tiers",
+      "summary": "Lv.1: Your first basic attack after a shield skill deals extra damage equal to 25% of your ATK. → Lv.5: Your first basic attack after a shield skill deals extra damage equal to 55% of your ATK.",
+      "tags": [
+        "Unique Ability"
+      ],
+      "filterGroup": "Unique Ability",
+      "sources": [],
+      "slug": "shield-riposte"
+    },
+    {
+      "name": "Rapid Bleeding",
+      "emblem": {
+        "top": "S14",
+        "bottom": "AWK"
+      },
+      "badge": "Unique",
+      "subtitle": "Awakening · 5 Tiers",
+      "summary": "Lv.1: Bleeds you inflict deal their damage in half the time. Total bleed damage +5%. → Lv.5: Bleeds you inflict deal their damage in half the time. Total bleed damage +20%.",
+      "tags": [
+        "Unique Ability"
+      ],
+      "filterGroup": "Unique Ability",
+      "sources": [],
+      "slug": "rapid-bleeding"
+    },
+    {
+      "name": "Spinning Finish",
+      "emblem": {
+        "top": "S15",
+        "bottom": "AWK"
+      },
+      "badge": "Unique",
+      "subtitle": "Awakening · 5 Tiers",
+      "summary": "Lv.1: The final hit of a spinning skill deals 40% more damage. → Lv.5: The final hit of a spinning skill deals 100% more damage.",
+      "tags": [
+        "Unique Ability"
+      ],
+      "filterGroup": "Unique Ability",
+      "sources": [],
+      "slug": "spinning-finish"
+    },
+    {
+      "name": "Side Shield",
+      "emblem": {
+        "top": "S16",
+        "bottom": "AWK"
+      },
+      "badge": "Unique",
+      "subtitle": "Awakening · 5 Tiers",
+      "summary": "Lv.1: During your shield stance, block 1 basic hit for 1 melee ally beside you. Absorb up to 8% of your max HP. → Lv.5: During your shield stance, block 1 basic hit for 1 melee ally beside you. Absorb up to 20% of your max HP.",
+      "tags": [
+        "Unique Ability"
+      ],
+      "filterGroup": "Unique Ability",
+      "sources": [],
+      "slug": "side-shield"
+    },
+    {
+      "name": "Focused Counter",
+      "emblem": {
+        "top": "S17",
+        "bottom": "AWK"
+      },
+      "badge": "Unique",
+      "subtitle": "Awakening · 5 Tiers",
+      "summary": "Lv.1: Crushing Counter focuses on 1 enemy, dealing 190% ATK damage. → Lv.5: Crushing Counter focuses on 1 enemy, dealing 260% ATK damage.",
+      "tags": [
+        "Unique Ability"
+      ],
+      "filterGroup": "Unique Ability",
+      "sources": [],
+      "slug": "focused-counter"
+    },
+    {
+      "name": "Guarding Cyclone",
+      "emblem": {
+        "top": "S18",
+        "bottom": "AWK"
+      },
+      "badge": "Unique",
+      "subtitle": "Awakening · 5 Tiers",
+      "summary": "Lv.1: During Spear Cyclone, take 10% less direct damage. Deflect up to 3 enemy basic attack projectiles. → Lv.5: During Spear Cyclone, take 25% less direct damage. Deflect up to 7 enemy basic attack projectiles.",
+      "tags": [
+        "Unique Ability"
+      ],
+      "filterGroup": "Unique Ability",
+      "sources": [],
+      "slug": "guarding-cyclone"
+    },
+    {
+      "name": "Drawing Cyclone",
+      "emblem": {
+        "top": "S19",
+        "bottom": "AWK"
+      },
+      "badge": "Unique",
+      "subtitle": "Awakening · 5 Tiers",
+      "summary": "Lv.1: The first hit of Spear Cyclone pulls enemies a short distance toward you. Bosses and enemies immune to forced movement only take damage. → Lv.5: The first hit of Spear Cyclone pulls enemies a short distance toward you. Bosses and enemies immune to forced movement only take damage.",
+      "tags": [
+        "Unique Ability"
+      ],
+      "filterGroup": "Unique Ability",
+      "sources": [],
+      "slug": "drawing-cyclone"
+    },
+    {
+      "name": "Barbed Chain",
+      "emblem": {
+        "top": "S20",
+        "bottom": "AWK"
+      },
+      "badge": "Unique",
+      "subtitle": "Awakening · 5 Tiers",
+      "summary": "Lv.1: As Execution Chain flies, deal 40% ATK damage to 1 other enemy in its path. → Lv.5: As Execution Chain flies, deal 100% ATK damage to 1 other enemy in its path.",
+      "tags": [
+        "Unique Ability"
+      ],
+      "filterGroup": "Unique Ability",
+      "sources": [],
+      "slug": "barbed-chain"
+    },
+    {
+      "name": "Unyielding Chain",
+      "emblem": {
+        "top": "S21",
+        "bottom": "AWK"
+      },
+      "badge": "Unique",
+      "subtitle": "Awakening · 5 Tiers",
+      "summary": "Lv.1: Execution Chain deals 25% more direct damage to enemies that cannot be pulled. → Lv.5: Execution Chain deals 55% more direct damage to enemies that cannot be pulled.",
+      "tags": [
+        "Unique Ability"
+      ],
+      "filterGroup": "Unique Ability",
+      "sources": [],
+      "slug": "unyielding-chain"
+    },
+    {
+      "name": "Returning Essence",
+      "emblem": {
+        "top": "S22",
+        "bottom": "AWK"
+      },
+      "badge": "Unique",
+      "subtitle": "Awakening · 5 Tiers",
+      "summary": "Lv.1: When your specter returns, restore 3% of your max HP. → Lv.5: When your specter returns, restore 7% of your max HP.",
+      "tags": [
+        "Unique Ability"
+      ],
+      "filterGroup": "Unique Ability",
+      "sources": [],
+      "slug": "returning-essence"
+    },
+    {
+      "name": "Anchored Guard",
+      "emblem": {
+        "top": "S23",
+        "bottom": "AWK"
+      },
+      "badge": "Unique",
+      "subtitle": "Awakening · 5 Tiers",
+      "summary": "Lv.1: While your specter is outside your body, take 15% less direct damage. → Lv.5: While your specter is outside your body, take 30% less direct damage.",
+      "tags": [
+        "Unique Ability"
+      ],
+      "filterGroup": "Unique Ability",
+      "sources": [],
+      "slug": "anchored-guard"
+    },
+    {
+      "name": "Opening Spear",
+      "emblem": {
+        "top": "S24",
+        "bottom": "AWK"
+      },
+      "badge": "Unique",
+      "subtitle": "Awakening · 5 Tiers",
+      "summary": "Lv.1: Celestial Arsenal: first spear damage +10%. → Lv.5: Celestial Arsenal: first spear damage +30%.",
+      "tags": [
+        "Unique Ability"
+      ],
+      "filterGroup": "Unique Ability",
+      "sources": [],
+      "slug": "opening-spear"
+    },
+    {
+      "name": "Shared Arsenal",
+      "emblem": {
+        "top": "S25",
+        "bottom": "AWK"
+      },
+      "badge": "Unique",
+      "subtitle": "Awakening · 5 Tiers",
+      "summary": "Lv.1: Extra spears follow the attack target of the ally who cast a skill. Extra spear damage +12%. → Lv.5: Extra spears follow the attack target of the ally who cast a skill. Extra spear damage +30%.",
+      "tags": [
+        "Unique Ability"
+      ],
+      "filterGroup": "Unique Ability",
+      "sources": [],
+      "slug": "shared-arsenal"
+    },
+    {
+      "name": "Focused Spear",
+      "emblem": {
+        "top": "S26",
+        "bottom": "AWK"
+      },
+      "badge": "Unique",
+      "subtitle": "Awakening · 5 Tiers",
+      "summary": "Lv.1: During Peerless Spear, basic attacks hit only 1 enemy for 160% ATK damage. → Lv.5: During Peerless Spear, basic attacks hit only 1 enemy for 220% ATK damage.",
+      "tags": [
+        "Unique Ability"
+      ],
+      "filterGroup": "Unique Ability",
+      "sources": [],
+      "slug": "focused-spear"
+    },
+    {
+      "name": "Unshaken Spear",
+      "emblem": {
+        "top": "S27",
+        "bottom": "AWK"
+      },
+      "badge": "Unique",
+      "subtitle": "Awakening · 5 Tiers",
+      "summary": "Lv.1: During Peerless Spear, resist knockback and take 8% less direct damage. → Lv.5: During Peerless Spear, resist knockback and take 20% less direct damage.",
+      "tags": [
+        "Unique Ability"
+      ],
+      "filterGroup": "Unique Ability",
+      "sources": [],
+      "slug": "unshaken-spear"
+    },
+    {
+      "name": "Front Guard",
+      "emblem": {
+        "top": "W01",
+        "bottom": "AWK"
+      },
+      "badge": "Passive",
+      "subtitle": "Awakening · 5 Tiers",
+      "summary": "Lv.1: Take 15% less damage from enemy projectiles coming from the front. → Lv.5: Take 30% less damage from enemy projectiles coming from the front.",
+      "tags": [
+        "Passive"
+      ],
+      "filterGroup": "Passive",
+      "sources": [],
+      "slug": "front-guard"
+    },
+    {
+      "name": "Riposte",
+      "emblem": {
+        "top": "W02",
+        "bottom": "AWK"
+      },
+      "badge": "Passive",
+      "subtitle": "Awakening · 5 Tiers",
+      "summary": "Lv.1: After taking an enemy hit, your next basic attack deals 5% more damage. → Lv.5: After taking an enemy hit, your next basic attack deals 14% more damage.",
+      "tags": [
+        "Passive"
+      ],
+      "filterGroup": "Passive",
+      "sources": [],
+      "slug": "riposte"
+    },
+    {
+      "name": "Rear Guard",
+      "emblem": {
+        "top": "W03",
+        "bottom": "AWK"
+      },
+      "badge": "Passive",
+      "subtitle": "Awakening · 5 Tiers",
+      "summary": "Lv.1: 1 ally right behind you takes 12% less projectile damage. → Lv.5: 1 ally right behind you takes 30% less projectile damage.",
+      "tags": [
+        "Passive"
+      ],
+      "filterGroup": "Passive",
+      "sources": [],
+      "slug": "rear-guard"
+    },
+    {
+      "name": "Breakout",
+      "emblem": {
+        "top": "W04",
+        "bottom": "AWK"
+      },
+      "badge": "Passive",
+      "subtitle": "Awakening · 5 Tiers",
+      "summary": "Lv.1: Deal 10% more basic attack damage while at least 2 enemies are beside you. → Lv.5: Deal 25% more basic attack damage while at least 2 enemies are beside you.",
+      "tags": [
+        "Passive"
+      ],
+      "filterGroup": "Passive",
+      "sources": [],
+      "slug": "breakout"
+    },
+    {
+      "name": "Single Focus",
+      "emblem": {
+        "top": "W05",
+        "bottom": "AWK"
+      },
+      "badge": "Passive",
+      "subtitle": "Awakening · 5 Tiers",
+      "summary": "Lv.1: When your basic attack hits only 1 enemy, basic attack damage +5%. → Lv.5: When your basic attack hits only 1 enemy, basic attack damage +14%.",
+      "tags": [
+        "Passive"
+      ],
+      "filterGroup": "Passive",
+      "sources": [],
+      "slug": "single-focus"
+    },
+    {
+      "name": "Bodyguard",
+      "emblem": {
+        "top": "W06",
+        "bottom": "AWK"
+      },
+      "badge": "Passive",
+      "subtitle": "Awakening · 5 Tiers",
+      "summary": "Lv.1: Take 12% of the damage meant for 1 ally right behind you. → Lv.5: Take 30% of the damage meant for 1 ally right behind you.",
+      "tags": [
+        "Passive"
+      ],
+      "filterGroup": "Passive",
+      "sources": [],
+      "slug": "bodyguard"
+    },
+    {
+      "name": "Counterblow",
+      "emblem": {
+        "top": "W09",
+        "bottom": "AWK"
+      },
+      "badge": "Passive",
+      "subtitle": "Awakening · 5 Tiers",
+      "summary": "Lv.1: When hit by an enemy attack, reflect 8% of the damage taken. → Lv.5: When hit by an enemy attack, reflect 20% of the damage taken.",
+      "tags": [
+        "Passive"
+      ],
+      "filterGroup": "Passive",
+      "sources": [],
+      "slug": "counterblow"
+    },
+    {
+      "name": "Rescue Shield",
+      "emblem": {
+        "top": "W10",
+        "bottom": "AWK"
+      },
+      "badge": "Passive",
+      "subtitle": "Awakening · 5 Tiers",
+      "summary": "Lv.1: Grant 1 ally beside you at 35% HP or lower a shield equal to 10% of their max HP. 1 use per battle. → Lv.5: Grant 1 ally beside you at 35% HP or lower a shield equal to 24% of their max HP. 1 use per battle.",
+      "tags": [
+        "Passive"
+      ],
+      "filterGroup": "Passive",
+      "sources": [],
+      "slug": "rescue-shield"
+    },
+    {
+      "name": "Crowd Guard",
+      "emblem": {
+        "top": "W11",
+        "bottom": "AWK"
+      },
+      "badge": "Passive",
+      "subtitle": "Awakening · 5 Tiers",
+      "summary": "Lv.1: Take 10% less damage while at least 2 enemies are beside you. → Lv.5: Take 24% less damage while at least 2 enemies are beside you.",
+      "tags": [
+        "Passive"
+      ],
+      "filterGroup": "Passive",
+      "sources": [],
+      "slug": "crowd-guard"
+    },
+    {
+      "name": "Finisher",
+      "emblem": {
+        "top": "W12",
+        "bottom": "AWK"
+      },
+      "badge": "Passive",
+      "subtitle": "Awakening · 5 Tiers",
+      "summary": "Lv.1: Deal 20% more basic attack damage to enemies at 30% HP or lower. → Lv.5: Deal 40% more basic attack damage to enemies at 30% HP or lower.",
+      "tags": [
+        "Passive"
+      ],
+      "filterGroup": "Passive",
+      "sources": [],
+      "slug": "finisher"
+    },
+    {
+      "name": "Guarding Shield",
+      "emblem": {
+        "top": "W13",
+        "bottom": "AWK"
+      },
+      "badge": "Unique",
+      "subtitle": "Awakening · 5 Tiers",
+      "summary": "Lv.1: While your defensive skill is active, 1 ally right behind you takes 10% less damage. → Lv.5: While your defensive skill is active, 1 ally right behind you takes 25% less damage.",
+      "tags": [
+        "Unique Ability"
+      ],
+      "filterGroup": "Unique Ability",
+      "sources": [],
+      "slug": "guarding-shield"
+    },
+    {
+      "name": "Wide Cleave",
+      "emblem": {
+        "top": "W14",
+        "bottom": "AWK"
+      },
+      "badge": "Unique",
+      "subtitle": "Awakening · 5 Tiers",
+      "summary": "Lv.1: Area attacks hit 1 additional enemy. Additional damage: 15% of your ATK. → Lv.5: Area attacks hit 1 additional enemy. Additional damage: 30% of your ATK.",
+      "tags": [
+        "Unique Ability"
+      ],
+      "filterGroup": "Unique Ability",
+      "sources": [],
+      "slug": "wide-cleave"
+    },
+    {
+      "name": "Wide Strike",
+      "emblem": {
+        "top": "W15",
+        "bottom": "AWK"
+      },
+      "badge": "Passive",
+      "subtitle": "Awakening · 5 Tiers",
+      "summary": "Lv.1: Basic attack area +12%. The target limit stays the same. → Lv.5: Basic attack area +30%. The target limit stays the same.",
+      "tags": [
+        "Passive"
+      ],
+      "filterGroup": "Passive",
+      "sources": [],
+      "slug": "wide-strike"
+    },
+    {
+      "name": "Spreading Fire",
+      "emblem": {
+        "top": "W16",
+        "bottom": "AWK"
+      },
+      "badge": "Unique",
+      "subtitle": "Awakening · 5 Tiers",
+      "summary": "Lv.1: Burns you inflict spread to 1 nearby enemy. Spread burn damage: 40% of the original. → Lv.5: Burns you inflict spread to 1 nearby enemy. Spread burn damage: 80% of the original.",
+      "tags": [
+        "Unique Ability"
+      ],
+      "filterGroup": "Unique Ability",
+      "sources": [],
+      "slug": "spreading-fire"
+    },
+    {
+      "name": "Guardbreaker",
+      "emblem": {
+        "top": "W17",
+        "bottom": "AWK"
+      },
+      "badge": "Passive",
+      "subtitle": "Awakening · 5 Tiers",
+      "summary": "Lv.1: Basic attacks ignore 40% of enemy defenses. → Lv.5: Basic attacks ignore 100% of enemy defenses.",
+      "tags": [
+        "Passive"
+      ],
+      "filterGroup": "Passive",
+      "sources": [],
+      "slug": "guardbreaker"
+    },
+    {
+      "name": "Covering Offense",
+      "emblem": {
+        "top": "W18",
+        "bottom": "AWK"
+      },
+      "badge": "Passive",
+      "subtitle": "Awakening · 5 Tiers",
+      "summary": "Lv.1: 1 ally right behind you: basic attack damage +6%. → Lv.5: 1 ally right behind you: basic attack damage +16%.",
+      "tags": [
+        "Passive"
+      ],
+      "filterGroup": "Passive",
+      "sources": [],
+      "slug": "covering-offense"
+    },
+    {
+      "name": "Wider Oath",
+      "emblem": {
+        "top": "W19",
+        "bottom": "AWK"
+      },
+      "badge": "Unique",
+      "subtitle": "Awakening · 5 Tiers",
+      "summary": "Lv.1: Guardian Oath protects 1 additional ally. Shared shield +5%. → Lv.5: Guardian Oath protects 1 additional ally. Shared shield +15%.",
+      "tags": [
+        "Unique Ability"
+      ],
+      "filterGroup": "Unique Ability",
+      "sources": [],
+      "slug": "wider-oath"
+    },
+    {
+      "name": "Deep Oath",
+      "emblem": {
+        "top": "W20",
+        "bottom": "AWK"
+      },
+      "badge": "Unique",
+      "subtitle": "Awakening · 5 Tiers",
+      "summary": "Lv.1: Guardian Oath: shared shield +10%. → Lv.5: Guardian Oath: shared shield +25%.",
+      "tags": [
+        "Unique Ability"
+      ],
+      "filterGroup": "Unique Ability",
+      "sources": [],
+      "slug": "deep-oath"
+    },
+    {
+      "name": "Blazing Blade",
+      "emblem": {
+        "top": "W21",
+        "bottom": "AWK"
+      },
+      "badge": "Unique",
+      "subtitle": "Awakening · 5 Tiers",
+      "summary": "Lv.1: Basic attacks burn their main target for 3 seconds. Burn damage: 5% ATK each second. → Lv.5: Basic attacks burn their main target for 3 seconds. Burn damage: 15% ATK each second.",
+      "tags": [
+        "Unique Ability"
+      ],
+      "filterGroup": "Unique Ability",
+      "sources": [],
+      "slug": "blazing-blade"
+    },
+    {
+      "name": "Fuel Burst",
+      "emblem": {
+        "top": "W22",
+        "bottom": "AWK"
+      },
+      "badge": "Unique",
+      "subtitle": "Awakening · 5 Tiers",
+      "summary": "Lv.1: Combustion Blast: direct damage +15%. → Lv.5: Combustion Blast: direct damage +40%.",
+      "tags": [
+        "Unique Ability"
+      ],
+      "filterGroup": "Unique Ability",
+      "sources": [],
+      "slug": "fuel-burst"
+    },
+    {
+      "name": "Frontline Collapse",
+      "emblem": {
+        "top": "W23",
+        "bottom": "AWK"
+      },
+      "badge": "Unique",
+      "subtitle": "Awakening · 5 Tiers",
+      "summary": "Lv.1: Arcane Collapse targets the nearest enemy. Pull area +10%. → Lv.5: Arcane Collapse targets the nearest enemy. Pull area +30%.",
+      "tags": [
+        "Unique Ability"
+      ],
+      "filterGroup": "Unique Ability",
+      "sources": [],
+      "slug": "frontline-collapse"
+    },
+    {
+      "name": "Core Rupture",
+      "emblem": {
+        "top": "W24",
+        "bottom": "AWK"
+      },
+      "badge": "Unique",
+      "subtitle": "Awakening · 5 Tiers",
+      "summary": "Lv.1: Arcane Collapse deals an extra 30% ATK damage to its central target. → Lv.5: Arcane Collapse deals an extra 80% ATK damage to its central target.",
+      "tags": [
+        "Unique Ability"
+      ],
+      "filterGroup": "Unique Ability",
+      "sources": [],
+      "slug": "core-rupture"
+    },
+    {
+      "name": "Shattering Armor",
+      "emblem": {
+        "top": "W25",
+        "bottom": "AWK"
+      },
+      "badge": "Unique",
+      "subtitle": "Awakening · 5 Tiers",
+      "summary": "Lv.1: When an enemy breaks your Ruin Tremor shield, deal 40% ATK damage to 1 enemy: the nearest. → Lv.5: When an enemy breaks your Ruin Tremor shield, deal 100% ATK damage to 1 enemy: the nearest.",
+      "tags": [
+        "Unique Ability"
+      ],
+      "filterGroup": "Unique Ability",
+      "sources": [],
+      "slug": "shattering-armor"
+    },
+    {
+      "name": "Tremor Shelter",
+      "emblem": {
+        "top": "W26",
+        "bottom": "AWK"
+      },
+      "badge": "Unique",
+      "subtitle": "Awakening · 5 Tiers",
+      "summary": "Lv.1: Using Ruin Tremor shields 1 ally beside you for 4% of your max HP. → Lv.5: Using Ruin Tremor shields 1 ally beside you for 10% of your max HP.",
+      "tags": [
+        "Unique Ability"
+      ],
+      "filterGroup": "Unique Ability",
+      "sources": [],
+      "slug": "tremor-shelter"
+    },
+    {
+      "name": "Twin Flash",
+      "emblem": {
+        "top": "W27",
+        "bottom": "AWK"
+      },
+      "badge": "Unique",
+      "subtitle": "Awakening · 5 Tiers",
+      "summary": "Lv.1: Flash Barrage strikes only 2 enemies. First: 340% ATK. Second: 150%. → Lv.5: Flash Barrage strikes only 2 enemies. First: 490% ATK. Second: 225%.",
+      "tags": [
+        "Unique Ability"
+      ],
+      "filterGroup": "Unique Ability",
+      "sources": [],
+      "slug": "twin-flash"
+    },
+    {
+      "name": "Gathered Afterimages",
+      "emblem": {
+        "top": "W28",
+        "bottom": "AWK"
+      },
+      "badge": "Unique",
+      "subtitle": "Awakening · 5 Tiers",
+      "summary": "Lv.1: If Flash Barrage lacks enough targets, add 20% of its unused slash power to the first slash. → Lv.5: If Flash Barrage lacks enough targets, add 50% of its unused slash power to the first slash.",
+      "tags": [
+        "Unique Ability"
+      ],
+      "filterGroup": "Unique Ability",
+      "sources": [],
+      "slug": "gathered-afterimages"
+    },
+    {
+      "name": "Stalwart Swords",
+      "emblem": {
+        "top": "W29",
+        "bottom": "AWK"
+      },
+      "badge": "Unique",
+      "subtitle": "Awakening · 5 Tiers",
+      "summary": "Lv.1: Each guardian sword fully blocks the first hit, then blocks 20% of a second hit before vanishing. → Lv.5: Each guardian sword fully blocks the first hit, then blocks 50% of a second hit before vanishing.",
+      "tags": [
+        "Unique Ability"
+      ],
+      "filterGroup": "Unique Ability",
+      "sources": [],
+      "slug": "stalwart-swords"
+    },
+    {
+      "name": "Wider Swordfall",
+      "emblem": {
+        "top": "W30",
+        "bottom": "AWK"
+      },
+      "badge": "Unique",
+      "subtitle": "Awakening · 5 Tiers",
+      "summary": "Lv.1: Place a guardian sword over 1 additional ally. Swords last 6 seconds. → Lv.5: Place a guardian sword over 1 additional ally. Swords last 8 seconds.",
+      "tags": [
+        "Unique Ability"
+      ],
+      "filterGroup": "Unique Ability",
+      "sources": [],
+      "slug": "wider-swordfall"
+    }
+  ]
+}

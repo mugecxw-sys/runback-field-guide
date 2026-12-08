@@ -1,0 +1,1020 @@
+{
+  "game": "slotbound",
+  "version": "1.0.4",
+  "hotfix": 2,
+  "steamBuild": "27012123",
+  "category": "items",
+  "label": "Items",
+  "totalCount": 63,
+  "count": 63,
+  "entities": [
+    {
+      "name": "Sturdy Fist",
+      "icon": "/images/games/slotbound/icons/png-b9ee795b6526f7e8b4708423.webp",
+      "badge": "Common",
+      "subtitle": "Cost 2 · Max Lv.3 · Initial Pool",
+      "summary": "All allies basic attack damage +6%. (Lv.1) Max: All allies basic attack damage +15%. (Lv.4)",
+      "tags": [
+        "Common",
+        "Initial Pool"
+      ],
+      "filterGroup": "Common",
+      "sources": [
+        "Initial Pool"
+      ],
+      "slug": "sturdy-fist"
+    },
+    {
+      "name": "Sturdy Shield",
+      "icon": "/images/games/slotbound/icons/png-c16bdeb680334c9d1681627c.webp",
+      "badge": "Common",
+      "subtitle": "Cost 2 · Max Lv.3 · Initial Pool",
+      "summary": "At battle start, all allies gain a shield equal to 8% of max HP. Lasts 5 seconds after the first hit. (Lv.1) Max: At battle start, all allies gain a shield equal to 20% of max HP. Lasts 5 seconds after the first hit. (Lv.4)",
+      "tags": [
+        "Common",
+        "Initial Pool"
+      ],
+      "filterGroup": "Common",
+      "sources": [
+        "Initial Pool"
+      ],
+      "slug": "sturdy-shield"
+    },
+    {
+      "name": "First Aid",
+      "icon": "/images/games/slotbound/icons/png-dc655267d46adba51bb2bb0d.webp",
+      "badge": "Common",
+      "subtitle": "Cost 2 · Max Lv.3 · Initial Pool",
+      "summary": "Once per battle, instantly heals the first ally to fall to 30% HP or less for 20% of max HP. (Lv.1) Max: Once per battle, instantly heals the first ally to fall to 30% HP or less for 44% of max HP. (Lv.4)",
+      "tags": [
+        "Common",
+        "Initial Pool"
+      ],
+      "filterGroup": "Common",
+      "sources": [
+        "Initial Pool"
+      ],
+      "slug": "first-aid"
+    },
+    {
+      "name": "Broken Shield",
+      "icon": "/images/games/slotbound/icons/png-6eb97bbd3116e987981ab3c7.webp",
+      "badge": "Common",
+      "subtitle": "Cost 2 · Max Lv.3 · Initial Pool",
+      "summary": "When an ally's shield breaks, one other ally with the lowest HP percentage gains a shield of 6% of max HP. (Lv.1) Max: When an ally's shield breaks, one other ally with the lowest HP percentage gains a shield of 15% of max HP. (Lv.4)",
+      "tags": [
+        "Common",
+        "Initial Pool"
+      ],
+      "filterGroup": "Common",
+      "sources": [
+        "Initial Pool"
+      ],
+      "slug": "broken-shield"
+    },
+    {
+      "name": "Hunter’s Lens",
+      "icon": "/images/games/slotbound/icons/png-92763c0854a3a2484c47c28c.webp",
+      "badge": "Common",
+      "subtitle": "Cost 2 · Max Lv.3 · Initial Pool",
+      "summary": "If a ranged basic attack's target dies while the projectile is in flight, it tracks another enemy and deals 20% bonus damage. (Lv.1) Max: If a ranged basic attack's target dies while the projectile is in flight, it tracks another enemy and deals 65% bonus damage. (Lv.4)",
+      "tags": [
+        "Common",
+        "Initial Pool"
+      ],
+      "filterGroup": "Common",
+      "sources": [
+        "Initial Pool"
+      ],
+      "slug": "hunters-lens"
+    },
+    {
+      "name": "Frontline Armor",
+      "icon": "/images/games/slotbound/icons/png-3994f6050ce65292acf0d86e.webp",
+      "badge": "Common",
+      "subtitle": "Cost 2 · Max Lv.3 · Initial Pool",
+      "summary": "The ally placed furthest forward takes 10% less damage. (Lv.1) Max: The ally placed furthest forward takes 25% less damage. (Lv.4)",
+      "tags": [
+        "Common",
+        "Initial Pool"
+      ],
+      "filterGroup": "Common",
+      "sources": [
+        "Initial Pool"
+      ],
+      "slug": "frontline-armor"
+    },
+    {
+      "name": "Dust Cloak",
+      "icon": "/images/games/slotbound/icons/png-ac557a9bfbc2829c0719b5e7.webp",
+      "badge": "Common",
+      "subtitle": "Cost 2 · Max Lv.3 · Unlockable",
+      "summary": "Each battle, ranged allies completely block the first enemy ranged basic attack that hits them. (Lv.1) Max: Each battle, ranged allies completely block the first 4 enemy ranged basic attacks that hit them. (Lv.4)",
+      "tags": [
+        "Common",
+        "Unlockable"
+      ],
+      "filterGroup": "Common",
+      "sources": [
+        "Unlockable"
+      ],
+      "slug": "dust-cloak"
+    },
+    {
+      "name": "Cursed Mushroom",
+      "icon": "/images/games/slotbound/icons/png-d93f61f4b9f0ff11de509d22.webp",
+      "badge": "Common",
+      "subtitle": "Cost 2 · Max Lv.3 · Stage all Unlock",
+      "summary": "When an enemy dies with poison, bleed, or burn, 60% of its remaining damage over time transfers to one nearby enemy. Max: When an enemy dies with poison, bleed, or burn, 120% of its remaining damage over time transfers to one nearby enemy.",
+      "tags": [
+        "Common",
+        "Stage all Unlock"
+      ],
+      "filterGroup": "Common",
+      "sources": [
+        "Stage all Unlock"
+      ],
+      "slug": "cursed-mushroom"
+    },
+    {
+      "name": "Vanguard Drum",
+      "icon": "/images/games/slotbound/icons/png-1e1dcc42cd305b6aded4845a.webp",
+      "badge": "Common",
+      "subtitle": "Cost 2 · Max Lv.3 · Initial Pool",
+      "summary": "The drum sounds on the first enemy kill. All allies' next basic attack deals 25% more damage. (Lv.1) Max: The drum sounds on the first enemy kill. All allies' next basic attack deals 70% more damage. (Lv.4)",
+      "tags": [
+        "Common",
+        "Initial Pool"
+      ],
+      "filterGroup": "Common",
+      "sources": [
+        "Initial Pool"
+      ],
+      "slug": "vanguard-drum"
+    },
+    {
+      "name": "Ankle Trap",
+      "icon": "/images/games/slotbound/icons/png-36ff7fc07b8f6c146b82e021.webp",
+      "badge": "Common",
+      "subtitle": "Cost 2 · Max Lv.3 · Initial Pool",
+      "summary": "The first basic attack to hit each moving enemy roots them for 0.8s. (Lv.1) Max: The first basic attack to hit each moving enemy roots them for 2s. (Lv.4)",
+      "tags": [
+        "Common",
+        "Initial Pool"
+      ],
+      "filterGroup": "Common",
+      "sources": [
+        "Initial Pool"
+      ],
+      "slug": "ankle-trap"
+    },
+    {
+      "name": "Healing Spring",
+      "icon": "/images/games/slotbound/icons/png-cf413453f887e16c007cc4b2.webp",
+      "badge": "Uncommon",
+      "subtitle": "Cost 4 · Max Lv.2 · Stage all Unlock",
+      "summary": "A spring rises in your camp. Allies standing in it recover 1.5% of max HP every second. (Lv.1) Max: A spring rises in your camp. Allies standing in it recover 3.5% of max HP every second. (Lv.3)",
+      "tags": [
+        "Uncommon",
+        "Stage all Unlock"
+      ],
+      "filterGroup": "Uncommon",
+      "sources": [
+        "Stage all Unlock"
+      ],
+      "slug": "healing-spring"
+    },
+    {
+      "name": "Gate Net",
+      "icon": "/images/games/slotbound/icons/png-20bfe50621d11f2a9c22e08e.webp",
+      "badge": "Uncommon",
+      "subtitle": "Cost 4 · Max Lv.2 · Initial Pool",
+      "summary": "Roots up to 2 enemies near the base for 2 seconds. Activates twice per battle. (Lv.1) Max: Roots up to 4 enemies near the base for 2 seconds. Activates twice per battle. (Lv.3)",
+      "tags": [
+        "Uncommon",
+        "Initial Pool"
+      ],
+      "filterGroup": "Uncommon",
+      "sources": [
+        "Initial Pool"
+      ],
+      "slug": "gate-net"
+    },
+    {
+      "name": "Oath Helm",
+      "icon": "/images/games/slotbound/icons/png-4bf5a4a5c03799e5da83179e.webp",
+      "badge": "Uncommon",
+      "subtitle": "Cost 4 · Max Lv.2 · Initial Pool",
+      "summary": "The first ally to fall survives as a statue for 1.5s, then recovers 15% of max HP. (Lv.1) Max: The first ally to fall survives as a statue for 2.5s, then recovers 29% of max HP. (Lv.3)",
+      "tags": [
+        "Uncommon",
+        "Initial Pool"
+      ],
+      "filterGroup": "Uncommon",
+      "sources": [
+        "Initial Pool"
+      ],
+      "slug": "oath-helm"
+    },
+    {
+      "name": "Scatter Scope",
+      "icon": "/images/games/slotbound/icons/png-c52869f0f62061872e7c981f.webp",
+      "badge": "Uncommon",
+      "subtitle": "Cost 4 · Max Lv.2 · Initial Pool",
+      "summary": "Ranged allies cycle through enemies. Basic attacks deal 15% more damage when switching targets. (Lv.1) Max: Ranged allies cycle through enemies. Basic attacks deal 35% more damage when switching targets. (Lv.3)",
+      "tags": [
+        "Uncommon",
+        "Initial Pool"
+      ],
+      "filterGroup": "Uncommon",
+      "sources": [
+        "Initial Pool"
+      ],
+      "slug": "scatter-scope"
+    },
+    {
+      "name": "Solitary Oath",
+      "icon": "/images/games/slotbound/icons/png-87ab421250cd7fc707733585.webp",
+      "badge": "Uncommon",
+      "subtitle": "Cost 4 · Max Lv.2 · Initial Pool",
+      "summary": "If you deploy 3 or fewer allies, each gains a shield equal to 20% of max HP. (Lv.1) Max: If you deploy 3 or fewer allies, each gains a shield equal to 40% of max HP. (Lv.3)",
+      "tags": [
+        "Uncommon",
+        "Initial Pool"
+      ],
+      "filterGroup": "Uncommon",
+      "sources": [
+        "Initial Pool"
+      ],
+      "slug": "solitary-oath"
+    },
+    {
+      "name": "Ricochet Stone",
+      "icon": "/images/games/slotbound/icons/png-2a24021a0592edcd75629565.webp",
+      "badge": "Uncommon",
+      "subtitle": "Cost 4 · Max Lv.2 · Stage all Unlock",
+      "summary": "On a kill, a ricochet stone flies at another enemy, dealing 50% of the excess damage. (Lv.1) Max: On a kill, a ricochet stone flies at another enemy, dealing 100% of the excess damage. (Lv.3)",
+      "tags": [
+        "Uncommon",
+        "Stage all Unlock"
+      ],
+      "filterGroup": "Uncommon",
+      "sources": [
+        "Stage all Unlock"
+      ],
+      "slug": "ricochet-stone"
+    },
+    {
+      "name": "Tense String",
+      "icon": "/images/games/slotbound/icons/png-e6e8e02e807fe5c3e248bd21.webp",
+      "badge": "Uncommon",
+      "subtitle": "Cost 4 · Max Lv.2 · Initial Pool",
+      "summary": "Ranged allies deal 45% more basic attack damage, but ASPD -25%. (Lv.1) Max: Ranged allies deal 85% more basic attack damage, but ASPD -25%. (Lv.3)",
+      "tags": [
+        "Uncommon",
+        "Initial Pool"
+      ],
+      "filterGroup": "Uncommon",
+      "sources": [
+        "Initial Pool"
+      ],
+      "slug": "tense-string"
+    },
+    {
+      "name": "Command Banner",
+      "icon": "/images/games/slotbound/icons/png-92770302d9cc52226b4dc23c.webp",
+      "badge": "Uncommon",
+      "subtitle": "Cost 4 · Max Lv.2 · Initial Pool",
+      "summary": "Every 6 seconds, all allies focus their attacks on the foremost enemy for 2 seconds. (Lv.1) Max: Every 6 seconds, all allies focus their attacks on the foremost enemy for 4 seconds. (Lv.3)",
+      "tags": [
+        "Uncommon",
+        "Initial Pool"
+      ],
+      "filterGroup": "Uncommon",
+      "sources": [
+        "Initial Pool"
+      ],
+      "slug": "command-banner"
+    },
+    {
+      "name": "Overflowing Chalice",
+      "icon": "/images/games/slotbound/icons/png-741d748149190a6fcdd101e4.webp",
+      "badge": "Rare",
+      "subtitle": "Cost 7 · Max Lv.1 · Stage all Unlock",
+      "summary": "75% of an ally's overflowing healing stays as a shield. It lasts 5 seconds and stacks up to 15% of max HP, but doesn't build for 2 seconds after taking damage. Max: 100% of an ally's overflowing healing stays as a shield. It lasts 5 seconds and stacks up to 15% of max HP, but doesn't build for 2 seconds after taking damage. (Lv.2)",
+      "tags": [
+        "Rare",
+        "Stage all Unlock"
+      ],
+      "filterGroup": "Rare",
+      "sources": [
+        "Stage all Unlock"
+      ],
+      "slug": "overflowing-chalice"
+    },
+    {
+      "name": "Guardian Totem",
+      "icon": "/images/games/slotbound/icons/png-f5138d2122b7912d5d10043f.webp",
+      "badge": "Rare",
+      "subtitle": "Cost 7 · Max Lv.1 · Stage all Unlock",
+      "summary": "A Guardian Totem stands before the base. Enemies touching its line take 80% of the highest ally ATK as damage every 2 seconds. Max: A Guardian Totem stands before the base. Enemies touching its line take 120% of the highest ally ATK as damage every 2 seconds. (Lv.2)",
+      "tags": [
+        "Rare",
+        "Stage all Unlock"
+      ],
+      "filterGroup": "Rare",
+      "sources": [
+        "Stage all Unlock"
+      ],
+      "slug": "guardian-totem"
+    },
+    {
+      "name": "Tunnel",
+      "icon": "/images/games/slotbound/icons/png-ffd8ddcb33316910cac70bc5.webp",
+      "badge": "Rare",
+      "subtitle": "Cost 7 · Max Lv.1 · Stage all Unlock",
+      "summary": "At battle start, the rearmost melee ally burrows and pops out behind the rearmost enemy 2 s later. Its first attack after that deals +80% damage. Max: At battle start, the rearmost melee ally burrows and pops out behind the rearmost enemy 2 s later. Its first attack after that deals +120% damage. (Lv.2)",
+      "tags": [
+        "Rare",
+        "Stage all Unlock"
+      ],
+      "filterGroup": "Rare",
+      "sources": [
+        "Stage all Unlock"
+      ],
+      "slug": "tunnel"
+    },
+    {
+      "name": "Reaper’s Hourglass",
+      "icon": "/images/games/slotbound/icons/png-8bfbcb921509601ea38cdaa4.webp",
+      "badge": "Rare",
+      "subtitle": "Cost 7 · Max Lv.1 · Stage all Unlock",
+      "summary": "Killing an enemy with a skill refunds 30% of that skill’s cooldown. Triggers once every 8 seconds per unit. Max: Killing an enemy with a skill refunds 45% of that skill’s cooldown. Triggers once every 8 seconds per unit. (Lv.2)",
+      "tags": [
+        "Rare",
+        "Stage all Unlock"
+      ],
+      "filterGroup": "Rare",
+      "sources": [
+        "Stage all Unlock"
+      ],
+      "slug": "reapers-hourglass"
+    },
+    {
+      "name": "Guardian Blades",
+      "icon": "/images/games/slotbound/icons/png-386c2cf87dbdc385c745058c.webp",
+      "badge": "Rare",
+      "subtitle": "Cost 7 · Max Lv.1 · Initial Pool",
+      "summary": "Two guardian blades float behind the ally with the highest LV and slash nearby enemies. Max: Two guardian blades float behind the ally with the highest LV and slash nearby enemies. Blade damage +50%. (Lv.2)",
+      "tags": [
+        "Rare",
+        "Initial Pool"
+      ],
+      "filterGroup": "Rare",
+      "sources": [
+        "Initial Pool"
+      ],
+      "slug": "guardian-blades"
+    },
+    {
+      "name": "Wooden Watchtower",
+      "icon": "/images/games/slotbound/icons/png-65955c884082457294c79d21.webp",
+      "badge": "Rare",
+      "subtitle": "Cost 7 · Max Lv.1 · Initial Pool",
+      "summary": "Place 1 ranged ally in a watchtower. Range +100. Enemies target the tower last. Max: Place 1 ranged ally in a watchtower. Range +150. Enemies target the tower last. (Lv.2)",
+      "tags": [
+        "Rare",
+        "Initial Pool"
+      ],
+      "filterGroup": "Rare",
+      "sources": [
+        "Initial Pool"
+      ],
+      "slug": "wooden-watchtower"
+    },
+    {
+      "name": "Magic Circle",
+      "icon": "/images/games/slotbound/icons/png-54317ffa3dcfcfa5bc26c5c9.webp",
+      "badge": "Uncommon",
+      "subtitle": "Cost 4 · Max Lv.2 · Stage all Unlock",
+      "summary": "A magic circle is drawn on your side of the field. Mages standing on it get -20% skill cooldown but take +10% damage. (Lv.1) Max: A magic circle is drawn on your side of the field. Mages standing on it get -40% skill cooldown but take +10% damage. (Lv.3)",
+      "tags": [
+        "Uncommon",
+        "Stage all Unlock"
+      ],
+      "filterGroup": "Uncommon",
+      "sources": [
+        "Stage all Unlock"
+      ],
+      "slug": "magic-circle"
+    },
+    {
+      "name": "Burning Heart",
+      "icon": "/images/games/slotbound/icons/png-57295ffc97779df47aa535e2.webp",
+      "badge": "Legendary",
+      "subtitle": "Cost 10 · Max Lv.1 · Stage all Unlock",
+      "summary": "Allies' basic attacks deal 50% more damage, but their max HP is -20%. Max: Allies' basic attacks deal 60% more damage, but their max HP is -20%. (Lv.2)",
+      "tags": [
+        "Legendary",
+        "Stage all Unlock"
+      ],
+      "filterGroup": "Legendary",
+      "sources": [
+        "Stage all Unlock"
+      ],
+      "slug": "burning-heart"
+    },
+    {
+      "name": "Peddler’s Pack",
+      "icon": "/images/games/slotbound/icons/png-83150bb1357500256c22bc3a.webp",
+      "badge": "Legendary",
+      "subtitle": "Cost 10 · Max Lv.1 · Stage all Unlock",
+      "summary": "At the start of each battle, 2 random items you don't own come out of the pack. They work at Lv.1 for that battle only. Max: At the start of each battle, 3 random items you don't own come out of the pack. They work at Lv.1 for that battle only. (Lv.2)",
+      "tags": [
+        "Legendary",
+        "Stage all Unlock"
+      ],
+      "filterGroup": "Legendary",
+      "sources": [
+        "Stage all Unlock"
+      ],
+      "slug": "peddlers-pack"
+    },
+    {
+      "name": "Necklace of Unity",
+      "icon": "/images/games/slotbound/icons/png-86b3cb6d212486f71627894a.webp",
+      "badge": "Legendary",
+      "subtitle": "Cost 10 · Max Lv.1 · Initial Pool",
+      "summary": "Enemies take more damage as more distinct allied classes attack them: 2 classes +8% / 3 classes +16% / 4 or more classes +24%. Max: Enemies take more damage as more distinct allied classes attack them: 2 classes +12% / 3 classes +24% / 4 or more classes +36%. (Lv.2)",
+      "tags": [
+        "Legendary",
+        "Initial Pool"
+      ],
+      "filterGroup": "Legendary",
+      "sources": [
+        "Initial Pool"
+      ],
+      "slug": "necklace-of-unity"
+    },
+    {
+      "name": "Rockfall",
+      "icon": "/images/games/slotbound/icons/png-c393ce2f3db70f9c2e3d8c5f.webp",
+      "badge": "Common",
+      "subtitle": "Cost 2 · Max Lv.3 · Initial Pool",
+      "summary": "If there are at least 4 enemies, the 1 rearmost enemy appears 2 seconds later. (Lv.1) Max: If there are at least 4 enemies, the 4 rearmost enemies appear 2 seconds later. (Lv.4)",
+      "tags": [
+        "Common",
+        "Initial Pool"
+      ],
+      "filterGroup": "Common",
+      "sources": [
+        "Initial Pool"
+      ],
+      "slug": "rockfall"
+    },
+    {
+      "name": "Escape Cloak",
+      "icon": "/images/games/slotbound/icons/png-19f54f12417248b311dff40d.webp",
+      "badge": "Common",
+      "subtitle": "Cost 2 · Max Lv.3 · Initial Pool",
+      "summary": "The first time each ally falls to 30% HP or lower, they retreat toward the base and gain a shield equal to 8% of their maximum HP. (Lv.1) Max: The first time each ally falls to 30% HP or lower, they retreat toward the base and gain a shield equal to 20% of their maximum HP. (Lv.4)",
+      "tags": [
+        "Common",
+        "Initial Pool"
+      ],
+      "filterGroup": "Common",
+      "sources": [
+        "Initial Pool"
+      ],
+      "slug": "escape-cloak"
+    },
+    {
+      "name": "Decoy Dummy",
+      "icon": "/images/games/slotbound/icons/png-3e257f05b37ecea68ec4b17b.webp",
+      "badge": "Uncommon",
+      "subtitle": "Cost 4 · Max Lv.2 · Initial Pool",
+      "summary": "Place a decoy dummy on the front line at the start of battle. Enemies prioritize attacking it. The first hit it takes alerts all allies to enemies. (Lv.1) Max: Place a decoy dummy on the front line at the start of battle. Enemies prioritize attacking it. The first hit it takes alerts all allies to enemies. (Lv.3)",
+      "tags": [
+        "Uncommon",
+        "Initial Pool"
+      ],
+      "filterGroup": "Uncommon",
+      "sources": [
+        "Initial Pool"
+      ],
+      "slug": "decoy-dummy"
+    },
+    {
+      "name": "Branching Bloom",
+      "icon": "/images/games/slotbound/icons/png-2c702c19f321062758420fe0.webp",
+      "badge": "Uncommon",
+      "subtitle": "Cost 4 · Max Lv.2 · Initial Pool",
+      "summary": "Allied attack skills that can hit at least 2 enemies hit 1 additional enemy for 50% damage. (Lv.1) Max: Allied attack skills that can hit at least 2 enemies hit 1 additional enemy for 100% damage. (Lv.3)",
+      "tags": [
+        "Uncommon",
+        "Initial Pool"
+      ],
+      "filterGroup": "Uncommon",
+      "sources": [
+        "Initial Pool"
+      ],
+      "slug": "branching-bloom"
+    },
+    {
+      "name": "Hunting Mask",
+      "icon": "/images/games/slotbound/icons/png-1ed639086e839a10ed85a509.webp",
+      "badge": "Rare",
+      "subtitle": "Cost 7 · Max Lv.1 · Initial Pool",
+      "summary": "The ally with the highest ATK prioritizes the enemy with the highest max HP within range and deals 25% more damage to it. (Lv.1) Max: The ally with the highest ATK prioritizes the enemy with the highest max HP within range and deals 40% more damage to it. (Lv.2)",
+      "tags": [
+        "Rare",
+        "Initial Pool"
+      ],
+      "filterGroup": "Rare",
+      "sources": [
+        "Initial Pool"
+      ],
+      "slug": "hunting-mask"
+    },
+    {
+      "name": "Guardian Golem",
+      "icon": "/images/games/slotbound/icons/png-6ccaaf12167ef3f8d53fe7e4.webp",
+      "badge": "Legendary",
+      "subtitle": "Cost 10 · Max Lv.1 · Initial Pool",
+      "summary": "Adds 1 stone golem to the battlefield. When an ally is healed, the golem also recovers 30% of the HP restored. (Lv.1) Max: Adds 1 stone golem to the battlefield. When an ally is healed, the golem also recovers 50% of the HP restored. (Lv.2)",
+      "tags": [
+        "Legendary",
+        "Initial Pool"
+      ],
+      "filterGroup": "Legendary",
+      "sources": [
+        "Initial Pool"
+      ],
+      "slug": "guardian-golem"
+    },
+    {
+      "name": "Pursuit Wedge",
+      "icon": "/images/games/slotbound/icons/png-129caa1511f25c7c2906c336.webp",
+      "badge": "Common",
+      "subtitle": "Cost 2 · Max Lv.3 · Initial Pool",
+      "summary": "Gain ASPD +15% while attacking enemies that ignore allies and head for the base. (Lv.1) Max: Gain ASPD +45% while attacking enemies that ignore allies and head for the base. (Lv.4)",
+      "tags": [
+        "Common",
+        "Initial Pool"
+      ],
+      "filterGroup": "Common",
+      "sources": [
+        "Initial Pool"
+      ],
+      "slug": "pursuit-wedge"
+    },
+    {
+      "name": "Spitecap",
+      "icon": "/images/games/slotbound/icons/png-be44fbc50533b820dc14718b.webp",
+      "badge": "Common",
+      "subtitle": "Cost 2 · Max Lv.3 · Initial Pool",
+      "summary": "When an ally receives a debuff, their next basic attack deals 20% more damage. (Lv.1) Max: When an ally receives a debuff, their next basic attack deals 50% more damage. (Lv.4)",
+      "tags": [
+        "Common",
+        "Initial Pool"
+      ],
+      "filterGroup": "Common",
+      "sources": [
+        "Initial Pool"
+      ],
+      "slug": "spitecap"
+    },
+    {
+      "name": "Crossfire Flare",
+      "icon": "/images/games/slotbound/icons/png-93b378f0ebe5bc4d966631ff.webp",
+      "badge": "Uncommon",
+      "subtitle": "Cost 4 · Max Lv.2 · Initial Pool",
+      "summary": "When a melee ally kills an enemy, the ranged ally with the highest ATK immediately attacks. Ranged kills trigger the reverse. Triggers once every 4s. (Lv.1) Max: When a melee ally kills an enemy, the ranged ally with the highest ATK immediately attacks. Ranged kills trigger the reverse. Triggers once every 2s. (Lv.3)",
+      "tags": [
+        "Uncommon",
+        "Initial Pool"
+      ],
+      "filterGroup": "Uncommon",
+      "sources": [
+        "Initial Pool"
+      ],
+      "slug": "crossfire-flare"
+    },
+    {
+      "name": "Eye of Confusion",
+      "icon": "/images/games/slotbound/icons/png-9e9b49e793b9692ac7060c52.webp",
+      "badge": "Uncommon",
+      "subtitle": "Cost 4 · Max Lv.2 · Initial Pool",
+      "summary": "Enemy ranged basic attacks also deal 15% of the shooter's ATK to the first other enemy crossed along their path. The original target is still hit normally. (Lv.1) Max: Enemy ranged basic attacks also deal 35% of the shooter's ATK to the first other enemy crossed along their path. The original target is still hit normally. (Lv.3)",
+      "tags": [
+        "Uncommon",
+        "Initial Pool"
+      ],
+      "filterGroup": "Uncommon",
+      "sources": [
+        "Initial Pool"
+      ],
+      "slug": "eye-of-confusion"
+    },
+    {
+      "name": "Antidote Fruit",
+      "icon": "/images/games/slotbound/icons/png-7346828ad7f082418d60e133.webp",
+      "badge": "Rare",
+      "subtitle": "Cost 7 · Max Lv.1 · Initial Pool",
+      "summary": "Immediately removes poison and stat reductions when an ally receives them. Triggers once every 8 seconds per ally. (Lv.1) Max: Immediately removes poison and stat reductions when an ally receives them. Triggers once every 5 seconds per ally. (Lv.2)",
+      "tags": [
+        "Rare",
+        "Initial Pool"
+      ],
+      "filterGroup": "Rare",
+      "sources": [
+        "Initial Pool"
+      ],
+      "slug": "antidote-fruit"
+    },
+    {
+      "name": "Retaliation Sigil",
+      "icon": "/images/games/slotbound/icons/png-122c51973309a8d0dd6e26fe.webp",
+      "badge": "Legendary",
+      "subtitle": "Cost 10 · Max Lv.1 · Initial Pool",
+      "summary": "When an enemy uses a skill, the ally with the highest base ATK who has an active skill casts it once more without changing its cooldown. Triggers once every 8s. (Lv.1) Max: When an enemy uses a skill, the ally with the highest base ATK who has an active skill casts it once more without changing its cooldown. Triggers once every 5s. (Lv.2)",
+      "tags": [
+        "Legendary",
+        "Initial Pool"
+      ],
+      "filterGroup": "Legendary",
+      "sources": [
+        "Initial Pool"
+      ],
+      "slug": "retaliation-sigil"
+    },
+    {
+      "name": "Rusty Blade",
+      "icon": "/images/games/slotbound/icons/png-6d2df8c93473453ad71b7103.webp",
+      "badge": "Common",
+      "subtitle": "Cost 2 · Max Lv.3 · Initial Pool",
+      "summary": "A melee ally's first cut on an enemy opens a wound: it bleeds for 20% of that ally's ATK every second for 3 s. Once per enemy. (Lv.1) Max: A melee ally's first cut on an enemy opens a wound: it bleeds for 50% of that ally's ATK every second for 3 s. Once per enemy. (Lv.4)",
+      "tags": [
+        "Common",
+        "Initial Pool"
+      ],
+      "filterGroup": "Common",
+      "sources": [
+        "Initial Pool"
+      ],
+      "slug": "rusty-blade"
+    },
+    {
+      "name": "Spiked Buckler",
+      "icon": "/images/games/slotbound/icons/png-9ab594faa6e99334e95ec3d3.webp",
+      "badge": "Uncommon",
+      "subtitle": "Cost 4 · Max Lv.2 · Initial Pool",
+      "summary": "Melee allies' basic attacks deal 8% more damage, and the enemy hit receives 30% less healing for 3 s. (Lv.1) Max: Melee allies' basic attacks deal 16% more damage, and the enemy hit receives 70% less healing for 3 s. (Lv.3)",
+      "tags": [
+        "Uncommon",
+        "Initial Pool"
+      ],
+      "filterGroup": "Uncommon",
+      "sources": [
+        "Initial Pool"
+      ],
+      "slug": "spiked-buckler"
+    },
+    {
+      "name": "Broken Piper Mask",
+      "icon": "/images/games/slotbound/icons/png-0dc1ccec42347ca3e2a23e83.webp",
+      "badge": "Rare",
+      "subtitle": "Cost 7 · Max Lv.1 · Initial Pool",
+      "summary": "The ally with the highest ATK gains 20% max HP. Its first charm, fear or petrification breaks the mask and is removed. Max: The ally with the highest ATK gains 30% max HP. Its first charm, fear or petrification breaks the mask and is removed. (Lv.2)",
+      "tags": [
+        "Rare",
+        "Initial Pool"
+      ],
+      "filterGroup": "Rare",
+      "sources": [
+        "Initial Pool"
+      ],
+      "slug": "broken-piper-mask"
+    },
+    {
+      "name": "Wasteland Camel",
+      "icon": "/images/games/slotbound/icons/png-0c348521fdbce89a42808887.webp",
+      "badge": "Legendary",
+      "subtitle": "Cost 10 · Max Lv.1 · Initial Pool",
+      "summary": "A camel appears on the battlefield. The ally riding it gets Move Speed +60% and ATK +25%. The camel takes hits first; when it falls, the rider dismounts and fights on. Max: A camel appears on the battlefield. The ally riding it gets Move Speed +60% and ATK +35%. The camel takes hits first; when it falls, the rider dismounts and fights on. (Lv.2)",
+      "tags": [
+        "Legendary",
+        "Initial Pool"
+      ],
+      "filterGroup": "Legendary",
+      "sources": [
+        "Initial Pool"
+      ],
+      "slug": "wasteland-camel"
+    },
+    {
+      "name": "Hardening Powder",
+      "icon": "/images/games/slotbound/icons/png-0b7c212e782c5edb047ba10a.webp",
+      "badge": "Common",
+      "subtitle": "Cost 2 · Max Lv.3 · Initial Pool",
+      "summary": "A marsh an ally steps in hardens for 4 s and no longer reduces Move Speed or ASPD. Once per marsh per battle. (Lv.1) Max: A marsh an ally steps in hardens for 10 s and no longer reduces Move Speed or ASPD. Once per marsh per battle. (Lv.4)",
+      "tags": [
+        "Common",
+        "Initial Pool"
+      ],
+      "filterGroup": "Common",
+      "sources": [
+        "Initial Pool"
+      ],
+      "slug": "hardening-powder"
+    },
+    {
+      "name": "Mud Armor",
+      "icon": "/images/games/slotbound/icons/png-e4fdd0b500adc899111c8428.webp",
+      "badge": "Common",
+      "subtitle": "Cost 2 · Max Lv.3 · Initial Pool",
+      "summary": "Allies standing in a marsh take 15% less damage. (Lv.1) Max: Allies standing in a marsh take 30% less damage. (Lv.4)",
+      "tags": [
+        "Common",
+        "Initial Pool"
+      ],
+      "filterGroup": "Common",
+      "sources": [
+        "Initial Pool"
+      ],
+      "slug": "mud-armor"
+    },
+    {
+      "name": "Ancient Boomerang",
+      "icon": "/images/games/slotbound/icons/png-8dca2562b02836684dff6b6c.webp",
+      "badge": "Uncommon",
+      "subtitle": "Cost 4 · Max Lv.2 · Initial Pool",
+      "summary": "Every 5th basic attack of a ranged ally also throws a boomerang that deals 50% of the ally's ATK to every enemy on its way to the target and back. (Lv.1) Max: Every 5th basic attack of a ranged ally also throws a boomerang that deals 110% of the ally's ATK to every enemy on its way to the target and back. (Lv.3)",
+      "tags": [
+        "Uncommon",
+        "Initial Pool"
+      ],
+      "filterGroup": "Uncommon",
+      "sources": [
+        "Initial Pool"
+      ],
+      "slug": "ancient-boomerang"
+    },
+    {
+      "name": "Drowned Scepter",
+      "icon": "/images/games/slotbound/icons/png-bfcd1c93c356af53dc14cf37.webp",
+      "badge": "Legendary",
+      "subtitle": "Cost 10 · Max Lv.1 · Initial Pool",
+      "summary": "When an ally in a marsh uses a skill, 2 enemies in that marsh sink into the mud and stop for 1 s. Once every 8 s for the whole squad. Bosses never sink. Max: When an ally in a marsh uses a skill, 2 enemies in that marsh sink into the mud and stop for 1.5 s. Once every 8 s for the whole squad. Bosses never sink. (Lv.2)",
+      "tags": [
+        "Legendary",
+        "Initial Pool"
+      ],
+      "filterGroup": "Legendary",
+      "sources": [
+        "Initial Pool"
+      ],
+      "slug": "drowned-scepter"
+    },
+    {
+      "name": "Brimstone Gust",
+      "icon": "/images/games/slotbound/icons/png-be112aeb724c9c936cc6a30b.webp",
+      "badge": "Uncommon",
+      "subtitle": "Cost 4 · Max Lv.2 · Initial Pool",
+      "summary": "When an enemy first drops to 30% HP or less, a brimstone gust pushes it back 40. Bosses are never pushed. (Lv.1) Max: When an enemy first drops to 50% HP or less, a brimstone gust pushes it back 40. Bosses are never pushed. (Lv.3)",
+      "tags": [
+        "Uncommon",
+        "Initial Pool"
+      ],
+      "filterGroup": "Uncommon",
+      "sources": [
+        "Initial Pool"
+      ],
+      "slug": "brimstone-gust"
+    },
+    {
+      "name": "Demon Pact",
+      "icon": "/images/games/slotbound/icons/png-8d1516256ffd34f92bc03b94.webp",
+      "badge": "Uncommon",
+      "subtitle": "Cost 4 · Max Lv.2 · Initial Pool",
+      "summary": "The 2 allies with an active skill and the highest ATK start with their first skill ready. In return, each pays 15% of their current HP when first using it. (Lv.1) Max: The 2 allies with an active skill and the highest ATK start with their first skill ready. In return, each pays 5% of their current HP when first using it. (Lv.3)",
+      "tags": [
+        "Uncommon",
+        "Initial Pool"
+      ],
+      "filterGroup": "Uncommon",
+      "sources": [
+        "Initial Pool"
+      ],
+      "slug": "demon-pact"
+    },
+    {
+      "name": "Blast Shield",
+      "icon": "/images/games/slotbound/icons/png-7f0dabb333379c328326ace5.webp",
+      "badge": "Legendary",
+      "subtitle": "Cost 10 · Max Lv.1 · Initial Pool",
+      "summary": "Enemy self-destructs deal 25% less damage to allies and 25% more to other enemies. Max: Enemy self-destructs deal 35% less damage to allies and 35% more to other enemies. (Lv.2)",
+      "tags": [
+        "Legendary",
+        "Initial Pool"
+      ],
+      "filterGroup": "Legendary",
+      "sources": [
+        "Initial Pool"
+      ],
+      "slug": "blast-shield"
+    },
+    {
+      "name": "Magnet Boots",
+      "icon": "/images/games/slotbound/icons/png-352a5da555bab8e0c5c415bc.webp",
+      "badge": "Common",
+      "subtitle": "Cost 2 · Max Lv.3 · Initial Pool",
+      "summary": "Allies knocked back or thrown by enemies travel 40% less distance. (Lv.1) Max: Allies knocked back or thrown by enemies travel 90% less distance. (Lv.4)",
+      "tags": [
+        "Common",
+        "Initial Pool"
+      ],
+      "filterGroup": "Common",
+      "sources": [
+        "Initial Pool"
+      ],
+      "slug": "magnet-boots"
+    },
+    {
+      "name": "Gale Sword",
+      "icon": "/images/games/slotbound/icons/png-2838d4baef6b461f37da3825.webp",
+      "badge": "Uncommon",
+      "subtitle": "Cost 4 · Max Lv.2 · Initial Pool",
+      "summary": "A melee ally with no enemy close enough to strike sends a spatial slash at a distant enemy every 4 s for 90% of its ATK. It can also hit the opposite lane. (Lv.1) Max: A melee ally with no enemy close enough to strike sends a spatial slash at a distant enemy every 4 s for 190% of its ATK. It can also hit the opposite lane. (Lv.3)",
+      "tags": [
+        "Uncommon",
+        "Initial Pool"
+      ],
+      "filterGroup": "Uncommon",
+      "sources": [
+        "Initial Pool"
+      ],
+      "slug": "gale-sword"
+    },
+    {
+      "name": "Dark Hood",
+      "icon": "/images/games/slotbound/icons/png-52b7f647234a00368f1ea351.webp",
+      "badge": "Rare",
+      "subtitle": "Cost 7 · Max Lv.1 · Initial Pool",
+      "summary": "When one lane is cleared of enemies, up to 2 melee allies there cross to the opposite lane 1 s later. Once per battle. Max: When one lane is cleared of enemies, up to 3 melee allies there cross to the opposite lane 1 s later. Once per battle. (Lv.2)",
+      "tags": [
+        "Rare",
+        "Initial Pool"
+      ],
+      "filterGroup": "Rare",
+      "sources": [
+        "Initial Pool"
+      ],
+      "slug": "dark-hood"
+    },
+    {
+      "name": "Rift Star",
+      "icon": "/images/games/slotbound/icons/png-424535be12866af05e4fb44e.webp",
+      "badge": "Legendary",
+      "subtitle": "Cost 10 · Max Lv.1 · Initial Pool",
+      "summary": "Enemy attacks from the opposite lane deal 25% less damage to allies, and allies deal 25% more damage to enemies in the opposite lane. Max: Enemy attacks from the opposite lane deal 35% less damage to allies, and allies deal 35% more damage to enemies in the opposite lane. (Lv.2)",
+      "tags": [
+        "Legendary",
+        "Initial Pool"
+      ],
+      "filterGroup": "Legendary",
+      "sources": [
+        "Initial Pool"
+      ],
+      "slug": "rift-star"
+    },
+    {
+      "name": "Warrior Manual",
+      "icon": "/images/games/slotbound/icons/png-011366e935342fa149ded2e2.webp",
+      "badge": "Common",
+      "subtitle": "Cost 3 · Max Lv.3 · Initial Pool",
+      "summary": "Warriors HP +6%. (Lv.1) Max: Warriors HP +24%. (Lv.4)",
+      "tags": [
+        "Common",
+        "Initial Pool"
+      ],
+      "filterGroup": "Common",
+      "sources": [
+        "Initial Pool"
+      ],
+      "slug": "warrior-manual"
+    },
+    {
+      "name": "Archer Manual",
+      "icon": "/images/games/slotbound/icons/png-be12204d91f8515603edb0f6.webp",
+      "badge": "Common",
+      "subtitle": "Cost 3 · Max Lv.3 · Initial Pool",
+      "summary": "Archers ASPD +5%. (Lv.1) Max: Archers ASPD +20%. (Lv.4)",
+      "tags": [
+        "Common",
+        "Initial Pool"
+      ],
+      "filterGroup": "Common",
+      "sources": [
+        "Initial Pool"
+      ],
+      "slug": "archer-manual"
+    },
+    {
+      "name": "Spearman Manual",
+      "icon": "/images/games/slotbound/icons/png-ec3cb4e4c9d2f15aa88c30c2.webp",
+      "badge": "Common",
+      "subtitle": "Cost 3 · Max Lv.3 · Initial Pool",
+      "summary": "Spearmen ATK +6%. (Lv.1) Max: Spearmen ATK +24%. (Lv.4)",
+      "tags": [
+        "Common",
+        "Initial Pool"
+      ],
+      "filterGroup": "Common",
+      "sources": [
+        "Initial Pool"
+      ],
+      "slug": "spearman-manual"
+    },
+    {
+      "name": "Mage Manual",
+      "icon": "/images/games/slotbound/icons/png-4080f12087b6eac565bb78c5.webp",
+      "badge": "Common",
+      "subtitle": "Cost 3 · Max Lv.3 · Initial Pool",
+      "summary": "Mages ATK +5% and ASPD +4%. (Lv.1) Max: Mages ATK +20% and ASPD +16%. (Lv.4)",
+      "tags": [
+        "Common",
+        "Initial Pool"
+      ],
+      "filterGroup": "Common",
+      "sources": [
+        "Initial Pool"
+      ],
+      "slug": "mage-manual"
+    },
+    {
+      "name": "Cavalry Manual",
+      "icon": "/images/games/slotbound/icons/png-bf793aecbe2b977419c2e59a.webp",
+      "badge": "Common",
+      "subtitle": "Cost 3 · Max Lv.3 · Initial Pool",
+      "summary": "Cavalry HP and ATK +4%. (Lv.1) Max: Cavalry HP and ATK +16%. (Lv.4)",
+      "tags": [
+        "Common",
+        "Initial Pool"
+      ],
+      "filterGroup": "Common",
+      "sources": [
+        "Initial Pool"
+      ],
+      "slug": "cavalry-manual"
+    },
+    {
+      "name": "Duelist Manual",
+      "icon": "/images/games/slotbound/icons/png-1c70eda42f88e4d491dfc9cb.webp",
+      "badge": "Common",
+      "subtitle": "Cost 3 · Max Lv.3 · Initial Pool",
+      "summary": "Duelists ATK +6%. (Lv.1) Max: Duelists ATK +24%. (Lv.4)",
+      "tags": [
+        "Common",
+        "Initial Pool"
+      ],
+      "filterGroup": "Common",
+      "sources": [
+        "Initial Pool"
+      ],
+      "slug": "duelist-manual"
+    },
+    {
+      "name": "Shield Manual",
+      "icon": "/images/games/slotbound/icons/png-8226bde9e85127d5a12d44f5.webp",
+      "badge": "Uncommon",
+      "subtitle": "Cost 4 · Max Lv.2 · Unlockable",
+      "summary": "After their first engagement, warriors take 10% less damage for 6s. (Lv.1) Max: After their first engagement, warriors take 26% less damage for 6s. (Lv.3)",
+      "tags": [
+        "Uncommon",
+        "Unlockable"
+      ],
+      "filterGroup": "Uncommon",
+      "sources": [
+        "Unlockable"
+      ],
+      "slug": "shield-manual"
+    },
+    {
+      "name": "Rapid Fire Manual",
+      "icon": "/images/games/slotbound/icons/png-25445843717b0d5469c39460.webp",
+      "badge": "Uncommon",
+      "subtitle": "Cost 4 · Max Lv.2 · Initial Pool",
+      "summary": "Archers gain +90% ASPD for 3 seconds, then reload for 2 seconds. (Lv.1) Max: Archers gain +150% ASPD for 3 seconds, then reload for 2 seconds. (Lv.3)",
+      "tags": [
+        "Uncommon",
+        "Initial Pool"
+      ],
+      "filterGroup": "Uncommon",
+      "sources": [
+        "Initial Pool"
+      ],
+      "slug": "rapid-fire-manual"
+    }
+  ]
+}

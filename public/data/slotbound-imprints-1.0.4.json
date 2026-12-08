@@ -1,0 +1,474 @@
+{
+  "game": "slotbound",
+  "version": "1.0.4",
+  "hotfix": 2,
+  "steamBuild": "27012123",
+  "category": "imprints",
+  "label": "Imprints",
+  "totalCount": 33,
+  "count": 33,
+  "entities": [
+    {
+      "name": "Amplify (Skill)",
+      "icon": "/images/games/slotbound/icons/png-6a0b2454e04a476bb0d5aaa4.webp",
+      "badge": "Buff",
+      "subtitle": "Area Increase",
+      "summary": "Lv.1: Skill size +30% → Lv.5: Skill size +50%",
+      "tags": [
+        "Buff",
+        "5 Levels"
+      ],
+      "filterGroup": "Buff",
+      "sources": [],
+      "slug": "amplify-skill"
+    },
+    {
+      "name": "Bash",
+      "icon": "/images/games/slotbound/icons/png-a0b9567614dfcd08f4b19447.webp",
+      "badge": "Buff",
+      "subtitle": "Stun",
+      "summary": "Lv.1: 18% chance on attack: stun target for 0.5s → Lv.5: 18% chance on attack: stun target for 1.3s",
+      "tags": [
+        "Buff",
+        "5 Levels"
+      ],
+      "filterGroup": "Buff",
+      "sources": [],
+      "slug": "bash"
+    },
+    {
+      "name": "Blind",
+      "icon": "/images/games/slotbound/icons/png-467531db5c24bd474ea93661.webp",
+      "badge": "Buff",
+      "subtitle": "Blind",
+      "summary": "Lv.1: 16% chance on attack: blind target for 0.4s (attacks miss) → Lv.5: 16% chance on attack: blind target for 1.3s (attacks miss)",
+      "tags": [
+        "Buff",
+        "5 Levels"
+      ],
+      "filterGroup": "Buff",
+      "sources": [],
+      "slug": "blind"
+    },
+    {
+      "name": "Block",
+      "icon": "/images/games/slotbound/icons/png-b6c4ab66750d07ee767ce1dc.webp",
+      "badge": "Buff",
+      "subtitle": "Block",
+      "summary": "Lv.1: 15% chance to block incoming attacks → Lv.5: 30% chance to block incoming attacks",
+      "tags": [
+        "Buff",
+        "5 Levels"
+      ],
+      "filterGroup": "Buff",
+      "sources": [],
+      "slug": "block"
+    },
+    {
+      "name": "Buildup",
+      "icon": "/images/games/slotbound/icons/png-da5f57417633c5b9f5d6d55a.webp",
+      "badge": "Buff",
+      "subtitle": "Strike Boost",
+      "summary": "Lv.1: After a basic attack, the next basic attack is empowered by ATK +25%. → Lv.5: After a basic attack, the next basic attack is empowered by ATK +80%.",
+      "tags": [
+        "Buff",
+        "5 Levels"
+      ],
+      "filterGroup": "Buff",
+      "sources": [],
+      "slug": "buildup"
+    },
+    {
+      "name": "Chain",
+      "icon": "/images/games/slotbound/icons/png-b20c3c8a54d4d67ccf0ca322.webp",
+      "badge": "Spawn",
+      "subtitle": "Chain Hit",
+      "summary": "Lv.1: On hit, damage chains once to the nearest other enemy. → Lv.5: On hit, damage chains 5 times, each time to the nearest other enemy.",
+      "tags": [
+        "Spawn",
+        "5 Levels"
+      ],
+      "filterGroup": "Spawn",
+      "sources": [],
+      "slug": "chain"
+    },
+    {
+      "name": "Chill",
+      "icon": "/images/games/slotbound/icons/png-1ec37cd243dde489d79ca9dd.webp",
+      "badge": "Buff",
+      "subtitle": "Slow",
+      "summary": "Lv.1: On attack: reduces the target's ASPD and Move Speed by 25% for 2s (half against bosses). → Lv.5: On attack: reduces the target's ASPD and Move Speed by 45% for 2s (half against bosses).",
+      "tags": [
+        "Buff",
+        "5 Levels"
+      ],
+      "filterGroup": "Buff",
+      "sources": [],
+      "slug": "chill"
+    },
+    {
+      "name": "Colossus",
+      "icon": "/images/games/slotbound/icons/png-0786214e842e453f5cbc19e2.webp",
+      "badge": "Spawn",
+      "subtitle": "Colossus",
+      "summary": "Lv.1: Summon a Colossus (200% of this unit's HP, 40% of this unit's ATK) → Lv.5: Summon a Colossus (400% of this unit's HP, 90% of this unit's ATK). After knocking enemies back, the Colossus stuns them for 0.8s",
+      "tags": [
+        "Spawn",
+        "5 Levels"
+      ],
+      "filterGroup": "Spawn",
+      "sources": [],
+      "slug": "colossus"
+    },
+    {
+      "name": "Earthquake",
+      "icon": "/images/games/slotbound/icons/png-093c332c8398d3b1b6c05d81.webp",
+      "badge": "Body",
+      "subtitle": "AoE Stun",
+      "summary": "Lv.1: Attacks have a 12% chance to deal 100% ATK damage to all enemies on the battlefield and stun them. → Lv.5: Attacks have a 12% chance to deal 180% ATK damage to all enemies on the battlefield and stun them.",
+      "tags": [
+        "Body",
+        "5 Levels"
+      ],
+      "filterGroup": "Body",
+      "sources": [],
+      "slug": "earthquake"
+    },
+    {
+      "name": "Enlarge",
+      "icon": "/images/games/slotbound/icons/png-128fe70f7ad0db0fa103e17f.webp",
+      "badge": "Buff",
+      "subtitle": "Giant Form",
+      "summary": "Lv.1: When hit: 15% chance to become Giant for 3s, gaining +30% max HP and +25% ATK. → Lv.5: When hit: 15% chance to become Giant for 5s, gaining +40% max HP and +35% ATK.",
+      "tags": [
+        "Buff",
+        "5 Levels"
+      ],
+      "filterGroup": "Buff",
+      "sources": [],
+      "slug": "enlarge"
+    },
+    {
+      "name": "Execute",
+      "icon": "/images/games/slotbound/icons/png-e96dc3194ff28909b6486010.webp",
+      "badge": "Buff",
+      "subtitle": "Execute",
+      "summary": "Lv.1: On hit, instantly kills enemies at 10% HP or less. → Lv.5: On hit, instantly kills enemies at 18% HP or less.",
+      "tags": [
+        "Buff",
+        "5 Levels"
+      ],
+      "filterGroup": "Buff",
+      "sources": [],
+      "slug": "execute"
+    },
+    {
+      "name": "Fear",
+      "icon": "/images/games/slotbound/icons/png-8cb643ca7232464af7a2a123.webp",
+      "badge": "Body",
+      "subtitle": "Panic",
+      "summary": "Lv.1: Hits have a 15% chance to make the target flee in fear for 0.8s. → Lv.5: Hits have a 25% chance to make the target flee in fear for 1.2s.",
+      "tags": [
+        "Body",
+        "5 Levels"
+      ],
+      "filterGroup": "Body",
+      "sources": [],
+      "slug": "fear"
+    },
+    {
+      "name": "Fortify",
+      "icon": "/images/games/slotbound/icons/png-66eaa090bfa40f4e4702b115.webp",
+      "badge": "Buff",
+      "subtitle": "DMG Reduce",
+      "summary": "Lv.1: DMG taken -15% → Lv.5: DMG taken -34%",
+      "tags": [
+        "Buff",
+        "5 Levels"
+      ],
+      "filterGroup": "Buff",
+      "sources": [],
+      "slug": "fortify"
+    },
+    {
+      "name": "Knockback",
+      "icon": "/images/games/slotbound/icons/png-60e7c87e7f638f3f34ee0c71.webp",
+      "badge": "Body",
+      "subtitle": "Knockback",
+      "summary": "Lv.1: 18% chance on attack: slightly knock back target → Lv.5: 18% chance on attack: launch target far away",
+      "tags": [
+        "Body",
+        "5 Levels"
+      ],
+      "filterGroup": "Body",
+      "sources": [],
+      "slug": "knockback"
+    },
+    {
+      "name": "Lifesteal",
+      "icon": "/images/games/slotbound/icons/png-95f87a16d0d61e7a3844e2f4.webp",
+      "badge": "Buff",
+      "subtitle": "Lifesteal",
+      "summary": "Lv.1: Recover 4% of dmg dealt as HP → Lv.5: Recover 12% of dmg dealt as HP",
+      "tags": [
+        "Buff",
+        "5 Levels"
+      ],
+      "filterGroup": "Buff",
+      "sources": [],
+      "slug": "lifesteal"
+    },
+    {
+      "name": "Majesty",
+      "icon": "/images/games/slotbound/icons/png-528ae011faececa9dbb7a36d.webp",
+      "badge": "Debuff",
+      "subtitle": "Debuff Foes",
+      "summary": "Lv.1: Presence: all enemies -12% ATK, -15% Max HP → Lv.5: Presence: all enemies -42% ATK, -45% Max HP",
+      "tags": [
+        "Debuff",
+        "5 Levels"
+      ],
+      "filterGroup": "Debuff",
+      "sources": [],
+      "slug": "majesty"
+    },
+    {
+      "name": "Meteor",
+      "icon": "/images/games/slotbound/icons/png-5ea19aa232dbb2231c9d595e.webp",
+      "badge": "Spawn",
+      "subtitle": "Cataclysm",
+      "summary": "Lv.1: Basic attacks have a 10% chance to call down a meteor, dealing 180% ATK damage to each of up to 3 nearby enemies. Higher maximum HP increases the meteor size and blast radius. → Lv.5: Basic attacks have a 10% chance to call down a meteor, dealing 300% ATK damage to each of up to 3 nearby enemies. Higher maximum HP increases the meteor size and blast radius.",
+      "tags": [
+        "Spawn",
+        "5 Levels"
+      ],
+      "filterGroup": "Spawn",
+      "sources": [],
+      "slug": "meteor"
+    },
+    {
+      "name": "Overdrive",
+      "icon": "/images/games/slotbound/icons/png-6f7df75973f6544c49d3a7df.webp",
+      "badge": "Buff",
+      "subtitle": "Kill Boost",
+      "summary": "Lv.1: After defeating an enemy, the next basic attack is empowered by ATK +100%. → Lv.5: After defeating an enemy, the next basic attack is empowered by ATK +300%.",
+      "tags": [
+        "Buff",
+        "5 Levels"
+      ],
+      "filterGroup": "Buff",
+      "sources": [],
+      "slug": "overdrive"
+    },
+    {
+      "name": "Overlord",
+      "icon": "/images/games/slotbound/icons/png-d8a6d165940a9288fbf2698b.webp",
+      "badge": "Spawn",
+      "subtitle": "Shadow Lord",
+      "summary": "Lv.1: Turn up to 2 enemies this unit slays into followers. Boss followers stay only until the next boss fight. → Lv.5: Turn up to 4 enemies this unit slays into followers with +50% HP and ATK. Boss followers get no bonus and stay only until the next boss fight.",
+      "tags": [
+        "Spawn",
+        "5 Levels"
+      ],
+      "filterGroup": "Spawn",
+      "sources": [],
+      "slug": "overlord"
+    },
+    {
+      "name": "Pierce",
+      "icon": "/images/games/slotbound/icons/png-160ecfc4cfe38ce5997a5213.webp",
+      "badge": "Buff",
+      "subtitle": "Piercing Hit",
+      "summary": "Lv.1: Basic attacks pierce up to 1 additional target, dealing ATK 25% damage. → Lv.5: Basic attacks pierce up to 3 additional targets, dealing ATK 35% damage.",
+      "tags": [
+        "Buff",
+        "5 Levels"
+      ],
+      "filterGroup": "Buff",
+      "sources": [],
+      "slug": "pierce"
+    },
+    {
+      "name": "Poison",
+      "icon": "/images/games/slotbound/icons/png-629cb0b2bb27b302cc056a7e.webp",
+      "badge": "Buff",
+      "subtitle": "Poison",
+      "summary": "Lv.1: 25% chance on attack: poison the target for 2s, dealing 1.2% of its max HP every 0.5s → Lv.5: 25% chance on attack: poison the target for 5s, dealing 2% of its max HP every 0.5s",
+      "tags": [
+        "Buff",
+        "5 Levels"
+      ],
+      "filterGroup": "Buff",
+      "sources": [],
+      "slug": "poison"
+    },
+    {
+      "name": "Relentless",
+      "icon": "/images/games/slotbound/icons/png-a8db3dd10788acd100c7e273.webp",
+      "badge": "Buff",
+      "subtitle": "Combo Speed",
+      "summary": "Lv.1: Gain ASPD +4% per consecutive attack (max 4 stacks) → Lv.5: Gain ASPD +6% per consecutive attack (max 6 stacks)",
+      "tags": [
+        "Buff",
+        "5 Levels"
+      ],
+      "filterGroup": "Buff",
+      "sources": [],
+      "slug": "relentless"
+    },
+    {
+      "name": "Revival",
+      "icon": "/images/games/slotbound/icons/png-0d26f799d0296cc2957ccaa0.webp",
+      "badge": "Buff",
+      "subtitle": "Revive",
+      "summary": "Lv.1: Revive once at 40% HP with +20% ATK for 8s → Lv.5: Revive once at 80% HP with +40% ATK for 16s",
+      "tags": [
+        "Buff",
+        "5 Levels"
+      ],
+      "filterGroup": "Buff",
+      "sources": [],
+      "slug": "revival"
+    },
+    {
+      "name": "Ruin",
+      "icon": "/images/games/slotbound/icons/png-e3f248ead0951b898ed4ef44.webp",
+      "badge": "Buff",
+      "subtitle": "DoT Aura",
+      "summary": "Lv.1: Presence: all enemies take 6% ATK as DoT/sec → Lv.5: Presence: all enemies take 20% ATK as DoT/sec",
+      "tags": [
+        "Buff",
+        "5 Levels"
+      ],
+      "filterGroup": "Buff",
+      "sources": [],
+      "slug": "ruin"
+    },
+    {
+      "name": "Self-Destruct",
+      "icon": "/images/games/slotbound/icons/png-c077016e1a2505f548ad36bb.webp",
+      "badge": "Body",
+      "subtitle": "Explosion",
+      "summary": "Lv.1: On death, explodes, dealing 60% of its max HP to each nearby enemy and stunning them for 1s. → Lv.5: On death, explodes, dealing 100% of its max HP to each nearby enemy and stunning them for 1s.",
+      "tags": [
+        "Body",
+        "5 Levels"
+      ],
+      "filterGroup": "Body",
+      "sources": [],
+      "slug": "self-destruct"
+    },
+    {
+      "name": "Shadow Clone",
+      "icon": "/images/games/slotbound/icons/png-9389f5bb045faefcb0ff4f53.webp",
+      "badge": "Spawn",
+      "subtitle": "Clone",
+      "summary": "Lv.1: Summon a clone (55% of this unit's HP, 70% of its ATK) to fight alongside it for 8s. A new clone appears 2s after the last one is gone. → Lv.5: Summon a clone (75% of this unit's HP, 90% of its ATK) to fight alongside it for 8s. A new clone appears 2s after the last one is gone.",
+      "tags": [
+        "Spawn",
+        "5 Levels"
+      ],
+      "filterGroup": "Spawn",
+      "sources": [],
+      "slug": "shadow-clone"
+    },
+    {
+      "name": "Shrink",
+      "icon": "/images/games/slotbound/icons/png-6cc3414f31330ea32fd56b42.webp",
+      "badge": "Debuff",
+      "subtitle": "Weaken",
+      "summary": "Lv.1: On basic attack, has a 10% chance to shrink the enemy for 3 seconds. Shrunk enemies have ATK -20%, and their ASPD becomes slower than this unit's. → Lv.5: On basic attack, has a 20% chance to shrink the enemy for 3 seconds. Shrunk enemies have ATK -40%, and their ASPD becomes slower than this unit's.",
+      "tags": [
+        "Debuff",
+        "5 Levels"
+      ],
+      "filterGroup": "Debuff",
+      "sources": [],
+      "slug": "shrink"
+    },
+    {
+      "name": "Skyward Strike",
+      "icon": "/images/games/slotbound/icons/png-c642bd32e097036a3dc9a12c.webp",
+      "badge": "Body",
+      "subtitle": "Launch",
+      "summary": "Lv.1: Hits have a 12% chance to launch the enemy into the air for 0.8s. When it lands, nearby enemies take 110% ATK damage. → Lv.5: Hits have a 12% chance to launch the enemy into the air for 1.2s. When it lands, nearby enemies take 200% ATK damage.",
+      "tags": [
+        "Body",
+        "5 Levels"
+      ],
+      "filterGroup": "Body",
+      "sources": [],
+      "slug": "skyward-strike"
+    },
+    {
+      "name": "Soul Split",
+      "icon": "/images/games/slotbound/icons/png-298ca3cc0f2b2477446a34e6.webp",
+      "badge": "Spawn",
+      "subtitle": "Soul Split",
+      "summary": "Lv.1: Basic attack hits pull the enemy's soul out of its body for 3s. Damage dealt to the soul is also dealt to the body. → Lv.5: Basic attack hits pull the enemy's soul out of its body for 5s. Damage dealt to the soul is also dealt to the body.",
+      "tags": [
+        "Spawn",
+        "5 Levels"
+      ],
+      "filterGroup": "Spawn",
+      "sources": [],
+      "slug": "soul-split"
+    },
+    {
+      "name": "Timeless",
+      "icon": "/images/games/slotbound/icons/png-1016a2c53edd20c5d6929ecf.webp",
+      "badge": "Buff",
+      "subtitle": "Time Stop",
+      "summary": "Lv.1: 8% chance on attack: stop time for 3s → Lv.5: 18% chance on attack: stop time for 6s",
+      "tags": [
+        "Buff",
+        "5 Levels"
+      ],
+      "filterGroup": "Buff",
+      "sources": [],
+      "slug": "timeless"
+    },
+    {
+      "name": "Transfer",
+      "icon": "/images/games/slotbound/icons/png-d762720e5341c554d2eedb46.webp",
+      "badge": "Buff",
+      "subtitle": "Spread",
+      "summary": "Lv.1: On attack, 30% of the damage dealt spreads to 1 other nearby enemy. → Lv.5: On attack, 30% of the damage dealt spreads to 3 other nearby enemies.",
+      "tags": [
+        "Buff",
+        "5 Levels"
+      ],
+      "filterGroup": "Buff",
+      "sources": [],
+      "slug": "transfer"
+    },
+    {
+      "name": "Undying Soul",
+      "icon": "/images/games/slotbound/icons/png-1927f5436086ed9bd9e483f1.webp",
+      "badge": "Buff",
+      "subtitle": "Soul",
+      "summary": "Lv.1: On death: remain in battle as a Soul (40% ATK) → Lv.5: On death: remain in battle as a Soul (80% ATK)",
+      "tags": [
+        "Buff",
+        "5 Levels"
+      ],
+      "filterGroup": "Buff",
+      "sources": [],
+      "slug": "undying-soul"
+    },
+    {
+      "name": "Volley",
+      "icon": "/images/games/slotbound/icons/png-85cd8ca207a8a135d49c051b.webp",
+      "badge": "Spawn",
+      "subtitle": "Extra Strike",
+      "summary": "Lv.1: Every 3rd basic attack immediately strikes the same target again for ATK 40% damage. → Lv.5: Every 3rd basic attack immediately strikes the same target again for ATK 130% damage.",
+      "tags": [
+        "Spawn",
+        "5 Levels"
+      ],
+      "filterGroup": "Spawn",
+      "sources": [],
+      "slug": "volley"
+    }
+  ]
+}

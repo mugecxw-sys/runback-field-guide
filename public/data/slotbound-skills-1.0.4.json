@@ -1,0 +1,2383 @@
+{
+  "game": "slotbound",
+  "version": "1.0.4",
+  "hotfix": 2,
+  "steamBuild": "27012123",
+  "category": "skills",
+  "label": "Skills",
+  "totalCount": 125,
+  "count": 125,
+  "entities": [
+    {
+      "name": "Absolute Judgment",
+      "icon": "/images/games/slotbound/icons/png-7ecfd129ae7e91671691c265.webp",
+      "badge": "Active",
+      "subtitle": "Dominion · CD 9s · Targets 1",
+      "summary": "Judges an enemy with light for ATK 450% damage. Judging the same enemy again in a row raises the damage to 650%, then 850%.",
+      "tags": [
+        "Attack",
+        "Duelist"
+      ],
+      "filterGroup": "Active",
+      "sources": [
+        "Attack",
+        "Duelist"
+      ],
+      "actionHref": "/games/slotbound/wiki/units?q=Dominion",
+      "actionLabel": "View unit",
+      "slug": "absolute-judgment"
+    },
+    {
+      "name": "Abyssal Ray",
+      "icon": "/images/games/slotbound/icons/png-7781880d8476872c3f527023.webp",
+      "badge": "Active",
+      "subtitle": "Abyss Mage · CD 6s · Targets 1",
+      "summary": "Fires a beam that grows stronger for 3 seconds, dealing ATK 480% damage in total. If the target falls, the rest of the beam turns to another enemy.",
+      "tags": [
+        "Attack",
+        "Mage"
+      ],
+      "filterGroup": "Active",
+      "sources": [
+        "Attack",
+        "Mage"
+      ],
+      "actionHref": "/games/slotbound/wiki/units?q=Abyss%20Mage",
+      "actionLabel": "View unit",
+      "slug": "abyssal-ray"
+    },
+    {
+      "name": "Arcane Collapse",
+      "icon": "/images/games/slotbound/icons/png-793a7c304a2d1b5a6b6b6abe.webp",
+      "badge": "Active",
+      "subtitle": "Gaze · CD 7s · Targets 3",
+      "summary": "Hurls a green orb at the farthest enemy. The orb pulls in up to 2 nearby enemies, then explodes, dealing ATK 90% damage to each.",
+      "tags": [
+        "Attack",
+        "Warrior"
+      ],
+      "filterGroup": "Active",
+      "sources": [
+        "Attack",
+        "Warrior"
+      ],
+      "actionHref": "/games/slotbound/wiki/units?q=Gaze",
+      "actionLabel": "View unit",
+      "slug": "arcane-collapse"
+    },
+    {
+      "name": "Arcane Core",
+      "icon": "/images/games/slotbound/icons/png-aa8ac0ef904c2cd73f64c19b.webp",
+      "badge": "Active",
+      "subtitle": "CD 4s",
+      "summary": "Creates an arcane core that continuously deals ATK 40% damage to nearby enemies for 2 seconds.",
+      "tags": [
+        "Attack"
+      ],
+      "filterGroup": "Active",
+      "sources": [
+        "Attack"
+      ],
+      "slug": "arcane-core"
+    },
+    {
+      "name": "Arcane Orb",
+      "icon": "/images/games/slotbound/icons/png-6ea7a2dd6d1e9fb54138b278.webp",
+      "badge": "Active",
+      "subtitle": "Shaman · CD 4s",
+      "summary": "Fires an arcane orb that deals ATK 110% area damage to nearby enemies.",
+      "tags": [
+        "Attack",
+        "Mage"
+      ],
+      "filterGroup": "Active",
+      "sources": [
+        "Attack",
+        "Mage"
+      ],
+      "actionHref": "/games/slotbound/wiki/units?q=Shaman",
+      "actionLabel": "View unit",
+      "slug": "arcane-orb"
+    },
+    {
+      "name": "Arcane Unleashing",
+      "icon": "/images/games/slotbound/icons/png-cc7b635c3a69ec0bd3b2ec04.webp",
+      "badge": "Active",
+      "subtitle": "Archmage · CD 6s · Targets 3",
+      "summary": "Three beams that grow stronger deal a total of ATK 660% damage over 3 seconds. With few enemies, several beams focus on one enemy.",
+      "tags": [
+        "Attack",
+        "Mage"
+      ],
+      "filterGroup": "Active",
+      "sources": [
+        "Attack",
+        "Mage"
+      ],
+      "actionHref": "/games/slotbound/wiki/units?q=Archmage",
+      "actionLabel": "View unit",
+      "slug": "arcane-unleashing"
+    },
+    {
+      "name": "Arrow Rain",
+      "icon": "/images/games/slotbound/icons/png-9618f151c367399e1343d97f.webp",
+      "badge": "Active",
+      "subtitle": "Dark Archer · CD 7s · Targets 3",
+      "summary": "Drops a rain of black arrows one after another, pushing enemies back; each arrow deals ATK 70% damage.",
+      "tags": [
+        "Attack",
+        "Archer"
+      ],
+      "filterGroup": "Active",
+      "sources": [
+        "Attack",
+        "Archer"
+      ],
+      "actionHref": "/games/slotbound/wiki/units?q=Dark%20Archer",
+      "actionLabel": "View unit",
+      "slug": "arrow-rain"
+    },
+    {
+      "name": "Assault Barrier",
+      "icon": "/images/games/slotbound/icons/png-3da8736c3127f739f6e9591b.webp",
+      "badge": "Active",
+      "subtitle": "High Elf Cavalry · CD 5s",
+      "summary": "Deals 100% ATK damage to up to 2 enemies. The caster and the lowest-HP nearby ally take 20% less damage.",
+      "tags": [
+        "Attack",
+        "Cavalry"
+      ],
+      "filterGroup": "Active",
+      "sources": [
+        "Attack",
+        "Cavalry"
+      ],
+      "actionHref": "/games/slotbound/wiki/units?q=High%20Elf%20Cavalry",
+      "actionLabel": "View unit",
+      "slug": "assault-barrier"
+    },
+    {
+      "name": "Assault Guard",
+      "icon": "/images/games/slotbound/icons/png-89cd1018a09888d3b60a1929.webp",
+      "badge": "Active",
+      "subtitle": "Elf Cavalry · CD 4s",
+      "summary": "Deals 130% ATK damage and takes 20% less damage for 2 seconds.",
+      "tags": [
+        "Attack",
+        "Cavalry"
+      ],
+      "filterGroup": "Active",
+      "sources": [
+        "Attack",
+        "Cavalry"
+      ],
+      "actionHref": "/games/slotbound/wiki/units?q=Elf%20Cavalry",
+      "actionLabel": "View unit",
+      "slug": "assault-guard"
+    },
+    {
+      "name": "Assault Strike",
+      "icon": "/images/games/slotbound/icons/png-fef61891114cb89fcbc1e7b0.webp",
+      "badge": "Active",
+      "subtitle": "Savage Cavalry · CD 4s",
+      "summary": "Strikes for 160% ATK damage and briefly stuns the target.",
+      "tags": [
+        "Attack",
+        "Cavalry"
+      ],
+      "filterGroup": "Active",
+      "sources": [
+        "Attack",
+        "Cavalry"
+      ],
+      "actionHref": "/games/slotbound/wiki/units?q=Savage%20Cavalry",
+      "actionLabel": "View unit",
+      "slug": "assault-strike"
+    },
+    {
+      "name": "Battle Cry",
+      "icon": "/images/games/slotbound/icons/png-3d272eec5632f5b9467b0a61.webp",
+      "badge": "Active",
+      "subtitle": "Viking · CD 5s",
+      "summary": "Roars to gain ATK +20% for 3 seconds and applies ATK -15% to up to 3 nearby enemies.",
+      "tags": [
+        "Support",
+        "Spear"
+      ],
+      "filterGroup": "Active",
+      "sources": [
+        "Support",
+        "Spear"
+      ],
+      "actionHref": "/games/slotbound/wiki/units?q=Viking",
+      "actionLabel": "View unit",
+      "slug": "battle-cry"
+    },
+    {
+      "name": "Beast Kick",
+      "icon": "/images/games/slotbound/icons/png-db914bdb28977d96bed8e7fc.webp",
+      "badge": "Active",
+      "subtitle": "Bagg · CD 4s",
+      "summary": "Kicks 2 enemies for 110% ATK damage each and applies Move Speed -40%.",
+      "tags": [
+        "Attack",
+        "Warrior"
+      ],
+      "filterGroup": "Active",
+      "sources": [
+        "Attack",
+        "Warrior"
+      ],
+      "actionHref": "/games/slotbound/wiki/units?q=Bagg",
+      "actionLabel": "View unit",
+      "slug": "beast-kick"
+    },
+    {
+      "name": "Berserk Axe",
+      "icon": "/images/games/slotbound/icons/png-00e3834dfead659a5970f1d6.webp",
+      "badge": "Active",
+      "subtitle": "Barbarian · CD 5s",
+      "summary": "Throws an axe for 160% ATK damage and gains ATK +25% for 3 seconds.",
+      "tags": [
+        "Attack",
+        "Spear"
+      ],
+      "filterGroup": "Active",
+      "sources": [
+        "Attack",
+        "Spear"
+      ],
+      "actionHref": "/games/slotbound/wiki/units?q=Barbarian",
+      "actionLabel": "View unit",
+      "slug": "berserk-axe"
+    },
+    {
+      "name": "Binding Bolt",
+      "icon": "/images/games/slotbound/icons/png-395859818703bf8d11758d31.webp",
+      "badge": "Active",
+      "subtitle": "Elf Mage · CD 4s",
+      "summary": "Fires a magic bolt for 125% ATK damage and binds the target for 1 second.",
+      "tags": [
+        "Attack",
+        "Mage"
+      ],
+      "filterGroup": "Active",
+      "sources": [
+        "Attack",
+        "Mage"
+      ],
+      "actionHref": "/games/slotbound/wiki/units?q=Elf%20Mage",
+      "actionLabel": "View unit",
+      "slug": "binding-bolt"
+    },
+    {
+      "name": "Binding Circle",
+      "icon": "/images/games/slotbound/icons/png-cc8be0d8d5e6cc0305c30de8.webp",
+      "badge": "Active",
+      "subtitle": "Elf Sage · CD 5s",
+      "summary": "Creates a circle that deals 90% ATK damage to up to 3 enemies and binds them for 1 second.",
+      "tags": [
+        "Attack",
+        "Mage"
+      ],
+      "filterGroup": "Active",
+      "sources": [
+        "Attack",
+        "Mage"
+      ],
+      "actionHref": "/games/slotbound/wiki/units?q=Elf%20Sage",
+      "actionLabel": "View unit",
+      "slug": "binding-circle"
+    },
+    {
+      "name": "Blade Wave",
+      "icon": "/images/games/slotbound/icons/png-e4c5cf3a4912716bb5002774.webp",
+      "badge": "Active",
+      "subtitle": "Pirate · CD 4s",
+      "summary": "Launches a blade wave forward, dealing ATK 100% damage to enemies.",
+      "tags": [
+        "Attack",
+        "Warrior"
+      ],
+      "filterGroup": "Active",
+      "sources": [
+        "Attack",
+        "Warrior"
+      ],
+      "actionHref": "/games/slotbound/wiki/units?q=Pirate",
+      "actionLabel": "View unit",
+      "slug": "blade-wave"
+    },
+    {
+      "name": "Bleeding Strike",
+      "icon": "/images/games/slotbound/icons/png-944cf5eb717dcb2b47822664.webp",
+      "badge": "Active",
+      "subtitle": "Raider · CD 4s",
+      "summary": "Slashes an enemy, causing bleeding that deals ATK 20% damage each second for 3 seconds.",
+      "tags": [
+        "Attack",
+        "Spear"
+      ],
+      "filterGroup": "Active",
+      "sources": [
+        "Attack",
+        "Spear"
+      ],
+      "actionHref": "/games/slotbound/wiki/units?q=Raider",
+      "actionLabel": "View unit",
+      "slug": "bleeding-strike"
+    },
+    {
+      "name": "Blood Price",
+      "icon": "/images/games/slotbound/icons/png-463f05cc3fb2cea00a035f1f.webp",
+      "badge": "Active",
+      "subtitle": "Axe Cavalry · CD 4s",
+      "summary": "Consumes 10% HP to deal ATK 200% damage to up to 2 enemies.",
+      "tags": [
+        "Attack",
+        "Cavalry"
+      ],
+      "filterGroup": "Active",
+      "sources": [
+        "Attack",
+        "Cavalry"
+      ],
+      "actionHref": "/games/slotbound/wiki/units?q=Axe%20Cavalry",
+      "actionLabel": "View unit",
+      "slug": "blood-price"
+    },
+    {
+      "name": "Blood Rampage",
+      "icon": "/images/games/slotbound/icons/png-8b2ab1c28a4bdcaaf53c2cd9.webp",
+      "badge": "Active",
+      "subtitle": "Outlaw Cavalry · CD 4s",
+      "summary": "Consumes 15% HP to deal ATK 220% damage to up to 3 enemies ahead.",
+      "tags": [
+        "Attack",
+        "Cavalry"
+      ],
+      "filterGroup": "Active",
+      "sources": [
+        "Attack",
+        "Cavalry"
+      ],
+      "actionHref": "/games/slotbound/wiki/units?q=Outlaw%20Cavalry",
+      "actionLabel": "View unit",
+      "slug": "blood-rampage"
+    },
+    {
+      "name": "Blood Surge",
+      "icon": "/images/games/slotbound/icons/png-ac8b18368e86202f4163a44a.webp",
+      "badge": "Active",
+      "subtitle": "Emperor · CD 4s",
+      "summary": "Drinks wine to build bloodlust, then rapidly strikes the nearest enemy 3 times for ATK 80% damage over 2 seconds.",
+      "tags": [
+        "Attack",
+        "Duelist"
+      ],
+      "filterGroup": "Active",
+      "sources": [
+        "Attack",
+        "Duelist"
+      ],
+      "actionHref": "/games/slotbound/wiki/units?q=Emperor",
+      "actionLabel": "View unit",
+      "slug": "blood-surge"
+    },
+    {
+      "name": "Bramble Prison",
+      "icon": "/images/games/slotbound/icons/png-522ef82fa9279c3144dddacc.webp",
+      "badge": "Active",
+      "subtitle": "Sylvan · CD 7s · Targets 1",
+      "summary": "Deals ATK 120% damage to an enemy and traps it in a wooden cage. The trapped enemy must break the cage with its attacks first.",
+      "tags": [
+        "Defense",
+        "Cavalry"
+      ],
+      "filterGroup": "Active",
+      "sources": [
+        "Defense",
+        "Cavalry"
+      ],
+      "actionHref": "/games/slotbound/wiki/units?q=Sylvan",
+      "actionLabel": "View unit",
+      "slug": "bramble-prison"
+    },
+    {
+      "name": "Burst Thrust",
+      "icon": "/images/games/slotbound/icons/png-001f888534819deb88987a5b.webp",
+      "badge": "Active",
+      "subtitle": "Elder Spearman · CD 5s · Targets 2",
+      "summary": "Unleashes a shockwave from the spear tip, dealing 120% ATK damage to each of up to 2 enemies in front and launching them into the air for 0.5 seconds.",
+      "tags": [
+        "Attack",
+        "Spear"
+      ],
+      "filterGroup": "Active",
+      "sources": [
+        "Attack",
+        "Spear"
+      ],
+      "actionHref": "/games/slotbound/wiki/units?q=Elder%20Spearman",
+      "actionLabel": "View unit",
+      "slug": "burst-thrust"
+    },
+    {
+      "name": "Call of the Dead",
+      "icon": "/images/games/slotbound/icons/png-1f2b9288c5ebba6b004c327a.webp",
+      "badge": "Active",
+      "subtitle": "Lich · CD 8s · Targets 3",
+      "summary": "Summons 3 undead. When recast, replaces up to 2 fallen summons.",
+      "tags": [
+        "Summon",
+        "Mage"
+      ],
+      "filterGroup": "Active",
+      "sources": [
+        "Summon",
+        "Mage"
+      ],
+      "actionHref": "/games/slotbound/wiki/units?q=Lich",
+      "actionLabel": "View unit",
+      "slug": "call-of-the-dead"
+    },
+    {
+      "name": "Call of the Plains",
+      "icon": "/images/games/slotbound/icons/png-ff6eeb3b5aa56acb237a6752.webp",
+      "badge": "Active",
+      "subtitle": "Steppe Cavalry · CD 7s · Targets 3",
+      "summary": "Two wild horses charge across the battlefield, dealing 120% ATK damage to each of up to 3 enemies in their path and knocking them back.",
+      "tags": [
+        "Attack",
+        "Cavalry"
+      ],
+      "filterGroup": "Active",
+      "sources": [
+        "Attack",
+        "Cavalry"
+      ],
+      "actionHref": "/games/slotbound/wiki/units?q=Steppe%20Cavalry",
+      "actionLabel": "View unit",
+      "slug": "call-of-the-plains"
+    },
+    {
+      "name": "Cataclysm Flurry",
+      "icon": "/images/games/slotbound/icons/png-9dfa40be5d682a1e9091557a.webp",
+      "badge": "Passive",
+      "subtitle": "Apocalypse · Targets 1",
+      "summary": "Basic attacks have a 20% chance to unleash 5 magic thrusts in a row, dealing a total of ATK 280% damage.",
+      "tags": [
+        "Attack",
+        "Cavalry"
+      ],
+      "filterGroup": "Passive",
+      "sources": [
+        "Attack",
+        "Cavalry"
+      ],
+      "actionHref": "/games/slotbound/wiki/units?q=Apocalypse",
+      "actionLabel": "View unit",
+      "slug": "cataclysm-flurry"
+    },
+    {
+      "name": "Celestial Arsenal",
+      "icon": "/images/games/slotbound/icons/png-231a6ae7532d9a51d8c49b5c.webp",
+      "badge": "Active",
+      "subtitle": "Valkyrie · CD 8s · Targets 4",
+      "summary": "Draws a spear from a rift and fires it, dealing ATK 200% damage. For 5 seconds, when other allies use active skills, fires up to 3 extra spears.",
+      "tags": [
+        "Attack",
+        "Spear"
+      ],
+      "filterGroup": "Active",
+      "sources": [
+        "Attack",
+        "Spear"
+      ],
+      "actionHref": "/games/slotbound/wiki/units?q=Valkyrie",
+      "actionLabel": "View unit",
+      "slug": "celestial-arsenal"
+    },
+    {
+      "name": "Celestial Return",
+      "icon": "/images/games/slotbound/icons/png-4c9bf4ed78d05c92fabf48c1.webp",
+      "badge": "Passive",
+      "subtitle": "Seraph · Targets 1",
+      "summary": "Revives the first ally to fall at 60% of their max HP and makes that ally's skill ready to use at once.",
+      "tags": [
+        "Support",
+        "Archer"
+      ],
+      "filterGroup": "Passive",
+      "sources": [
+        "Support",
+        "Archer"
+      ],
+      "actionHref": "/games/slotbound/wiki/units?q=Seraph",
+      "actionLabel": "View unit",
+      "slug": "celestial-return"
+    },
+    {
+      "name": "Chain Snipe",
+      "icon": "/images/games/slotbound/icons/png-3a84898ae055cd498def856b.webp",
+      "badge": "Active",
+      "subtitle": "Silver Sniper · CD 7s · Targets 2",
+      "summary": "Snipes the enemy with the lowest HP, dealing ATK 240% damage. On a kill, snipes another enemy once more.",
+      "tags": [
+        "Attack",
+        "Archer"
+      ],
+      "filterGroup": "Active",
+      "sources": [
+        "Attack",
+        "Archer"
+      ],
+      "actionHref": "/games/slotbound/wiki/units?q=Silver%20Sniper",
+      "actionLabel": "View unit",
+      "slug": "chain-snipe"
+    },
+    {
+      "name": "Chain Spear",
+      "icon": "/images/games/slotbound/icons/png-7a9fd9df083dfd24ab3a8869.webp",
+      "badge": "Active",
+      "subtitle": "Black Guard · CD 7s · Targets 1",
+      "summary": "Hurls a chained spear at the farthest enemy, dealing ATK 150% damage and dragging it in front of him.",
+      "tags": [
+        "Attack",
+        "Spear"
+      ],
+      "filterGroup": "Active",
+      "sources": [
+        "Attack",
+        "Spear"
+      ],
+      "actionHref": "/games/slotbound/wiki/units?q=Black%20Guard",
+      "actionLabel": "View unit",
+      "slug": "chain-spear"
+    },
+    {
+      "name": "Charm",
+      "icon": "/images/games/slotbound/icons/png-914d5af504a832ccc4824470.webp",
+      "badge": "Active",
+      "subtitle": "Trickster · CD 7s · Targets 1",
+      "summary": "Turns the nearest non-boss enemy into an ally for 3 seconds.",
+      "tags": [
+        "Disrupt",
+        "Jester"
+      ],
+      "filterGroup": "Active",
+      "sources": [
+        "Disrupt",
+        "Jester"
+      ],
+      "actionHref": "/games/slotbound/wiki/units?q=Trickster",
+      "actionLabel": "View unit",
+      "slug": "charm"
+    },
+    {
+      "name": "Cleansing Wave",
+      "icon": "/images/games/slotbound/icons/png-88ffb170a7a119a21bd6c226.webp",
+      "badge": "Active",
+      "subtitle": "Crystal Mage · CD 6s · Targets 2",
+      "summary": "Unleashes a wave that deals 110% ATK damage to each of up to 2 enemies and knocks them back. Removes a debuff from 1 ally the wave passes through.",
+      "tags": [
+        "Attack",
+        "Mage"
+      ],
+      "filterGroup": "Active",
+      "sources": [
+        "Attack",
+        "Mage"
+      ],
+      "actionHref": "/games/slotbound/wiki/units?q=Crystal%20Mage",
+      "actionLabel": "View unit",
+      "slug": "cleansing-wave"
+    },
+    {
+      "name": "Collision Drive",
+      "icon": "/images/games/slotbound/icons/png-7e900a429378f56a86d6060c.webp",
+      "badge": "Active",
+      "subtitle": "Arena Spearman · CD 5s · Targets 2",
+      "summary": "Pushes an enemy back with a spear, dealing 130% ATK damage. If they collide with another enemy, both take an additional 60% ATK damage and are stunned for 0.5 seconds.",
+      "tags": [
+        "Attack",
+        "Spear"
+      ],
+      "filterGroup": "Active",
+      "sources": [
+        "Attack",
+        "Spear"
+      ],
+      "actionHref": "/games/slotbound/wiki/units?q=Arena%20Spearman",
+      "actionLabel": "View unit",
+      "slug": "collision-drive"
+    },
+    {
+      "name": "Combustion Blast",
+      "icon": "/images/games/slotbound/icons/png-e08a319419ef7280644bbb1c.webp",
+      "badge": "Active",
+      "subtitle": "Flare · CD 6s · Targets 3",
+      "summary": "Launches flames that deal 100% ATK damage and inflict Burn on each of up to 3 enemies. On enemies already affected by Burn, the Burn explodes, dealing an additional 80% ATK damage.",
+      "tags": [
+        "Attack",
+        "Warrior"
+      ],
+      "filterGroup": "Active",
+      "sources": [
+        "Attack",
+        "Warrior"
+      ],
+      "actionHref": "/games/slotbound/wiki/units?q=Flare",
+      "actionLabel": "View unit",
+      "slug": "combustion-blast"
+    },
+    {
+      "name": "Concussion Bomb",
+      "icon": "/images/games/slotbound/icons/png-27975c87963dc83a787d29ba.webp",
+      "badge": "Active",
+      "subtitle": "Demolitionist · CD 7s · Targets 3",
+      "summary": "Launches a large bomb, dealing 140% ATK damage to each of up to 3 enemies. Enemies with a debuff are stunned for 0.5 seconds.",
+      "tags": [
+        "Attack",
+        "Archer"
+      ],
+      "filterGroup": "Active",
+      "sources": [
+        "Attack",
+        "Archer"
+      ],
+      "actionHref": "/games/slotbound/wiki/units?q=Demolitionist",
+      "actionLabel": "View unit",
+      "slug": "concussion-bomb"
+    },
+    {
+      "name": "Condemning Strike",
+      "icon": "/images/games/slotbound/icons/png-9cec070c94dd8bd232741763.webp",
+      "badge": "Active",
+      "subtitle": "Paladin · CD 6s · Targets 1",
+      "summary": "Slams an enemy with a radiant hammer, dealing ATK 180% damage and preventing skill use for 2 seconds.",
+      "tags": [
+        "Attack",
+        "Duelist"
+      ],
+      "filterGroup": "Active",
+      "sources": [
+        "Attack",
+        "Duelist"
+      ],
+      "actionHref": "/games/slotbound/wiki/units?q=Paladin",
+      "actionLabel": "View unit",
+      "slug": "condemning-strike"
+    },
+    {
+      "name": "Counter Stance",
+      "icon": "/images/games/slotbound/icons/png-21ea5baa608b617ca27b4a5d.webp",
+      "badge": "Active",
+      "subtitle": "Knight · CD 4s",
+      "summary": "Raises a shield, blocks all damage for 1.5 seconds, and reflects damage to attackers.",
+      "tags": [
+        "Defense",
+        "Warrior"
+      ],
+      "filterGroup": "Active",
+      "sources": [
+        "Defense",
+        "Warrior"
+      ],
+      "actionHref": "/games/slotbound/wiki/units?q=Knight",
+      "actionLabel": "View unit",
+      "slug": "counter-stance"
+    },
+    {
+      "name": "Crescent Requital",
+      "icon": "/images/games/slotbound/icons/png-78e63c06ea0f67dc2954af80.webp",
+      "badge": "Active",
+      "subtitle": "Crescent Queen · CD 9s · Targets 3",
+      "summary": "For 5 seconds, moonlight remembers 35% of the direct damage allies take. When it ends, the remembered damage heals up to 3 allies, and half of it strikes the enemy with the highest health.",
+      "tags": [
+        "Support",
+        "Cavalry"
+      ],
+      "filterGroup": "Active",
+      "sources": [
+        "Support",
+        "Cavalry"
+      ],
+      "actionHref": "/games/slotbound/wiki/units?q=Crescent%20Queen",
+      "actionLabel": "View unit",
+      "slug": "crescent-requital"
+    },
+    {
+      "name": "Crushing Counter",
+      "icon": "/images/games/slotbound/icons/png-ed32ce6ba01831bd82066eb8.webp",
+      "badge": "Active",
+      "subtitle": "Spartan · CD 6s · Targets 2",
+      "summary": "Blocks one basic attack with a shield, then slams the spear down to unleash a shockwave in front, dealing 150% ATK damage to each of up to 2 enemies.",
+      "tags": [
+        "Defense",
+        "Spear"
+      ],
+      "filterGroup": "Active",
+      "sources": [
+        "Defense",
+        "Spear"
+      ],
+      "actionHref": "/games/slotbound/wiki/units?q=Spartan",
+      "actionLabel": "View unit",
+      "slug": "crushing-counter"
+    },
+    {
+      "name": "Crushing Slam",
+      "icon": "/images/games/slotbound/icons/png-61630d029e6bb9d437baa0c4.webp",
+      "badge": "Active",
+      "subtitle": "Heavy Cavalry · CD 4s",
+      "summary": "Sends a shockwave that hits up to 2 enemies twice for ATK 70% damage per hit and stuns them for 0.5 seconds.",
+      "tags": [
+        "Attack",
+        "Cavalry"
+      ],
+      "filterGroup": "Active",
+      "sources": [
+        "Attack",
+        "Cavalry"
+      ],
+      "actionHref": "/games/slotbound/wiki/units?q=Heavy%20Cavalry",
+      "actionLabel": "View unit",
+      "slug": "crushing-slam"
+    },
+    {
+      "name": "Deadly Bullet",
+      "icon": "/images/games/slotbound/icons/png-d38b023348c28326e58111cb.webp",
+      "badge": "Active",
+      "subtitle": "Deadeye · CD 5s",
+      "summary": "Targets the enemy with the highest HP, dealing 200% ATK damage and increasing damage taken by 15%.",
+      "tags": [
+        "Attack",
+        "Archer"
+      ],
+      "filterGroup": "Active",
+      "sources": [
+        "Attack",
+        "Archer"
+      ],
+      "actionHref": "/games/slotbound/wiki/units?q=Deadeye",
+      "actionLabel": "View unit",
+      "slug": "deadly-bullet"
+    },
+    {
+      "name": "Devouring Arrow",
+      "icon": "/images/games/slotbound/icons/png-d3f1e82d8dcea05c3dd8d821.webp",
+      "badge": "Active",
+      "subtitle": "Mirage · CD 8s · Targets 1",
+      "summary": "Fires a giant illusion arrow that deals ATK 240% damage. In flight it devours up to 3 enemy basic-attack projectiles and grows stronger.",
+      "tags": [
+        "Attack",
+        "Archer"
+      ],
+      "filterGroup": "Active",
+      "sources": [
+        "Attack",
+        "Archer"
+      ],
+      "actionHref": "/games/slotbound/wiki/units?q=Mirage",
+      "actionLabel": "View unit",
+      "slug": "devouring-arrow"
+    },
+    {
+      "name": "Dimensional Duel",
+      "icon": "/images/games/slotbound/icons/png-42a097a9a24988ec1393bf87.webp",
+      "badge": "Active",
+      "subtitle": "Phase · CD 8s · Targets 1",
+      "summary": "Slashes an enemy for ATK 200% damage, then duels it alone in a rift in time for 2.5 seconds. Gains ASPD +50% for the duration.",
+      "tags": [
+        "Attack",
+        "Cavalry"
+      ],
+      "filterGroup": "Active",
+      "sources": [
+        "Attack",
+        "Cavalry"
+      ],
+      "actionHref": "/games/slotbound/wiki/units?q=Phase",
+      "actionLabel": "View unit",
+      "slug": "dimensional-duel"
+    },
+    {
+      "name": "Doom Resonance",
+      "icon": "/images/games/slotbound/icons/png-55629487cb2890391338eedd.webp",
+      "badge": "Active",
+      "subtitle": "Angel of Ruin · CD 9s · Targets 4",
+      "summary": "Plunges down, dealing 200% ATK damage to each of up to 4 enemies. A shockwave bursts from each enemy hit, dealing 60% ATK damage to the other enemies hit nearby.",
+      "tags": [
+        "Attack",
+        "Duelist"
+      ],
+      "filterGroup": "Active",
+      "sources": [
+        "Attack",
+        "Duelist"
+      ],
+      "actionHref": "/games/slotbound/wiki/units?q=Angel%20of%20Ruin",
+      "actionLabel": "View unit",
+      "slug": "doom-resonance"
+    },
+    {
+      "name": "Down Strike",
+      "icon": "/images/games/slotbound/icons/png-f5d921e1793cab53f7e7efeb.webp",
+      "badge": "Active",
+      "subtitle": "Spearguard · CD 4s",
+      "summary": "Strikes an enemy hard for ATK 140% damage.",
+      "tags": [
+        "Attack",
+        "Spear"
+      ],
+      "filterGroup": "Active",
+      "sources": [
+        "Attack",
+        "Spear"
+      ],
+      "actionHref": "/games/slotbound/wiki/units?q=Spearguard",
+      "actionLabel": "View unit",
+      "slug": "down-strike"
+    },
+    {
+      "name": "Earth Crush",
+      "icon": "/images/games/slotbound/icons/png-adcce2c117bd97549f6e7015.webp",
+      "badge": "Active",
+      "subtitle": "General · CD 4s",
+      "summary": "Slams the ground, dealing ATK 160% damage to each of up to 2 enemies.",
+      "tags": [
+        "Attack",
+        "Duelist"
+      ],
+      "filterGroup": "Active",
+      "sources": [
+        "Attack",
+        "Duelist"
+      ],
+      "actionHref": "/games/slotbound/wiki/units?q=General",
+      "actionLabel": "View unit",
+      "slug": "earth-crush"
+    },
+    {
+      "name": "Eclipse Snipe",
+      "icon": "/images/games/slotbound/icons/png-4559c53dc48d346cfb6581bf.webp",
+      "badge": "Active",
+      "subtitle": "Eclipse · CD 8s · Targets 3",
+      "summary": "Snipes the enemy with the lowest HP, dealing ATK 300% damage. Each kill snipes the next enemy, striking up to 3 enemies.",
+      "tags": [
+        "Attack",
+        "Archer"
+      ],
+      "filterGroup": "Active",
+      "sources": [
+        "Attack",
+        "Archer"
+      ],
+      "actionHref": "/games/slotbound/wiki/units?q=Eclipse",
+      "actionLabel": "View unit",
+      "slug": "eclipse-snipe"
+    },
+    {
+      "name": "Elderwood Prison",
+      "icon": "/images/games/slotbound/icons/png-a5f857d0273cb680641e6064.webp",
+      "badge": "Active",
+      "subtitle": "Wildheart · CD 8s · Targets 2",
+      "summary": "Deals ATK 140% damage to up to 2 enemies and traps each in a wooden cage. Trapped enemies must break their own cages with their attacks first.",
+      "tags": [
+        "Defense",
+        "Cavalry"
+      ],
+      "filterGroup": "Active",
+      "sources": [
+        "Defense",
+        "Cavalry"
+      ],
+      "actionHref": "/games/slotbound/wiki/units?q=Wildheart",
+      "actionLabel": "View unit",
+      "slug": "elderwood-prison"
+    },
+    {
+      "name": "Emperor's Roar",
+      "icon": "/images/games/slotbound/icons/png-e6be73ae0bf1f2dc9a21f08a.webp",
+      "badge": "Active",
+      "subtitle": "Sword Emperor · CD 5s",
+      "summary": "Roars to gather strength, then deals ATK 300% damage to an enemy.",
+      "tags": [
+        "Attack",
+        "Duelist"
+      ],
+      "filterGroup": "Active",
+      "sources": [
+        "Attack",
+        "Duelist"
+      ],
+      "actionHref": "/games/slotbound/wiki/units?q=Sword%20Emperor",
+      "actionLabel": "View unit",
+      "slug": "emperors-roar"
+    },
+    {
+      "name": "Execution Chain",
+      "icon": "/images/games/slotbound/icons/png-9bddfdacc796296a95d3e544.webp",
+      "badge": "Active",
+      "subtitle": "Executioner · CD 7s · Targets 1",
+      "summary": "Hurls a chained spear at the farthest enemy, dealing ATK 180% damage and dragging it in front of him. The enemy hit bleeds for 3 seconds.",
+      "tags": [
+        "Attack",
+        "Spear"
+      ],
+      "filterGroup": "Active",
+      "sources": [
+        "Attack",
+        "Spear"
+      ],
+      "actionHref": "/games/slotbound/wiki/units?q=Executioner",
+      "actionLabel": "View unit",
+      "slug": "execution-chain"
+    },
+    {
+      "name": "Ferret Courier",
+      "icon": "/images/games/slotbound/icons/png-4b17431f34c5ecaeadb19dbb.webp",
+      "badge": "Active",
+      "subtitle": "Ferret Tamer · CD 7s · Targets 1",
+      "summary": "The ferret delivers a card to 1 ally, reducing their remaining skill cooldown by 2 seconds.",
+      "tags": [
+        "Support",
+        "Jester"
+      ],
+      "filterGroup": "Active",
+      "sources": [
+        "Support",
+        "Jester"
+      ],
+      "actionHref": "/games/slotbound/wiki/units?q=Ferret%20Tamer",
+      "actionLabel": "View unit",
+      "slug": "ferret-courier"
+    },
+    {
+      "name": "Ferret Express",
+      "icon": "/images/games/slotbound/icons/png-2444330054d7dfa7abe13f42.webp",
+      "badge": "Active",
+      "subtitle": "Ringmaster · CD 8s · Targets 2",
+      "summary": "The ferret delivers cards to up to 2 allies, reducing each ally's remaining skill cooldown by 2 seconds.",
+      "tags": [
+        "Support",
+        "Jester"
+      ],
+      "filterGroup": "Active",
+      "sources": [
+        "Support",
+        "Jester"
+      ],
+      "actionHref": "/games/slotbound/wiki/units?q=Ringmaster",
+      "actionLabel": "View unit",
+      "slug": "ferret-express"
+    },
+    {
+      "name": "Flame Call",
+      "icon": "/images/games/slotbound/icons/png-9ae60c1d093f68654b4a2fec.webp",
+      "badge": "Active",
+      "subtitle": "Flamecaller · CD 8s · Targets 2",
+      "summary": "Summons 1 Fire Spirit. If it is already present, the spirit unleashes a flame burst that deals 70% ATK damage to each of up to 2 nearby enemies.",
+      "tags": [
+        "Summon",
+        "Mage"
+      ],
+      "filterGroup": "Active",
+      "sources": [
+        "Summon",
+        "Mage"
+      ],
+      "actionHref": "/games/slotbound/wiki/units?q=Flamecaller",
+      "actionLabel": "View unit",
+      "slug": "flame-call"
+    },
+    {
+      "name": "Flame Descent",
+      "icon": "/images/games/slotbound/icons/png-1605f42889f19766973c748d.webp",
+      "badge": "Active",
+      "subtitle": "Salamander · CD 8s · Targets 3",
+      "summary": "Summons 1 Flame Spirit. If it is already present, launches a giant fireball together with the spirit, dealing 110% ATK damage to each of up to 3 enemies.",
+      "tags": [
+        "Summon",
+        "Mage"
+      ],
+      "filterGroup": "Active",
+      "sources": [
+        "Summon",
+        "Mage"
+      ],
+      "actionHref": "/games/slotbound/wiki/units?q=Salamander",
+      "actionLabel": "View unit",
+      "slug": "flame-descent"
+    },
+    {
+      "name": "Flame Eruption",
+      "icon": "/images/games/slotbound/icons/png-179847e4743feef20ed6af1d.webp",
+      "badge": "Active",
+      "subtitle": "Flame Fighter · CD 5s · Targets 3",
+      "summary": "Plunges a sword into the ground to erupt flames, dealing 110% ATK damage to each of up to 3 enemies and inflicting Burn.",
+      "tags": [
+        "Attack",
+        "Warrior"
+      ],
+      "filterGroup": "Active",
+      "sources": [
+        "Attack",
+        "Warrior"
+      ],
+      "actionHref": "/games/slotbound/wiki/units?q=Flame%20Fighter",
+      "actionLabel": "View unit",
+      "slug": "flame-eruption"
+    },
+    {
+      "name": "Flash Barrage",
+      "icon": "/images/games/slotbound/icons/png-347aa5b8e13546511e946088.webp",
+      "badge": "Passive",
+      "subtitle": "Phantom · Targets 3",
+      "summary": "Every 7 basic attacks, teleports between enemies, slashing up to 3 different enemies in turn before returning.",
+      "tags": [
+        "Attack",
+        "Warrior"
+      ],
+      "filterGroup": "Passive",
+      "sources": [
+        "Attack",
+        "Warrior"
+      ],
+      "actionHref": "/games/slotbound/wiki/units?q=Phantom",
+      "actionLabel": "View unit",
+      "slug": "flash-barrage"
+    },
+    {
+      "name": "Flash Slash",
+      "icon": "/images/games/slotbound/icons/png-51d6d3275ee1dd97f4b70f40.webp",
+      "badge": "Passive",
+      "subtitle": "Dullahan · Targets 1",
+      "summary": "Every 7 basic attacks, teleports to the farthest enemy, deals ATK 150% damage, and returns.",
+      "tags": [
+        "Attack",
+        "Warrior"
+      ],
+      "filterGroup": "Passive",
+      "sources": [
+        "Attack",
+        "Warrior"
+      ],
+      "actionHref": "/games/slotbound/wiki/units?q=Dullahan",
+      "actionLabel": "View unit",
+      "slug": "flash-slash"
+    },
+    {
+      "name": "Frenzied Assault",
+      "icon": "/images/games/slotbound/icons/png-09fd061e450eef59f76bb50e.webp",
+      "badge": "Active",
+      "subtitle": "Raging Cavalry · CD 5s",
+      "summary": "Strikes for 180% ATK damage, briefly stuns, and gains ASPD +20% for 2 seconds.",
+      "tags": [
+        "Attack",
+        "Cavalry"
+      ],
+      "filterGroup": "Active",
+      "sources": [
+        "Attack",
+        "Cavalry"
+      ],
+      "actionHref": "/games/slotbound/wiki/units?q=Raging%20Cavalry",
+      "actionLabel": "View unit",
+      "slug": "frenzied-assault"
+    },
+    {
+      "name": "Frost Spike",
+      "icon": "/images/games/slotbound/icons/png-eac752a6e637927b24f163d3.webp",
+      "badge": "Active",
+      "subtitle": "Frostblade · CD 6s · Targets 2",
+      "summary": "Erupts ice spikes beneath up to 2 enemies in front, dealing ATK 110% damage to each and freezing them for 1 second.",
+      "tags": [
+        "Attack",
+        "Duelist"
+      ],
+      "filterGroup": "Active",
+      "sources": [
+        "Attack",
+        "Duelist"
+      ],
+      "actionHref": "/games/slotbound/wiki/units?q=Frostblade",
+      "actionLabel": "View unit",
+      "slug": "frost-spike"
+    },
+    {
+      "name": "Gale Bow",
+      "icon": "/images/games/slotbound/icons/png-ad5dce33bb053a52ccde1ab2.webp",
+      "badge": "Active",
+      "subtitle": "High Elf · CD 4s",
+      "summary": "Rapidly fires 3 arrows, each dealing 85% ATK damage and applying Move Speed -25% to the enemy hit.",
+      "tags": [
+        "Attack",
+        "Archer"
+      ],
+      "filterGroup": "Active",
+      "sources": [
+        "Attack",
+        "Archer"
+      ],
+      "actionHref": "/games/slotbound/wiki/units?q=High%20Elf",
+      "actionLabel": "View unit",
+      "slug": "gale-bow"
+    },
+    {
+      "name": "Glacial Shatter",
+      "icon": "/images/games/slotbound/icons/png-99309731ebec67799d29988d.webp",
+      "badge": "Active",
+      "subtitle": "Frost Empress · CD 7s · Targets 3",
+      "summary": "Ice pillars deal ATK 80% damage to each of up to 3 enemies in front and freeze them for 1.5 seconds. Shattering pillars deal an additional ATK 70% damage to each.",
+      "tags": [
+        "Attack",
+        "Duelist"
+      ],
+      "filterGroup": "Active",
+      "sources": [
+        "Attack",
+        "Duelist"
+      ],
+      "actionHref": "/games/slotbound/wiki/units?q=Frost%20Empress",
+      "actionLabel": "View unit",
+      "slug": "glacial-shatter"
+    },
+    {
+      "name": "Grail Swordfall",
+      "icon": "/images/games/slotbound/icons/png-2e1c5923aba4e17c5d87d151.webp",
+      "badge": "Active",
+      "subtitle": "Grail Knight · CD 8s · Targets 3",
+      "summary": "Drops giant swords of light in front of up to 3 allies, dealing ATK 70% damage to nearby enemies. Each sword blocks one direct attack on its ally, then shatters, dealing ATK 50% damage to nearby enemies.",
+      "tags": [
+        "Defense",
+        "Warrior"
+      ],
+      "filterGroup": "Active",
+      "sources": [
+        "Defense",
+        "Warrior"
+      ],
+      "actionHref": "/games/slotbound/wiki/units?q=Grail%20Knight",
+      "actionLabel": "View unit",
+      "slug": "grail-swordfall"
+    },
+    {
+      "name": "Ground Slam",
+      "icon": "/images/games/slotbound/icons/png-7233cd208e19f25d7c1a5faf.webp",
+      "badge": "Active",
+      "subtitle": "Charger · CD 4s",
+      "summary": "Slams the ground, sending a shockwave that hits up to 2 enemies twice for ATK 60% damage per hit.",
+      "tags": [
+        "Attack",
+        "Cavalry"
+      ],
+      "filterGroup": "Active",
+      "sources": [
+        "Attack",
+        "Cavalry"
+      ],
+      "actionHref": "/games/slotbound/wiki/units?q=Charger",
+      "actionLabel": "View unit",
+      "slug": "ground-slam"
+    },
+    {
+      "name": "Guard Stance",
+      "icon": "/images/games/slotbound/icons/png-b214fc88ce78eb77f0958fed.webp",
+      "badge": "Active",
+      "subtitle": "Soldier · CD 4s",
+      "summary": "Raises a shield and blocks all damage for 1 second.",
+      "tags": [
+        "Defense",
+        "Warrior"
+      ],
+      "filterGroup": "Active",
+      "sources": [
+        "Defense",
+        "Warrior"
+      ],
+      "actionHref": "/games/slotbound/wiki/units?q=Soldier",
+      "actionLabel": "View unit",
+      "slug": "guard-stance"
+    },
+    {
+      "name": "Guard Thrust",
+      "icon": "/images/games/slotbound/icons/png-c45e753fb21a42b6950107dd.webp",
+      "badge": "Active",
+      "subtitle": "Elf Soldier · CD 4s",
+      "summary": "Thrusts for 120% ATK damage and applies ASPD -15% to the target.",
+      "tags": [
+        "Attack",
+        "Warrior"
+      ],
+      "filterGroup": "Active",
+      "sources": [
+        "Attack",
+        "Warrior"
+      ],
+      "actionHref": "/games/slotbound/wiki/units?q=Elf%20Soldier",
+      "actionLabel": "View unit",
+      "slug": "guard-thrust"
+    },
+    {
+      "name": "Guardblade",
+      "icon": "/images/games/slotbound/icons/png-4d8db4323c5b8830b10fc3b0.webp",
+      "badge": "Active",
+      "subtitle": "Elf Knight · CD 4s",
+      "summary": "Strikes up to 2 enemies for 100% ATK damage and takes 20% less damage for 2 seconds.",
+      "tags": [
+        "Attack",
+        "Warrior"
+      ],
+      "filterGroup": "Active",
+      "sources": [
+        "Attack",
+        "Warrior"
+      ],
+      "actionHref": "/games/slotbound/wiki/units?q=Elf%20Knight",
+      "actionLabel": "View unit",
+      "slug": "guardblade"
+    },
+    {
+      "name": "Guardian Challenge",
+      "icon": "/images/games/slotbound/icons/png-2014da383d19ed3dd57f1ef6.webp",
+      "badge": "Active",
+      "subtitle": "Elf Infantry · CD 5s",
+      "summary": "Taunts up to 3 nearby enemies for 3 seconds and takes 30% less damage.",
+      "tags": [
+        "Defense",
+        "Spear"
+      ],
+      "filterGroup": "Active",
+      "sources": [
+        "Defense",
+        "Spear"
+      ],
+      "actionHref": "/games/slotbound/wiki/units?q=Elf%20Infantry",
+      "actionLabel": "View unit",
+      "slug": "guardian-challenge"
+    },
+    {
+      "name": "Guardian Oath",
+      "icon": "/images/games/slotbound/icons/png-1b8ffe142e17fe7043890f38.webp",
+      "badge": "Active",
+      "subtitle": "Templar · CD 6s · Targets 3",
+      "summary": "Roars to grant the Templar and the 2 allies with the lowest HP a shared shield equal to 40% of the Templar's maximum HP for 3 seconds.",
+      "tags": [
+        "Defense",
+        "Warrior"
+      ],
+      "filterGroup": "Active",
+      "sources": [
+        "Defense",
+        "Warrior"
+      ],
+      "actionHref": "/games/slotbound/wiki/units?q=Templar",
+      "actionLabel": "View unit",
+      "slug": "guardian-oath"
+    },
+    {
+      "name": "Guardian Swordfall",
+      "icon": "/images/games/slotbound/icons/png-e1a73bae80268a529a039662.webp",
+      "badge": "Active",
+      "subtitle": "White Knight · CD 7s · Targets 2",
+      "summary": "Drops swords of light in front of up to 2 allies, dealing ATK 60% damage to nearby enemies. Each sword blocks one direct attack on its ally, then shatters, dealing ATK 40% damage to nearby enemies.",
+      "tags": [
+        "Defense",
+        "Warrior"
+      ],
+      "filterGroup": "Active",
+      "sources": [
+        "Defense",
+        "Warrior"
+      ],
+      "actionHref": "/games/slotbound/wiki/units?q=White%20Knight",
+      "actionLabel": "View unit",
+      "slug": "guardian-swordfall"
+    },
+    {
+      "name": "Headshot",
+      "icon": "/images/games/slotbound/icons/png-db1e97e5c03f21312f892819.webp",
+      "badge": "Active",
+      "subtitle": "Marksman · CD 4s",
+      "summary": "Aims at an enemy's weak point, dealing ATK 200% damage and bonus damage if the enemy is at or below HP 50%.",
+      "tags": [
+        "Attack",
+        "Archer"
+      ],
+      "filterGroup": "Active",
+      "sources": [
+        "Attack",
+        "Archer"
+      ],
+      "actionHref": "/games/slotbound/wiki/units?q=Marksman",
+      "actionLabel": "View unit",
+      "slug": "headshot"
+    },
+    {
+      "name": "Healing Field",
+      "icon": "/images/games/slotbound/icons/png-c245fdb3fb059b43324994c5.webp",
+      "badge": "Active",
+      "subtitle": "Healer · CD 4s",
+      "summary": "Creates a healing field that repeatedly restores HP 5% to the 2 allies with the lowest HP in range for 3 seconds.",
+      "tags": [
+        "Heal",
+        "Mage"
+      ],
+      "filterGroup": "Active",
+      "sources": [
+        "Heal",
+        "Mage"
+      ],
+      "actionHref": "/games/slotbound/wiki/units?q=Healer",
+      "actionLabel": "View unit",
+      "slug": "healing-field"
+    },
+    {
+      "name": "Healing Sanctuary",
+      "icon": "/images/games/slotbound/icons/png-1f19317abff8e7fa68dbd8a8.webp",
+      "badge": "Active",
+      "subtitle": "High Priest · CD 4s",
+      "summary": "Creates a healing sanctuary that repeatedly restores HP 7% to the 3 allies with the lowest HP in range for 3 seconds.",
+      "tags": [
+        "Heal",
+        "Mage"
+      ],
+      "filterGroup": "Active",
+      "sources": [
+        "Heal",
+        "Mage"
+      ],
+      "actionHref": "/games/slotbound/wiki/units?q=High%20Priest",
+      "actionLabel": "View unit",
+      "slug": "healing-sanctuary"
+    },
+    {
+      "name": "Heaven's Judgment",
+      "icon": "/images/games/slotbound/icons/png-dbd3ea639320021795c36faa.webp",
+      "badge": "Active",
+      "subtitle": "Archangel · CD 8s · Targets 1",
+      "summary": "Judges an enemy with light for ATK 400% damage. Judging the same enemy again in a row raises the damage to 550%, then 700%.",
+      "tags": [
+        "Attack",
+        "Duelist"
+      ],
+      "filterGroup": "Active",
+      "sources": [
+        "Attack",
+        "Duelist"
+      ],
+      "actionHref": "/games/slotbound/wiki/units?q=Archangel",
+      "actionLabel": "View unit",
+      "slug": "heavens-judgment"
+    },
+    {
+      "name": "Heavy Kick",
+      "icon": "/images/games/slotbound/icons/png-c62649c0eb4651a53b8b3d98.webp",
+      "badge": "Active",
+      "subtitle": "Bowman · CD 4s",
+      "summary": "Kicks an enemy for 100% ATK damage and applies Move Speed -30%.",
+      "tags": [
+        "Attack",
+        "Warrior"
+      ],
+      "filterGroup": "Active",
+      "sources": [
+        "Attack",
+        "Warrior"
+      ],
+      "actionHref": "/games/slotbound/wiki/units?q=Bowman",
+      "actionLabel": "View unit",
+      "slug": "heavy-kick"
+    },
+    {
+      "name": "Hollow Arrow",
+      "icon": "/images/games/slotbound/icons/png-4cd0e3dd24a044643caea315.webp",
+      "badge": "Active",
+      "subtitle": "Illusion Archer · CD 7s · Targets 1",
+      "summary": "Fires a large illusion arrow that deals ATK 170% damage. In flight it swallows up to 2 enemy basic-attack projectiles and grows stronger.",
+      "tags": [
+        "Attack",
+        "Archer"
+      ],
+      "filterGroup": "Active",
+      "sources": [
+        "Attack",
+        "Archer"
+      ],
+      "actionHref": "/games/slotbound/wiki/units?q=Illusion%20Archer",
+      "actionLabel": "View unit",
+      "slug": "hollow-arrow"
+    },
+    {
+      "name": "Holy Barrier",
+      "icon": "/images/games/slotbound/icons/png-286d865fc9b152ade7de8d12.webp",
+      "badge": "Active",
+      "subtitle": "Holy Knight · CD 5s · Targets 1",
+      "summary": "Raises a shield to block all damage for 1 second, then grants the ally with the lowest HP a shield equal to the damage blocked for 3 seconds.",
+      "tags": [
+        "Defense",
+        "Warrior"
+      ],
+      "filterGroup": "Active",
+      "sources": [
+        "Defense",
+        "Warrior"
+      ],
+      "actionHref": "/games/slotbound/wiki/units?q=Holy%20Knight",
+      "actionLabel": "View unit",
+      "slug": "holy-barrier"
+    },
+    {
+      "name": "Impact Strike",
+      "icon": "/images/games/slotbound/icons/png-36124e46a53c1f77fe9ee0e4.webp",
+      "badge": "Active",
+      "subtitle": "Guard · CD 4s",
+      "summary": "Strikes an enemy hard for ATK 170% damage and knocks the target back.",
+      "tags": [
+        "Attack",
+        "Spear"
+      ],
+      "filterGroup": "Active",
+      "sources": [
+        "Attack",
+        "Spear"
+      ],
+      "actionHref": "/games/slotbound/wiki/units?q=Guard",
+      "actionLabel": "View unit",
+      "slug": "impact-strike"
+    },
+    {
+      "name": "Ironwall Challenge",
+      "icon": "/images/games/slotbound/icons/png-68300fd2f174738efb348092.webp",
+      "badge": "Active",
+      "subtitle": "High Elf Infantry · CD 5s",
+      "summary": "Taunts up to 4 nearby enemies for 3 seconds and blocks all damage with a shield for 1.5 seconds.",
+      "tags": [
+        "Defense",
+        "Spear"
+      ],
+      "filterGroup": "Active",
+      "sources": [
+        "Defense",
+        "Spear"
+      ],
+      "actionHref": "/games/slotbound/wiki/units?q=High%20Elf%20Infantry",
+      "actionLabel": "View unit",
+      "slug": "ironwall-challenge"
+    },
+    {
+      "name": "Judgment’s Radiance",
+      "icon": "/images/games/slotbound/icons/png-cbbd26a4f9e69d51bc2d59e2.webp",
+      "badge": "Active",
+      "subtitle": "Arbiter · CD 7s · Targets 2",
+      "summary": "Raises a hammer to release a burst of light, dealing ATK 180% damage to each of up to 2 nearby enemies and preventing skill use for 3 seconds.",
+      "tags": [
+        "Attack",
+        "Duelist"
+      ],
+      "filterGroup": "Active",
+      "sources": [
+        "Attack",
+        "Duelist"
+      ],
+      "actionHref": "/games/slotbound/wiki/units?q=Arbiter",
+      "actionLabel": "View unit",
+      "slug": "judgments-radiance"
+    },
+    {
+      "name": "Lance Extension",
+      "icon": "/images/games/slotbound/icons/png-932202a513cd5662d3f4608c.webp",
+      "badge": "Active",
+      "subtitle": "Spear Adept · CD 7s · Targets 2",
+      "summary": "For 3 seconds, the spear lengthens and basic attacks pierce up to 2 enemies ahead. Deals ATK 130% damage to the main target and 60% to the enemy behind.",
+      "tags": [
+        "Support",
+        "Spear"
+      ],
+      "filterGroup": "Active",
+      "sources": [
+        "Support",
+        "Spear"
+      ],
+      "actionHref": "/games/slotbound/wiki/units?q=Spear%20Adept",
+      "actionLabel": "View unit",
+      "slug": "lance-extension"
+    },
+    {
+      "name": "Legion of the Dead",
+      "icon": "/images/games/slotbound/icons/png-2db84946d17cab32b3fb7b00.webp",
+      "badge": "Active",
+      "subtitle": "Lich Lord · CD 8s · Targets 3",
+      "summary": "Summons 3 undead. When recast, replaces up to 2 fallen summons.",
+      "tags": [
+        "Summon",
+        "Mage"
+      ],
+      "filterGroup": "Active",
+      "sources": [
+        "Summon",
+        "Mage"
+      ],
+      "actionHref": "/games/slotbound/wiki/units?q=Lich%20Lord",
+      "actionLabel": "View unit",
+      "slug": "legion-of-the-dead"
+    },
+    {
+      "name": "Life Sap",
+      "icon": "/images/games/slotbound/icons/png-e1b15c6f5a7d6aa5cfd78d01.webp",
+      "badge": "Active",
+      "subtitle": "Ent · CD 5s",
+      "summary": "Strikes for 115% ATK damage and restores 8% of max HP.",
+      "tags": [
+        "Attack",
+        "Duelist"
+      ],
+      "filterGroup": "Active",
+      "sources": [
+        "Attack",
+        "Duelist"
+      ],
+      "actionHref": "/games/slotbound/wiki/units?q=Ent",
+      "actionLabel": "View unit",
+      "slug": "life-sap"
+    },
+    {
+      "name": "Life Siphon",
+      "icon": "/images/games/slotbound/icons/png-6cb5050861ee04803eadd173.webp",
+      "badge": "Active",
+      "subtitle": "Dark Mage · CD 6s · Targets 1",
+      "summary": "Fires a skull bolt that deals ATK 160% damage, storing half the health it takes in an orb. The orb heals an ally at 70% health or lower.",
+      "tags": [
+        "Attack",
+        "Mage"
+      ],
+      "filterGroup": "Active",
+      "sources": [
+        "Attack",
+        "Mage"
+      ],
+      "actionHref": "/games/slotbound/wiki/units?q=Dark%20Mage",
+      "actionLabel": "View unit",
+      "slug": "life-siphon"
+    },
+    {
+      "name": "Mass Charm",
+      "icon": "/images/games/slotbound/icons/png-18bb867e745afafe772958a6.webp",
+      "badge": "Active",
+      "subtitle": "Illusionist · CD 10s · Targets 2",
+      "summary": "Turns up to 2 nearest non-boss enemies into allies for 3 seconds.",
+      "tags": [
+        "Disrupt",
+        "Jester"
+      ],
+      "filterGroup": "Active",
+      "sources": [
+        "Disrupt",
+        "Jester"
+      ],
+      "actionHref": "/games/slotbound/wiki/units?q=Illusionist",
+      "actionLabel": "View unit",
+      "slug": "mass-charm"
+    },
+    {
+      "name": "Moonlit Memory",
+      "icon": "/images/games/slotbound/icons/png-3a92efcdfcd9e0a665fee59f.webp",
+      "badge": "Active",
+      "subtitle": "Moon Priestess · CD 8s · Targets 2",
+      "summary": "For 4 seconds, moonlight remembers 30% of the direct damage allies take. When it ends, the remembered damage heals up to 2 allies with the lowest health.",
+      "tags": [
+        "Support",
+        "Cavalry"
+      ],
+      "filterGroup": "Active",
+      "sources": [
+        "Support",
+        "Cavalry"
+      ],
+      "actionHref": "/games/slotbound/wiki/units?q=Moon%20Priestess",
+      "actionLabel": "View unit",
+      "slug": "moonlit-memory"
+    },
+    {
+      "name": "Mountain Roar",
+      "icon": "/images/games/slotbound/icons/png-7b33531b8049be4078279a9f.webp",
+      "badge": "Active",
+      "subtitle": "Primitive Mage · CD 10s",
+      "summary": "Summons a bear that taunts nearby enemies on arrival. If one already exists, restores its HP.",
+      "tags": [
+        "Summon",
+        "Mage"
+      ],
+      "filterGroup": "Active",
+      "sources": [
+        "Summon",
+        "Mage"
+      ],
+      "actionHref": "/games/slotbound/wiki/units?q=Primitive%20Mage",
+      "actionLabel": "View unit",
+      "slug": "mountain-roar"
+    },
+    {
+      "name": "Nightmare Flurry",
+      "icon": "/images/games/slotbound/icons/png-7cf71699b02fa3c5fd9dd2e9.webp",
+      "badge": "Passive",
+      "subtitle": "Nightmare · Targets 1",
+      "summary": "Basic attacks have a 20% chance to unleash 3 magic thrusts in a row, dealing a total of ATK 200% damage.",
+      "tags": [
+        "Attack",
+        "Cavalry"
+      ],
+      "filterGroup": "Passive",
+      "sources": [
+        "Attack",
+        "Cavalry"
+      ],
+      "actionHref": "/games/slotbound/wiki/units?q=Nightmare",
+      "actionLabel": "View unit",
+      "slug": "nightmare-flurry"
+    },
+    {
+      "name": "Overload Discharge",
+      "icon": "/images/games/slotbound/icons/png-6d3e292f1fe40280317d83e4.webp",
+      "badge": "Active",
+      "subtitle": "Frankenstein · CD 5s",
+      "summary": "Deals 90% ATK damage to up to 4 enemies. Kills chain 45% ATK damage to up to 2 nearby enemies.",
+      "tags": [
+        "Attack",
+        "Duelist"
+      ],
+      "filterGroup": "Active",
+      "sources": [
+        "Attack",
+        "Duelist"
+      ],
+      "actionHref": "/games/slotbound/wiki/units?q=Frankenstein",
+      "actionLabel": "View unit",
+      "slug": "overload-discharge"
+    },
+    {
+      "name": "Peerless Spear",
+      "icon": "/images/games/slotbound/icons/png-7bb4c00d379dc4b17e31441b.webp",
+      "badge": "Active",
+      "subtitle": "Lance Master · CD 8s · Targets 3",
+      "summary": "For 4 seconds, the spear lengthens and basic attacks pierce up to 3 enemies ahead. Deals ATK 130% damage to the main target and 60% to each enemy behind.",
+      "tags": [
+        "Support",
+        "Spear"
+      ],
+      "filterGroup": "Active",
+      "sources": [
+        "Support",
+        "Spear"
+      ],
+      "actionHref": "/games/slotbound/wiki/units?q=Lance%20Master",
+      "actionLabel": "View unit",
+      "slug": "peerless-spear"
+    },
+    {
+      "name": "Piercing Bullet",
+      "icon": "/images/games/slotbound/icons/png-99a0364b1d20a1541d928c78.webp",
+      "badge": "Active",
+      "subtitle": "Ranger · CD 4s",
+      "summary": "Fires a piercing bullet that deals 120% ATK damage to up to 2 enemies.",
+      "tags": [
+        "Attack",
+        "Archer"
+      ],
+      "filterGroup": "Active",
+      "sources": [
+        "Attack",
+        "Archer"
+      ],
+      "actionHref": "/games/slotbound/wiki/units?q=Ranger",
+      "actionLabel": "View unit",
+      "slug": "piercing-bullet"
+    },
+    {
+      "name": "Piercing Thrust",
+      "icon": "/images/games/slotbound/icons/png-ca813242a55a97cef2cd9247.webp",
+      "badge": "Active",
+      "subtitle": "Veteran · CD 4s",
+      "summary": "Thrusts forward, dealing ATK 120% piercing damage to up to 2 enemies.",
+      "tags": [
+        "Attack",
+        "Duelist"
+      ],
+      "filterGroup": "Active",
+      "sources": [
+        "Attack",
+        "Duelist"
+      ],
+      "actionHref": "/games/slotbound/wiki/units?q=Veteran",
+      "actionLabel": "View unit",
+      "slug": "piercing-thrust"
+    },
+    {
+      "name": "Precision Shot",
+      "icon": "/images/games/slotbound/icons/png-b6c5726948fdbca865c81a4b.webp",
+      "badge": "Active",
+      "subtitle": "Patroller · CD 4s",
+      "summary": "Targets an enemy's weakness, dealing ATK 180% damage.",
+      "tags": [
+        "Attack",
+        "Archer"
+      ],
+      "filterGroup": "Active",
+      "sources": [
+        "Attack",
+        "Archer"
+      ],
+      "actionHref": "/games/slotbound/wiki/units?q=Patroller",
+      "actionLabel": "View unit",
+      "slug": "precision-shot"
+    },
+    {
+      "name": "Prophetic Mirror",
+      "icon": "/images/games/slotbound/icons/png-8c25ab7a5b4eb130ac78b1b8.webp",
+      "badge": "Active",
+      "subtitle": "Oracle · CD 9s · Targets 2",
+      "summary": "Up to 2 allies each cast their next attack spell once more. The copied spells strike at 80% power, based on your own ATK.",
+      "tags": [
+        "Support",
+        "Mage"
+      ],
+      "filterGroup": "Active",
+      "sources": [
+        "Support",
+        "Mage"
+      ],
+      "actionHref": "/games/slotbound/wiki/units?q=Oracle",
+      "actionLabel": "View unit",
+      "slug": "prophetic-mirror"
+    },
+    {
+      "name": "Reaper's Dance",
+      "icon": "/images/games/slotbound/icons/png-538de5575f355336b879ae36.webp",
+      "badge": "Active",
+      "subtitle": "Reaper · CD 7s · Targets 3",
+      "summary": "Spreads twin scythes and slashes in every direction around itself, dealing ATK 160% damage to up to 3 nearby enemies each.",
+      "tags": [
+        "Attack",
+        "Duelist"
+      ],
+      "filterGroup": "Active",
+      "sources": [
+        "Attack",
+        "Duelist"
+      ],
+      "actionHref": "/games/slotbound/wiki/units?q=Reaper",
+      "actionLabel": "View unit",
+      "slug": "reapers-dance"
+    },
+    {
+      "name": "Rift Arsenal",
+      "icon": "/images/games/slotbound/icons/png-00723d89566f75a32aa61641.webp",
+      "badge": "Active",
+      "subtitle": "Sky Spearman · CD 7s · Targets 3",
+      "summary": "Draws a spear from a rift and fires it, dealing ATK 180% damage. For 4 seconds, when other allies use active skills, fires up to 2 extra spears.",
+      "tags": [
+        "Attack",
+        "Spear"
+      ],
+      "filterGroup": "Active",
+      "sources": [
+        "Attack",
+        "Spear"
+      ],
+      "actionHref": "/games/slotbound/wiki/units?q=Sky%20Spearman",
+      "actionLabel": "View unit",
+      "slug": "rift-arsenal"
+    },
+    {
+      "name": "Root Drain",
+      "icon": "/images/games/slotbound/icons/png-f0f6fef03f1b54c087e3f6de.webp",
+      "badge": "Active",
+      "subtitle": "Ent Lord · CD 5s",
+      "summary": "Deals 80% ATK damage to up to 3 nearby enemies and restores 4% max HP for each enemy hit.",
+      "tags": [
+        "Attack",
+        "Duelist"
+      ],
+      "filterGroup": "Active",
+      "sources": [
+        "Attack",
+        "Duelist"
+      ],
+      "actionHref": "/games/slotbound/wiki/units?q=Ent%20Lord",
+      "actionLabel": "View unit",
+      "slug": "root-drain"
+    },
+    {
+      "name": "Ruin Tremor",
+      "icon": "/images/games/slotbound/icons/png-6fa904c462f9924b0a0407ea.webp",
+      "badge": "Passive",
+      "subtitle": "Magnus · CD 5s · Targets 3",
+      "summary": "On a kill, stomps the ground, dealing ATK 70% damage to up to 3 nearby enemies and gaining a shield for 3 seconds.",
+      "tags": [
+        "Attack",
+        "Warrior"
+      ],
+      "filterGroup": "Passive",
+      "sources": [
+        "Attack",
+        "Warrior"
+      ],
+      "actionHref": "/games/slotbound/wiki/units?q=Magnus",
+      "actionLabel": "View unit",
+      "slug": "ruin-tremor"
+    },
+    {
+      "name": "Rupturing Descent",
+      "icon": "/images/games/slotbound/icons/png-32929a26b80fd5712b0156f4.webp",
+      "badge": "Active",
+      "subtitle": "Fallen Angel · CD 8s · Targets 3",
+      "summary": "Plunges down, dealing 180% ATK damage to each of up to 3 enemies. A shockwave bursts from each enemy hit, dealing 60% ATK damage to the other enemies hit nearby.",
+      "tags": [
+        "Attack",
+        "Duelist"
+      ],
+      "filterGroup": "Active",
+      "sources": [
+        "Attack",
+        "Duelist"
+      ],
+      "actionHref": "/games/slotbound/wiki/units?q=Fallen%20Angel",
+      "actionLabel": "View unit",
+      "slug": "rupturing-descent"
+    },
+    {
+      "name": "Salvation Arrow",
+      "icon": "/images/games/slotbound/icons/png-7943cc5ca82920200369f8dd.webp",
+      "badge": "Passive",
+      "subtitle": "Cupid · Targets 1",
+      "summary": "Revives the first ally to fall at 40% of their max HP.",
+      "tags": [
+        "Support",
+        "Archer"
+      ],
+      "filterGroup": "Passive",
+      "sources": [
+        "Support",
+        "Archer"
+      ],
+      "actionHref": "/games/slotbound/wiki/units?q=Cupid",
+      "actionLabel": "View unit",
+      "slug": "salvation-arrow"
+    },
+    {
+      "name": "Savage Slash",
+      "icon": "/images/games/slotbound/icons/png-2198e63d704b5995668751eb.webp",
+      "badge": "Active",
+      "subtitle": "Outlaw · CD 4s",
+      "summary": "Slashes an enemy for ATK 130% damage and inflicts stronger bleeding that deals ATK 30% damage each second. Deals ATK 170% damage if the enemy is already bleeding.",
+      "tags": [
+        "Attack",
+        "Spear"
+      ],
+      "filterGroup": "Active",
+      "sources": [
+        "Attack",
+        "Spear"
+      ],
+      "actionHref": "/games/slotbound/wiki/units?q=Outlaw",
+      "actionLabel": "View unit",
+      "slug": "savage-slash"
+    },
+    {
+      "name": "Savage Tusk",
+      "icon": "/images/games/slotbound/icons/png-23214cf66b56d505af2e05a6.webp",
+      "badge": "Active",
+      "subtitle": "Wild Mage · CD 8s",
+      "summary": "Summons a boar that fights until defeated. If one already exists, restores its HP.",
+      "tags": [
+        "Summon",
+        "Mage"
+      ],
+      "filterGroup": "Active",
+      "sources": [
+        "Summon",
+        "Mage"
+      ],
+      "actionHref": "/games/slotbound/wiki/units?q=Wild%20Mage",
+      "actionLabel": "View unit",
+      "slug": "savage-tusk"
+    },
+    {
+      "name": "Shackle Arrow",
+      "icon": "/images/games/slotbound/icons/png-a630417560d3fb54de335b53.webp",
+      "badge": "Active",
+      "subtitle": "Elf Archer · CD 4s",
+      "summary": "Fires an arrow for 120% ATK damage and applies Move Speed -35% to the target.",
+      "tags": [
+        "Attack",
+        "Archer"
+      ],
+      "filterGroup": "Active",
+      "sources": [
+        "Attack",
+        "Archer"
+      ],
+      "actionHref": "/games/slotbound/wiki/units?q=Elf%20Archer",
+      "actionLabel": "View unit",
+      "slug": "shackle-arrow"
+    },
+    {
+      "name": "Shadow Harvest",
+      "icon": "/images/games/slotbound/icons/png-0c501b3e341555a27ea29593.webp",
+      "badge": "Passive",
+      "subtitle": "Dark Swordsman",
+      "summary": "Killing an enemy absorbs its shadow, granting a shield equal to 15% of your max HP for 2 seconds.",
+      "tags": [
+        "Defense",
+        "Warrior"
+      ],
+      "filterGroup": "Passive",
+      "sources": [
+        "Defense",
+        "Warrior"
+      ],
+      "actionHref": "/games/slotbound/wiki/units?q=Dark%20Swordsman",
+      "actionLabel": "View unit",
+      "slug": "shadow-harvest"
+    },
+    {
+      "name": "Shatter Cannon",
+      "icon": "/images/games/slotbound/icons/png-78e9f2dbe735b742a78ab5b6.webp",
+      "badge": "Active",
+      "subtitle": "Cannoneer · CD 6s · Targets 1",
+      "summary": "Fires a powerful cannonball at the enemy with the longest Range, dealing 200% ATK damage and reducing their Range to 60 for 4 seconds.",
+      "tags": [
+        "Attack",
+        "Archer"
+      ],
+      "filterGroup": "Active",
+      "sources": [
+        "Attack",
+        "Archer"
+      ],
+      "actionHref": "/games/slotbound/wiki/units?q=Cannoneer",
+      "actionLabel": "View unit",
+      "slug": "shatter-cannon"
+    },
+    {
+      "name": "Shrink Ray",
+      "icon": "/images/games/slotbound/icons/png-b276b4ff930ee889d025a31d.webp",
+      "badge": "Active",
+      "subtitle": "Specter · CD 7s · Targets 1",
+      "summary": "Fires a Shrink Ray, dealing ATK 140% damage. The enemy hit shrinks for 3 seconds, dealing 30% less direct damage.",
+      "tags": [
+        "Attack",
+        "Duelist"
+      ],
+      "filterGroup": "Active",
+      "sources": [
+        "Attack",
+        "Duelist"
+      ],
+      "actionHref": "/games/slotbound/wiki/units?q=Specter",
+      "actionLabel": "View unit",
+      "slug": "shrink-ray"
+    },
+    {
+      "name": "Soul Feast",
+      "icon": "/images/games/slotbound/icons/png-8c9e7c18e9a75e38695e2e81.webp",
+      "badge": "Active",
+      "subtitle": "Warlock · CD 7s · Targets 2",
+      "summary": "Fires skull bolts at up to 2 enemies, dealing ATK 180% damage to each, storing half the health taken in orbs. The orbs heal allies at 70% health or lower.",
+      "tags": [
+        "Attack",
+        "Mage"
+      ],
+      "filterGroup": "Active",
+      "sources": [
+        "Attack",
+        "Mage"
+      ],
+      "actionHref": "/games/slotbound/wiki/units?q=Warlock",
+      "actionLabel": "View unit",
+      "slug": "soul-feast"
+    },
+    {
+      "name": "Soul Severance",
+      "icon": "/images/games/slotbound/icons/png-440ea5cb46d7054a32dc8781.webp",
+      "badge": "Active",
+      "subtitle": "Soul Reaper · CD 8s · Targets 4",
+      "summary": "Unleashes the power of twin scythes in every direction, dealing ATK 180% damage to up to 4 nearby enemies each.",
+      "tags": [
+        "Attack",
+        "Duelist"
+      ],
+      "filterGroup": "Active",
+      "sources": [
+        "Attack",
+        "Duelist"
+      ],
+      "actionHref": "/games/slotbound/wiki/units?q=Soul%20Reaper",
+      "actionLabel": "View unit",
+      "slug": "soul-severance"
+    },
+    {
+      "name": "Spear Cyclone",
+      "icon": "/images/games/slotbound/icons/png-78b92648521f154ed1858a92.webp",
+      "badge": "Active",
+      "subtitle": "Gladiator · CD 6s · Targets 3",
+      "summary": "Rapidly spins the spear, dealing 25% ATK damage 5 times to up to 3 nearby enemies and knocking away up to 2 basic-attack projectiles.",
+      "tags": [
+        "Attack",
+        "Spear"
+      ],
+      "filterGroup": "Active",
+      "sources": [
+        "Attack",
+        "Spear"
+      ],
+      "actionHref": "/games/slotbound/wiki/units?q=Gladiator",
+      "actionLabel": "View unit",
+      "slug": "spear-cyclone"
+    },
+    {
+      "name": "Spectral Return",
+      "icon": "/images/games/slotbound/icons/png-5d1a24d227e25d7bfe5f6c7d.webp",
+      "badge": "Active",
+      "subtitle": "Revenant · CD 8s · Targets 4",
+      "summary": "A wraith breaks out of his body and pierces up to 4 enemies, dealing ATK 100% damage to each, then ATK 80% to each again on its way back.",
+      "tags": [
+        "Attack",
+        "Spear"
+      ],
+      "filterGroup": "Active",
+      "sources": [
+        "Attack",
+        "Spear"
+      ],
+      "actionHref": "/games/slotbound/wiki/units?q=Revenant",
+      "actionLabel": "View unit",
+      "slug": "spectral-return"
+    },
+    {
+      "name": "Spectral Rush",
+      "icon": "/images/games/slotbound/icons/png-aa027114481651134a564400.webp",
+      "badge": "Active",
+      "subtitle": "Wraithspear · CD 7s · Targets 3",
+      "summary": "A wraith breaks out of his body and rushes through enemies, dealing ATK 130% damage to each of up to 3 before returning.",
+      "tags": [
+        "Attack",
+        "Spear"
+      ],
+      "filterGroup": "Active",
+      "sources": [
+        "Attack",
+        "Spear"
+      ],
+      "actionHref": "/games/slotbound/wiki/units?q=Wraithspear",
+      "actionLabel": "View unit",
+      "slug": "spectral-rush"
+    },
+    {
+      "name": "Spell Echo",
+      "icon": "/images/games/slotbound/icons/png-a3ae0c3776a60c26ae6628e5.webp",
+      "badge": "Active",
+      "subtitle": "Diviner · CD 8s · Targets 1",
+      "summary": "Copies one ally's next skill and repeats it at half its original effect.",
+      "tags": [
+        "Support",
+        "Mage"
+      ],
+      "filterGroup": "Active",
+      "sources": [
+        "Support",
+        "Mage"
+      ],
+      "actionHref": "/games/slotbound/wiki/units?q=Diviner",
+      "actionLabel": "View unit",
+      "slug": "spell-echo"
+    },
+    {
+      "name": "Spellblade Vortex",
+      "icon": "/images/games/slotbound/icons/png-7186070d171514d9b95f5b69.webp",
+      "badge": "Active",
+      "subtitle": "Spellblade · CD 6s · Targets 2",
+      "summary": "Throws a spellblade at the farthest enemy. The spinning blade damages the target and the enemy closest to it, pulling the second enemy toward the target.",
+      "tags": [
+        "Attack",
+        "Warrior"
+      ],
+      "filterGroup": "Active",
+      "sources": [
+        "Attack",
+        "Warrior"
+      ],
+      "actionHref": "/games/slotbound/wiki/units?q=Spellblade",
+      "actionLabel": "View unit",
+      "slug": "spellblade-vortex"
+    },
+    {
+      "name": "Storm Blade",
+      "icon": "/images/games/slotbound/icons/png-b28933370908c710bf78c30d.webp",
+      "badge": "Active",
+      "subtitle": "Pirate King · CD 4s",
+      "summary": "Launches a storm blade forward, dealing ATK 130% damage to enemies.",
+      "tags": [
+        "Attack",
+        "Warrior"
+      ],
+      "filterGroup": "Active",
+      "sources": [
+        "Attack",
+        "Warrior"
+      ],
+      "actionHref": "/games/slotbound/wiki/units?q=Pirate%20King",
+      "actionLabel": "View unit",
+      "slug": "storm-blade"
+    },
+    {
+      "name": "Suppressive Round",
+      "icon": "/images/games/slotbound/icons/png-f999f114aacf695134f38e0c.webp",
+      "badge": "Active",
+      "subtitle": "Artillerist · CD 5s · Targets 1",
+      "summary": "Shoots the enemy with the longest range, dealing 150% ATK damage and inflicting -35% Range.",
+      "tags": [
+        "Attack",
+        "Archer"
+      ],
+      "filterGroup": "Active",
+      "sources": [
+        "Attack",
+        "Archer"
+      ],
+      "actionHref": "/games/slotbound/wiki/units?q=Artillerist",
+      "actionLabel": "View unit",
+      "slug": "suppressive-round"
+    },
+    {
+      "name": "Temporal Assault",
+      "icon": "/images/games/slotbound/icons/png-f32fd23969752cc9c0d73868.webp",
+      "badge": "Active",
+      "subtitle": "Chrono Walker · CD 9s · Targets 1",
+      "summary": "Slashes an enemy for ATK 240% damage, then fights it alongside 1 ally in a rift in time for 3 seconds. Gains ASPD +50% for the duration.",
+      "tags": [
+        "Attack",
+        "Cavalry"
+      ],
+      "filterGroup": "Active",
+      "sources": [
+        "Attack",
+        "Cavalry"
+      ],
+      "actionHref": "/games/slotbound/wiki/units?q=Chrono%20Walker",
+      "actionLabel": "View unit",
+      "slug": "temporal-assault"
+    },
+    {
+      "name": "Timed Keg",
+      "icon": "/images/games/slotbound/icons/png-8aa8ef2a32a242d273ee9219.webp",
+      "badge": "Active",
+      "subtitle": "Grenadier · CD 6s · Targets 3",
+      "summary": "Throws an explosive keg at the enemy with the highest HP. After 1.5 seconds, it explodes, dealing 110% ATK damage to the target and up to 2 nearby enemies and knocking them back.",
+      "tags": [
+        "Attack",
+        "Archer"
+      ],
+      "filterGroup": "Active",
+      "sources": [
+        "Attack",
+        "Archer"
+      ],
+      "actionHref": "/games/slotbound/wiki/units?q=Grenadier",
+      "actionLabel": "View unit",
+      "slug": "timed-keg"
+    },
+    {
+      "name": "Titan's Gaze",
+      "icon": "/images/games/slotbound/icons/png-63731bf4e21032be47a78462.webp",
+      "badge": "Active",
+      "subtitle": "Titan · CD 7s · Targets 2",
+      "summary": "Fires a Shrink Ray, dealing ATK 140% damage to up to 2 enemies in front. Enemies hit shrink for 3 seconds, dealing 35% less direct damage.",
+      "tags": [
+        "Attack",
+        "Duelist"
+      ],
+      "filterGroup": "Active",
+      "sources": [
+        "Attack",
+        "Duelist"
+      ],
+      "actionHref": "/games/slotbound/wiki/units?q=Titan",
+      "actionLabel": "View unit",
+      "slug": "titans-gaze"
+    },
+    {
+      "name": "TripleShot",
+      "icon": "/images/games/slotbound/icons/png-23910f7f2fb33a5ef9e9aaf9.webp",
+      "badge": "Active",
+      "subtitle": "Longbowman · CD 4s",
+      "summary": "Fires 3 arrows at up to 3 enemies, each dealing ATK 100% damage.",
+      "tags": [
+        "Attack",
+        "Archer"
+      ],
+      "filterGroup": "Active",
+      "sources": [
+        "Attack",
+        "Archer"
+      ],
+      "actionHref": "/games/slotbound/wiki/units?q=Longbowman",
+      "actionLabel": "View unit",
+      "slug": "tripleshot"
+    },
+    {
+      "name": "Triple Tide",
+      "icon": "/images/games/slotbound/icons/png-54c91e3daf263545f99dec0b.webp",
+      "badge": "Active",
+      "subtitle": "Undine · CD 7s · Targets 3",
+      "summary": "Unleashes waves that deal 110% ATK damage to each of up to 3 enemies and knock them back. Restores 6% of maximum HP and removes a debuff from up to 2 allies the waves pass through.",
+      "tags": [
+        "Attack",
+        "Mage"
+      ],
+      "filterGroup": "Active",
+      "sources": [
+        "Attack",
+        "Mage"
+      ],
+      "actionHref": "/games/slotbound/wiki/units?q=Undine",
+      "actionLabel": "View unit",
+      "slug": "triple-tide"
+    },
+    {
+      "name": "Twilight Barrage",
+      "icon": "/images/games/slotbound/icons/png-e4fff84ed8979d42feb17234.webp",
+      "badge": "Active",
+      "subtitle": "Raven · CD 8s · Targets 4",
+      "summary": "Unleashes a downpour of arrows that pushes enemies back; each arrow deals ATK 60% damage.",
+      "tags": [
+        "Attack",
+        "Archer"
+      ],
+      "filterGroup": "Active",
+      "sources": [
+        "Attack",
+        "Archer"
+      ],
+      "actionHref": "/games/slotbound/wiki/units?q=Raven",
+      "actionLabel": "View unit",
+      "slug": "twilight-barrage"
+    },
+    {
+      "name": "Multishot",
+      "icon": "/images/games/slotbound/icons/png-889351945e904e3e1e18a8d1.webp",
+      "badge": "Active",
+      "subtitle": "Crossbowman · CD 4s",
+      "summary": "Fires 2 arrows at up to 2 enemies, each dealing ATK 80% damage.",
+      "tags": [
+        "Attack",
+        "Archer"
+      ],
+      "filterGroup": "Active",
+      "sources": [
+        "Attack",
+        "Archer"
+      ],
+      "actionHref": "/games/slotbound/wiki/units?q=Crossbowman",
+      "actionLabel": "View unit",
+      "slug": "multishot"
+    },
+    {
+      "name": "Two Faced Card",
+      "icon": "/images/games/slotbound/icons/png-6bdc13ffe607e7e328e0c68c.webp",
+      "badge": "Active",
+      "subtitle": "Jester · CD 6s · Targets 1",
+      "summary": "Uses a random card. [PRANK] The enemy's next basic attack targets another enemy. [CHEER] One ally immediately performs a basic attack.",
+      "tags": [
+        "Disrupt",
+        "Jester"
+      ],
+      "filterGroup": "Active",
+      "sources": [
+        "Disrupt",
+        "Jester"
+      ],
+      "actionHref": "/games/slotbound/wiki/units?q=Jester",
+      "actionLabel": "View unit",
+      "slug": "two-faced-card"
+    },
+    {
+      "name": "Victory Signal",
+      "icon": "/images/games/slotbound/icons/png-40b4c9c9c2b6a7f331a44165.webp",
+      "badge": "Passive",
+      "subtitle": "Hussar · Targets all",
+      "summary": "Each kill or 6 basic attack hits against bosses fills 1 flag segment. At 4 segments, grants all allies ASPD +15% for 4 seconds.",
+      "tags": [
+        "Support",
+        "Cavalry"
+      ],
+      "filterGroup": "Passive",
+      "sources": [
+        "Support",
+        "Cavalry"
+      ],
+      "actionHref": "/games/slotbound/wiki/units?q=Hussar",
+      "actionLabel": "View unit",
+      "slug": "victory-signal"
+    },
+    {
+      "name": "Volt Saw",
+      "icon": "/images/games/slotbound/icons/png-3cf83a29fb435d0d9ffe0264.webp",
+      "badge": "Active",
+      "subtitle": "Victor · CD 4s",
+      "summary": "Slashes for 150% ATK damage and deals 80% ATK damage to up to 2 nearby enemies.",
+      "tags": [
+        "Attack",
+        "Duelist"
+      ],
+      "filterGroup": "Active",
+      "sources": [
+        "Attack",
+        "Duelist"
+      ],
+      "actionHref": "/games/slotbound/wiki/units?q=Victor",
+      "actionLabel": "View unit",
+      "slug": "volt-saw"
+    },
+    {
+      "name": "Wild Stampede",
+      "icon": "/images/games/slotbound/icons/png-70965e811d43f5bc44a7600f.webp",
+      "badge": "Active",
+      "subtitle": "Centaur · CD 8s · Targets 4",
+      "summary": "Four wild horses race across the battlefield, dealing 160% ATK damage to each of up to 4 enemies and knocking them back.",
+      "tags": [
+        "Attack",
+        "Cavalry"
+      ],
+      "filterGroup": "Active",
+      "sources": [
+        "Attack",
+        "Cavalry"
+      ],
+      "actionHref": "/games/slotbound/wiki/units?q=Centaur",
+      "actionLabel": "View unit",
+      "slug": "wild-stampede"
+    },
+    {
+      "name": "Wings of Victory",
+      "icon": "/images/games/slotbound/icons/png-11a70c8a43a3bebbaa59f0de.webp",
+      "badge": "Passive",
+      "subtitle": "Winged Hussar · Targets all",
+      "summary": "Each kill or 6 basic attack hits against bosses fills 1 wing segment. At 4 segments, grants all allies ASPD +25% and Move Speed +30% for 4 seconds.",
+      "tags": [
+        "Support",
+        "Cavalry"
+      ],
+      "filterGroup": "Passive",
+      "sources": [
+        "Support",
+        "Cavalry"
+      ],
+      "actionHref": "/games/slotbound/wiki/units?q=Winged%20Hussar",
+      "actionLabel": "View unit",
+      "slug": "wings-of-victory"
+    }
+  ]
+}

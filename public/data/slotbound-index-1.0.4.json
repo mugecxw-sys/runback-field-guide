@@ -1,0 +1,275 @@
+{
+  "game": "slotbound",
+  "version": "1.0.4",
+  "hotfix": 2,
+  "steamBuild": "27012123",
+  "extractedAt": "2026-12-07",
+  "previewMode": false,
+  "totalCategories": 15,
+  "totalEntries": 1008,
+  "groups": [
+    {
+      "id": "roster-combat",
+      "label": "Roster & Combat"
+    },
+    {
+      "id": "run-build",
+      "label": "Run Build & Relics"
+    },
+    {
+      "id": "modifiers-awakening",
+      "label": "Modifiers & Awakening"
+    },
+    {
+      "id": "progression-endless",
+      "label": "Progression & Endless"
+    }
+  ],
+  "categories": [
+    {
+      "slug": "units",
+      "label": "Units",
+      "groupId": "roster-combat",
+      "groupLabel": "Roster & Combat",
+      "description": "All 155 summonable units with client-compiled HP, ATK, ASPD, range, upgrade paths, classes, factions, and signature skills.",
+      "file": "slotbound-units-1.0.4.json",
+      "count": 155,
+      "totalCount": 155,
+      "iconCoverage": {
+        "withIcon": 155,
+        "total": 155,
+        "previewWithIcon": 155
+      },
+      "filterLabel": "Filter by grade",
+      "sourceFilterLabel": "Filter by class & faction"
+    },
+    {
+      "slug": "enemies",
+      "label": "Enemies",
+      "groupId": "roster-combat",
+      "groupLabel": "Roster & Combat",
+      "description": "All 77 campaign enemies and stage bosses with client spawn HP, ATK, attack period, combat power, and wave ranges.",
+      "file": "slotbound-enemies-1.0.4.json",
+      "count": 77,
+      "totalCount": 77,
+      "iconCoverage": {
+        "withIcon": 77,
+        "total": 77,
+        "previewWithIcon": 77
+      },
+      "filterLabel": "Filter by threat",
+      "sourceFilterLabel": "Filter by stage"
+    },
+    {
+      "slug": "skills",
+      "label": "Skills",
+      "groupId": "roster-combat",
+      "groupLabel": "Roster & Combat",
+      "description": "All 125 active and passive unit skills with client effect text, cooldowns, target counts, and owner links.",
+      "file": "slotbound-skills-1.0.4.json",
+      "count": 125,
+      "totalCount": 125,
+      "iconCoverage": {
+        "withIcon": 125,
+        "total": 125,
+        "previewWithIcon": 125
+      },
+      "filterLabel": "Filter by activation",
+      "sourceFilterLabel": "Filter by role & class"
+    },
+    {
+      "slug": "items",
+      "label": "Items",
+      "groupId": "run-build",
+      "groupLabel": "Run Build & Relics",
+      "description": "All 63 shop items with client Lv.1 to max-level effects, rarity tiers, costs, and unlock availability.",
+      "file": "slotbound-items-1.0.4.json",
+      "count": 63,
+      "totalCount": 63,
+      "iconCoverage": {
+        "withIcon": 63,
+        "total": 63,
+        "previewWithIcon": 63
+      },
+      "filterLabel": "Filter by rarity",
+      "sourceFilterLabel": "Filter by availability"
+    },
+    {
+      "slug": "cores",
+      "label": "Cores",
+      "groupId": "run-build",
+      "groupLabel": "Run Build & Relics",
+      "description": "All 48 run-modifying Cores with client effects, rarity tiers, and trigger cadences.",
+      "file": "slotbound-cores-1.0.4.json",
+      "count": 48,
+      "totalCount": 48,
+      "iconCoverage": {
+        "withIcon": 48,
+        "total": 48,
+        "previewWithIcon": 48
+      },
+      "filterLabel": "Filter by rarity",
+      "sourceFilterLabel": "Filter by trigger"
+    },
+    {
+      "slug": "fate-stones",
+      "label": "Fate Stones",
+      "groupId": "run-build",
+      "groupLabel": "Run Build & Relics",
+      "description": "All 15 Fate Stones with client-verified grade roll odds, grades, and linked quest counts.",
+      "file": "slotbound-fate-stones-1.0.4.json",
+      "count": 15,
+      "totalCount": 15,
+      "iconCoverage": {
+        "withIcon": 15,
+        "total": 15,
+        "previewWithIcon": 15
+      },
+      "filterLabel": "Filter by grade"
+    },
+    {
+      "slug": "factions",
+      "label": "Factions",
+      "groupId": "run-build",
+      "groupLabel": "Run Build & Relics",
+      "description": "All 10 unit Factions with synergy effects, unit roster counts, and meta unlock requirements.",
+      "file": "slotbound-factions-1.0.4.json",
+      "count": 10,
+      "totalCount": 10,
+      "iconCoverage": {
+        "withIcon": 10,
+        "total": 10,
+        "previewWithIcon": 10
+      },
+      "filterLabel": "Filter by availability"
+    },
+    {
+      "slug": "imprints",
+      "label": "Imprints",
+      "groupId": "modifiers-awakening",
+      "groupLabel": "Modifiers & Awakening",
+      "description": "All 33 unit Imprints with client Lv.1 to Lv.5 progression and effect categories.",
+      "file": "slotbound-imprints-1.0.4.json",
+      "count": 33,
+      "totalCount": 33,
+      "iconCoverage": {
+        "withIcon": 33,
+        "total": 33,
+        "previewWithIcon": 33
+      },
+      "filterLabel": "Filter by type"
+    },
+    {
+      "slug": "traits",
+      "label": "Traits",
+      "groupId": "modifiers-awakening",
+      "groupLabel": "Modifiers & Awakening",
+      "description": "All 32 random unit Traits with client stat bonuses, rarity tiers, and acquisition sources.",
+      "file": "slotbound-traits-1.0.4.json",
+      "count": 32,
+      "totalCount": 32,
+      "iconCoverage": {
+        "withIcon": 32,
+        "total": 32,
+        "previewWithIcon": 32
+      },
+      "filterLabel": "Filter by rarity",
+      "sourceFilterLabel": "Filter by source"
+    },
+    {
+      "slug": "awakening-effects",
+      "label": "Awakening Effects",
+      "groupId": "modifiers-awakening",
+      "groupLabel": "Modifiers & Awakening",
+      "description": "All 177 active Patch 1.0.4 Awakening Effects (excluding 329 archived historical catalog entries) with tier scaling.",
+      "file": "slotbound-awakening-effects-1.0.4.json",
+      "count": 177,
+      "totalCount": 177,
+      "iconCoverage": {
+        "withIcon": 0,
+        "total": 177,
+        "previewWithIcon": 0
+      },
+      "filterLabel": "Filter by category"
+    },
+    {
+      "slug": "upgrades",
+      "label": "Meta Upgrades",
+      "groupId": "progression-endless",
+      "groupLabel": "Progression & Endless",
+      "description": "All 115 meta progression nodes with costs, prerequisite links, stage unlocks, and compiled stat transitions.",
+      "file": "slotbound-upgrades-1.0.4.json",
+      "count": 115,
+      "totalCount": 115,
+      "iconCoverage": {
+        "withIcon": 0,
+        "total": 115,
+        "previewWithIcon": 0
+      },
+      "filterLabel": "Filter by stage unlock"
+    },
+    {
+      "slug": "quests",
+      "label": "Quests",
+      "groupId": "progression-endless",
+      "groupLabel": "Progression & Endless",
+      "description": "All 68 in-run Quests by grade with objective descriptions and linked Fate Stones.",
+      "file": "slotbound-quests-1.0.4.json",
+      "count": 68,
+      "totalCount": 68,
+      "iconCoverage": {
+        "withIcon": 0,
+        "total": 68,
+        "previewWithIcon": 0
+      },
+      "filterLabel": "Filter by grade",
+      "sourceFilterLabel": "Filter by Fate Stone"
+    },
+    {
+      "slug": "achievements",
+      "label": "Achievements",
+      "groupId": "progression-endless",
+      "groupLabel": "Progression & Endless",
+      "description": "All 64 Steam Achievements organized by completion type with client unlock conditions.",
+      "file": "slotbound-achievements-1.0.4.json",
+      "count": 64,
+      "totalCount": 64,
+      "iconCoverage": {
+        "withIcon": 0,
+        "total": 64,
+        "previewWithIcon": 0
+      },
+      "filterLabel": "Filter by type"
+    },
+    {
+      "slug": "endless-tribes",
+      "label": "Endless Tribes",
+      "groupId": "progression-endless",
+      "groupLabel": "Progression & Endless",
+      "description": "All 8 Endless enemy hosts with compiled host traits and lore introductions.",
+      "file": "slotbound-endless-tribes-1.0.4.json",
+      "count": 8,
+      "totalCount": 8,
+      "iconCoverage": {
+        "withIcon": 0,
+        "total": 8,
+        "previewWithIcon": 0
+      }
+    },
+    {
+      "slug": "endless-elites",
+      "label": "Endless Elites",
+      "groupId": "progression-endless",
+      "groupLabel": "Progression & Endless",
+      "description": "All 18 Endless elite enemy modifiers with client combat effects.",
+      "file": "slotbound-endless-elites-1.0.4.json",
+      "count": 18,
+      "totalCount": 18,
+      "iconCoverage": {
+        "withIcon": 0,
+        "total": 18,
+        "previewWithIcon": 0
+      }
+    }
+  ]
+}

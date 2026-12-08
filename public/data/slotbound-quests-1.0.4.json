@@ -1,0 +1,1636 @@
+{
+  "game": "slotbound",
+  "version": "1.0.4",
+  "hotfix": 2,
+  "steamBuild": "27012123",
+  "category": "quests",
+  "label": "Quests",
+  "totalCount": 68,
+  "count": 68,
+  "entities": [
+    {
+      "name": "Storm Harvest",
+      "emblem": {
+        "top": "A01",
+        "bottom": "QST"
+      },
+      "badge": "Grade A",
+      "subtitle": "Used by Blessing Stone, Constellation Stone (+2)",
+      "summary": "11 slot wins within 8 waves",
+      "tags": [
+        "Grade A",
+        "Blessing Stone"
+      ],
+      "filterGroup": "Grade A",
+      "sources": [
+        "Blessing Stone",
+        "Constellation Stone",
+        "Gambit Stone",
+        "Sanctum Stone"
+      ],
+      "actionHref": "/games/slotbound/wiki/fate-stones?q=Blessing%20Stone",
+      "actionLabel": "Fate Stone",
+      "slug": "storm-harvest"
+    },
+    {
+      "name": "Perfected",
+      "emblem": {
+        "top": "A02",
+        "bottom": "QST"
+      },
+      "badge": "Grade A",
+      "subtitle": "Used by Blessing Stone, Constellation Stone (+2)",
+      "summary": "Promote 1 unit to Power3 within 10 waves",
+      "tags": [
+        "Grade A",
+        "Blessing Stone"
+      ],
+      "filterGroup": "Grade A",
+      "sources": [
+        "Blessing Stone",
+        "Constellation Stone",
+        "Gambit Stone",
+        "Sanctum Stone"
+      ],
+      "actionHref": "/games/slotbound/wiki/fate-stones?q=Blessing%20Stone",
+      "actionLabel": "Fate Stone",
+      "slug": "perfected"
+    },
+    {
+      "name": "Imprint Master",
+      "emblem": {
+        "top": "A03",
+        "bottom": "QST"
+      },
+      "badge": "Grade A",
+      "subtitle": "Used by Blessing Stone, Constellation Stone (+2)",
+      "summary": "Raise an imprint to level 4 within 7 waves",
+      "tags": [
+        "Grade A",
+        "Blessing Stone"
+      ],
+      "filterGroup": "Grade A",
+      "sources": [
+        "Blessing Stone",
+        "Constellation Stone",
+        "Gambit Stone",
+        "Sanctum Stone"
+      ],
+      "actionHref": "/games/slotbound/wiki/fate-stones?q=Blessing%20Stone",
+      "actionLabel": "Fate Stone",
+      "slug": "imprint-master"
+    },
+    {
+      "name": "Flawless Five",
+      "emblem": {
+        "top": "A04",
+        "bottom": "QST"
+      },
+      "badge": "Grade A",
+      "subtitle": "Used by Blessing Stone, Constellation Stone (+2)",
+      "summary": "5 wins in a row No deaths",
+      "tags": [
+        "Grade A",
+        "Blessing Stone"
+      ],
+      "filterGroup": "Grade A",
+      "sources": [
+        "Blessing Stone",
+        "Constellation Stone",
+        "Gambit Stone",
+        "Sanctum Stone"
+      ],
+      "actionHref": "/games/slotbound/wiki/fate-stones?q=Blessing%20Stone",
+      "actionLabel": "Fate Stone",
+      "slug": "flawless-five"
+    },
+    {
+      "name": "Overwhelming Three",
+      "emblem": {
+        "top": "A05",
+        "bottom": "QST"
+      },
+      "badge": "Grade A",
+      "subtitle": "Used by Blessing Stone, Constellation Stone (+2)",
+      "summary": "3 wins in a row Team ends at HP80%+ total",
+      "tags": [
+        "Grade A",
+        "Blessing Stone"
+      ],
+      "filterGroup": "Grade A",
+      "sources": [
+        "Blessing Stone",
+        "Constellation Stone",
+        "Gambit Stone",
+        "Sanctum Stone"
+      ],
+      "actionHref": "/games/slotbound/wiki/fate-stones?q=Blessing%20Stone",
+      "actionLabel": "Fate Stone",
+      "slug": "overwhelming-three"
+    },
+    {
+      "name": "Edge Master",
+      "emblem": {
+        "top": "A06",
+        "bottom": "QST"
+      },
+      "badge": "Grade A",
+      "subtitle": "Used by Blessing Stone, Constellation Stone (+2)",
+      "summary": "4 Nudge wins within 9 waves",
+      "tags": [
+        "Grade A",
+        "Blessing Stone"
+      ],
+      "filterGroup": "Grade A",
+      "sources": [
+        "Blessing Stone",
+        "Constellation Stone",
+        "Gambit Stone",
+        "Sanctum Stone"
+      ],
+      "actionHref": "/games/slotbound/wiki/fate-stones?q=Blessing%20Stone",
+      "actionLabel": "Fate Stone",
+      "slug": "edge-master"
+    },
+    {
+      "name": "Isolated March",
+      "emblem": {
+        "top": "A07",
+        "bottom": "QST"
+      },
+      "badge": "Grade A",
+      "subtitle": "Used by Blessing Stone, Constellation Stone (+2)",
+      "summary": "5 wins in a row No Nudge or shop use",
+      "tags": [
+        "Grade A",
+        "Blessing Stone"
+      ],
+      "filterGroup": "Grade A",
+      "sources": [
+        "Blessing Stone",
+        "Constellation Stone",
+        "Gambit Stone",
+        "Sanctum Stone"
+      ],
+      "actionHref": "/games/slotbound/wiki/fate-stones?q=Blessing%20Stone",
+      "actionLabel": "Fate Stone",
+      "slug": "isolated-march"
+    },
+    {
+      "name": "Five-Class Boss",
+      "emblem": {
+        "top": "A08",
+        "bottom": "QST"
+      },
+      "badge": "Grade A",
+      "subtitle": "Used by Blessing Stone, Constellation Stone (+2)",
+      "summary": "Beat the next boss With 5+ classes",
+      "tags": [
+        "Grade A",
+        "Blessing Stone"
+      ],
+      "filterGroup": "Grade A",
+      "sources": [
+        "Blessing Stone",
+        "Constellation Stone",
+        "Gambit Stone",
+        "Sanctum Stone"
+      ],
+      "actionHref": "/games/slotbound/wiki/fate-stones?q=Blessing%20Stone",
+      "actionLabel": "Fate Stone",
+      "slug": "five-class-boss"
+    },
+    {
+      "name": "Four Lines at Once",
+      "emblem": {
+        "top": "A09",
+        "bottom": "QST"
+      },
+      "badge": "Grade A",
+      "subtitle": "Used by Blessing Stone, Constellation Stone (+2)",
+      "summary": "4 winning lines in total in one wave",
+      "tags": [
+        "Grade A",
+        "Blessing Stone"
+      ],
+      "filterGroup": "Grade A",
+      "sources": [
+        "Blessing Stone",
+        "Constellation Stone",
+        "Gambit Stone",
+        "Sanctum Stone"
+      ],
+      "actionHref": "/games/slotbound/wiki/fate-stones?q=Blessing%20Stone",
+      "actionLabel": "Fate Stone",
+      "slug": "four-lines-at-once"
+    },
+    {
+      "name": "Locked Vault",
+      "emblem": {
+        "top": "A10",
+        "bottom": "QST"
+      },
+      "badge": "Grade A",
+      "subtitle": "Used by Blessing Stone, Constellation Stone (+2)",
+      "summary": "3 wins in a row Start battles with Gold2,000+",
+      "tags": [
+        "Grade A",
+        "Blessing Stone"
+      ],
+      "filterGroup": "Grade A",
+      "sources": [
+        "Blessing Stone",
+        "Constellation Stone",
+        "Gambit Stone",
+        "Sanctum Stone"
+      ],
+      "actionHref": "/games/slotbound/wiki/fate-stones?q=Blessing%20Stone",
+      "actionLabel": "Fate Stone",
+      "slug": "locked-vault"
+    },
+    {
+      "name": "Steady Six",
+      "emblem": {
+        "top": "A11",
+        "bottom": "QST"
+      },
+      "badge": "Grade A",
+      "subtitle": "Used by Blessing Stone, Constellation Stone (+2)",
+      "summary": "6 wins in a row 1 death max",
+      "tags": [
+        "Grade A",
+        "Blessing Stone"
+      ],
+      "filterGroup": "Grade A",
+      "sources": [
+        "Blessing Stone",
+        "Constellation Stone",
+        "Gambit Stone",
+        "Sanctum Stone"
+      ],
+      "actionHref": "/games/slotbound/wiki/fate-stones?q=Blessing%20Stone",
+      "actionLabel": "Fate Stone",
+      "slug": "steady-six"
+    },
+    {
+      "name": "Overwhelming Raid",
+      "emblem": {
+        "top": "A12",
+        "bottom": "QST"
+      },
+      "badge": "Grade A",
+      "subtitle": "Used by Blessing Stone, Constellation Stone (+2)",
+      "summary": "Beat the next boss Team ends at HP50%+ total",
+      "tags": [
+        "Grade A",
+        "Blessing Stone"
+      ],
+      "filterGroup": "Grade A",
+      "sources": [
+        "Blessing Stone",
+        "Constellation Stone",
+        "Gambit Stone",
+        "Sanctum Stone"
+      ],
+      "actionHref": "/games/slotbound/wiki/fate-stones?q=Blessing%20Stone",
+      "actionLabel": "Fate Stone",
+      "slug": "overwhelming-raid"
+    },
+    {
+      "name": "Flawless Boss",
+      "emblem": {
+        "top": "A13",
+        "bottom": "QST"
+      },
+      "badge": "Grade A",
+      "subtitle": "Used by Blessing Stone, Constellation Stone (+2)",
+      "summary": "Beat the next boss No deaths",
+      "tags": [
+        "Grade A",
+        "Blessing Stone"
+      ],
+      "filterGroup": "Grade A",
+      "sources": [
+        "Blessing Stone",
+        "Constellation Stone",
+        "Gambit Stone",
+        "Sanctum Stone"
+      ],
+      "actionHref": "/games/slotbound/wiki/fate-stones?q=Blessing%20Stone",
+      "actionLabel": "Fate Stone",
+      "slug": "flawless-boss"
+    },
+    {
+      "name": "One Banner Boss",
+      "emblem": {
+        "top": "A14",
+        "bottom": "QST"
+      },
+      "badge": "Grade A",
+      "subtitle": "Used by Blessing Stone, Constellation Stone (+2)",
+      "summary": "Beat the next boss 5+ units of one class",
+      "tags": [
+        "Grade A",
+        "Blessing Stone"
+      ],
+      "filterGroup": "Grade A",
+      "sources": [
+        "Blessing Stone",
+        "Constellation Stone",
+        "Gambit Stone",
+        "Sanctum Stone"
+      ],
+      "actionHref": "/games/slotbound/wiki/fate-stones?q=Blessing%20Stone",
+      "actionLabel": "Fate Stone",
+      "slug": "one-banner-boss"
+    },
+    {
+      "name": "Twin Depths",
+      "emblem": {
+        "top": "A15",
+        "bottom": "QST"
+      },
+      "badge": "Grade A",
+      "subtitle": "Used by Blessing Stone, Constellation Stone (+2)",
+      "summary": "Raise imprints to level 3 on 2 units within 8 waves",
+      "tags": [
+        "Grade A",
+        "Blessing Stone"
+      ],
+      "filterGroup": "Grade A",
+      "sources": [
+        "Blessing Stone",
+        "Constellation Stone",
+        "Gambit Stone",
+        "Sanctum Stone"
+      ],
+      "actionHref": "/games/slotbound/wiki/fate-stones?q=Blessing%20Stone",
+      "actionLabel": "Fate Stone",
+      "slug": "twin-depths"
+    },
+    {
+      "name": "Double Bond",
+      "emblem": {
+        "top": "A16",
+        "bottom": "QST"
+      },
+      "badge": "Grade A",
+      "subtitle": "Used by Blessing Stone, Constellation Stone (+2)",
+      "summary": "3 wins in a row 2+ faction synergies active",
+      "tags": [
+        "Grade A",
+        "Blessing Stone"
+      ],
+      "filterGroup": "Grade A",
+      "sources": [
+        "Blessing Stone",
+        "Constellation Stone",
+        "Gambit Stone",
+        "Sanctum Stone"
+      ],
+      "actionHref": "/games/slotbound/wiki/fate-stones?q=Blessing%20Stone",
+      "actionLabel": "Fate Stone",
+      "slug": "double-bond"
+    },
+    {
+      "name": "Six Fates",
+      "emblem": {
+        "top": "A17",
+        "bottom": "QST"
+      },
+      "badge": "Grade A",
+      "subtitle": "Used by Blessing Stone, Constellation Stone (+2)",
+      "summary": "Beat the next boss With all 6 classes",
+      "tags": [
+        "Grade A",
+        "Blessing Stone"
+      ],
+      "filterGroup": "Grade A",
+      "sources": [
+        "Blessing Stone",
+        "Constellation Stone",
+        "Gambit Stone",
+        "Sanctum Stone"
+      ],
+      "actionHref": "/games/slotbound/wiki/fate-stones?q=Blessing%20Stone",
+      "actionLabel": "Fate Stone",
+      "slug": "six-fates"
+    },
+    {
+      "name": "Blessing of Six",
+      "emblem": {
+        "top": "A18",
+        "bottom": "QST"
+      },
+      "badge": "Grade A",
+      "subtitle": "Used by Blessing Stone, Constellation Stone (+2)",
+      "summary": "Win all 6 classes within 10 waves",
+      "tags": [
+        "Grade A",
+        "Blessing Stone"
+      ],
+      "filterGroup": "Grade A",
+      "sources": [
+        "Blessing Stone",
+        "Constellation Stone",
+        "Gambit Stone",
+        "Sanctum Stone"
+      ],
+      "actionHref": "/games/slotbound/wiki/fate-stones?q=Blessing%20Stone",
+      "actionLabel": "Fate Stone",
+      "slug": "blessing-of-six"
+    },
+    {
+      "name": "Bountiful Harvest",
+      "emblem": {
+        "top": "B01",
+        "bottom": "QST"
+      },
+      "badge": "Grade B",
+      "subtitle": "Used by Mastery Stone, Milestone (+2)",
+      "summary": "9 slot wins within 8 waves",
+      "tags": [
+        "Grade B",
+        "Mastery Stone"
+      ],
+      "filterGroup": "Grade B",
+      "sources": [
+        "Mastery Stone",
+        "Milestone",
+        "Rift Stone",
+        "Special Stone"
+      ],
+      "actionHref": "/games/slotbound/wiki/fate-stones?q=Mastery%20Stone",
+      "actionLabel": "Fate Stone",
+      "slug": "bountiful-harvest"
+    },
+    {
+      "name": "Double Promotion",
+      "emblem": {
+        "top": "B02",
+        "bottom": "QST"
+      },
+      "badge": "Grade B",
+      "subtitle": "Used by Mastery Stone, Milestone (+2)",
+      "summary": "Promote 2 units to Power2 within 8 waves",
+      "tags": [
+        "Grade B",
+        "Mastery Stone"
+      ],
+      "filterGroup": "Grade B",
+      "sources": [
+        "Mastery Stone",
+        "Milestone",
+        "Rift Stone",
+        "Special Stone"
+      ],
+      "actionHref": "/games/slotbound/wiki/fate-stones?q=Mastery%20Stone",
+      "actionLabel": "Fate Stone",
+      "slug": "double-promotion"
+    },
+    {
+      "name": "Deeper Imprint",
+      "emblem": {
+        "top": "B03",
+        "bottom": "QST"
+      },
+      "badge": "Grade B",
+      "subtitle": "Used by Mastery Stone, Milestone (+2)",
+      "summary": "Raise an imprint to level 3 within 5 waves",
+      "tags": [
+        "Grade B",
+        "Mastery Stone"
+      ],
+      "filterGroup": "Grade B",
+      "sources": [
+        "Mastery Stone",
+        "Milestone",
+        "Rift Stone",
+        "Special Stone"
+      ],
+      "actionHref": "/games/slotbound/wiki/fate-stones?q=Mastery%20Stone",
+      "actionLabel": "Fate Stone",
+      "slug": "deeper-imprint"
+    },
+    {
+      "name": "Flawless Three",
+      "emblem": {
+        "top": "B04",
+        "bottom": "QST"
+      },
+      "badge": "Grade B",
+      "subtitle": "Used by Mastery Stone, Milestone (+2)",
+      "summary": "3 wins in a row No deaths",
+      "tags": [
+        "Grade B",
+        "Mastery Stone"
+      ],
+      "filterGroup": "Grade B",
+      "sources": [
+        "Mastery Stone",
+        "Milestone",
+        "Rift Stone",
+        "Special Stone"
+      ],
+      "actionHref": "/games/slotbound/wiki/fate-stones?q=Mastery%20Stone",
+      "actionLabel": "Fate Stone",
+      "slug": "flawless-three"
+    },
+    {
+      "name": "Healthy Four",
+      "emblem": {
+        "top": "B05",
+        "bottom": "QST"
+      },
+      "badge": "Grade B",
+      "subtitle": "Used by Mastery Stone, Milestone (+2)",
+      "summary": "4 wins in a row Team ends at HP70%+ total",
+      "tags": [
+        "Grade B",
+        "Mastery Stone"
+      ],
+      "filterGroup": "Grade B",
+      "sources": [
+        "Mastery Stone",
+        "Milestone",
+        "Rift Stone",
+        "Special Stone"
+      ],
+      "actionHref": "/games/slotbound/wiki/fate-stones?q=Mastery%20Stone",
+      "actionLabel": "Fate Stone",
+      "slug": "healthy-four"
+    },
+    {
+      "name": "Sealed Nudge",
+      "emblem": {
+        "top": "B06",
+        "bottom": "QST"
+      },
+      "badge": "Grade B",
+      "subtitle": "Used by Mastery Stone, Milestone (+2)",
+      "summary": "5 wins in a row No Nudge",
+      "tags": [
+        "Grade B",
+        "Mastery Stone"
+      ],
+      "filterGroup": "Grade B",
+      "sources": [
+        "Mastery Stone",
+        "Milestone",
+        "Rift Stone",
+        "Special Stone"
+      ],
+      "actionHref": "/games/slotbound/wiki/fate-stones?q=Mastery%20Stone",
+      "actionLabel": "Fate Stone",
+      "slug": "sealed-nudge"
+    },
+    {
+      "name": "Self-Sufficient",
+      "emblem": {
+        "top": "B07",
+        "bottom": "QST"
+      },
+      "badge": "Grade B",
+      "subtitle": "Used by Mastery Stone, Milestone (+2)",
+      "summary": "6 wins in a row No shop use",
+      "tags": [
+        "Grade B",
+        "Mastery Stone"
+      ],
+      "filterGroup": "Grade B",
+      "sources": [
+        "Mastery Stone",
+        "Milestone",
+        "Rift Stone",
+        "Special Stone"
+      ],
+      "actionHref": "/games/slotbound/wiki/fate-stones?q=Mastery%20Stone",
+      "actionLabel": "Fate Stone",
+      "slug": "self-sufficient"
+    },
+    {
+      "name": "Three Veterans",
+      "emblem": {
+        "top": "B08",
+        "bottom": "QST"
+      },
+      "badge": "Grade B",
+      "subtitle": "Used by Mastery Stone, Milestone (+2)",
+      "summary": "3 wins in a row With 3+ units at Power2 or higher",
+      "tags": [
+        "Grade B",
+        "Mastery Stone"
+      ],
+      "filterGroup": "Grade B",
+      "sources": [
+        "Mastery Stone",
+        "Milestone",
+        "Rift Stone",
+        "Special Stone"
+      ],
+      "actionHref": "/games/slotbound/wiki/fate-stones?q=Mastery%20Stone",
+      "actionLabel": "Fate Stone",
+      "slug": "three-veterans"
+    },
+    {
+      "name": "Fine Margins",
+      "emblem": {
+        "top": "B09",
+        "bottom": "QST"
+      },
+      "badge": "Grade B",
+      "subtitle": "Used by Mastery Stone, Milestone (+2)",
+      "summary": "3 Nudge wins within 8 waves",
+      "tags": [
+        "Grade B",
+        "Mastery Stone"
+      ],
+      "filterGroup": "Grade B",
+      "sources": [
+        "Mastery Stone",
+        "Milestone",
+        "Rift Stone",
+        "Special Stone"
+      ],
+      "actionHref": "/games/slotbound/wiki/fate-stones?q=Mastery%20Stone",
+      "actionLabel": "Fate Stone",
+      "slug": "fine-margins"
+    },
+    {
+      "name": "War Chest",
+      "emblem": {
+        "top": "B10",
+        "bottom": "QST"
+      },
+      "badge": "Grade B",
+      "subtitle": "Used by Mastery Stone, Milestone (+2)",
+      "summary": "3 wins in a row Start battles with Gold1,200+",
+      "tags": [
+        "Grade B",
+        "Mastery Stone"
+      ],
+      "filterGroup": "Grade B",
+      "sources": [
+        "Mastery Stone",
+        "Milestone",
+        "Rift Stone",
+        "Special Stone"
+      ],
+      "actionHref": "/games/slotbound/wiki/fate-stones?q=Mastery%20Stone",
+      "actionLabel": "Fate Stone",
+      "slug": "war-chest"
+    },
+    {
+      "name": "Three at Once",
+      "emblem": {
+        "top": "B11",
+        "bottom": "QST"
+      },
+      "badge": "Grade B",
+      "subtitle": "Used by Mastery Stone, Milestone (+2)",
+      "summary": "3 slot wins in one wave",
+      "tags": [
+        "Grade B",
+        "Mastery Stone"
+      ],
+      "filterGroup": "Grade B",
+      "sources": [
+        "Mastery Stone",
+        "Milestone",
+        "Rift Stone",
+        "Special Stone"
+      ],
+      "actionHref": "/games/slotbound/wiki/fate-stones?q=Mastery%20Stone",
+      "actionLabel": "Fate Stone",
+      "slug": "three-at-once"
+    },
+    {
+      "name": "Lossless Raid",
+      "emblem": {
+        "top": "B12",
+        "bottom": "QST"
+      },
+      "badge": "Grade B",
+      "subtitle": "Used by Mastery Stone, Milestone (+2)",
+      "summary": "Beat the next Judgment No deaths",
+      "tags": [
+        "Grade B",
+        "Mastery Stone"
+      ],
+      "filterGroup": "Grade B",
+      "sources": [
+        "Mastery Stone",
+        "Milestone",
+        "Rift Stone",
+        "Special Stone"
+      ],
+      "actionHref": "/games/slotbound/wiki/fate-stones?q=Mastery%20Stone",
+      "actionLabel": "Fate Stone",
+      "slug": "lossless-raid"
+    },
+    {
+      "name": "Boss Breaker",
+      "emblem": {
+        "top": "B13",
+        "bottom": "QST"
+      },
+      "badge": "Grade B",
+      "subtitle": "Used by Mastery Stone, Milestone (+2)",
+      "summary": "Beat the next boss 1 death max",
+      "tags": [
+        "Grade B",
+        "Mastery Stone"
+      ],
+      "filterGroup": "Grade B",
+      "sources": [
+        "Mastery Stone",
+        "Milestone",
+        "Rift Stone",
+        "Special Stone"
+      ],
+      "actionHref": "/games/slotbound/wiki/fate-stones?q=Mastery%20Stone",
+      "actionLabel": "Fate Stone",
+      "slug": "boss-breaker"
+    },
+    {
+      "name": "Two-Star Grit",
+      "emblem": {
+        "top": "B14",
+        "bottom": "QST"
+      },
+      "badge": "Grade B",
+      "subtitle": "Used by Mastery Stone, Milestone (+2)",
+      "summary": "Beat the next boss With 2+ units at Power2 or higher",
+      "tags": [
+        "Grade B",
+        "Mastery Stone"
+      ],
+      "filterGroup": "Grade B",
+      "sources": [
+        "Mastery Stone",
+        "Milestone",
+        "Rift Stone",
+        "Special Stone"
+      ],
+      "actionHref": "/games/slotbound/wiki/fate-stones?q=Mastery%20Stone",
+      "actionLabel": "Fate Stone",
+      "slug": "two-star-grit"
+    },
+    {
+      "name": "Hale Judgment",
+      "emblem": {
+        "top": "B15",
+        "bottom": "QST"
+      },
+      "badge": "Grade B",
+      "subtitle": "Used by Mastery Stone, Milestone (+2)",
+      "summary": "Beat the next Judgment Team ends at HP70%+ total",
+      "tags": [
+        "Grade B",
+        "Mastery Stone"
+      ],
+      "filterGroup": "Grade B",
+      "sources": [
+        "Mastery Stone",
+        "Milestone",
+        "Rift Stone",
+        "Special Stone"
+      ],
+      "actionHref": "/games/slotbound/wiki/fate-stones?q=Mastery%20Stone",
+      "actionLabel": "Fate Stone",
+      "slug": "hale-judgment"
+    },
+    {
+      "name": "One Banner Judgment",
+      "emblem": {
+        "top": "B16",
+        "bottom": "QST"
+      },
+      "badge": "Grade B",
+      "subtitle": "Used by Mastery Stone, Milestone (+2)",
+      "summary": "Beat the next Judgment 4+ units of one class",
+      "tags": [
+        "Grade B",
+        "Mastery Stone"
+      ],
+      "filterGroup": "Grade B",
+      "sources": [
+        "Mastery Stone",
+        "Milestone",
+        "Rift Stone",
+        "Special Stone"
+      ],
+      "actionHref": "/games/slotbound/wiki/fate-stones?q=Mastery%20Stone",
+      "actionLabel": "Fate Stone",
+      "slug": "one-banner-judgment"
+    },
+    {
+      "name": "Bond",
+      "emblem": {
+        "top": "B17",
+        "bottom": "QST"
+      },
+      "badge": "Grade B",
+      "subtitle": "Used by Mastery Stone, Milestone (+2)",
+      "summary": "3 wins in a row 1+ faction synergy active",
+      "tags": [
+        "Grade B",
+        "Mastery Stone"
+      ],
+      "filterGroup": "Grade B",
+      "sources": [
+        "Mastery Stone",
+        "Milestone",
+        "Rift Stone",
+        "Special Stone"
+      ],
+      "actionHref": "/games/slotbound/wiki/fate-stones?q=Mastery%20Stone",
+      "actionLabel": "Fate Stone",
+      "slug": "bond"
+    },
+    {
+      "name": "Double-Line Luck",
+      "emblem": {
+        "top": "B18",
+        "bottom": "QST"
+      },
+      "badge": "Grade B",
+      "subtitle": "Used by Mastery Stone, Milestone (+2)",
+      "summary": "Win 2 lines in one spin within 7 waves",
+      "tags": [
+        "Grade B",
+        "Mastery Stone"
+      ],
+      "filterGroup": "Grade B",
+      "sources": [
+        "Mastery Stone",
+        "Milestone",
+        "Rift Stone",
+        "Special Stone"
+      ],
+      "actionHref": "/games/slotbound/wiki/fate-stones?q=Mastery%20Stone",
+      "actionLabel": "Fate Stone",
+      "slug": "double-line-luck"
+    },
+    {
+      "name": "Fate's Choice",
+      "emblem": {
+        "top": "B19",
+        "bottom": "QST"
+      },
+      "badge": "Grade B",
+      "subtitle": "Used by Mastery Stone, Milestone (+2)",
+      "summary": "Win 2 classes in one spin within 8 waves",
+      "tags": [
+        "Grade B",
+        "Mastery Stone"
+      ],
+      "filterGroup": "Grade B",
+      "sources": [
+        "Mastery Stone",
+        "Milestone",
+        "Rift Stone",
+        "Special Stone"
+      ],
+      "actionHref": "/games/slotbound/wiki/fate-stones?q=Mastery%20Stone",
+      "actionLabel": "Fate Stone",
+      "slug": "fates-choice"
+    },
+    {
+      "name": "Last One Standing",
+      "emblem": {
+        "top": "B20",
+        "bottom": "QST"
+      },
+      "badge": "Grade B",
+      "subtitle": "Used by Mastery Stone, Milestone (+2)",
+      "summary": "Win with only 1 unit standing within 10 waves",
+      "tags": [
+        "Grade B",
+        "Mastery Stone"
+      ],
+      "filterGroup": "Grade B",
+      "sources": [
+        "Mastery Stone",
+        "Milestone",
+        "Rift Stone",
+        "Special Stone"
+      ],
+      "actionHref": "/games/slotbound/wiki/fate-stones?q=Mastery%20Stone",
+      "actionLabel": "Fate Stone",
+      "slug": "last-one-standing"
+    },
+    {
+      "name": "Boot Camp",
+      "emblem": {
+        "top": "B21",
+        "bottom": "QST"
+      },
+      "badge": "Grade B",
+      "subtitle": "Used by Mastery Stone, Milestone (+2)",
+      "summary": "Beat the next Judgment With 3+ Power1 units",
+      "tags": [
+        "Grade B",
+        "Mastery Stone"
+      ],
+      "filterGroup": "Grade B",
+      "sources": [
+        "Mastery Stone",
+        "Milestone",
+        "Rift Stone",
+        "Special Stone"
+      ],
+      "actionHref": "/games/slotbound/wiki/fate-stones?q=Mastery%20Stone",
+      "actionLabel": "Fate Stone",
+      "slug": "boot-camp"
+    },
+    {
+      "name": "Relay Race",
+      "emblem": {
+        "top": "B22",
+        "bottom": "QST"
+      },
+      "badge": "Grade B",
+      "subtitle": "Used by Mastery Stone, Milestone (+2)",
+      "summary": "3 wins in a row A new top damage dealer each time",
+      "tags": [
+        "Grade B",
+        "Mastery Stone"
+      ],
+      "filterGroup": "Grade B",
+      "sources": [
+        "Mastery Stone",
+        "Milestone",
+        "Rift Stone",
+        "Special Stone"
+      ],
+      "actionHref": "/games/slotbound/wiki/fate-stones?q=Mastery%20Stone",
+      "actionLabel": "Fate Stone",
+      "slug": "relay-race"
+    },
+    {
+      "name": "Harvest",
+      "emblem": {
+        "top": "C01",
+        "bottom": "QST"
+      },
+      "badge": "Grade C",
+      "subtitle": "Used by Breeze Stone, Omen Stone (+2)",
+      "summary": "6 slot wins within 6 waves",
+      "tags": [
+        "Grade C",
+        "Breeze Stone"
+      ],
+      "filterGroup": "Grade C",
+      "sources": [
+        "Breeze Stone",
+        "Omen Stone",
+        "Origin Stone",
+        "Twin Stone"
+      ],
+      "actionHref": "/games/slotbound/wiki/fate-stones?q=Breeze%20Stone",
+      "actionLabel": "Fate Stone",
+      "slug": "harvest"
+    },
+    {
+      "name": "First Promotion",
+      "emblem": {
+        "top": "C02",
+        "bottom": "QST"
+      },
+      "badge": "Grade C",
+      "subtitle": "Used by Breeze Stone, Omen Stone (+2)",
+      "summary": "Promote 1 unit to Power2 within 4 waves",
+      "tags": [
+        "Grade C",
+        "Breeze Stone"
+      ],
+      "filterGroup": "Grade C",
+      "sources": [
+        "Breeze Stone",
+        "Omen Stone",
+        "Origin Stone",
+        "Twin Stone"
+      ],
+      "actionHref": "/games/slotbound/wiki/fate-stones?q=Breeze%20Stone",
+      "actionLabel": "Fate Stone",
+      "slug": "first-promotion"
+    },
+    {
+      "name": "The Adept",
+      "emblem": {
+        "top": "C03",
+        "bottom": "QST"
+      },
+      "badge": "Grade C",
+      "subtitle": "Used by Breeze Stone, Omen Stone (+2)",
+      "summary": "Give a unit 2 imprints within 5 waves",
+      "tags": [
+        "Grade C",
+        "Breeze Stone"
+      ],
+      "filterGroup": "Grade C",
+      "sources": [
+        "Breeze Stone",
+        "Omen Stone",
+        "Origin Stone",
+        "Twin Stone"
+      ],
+      "actionHref": "/games/slotbound/wiki/fate-stones?q=Breeze%20Stone",
+      "actionLabel": "Fate Stone",
+      "slug": "the-adept"
+    },
+    {
+      "name": "Focused Absorption",
+      "emblem": {
+        "top": "C04",
+        "bottom": "QST"
+      },
+      "badge": "Grade C",
+      "subtitle": "Used by Breeze Stone, Omen Stone (+2)",
+      "summary": "Absorb 5 times within 6 waves",
+      "tags": [
+        "Grade C",
+        "Breeze Stone"
+      ],
+      "filterGroup": "Grade C",
+      "sources": [
+        "Breeze Stone",
+        "Omen Stone",
+        "Origin Stone",
+        "Twin Stone"
+      ],
+      "actionHref": "/games/slotbound/wiki/fate-stones?q=Breeze%20Stone",
+      "actionLabel": "Fate Stone",
+      "slug": "focused-absorption"
+    },
+    {
+      "name": "Steady Three",
+      "emblem": {
+        "top": "C05",
+        "bottom": "QST"
+      },
+      "badge": "Grade C",
+      "subtitle": "Used by Breeze Stone, Omen Stone (+2)",
+      "summary": "3 wins in a row 1 death max",
+      "tags": [
+        "Grade C",
+        "Breeze Stone"
+      ],
+      "filterGroup": "Grade C",
+      "sources": [
+        "Breeze Stone",
+        "Omen Stone",
+        "Origin Stone",
+        "Twin Stone"
+      ],
+      "actionHref": "/games/slotbound/wiki/fate-stones?q=Breeze%20Stone",
+      "actionLabel": "Fate Stone",
+      "slug": "steady-three"
+    },
+    {
+      "name": "Healthy Three",
+      "emblem": {
+        "top": "C06",
+        "bottom": "QST"
+      },
+      "badge": "Grade C",
+      "subtitle": "Used by Breeze Stone, Omen Stone (+2)",
+      "summary": "3 wins in a row Team ends at HP70%+ total",
+      "tags": [
+        "Grade C",
+        "Breeze Stone"
+      ],
+      "filterGroup": "Grade C",
+      "sources": [
+        "Breeze Stone",
+        "Omen Stone",
+        "Origin Stone",
+        "Twin Stone"
+      ],
+      "actionHref": "/games/slotbound/wiki/fate-stones?q=Breeze%20Stone",
+      "actionLabel": "Fate Stone",
+      "slug": "healthy-three"
+    },
+    {
+      "name": "Hands Off",
+      "emblem": {
+        "top": "C07",
+        "bottom": "QST"
+      },
+      "badge": "Grade C",
+      "subtitle": "Used by Breeze Stone, Omen Stone (+2)",
+      "summary": "4 wins in a row No Nudge",
+      "tags": [
+        "Grade C",
+        "Breeze Stone"
+      ],
+      "filterGroup": "Grade C",
+      "sources": [
+        "Breeze Stone",
+        "Omen Stone",
+        "Origin Stone",
+        "Twin Stone"
+      ],
+      "actionHref": "/games/slotbound/wiki/fate-stones?q=Breeze%20Stone",
+      "actionLabel": "Fate Stone",
+      "slug": "hands-off"
+    },
+    {
+      "name": "Shopless March",
+      "emblem": {
+        "top": "C08",
+        "bottom": "QST"
+      },
+      "badge": "Grade C",
+      "subtitle": "Used by Breeze Stone, Omen Stone (+2)",
+      "summary": "4 wins in a row No shop use",
+      "tags": [
+        "Grade C",
+        "Breeze Stone"
+      ],
+      "filterGroup": "Grade C",
+      "sources": [
+        "Breeze Stone",
+        "Omen Stone",
+        "Origin Stone",
+        "Twin Stone"
+      ],
+      "actionHref": "/games/slotbound/wiki/fate-stones?q=Breeze%20Stone",
+      "actionLabel": "Fate Stone",
+      "slug": "shopless-march"
+    },
+    {
+      "name": "All In",
+      "emblem": {
+        "top": "C09",
+        "bottom": "QST"
+      },
+      "badge": "Grade C",
+      "subtitle": "Used by Breeze Stone, Omen Stone (+2)",
+      "summary": "5 spins in one wave",
+      "tags": [
+        "Grade C",
+        "Breeze Stone"
+      ],
+      "filterGroup": "Grade C",
+      "sources": [
+        "Breeze Stone",
+        "Omen Stone",
+        "Origin Stone",
+        "Twin Stone"
+      ],
+      "actionHref": "/games/slotbound/wiki/fate-stones?q=Breeze%20Stone",
+      "actionLabel": "Fate Stone",
+      "slug": "all-in"
+    },
+    {
+      "name": "Reserve Funds",
+      "emblem": {
+        "top": "C10",
+        "bottom": "QST"
+      },
+      "badge": "Grade C",
+      "subtitle": "Used by Breeze Stone, Omen Stone (+2)",
+      "summary": "3 wins in a row Start battles with Gold500+",
+      "tags": [
+        "Grade C",
+        "Breeze Stone"
+      ],
+      "filterGroup": "Grade C",
+      "sources": [
+        "Breeze Stone",
+        "Omen Stone",
+        "Origin Stone",
+        "Twin Stone"
+      ],
+      "actionHref": "/games/slotbound/wiki/fate-stones?q=Breeze%20Stone",
+      "actionLabel": "Fate Stone",
+      "slug": "reserve-funds"
+    },
+    {
+      "name": "Same Banner",
+      "emblem": {
+        "top": "C11",
+        "bottom": "QST"
+      },
+      "badge": "Grade C",
+      "subtitle": "Used by Breeze Stone, Omen Stone (+2)",
+      "summary": "3 wins in a row 3+ units of one class",
+      "tags": [
+        "Grade C",
+        "Breeze Stone"
+      ],
+      "filterGroup": "Grade C",
+      "sources": [
+        "Breeze Stone",
+        "Omen Stone",
+        "Origin Stone",
+        "Twin Stone"
+      ],
+      "actionHref": "/games/slotbound/wiki/fate-stones?q=Breeze%20Stone",
+      "actionLabel": "Fate Stone",
+      "slug": "same-banner"
+    },
+    {
+      "name": "Light Judgment",
+      "emblem": {
+        "top": "C12",
+        "bottom": "QST"
+      },
+      "badge": "Grade C",
+      "subtitle": "Used by Breeze Stone, Omen Stone (+2)",
+      "summary": "Beat the next Judgment 1 death max",
+      "tags": [
+        "Grade C",
+        "Breeze Stone"
+      ],
+      "filterGroup": "Grade C",
+      "sources": [
+        "Breeze Stone",
+        "Omen Stone",
+        "Origin Stone",
+        "Twin Stone"
+      ],
+      "actionHref": "/games/slotbound/wiki/fate-stones?q=Breeze%20Stone",
+      "actionLabel": "Fate Stone",
+      "slug": "light-judgment"
+    },
+    {
+      "name": "Healthy Judgment",
+      "emblem": {
+        "top": "C13",
+        "bottom": "QST"
+      },
+      "badge": "Grade C",
+      "subtitle": "Used by Breeze Stone, Omen Stone (+2)",
+      "summary": "Beat the next Judgment Team ends at HP50%+ total",
+      "tags": [
+        "Grade C",
+        "Breeze Stone"
+      ],
+      "filterGroup": "Grade C",
+      "sources": [
+        "Breeze Stone",
+        "Omen Stone",
+        "Origin Stone",
+        "Twin Stone"
+      ],
+      "actionHref": "/games/slotbound/wiki/fate-stones?q=Breeze%20Stone",
+      "actionLabel": "Fate Stone",
+      "slug": "healthy-judgment"
+    },
+    {
+      "name": "Two Recruits",
+      "emblem": {
+        "top": "C14",
+        "bottom": "QST"
+      },
+      "badge": "Grade C",
+      "subtitle": "Used by Breeze Stone, Omen Stone (+2)",
+      "summary": "Beat the next Judgment At least 2 Power1 units survive",
+      "tags": [
+        "Grade C",
+        "Breeze Stone"
+      ],
+      "filterGroup": "Grade C",
+      "sources": [
+        "Breeze Stone",
+        "Omen Stone",
+        "Origin Stone",
+        "Twin Stone"
+      ],
+      "actionHref": "/games/slotbound/wiki/fate-stones?q=Breeze%20Stone",
+      "actionLabel": "Fate Stone",
+      "slug": "two-recruits"
+    },
+    {
+      "name": "Four-Class Judgment",
+      "emblem": {
+        "top": "C15",
+        "bottom": "QST"
+      },
+      "badge": "Grade C",
+      "subtitle": "Used by Breeze Stone, Omen Stone (+2)",
+      "summary": "Beat the next Judgment With 4+ classes",
+      "tags": [
+        "Grade C",
+        "Breeze Stone"
+      ],
+      "filterGroup": "Grade C",
+      "sources": [
+        "Breeze Stone",
+        "Omen Stone",
+        "Origin Stone",
+        "Twin Stone"
+      ],
+      "actionHref": "/games/slotbound/wiki/fate-stones?q=Breeze%20Stone",
+      "actionLabel": "Fate Stone",
+      "slug": "four-class-judgment"
+    },
+    {
+      "name": "Two at Once",
+      "emblem": {
+        "top": "C16",
+        "bottom": "QST"
+      },
+      "badge": "Grade C",
+      "subtitle": "Used by Breeze Stone, Omen Stone (+2)",
+      "summary": "2 slot wins in one wave, within 4 waves",
+      "tags": [
+        "Grade C",
+        "Breeze Stone"
+      ],
+      "filterGroup": "Grade C",
+      "sources": [
+        "Breeze Stone",
+        "Omen Stone",
+        "Origin Stone",
+        "Twin Stone"
+      ],
+      "actionHref": "/games/slotbound/wiki/fate-stones?q=Breeze%20Stone",
+      "actionLabel": "Fate Stone",
+      "slug": "two-at-once"
+    },
+    {
+      "name": "Close Call",
+      "emblem": {
+        "top": "C17",
+        "bottom": "QST"
+      },
+      "badge": "Grade C",
+      "subtitle": "Used by Breeze Stone, Omen Stone (+2)",
+      "summary": "2 Nudge wins within 7 waves",
+      "tags": [
+        "Grade C",
+        "Breeze Stone"
+      ],
+      "filterGroup": "Grade C",
+      "sources": [
+        "Breeze Stone",
+        "Omen Stone",
+        "Origin Stone",
+        "Twin Stone"
+      ],
+      "actionHref": "/games/slotbound/wiki/fate-stones?q=Breeze%20Stone",
+      "actionLabel": "Fate Stone",
+      "slug": "close-call"
+    },
+    {
+      "name": "Line of Five",
+      "emblem": {
+        "top": "C18",
+        "bottom": "QST"
+      },
+      "badge": "Grade C",
+      "subtitle": "Used by Breeze Stone, Omen Stone (+2)",
+      "summary": "4 wins in a row 5+ units in every battle",
+      "tags": [
+        "Grade C",
+        "Breeze Stone"
+      ],
+      "filterGroup": "Grade C",
+      "sources": [
+        "Breeze Stone",
+        "Omen Stone",
+        "Origin Stone",
+        "Twin Stone"
+      ],
+      "actionHref": "/games/slotbound/wiki/fate-stones?q=Breeze%20Stone",
+      "actionLabel": "Fate Stone",
+      "slug": "line-of-five"
+    },
+    {
+      "name": "Gambler's Instinct",
+      "emblem": {
+        "top": "C19",
+        "bottom": "QST"
+      },
+      "badge": "Grade C",
+      "subtitle": "Used by Breeze Stone, Omen Stone (+2)",
+      "summary": "A slot win while holding Gold200 or less within 3 waves",
+      "tags": [
+        "Grade C",
+        "Breeze Stone"
+      ],
+      "filterGroup": "Grade C",
+      "sources": [
+        "Breeze Stone",
+        "Omen Stone",
+        "Origin Stone",
+        "Twin Stone"
+      ],
+      "actionHref": "/games/slotbound/wiki/fate-stones?q=Breeze%20Stone",
+      "actionLabel": "Fate Stone",
+      "slug": "gamblers-instinct"
+    },
+    {
+      "name": "Law of Odds",
+      "emblem": {
+        "top": "C20",
+        "bottom": "QST"
+      },
+      "badge": "Grade C",
+      "subtitle": "Used by Breeze Stone, Omen Stone (+2)",
+      "summary": "3 wins in a row Only units at an odd LV",
+      "tags": [
+        "Grade C",
+        "Breeze Stone"
+      ],
+      "filterGroup": "Grade C",
+      "sources": [
+        "Breeze Stone",
+        "Omen Stone",
+        "Origin Stone",
+        "Twin Stone"
+      ],
+      "actionHref": "/games/slotbound/wiki/fate-stones?q=Breeze%20Stone",
+      "actionLabel": "Fate Stone",
+      "slug": "law-of-odds"
+    },
+    {
+      "name": "Back to Back",
+      "emblem": {
+        "top": "S01",
+        "bottom": "QST"
+      },
+      "badge": "Grade S",
+      "subtitle": "Used by Eclipse Stone, Galaxy Stone (+1)",
+      "summary": "Beat the next 2 Judgments No deaths",
+      "tags": [
+        "Grade S",
+        "Eclipse Stone"
+      ],
+      "filterGroup": "Grade S",
+      "sources": [
+        "Eclipse Stone",
+        "Galaxy Stone",
+        "Zenith Stone"
+      ],
+      "actionHref": "/games/slotbound/wiki/fate-stones?q=Eclipse%20Stone",
+      "actionLabel": "Fate Stone",
+      "slug": "back-to-back"
+    },
+    {
+      "name": "Endless Harvest",
+      "emblem": {
+        "top": "S02",
+        "bottom": "QST"
+      },
+      "badge": "Grade S",
+      "subtitle": "Used by Eclipse Stone, Galaxy Stone (+1)",
+      "summary": "16 slot wins within 10 waves",
+      "tags": [
+        "Grade S",
+        "Eclipse Stone"
+      ],
+      "filterGroup": "Grade S",
+      "sources": [
+        "Eclipse Stone",
+        "Galaxy Stone",
+        "Zenith Stone"
+      ],
+      "actionHref": "/games/slotbound/wiki/fate-stones?q=Eclipse%20Stone",
+      "actionLabel": "Fate Stone",
+      "slug": "endless-harvest"
+    },
+    {
+      "name": "Steady Seven",
+      "emblem": {
+        "top": "S03",
+        "bottom": "QST"
+      },
+      "badge": "Grade S",
+      "subtitle": "Used by Eclipse Stone, Galaxy Stone (+1)",
+      "summary": "7 wins in a row 1 death max",
+      "tags": [
+        "Grade S",
+        "Eclipse Stone"
+      ],
+      "filterGroup": "Grade S",
+      "sources": [
+        "Eclipse Stone",
+        "Galaxy Stone",
+        "Zenith Stone"
+      ],
+      "actionHref": "/games/slotbound/wiki/fate-stones?q=Eclipse%20Stone",
+      "actionLabel": "Fate Stone",
+      "slug": "steady-seven"
+    },
+    {
+      "name": "Imprint Apex",
+      "emblem": {
+        "top": "S04",
+        "bottom": "QST"
+      },
+      "badge": "Grade S",
+      "subtitle": "Used by Eclipse Stone, Galaxy Stone (+1)",
+      "summary": "Raise an imprint to level 5 within 9 waves",
+      "tags": [
+        "Grade S",
+        "Eclipse Stone"
+      ],
+      "filterGroup": "Grade S",
+      "sources": [
+        "Eclipse Stone",
+        "Galaxy Stone",
+        "Zenith Stone"
+      ],
+      "actionHref": "/games/slotbound/wiki/fate-stones?q=Eclipse%20Stone",
+      "actionLabel": "Fate Stone",
+      "slug": "imprint-apex"
+    },
+    {
+      "name": "Triple Promotion",
+      "emblem": {
+        "top": "S05",
+        "bottom": "QST"
+      },
+      "badge": "Grade S",
+      "subtitle": "Used by Eclipse Stone, Galaxy Stone (+1)",
+      "summary": "Promote 3 units to Power2 within 10 waves",
+      "tags": [
+        "Grade S",
+        "Eclipse Stone"
+      ],
+      "filterGroup": "Grade S",
+      "sources": [
+        "Eclipse Stone",
+        "Galaxy Stone",
+        "Zenith Stone"
+      ],
+      "actionHref": "/games/slotbound/wiki/fate-stones?q=Eclipse%20Stone",
+      "actionLabel": "Fate Stone",
+      "slug": "triple-promotion"
+    },
+    {
+      "name": "Two Perfected",
+      "emblem": {
+        "top": "S06",
+        "bottom": "QST"
+      },
+      "badge": "Grade S",
+      "subtitle": "Used by Eclipse Stone, Galaxy Stone (+1)",
+      "summary": "Promote 2 units to Power3 within 14 waves",
+      "tags": [
+        "Grade S",
+        "Eclipse Stone"
+      ],
+      "filterGroup": "Grade S",
+      "sources": [
+        "Eclipse Stone",
+        "Galaxy Stone",
+        "Zenith Stone"
+      ],
+      "actionHref": "/games/slotbound/wiki/fate-stones?q=Eclipse%20Stone",
+      "actionLabel": "Fate Stone",
+      "slug": "two-perfected"
+    },
+    {
+      "name": "Iron Five",
+      "emblem": {
+        "top": "S07",
+        "bottom": "QST"
+      },
+      "badge": "Grade S",
+      "subtitle": "Used by Eclipse Stone, Galaxy Stone (+1)",
+      "summary": "5 wins in a row Team ends at HP70%+ total",
+      "tags": [
+        "Grade S",
+        "Eclipse Stone"
+      ],
+      "filterGroup": "Grade S",
+      "sources": [
+        "Eclipse Stone",
+        "Galaxy Stone",
+        "Zenith Stone"
+      ],
+      "actionHref": "/games/slotbound/wiki/fate-stones?q=Eclipse%20Stone",
+      "actionLabel": "Fate Stone",
+      "slug": "iron-five"
+    },
+    {
+      "name": "United Legion",
+      "emblem": {
+        "top": "S08",
+        "bottom": "QST"
+      },
+      "badge": "Grade S",
+      "subtitle": "Used by Eclipse Stone, Galaxy Stone (+1)",
+      "summary": "5 wins in a row 2+ faction synergies active, 1 death max",
+      "tags": [
+        "Grade S",
+        "Eclipse Stone"
+      ],
+      "filterGroup": "Grade S",
+      "sources": [
+        "Eclipse Stone",
+        "Galaxy Stone",
+        "Zenith Stone"
+      ],
+      "actionHref": "/games/slotbound/wiki/fate-stones?q=Eclipse%20Stone",
+      "actionLabel": "Fate Stone",
+      "slug": "united-legion"
+    }
+  ]
+}

@@ -1,0 +1,222 @@
+{
+  "game": "slotbound",
+  "version": "1.0.4",
+  "hotfix": 2,
+  "steamBuild": "27012123",
+  "category": "fate-stones",
+  "label": "Fate Stones",
+  "totalCount": 15,
+  "count": 15,
+  "entities": [
+    {
+      "name": "Origin Stone",
+      "icon": "/images/games/slotbound/icons/png-9008058f92c67ef8947aa859.webp",
+      "badge": "Grade C",
+      "subtitle": "Origin",
+      "summary": "Grade odds: Normal 55%, Advanced 33%, Rare 11%, Legendary 0.8%, Prism 0.2%",
+      "tags": [
+        "Grade C",
+        "20 Quests"
+      ],
+      "filterGroup": "Grade C",
+      "sources": [],
+      "slug": "origin-stone"
+    },
+    {
+      "name": "Breeze Stone",
+      "icon": "/images/games/slotbound/icons/png-81b7337dc247409d237f90c7.webp",
+      "badge": "Grade C",
+      "subtitle": "Breeze",
+      "summary": "Grade odds: Normal 70%, Advanced 10%, Rare 18%, Legendary 1.7%, Prism 0.3%",
+      "tags": [
+        "Grade C",
+        "20 Quests"
+      ],
+      "filterGroup": "Grade C",
+      "sources": [],
+      "slug": "breeze-stone"
+    },
+    {
+      "name": "Twin Stone",
+      "icon": "/images/games/slotbound/icons/png-8424534061944d218670454f.webp",
+      "badge": "Grade C",
+      "subtitle": "Twin",
+      "summary": "Summon 2 units. · Grade odds: Normal 70%, Advanced 24%, Rare 5.5%, Legendary 0.4%, Prism 0.1%",
+      "tags": [
+        "Grade C",
+        "20 Quests"
+      ],
+      "filterGroup": "Grade C",
+      "sources": [],
+      "slug": "twin-stone"
+    },
+    {
+      "name": "Omen Stone",
+      "icon": "/images/games/slotbound/icons/png-10e2bba12e7d82a501ff766b.webp",
+      "badge": "Grade C",
+      "subtitle": "Omen",
+      "summary": "Choose 1 of 3 units. · Grade odds: Normal 55%, Advanced 33%, Rare 11%, Legendary 0.8%, Prism 0.2%",
+      "tags": [
+        "Grade C",
+        "20 Quests"
+      ],
+      "filterGroup": "Grade C",
+      "sources": [],
+      "slug": "omen-stone"
+    },
+    {
+      "name": "Milestone",
+      "icon": "/images/games/slotbound/icons/png-8df72f0eda6215fa7325b012.webp",
+      "badge": "Grade B",
+      "subtitle": "Milestone",
+      "summary": "Grade odds: Advanced 78%, Rare 19%, Legendary 2.5%, Prism 0.5%",
+      "tags": [
+        "Grade B",
+        "22 Quests"
+      ],
+      "filterGroup": "Grade B",
+      "sources": [],
+      "slug": "milestone"
+    },
+    {
+      "name": "Rift Stone",
+      "icon": "/images/games/slotbound/icons/png-c44510707b596f57f2a82a21.webp",
+      "badge": "Grade B",
+      "subtitle": "Rift",
+      "summary": "Grade odds: Normal 90%, Legendary 9%, Prism 1%",
+      "tags": [
+        "Grade B",
+        "22 Quests"
+      ],
+      "filterGroup": "Grade B",
+      "sources": [],
+      "slug": "rift-stone"
+    },
+    {
+      "name": "Special Stone",
+      "icon": "/images/games/slotbound/icons/png-73ecefa68aaac2adea68beb4.webp",
+      "badge": "Grade B",
+      "subtitle": "Special",
+      "summary": "Grade odds: Normal 35%, Advanced 30%, Rare 17%, Legendary 2.5%, Prism 0.5%, Special 15%",
+      "tags": [
+        "Grade B",
+        "22 Quests"
+      ],
+      "filterGroup": "Grade B",
+      "sources": [],
+      "slug": "special-stone"
+    },
+    {
+      "name": "Mastery Stone",
+      "icon": "/images/games/slotbound/icons/png-5f13ab0fa19e14c2bae01633.webp",
+      "badge": "Grade B",
+      "subtitle": "Mastery",
+      "summary": "Power2: Summon 1 unit. Choose between 2 subclasses. · Grade odds: Normal 60%, Advanced 30%, Rare 9%, Legendary 0.8%, Prism 0.2%",
+      "tags": [
+        "Grade B",
+        "22 Quests"
+      ],
+      "filterGroup": "Grade B",
+      "sources": [],
+      "slug": "mastery-stone"
+    },
+    {
+      "name": "Blessing Stone",
+      "icon": "/images/games/slotbound/icons/png-62cbc5f120c6a6d3aa9dfcaf.webp",
+      "badge": "Grade A",
+      "subtitle": "Blessing",
+      "summary": "Grade odds: Advanced 65%, Rare 28%, Legendary 6%, Prism 1%",
+      "tags": [
+        "Grade A",
+        "18 Quests"
+      ],
+      "filterGroup": "Grade A",
+      "sources": [],
+      "slug": "blessing-stone"
+    },
+    {
+      "name": "Gambit Stone",
+      "icon": "/images/games/slotbound/icons/png-488aeb02843e13ffce304e60.webp",
+      "badge": "Grade A",
+      "subtitle": "Gambit",
+      "summary": "Grade odds: Advanced 85%, Legendary 13.5%, Prism 1.5%",
+      "tags": [
+        "Grade A",
+        "18 Quests"
+      ],
+      "filterGroup": "Grade A",
+      "sources": [],
+      "slug": "gambit-stone"
+    },
+    {
+      "name": "Constellation Stone",
+      "icon": "/images/games/slotbound/icons/png-99e27348adb531b4d953e54d.webp",
+      "badge": "Grade A",
+      "subtitle": "Constellation",
+      "summary": "Summon 3 units. · Grade odds: Normal 40%, Advanced 42%, Rare 15%, Legendary 2.6%, Prism 0.4%",
+      "tags": [
+        "Grade A",
+        "18 Quests"
+      ],
+      "filterGroup": "Grade A",
+      "sources": [],
+      "slug": "constellation-stone"
+    },
+    {
+      "name": "Sanctum Stone",
+      "icon": "/images/games/slotbound/icons/png-7bb988aac68132e0eae0c1d3.webp",
+      "badge": "Grade A",
+      "subtitle": "Sanctum",
+      "summary": "Grade odds: Rare 97%, Legendary 2.7%, Prism 0.3%",
+      "tags": [
+        "Grade A",
+        "18 Quests"
+      ],
+      "filterGroup": "Grade A",
+      "sources": [],
+      "slug": "sanctum-stone"
+    },
+    {
+      "name": "Zenith Stone",
+      "icon": "/images/games/slotbound/icons/png-b0281b38ea61896e181fa3ad.webp",
+      "badge": "Grade S",
+      "subtitle": "Zenith",
+      "summary": "Grade odds: Advanced 20%, Rare 60%, Legendary 17%, Prism 3%",
+      "tags": [
+        "Grade S",
+        "8 Quests"
+      ],
+      "filterGroup": "Grade S",
+      "sources": [],
+      "slug": "zenith-stone"
+    },
+    {
+      "name": "Eclipse Stone",
+      "icon": "/images/games/slotbound/icons/png-aa7e480fdcf8da5d99f0cca7.webp",
+      "badge": "Grade S",
+      "subtitle": "Eclipse",
+      "summary": "Grade odds: Advanced 50%, Rare 45%, Prism 5%",
+      "tags": [
+        "Grade S",
+        "8 Quests"
+      ],
+      "filterGroup": "Grade S",
+      "sources": [],
+      "slug": "eclipse-stone"
+    },
+    {
+      "name": "Galaxy Stone",
+      "icon": "/images/games/slotbound/icons/png-2d745f874c7ba9d4abffd9bd.webp",
+      "badge": "Grade S",
+      "subtitle": "Galaxy",
+      "summary": "Power3: Summon 1 unit. Choose between 2 subclasses. · Grade odds: Advanced 60%, Rare 36%, Legendary 3.5%, Prism 0.5%",
+      "tags": [
+        "Grade S",
+        "8 Quests"
+      ],
+      "filterGroup": "Grade S",
+      "sources": [],
+      "slug": "galaxy-stone"
+    }
+  ]
+}

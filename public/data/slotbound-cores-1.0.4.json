@@ -1,0 +1,780 @@
+{
+  "game": "slotbound",
+  "version": "1.0.4",
+  "hotfix": 2,
+  "steamBuild": "27012123",
+  "category": "cores",
+  "label": "Cores",
+  "totalCount": 48,
+  "count": 48,
+  "entities": [
+    {
+      "name": "Twisted Bell",
+      "icon": "/images/games/slotbound/icons/png-6a3066b672d880c7bd00904e.webp",
+      "badge": "Common",
+      "subtitle": "1/wave",
+      "summary": "If the first spin of each wave has no winning lines, reroll that spin once for free.",
+      "tags": [
+        "Common",
+        "1/wave"
+      ],
+      "filterGroup": "Common",
+      "sources": [
+        "1/wave"
+      ],
+      "slug": "twisted-bell"
+    },
+    {
+      "name": "Double Ledger",
+      "icon": "/images/games/slotbound/icons/png-3e1634f0097781229f34b078.webp",
+      "badge": "Common",
+      "subtitle": "First win of spin",
+      "summary": "On the first win of each spin, the symbols in the winning lines disappear and new symbols fall in from above.",
+      "tags": [
+        "Common",
+        "First win of spin"
+      ],
+      "filterGroup": "Common",
+      "sources": [
+        "First win of spin"
+      ],
+      "slug": "double-ledger"
+    },
+    {
+      "name": "Twin Cherries",
+      "icon": "/images/games/slotbound/icons/png-84565782ada274b54fd23af4.webp",
+      "badge": "Uncommon",
+      "subtitle": "First-spin loss",
+      "summary": "If the first spin of a wave has no winning lines, the last reel copies the first reel's symbol arrangement.",
+      "tags": [
+        "Uncommon",
+        "First-spin loss"
+      ],
+      "filterGroup": "Uncommon",
+      "sources": [
+        "First-spin loss"
+      ],
+      "slug": "twin-cherries"
+    },
+    {
+      "name": "Ban Stamp",
+      "icon": "/images/games/slotbound/icons/png-5b0dda7a60b2a1ff54ab9334.webp",
+      "badge": "Common",
+      "subtitle": "1/wave",
+      "summary": "Choose a symbol currently on the slot machine. That symbol will not appear on the next spin.",
+      "tags": [
+        "Common",
+        "1/wave"
+      ],
+      "filterGroup": "Common",
+      "sources": [
+        "1/wave"
+      ],
+      "slug": "ban-stamp"
+    },
+    {
+      "name": "Coin Sack",
+      "icon": "/images/games/slotbound/icons/png-d2b3d384024acba02bf3a509.webp",
+      "badge": "Common",
+      "subtitle": "Spins remaining",
+      "summary": "At battle start, put Gold 20 in the sack per unused spin, lost if you lose that battle. Each time it holds Gold 300, cash out 300.",
+      "tags": [
+        "Common",
+        "Spins remaining"
+      ],
+      "filterGroup": "Common",
+      "sources": [
+        "Spins remaining"
+      ],
+      "slug": "coin-sack"
+    },
+    {
+      "name": "Lucky Nail",
+      "icon": "/images/games/slotbound/icons/png-d5438f2bb013df0bdb9d274f.webp",
+      "badge": "Common",
+      "subtitle": "1/wave",
+      "summary": "On a loss, lock 2 matching symbols in a row, then stop the last reel.",
+      "tags": [
+        "Common",
+        "1/wave"
+      ],
+      "filterGroup": "Common",
+      "sources": [
+        "1/wave"
+      ],
+      "slug": "lucky-nail"
+    },
+    {
+      "name": "X2",
+      "icon": "/images/games/slotbound/icons/png-3b0fb6a44e170da7c96c602d.webp",
+      "badge": "Common",
+      "subtitle": "Manual activation",
+      "summary": "Pay Gold 200 extra. A win summons double units.",
+      "tags": [
+        "Common",
+        "Manual activation"
+      ],
+      "filterGroup": "Common",
+      "sources": [
+        "Manual activation"
+      ],
+      "slug": "x2"
+    },
+    {
+      "name": "Echo Mirror",
+      "icon": "/images/games/slotbound/icons/png-3d7207aeb741c1b3be3132a2.webp",
+      "badge": "Common",
+      "subtitle": "1/wave",
+      "summary": "If a losing spin contains 4 or more of the same symbol, gain Essence +1.",
+      "tags": [
+        "Common",
+        "1/wave"
+      ],
+      "filterGroup": "Common",
+      "sources": [
+        "1/wave"
+      ],
+      "slug": "echo-mirror"
+    },
+    {
+      "name": "Greedy Tail",
+      "icon": "/images/games/slotbound/icons/png-1930650eee74a0ded1823fec.webp",
+      "badge": "Common",
+      "subtitle": "Third spin of wave",
+      "summary": "If the third spin of a wave loses, reroll Middle-Click up to 2 times.",
+      "tags": [
+        "Common",
+        "Third spin of wave"
+      ],
+      "filterGroup": "Common",
+      "sources": [
+        "Third spin of wave"
+      ],
+      "slug": "greedy-tail"
+    },
+    {
+      "name": "Merc Contract",
+      "icon": "/images/games/slotbound/icons/png-7188977d7938365878f351ad.webp",
+      "badge": "Common",
+      "subtitle": "1/wave",
+      "summary": "Spend Gold 200 to choose 1 of 3 Normal units. Limited uses per run.",
+      "tags": [
+        "Common",
+        "1/wave"
+      ],
+      "filterGroup": "Common",
+      "sources": [
+        "1/wave"
+      ],
+      "slug": "merc-contract"
+    },
+    {
+      "name": "Nutrient Leaf",
+      "icon": "/images/games/slotbound/icons/png-d263c6a97a23a898698e606e.webp",
+      "badge": "Common",
+      "subtitle": "1/wave",
+      "summary": "After the first absorption of each wave, the next spin costs 50% less.",
+      "tags": [
+        "Common",
+        "1/wave"
+      ],
+      "filterGroup": "Common",
+      "sources": [
+        "1/wave"
+      ],
+      "slug": "nutrient-leaf"
+    },
+    {
+      "name": "Old Crown",
+      "icon": "/images/games/slotbound/icons/png-7b0f7a349f46c8269b030e09.webp",
+      "badge": "Common",
+      "subtitle": "Always",
+      "summary": "The selected symbol's appearance chance increases by 5%. You can change it at any time.",
+      "tags": [
+        "Common",
+        "Always"
+      ],
+      "filterGroup": "Common",
+      "sources": [
+        "Always"
+      ],
+      "slug": "old-crown"
+    },
+    {
+      "name": "Joker Seed",
+      "icon": "/images/games/slotbound/icons/png-85b79c96a511a3f07c199234.webp",
+      "badge": "Uncommon",
+      "subtitle": "Passive",
+      "summary": "Each slot has a 1.5% chance to show a Jester.",
+      "tags": [
+        "Uncommon",
+        "Passive"
+      ],
+      "filterGroup": "Uncommon",
+      "sources": [
+        "Passive"
+      ],
+      "slug": "joker-seed"
+    },
+    {
+      "name": "Torn Note",
+      "icon": "/images/games/slotbound/icons/png-728b908cd5f349993a322e0b.webp",
+      "badge": "Uncommon",
+      "subtitle": "6th spin",
+      "summary": "Every 6th spin is guaranteed to contain 1 Jester.",
+      "tags": [
+        "Uncommon",
+        "6th spin"
+      ],
+      "filterGroup": "Uncommon",
+      "sources": [
+        "6th spin"
+      ],
+      "slug": "torn-note"
+    },
+    {
+      "name": "Bloodline Seal",
+      "icon": "/images/games/slotbound/icons/png-8c463f241cf3f0f468ceb7df.webp",
+      "badge": "Uncommon",
+      "subtitle": "First absorb",
+      "summary": "After the first absorption of each wave, the next spin contains 3 symbols of the absorbed unit's class.",
+      "tags": [
+        "Uncommon",
+        "First absorb"
+      ],
+      "filterGroup": "Uncommon",
+      "sources": [
+        "First absorb"
+      ],
+      "slug": "bloodline-seal"
+    },
+    {
+      "name": "Rewind Clock",
+      "icon": "/images/games/slotbound/icons/png-12750c76e1d90c88f9ca479f.webp",
+      "badge": "Uncommon",
+      "subtitle": "On fail",
+      "summary": "After a loss, the next spin costs Gold 25 less.",
+      "tags": [
+        "Uncommon",
+        "On fail"
+      ],
+      "filterGroup": "Uncommon",
+      "sources": [
+        "On fail"
+      ],
+      "slug": "rewind-clock"
+    },
+    {
+      "name": "Copycap",
+      "icon": "/images/games/slotbound/icons/png-cabe59ba05ec6db90862efb8.webp",
+      "badge": "Uncommon",
+      "subtitle": "1/wave",
+      "summary": "After a failed spin, if a reel's top and bottom symbols match, its middle symbol becomes that symbol.",
+      "tags": [
+        "Uncommon",
+        "1/wave"
+      ],
+      "filterGroup": "Uncommon",
+      "sources": [
+        "1/wave"
+      ],
+      "slug": "copycap"
+    },
+    {
+      "name": "Echo Lantern",
+      "icon": "/images/games/slotbound/icons/png-5740ed86109c8e6deebb7877.webp",
+      "badge": "Uncommon",
+      "subtitle": "Repeat win",
+      "summary": "Winning again with the previous winning symbol summons 1 additional unit of that symbol.",
+      "tags": [
+        "Uncommon",
+        "Repeat win"
+      ],
+      "filterGroup": "Uncommon",
+      "sources": [
+        "Repeat win"
+      ],
+      "slug": "echo-lantern"
+    },
+    {
+      "name": "Black Note",
+      "icon": "/images/games/slotbound/icons/png-49515343ea26fa091a189eb0.webp",
+      "badge": "Rare",
+      "subtitle": "First spin",
+      "summary": "The first spin of each wave is guaranteed to contain 1 Jester.",
+      "tags": [
+        "Rare",
+        "First spin"
+      ],
+      "filterGroup": "Rare",
+      "sources": [
+        "First spin"
+      ],
+      "slug": "black-note"
+    },
+    {
+      "name": "Resonant Anvil",
+      "icon": "/images/games/slotbound/icons/png-324ea9c96d0f7b8eb16b9859.webp",
+      "badge": "Rare",
+      "subtitle": "1/wave",
+      "summary": "If the winning symbol appears 4 or more times on the slot, summon 1 additional unit of that symbol.",
+      "tags": [
+        "Rare",
+        "1/wave"
+      ],
+      "filterGroup": "Rare",
+      "sources": [
+        "1/wave"
+      ],
+      "slug": "resonant-anvil"
+    },
+    {
+      "name": "Crooked Fang",
+      "icon": "/images/games/slotbound/icons/png-47b04cacc94af11a22fc9d7f.webp",
+      "badge": "Rare",
+      "subtitle": "1/wave",
+      "summary": "After a losing spin, swap one symbol with the center symbol.",
+      "tags": [
+        "Rare",
+        "1/wave"
+      ],
+      "filterGroup": "Rare",
+      "sources": [
+        "1/wave"
+      ],
+      "slug": "crooked-fang"
+    },
+    {
+      "name": "Wildcard",
+      "icon": "/images/games/slotbound/icons/png-40f3eb81a73f58016b34cca5.webp",
+      "badge": "Legendary",
+      "subtitle": "Joker win",
+      "summary": "Each slot has a 2% chance to show a Jester. A win with a Jester summons 1 additional unit of the winning symbol.",
+      "tags": [
+        "Legendary",
+        "Joker win"
+      ],
+      "filterGroup": "Legendary",
+      "sources": [
+        "Joker win"
+      ],
+      "slug": "wildcard"
+    },
+    {
+      "name": "Golden Lever",
+      "icon": "/images/games/slotbound/icons/png-0a7f43a3b25d8a977eab5274.webp",
+      "badge": "Legendary",
+      "subtitle": "5th spin",
+      "summary": "Every 5th spin is a golden spin. A win with a golden symbol raises the summoned unit's rarity by one tier.",
+      "tags": [
+        "Legendary",
+        "5th spin"
+      ],
+      "filterGroup": "Legendary",
+      "sources": [
+        "5th spin"
+      ],
+      "slug": "golden-lever"
+    },
+    {
+      "name": "Magic Lamp",
+      "icon": "/images/games/slotbound/icons/png-d1337400fa03b4f391fc12d3.webp",
+      "badge": "Rare",
+      "subtitle": "1/wave",
+      "summary": "On a loss, automatically shifts one reel by one position if it guarantees a win.",
+      "tags": [
+        "Rare",
+        "1/wave"
+      ],
+      "filterGroup": "Rare",
+      "sources": [
+        "1/wave"
+      ],
+      "slug": "magic-lamp"
+    },
+    {
+      "name": "Trickster's Cube",
+      "icon": "/images/games/slotbound/icons/png-d105b1eaf0deb6b5762488bb.webp",
+      "badge": "Rare",
+      "subtitle": "1/wave",
+      "summary": "Rotates one 2x2 section of the slot grid 90 degrees clockwise.",
+      "tags": [
+        "Rare",
+        "1/wave"
+      ],
+      "filterGroup": "Rare",
+      "sources": [
+        "1/wave"
+      ],
+      "slug": "tricksters-cube"
+    },
+    {
+      "name": "Hammer of Fate",
+      "icon": "/images/games/slotbound/icons/png-e472420b45f259454c85b87c.webp",
+      "badge": "Rare",
+      "subtitle": "1/wave",
+      "summary": "During a spin, you can stop each of the 3 reels manually.",
+      "tags": [
+        "Rare",
+        "1/wave"
+      ],
+      "filterGroup": "Rare",
+      "sources": [
+        "1/wave"
+      ],
+      "slug": "hammer-of-fate"
+    },
+    {
+      "name": "Witch's Torch",
+      "icon": "/images/games/slotbound/icons/png-2e05c64033af9d76477c85c3.webp",
+      "badge": "Uncommon",
+      "subtitle": "1/wave",
+      "summary": "On the first win of each wave, rerolls symbols outside winning lines once. Jokers and golden symbols are kept.",
+      "tags": [
+        "Uncommon",
+        "1/wave"
+      ],
+      "filterGroup": "Uncommon",
+      "sources": [
+        "1/wave"
+      ],
+      "slug": "witchs-torch"
+    },
+    {
+      "name": "Chalice of Greed",
+      "icon": "/images/games/slotbound/icons/png-64197dae3b76575d298af141.webp",
+      "badge": "Uncommon",
+      "subtitle": "Always",
+      "summary": "On a win, banks Gold 100, up to 300. Collect the savings when battle starts. A losing spin forfeits all savings.",
+      "tags": [
+        "Uncommon",
+        "Always"
+      ],
+      "filterGroup": "Uncommon",
+      "sources": [
+        "Always"
+      ],
+      "slug": "chalice-of-greed"
+    },
+    {
+      "name": "Joker's Grin",
+      "icon": "/images/games/slotbound/icons/png-eb87f7e997023ab562b76fb9.webp",
+      "badge": "Uncommon",
+      "subtitle": "1 unit/wave",
+      "summary": "On a win with Jester, rolls the rarity of 1 unit twice and keeps the higher result.",
+      "tags": [
+        "Uncommon",
+        "1 unit/wave"
+      ],
+      "filterGroup": "Uncommon",
+      "sources": [
+        "1 unit/wave"
+      ],
+      "slug": "jokers-grin"
+    },
+    {
+      "name": "Four-Leaf Clover",
+      "icon": "/images/games/slotbound/icons/png-9c7b18a4a6011f882108a85c.webp",
+      "badge": "Rare",
+      "subtitle": "1/wave",
+      "summary": "Each wave, a clover appears on 1 random slot cell. A win that includes that cell summons 2 additional units of the winning symbol.",
+      "tags": [
+        "Rare",
+        "1/wave"
+      ],
+      "filterGroup": "Rare",
+      "sources": [
+        "1/wave"
+      ],
+      "slug": "four-leaf-clover"
+    },
+    {
+      "name": "Gold Tooth",
+      "icon": "/images/games/slotbound/icons/png-c5c8aeda03216587f62454af.webp",
+      "badge": "Uncommon",
+      "subtitle": "Once per wave",
+      "summary": "The first win of each wave makes the next spin free.",
+      "tags": [
+        "Uncommon",
+        "Once per wave"
+      ],
+      "filterGroup": "Uncommon",
+      "sources": [
+        "Once per wave"
+      ],
+      "slug": "gold-tooth"
+    },
+    {
+      "name": "Echo Shell",
+      "icon": "/images/games/slotbound/icons/png-e2c8ef97396348d8f212c821.webp",
+      "badge": "Legendary",
+      "subtitle": "Always active",
+      "summary": "Choose 1 equipped core. It gains 1 extra use per wave. You can change your choice after battle.",
+      "tags": [
+        "Legendary",
+        "Always active"
+      ],
+      "filterGroup": "Legendary",
+      "sources": [
+        "Always active"
+      ],
+      "slug": "echo-shell"
+    },
+    {
+      "name": "Resonoscope",
+      "icon": "/images/games/slotbound/icons/png-0276a56bea6459e0eee6da03.webp",
+      "badge": "Common",
+      "subtitle": "On loss",
+      "summary": "After a spin with no winning lines, reveals the symbol that will enter when nudging one random reel.",
+      "tags": [
+        "Common",
+        "On loss"
+      ],
+      "filterGroup": "Common",
+      "sources": [
+        "On loss"
+      ],
+      "slug": "resonoscope"
+    },
+    {
+      "name": "Spare Battery",
+      "icon": "/images/games/slotbound/icons/png-4563fb92ffb0cf5eb9e2a111.webp",
+      "badge": "Common",
+      "subtitle": "1/wave",
+      "summary": "If a nudge creates no win, regain 1 nudge after the next spin.",
+      "tags": [
+        "Common",
+        "1/wave"
+      ],
+      "filterGroup": "Common",
+      "sources": [
+        "1/wave"
+      ],
+      "slug": "spare-battery"
+    },
+    {
+      "name": "Rebound Axis",
+      "icon": "/images/games/slotbound/icons/png-c32bcb95481e1cdb86405a67.webp",
+      "badge": "Rare",
+      "subtitle": "1/wave",
+      "summary": "After nudging, you may nudge the same reel one additional time.",
+      "tags": [
+        "Rare",
+        "1/wave"
+      ],
+      "filterGroup": "Rare",
+      "sources": [
+        "1/wave"
+      ],
+      "slug": "rebound-axis"
+    },
+    {
+      "name": "Reverse Axis",
+      "icon": "/images/games/slotbound/icons/png-8ed3657b955e1b187f903a26.webp",
+      "badge": "Uncommon",
+      "subtitle": "Pick nudge direction",
+      "summary": "When nudging, you can push a reel up as well as down.",
+      "tags": [
+        "Uncommon",
+        "Pick nudge direction"
+      ],
+      "filterGroup": "Uncommon",
+      "sources": [
+        "Pick nudge direction"
+      ],
+      "slug": "reverse-axis"
+    },
+    {
+      "name": "Cycle Bell",
+      "icon": "/images/games/slotbound/icons/png-f048c6e9243bf0f37985b670.webp",
+      "badge": "Uncommon",
+      "subtitle": "Once per wave",
+      "summary": "When nudging, the outgoing symbol moves to the other end of the same line. No new symbols appear.",
+      "tags": [
+        "Uncommon",
+        "Once per wave"
+      ],
+      "filterGroup": "Uncommon",
+      "sources": [
+        "Once per wave"
+      ],
+      "slug": "cycle-bell"
+    },
+    {
+      "name": "Greedy Pearl",
+      "icon": "/images/games/slotbound/icons/png-f7c9dae546f2ea6c60181d40.webp",
+      "badge": "Common",
+      "subtitle": "Always active",
+      "summary": "Each base symbol nudged off the board grants Gold 50. Up to Gold 100 per wave.",
+      "tags": [
+        "Common",
+        "Always active"
+      ],
+      "filterGroup": "Common",
+      "sources": [
+        "Always active"
+      ],
+      "slug": "greedy-pearl"
+    },
+    {
+      "name": "Jester's Candle",
+      "icon": "/images/games/slotbound/icons/png-d4a0baa3ecd6de55e30cf348.webp",
+      "badge": "Rare",
+      "subtitle": "Always active",
+      "summary": "Each spin, the incoming nudge symbol of one random reel becomes Jester.",
+      "tags": [
+        "Rare",
+        "Always active"
+      ],
+      "filterGroup": "Rare",
+      "sources": [
+        "Always active"
+      ],
+      "slug": "jesters-candle"
+    },
+    {
+      "name": "Golden Crest",
+      "icon": "/images/games/slotbound/icons/png-1f60501b6e8211b530a2770c.webp",
+      "badge": "Legendary",
+      "subtitle": "Once per wave",
+      "summary": "When a nudge creates a new win, it does not use up a nudge.",
+      "tags": [
+        "Legendary",
+        "Once per wave"
+      ],
+      "filterGroup": "Legendary",
+      "sources": [
+        "Once per wave"
+      ],
+      "slug": "golden-crest"
+    },
+    {
+      "name": "Hot Chili",
+      "icon": "/images/games/slotbound/icons/png-503ec7b0994bbc0dcdaff16c.webp",
+      "badge": "Common",
+      "subtitle": "Once per wave",
+      "summary": "When blasting, you can pick one row to blow up instead of a symbol type.",
+      "tags": [
+        "Common",
+        "Once per wave"
+      ],
+      "filterGroup": "Common",
+      "sources": [
+        "Once per wave"
+      ],
+      "slug": "hot-chili"
+    },
+    {
+      "name": "Oracle's Mirror",
+      "icon": "/images/games/slotbound/icons/png-ebf1fbc9f01dcadac5a1b4fb.webp",
+      "badge": "Common",
+      "subtitle": "Always active",
+      "summary": "While preparing a blast, previews the first incoming symbol on 2 random reels.",
+      "tags": [
+        "Common",
+        "Always active"
+      ],
+      "filterGroup": "Common",
+      "sources": [
+        "Always active"
+      ],
+      "slug": "oracles-mirror"
+    },
+    {
+      "name": "Blast Cart",
+      "icon": "/images/games/slotbound/icons/png-441768e966108f071375dfdc.webp",
+      "badge": "Uncommon",
+      "subtitle": "Once per wave",
+      "summary": "Blast 4 or more matching symbols at once to gain Gold 150.",
+      "tags": [
+        "Uncommon",
+        "Once per wave"
+      ],
+      "filterGroup": "Uncommon",
+      "sources": [
+        "Once per wave"
+      ],
+      "slug": "blast-cart"
+    },
+    {
+      "name": "Updraft Feather",
+      "icon": "/images/games/slotbound/icons/png-f8f01c4ed755ecbe135467a5.webp",
+      "badge": "Uncommon",
+      "subtitle": "Once per wave",
+      "summary": "After a blast, you can fill the empty spaces from below. The remaining symbols are pushed up.",
+      "tags": [
+        "Uncommon",
+        "Once per wave"
+      ],
+      "filterGroup": "Uncommon",
+      "sources": [
+        "Once per wave"
+      ],
+      "slug": "updraft-feather"
+    },
+    {
+      "name": "Spore Shroom",
+      "icon": "/images/games/slotbound/icons/png-fa56c6db82f0e062f0559204.webp",
+      "badge": "Uncommon",
+      "subtitle": "On blast",
+      "summary": "On the next spin of this wave, each slot has a 40% chance to show the type you blasted.",
+      "tags": [
+        "Uncommon",
+        "On blast"
+      ],
+      "filterGroup": "Uncommon",
+      "sources": [
+        "On blast"
+      ],
+      "slug": "spore-shroom"
+    },
+    {
+      "name": "Arsonist's Lighter",
+      "icon": "/images/games/slotbound/icons/png-e26f6e45e2694e50d4eddee4.webp",
+      "badge": "Rare",
+      "subtitle": "Choose on blast",
+      "summary": "When blasting, you can pick 1 more symbol to blow up along with it.",
+      "tags": [
+        "Rare",
+        "Choose on blast"
+      ],
+      "filterGroup": "Rare",
+      "sources": [
+        "Choose on blast"
+      ],
+      "slug": "arsonists-lighter"
+    },
+    {
+      "name": "Powder Keg",
+      "icon": "/images/games/slotbound/icons/png-eb4d764f722088439bdf3913.webp",
+      "badge": "Rare",
+      "subtitle": "Once per wave",
+      "summary": "Each wave, a powder keg lands on 1 random cell. With 3+ of its symbol, blast them without a blast charge.",
+      "tags": [
+        "Rare",
+        "Once per wave"
+      ],
+      "filterGroup": "Rare",
+      "sources": [
+        "Once per wave"
+      ],
+      "slug": "powder-keg"
+    },
+    {
+      "name": "Burstberry",
+      "icon": "/images/games/slotbound/icons/png-f1e2636fdebef902afca4cf4.webp",
+      "badge": "Legendary",
+      "subtitle": "Once per wave",
+      "summary": "With 5 or more matching symbols on the board, blast them all to summon 2 of that unit. Uses no blast charge.",
+      "tags": [
+        "Legendary",
+        "Once per wave"
+      ],
+      "filterGroup": "Legendary",
+      "sources": [
+        "Once per wave"
+      ],
+      "slug": "burstberry"
+    }
+  ]
+}

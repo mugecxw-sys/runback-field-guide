@@ -1,0 +1,1242 @@
+{
+  "game": "slotbound",
+  "version": "1.0.4",
+  "hotfix": 2,
+  "steamBuild": "27012123",
+  "category": "enemies",
+  "label": "Enemies",
+  "totalCount": 77,
+  "count": 77,
+  "entities": [
+    {
+      "name": "Goblin",
+      "icon": "/images/games/slotbound/icons/png-dc811977c6a82f520e59b8f9.webp",
+      "badge": "Standard",
+      "subtitle": "Stage 1: Open Forest",
+      "summary": "HP 45 · ATK 6 · Atk 0.85s · Power 40 — A tiny body with plenty of nerve. This forest troublemaker comes in crowds and pokes at gaps in your defense.",
+      "tags": [
+        "Open Forest",
+        "W1–6"
+      ],
+      "filterGroup": "Standard",
+      "sources": [
+        "Stage 1: Open Forest"
+      ],
+      "slug": "goblin"
+    },
+    {
+      "name": "Goblin Thief",
+      "icon": "/images/games/slotbound/icons/png-b15cd27252cd7bb6f5cda703.webp",
+      "badge": "Standard",
+      "subtitle": "Stage 1: Open Forest",
+      "summary": "HP 55 · ATK 10 · Atk 0.62s · Power 88 — Light on its feet, lighter on manners. It closes in fast and lashes out with a short blade.",
+      "tags": [
+        "Open Forest",
+        "W3–23"
+      ],
+      "filterGroup": "Standard",
+      "sources": [
+        "Stage 1: Open Forest"
+      ],
+      "slug": "goblin-thief"
+    },
+    {
+      "name": "Orc",
+      "icon": "/images/games/slotbound/icons/png-e7212fd0989da681f5edaf7f.webp",
+      "badge": "Standard",
+      "subtitle": "Stage 1: Open Forest",
+      "summary": "HP 220 · ATK 13 · Atk 0.95s · Power 159 — A forest bruiser that pushes against your line with sheer bulk. Slow, but hard to put down.",
+      "tags": [
+        "Open Forest",
+        "W4–18"
+      ],
+      "filterGroup": "Standard",
+      "sources": [
+        "Stage 1: Open Forest"
+      ],
+      "slug": "orc"
+    },
+    {
+      "name": "Orc Axe Raider",
+      "icon": "/images/games/slotbound/icons/png-3900a985df9f32c7273dd5e7.webp",
+      "badge": "Standard",
+      "subtitle": "Stage 1: Open Forest",
+      "summary": "HP 130 · ATK 12 · Atk 0.92s · Power 114 — Why walk closer when an axe will do? This raider throws from behind the front line.",
+      "tags": [
+        "Open Forest",
+        "W6–29"
+      ],
+      "filterGroup": "Standard",
+      "sources": [
+        "Stage 1: Open Forest"
+      ],
+      "slug": "orc-axe-raider"
+    },
+    {
+      "name": "Wolf",
+      "icon": "/images/games/slotbound/icons/png-d6e938911db48c0a637e6789.webp",
+      "badge": "Standard",
+      "subtitle": "Stage 1: Open Forest",
+      "summary": "HP 60 · ATK 7 · Atk 0.78s · Power 58 — A swift wolf called by the Grimwolf Orc. More interested in biting soldiers than reaching the base.",
+      "tags": [
+        "Open Forest"
+      ],
+      "filterGroup": "Standard",
+      "sources": [
+        "Stage 1: Open Forest"
+      ],
+      "slug": "wolf"
+    },
+    {
+      "name": "Charge Orc",
+      "icon": "/images/games/slotbound/icons/png-4b0d8a3d86cef28f75060685.webp",
+      "badge": "Standard",
+      "subtitle": "Stage 1: Open Forest",
+      "summary": "HP 360 · ATK 18 · Atk 0.82s · Power 312 — An orc that charges in without a second thought. Its thick hide and rough blows put pressure on the front line.",
+      "tags": [
+        "Open Forest",
+        "W11–27"
+      ],
+      "filterGroup": "Standard",
+      "sources": [
+        "Stage 1: Open Forest"
+      ],
+      "slug": "charge-orc"
+    },
+    {
+      "name": "Goblin Rider",
+      "icon": "/images/games/slotbound/icons/png-965d3707ca5c6dbc08b9e1c4.webp",
+      "badge": "Standard",
+      "subtitle": "Stage 1: Open Forest",
+      "summary": "HP 260 · ATK 21 · Atk 0.78s · Power 301 — A small rider and an impatient wolf make quite a team. They race up to your defensive line.",
+      "tags": [
+        "Open Forest",
+        "W12–29"
+      ],
+      "filterGroup": "Standard",
+      "sources": [
+        "Stage 1: Open Forest"
+      ],
+      "slug": "goblin-rider"
+    },
+    {
+      "name": "Warg Orc",
+      "icon": "/images/games/slotbound/icons/png-75a4f6e1a91e5a064161c994.webp",
+      "badge": "Standard",
+      "subtitle": "Stage 1: Open Forest",
+      "summary": "HP 360 · ATK 30 · Atk 0.8s · Power 457 — A warg's speed with an orc's strength. Its blows land as hard as its charge.",
+      "tags": [
+        "Open Forest",
+        "W14–29"
+      ],
+      "filterGroup": "Standard",
+      "sources": [
+        "Stage 1: Open Forest"
+      ],
+      "slug": "warg-orc"
+    },
+    {
+      "name": "Orc War Chief",
+      "icon": "/images/games/slotbound/icons/png-3f1de92de73b5846c70db5cc.webp",
+      "badge": "Standard",
+      "subtitle": "Stage 1: Open Forest",
+      "summary": "HP 1250 · ATK 30 · Atk 0.85s · Power 1185 — Bulk and brute force keep this chief in charge. Block one blow and the next is already on its way.",
+      "tags": [
+        "Open Forest",
+        "W21–29"
+      ],
+      "filterGroup": "Standard",
+      "sources": [
+        "Stage 1: Open Forest"
+      ],
+      "slug": "orc-war-chief"
+    },
+    {
+      "name": "Orc Berserker",
+      "icon": "/images/games/slotbound/icons/png-abc17911974bbab5bd4d28e9.webp",
+      "badge": "Standard",
+      "subtitle": "Stage 1: Open Forest",
+      "summary": "HP 1200 · ATK 30 · Atk 0.75s · Power 1032 — No plans to drop its axe or back down. Wild swings shake up a crowded front line.",
+      "tags": [
+        "Open Forest",
+        "W24–29"
+      ],
+      "filterGroup": "Standard",
+      "sources": [
+        "Stage 1: Open Forest"
+      ],
+      "slug": "orc-berserker"
+    },
+    {
+      "name": "Orc Veteran",
+      "icon": "/images/games/slotbound/icons/png-87b3b5df611e8d1793d7aa06.webp",
+      "badge": "Standard",
+      "subtitle": "Stage 1: Open Forest",
+      "summary": "HP 3300 · ATK 30 · Atk 0.88s · Power 1570 — An orc that has survived countless fights. Tough and heavy-handed, it keeps hammering at your defenses.",
+      "tags": [
+        "Open Forest",
+        "W27–29"
+      ],
+      "filterGroup": "Standard",
+      "sources": [
+        "Stage 1: Open Forest"
+      ],
+      "slug": "orc-veteran"
+    },
+    {
+      "name": "Grimwolf Orc",
+      "icon": "/images/games/slotbound/icons/png-5da98c35c950a37b780ebfb2.webp",
+      "badge": "Boss",
+      "subtitle": "Stage 1: Open Forest",
+      "summary": "HP 1900 · ATK 20 · Atk 0.95s · Power 1015 — A forest leader with wolves at its call. The longer the fight, the more teeth you have to face.",
+      "tags": [
+        "Open Forest",
+        "W10"
+      ],
+      "filterGroup": "Boss",
+      "sources": [
+        "Stage 1: Open Forest"
+      ],
+      "slug": "grimwolf-orc"
+    },
+    {
+      "name": "Howl Orc",
+      "icon": "/images/games/slotbound/icons/png-a10d96dfd18971635d37a9aa.webp",
+      "badge": "Boss",
+      "subtitle": "Stage 1: Open Forest",
+      "summary": "HP 5900 · ATK 28 · Atk 0.91s · Power 3046 — Roars and fists tear at your line. This savage leader attacks faster the longer you hold it off.",
+      "tags": [
+        "Open Forest",
+        "W20"
+      ],
+      "filterGroup": "Boss",
+      "sources": [
+        "Stage 1: Open Forest"
+      ],
+      "slug": "howl-orc"
+    },
+    {
+      "name": "Orc Arch Shaman",
+      "icon": "/images/games/slotbound/icons/png-a1841ae4b7f26b45b0cdc4ee.webp",
+      "badge": "Boss",
+      "subtitle": "Stage 1: Open Forest",
+      "summary": "HP 14000 · ATK 34 · Atk 0.91s · Power 3529 — An old shaman guarding the forest's edge. It casts from afar and spends its last reserves when cornered.",
+      "tags": [
+        "Open Forest",
+        "W30"
+      ],
+      "filterGroup": "Boss",
+      "sources": [
+        "Stage 1: Open Forest"
+      ],
+      "slug": "orc-arch-shaman"
+    },
+    {
+      "name": "Eye Crawler",
+      "icon": "/images/games/slotbound/icons/png-11dcc3be5693752f87f505f3.webp",
+      "badge": "Standard",
+      "subtitle": "Stage 2: Deep Cave",
+      "summary": "HP 70 · ATK 7 · Atk 0.67s · Power 74 — A little cave pest with a very big eye. It scurries up and squeezes through gaps in your defenses.",
+      "tags": [
+        "Deep Cave",
+        "W1–29"
+      ],
+      "filterGroup": "Standard",
+      "sources": [
+        "Stage 2: Deep Cave"
+      ],
+      "slug": "eye-crawler"
+    },
+    {
+      "name": "Observer",
+      "icon": "/images/games/slotbound/icons/png-6d00799d487003b6d3b3f5b2.webp",
+      "badge": "Standard",
+      "subtitle": "Stage 2: Deep Cave",
+      "summary": "HP 120 · ATK 14 · Atk 0.83s · Power 166 — A one-eyed sniper with an eye on your back line. It harasses your defenses with beams from afar.",
+      "tags": [
+        "Deep Cave",
+        "W3–29"
+      ],
+      "filterGroup": "Standard",
+      "sources": [
+        "Stage 2: Deep Cave"
+      ],
+      "slug": "observer"
+    },
+    {
+      "name": "Eye Bat",
+      "icon": "/images/games/slotbound/icons/png-f2e8aaa110c915623082cb54.webp",
+      "badge": "Standard",
+      "subtitle": "Stage 2: Deep Cave",
+      "summary": "HP 55 · ATK 0 · Atk 1s · Power 40 — This eye bat has places to be, and your base is next. It slips past the front line on tiny wings.",
+      "tags": [
+        "Deep Cave",
+        "W3–13"
+      ],
+      "filterGroup": "Standard",
+      "sources": [
+        "Stage 2: Deep Cave"
+      ],
+      "slug": "eye-bat"
+    },
+    {
+      "name": "Gazer",
+      "icon": "/images/games/slotbound/icons/png-6247f1e8f1c47976841b8d87.webp",
+      "badge": "Standard",
+      "subtitle": "Stage 2: Deep Cave",
+      "summary": "HP 480 · ATK 13 · Atk 1.11s · Power 252 — A watchful eye on your front line. Its sharp stare saps the strength of your strongest fighters.",
+      "tags": [
+        "Deep Cave",
+        "W11–29"
+      ],
+      "filterGroup": "Standard",
+      "sources": [
+        "Stage 2: Deep Cave"
+      ],
+      "slug": "gazer"
+    },
+    {
+      "name": "Stinger Bat",
+      "icon": "/images/games/slotbound/icons/png-75a1aadbd49c7b48044987ec.webp",
+      "badge": "Standard",
+      "subtitle": "Stage 2: Deep Cave",
+      "summary": "HP 55 · ATK 9 · Atk 0.67s · Power 135 — A spiteful bat that makes trouble on its way to your base. It leaves poison needles in its wake.",
+      "tags": [
+        "Deep Cave",
+        "W13–19"
+      ],
+      "filterGroup": "Standard",
+      "sources": [
+        "Stage 2: Deep Cave"
+      ],
+      "slug": "stinger-bat"
+    },
+    {
+      "name": "Deceiver",
+      "icon": "/images/games/slotbound/icons/png-f553c27fb78a35f32ad9e758.webp",
+      "badge": "Standard",
+      "subtitle": "Stage 2: Deep Cave",
+      "summary": "HP 260 · ATK 23 · Atk 0.59s · Power 483 — A quiet cloak hides an ugly secret. Let the fight drag on and its true face comes out swinging.",
+      "tags": [
+        "Deep Cave",
+        "W14–29"
+      ],
+      "filterGroup": "Standard",
+      "sources": [
+        "Stage 2: Deep Cave"
+      ],
+      "slug": "deceiver"
+    },
+    {
+      "name": "Bat Matron",
+      "icon": "/images/games/slotbound/icons/png-040ca4f6f7859dc5813dae4a.webp",
+      "badge": "Standard",
+      "subtitle": "Stage 2: Deep Cave",
+      "summary": "HP 650 · ATK 14 · Atk 1s · Power 405 — A sturdy mother with a brood to command. Block her path and her young still fly on to your base.",
+      "tags": [
+        "Deep Cave",
+        "W21–29"
+      ],
+      "filterGroup": "Standard",
+      "sources": [
+        "Stage 2: Deep Cave"
+      ],
+      "slug": "bat-matron"
+    },
+    {
+      "name": "Cave Brute",
+      "icon": "/images/games/slotbound/icons/png-725d909b6348e0ede5157f2b.webp",
+      "badge": "Standard",
+      "subtitle": "Stage 2: Deep Cave",
+      "summary": "HP 2200 · ATK 22 · Atk 1.18s · Power 1200 — A hulking brute built for narrow caves. It lumbers forward and keeps your front line busy with its tough hide.",
+      "tags": [
+        "Deep Cave",
+        "W22–29"
+      ],
+      "filterGroup": "Standard",
+      "sources": [
+        "Stage 2: Deep Cave"
+      ],
+      "slug": "cave-brute"
+    },
+    {
+      "name": "Eye Warlock",
+      "icon": "/images/games/slotbound/icons/png-ed07190898b3a18ba3f39f96.webp",
+      "badge": "Standard",
+      "subtitle": "Stage 2: Deep Cave",
+      "summary": "HP 1600 · ATK 28 · Atk 1.11s · Power 853 — A cave mage with more than a mean stare. Its dark orbs scatter tightly packed defenses.",
+      "tags": [
+        "Deep Cave",
+        "W26–29"
+      ],
+      "filterGroup": "Standard",
+      "sources": [
+        "Stage 2: Deep Cave"
+      ],
+      "slug": "eye-warlock"
+    },
+    {
+      "name": "Cave Devourer",
+      "icon": "/images/games/slotbound/icons/png-3e9cab648cedd28ba6904c90.webp",
+      "badge": "Standard",
+      "subtitle": "Stage 2: Deep Cave",
+      "summary": "HP 3600 · ATK 29 · Atk 1s · Power 1473 — A cavern glutton with an appetite to match its jaws. Corner it and even its own side is on the menu.",
+      "tags": [
+        "Deep Cave",
+        "W28–29"
+      ],
+      "filterGroup": "Standard",
+      "sources": [
+        "Stage 2: Deep Cave"
+      ],
+      "slug": "cave-devourer"
+    },
+    {
+      "name": "Beholder",
+      "icon": "/images/games/slotbound/icons/png-c826a612079e29ae7f76f58c.webp",
+      "badge": "Boss",
+      "subtitle": "Stage 2: Deep Cave",
+      "summary": "HP 3600 · ATK 21 · Atk 0.95s · Power 1713 — A many-eyed king ruling the caves. Its piercing beams reach far beyond the front line.",
+      "tags": [
+        "Deep Cave",
+        "W10"
+      ],
+      "filterGroup": "Boss",
+      "sources": [
+        "Stage 2: Deep Cave"
+      ],
+      "slug": "beholder"
+    },
+    {
+      "name": "Venom Maw",
+      "icon": "/images/games/slotbound/icons/png-b80c51fa5d8963d00400fc42.webp",
+      "badge": "Boss",
+      "subtitle": "Stage 2: Deep Cave",
+      "summary": "HP 11300 · ATK 33 · Atk 0.95s · Power 3601 — A giant maw that chews anything and spits poison. Neither your front line nor the ground beneath it is safe.",
+      "tags": [
+        "Deep Cave",
+        "W20"
+      ],
+      "filterGroup": "Boss",
+      "sources": [
+        "Stage 2: Deep Cave"
+      ],
+      "slug": "venom-maw"
+    },
+    {
+      "name": "Cave Basilisk",
+      "icon": "/images/games/slotbound/icons/png-d9e759280dba2f81e0d58d1c.webp",
+      "badge": "Boss",
+      "subtitle": "Stage 2: Deep Cave",
+      "summary": "HP 16700 · ATK 36 · Atk 0.91s · Power 6001 — A stone-hued beast guarding the cave depths. Meet its gaze and you will be frozen in place for the next blow.",
+      "tags": [
+        "Deep Cave",
+        "W30"
+      ],
+      "filterGroup": "Boss",
+      "sources": [
+        "Stage 2: Deep Cave"
+      ],
+      "slug": "cave-basilisk"
+    },
+    {
+      "name": "Dust Hyena",
+      "icon": "/images/games/slotbound/icons/png-1adf7f2e234ebd88c2619026.webp",
+      "badge": "Standard",
+      "subtitle": "Stage 3: Wasteland",
+      "summary": "HP 40 · ATK 7 · Atk 0.83s · Power 42 — A lean hunter racing through the sand. Any gap in the front line is an invitation.",
+      "tags": [
+        "Wasteland",
+        "W1–29"
+      ],
+      "filterGroup": "Standard",
+      "sources": [
+        "Stage 3: Wasteland"
+      ],
+      "slug": "dust-hyena"
+    },
+    {
+      "name": "Gnoll Archer",
+      "icon": "/images/games/slotbound/icons/png-50d4573c2641e4b71078bfbd.webp",
+      "badge": "Standard",
+      "subtitle": "Stage 3: Wasteland",
+      "summary": "HP 60 · ATK 12 · Atk 0.83s · Power 79 — A gnoll drawing its bow behind the front line. Its arrows arrive before its laughter.",
+      "tags": [
+        "Wasteland",
+        "W3–29"
+      ],
+      "filterGroup": "Standard",
+      "sources": [
+        "Stage 3: Wasteland"
+      ],
+      "slug": "gnoll-archer"
+    },
+    {
+      "name": "Shield Gnoll",
+      "icon": "/images/games/slotbound/icons/png-10c072bc2560e4053c299415.webp",
+      "badge": "Standard",
+      "subtitle": "Stage 3: Wasteland",
+      "summary": "HP 420 · ATK 14 · Atk 0.91s · Power 271 — A gnoll tucked behind a hefty shield. It would rather hold the line than lead the charge.",
+      "tags": [
+        "Wasteland",
+        "W4–27"
+      ],
+      "filterGroup": "Standard",
+      "sources": [
+        "Stage 3: Wasteland"
+      ],
+      "slug": "shield-gnoll"
+    },
+    {
+      "name": "Wasteland Warrior",
+      "icon": "/images/games/slotbound/icons/png-526dc1124b4ef3a6426592ed.webp",
+      "badge": "Standard",
+      "subtitle": "Stage 3: Wasteland",
+      "summary": "HP 560 · ATK 22 · Atk 0.8s · Power 506 — A hardy warrior shaped by the wasteland. Watch its teeth as closely as its weapon.",
+      "tags": [
+        "Wasteland",
+        "W6–28"
+      ],
+      "filterGroup": "Standard",
+      "sources": [
+        "Stage 3: Wasteland"
+      ],
+      "slug": "wasteland-warrior"
+    },
+    {
+      "name": "Blood Assassin",
+      "icon": "/images/games/slotbound/icons/png-46d76e3891623bbe33402181.webp",
+      "badge": "Standard",
+      "subtitle": "Stage 3: Wasteland",
+      "summary": "HP 420 · ATK 36 · Atk 0.62s · Power 782 — An assassin following the scent of blood. Even a guarded line cannot hide a wounded ally.",
+      "tags": [
+        "Wasteland",
+        "W11–28"
+      ],
+      "filterGroup": "Standard",
+      "sources": [
+        "Stage 3: Wasteland"
+      ],
+      "slug": "blood-assassin"
+    },
+    {
+      "name": "Gnoll Berserker",
+      "icon": "/images/games/slotbound/icons/png-23b51030785e46f731ed7876.webp",
+      "badge": "Standard",
+      "subtitle": "Stage 3: Wasteland",
+      "summary": "HP 1100 · ATK 34 · Atk 0.74s · Power 1116 — A gnoll whose laughter grows fiercer with its wounds. Keep your distance when cornering it.",
+      "tags": [
+        "Wasteland",
+        "W13–29"
+      ],
+      "filterGroup": "Standard",
+      "sources": [
+        "Stage 3: Wasteland"
+      ],
+      "slug": "gnoll-berserker"
+    },
+    {
+      "name": "Cackle Shaman",
+      "icon": "/images/games/slotbound/icons/png-44da09c058030213be3ad01b.webp",
+      "badge": "Standard",
+      "subtitle": "Stage 3: Wasteland",
+      "summary": "HP 1300 · ATK 24 · Atk 0.95s · Power 831 — A shaman cackling curses from the rear. That doll over your head is no toy.",
+      "tags": [
+        "Wasteland",
+        "W16–29"
+      ],
+      "filterGroup": "Standard",
+      "sources": [
+        "Stage 3: Wasteland"
+      ],
+      "slug": "cackle-shaman"
+    },
+    {
+      "name": "Pack Chief",
+      "icon": "/images/games/slotbound/icons/png-201cdcb5611d05a1574c9a72.webp",
+      "badge": "Standard",
+      "subtitle": "Stage 3: Wasteland",
+      "summary": "HP 2600 · ATK 30 · Atk 0.95s · Power 1289 — A hefty chief leading the pack. Its orders give nearby claws a sharper edge.",
+      "tags": [
+        "Wasteland",
+        "W15–29"
+      ],
+      "filterGroup": "Standard",
+      "sources": [
+        "Stage 3: Wasteland"
+      ],
+      "slug": "pack-chief"
+    },
+    {
+      "name": "Dunefang",
+      "icon": "/images/games/slotbound/icons/png-046d0ea415435b7b57663852.webp",
+      "badge": "Boss",
+      "subtitle": "Stage 3: Wasteland",
+      "summary": "HP 3800 · ATK 24 · Atk 0.91s · Power 1615 — A saber-toothed beast swinging blades in the dust. Its slashes reach beyond the front line.",
+      "tags": [
+        "Wasteland",
+        "W10"
+      ],
+      "filterGroup": "Boss",
+      "sources": [
+        "Stage 3: Wasteland"
+      ],
+      "slug": "dunefang"
+    },
+    {
+      "name": "Bloodtail",
+      "icon": "/images/games/slotbound/icons/png-2209a850c84039cefcc8de83.webp",
+      "badge": "Boss",
+      "subtitle": "Stage 3: Wasteland",
+      "summary": "HP 14500 · ATK 36 · Atk 0.91s · Power 4721 — A wasteland predator with a blood-red tail. Every sting helps it recover.",
+      "tags": [
+        "Wasteland",
+        "W20"
+      ],
+      "filterGroup": "Boss",
+      "sources": [
+        "Stage 3: Wasteland"
+      ],
+      "slug": "bloodtail"
+    },
+    {
+      "name": "Wasteland Piper",
+      "icon": "/images/games/slotbound/icons/png-d8862d9bf27cab7a252e9261.webp",
+      "badge": "Boss",
+      "subtitle": "Stage 3: Wasteland",
+      "summary": "HP 9700 · ATK 25 · Atk 1s · Power 2985 — A strangely carefree piper in the wasteland. Will your allies stay loyal after hearing its tune?",
+      "tags": [
+        "Wasteland",
+        "W30"
+      ],
+      "filterGroup": "Boss",
+      "sources": [
+        "Stage 3: Wasteland"
+      ],
+      "slug": "wasteland-piper"
+    },
+    {
+      "name": "Canyon Raptor",
+      "icon": "/images/games/slotbound/icons/png-997ed3d86856b0a99f990e16.webp",
+      "badge": "Standard",
+      "subtitle": "Stage 4: Lost Ruins",
+      "summary": "HP 90 · ATK 4 · Atk 0.74s · Power 100 — A small raptor darting through the canyon. Even muddy ground cannot slow its stride.",
+      "tags": [
+        "Lost Ruins",
+        "W1–29"
+      ],
+      "filterGroup": "Standard",
+      "sources": [
+        "Stage 4: Lost Ruins"
+      ],
+      "slug": "canyon-raptor"
+    },
+    {
+      "name": "Axe Lizard",
+      "icon": "/images/games/slotbound/icons/png-618a40d9de8d5f4e85c43e62.webp",
+      "badge": "Standard",
+      "subtitle": "Stage 4: Lost Ruins",
+      "summary": "HP 130 · ATK 8 · Atk 0.83s · Power 140 — A lizard pounding the front line with its axe. Crude, but hard to drive back.",
+      "tags": [
+        "Lost Ruins",
+        "W3–21"
+      ],
+      "filterGroup": "Standard",
+      "sources": [
+        "Stage 4: Lost Ruins"
+      ],
+      "slug": "axe-lizard"
+    },
+    {
+      "name": "Lizard Hunter",
+      "icon": "/images/games/slotbound/icons/png-0ba3351a9f9d4d301635182e.webp",
+      "badge": "Standard",
+      "subtitle": "Stage 4: Lost Ruins",
+      "summary": "HP 180 · ATK 14 · Atk 0.91s · Power 250 — A clever hunter with a firm grip on its spear. Neither distance nor close quarters offer safety.",
+      "tags": [
+        "Lost Ruins",
+        "W4–29"
+      ],
+      "filterGroup": "Standard",
+      "sources": [
+        "Stage 4: Lost Ruins"
+      ],
+      "slug": "lizard-hunter"
+    },
+    {
+      "name": "Lizard Guard",
+      "icon": "/images/games/slotbound/icons/png-7540a2707dbfe23ae22bad8f.webp",
+      "badge": "Standard",
+      "subtitle": "Stage 4: Lost Ruins",
+      "summary": "HP 600 · ATK 16 · Atk 0.95s · Power 308 — A sturdy guard settling into the mud. It is tougher to bring down in a marsh.",
+      "tags": [
+        "Lost Ruins",
+        "W6–29"
+      ],
+      "filterGroup": "Standard",
+      "sources": [
+        "Stage 4: Lost Ruins"
+      ],
+      "slug": "lizard-guard"
+    },
+    {
+      "name": "Firebreather",
+      "icon": "/images/games/slotbound/icons/png-7cd0bb56d029f8c6ee0f139d.webp",
+      "badge": "Standard",
+      "subtitle": "Stage 4: Lost Ruins",
+      "summary": "HP 260 · ATK 13 · Atk 0.91s · Power 380 — A lizard holding embers in its mouth. Huddle together and you may share its fiery breath.",
+      "tags": [
+        "Lost Ruins",
+        "W6–27"
+      ],
+      "filterGroup": "Standard",
+      "sources": [
+        "Stage 4: Lost Ruins"
+      ],
+      "slug": "firebreather"
+    },
+    {
+      "name": "Lizard Brute",
+      "icon": "/images/games/slotbound/icons/png-0a237c0ae1f2bf380fd6b0fe.webp",
+      "badge": "Standard",
+      "subtitle": "Stage 4: Lost Ruins",
+      "summary": "HP 1300 · ATK 26 · Atk 1s · Power 850 — A giant lizard at home in the mud. A heavy blow can send your front line into a marsh.",
+      "tags": [
+        "Lost Ruins",
+        "W9–29"
+      ],
+      "filterGroup": "Standard",
+      "sources": [
+        "Stage 4: Lost Ruins"
+      ],
+      "slug": "lizard-brute"
+    },
+    {
+      "name": "Lizard Shaman",
+      "icon": "/images/games/slotbound/icons/png-ce4bbe07179a6dbedd8ac222.webp",
+      "badge": "Standard",
+      "subtitle": "Stage 4: Lost Ruins",
+      "summary": "HP 1600 · ATK 22 · Atk 1.05s · Power 1050 — A shaman that makes trouble underfoot. It can create a marsh right beneath a group of allies.",
+      "tags": [
+        "Lost Ruins",
+        "W11–29"
+      ],
+      "filterGroup": "Standard",
+      "sources": [
+        "Stage 4: Lost Ruins"
+      ],
+      "slug": "lizard-shaman"
+    },
+    {
+      "name": "Greatsword Rider",
+      "icon": "/images/games/slotbound/icons/png-4e3ed11058273d0f6f03d980.webp",
+      "badge": "Standard",
+      "subtitle": "Stage 4: Lost Ruins",
+      "summary": "HP 1800 · ATK 30 · Atk 0.87s · Power 804 — A rider wielding a greatsword atop a crimson raptor. Defeating the rider does not end the fight.",
+      "tags": [
+        "Lost Ruins",
+        "W9–29"
+      ],
+      "filterGroup": "Standard",
+      "sources": [
+        "Stage 4: Lost Ruins"
+      ],
+      "slug": "greatsword-rider"
+    },
+    {
+      "name": "Crimson Raptor",
+      "icon": "/images/games/slotbound/icons/png-a270e8be479fcc273c20bb4d.webp",
+      "badge": "Standard",
+      "subtitle": "Stage 4: Lost Ruins",
+      "summary": "HP 300 · ATK 14 · Atk 0.71s · Power 220 — A crimson raptor that keeps going without its rider. It kicks up mud and bites at the front line again.",
+      "tags": [
+        "Lost Ruins"
+      ],
+      "filterGroup": "Standard",
+      "sources": [
+        "Stage 4: Lost Ruins"
+      ],
+      "slug": "crimson-raptor"
+    },
+    {
+      "name": "Lizard Warlord",
+      "icon": "/images/games/slotbound/icons/png-21e2dd801dc078642a710baa.webp",
+      "badge": "Standard",
+      "subtitle": "Stage 4: Lost Ruins",
+      "summary": "HP 4200 · ATK 36 · Atk 1s · Power 1046 — An imposing warlord commanding the marsh line. Its roar darkens the mud beneath your feet.",
+      "tags": [
+        "Lost Ruins",
+        "W17–29"
+      ],
+      "filterGroup": "Standard",
+      "sources": [
+        "Stage 4: Lost Ruins"
+      ],
+      "slug": "lizard-warlord"
+    },
+    {
+      "name": "Dragonkin Shaman",
+      "icon": "/images/games/slotbound/icons/png-761c0af9a6cdea5be8c61c97.webp",
+      "badge": "Boss",
+      "subtitle": "Stage 4: Lost Ruins",
+      "summary": "HP 3250 · ATK 22 · Atk 1s · Power 879 — A shaman heating marshes with dragon blood. Even a quiet pool becomes a searing weapon.",
+      "tags": [
+        "Lost Ruins",
+        "W10"
+      ],
+      "filterGroup": "Boss",
+      "sources": [
+        "Stage 4: Lost Ruins"
+      ],
+      "slug": "dragonkin-shaman"
+    },
+    {
+      "name": "Spine Tyrant",
+      "icon": "/images/games/slotbound/icons/png-a019262b445b35bfd6960628.webp",
+      "badge": "Boss",
+      "subtitle": "Stage 4: Lost Ruins",
+      "summary": "HP 20000 · ATK 40 · Atk 0.91s · Power 5477 — A canyon tyrant clad in sharp spines. The shots you send may come right back.",
+      "tags": [
+        "Lost Ruins",
+        "W20"
+      ],
+      "filterGroup": "Boss",
+      "sources": [
+        "Stage 4: Lost Ruins"
+      ],
+      "slug": "spine-tyrant"
+    },
+    {
+      "name": "Razorscale Elder",
+      "icon": "/images/games/slotbound/icons/png-8847a1d13634a347ca3fbb9b.webp",
+      "badge": "Boss",
+      "subtitle": "Stage 4: Lost Ruins",
+      "summary": "HP 13900 · ATK 29 · Atk 0.95s · Power 3354 — An old lizard commanding blade-like scales. Watch the scales returning as well as those overhead.",
+      "tags": [
+        "Lost Ruins",
+        "W30"
+      ],
+      "filterGroup": "Boss",
+      "sources": [
+        "Stage 4: Lost Ruins"
+      ],
+      "slug": "razorscale-elder"
+    },
+    {
+      "name": "Imp",
+      "icon": "/images/games/slotbound/icons/png-699bffa2f674bcdd613d9c19.webp",
+      "badge": "Standard",
+      "subtitle": "Stage 5: Crimson Hell",
+      "summary": "HP 80 · ATK 2 · Atk 0.77s · Power 29 — A small demon that slips quickly through the ranks. Even in death, it threatens nearby allies.",
+      "tags": [
+        "Crimson Hell",
+        "W1–29"
+      ],
+      "filterGroup": "Standard",
+      "sources": [
+        "Stage 5: Crimson Hell"
+      ],
+      "slug": "imp"
+    },
+    {
+      "name": "Ember Imp",
+      "icon": "/images/games/slotbound/icons/png-7dfb27609d91f8e93ba5cab1.webp",
+      "badge": "Standard",
+      "subtitle": "Stage 5: Crimson Hell",
+      "summary": "HP 120 · ATK 11 · Atk 0.83s · Power 112 — An imp that hurls embers from afar. Small flames become dangerous when they pile up.",
+      "tags": [
+        "Crimson Hell",
+        "W3–28"
+      ],
+      "filterGroup": "Standard",
+      "sources": [
+        "Stage 5: Crimson Hell"
+      ],
+      "slug": "ember-imp"
+    },
+    {
+      "name": "Rascal Imp",
+      "icon": "/images/games/slotbound/icons/png-66f691b2030dfd2890a11bcc.webp",
+      "badge": "Standard",
+      "subtitle": "Stage 5: Crimson Hell",
+      "summary": "HP 160 · ATK 18 · Atk 0.69s · Power 219 — Its mischievous shots pierce through to allies behind the target. Keep your ranks from lining up.",
+      "tags": [
+        "Crimson Hell",
+        "W4–18"
+      ],
+      "filterGroup": "Standard",
+      "sources": [
+        "Stage 5: Crimson Hell"
+      ],
+      "slug": "rascal-imp"
+    },
+    {
+      "name": "Succubus",
+      "icon": "/images/games/slotbound/icons/png-45cfbccc5c2a53d2eb99c4d2.webp",
+      "badge": "Standard",
+      "subtitle": "Stage 5: Crimson Hell",
+      "summary": "HP 450 · ATK 22 · Atk 0.74s · Power 535 — A demon that disrupts formations with her whip and charm. Even your strongest ally can be drawn to her.",
+      "tags": [
+        "Crimson Hell",
+        "W6–29"
+      ],
+      "filterGroup": "Standard",
+      "sources": [
+        "Stage 5: Crimson Hell"
+      ],
+      "slug": "succubus"
+    },
+    {
+      "name": "Clawed Demon",
+      "icon": "/images/games/slotbound/icons/png-a9866bf63d301ea0307c7d36.webp",
+      "badge": "Standard",
+      "subtitle": "Stage 5: Crimson Hell",
+      "summary": "HP 800 · ATK 30 · Atk 0.74s · Power 736 — It closes the gap with a sudden clawed leap. A front line alone cannot keep it at bay.",
+      "tags": [
+        "Crimson Hell",
+        "W7–29"
+      ],
+      "filterGroup": "Standard",
+      "sources": [
+        "Stage 5: Crimson Hell"
+      ],
+      "slug": "clawed-demon"
+    },
+    {
+      "name": "High Demon",
+      "icon": "/images/games/slotbound/icons/png-f99898b97eda67fa376e3aa3.webp",
+      "badge": "Standard",
+      "subtitle": "Stage 5: Crimson Hell",
+      "summary": "HP 1200 · ATK 34 · Atk 0.87s · Power 872 — Its greatsword drives fellow demons forward. Even a slow pack advances quickly beside it.",
+      "tags": [
+        "Crimson Hell",
+        "W9–29"
+      ],
+      "filterGroup": "Standard",
+      "sources": [
+        "Stage 5: Crimson Hell"
+      ],
+      "slug": "high-demon"
+    },
+    {
+      "name": "Hell Warden",
+      "icon": "/images/games/slotbound/icons/png-0bf9a32e6cf8b69bf5ebb1f5.webp",
+      "badge": "Standard",
+      "subtitle": "Stage 5: Crimson Hell",
+      "summary": "HP 1800 · ATK 0 · Atk 1s · Power 0 — It passes through your defenses while locking down allied actions. Death leaves an explosion and burning wounds.",
+      "tags": [
+        "Crimson Hell",
+        "W13–26"
+      ],
+      "filterGroup": "Standard",
+      "sources": [
+        "Stage 5: Crimson Hell"
+      ],
+      "slug": "hell-warden"
+    },
+    {
+      "name": "Hell Witch",
+      "icon": "/images/games/slotbound/icons/png-edda1b3874af85bc2d2a8579.webp",
+      "badge": "Standard",
+      "subtitle": "Stage 5: Crimson Hell",
+      "summary": "HP 2500 · ATK 32 · Atk 0.95s · Power 2800 — It calls new demons from the places where allies fall. Your losses become enemy reinforcements.",
+      "tags": [
+        "Crimson Hell",
+        "W16–29"
+      ],
+      "filterGroup": "Standard",
+      "sources": [
+        "Stage 5: Crimson Hell"
+      ],
+      "slug": "hell-witch"
+    },
+    {
+      "name": "Hell Enforcer",
+      "icon": "/images/games/slotbound/icons/png-d90814741e7909b5bd9964c0.webp",
+      "badge": "Standard",
+      "subtitle": "Stage 5: Crimson Hell",
+      "summary": "HP 3600 · ATK 40 · Atk 0.83s · Power 2387 — It snatches distant allies and batters them relentlessly. The back line offers little safety.",
+      "tags": [
+        "Crimson Hell",
+        "W18–29"
+      ],
+      "filterGroup": "Standard",
+      "sources": [
+        "Stage 5: Crimson Hell"
+      ],
+      "slug": "hell-enforcer"
+    },
+    {
+      "name": "Demon Lord",
+      "icon": "/images/games/slotbound/icons/png-0f0d1744b04e39fed36a58e6.webp",
+      "badge": "Standard",
+      "subtitle": "Stage 5: Crimson Hell",
+      "summary": "HP 5500 · ATK 52 · Atk 1.11s · Power 2391 — It draws power from the deaths of fellow demons. Each fallen demon makes it a greater threat.",
+      "tags": [
+        "Crimson Hell",
+        "W21–29"
+      ],
+      "filterGroup": "Standard",
+      "sources": [
+        "Stage 5: Crimson Hell"
+      ],
+      "slug": "demon-lord"
+    },
+    {
+      "name": "Dark Lord",
+      "icon": "/images/games/slotbound/icons/png-9da3be0098dad1d60434f55c.webp",
+      "badge": "Boss",
+      "subtitle": "Stage 5: Crimson Hell",
+      "summary": "HP 4500 · ATK 26 · Atk 1s · Power 1503 — Its crushing strikes shake the entire battlefield. Allies with low health may flee in fear.",
+      "tags": [
+        "Crimson Hell",
+        "W10"
+      ],
+      "filterGroup": "Boss",
+      "sources": [
+        "Stage 5: Crimson Hell"
+      ],
+      "slug": "dark-lord"
+    },
+    {
+      "name": "Skeleton Dragon",
+      "icon": "/images/games/slotbound/icons/png-22b40c0e31e8fb2a850a21d8.webp",
+      "badge": "Boss",
+      "subtitle": "Stage 5: Crimson Hell",
+      "summary": "HP 24000 · ATK 40 · Atk 1.05s · Power 5264 — It turns your strongest attacks into its own life force. Beware of basic attacks under Soul Backflow.",
+      "tags": [
+        "Crimson Hell",
+        "W20"
+      ],
+      "filterGroup": "Boss",
+      "sources": [
+        "Stage 5: Crimson Hell"
+      ],
+      "slug": "skeleton-dragon"
+    },
+    {
+      "name": "Doom Dragon",
+      "icon": "/images/games/slotbound/icons/png-e818182e6f3245114ea5205b.webp",
+      "badge": "Boss",
+      "subtitle": "Stage 5: Crimson Hell",
+      "summary": "HP 25000 · ATK 34 · Atk 1s · Power 5073 — A massive dragon that burns through your defenses. Using a skill clears the burn clinging to an ally.",
+      "tags": [
+        "Crimson Hell",
+        "W30"
+      ],
+      "filterGroup": "Boss",
+      "sources": [
+        "Stage 5: Crimson Hell"
+      ],
+      "slug": "doom-dragon"
+    },
+    {
+      "name": "Space Assassin",
+      "icon": "/images/games/slotbound/icons/png-e1175db5c28bd72cf61f773c.webp",
+      "badge": "Standard",
+      "subtitle": "Stage 6: Split Space",
+      "summary": "HP 55 · ATK 8 · Atk 0.69s · Power 68 — An assassin that throws shuriken across the rift. Being in the other lane does not keep you safe.",
+      "tags": [
+        "Split Space",
+        "W1–29"
+      ],
+      "filterGroup": "Standard",
+      "sources": [
+        "Stage 6: Split Space"
+      ],
+      "slug": "space-assassin"
+    },
+    {
+      "name": "Space Guardian",
+      "icon": "/images/games/slotbound/icons/png-03d4281c7fd02f452694dbbd.webp",
+      "badge": "Standard",
+      "subtitle": "Stage 6: Split Space",
+      "summary": "HP 260 · ATK 9 · Atk 0.95s · Power 136 — Its starlight shield stops shots from across the rift. The lane you attack from matters.",
+      "tags": [
+        "Split Space",
+        "W3–25"
+      ],
+      "filterGroup": "Standard",
+      "sources": [
+        "Stage 6: Split Space"
+      ],
+      "slug": "space-guardian"
+    },
+    {
+      "name": "Space Hunter",
+      "icon": "/images/games/slotbound/icons/png-62f33d02b28ce28feb34c136.webp",
+      "badge": "Standard",
+      "subtitle": "Stage 6: Split Space",
+      "summary": "HP 240 · ATK 16 · Atk 0.91s · Power 203 — Its gravity arrows seek distant shooters. Reduced range can unsettle even a safe back line.",
+      "tags": [
+        "Split Space",
+        "W6–29"
+      ],
+      "filterGroup": "Standard",
+      "sources": [
+        "Stage 6: Split Space"
+      ],
+      "slug": "space-hunter"
+    },
+    {
+      "name": "Space Knight",
+      "icon": "/images/games/slotbound/icons/png-96b11cad342f60315c124f95.webp",
+      "badge": "Standard",
+      "subtitle": "Stage 6: Split Space",
+      "summary": "HP 650 · ATK 22 · Atk 0.95s · Power 440 — Its heavy blow sends the front line flying to the rear. A single strike can break your formation.",
+      "tags": [
+        "Split Space",
+        "W8–28"
+      ],
+      "filterGroup": "Standard",
+      "sources": [
+        "Stage 6: Split Space"
+      ],
+      "slug": "space-knight"
+    },
+    {
+      "name": "Space Cavalry",
+      "icon": "/images/games/slotbound/icons/png-fbdee004d0719984ef55545f.webp",
+      "badge": "Standard",
+      "subtitle": "Stage 6: Split Space",
+      "summary": "HP 900 · ATK 27 · Atk 0.83s · Power 706 — It crosses the rift toward the lane with fewer allies. Watch both defenses.",
+      "tags": [
+        "Split Space",
+        "W11–29"
+      ],
+      "filterGroup": "Standard",
+      "sources": [
+        "Stage 6: Split Space"
+      ],
+      "slug": "space-cavalry"
+    },
+    {
+      "name": "Space Wizard",
+      "icon": "/images/games/slotbound/icons/png-80f9a2433e5c2d18bb8db8ec.webp",
+      "badge": "Standard",
+      "subtitle": "Stage 6: Split Space",
+      "summary": "HP 1600 · ATK 31 · Atk 1s · Power 914 — It swaps allies between the upper and lower lanes. A careful formation can unravel in an instant.",
+      "tags": [
+        "Split Space",
+        "W13–29"
+      ],
+      "filterGroup": "Standard",
+      "sources": [
+        "Stage 6: Split Space"
+      ],
+      "slug": "space-wizard"
+    },
+    {
+      "name": "Crescent Raider",
+      "icon": "/images/games/slotbound/icons/png-2d9f37554ace4e2f4bb4da56.webp",
+      "badge": "Standard",
+      "subtitle": "Stage 6: Split Space",
+      "summary": "HP 2300 · ATK 36 · Atk 0.77s · Power 1644 — It spins its weapon to block and reflect attacks. Basic attacks alone struggle to break through.",
+      "tags": [
+        "Split Space",
+        "W16–29"
+      ],
+      "filterGroup": "Standard",
+      "sources": [
+        "Stage 6: Split Space"
+      ],
+      "slug": "crescent-raider"
+    },
+    {
+      "name": "Crystal Guard",
+      "icon": "/images/games/slotbound/icons/png-08674ad967447d6ca4172e47.webp",
+      "badge": "Standard",
+      "subtitle": "Stage 6: Split Space",
+      "summary": "HP 3000 · ATK 38 · Atk 1s · Power 1537 — It raises a crystal wall to shelter itself and enemies behind it. Beware of shards when the wall breaks.",
+      "tags": [
+        "Split Space",
+        "W18–29"
+      ],
+      "filterGroup": "Standard",
+      "sources": [
+        "Stage 6: Split Space"
+      ],
+      "slug": "crystal-guard"
+    },
+    {
+      "name": "Starlight Paladin",
+      "icon": "/images/games/slotbound/icons/png-7c90a5713e13bfa349155d19.webp",
+      "badge": "Standard",
+      "subtitle": "Stage 6: Split Space",
+      "summary": "HP 4500 · ATK 42 · Atk 1s · Power 2102 — It steals stars and the power of promotion from your allies. It targets those with the highest star rank first.",
+      "tags": [
+        "Split Space",
+        "W21–29"
+      ],
+      "filterGroup": "Standard",
+      "sources": [
+        "Stage 6: Split Space"
+      ],
+      "slug": "starlight-paladin"
+    },
+    {
+      "name": "Star Priestess",
+      "icon": "/images/games/slotbound/icons/png-3fecadd3e8c5b6788959e0cd.webp",
+      "badge": "Standard",
+      "subtitle": "Stage 6: Split Space",
+      "summary": "HP 4200 · ATK 38 · Atk 1s · Power 1881 — It rains hammers across the battlefield. Neither lane has a completely safe position.",
+      "tags": [
+        "Split Space",
+        "W24–29"
+      ],
+      "filterGroup": "Standard",
+      "sources": [
+        "Stage 6: Split Space"
+      ],
+      "slug": "star-priestess"
+    },
+    {
+      "name": "Twin Star Lords",
+      "icon": "/images/games/slotbound/icons/png-d19a0748309e8482aa1a828a.webp",
+      "badge": "Boss",
+      "subtitle": "Stage 6: Split Space",
+      "summary": "HP 7200 · ATK 18 · Atk 1s · Power 1540 — Twin lords sharing a single life. Watch their alternating shields to choose which lane to attack.",
+      "tags": [
+        "Split Space",
+        "W10"
+      ],
+      "filterGroup": "Boss",
+      "sources": [
+        "Stage 6: Split Space"
+      ],
+      "slug": "twin-star-lords"
+    },
+    {
+      "name": "Star Judge",
+      "icon": "/images/games/slotbound/icons/png-05ee5e997486078e92f54f7d.webp",
+      "badge": "Boss",
+      "subtitle": "Stage 6: Split Space",
+      "summary": "HP 28000 · ATK 32 · Atk 1.05s · Power 4939 — It weighs the number of allies in each lane. A crowded lane faces a harsher judgment.",
+      "tags": [
+        "Split Space",
+        "W20"
+      ],
+      "filterGroup": "Boss",
+      "sources": [
+        "Stage 6: Split Space"
+      ],
+      "slug": "star-judge"
+    },
+    {
+      "name": "Cosmic Sovereign",
+      "icon": "/images/games/slotbound/icons/png-505515a8ee871fc07989a6e7.webp",
+      "badge": "Boss",
+      "subtitle": "Stage 6: Split Space",
+      "summary": "HP 34500 · ATK 33 · Atk 1s · Power 6028 — It hovers over the rift and presses down on the whole battlefield. Only the foremost ally can act under its pressure.",
+      "tags": [
+        "Split Space",
+        "W30"
+      ],
+      "filterGroup": "Boss",
+      "sources": [
+        "Stage 6: Split Space"
+      ],
+      "slug": "cosmic-sovereign"
+    }
+  ]
+}

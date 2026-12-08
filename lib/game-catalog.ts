@@ -15,6 +15,18 @@ export type GameLibrary = {
 
 export const gameLibraries: GameLibrary[] = [
   {
+    slug: 'slotbound',
+    title: 'Slotbound',
+    type: 'Slot-machine roguelike autobattler',
+    version: 'Patch 1.0.4',
+    description: 'Spin the 3×3 board to summon your army, browse 1,008 units, enemies, skills, items, cores, fate stones, and awakening effects.',
+    status: 'LIVE',
+    guideCount: 0,
+    contentLabel: 'Wiki reference',
+    categories: ['Units', 'Enemies', 'Skills', 'Items', 'Cores', 'Awakening'],
+    sourceHref: 'https://store.steampowered.com/app/4459590/Slotbound/',
+  },
+  {
     slug: 'hades-ii',
     title: 'Hades II',
     type: 'Action roguelike',

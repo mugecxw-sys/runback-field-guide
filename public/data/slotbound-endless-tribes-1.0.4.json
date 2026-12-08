@@ -1,0 +1,140 @@
+{
+  "game": "slotbound",
+  "version": "1.0.4",
+  "hotfix": 2,
+  "steamBuild": "27012123",
+  "category": "endless-tribes",
+  "label": "Endless Tribes",
+  "totalCount": 8,
+  "count": 8,
+  "entities": [
+    {
+      "name": "Ash Host",
+      "emblem": {
+        "top": "ASH",
+        "bottom": "HOST"
+      },
+      "badge": "Endless Host",
+      "subtitle": "Ash",
+      "summary": "This host: HP +6%, takes 40% less damage over time — Risen again from scorched earth.",
+      "tags": [
+        "Endless"
+      ],
+      "filterGroup": "Endless Host",
+      "sources": [],
+      "slug": "ash-host"
+    },
+    {
+      "name": "Blood Host",
+      "emblem": {
+        "top": "BLOO",
+        "bottom": "HOST"
+      },
+      "badge": "Endless Host",
+      "subtitle": "Blood",
+      "summary": "This host: ATK +12%, HP -5% — Drawn in by the smell of blood.",
+      "tags": [
+        "Endless"
+      ],
+      "filterGroup": "Endless Host",
+      "sources": [],
+      "slug": "blood-host"
+    },
+    {
+      "name": "Deep Host",
+      "emblem": {
+        "top": "DEEP",
+        "bottom": "HOST"
+      },
+      "badge": "Endless Host",
+      "subtitle": "Deep",
+      "summary": "This host: HP +10% — Long hardened in the depths. As dark as they are tough.",
+      "tags": [
+        "Endless"
+      ],
+      "filterGroup": "Endless Host",
+      "sources": [],
+      "slug": "deep-host"
+    },
+    {
+      "name": "Frost Host",
+      "emblem": {
+        "top": "FROS",
+        "bottom": "HOST"
+      },
+      "badge": "Endless Host",
+      "subtitle": "Frost",
+      "summary": "This host: HP +20%, ASPD -10% — They march in with the blizzard.",
+      "tags": [
+        "Endless"
+      ],
+      "filterGroup": "Endless Host",
+      "sources": [],
+      "slug": "frost-host"
+    },
+    {
+      "name": "Gold Host",
+      "emblem": {
+        "top": "GOLD",
+        "bottom": "HOST"
+      },
+      "badge": "Endless Host",
+      "subtitle": "Gold",
+      "summary": "This host: HP +15%, Judgement/Boss clear Originite +25% — Decked out in their treasure.",
+      "tags": [
+        "Endless"
+      ],
+      "filterGroup": "Endless Host",
+      "sources": [],
+      "slug": "gold-host"
+    },
+    {
+      "name": "Sand Host",
+      "emblem": {
+        "top": "SAND",
+        "bottom": "HOST"
+      },
+      "badge": "Endless Host",
+      "subtitle": "Sand",
+      "summary": "This host: ASPD +15%, HP -8% — Carried in on the desert wind.",
+      "tags": [
+        "Endless"
+      ],
+      "filterGroup": "Endless Host",
+      "sources": [],
+      "slug": "sand-host"
+    },
+    {
+      "name": "Shadow Host",
+      "emblem": {
+        "top": "SHAD",
+        "bottom": "HOST"
+      },
+      "badge": "Endless Host",
+      "subtitle": "Shadow",
+      "summary": "This host takes 20% less ranged and 10% more melee damage — They shun the light.",
+      "tags": [
+        "Endless"
+      ],
+      "filterGroup": "Endless Host",
+      "sources": [],
+      "slug": "shadow-host"
+    },
+    {
+      "name": "Venom Host",
+      "emblem": {
+        "top": "VENO",
+        "bottom": "HOST"
+      },
+      "badge": "Endless Host",
+      "subtitle": "Venom",
+      "summary": "This host: ATK +6%, allies it hits receive 30% less healing for 2 s — They carry the poison of the marsh.",
+      "tags": [
+        "Endless"
+      ],
+      "filterGroup": "Endless Host",
+      "sources": [],
+      "slug": "venom-host"
+    }
+  ]
+}

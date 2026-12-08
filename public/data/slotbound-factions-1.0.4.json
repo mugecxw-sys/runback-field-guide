@@ -1,0 +1,166 @@
+{
+  "game": "slotbound",
+  "version": "1.0.4",
+  "hotfix": 2,
+  "steamBuild": "27012123",
+  "category": "factions",
+  "label": "Factions",
+  "totalCount": 10,
+  "count": 10,
+  "entities": [
+    {
+      "name": "Abyss",
+      "icon": "/images/games/slotbound/icons/png-e8a622738ebfe49af537bcc7.webp",
+      "badge": "14 Units",
+      "subtitle": "Synergy: Grudge",
+      "summary": "Enemies that attack an Abyss unit take more damage from Abyss units for 5 seconds.",
+      "tags": [
+        "14 Units",
+        "Unlock: Abyss"
+      ],
+      "filterGroup": "Unlockable",
+      "sources": [],
+      "actionHref": "/games/slotbound/wiki/units?source=Abyss",
+      "actionLabel": "View units",
+      "slug": "abyss"
+    },
+    {
+      "name": "Arcane",
+      "icon": "/images/games/slotbound/icons/png-526d962865e4fa32c0484279.webp",
+      "badge": "10 Units",
+      "subtitle": "Synergy: Arcane Surge",
+      "summary": "Arcane units deal more skill damage.",
+      "tags": [
+        "10 Units",
+        "Unlock: Arcane"
+      ],
+      "filterGroup": "Unlockable",
+      "sources": [],
+      "actionHref": "/games/slotbound/wiki/units?source=Arcane",
+      "actionLabel": "View units",
+      "slug": "arcane"
+    },
+    {
+      "name": "Celestial",
+      "icon": "/images/games/slotbound/icons/png-6bc38123cc7b7a04028d1e2b.webp",
+      "badge": "8 Units",
+      "subtitle": "Synergy: Miracle",
+      "summary": "When only 1 ally is left standing, every fallen ally rises again.",
+      "tags": [
+        "8 Units",
+        "Unlock: Celestial"
+      ],
+      "filterGroup": "Unlockable",
+      "sources": [],
+      "actionHref": "/games/slotbound/wiki/units?source=Celestial",
+      "actionLabel": "View units",
+      "slug": "celestial"
+    },
+    {
+      "name": "Empire",
+      "icon": "/images/games/slotbound/icons/png-e8c6ea20bad970e20f1a20a0.webp",
+      "badge": "16 Units",
+      "subtitle": "Synergy: Imperial Shield",
+      "summary": "Applied to all Empire units at the start of battle",
+      "tags": [
+        "16 Units"
+      ],
+      "filterGroup": "Base",
+      "sources": [],
+      "actionHref": "/games/slotbound/wiki/units?source=Empire",
+      "actionLabel": "View units",
+      "slug": "empire"
+    },
+    {
+      "name": "Engineer",
+      "icon": "/images/games/slotbound/icons/png-0b5e925c523b13dea4f5b3e9.webp",
+      "badge": "6 Units",
+      "subtitle": "Synergy: Gear Upgrade",
+      "summary": "In battle, items work one level higher. (Max-level items too)",
+      "tags": [
+        "6 Units"
+      ],
+      "filterGroup": "Base",
+      "sources": [],
+      "actionHref": "/games/slotbound/wiki/units?source=Engineer",
+      "actionLabel": "View units",
+      "slug": "engineer"
+    },
+    {
+      "name": "Forest",
+      "icon": "/images/games/slotbound/icons/png-b36ebfc17f367fcd3c8e411f.webp",
+      "badge": "16 Units",
+      "subtitle": "Synergy: Regeneration",
+      "summary": "Triggers the first time each Forest unit falls to 50% HP or below",
+      "tags": [
+        "16 Units"
+      ],
+      "filterGroup": "Base",
+      "sources": [],
+      "actionHref": "/games/slotbound/wiki/units?source=Forest",
+      "actionLabel": "View units",
+      "slug": "forest"
+    },
+    {
+      "name": "Holy",
+      "icon": "/images/games/slotbound/icons/png-091ebc84ad447c2ab369f717.webp",
+      "badge": "8 Units",
+      "subtitle": "Synergy: Grace",
+      "summary": "All allies receive more healing.",
+      "tags": [
+        "8 Units"
+      ],
+      "filterGroup": "Base",
+      "sources": [],
+      "actionHref": "/games/slotbound/wiki/units?source=Holy",
+      "actionLabel": "View units",
+      "slug": "holy"
+    },
+    {
+      "name": "Outlaw",
+      "icon": "/images/games/slotbound/icons/png-b0a4c776e0ad9399c292e2c9.webp",
+      "badge": "14 Units",
+      "subtitle": "Synergy: Finish Them",
+      "summary": "Applies when attacking an enemy at 40% HP or below",
+      "tags": [
+        "14 Units"
+      ],
+      "filterGroup": "Base",
+      "sources": [],
+      "actionHref": "/games/slotbound/wiki/units?source=Outlaw",
+      "actionLabel": "View units",
+      "slug": "outlaw"
+    },
+    {
+      "name": "Tribe",
+      "icon": "/images/games/slotbound/icons/png-5ea2de3a50bfe833fc68f7bc.webp",
+      "badge": "14 Units",
+      "subtitle": "Synergy: Momentum of War",
+      "summary": "Halved once the first Tribe unit falls",
+      "tags": [
+        "14 Units"
+      ],
+      "filterGroup": "Base",
+      "sources": [],
+      "actionHref": "/games/slotbound/wiki/units?source=Tribe",
+      "actionLabel": "View units",
+      "slug": "tribe"
+    },
+    {
+      "name": "Undead",
+      "icon": "/images/games/slotbound/icons/png-20287d1fd69b49964d88a886.webp",
+      "badge": "14 Units",
+      "subtitle": "Synergy: Aura of Death",
+      "summary": "Each time an ally or enemy falls, Undead units gain ATK (up to 10 times)",
+      "tags": [
+        "14 Units",
+        "Unlock: Undead"
+      ],
+      "filterGroup": "Unlockable",
+      "sources": [],
+      "actionHref": "/games/slotbound/wiki/units?source=Undead",
+      "actionLabel": "View units",
+      "slug": "undead"
+    }
+  ]
+}

@@ -40,6 +40,11 @@ import {
   brotatoWikiCategories,
 } from '@/components/game-wiki/brotato-config';
 import { brotatoBuilds } from '@/lib/brotato-builds-data';
+import { slotbound, slotboundPaths } from '@/components/game-wiki/slotbound-config';
+import {
+  slotboundWikiCategories,
+  slotboundWikiMeta,
+} from '@/components/game-wiki/slotbound-wiki-config';
 import {
   evaluateEntityIndexability,
   evaluateGameHubIndexability,
@@ -275,6 +280,40 @@ const brotatoWikiSitemapPages = [
     })),
 ];
 
+const slotboundLastModified = '2026-12-08T00:00:00.000Z';
+const slotboundHubSeo = evaluateGameHubIndexability({
+  status: slotbound.status,
+  entityCount: slotboundWikiMeta.totalEntries,
+  guideCount: slotbound.guideCount,
+});
+const slotboundSitemapPages = slotboundHubSeo.indexable
+  ? [
+      {
+        url: `${siteUrl}${slotboundPaths.overview}`,
+        lastModified: slotboundLastModified,
+        changeFrequency: 'monthly' as const,
+        priority: 0.9,
+      },
+      {
+        url: `${siteUrl}${slotboundPaths.wiki}`,
+        lastModified: slotboundLastModified,
+        changeFrequency: 'monthly' as const,
+        priority: 0.85,
+      },
+      ...slotboundWikiCategories
+        .filter(
+          (category) =>
+            evaluateKindIndexability({ count: category.count, entities: [] }).indexable,
+        )
+        .map((category) => ({
+          url: `${siteUrl}${category.href}`,
+          lastModified: slotboundLastModified,
+          changeFrequency: 'monthly' as const,
+          priority: 0.8,
+        })),
+    ]
+  : [];
+
 export default function sitemap(): MetadataRoute.Sitemap {
   return [
     ...voidBreakerReleasePaths.map((pathname) => ({
@@ -339,6 +378,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ...dungeonboundSitemapPages,
     ...hadesIIWikiSitemapPages,
     ...brotatoWikiSitemapPages,
+    ...slotboundSitemapPages,
     {
       url: `${siteUrl}/games/cult-of-the-lamb/systems`,
       lastModified: '2026-11-28T00:00:00.000Z',

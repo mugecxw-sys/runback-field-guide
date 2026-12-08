@@ -1,0 +1,300 @@
+{
+  "game": "slotbound",
+  "version": "1.0.4",
+  "hotfix": 2,
+  "steamBuild": "27012123",
+  "category": "endless-elites",
+  "label": "Endless Elites",
+  "totalCount": 18,
+  "count": 18,
+  "entities": [
+    {
+      "name": "Berserker",
+      "emblem": {
+        "top": "BER",
+        "bottom": "ELT"
+      },
+      "badge": "Endless Elite",
+      "subtitle": "Elite Modifier",
+      "summary": "At half HP or below: +60% ATK, +40% ASPD, and it grows.",
+      "tags": [
+        "Endless"
+      ],
+      "filterGroup": "Endless Elite",
+      "sources": [],
+      "slug": "berserker"
+    },
+    {
+      "name": "Champion",
+      "emblem": {
+        "top": "CHA",
+        "bottom": "ELT"
+      },
+      "badge": "Endless Elite",
+      "subtitle": "Elite Modifier",
+      "summary": "2.5x HP, 1.3x ATK. Wears a golden crest outline.",
+      "tags": [
+        "Endless"
+      ],
+      "filterGroup": "Endless Elite",
+      "sources": [],
+      "slug": "champion"
+    },
+    {
+      "name": "Charger",
+      "emblem": {
+        "top": "CHA",
+        "bottom": "ELT"
+      },
+      "badge": "Endless Elite",
+      "subtitle": "Elite Modifier",
+      "summary": "Rushes in fast until first contact; its first attack deals 2x damage.",
+      "tags": [
+        "Endless"
+      ],
+      "filterGroup": "Endless Elite",
+      "sources": [],
+      "slug": "charger"
+    },
+    {
+      "name": "Ember",
+      "emblem": {
+        "top": "EMB",
+        "bottom": "ELT"
+      },
+      "badge": "Endless Elite",
+      "subtitle": "Elite Modifier",
+      "summary": "When defeated, explodes for its ATK in damage to nearby allies.",
+      "tags": [
+        "Endless"
+      ],
+      "filterGroup": "Endless Elite",
+      "sources": [],
+      "slug": "ember"
+    },
+    {
+      "name": "Frost",
+      "emblem": {
+        "top": "FRO",
+        "bottom": "ELT"
+      },
+      "badge": "Endless Elite",
+      "subtitle": "Elite Modifier",
+      "summary": "Allies it hits get 20% lower ASPD for 2 s.",
+      "tags": [
+        "Endless"
+      ],
+      "filterGroup": "Endless Elite",
+      "sources": [],
+      "slug": "frost"
+    },
+    {
+      "name": "Giant",
+      "emblem": {
+        "top": "GIA",
+        "bottom": "ELT"
+      },
+      "badge": "Endless Elite",
+      "subtitle": "Elite Modifier",
+      "summary": "1.5x size. 3x HP and 1.5x ATK, but 30% lower Move Speed and ASPD. Cannot be knocked back.",
+      "tags": [
+        "Endless"
+      ],
+      "filterGroup": "Endless Elite",
+      "sources": [],
+      "slug": "giant"
+    },
+    {
+      "name": "Gilded",
+      "emblem": {
+        "top": "GIL",
+        "bottom": "ELT"
+      },
+      "badge": "Endless Elite",
+      "subtitle": "Elite Modifier",
+      "summary": "2.5x HP. Drops 25 Gold when defeated.",
+      "tags": [
+        "Endless"
+      ],
+      "filterGroup": "Endless Elite",
+      "sources": [],
+      "slug": "gilded"
+    },
+    {
+      "name": "Guardian",
+      "emblem": {
+        "top": "GUA",
+        "bottom": "ELT"
+      },
+      "badge": "Endless Elite",
+      "subtitle": "Elite Modifier",
+      "summary": "Nearby enemies take 25% less damage.",
+      "tags": [
+        "Endless"
+      ],
+      "filterGroup": "Endless Elite",
+      "sources": [],
+      "slug": "guardian"
+    },
+    {
+      "name": "Ironclad",
+      "emblem": {
+        "top": "IRO",
+        "bottom": "ELT"
+      },
+      "badge": "Endless Elite",
+      "subtitle": "Elite Modifier",
+      "summary": "Takes 40% less direct damage; 15% lower Move Speed.",
+      "tags": [
+        "Endless"
+      ],
+      "filterGroup": "Endless Elite",
+      "sources": [],
+      "slug": "ironclad"
+    },
+    {
+      "name": "Mirror",
+      "emblem": {
+        "top": "MIR",
+        "bottom": "ELT"
+      },
+      "badge": "Endless Elite",
+      "subtitle": "Elite Modifier",
+      "summary": "Reflects 20% of the ranged damage it takes.",
+      "tags": [
+        "Endless"
+      ],
+      "filterGroup": "Endless Elite",
+      "sources": [],
+      "slug": "mirror"
+    },
+    {
+      "name": "Regenerator",
+      "emblem": {
+        "top": "REG",
+        "bottom": "ELT"
+      },
+      "badge": "Endless Elite",
+      "subtitle": "Elite Modifier",
+      "summary": "After 2 s without being hit, restores 4% of max HP per second.",
+      "tags": [
+        "Endless"
+      ],
+      "filterGroup": "Endless Elite",
+      "sources": [],
+      "slug": "regenerator"
+    },
+    {
+      "name": "Runt",
+      "emblem": {
+        "top": "RUN",
+        "bottom": "ELT"
+      },
+      "badge": "Endless Elite",
+      "subtitle": "Elite Modifier",
+      "summary": "Small body. 1.6x Move Speed, 1.3x ASPD.",
+      "tags": [
+        "Endless"
+      ],
+      "filterGroup": "Endless Elite",
+      "sources": [],
+      "slug": "runt"
+    },
+    {
+      "name": "Shade",
+      "emblem": {
+        "top": "SHA",
+        "bottom": "ELT"
+      },
+      "badge": "Endless Elite",
+      "subtitle": "Elite Modifier",
+      "summary": "Dodges 25% of direct attacks.",
+      "tags": [
+        "Endless"
+      ],
+      "filterGroup": "Endless Elite",
+      "sources": [],
+      "slug": "shade"
+    },
+    {
+      "name": "Splitter",
+      "emblem": {
+        "top": "SPL",
+        "bottom": "ELT"
+      },
+      "badge": "Endless Elite",
+      "subtitle": "Elite Modifier",
+      "summary": "When defeated, splits into two small copies with 25% HP each.",
+      "tags": [
+        "Endless"
+      ],
+      "filterGroup": "Endless Elite",
+      "sources": [],
+      "slug": "splitter"
+    },
+    {
+      "name": "Statue",
+      "emblem": {
+        "top": "STA",
+        "bottom": "ELT"
+      },
+      "badge": "Endless Elite",
+      "subtitle": "Elite Modifier",
+      "summary": "Never loses more than 10% of its max HP to one hit. Very slow.",
+      "tags": [
+        "Endless"
+      ],
+      "filterGroup": "Endless Elite",
+      "sources": [],
+      "slug": "statue"
+    },
+    {
+      "name": "Vampire",
+      "emblem": {
+        "top": "VAM",
+        "bottom": "ELT"
+      },
+      "badge": "Endless Elite",
+      "subtitle": "Elite Modifier",
+      "summary": "Restores HP equal to 30% of the damage it deals.",
+      "tags": [
+        "Endless"
+      ],
+      "filterGroup": "Endless Elite",
+      "sources": [],
+      "slug": "vampire"
+    },
+    {
+      "name": "Venom",
+      "emblem": {
+        "top": "VEN",
+        "bottom": "ELT"
+      },
+      "badge": "Endless Elite",
+      "subtitle": "Elite Modifier",
+      "summary": "Poisons allies it hits for 3 s (20% of that hit per second).",
+      "tags": [
+        "Endless"
+      ],
+      "filterGroup": "Endless Elite",
+      "sources": [],
+      "slug": "venom"
+    },
+    {
+      "name": "Wraith",
+      "emblem": {
+        "top": "WRA",
+        "bottom": "ELT"
+      },
+      "badge": "Endless Elite",
+      "subtitle": "Elite Modifier",
+      "summary": "Ignores the first damage it takes.",
+      "tags": [
+        "Endless"
+      ],
+      "filterGroup": "Endless Elite",
+      "sources": [],
+      "slug": "wraith"
+    }
+  ]
+}

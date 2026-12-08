@@ -1,0 +1,524 @@
+{
+  "game": "slotbound",
+  "version": "1.0.4",
+  "hotfix": 2,
+  "steamBuild": "27012123",
+  "category": "traits",
+  "label": "Traits",
+  "totalCount": 32,
+  "count": 32,
+  "entities": [
+    {
+      "name": "Battle Instinct",
+      "icon": "/images/games/slotbound/icons/png-2ec9327b2d41f8b4f2caeff6.webp",
+      "badge": "Common",
+      "subtitle": "Source: Spawn",
+      "summary": "ATK +6~10%",
+      "tags": [
+        "Common",
+        "Spawn"
+      ],
+      "filterGroup": "Common",
+      "sources": [
+        "Spawn"
+      ],
+      "slug": "battle-instinct"
+    },
+    {
+      "name": "Survival Instinct",
+      "icon": "/images/games/slotbound/icons/png-59409e55f53bab3ca04b15d3.webp",
+      "badge": "Common",
+      "subtitle": "Source: Spawn",
+      "summary": "HP +8~12%",
+      "tags": [
+        "Common",
+        "Spawn"
+      ],
+      "filterGroup": "Common",
+      "sources": [
+        "Spawn"
+      ],
+      "slug": "survival-instinct"
+    },
+    {
+      "name": "Reflexes",
+      "icon": "/images/games/slotbound/icons/png-9834add56759215ac04a592d.webp",
+      "badge": "Common",
+      "subtitle": "Source: Spawn",
+      "summary": "ASPD +4~8%",
+      "tags": [
+        "Common",
+        "Spawn"
+      ],
+      "filterGroup": "Common",
+      "sources": [
+        "Spawn"
+      ],
+      "slug": "reflexes"
+    },
+    {
+      "name": "Opening Strike",
+      "icon": "/images/games/slotbound/icons/png-81f7c531cabbf0a08831a9ad.webp",
+      "badge": "Common",
+      "subtitle": "Source: Both",
+      "summary": "First attack ATK +60~120%",
+      "tags": [
+        "Common",
+        "Both"
+      ],
+      "filterGroup": "Common",
+      "sources": [
+        "Both"
+      ],
+      "slug": "opening-strike"
+    },
+    {
+      "name": "Finishing Blow",
+      "icon": "/images/games/slotbound/icons/png-3ad38421e331fa0de7ad2c1b.webp",
+      "badge": "Common",
+      "subtitle": "Source: Both",
+      "summary": "Damage to the last remaining enemy: ATK +12~24%",
+      "tags": [
+        "Common",
+        "Both"
+      ],
+      "filterGroup": "Common",
+      "sources": [
+        "Both"
+      ],
+      "slug": "finishing-blow"
+    },
+    {
+      "name": "Kill Haste",
+      "icon": "/images/games/slotbound/icons/png-29da42ac7cce644d435d8115.webp",
+      "badge": "Rare",
+      "subtitle": "Source: Both",
+      "summary": "On kill: ASPD +15~35% for 5s",
+      "tags": [
+        "Rare",
+        "Both"
+      ],
+      "filterGroup": "Rare",
+      "sources": [
+        "Both"
+      ],
+      "slug": "kill-haste"
+    },
+    {
+      "name": "Undying",
+      "icon": "/images/games/slotbound/icons/png-08786d20c3bdb89911cc850a.webp",
+      "badge": "Common",
+      "subtitle": "Source: Both",
+      "summary": "On death: survive once for 1s at 1 HP",
+      "tags": [
+        "Common",
+        "Both"
+      ],
+      "filterGroup": "Common",
+      "sources": [
+        "Both"
+      ],
+      "slug": "undying"
+    },
+    {
+      "name": "Frenzy",
+      "icon": "/images/games/slotbound/icons/png-52a4c8329ecbb05bc5ca6df8.webp",
+      "badge": "Rare",
+      "subtitle": "Source: Both",
+      "summary": "ATK +18~32% / Damage Taken +10~18%",
+      "tags": [
+        "Rare",
+        "Both"
+      ],
+      "filterGroup": "Rare",
+      "sources": [
+        "Both"
+      ],
+      "slug": "frenzy"
+    },
+    {
+      "name": "Blood Feud",
+      "icon": "/images/games/slotbound/icons/png-13a22fc4000fa3efde496442.webp",
+      "badge": "Rare",
+      "subtitle": "Source: Both",
+      "summary": "Missing HP grants up to ATK +25~45%",
+      "tags": [
+        "Rare",
+        "Both"
+      ],
+      "filterGroup": "Rare",
+      "sources": [
+        "Both"
+      ],
+      "slug": "blood-feud"
+    },
+    {
+      "name": "Battle Fervor",
+      "icon": "/images/games/slotbound/icons/png-8ac88e59a58d2928e86c2a19.webp",
+      "badge": "Rare",
+      "subtitle": "Source: Both",
+      "summary": "Every 2s after battle starts: ATK +3~7% (max 5 stacks)",
+      "tags": [
+        "Rare",
+        "Both"
+      ],
+      "filterGroup": "Rare",
+      "sources": [
+        "Both"
+      ],
+      "slug": "battle-fervor"
+    },
+    {
+      "name": "Bloodbath",
+      "icon": "/images/games/slotbound/icons/png-7d255b45903547194b03df1e.webp",
+      "badge": "Rare",
+      "subtitle": "Source: Both",
+      "summary": "ATK +4~8% per fallen ally",
+      "tags": [
+        "Rare",
+        "Both"
+      ],
+      "filterGroup": "Rare",
+      "sources": [
+        "Both"
+      ],
+      "slug": "bloodbath"
+    },
+    {
+      "name": "Lunchbox",
+      "icon": "/images/games/slotbound/icons/png-610dc5e45d0d8947585af623.webp",
+      "badge": "Common",
+      "subtitle": "Source: Spawn",
+      "summary": "When this unit is absorbed: Absorb LV +1~5",
+      "tags": [
+        "Common",
+        "Spawn"
+      ],
+      "filterGroup": "Common",
+      "sources": [
+        "Spawn"
+      ],
+      "slug": "lunchbox"
+    },
+    {
+      "name": "Golden Egg",
+      "icon": "/images/games/slotbound/icons/png-472bcdd7f39de21d01547c91.webp",
+      "badge": "Common",
+      "subtitle": "Source: Spawn",
+      "summary": "When this unit is absorbed: Essence +1~5",
+      "tags": [
+        "Common",
+        "Spawn"
+      ],
+      "filterGroup": "Common",
+      "sources": [
+        "Spawn"
+      ],
+      "slug": "golden-egg"
+    },
+    {
+      "name": "Concentration",
+      "icon": "/images/games/slotbound/icons/png-950430cba3fb77d7d01b4bc9.webp",
+      "badge": "Legendary",
+      "subtitle": "Source: Promotion",
+      "summary": "This unit does not count toward the maximum unit capacity.",
+      "tags": [
+        "Legendary",
+        "Promotion"
+      ],
+      "filterGroup": "Legendary",
+      "sources": [
+        "Promotion"
+      ],
+      "slug": "concentration"
+    },
+    {
+      "name": "Combat Shift",
+      "icon": "/images/games/slotbound/icons/png-db46be0a0f035cb0e382d7ff.webp",
+      "badge": "Legendary",
+      "subtitle": "Source: Promotion",
+      "summary": "Above 50% HP: ATK +20%. At 50% HP or below: Damage Taken -20%",
+      "tags": [
+        "Legendary",
+        "Promotion"
+      ],
+      "filterGroup": "Legendary",
+      "sources": [
+        "Promotion"
+      ],
+      "slug": "combat-shift"
+    },
+    {
+      "name": "Kill Recovery",
+      "icon": "/images/games/slotbound/icons/png-9b153dc6ca7b3de86ac172dd.webp",
+      "badge": "Rare",
+      "subtitle": "Source: Both",
+      "summary": "On kill, restore 4~8% of max HP. Up to 3 times per battle",
+      "tags": [
+        "Rare",
+        "Both"
+      ],
+      "filterGroup": "Rare",
+      "sources": [
+        "Both"
+      ],
+      "slug": "kill-recovery"
+    },
+    {
+      "name": "Lone Wolf",
+      "icon": "/images/games/slotbound/icons/png-d24945e08404a4593b499e87.webp",
+      "badge": "Rare",
+      "subtitle": "Source: Promotion",
+      "summary": "If there are no other allies of the same class: ATK +8~16%, damage taken -3~7%",
+      "tags": [
+        "Rare",
+        "Promotion"
+      ],
+      "filterGroup": "Rare",
+      "sources": [
+        "Promotion"
+      ],
+      "slug": "lone-wolf"
+    },
+    {
+      "name": "Growth Acceleration",
+      "icon": "/images/games/slotbound/icons/png-1256993bf649e16b37ce9983.webp",
+      "badge": "Common",
+      "subtitle": "Source: Spawn",
+      "summary": "When this unit is absorbed: Gold +50~250",
+      "tags": [
+        "Common",
+        "Spawn"
+      ],
+      "filterGroup": "Common",
+      "sources": [
+        "Spawn"
+      ],
+      "slug": "growth-acceleration"
+    },
+    {
+      "name": "Base Guardian",
+      "icon": "/images/games/slotbound/icons/png-ecd9f579196aef5228ea494d.webp",
+      "badge": "Rare",
+      "subtitle": "Source: Promotion",
+      "summary": "Prioritize enemies near the base and deal ATK +15~35% damage to that enemy",
+      "tags": [
+        "Rare",
+        "Promotion"
+      ],
+      "filterGroup": "Rare",
+      "sources": [
+        "Promotion"
+      ],
+      "slug": "base-guardian"
+    },
+    {
+      "name": "Rear Guard",
+      "icon": "/images/games/slotbound/icons/png-a8363043cab2299b4dbad442.webp",
+      "badge": "Legendary",
+      "subtitle": "Source: Both",
+      "summary": "ATK +30~50% in Judgment Wave",
+      "tags": [
+        "Legendary",
+        "Both"
+      ],
+      "filterGroup": "Legendary",
+      "sources": [
+        "Both"
+      ],
+      "slug": "rear-guard"
+    },
+    {
+      "name": "Solitude",
+      "icon": "/images/games/slotbound/icons/png-77812394e5db6d7b80d90c33.webp",
+      "badge": "Legendary",
+      "subtitle": "Source: Both",
+      "summary": "ATK +30~50% in Boss Wave",
+      "tags": [
+        "Legendary",
+        "Both"
+      ],
+      "filterGroup": "Legendary",
+      "sources": [
+        "Both"
+      ],
+      "slug": "solitude"
+    },
+    {
+      "name": "Skill Acceleration",
+      "icon": "/images/games/slotbound/icons/png-0df09b95e648a79b0d50719b.webp",
+      "badge": "Rare",
+      "subtitle": "Source: Promotion",
+      "summary": "Active skill cooldown -8~16%",
+      "tags": [
+        "Rare",
+        "Promotion"
+      ],
+      "filterGroup": "Rare",
+      "sources": [
+        "Promotion"
+      ],
+      "slug": "skill-acceleration"
+    },
+    {
+      "name": "Calculated Luck",
+      "icon": "/images/games/slotbound/icons/png-77b84ed26caf786ca81be923.webp",
+      "badge": "Rare",
+      "subtitle": "Source: Spawn",
+      "summary": "Every 2 nudges or blasts that create a new winning line grant ATK +1%.",
+      "tags": [
+        "Rare",
+        "Spawn"
+      ],
+      "filterGroup": "Rare",
+      "sources": [
+        "Spawn"
+      ],
+      "slug": "calculated-luck"
+    },
+    {
+      "name": "Combat Experience",
+      "icon": "/images/games/slotbound/icons/png-7ef8bbaaa491e39ad616850e.webp",
+      "badge": "Common",
+      "subtitle": "Source: Spawn",
+      "summary": "Every 10 enemies killed: basic attack damage +1%.",
+      "tags": [
+        "Common",
+        "Spawn"
+      ],
+      "filterGroup": "Common",
+      "sources": [
+        "Spawn"
+      ],
+      "slug": "combat-experience"
+    },
+    {
+      "name": "Predatory Instinct",
+      "icon": "/images/games/slotbound/icons/png-8e8b1f606b12f171a7508004.webp",
+      "badge": "Rare",
+      "subtitle": "Source: Both",
+      "summary": "Basic attacks prioritize the attackable enemy with the lowest current HP.",
+      "tags": [
+        "Rare",
+        "Both"
+      ],
+      "filterGroup": "Rare",
+      "sources": [
+        "Both"
+      ],
+      "slug": "predatory-instinct"
+    },
+    {
+      "name": "Versatile",
+      "icon": "/images/games/slotbound/icons/png-ab91c1e02c41a3dd676623d5.webp",
+      "badge": "Legendary",
+      "subtitle": "Source: Promotion",
+      "summary": "Receives the effects of every class's basic training manuals you own, regardless of its own class.",
+      "tags": [
+        "Legendary",
+        "Promotion"
+      ],
+      "filterGroup": "Legendary",
+      "sources": [
+        "Promotion"
+      ],
+      "slug": "versatile"
+    },
+    {
+      "name": "Opportunity Strikes",
+      "icon": "/images/games/slotbound/icons/png-6bbefbc90e358d12ce51d1e3.webp",
+      "badge": "Common",
+      "subtitle": "Source: Both",
+      "summary": "Basic attack damage +15~35% against debuffed enemies.",
+      "tags": [
+        "Common",
+        "Both"
+      ],
+      "filterGroup": "Common",
+      "sources": [
+        "Both"
+      ],
+      "slug": "opportunity-strikes"
+    },
+    {
+      "name": "Rapid Strikes",
+      "icon": "/images/games/slotbound/icons/png-66b03efc355ec8db3e60bbcc.webp",
+      "badge": "Rare",
+      "subtitle": "Source: Promotion",
+      "summary": "ASPD +40%. ATK -30%.",
+      "tags": [
+        "Rare",
+        "Promotion"
+      ],
+      "filterGroup": "Rare",
+      "sources": [
+        "Promotion"
+      ],
+      "slug": "rapid-strikes"
+    },
+    {
+      "name": "Anchored Stance",
+      "icon": "/images/games/slotbound/icons/png-3bf21c83f1efacf87628676d.webp",
+      "badge": "Rare",
+      "subtitle": "Source: Promotion",
+      "summary": "Cannot move voluntarily. Range +40, ATK +15%.",
+      "tags": [
+        "Rare",
+        "Promotion"
+      ],
+      "filterGroup": "Rare",
+      "sources": [
+        "Promotion"
+      ],
+      "slug": "anchored-stance"
+    },
+    {
+      "name": "Chain Casting",
+      "icon": "/images/games/slotbound/icons/png-cc2f59ef87b7b4767e43921f.webp",
+      "badge": "Rare",
+      "subtitle": "Source: Promotion",
+      "summary": "Kills with an attack skill reduce its remaining cooldown by 15~35%. Once per cast.",
+      "tags": [
+        "Rare",
+        "Promotion"
+      ],
+      "filterGroup": "Rare",
+      "sources": [
+        "Promotion"
+      ],
+      "slug": "chain-casting"
+    },
+    {
+      "name": "Bounty",
+      "icon": "/images/games/slotbound/icons/png-27c5e8f0ae6f7c2ebd10eece.webp",
+      "badge": "Common",
+      "subtitle": "Source: Both",
+      "summary": "Gain Gold +5~9 for each enemy killed.",
+      "tags": [
+        "Common",
+        "Both"
+      ],
+      "filterGroup": "Common",
+      "sources": [
+        "Both"
+      ],
+      "slug": "bounty"
+    },
+    {
+      "name": "Heavyweight",
+      "icon": "/images/games/slotbound/icons/png-5f7b6b6d16230101a47d9f4b.webp",
+      "badge": "Rare",
+      "subtitle": "Source: Promotion",
+      "summary": "Occupies 2 unit slots. HP +50%, ATK +35%.",
+      "tags": [
+        "Rare",
+        "Promotion"
+      ],
+      "filterGroup": "Rare",
+      "sources": [
+        "Promotion"
+      ],
+      "slug": "heavyweight"
+    }
+  ]
+}
