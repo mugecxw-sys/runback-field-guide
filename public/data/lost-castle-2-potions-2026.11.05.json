@@ -1,0 +1,860 @@
+[
+  {
+    "slug": "minor-healing-potion",
+    "name": "Minor Healing Potion",
+    "badge": "Potion",
+    "subtitle": "Gold 1",
+    "summary": "In-game tooltip text is generated dynamically at runtime (no static description in client package).",
+    "filterGroup": "Potion",
+    "tags": [
+      "Potion",
+      "Price 1"
+    ],
+    "icon": "Icon_Potion_Red_3"
+  },
+  {
+    "slug": "lesser-healing-potion",
+    "name": "Lesser Healing Potion",
+    "badge": "Potion",
+    "subtitle": "Gold 1",
+    "summary": "In-game tooltip text is generated dynamically at runtime (no static description in client package).",
+    "filterGroup": "Potion",
+    "tags": [
+      "Potion",
+      "Price 1"
+    ],
+    "icon": "Icon_Potion_Red_3"
+  },
+  {
+    "slug": "healing-potion",
+    "name": "Healing Potion",
+    "badge": "Potion",
+    "subtitle": "Gold 1",
+    "summary": "In-game tooltip text is generated dynamically at runtime (no static description in client package).",
+    "filterGroup": "Potion",
+    "tags": [
+      "Potion",
+      "Price 1"
+    ],
+    "icon": "Icon_Potion_Red_3"
+  },
+  {
+    "slug": "greater-healing-potion",
+    "name": "Greater Healing Potion",
+    "badge": "Potion",
+    "subtitle": "Gold 1",
+    "summary": "In-game tooltip text is generated dynamically at runtime (no static description in client package).",
+    "filterGroup": "Potion",
+    "tags": [
+      "Potion",
+      "Price 1"
+    ],
+    "icon": "Icon_Potion_Red_3"
+  },
+  {
+    "slug": "eugene-s-dangerous-reagent",
+    "name": "Eugene's Dangerous Reagent",
+    "badge": "Potion",
+    "subtitle": "Gold 1",
+    "summary": "In-game tooltip text is generated dynamically at runtime (no static description in client package).",
+    "filterGroup": "Potion",
+    "tags": [
+      "Potion",
+      "Price 1"
+    ],
+    "icon": "Icon_Potion_Purple_2"
+  },
+  {
+    "slug": "sustained-attack-potion",
+    "name": "Sustained Attack Potion",
+    "badge": "Potion",
+    "subtitle": "Gold 1",
+    "summary": "In-game tooltip text is generated dynamically at runtime (no static description in client package).",
+    "filterGroup": "Potion",
+    "tags": [
+      "Potion",
+      "Price 1"
+    ],
+    "icon": "Icon_Potion_Yellow_3"
+  },
+  {
+    "slug": "ferocity-potion",
+    "name": "Ferocity Potion",
+    "badge": "Potion",
+    "subtitle": "Gold 1",
+    "summary": "In-game tooltip text is generated dynamically at runtime (no static description in client package).",
+    "filterGroup": "Potion",
+    "tags": [
+      "Potion",
+      "Price 1"
+    ],
+    "icon": "Icon_Potion_Yellow_1"
+  },
+  {
+    "slug": "greater-ferocity-potion",
+    "name": "Greater Ferocity Potion",
+    "badge": "Potion",
+    "subtitle": "Gold 1",
+    "summary": "In-game tooltip text is generated dynamically at runtime (no static description in client package).",
+    "filterGroup": "Potion",
+    "tags": [
+      "Potion",
+      "Price 1"
+    ],
+    "icon": "Icon_Potion_Yellow_2"
+  },
+  {
+    "slug": "defense-potion",
+    "name": "Defense Potion",
+    "badge": "Potion",
+    "subtitle": "Gold 1",
+    "summary": "In-game tooltip text is generated dynamically at runtime (no static description in client package).",
+    "filterGroup": "Potion",
+    "tags": [
+      "Potion",
+      "Price 1"
+    ],
+    "icon": "Icon_Potion_Cyan_1"
+  },
+  {
+    "slug": "greater-defense-potion",
+    "name": "Greater Defense Potion",
+    "badge": "Potion",
+    "subtitle": "Gold 1",
+    "summary": "In-game tooltip text is generated dynamically at runtime (no static description in client package).",
+    "filterGroup": "Potion",
+    "tags": [
+      "Potion",
+      "Price 1"
+    ],
+    "icon": "Icon_Potion_Cyan_2"
+  },
+  {
+    "slug": "smite-potion",
+    "name": "Smite Potion",
+    "badge": "Potion",
+    "subtitle": "Gold 1",
+    "summary": "In-game tooltip text is generated dynamically at runtime (no static description in client package).",
+    "filterGroup": "Potion",
+    "tags": [
+      "Potion",
+      "Price 1"
+    ],
+    "icon": "Icon_Potion_Purple_1"
+  },
+  {
+    "slug": "greater-smite-potion",
+    "name": "Greater Smite Potion",
+    "badge": "Potion",
+    "subtitle": "Gold 1",
+    "summary": "In-game tooltip text is generated dynamically at runtime (no static description in client package).",
+    "filterGroup": "Potion",
+    "tags": [
+      "Potion",
+      "Price 1"
+    ],
+    "icon": "Icon_Potion_Purple_2"
+  },
+  {
+    "slug": "precision-potion",
+    "name": "Precision Potion",
+    "badge": "Potion",
+    "subtitle": "Gold 1",
+    "summary": "In-game tooltip text is generated dynamically at runtime (no static description in client package).",
+    "filterGroup": "Potion",
+    "tags": [
+      "Potion",
+      "Price 1"
+    ],
+    "icon": "Icon_Potion_Purple_1"
+  },
+  {
+    "slug": "greater-precision-potion",
+    "name": "Greater Precision Potion",
+    "badge": "Potion",
+    "subtitle": "Gold 1",
+    "summary": "In-game tooltip text is generated dynamically at runtime (no static description in client package).",
+    "filterGroup": "Potion",
+    "tags": [
+      "Potion",
+      "Price 1"
+    ],
+    "icon": "Icon_Potion_Purple_2"
+  },
+  {
+    "slug": "blood-of-fury",
+    "name": "Blood of Fury",
+    "badge": "Potion",
+    "subtitle": "Gold 1",
+    "summary": "A strange potion brewed from the viscous blood of a cursed evil god.",
+    "filterGroup": "Potion",
+    "tags": [
+      "Potion",
+      "Price 1"
+    ],
+    "icon": "Icon_Damnation_Red_small"
+  },
+  {
+    "slug": "cursed-blood-of-fury",
+    "name": "Cursed Blood of Fury",
+    "badge": "Potion",
+    "subtitle": "Gold 1",
+    "summary": "A thick and strange potion brewed from the viscous blood of a cursed evil god.",
+    "filterGroup": "Potion",
+    "tags": [
+      "Potion",
+      "Price 1"
+    ],
+    "icon": "Icon_Damnation_Red_Big"
+  },
+  {
+    "slug": "blood-of-destruction",
+    "name": "Blood of Destruction",
+    "badge": "Potion",
+    "subtitle": "Gold 1",
+    "summary": "A strange potion brewed from the viscous blood of a cursed evil god.",
+    "filterGroup": "Potion",
+    "tags": [
+      "Potion",
+      "Price 1"
+    ],
+    "icon": "Icon_Damnation_Purple_small"
+  },
+  {
+    "slug": "blood-of-desolation",
+    "name": "Blood of Desolation",
+    "badge": "Potion",
+    "subtitle": "Gold 1",
+    "summary": "A strange potion brewed from the viscous blood of a cursed evil god.",
+    "filterGroup": "Potion",
+    "tags": [
+      "Potion",
+      "Price 1"
+    ],
+    "icon": "Icon_Damnation_Cyan_small"
+  },
+  {
+    "slug": "cursed-blood-of-fury-2",
+    "name": "Cursed Blood of Fury",
+    "badge": "Potion",
+    "subtitle": "Gold 1",
+    "summary": "A strange thick potion brewed from the viscous blood of a cursed evil god.",
+    "filterGroup": "Potion",
+    "tags": [
+      "Potion",
+      "Price 1"
+    ],
+    "icon": "Icon_Damnation_Cyan_Big"
+  },
+  {
+    "slug": "cursed-blood-of-desolation",
+    "name": "Cursed Blood of Desolation",
+    "badge": "Potion",
+    "subtitle": "Gold 1",
+    "summary": "A strange thick potion brewed from the viscous blood of a cursed evil god.",
+    "filterGroup": "Potion",
+    "tags": [
+      "Potion",
+      "Price 1"
+    ],
+    "icon": "Icon_Damnation_Purple_Big"
+  },
+  {
+    "slug": "blood-of-iron",
+    "name": "Blood of Iron",
+    "badge": "Potion",
+    "subtitle": "Gold 1",
+    "summary": "A strange potion brewed from the viscous blood of a cursed evil god.",
+    "filterGroup": "Potion",
+    "tags": [
+      "Potion",
+      "Price 1"
+    ],
+    "icon": "Icon_Damnation_Yellow_small"
+  },
+  {
+    "slug": "cursed-blood-of-iron",
+    "name": "Cursed Blood of Iron",
+    "badge": "Potion",
+    "subtitle": "Gold 1",
+    "summary": "A strange thick potion brewed from the viscous blood of a cursed evil god.",
+    "filterGroup": "Potion",
+    "tags": [
+      "Potion",
+      "Price 1"
+    ],
+    "icon": "Icon_Damnation_Yellow_Big"
+  },
+  {
+    "slug": "blood-of-immortality",
+    "name": "Blood of Immortality",
+    "badge": "Potion",
+    "subtitle": "Gold 1",
+    "summary": "A strange potion brewed from the viscous blood of a cursed evil god.",
+    "filterGroup": "Potion",
+    "tags": [
+      "Potion",
+      "Price 1"
+    ],
+    "icon": "Icon_Damnation_Green_small"
+  },
+  {
+    "slug": "cursed-blood-of-immortality",
+    "name": "Cursed Blood of Immortality",
+    "badge": "Potion",
+    "subtitle": "Gold 1",
+    "summary": "A strange thick potion brewed from the viscous blood of a cursed evil god.",
+    "filterGroup": "Potion",
+    "tags": [
+      "Potion",
+      "Price 1"
+    ],
+    "icon": "Icon_Damnation_Green_Big"
+  },
+  {
+    "slug": "blood-of-abyss",
+    "name": "Blood of Abyss",
+    "badge": "Potion",
+    "subtitle": "Gold 1",
+    "summary": "A strange potion brewed from the viscous blood of a cursed evil god.",
+    "filterGroup": "Potion",
+    "tags": [
+      "Potion",
+      "Price 1"
+    ],
+    "icon": "Icon_Damnation_Bule_small"
+  },
+  {
+    "slug": "cursed-blood-of-abyss",
+    "name": "Cursed Blood of Abyss",
+    "badge": "Potion",
+    "subtitle": "Gold 1",
+    "summary": "A strange thick potion brewed from the viscous blood of a cursed evil god.",
+    "filterGroup": "Potion",
+    "tags": [
+      "Potion",
+      "Price 1"
+    ],
+    "icon": "Icon_Damnation_Bule_Big"
+  },
+  {
+    "slug": "party-potion",
+    "name": "Party Potion",
+    "badge": "Potion",
+    "subtitle": "Gold 1",
+    "summary": "In-game tooltip text is generated dynamically at runtime (no static description in client package).",
+    "filterGroup": "Potion",
+    "tags": [
+      "Potion",
+      "Price 1"
+    ],
+    "icon": "Icon_Potion_Purple_1"
+  },
+  {
+    "slug": "heavy-armor-potion",
+    "name": "Heavy Armor Potion",
+    "badge": "Potion",
+    "subtitle": "Gold 1",
+    "summary": "In-game tooltip text is generated dynamically at runtime (no static description in client package).",
+    "filterGroup": "Potion",
+    "tags": [
+      "Potion",
+      "Price 1"
+    ],
+    "icon": "Icon_Potion_Cyan_1"
+  },
+  {
+    "slug": "greater-heavy-armor-potion",
+    "name": "Greater Heavy Armor Potion",
+    "badge": "Potion",
+    "subtitle": "Gold 1",
+    "summary": "In-game tooltip text is generated dynamically at runtime (no static description in client package).",
+    "filterGroup": "Potion",
+    "tags": [
+      "Potion",
+      "Price 1"
+    ],
+    "icon": "Icon_Potion_Cyan_2"
+  },
+  {
+    "slug": "shattered-armor-potion",
+    "name": "Shattered Armor Potion",
+    "badge": "Potion",
+    "subtitle": "Gold 1",
+    "summary": "In-game tooltip text is generated dynamically at runtime (no static description in client package).",
+    "filterGroup": "Potion",
+    "tags": [
+      "Potion",
+      "Price 1"
+    ],
+    "icon": "Icon_Potion_Cyan_2"
+  },
+  {
+    "slug": "greater-shattered-armor-potion",
+    "name": "Greater Shattered Armor Potion",
+    "badge": "Potion",
+    "subtitle": "Gold 1",
+    "summary": "In-game tooltip text is generated dynamically at runtime (no static description in client package).",
+    "filterGroup": "Potion",
+    "tags": [
+      "Potion",
+      "Price 1"
+    ],
+    "icon": "Icon_Potion_Cyan_3"
+  },
+  {
+    "slug": "delayed-healing-potion",
+    "name": "Delayed Healing Potion",
+    "badge": "Potion",
+    "subtitle": "Gold 1",
+    "summary": "In-game tooltip text is generated dynamically at runtime (no static description in client package).",
+    "filterGroup": "Potion",
+    "tags": [
+      "Potion",
+      "Price 1"
+    ],
+    "icon": "Icon_Potion_Red_3"
+  },
+  {
+    "slug": "leg-strength-potion",
+    "name": "Leg Strength Potion",
+    "badge": "Potion",
+    "subtitle": "Gold 1",
+    "summary": "In-game tooltip text is generated dynamically at runtime (no static description in client package).",
+    "filterGroup": "Potion",
+    "tags": [
+      "Potion",
+      "Price 1"
+    ],
+    "icon": "Icon_Potion_Cyan_3"
+  },
+  {
+    "slug": "lucky-dodge-potion",
+    "name": "Lucky Dodge Potion",
+    "badge": "Potion",
+    "subtitle": "Gold 1",
+    "summary": "In-game tooltip text is generated dynamically at runtime (no static description in client package).",
+    "filterGroup": "Potion",
+    "tags": [
+      "Potion",
+      "Price 1"
+    ],
+    "icon": "Icon_Potion_Yellow_3"
+  },
+  {
+    "slug": "electric-spark-potion",
+    "name": "Electric Spark Potion",
+    "badge": "Potion",
+    "subtitle": "Gold 1",
+    "summary": "In-game tooltip text is generated dynamically at runtime (no static description in client package).",
+    "filterGroup": "Potion",
+    "tags": [
+      "Potion",
+      "Price 1"
+    ],
+    "icon": "Icon_Potion_Cyan_1"
+  },
+  {
+    "slug": "lesser-extended-healing-potion",
+    "name": "Lesser Extended Healing Potion",
+    "badge": "Potion",
+    "subtitle": "Gold 1",
+    "summary": "In-game tooltip text is generated dynamically at runtime (no static description in client package).",
+    "filterGroup": "Potion",
+    "tags": [
+      "Potion",
+      "Price 1"
+    ],
+    "icon": "Icon_Potion_Red_1"
+  },
+  {
+    "slug": "extended-healing-potion",
+    "name": "Extended Healing Potion",
+    "badge": "Potion",
+    "subtitle": "Gold 1",
+    "summary": "In-game tooltip text is generated dynamically at runtime (no static description in client package).",
+    "filterGroup": "Potion",
+    "tags": [
+      "Potion",
+      "Price 1"
+    ],
+    "icon": "Icon_Potion_Red_1"
+  },
+  {
+    "slug": "greater-extended-healing-potion",
+    "name": "Greater Extended Healing Potion",
+    "badge": "Potion",
+    "subtitle": "Gold 1",
+    "summary": "In-game tooltip text is generated dynamically at runtime (no static description in client package).",
+    "filterGroup": "Potion",
+    "tags": [
+      "Potion",
+      "Price 1"
+    ],
+    "icon": "Icon_Potion_Red_2"
+  },
+  {
+    "slug": "holy-extended-healing-potion",
+    "name": "Holy Extended Healing Potion",
+    "badge": "Potion",
+    "subtitle": "Gold 1",
+    "summary": "In-game tooltip text is generated dynamically at runtime (no static description in client package).",
+    "filterGroup": "Potion",
+    "tags": [
+      "Potion",
+      "Price 1"
+    ],
+    "icon": "Icon_Potion_Red_3"
+  },
+  {
+    "slug": "iron-body-potion",
+    "name": "Iron Body Potion",
+    "badge": "Potion",
+    "subtitle": "Gold 1",
+    "summary": "In-game tooltip text is generated dynamically at runtime (no static description in client package).",
+    "filterGroup": "Potion",
+    "tags": [
+      "Potion",
+      "Price 1"
+    ],
+    "icon": "Icon_Potion_Cyan_3"
+  },
+  {
+    "slug": "thunder-curse-potion",
+    "name": "Thunder Curse Potion",
+    "badge": "Potion",
+    "subtitle": "Gold 1",
+    "summary": "In-game tooltip text is generated dynamically at runtime (no static description in client package).",
+    "filterGroup": "Potion",
+    "tags": [
+      "Potion",
+      "Price 1"
+    ],
+    "icon": "Icon_Potion_Cyan_2"
+  },
+  {
+    "slug": "vitality-potion",
+    "name": "Vitality Potion",
+    "badge": "Potion",
+    "subtitle": "Gold 1",
+    "summary": "In-game tooltip text is generated dynamically at runtime (no static description in client package).",
+    "filterGroup": "Potion",
+    "tags": [
+      "Potion",
+      "Price 1"
+    ],
+    "icon": "Icon_Potion_Green_1"
+  },
+  {
+    "slug": "greater-vitality-potion",
+    "name": "Greater Vitality Potion",
+    "badge": "Potion",
+    "subtitle": "Gold 1",
+    "summary": "In-game tooltip text is generated dynamically at runtime (no static description in client package).",
+    "filterGroup": "Potion",
+    "tags": [
+      "Potion",
+      "Price 1"
+    ],
+    "icon": "Icon_Potion_Green_2"
+  },
+  {
+    "slug": "weakness-potion",
+    "name": "Weakness Potion",
+    "badge": "Potion",
+    "subtitle": "Gold 1",
+    "summary": "In-game tooltip text is generated dynamically at runtime (no static description in client package).",
+    "filterGroup": "Potion",
+    "tags": [
+      "Potion",
+      "Price 1"
+    ],
+    "icon": "Icon_Potion_Green_1"
+  },
+  {
+    "slug": "greater-weakness-potion",
+    "name": "Greater Weakness Potion",
+    "badge": "Potion",
+    "subtitle": "Gold 1",
+    "summary": "In-game tooltip text is generated dynamically at runtime (no static description in client package).",
+    "filterGroup": "Potion",
+    "tags": [
+      "Potion",
+      "Price 1"
+    ],
+    "icon": "Icon_Potion_Green_2"
+  },
+  {
+    "slug": "slowness-potion",
+    "name": "Slowness Potion",
+    "badge": "Potion",
+    "subtitle": "Gold 1",
+    "summary": "In-game tooltip text is generated dynamically at runtime (no static description in client package).",
+    "filterGroup": "Potion",
+    "tags": [
+      "Potion",
+      "Price 1"
+    ],
+    "icon": "Icon_Potion_Cyan_1"
+  },
+  {
+    "slug": "greater-slowness-potion",
+    "name": "Greater Slowness Potion",
+    "badge": "Potion",
+    "subtitle": "Gold 1",
+    "summary": "In-game tooltip text is generated dynamically at runtime (no static description in client package).",
+    "filterGroup": "Potion",
+    "tags": [
+      "Potion",
+      "Price 1"
+    ],
+    "icon": "Icon_Potion_Cyan_2"
+  },
+  {
+    "slug": "lesser-mana-surge-potion",
+    "name": "Lesser Mana Surge Potion",
+    "badge": "Potion",
+    "subtitle": "Gold 1",
+    "summary": "In-game tooltip text is generated dynamically at runtime (no static description in client package).",
+    "filterGroup": "Potion",
+    "tags": [
+      "Potion",
+      "Price 1"
+    ],
+    "icon": "Icon_Potion_Blue_1"
+  },
+  {
+    "slug": "mana-surge-potion",
+    "name": "Mana Surge Potion",
+    "badge": "Potion",
+    "subtitle": "Gold 1",
+    "summary": "In-game tooltip text is generated dynamically at runtime (no static description in client package).",
+    "filterGroup": "Potion",
+    "tags": [
+      "Potion",
+      "Price 1"
+    ],
+    "icon": "Icon_Potion_Blue_2"
+  },
+  {
+    "slug": "greater-mana-surge-potion",
+    "name": "Greater Mana Surge Potion",
+    "badge": "Potion",
+    "subtitle": "Gold 1",
+    "summary": "In-game tooltip text is generated dynamically at runtime (no static description in client package).",
+    "filterGroup": "Potion",
+    "tags": [
+      "Potion",
+      "Price 1"
+    ],
+    "icon": "Icon_Potion_Blue_3"
+  },
+  {
+    "slug": "plentiful-mana-potion",
+    "name": "Plentiful Mana Potion",
+    "badge": "Potion",
+    "subtitle": "Gold 1",
+    "summary": "In-game tooltip text is generated dynamically at runtime (no static description in client package).",
+    "filterGroup": "Potion",
+    "tags": [
+      "Potion",
+      "Price 1"
+    ],
+    "icon": "Icon_Potion_Blue_1"
+  },
+  {
+    "slug": "greater-plentiful-mana-potion",
+    "name": "Greater Plentiful Mana Potion",
+    "badge": "Potion",
+    "subtitle": "Gold 1",
+    "summary": "In-game tooltip text is generated dynamically at runtime (no static description in client package).",
+    "filterGroup": "Potion",
+    "tags": [
+      "Potion",
+      "Price 1"
+    ],
+    "icon": "Icon_Potion_Blue_2"
+  },
+  {
+    "slug": "potion-of-art-explosion",
+    "name": "Potion of Art & Explosion!",
+    "badge": "Potion",
+    "subtitle": "Gold 1",
+    "summary": "In-game tooltip text is generated dynamically at runtime (no static description in client package).",
+    "filterGroup": "Potion",
+    "tags": [
+      "Potion",
+      "Price 1"
+    ],
+    "icon": "Icon_Potion_Red_4"
+  },
+  {
+    "slug": "electric-enchantment-potion",
+    "name": "Electric Enchantment Potion",
+    "badge": "Potion",
+    "subtitle": "Gold 1",
+    "summary": "In-game tooltip text is generated dynamically at runtime (no static description in client package).",
+    "filterGroup": "Potion",
+    "tags": [
+      "Potion",
+      "Price 1"
+    ],
+    "icon": "Icon_Potion_Cyan_2"
+  },
+  {
+    "slug": "fire-enchantment-potion",
+    "name": "Fire Enchantment Potion",
+    "badge": "Potion",
+    "subtitle": "Gold 1",
+    "summary": "In-game tooltip text is generated dynamically at runtime (no static description in client package).",
+    "filterGroup": "Potion",
+    "tags": [
+      "Potion",
+      "Price 1"
+    ],
+    "icon": "Icon_Potion_Red_2"
+  },
+  {
+    "slug": "ice-enchantment-potion",
+    "name": "Ice Enchantment Potion",
+    "badge": "Potion",
+    "subtitle": "Gold 1",
+    "summary": "In-game tooltip text is generated dynamically at runtime (no static description in client package).",
+    "filterGroup": "Potion",
+    "tags": [
+      "Potion",
+      "Price 1"
+    ],
+    "icon": "Icon_Potion_Blue_2"
+  },
+  {
+    "slug": "poison-enchantment-potion",
+    "name": "Poison Enchantment Potion",
+    "badge": "Potion",
+    "subtitle": "Gold 1",
+    "summary": "In-game tooltip text is generated dynamically at runtime (no static description in client package).",
+    "filterGroup": "Potion",
+    "tags": [
+      "Potion",
+      "Price 1"
+    ],
+    "icon": "Icon_Potion_Green_2"
+  },
+  {
+    "slug": "nairu-s-surge-potion",
+    "name": "Nairu's Surge Potion",
+    "badge": "Potion",
+    "subtitle": "Gold 1",
+    "summary": "In-game tooltip text is generated dynamically at runtime (no static description in client package).",
+    "filterGroup": "Potion",
+    "tags": [
+      "Potion",
+      "Price 1"
+    ],
+    "icon": "Icon_Potion_Blue_2"
+  },
+  {
+    "slug": "parati-s-surge-potion",
+    "name": "Parati's Surge Potion",
+    "badge": "Potion",
+    "subtitle": "Gold 1",
+    "summary": "In-game tooltip text is generated dynamically at runtime (no static description in client package).",
+    "filterGroup": "Potion",
+    "tags": [
+      "Potion",
+      "Price 1"
+    ],
+    "icon": "Icon_Potion_Green_2"
+  },
+  {
+    "slug": "akhil-s-surge-potion",
+    "name": "Akhil's Surge Potion",
+    "badge": "Potion",
+    "subtitle": "Gold 1",
+    "summary": "In-game tooltip text is generated dynamically at runtime (no static description in client package).",
+    "filterGroup": "Potion",
+    "tags": [
+      "Potion",
+      "Price 1"
+    ],
+    "icon": "Icon_Potion_Red_2"
+  },
+  {
+    "slug": "protection-potion",
+    "name": "Protection Potion",
+    "badge": "Potion",
+    "subtitle": "Gold 1",
+    "summary": "In-game tooltip text is generated dynamically at runtime (no static description in client package).",
+    "filterGroup": "Potion",
+    "tags": [
+      "Potion",
+      "Price 1"
+    ],
+    "icon": "Icon_Potion_Cyan_1"
+  },
+  {
+    "slug": "greater-protection-potion",
+    "name": "Greater Protection Potion",
+    "badge": "Potion",
+    "subtitle": "Gold 1",
+    "summary": "In-game tooltip text is generated dynamically at runtime (no static description in client package).",
+    "filterGroup": "Potion",
+    "tags": [
+      "Potion",
+      "Price 1"
+    ],
+    "icon": "Icon_Potion_Cyan_2"
+  },
+  {
+    "slug": "holy-protection-potion",
+    "name": "Holy Protection Potion",
+    "badge": "Potion",
+    "subtitle": "Gold 1",
+    "summary": "In-game tooltip text is generated dynamically at runtime (no static description in client package).",
+    "filterGroup": "Potion",
+    "tags": [
+      "Potion",
+      "Price 1"
+    ],
+    "icon": "Icon_Potion_Cyan_3"
+  },
+  {
+    "slug": "mana-destruction-potion",
+    "name": "Mana Destruction Potion",
+    "badge": "Potion",
+    "subtitle": "Gold 1",
+    "summary": "In-game tooltip text is generated dynamically at runtime (no static description in client package).",
+    "filterGroup": "Potion",
+    "tags": [
+      "Potion",
+      "Price 1"
+    ],
+    "icon": "Icon_Potion_Blue_3"
+  },
+  {
+    "slug": "giant-s-strength-potion",
+    "name": "Giant's Strength Potion",
+    "badge": "Potion",
+    "subtitle": "Gold 1",
+    "summary": "In-game tooltip text is generated dynamically at runtime (no static description in client package).",
+    "filterGroup": "Potion",
+    "tags": [
+      "Potion",
+      "Price 1"
+    ],
+    "icon": "Icon_Potion_Green_3"
+  },
+  {
+    "slug": "potion-of-the-strong",
+    "name": "Potion of the Strong",
+    "badge": "Potion",
+    "subtitle": "Gold 1",
+    "summary": "In-game tooltip text is generated dynamically at runtime (no static description in client package).",
+    "filterGroup": "Potion",
+    "tags": [
+      "Potion",
+      "Price 1"
+    ],
+    "icon": "Icon_Potion_Yellow_3"
+  }
+]

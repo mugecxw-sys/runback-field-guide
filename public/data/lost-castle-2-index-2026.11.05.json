@@ -1,0 +1,260 @@
+{
+  "game": "lost-castle-2",
+  "version": "2026.11.05",
+  "rawDataVersion": "2026-11-05-1433",
+  "extractedAt": "2026-12-09",
+  "enumsVerified": true,
+  "totalCategories": 15,
+  "totalEntries": 2769,
+  "groups": [
+    {
+      "id": "gear",
+      "label": "Combat & Gear"
+    },
+    {
+      "id": "items",
+      "label": "Treasures & Items"
+    },
+    {
+      "id": "bestiary",
+      "label": "Bestiary"
+    },
+    {
+      "id": "world",
+      "label": "World & Progression"
+    }
+  ],
+  "categories": [
+    {
+      "slug": "weapons",
+      "label": "Weapons",
+      "groupId": "gear",
+      "groupLabel": "Combat & Gear",
+      "description": "All 9 weapon classes with Lv.0–5 ATK scaling, verified sub-stats, rarity pools, damage types, and linked powers.",
+      "file": "lost-castle-2-weapons-2026.11.05.json",
+      "count": 349,
+      "totalCount": 349,
+      "iconCoverage": {
+        "withIcon": 349,
+        "total": 349
+      },
+      "filterLabel": "Weapon Class",
+      "sourceFilterLabel": "Rarity Pool"
+    },
+    {
+      "slug": "armors",
+      "label": "Armors",
+      "groupId": "gear",
+      "groupLabel": "Combat & Gear",
+      "description": "Light, Heavy, and Cloth armor sets with Lv.0–5 Max HP scaling, verified sub-stats, and linked powers.",
+      "file": "lost-castle-2-armors-2026.11.05.json",
+      "count": 122,
+      "totalCount": 122,
+      "iconCoverage": {
+        "withIcon": 122,
+        "total": 122
+      },
+      "filterLabel": "Armor Class",
+      "sourceFilterLabel": "Attributes"
+    },
+    {
+      "slug": "skills",
+      "label": "Skills",
+      "groupId": "gear",
+      "groupLabel": "Combat & Gear",
+      "description": "Active weapon and item skills with MP costs, charge counts, and raw attack-box hit multipliers.",
+      "file": "lost-castle-2-skills-2026.11.05.json",
+      "count": 401,
+      "totalCount": 401,
+      "iconCoverage": {
+        "withIcon": 399,
+        "total": 401
+      },
+      "filterLabel": "Weapon Class",
+      "sourceFilterLabel": "Skill Role"
+    },
+    {
+      "slug": "perks",
+      "label": "Weapon Perks",
+      "groupId": "gear",
+      "groupLabel": "Combat & Gear",
+      "description": "Weapon-specific perks across all 9 weapon classes with verified slot and rarity pools.",
+      "file": "lost-castle-2-perks-2026.11.05.json",
+      "count": 123,
+      "totalCount": 123,
+      "iconCoverage": {
+        "withIcon": 0,
+        "total": 123
+      },
+      "filterLabel": "Weapon Class",
+      "sourceFilterLabel": "Perk Type"
+    },
+    {
+      "slug": "treasures",
+      "label": "Treasures",
+      "groupId": "items",
+      "groupLabel": "Treasures & Items",
+      "description": "Passive treasures filterable by base tier and verified build synergy / rune tags (Fire, Ice, Electric, Crit, Summon, etc.).",
+      "file": "lost-castle-2-treasures-2026.11.05.json",
+      "count": 378,
+      "totalCount": 378,
+      "iconCoverage": {
+        "withIcon": 378,
+        "total": 378
+      },
+      "filterLabel": "Item Tier",
+      "sourceFilterLabel": "Build Synergy"
+    },
+    {
+      "slug": "active-items",
+      "label": "Active Items",
+      "groupId": "items",
+      "groupLabel": "Treasures & Items",
+      "description": "Usable Hunter Gear items with direct cross-links to their active skills.",
+      "file": "lost-castle-2-active-items-2026.11.05.json",
+      "count": 13,
+      "totalCount": 13,
+      "iconCoverage": {
+        "withIcon": 13,
+        "total": 13
+      }
+    },
+    {
+      "slug": "potions",
+      "label": "Potions & Consumables",
+      "groupId": "items",
+      "groupLabel": "Treasures & Items",
+      "description": "Elixirs, potions, and single-use consumables found across castle runs.",
+      "file": "lost-castle-2-potions-2026.11.05.json",
+      "count": 66,
+      "totalCount": 66,
+      "iconCoverage": {
+        "withIcon": 66,
+        "total": 66
+      },
+      "filterLabel": "Item Type"
+    },
+    {
+      "slug": "alchemy",
+      "label": "Alchemy Materials",
+      "groupId": "items",
+      "groupLabel": "Treasures & Items",
+      "description": "Alchemical ingredients grouped by socket count for Marquion’s crucible.",
+      "file": "lost-castle-2-alchemy-2026.11.05.json",
+      "count": 62,
+      "totalCount": 62,
+      "iconCoverage": {
+        "withIcon": 62,
+        "total": 62
+      },
+      "filterLabel": "Socket Count"
+    },
+    {
+      "slug": "inscriptions",
+      "label": "Soul Inscriptions",
+      "groupId": "items",
+      "groupLabel": "Treasures & Items",
+      "description": "Weapon-bound Soul Inscription relics for run-long combat specialization.",
+      "file": "lost-castle-2-inscriptions-2026.11.05.json",
+      "count": 27,
+      "totalCount": 27,
+      "iconCoverage": {
+        "withIcon": 27,
+        "total": 27
+      },
+      "filterLabel": "Weapon Class"
+    },
+    {
+      "slug": "valuables-and-shards",
+      "label": "Valuables & Shards",
+      "groupId": "items",
+      "groupLabel": "Treasures & Items",
+      "description": "Run utilities, backpack expansions, valuables, and collectible Memory Shards.",
+      "file": "lost-castle-2-valuables-and-shards-2026.11.05.json",
+      "count": 29,
+      "totalCount": 29,
+      "iconCoverage": {
+        "withIcon": 28,
+        "total": 29
+      },
+      "filterLabel": "Category"
+    },
+    {
+      "slug": "bosses",
+      "label": "Bosses",
+      "groupId": "bestiary",
+      "groupLabel": "Bestiary",
+      "description": "All localized boss encounters with base HP, ATK, DEF, Poise, and verified drop categories.",
+      "file": "lost-castle-2-bosses-2026.11.05.json",
+      "count": 63,
+      "totalCount": 63,
+      "iconCoverage": {
+        "withIcon": 60,
+        "total": 63
+      },
+      "filterLabel": "Encounter Tier",
+      "sourceFilterLabel": "Drop Category"
+    },
+    {
+      "slug": "monsters",
+      "label": "Monsters",
+      "groupId": "bestiary",
+      "groupLabel": "Bestiary",
+      "description": "Enemy bestiary grouped by biome and faction with base combat stats.",
+      "file": "lost-castle-2-monsters-2026.11.05.json",
+      "count": 145,
+      "totalCount": 145,
+      "iconCoverage": {
+        "withIcon": 144,
+        "total": 145
+      },
+      "filterLabel": "Biome / Faction"
+    },
+    {
+      "slug": "powers",
+      "label": "Powers & Statuses",
+      "groupId": "world",
+      "groupLabel": "World & Progression",
+      "description": "Player-facing buffs, debuffs, runes, curses, and equipment powers cross-referenced with gear.",
+      "file": "lost-castle-2-powers-2026.11.05.json",
+      "count": 683,
+      "totalCount": 683,
+      "iconCoverage": {
+        "withIcon": 115,
+        "total": 683
+      },
+      "filterLabel": "System",
+      "sourceFilterLabel": "Status Type"
+    },
+    {
+      "slug": "quests-and-achievements",
+      "label": "Quests & Achievements",
+      "groupId": "world",
+      "groupLabel": "World & Progression",
+      "description": "Achievements, Main Story quests, and Free Bounties.",
+      "file": "lost-castle-2-quests-and-achievements-2026.11.05.json",
+      "count": 146,
+      "totalCount": 146,
+      "iconCoverage": {
+        "withIcon": 86,
+        "total": 146
+      },
+      "filterLabel": "Task Type"
+    },
+    {
+      "slug": "camp-and-npcs",
+      "label": "Camp & NPCs",
+      "groupId": "world",
+      "groupLabel": "World & Progression",
+      "description": "Camp characters, permanent facility upgrades, and camp decorations.",
+      "file": "lost-castle-2-camp-and-npcs-2026.11.05.json",
+      "count": 162,
+      "totalCount": 162,
+      "iconCoverage": {
+        "withIcon": 128,
+        "total": 162
+      },
+      "filterLabel": "Type"
+    }
+  ]
+}

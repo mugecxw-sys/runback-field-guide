@@ -1,0 +1,6582 @@
+[
+  {
+    "slug": "electricity-collection-jar",
+    "name": "Electricity Collection Jar",
+    "badge": "Tier 3",
+    "subtitle": "Tier 3 · Electric / Mana · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 3",
+    "sources": [
+      "Electric",
+      "Mana"
+    ],
+    "tags": [
+      "Electric",
+      "Mana",
+      "Price 1"
+    ],
+    "icon": "Icon_PassiveProps_AbosorbElectricMachine"
+  },
+  {
+    "slug": "ancient-sword-hilt",
+    "name": "Ancient Sword Hilt",
+    "badge": "Tier 3",
+    "subtitle": "Tier 3 · Crit · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 3",
+    "sources": [
+      "Crit"
+    ],
+    "tags": [
+      "Crit",
+      "Price 1"
+    ],
+    "icon": "Icon_PassiveProps_AcientHandle"
+  },
+  {
+    "slug": "thunder-brooch",
+    "name": "Thunder Brooch",
+    "badge": "Tier 4",
+    "subtitle": "Tier 4 · Electric Flower / Electric · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 4",
+    "sources": [
+      "Electric Flower",
+      "Electric"
+    ],
+    "tags": [
+      "Electric Flower",
+      "Electric",
+      "Price 1"
+    ],
+    "icon": "Icon_PassiveProps_AddForceTimeStop"
+  },
+  {
+    "slug": "lightning-wristband",
+    "name": "Lightning Wristband",
+    "badge": "Tier 5",
+    "subtitle": "Tier 5 · Electric / Thunderbolt · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 5",
+    "sources": [
+      "Electric",
+      "Thunderbolt",
+      "Crit"
+    ],
+    "tags": [
+      "Electric",
+      "Thunderbolt",
+      "Crit",
+      "Price 1"
+    ],
+    "icon": "Icon_PassiveProps_LightningWristband"
+  },
+  {
+    "slug": "elemental-crown",
+    "name": "Elemental Crown",
+    "badge": "Tier 5",
+    "subtitle": "Tier 5 · Fire / Ice · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 5",
+    "sources": [
+      "Fire",
+      "Ice",
+      "Poison",
+      "Electric"
+    ],
+    "tags": [
+      "Fire",
+      "Ice",
+      "Poison",
+      "Price 1"
+    ],
+    "icon": "Icon_PassivePropsIcon_ElementCrown"
+  },
+  {
+    "slug": "rocky-sundial",
+    "name": "Rocky Sundial",
+    "badge": "Tier 4",
+    "subtitle": "Tier 4 · Rune Quake / Cyclical · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 4",
+    "sources": [
+      "Rune Quake",
+      "Cyclical",
+      "Poison Fog",
+      "Rune Bullet"
+    ],
+    "tags": [
+      "Rune Quake",
+      "Cyclical",
+      "Poison Fog",
+      "Price 1"
+    ],
+    "icon": "Icon_PassivePropsIcon_AllRuneQuakeByTime"
+  },
+  {
+    "slug": "pungent-leather-spaulder",
+    "name": "Pungent Leather Spaulder",
+    "badge": "Tier 3",
+    "subtitle": "Tier 3 · Poison / Cyclical · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 3",
+    "sources": [
+      "Poison",
+      "Cyclical"
+    ],
+    "tags": [
+      "Poison",
+      "Cyclical",
+      "Price 1"
+    ],
+    "icon": "Icon_PassivePropsIcon_StinkyLeatherShoulderPad"
+  },
+  {
+    "slug": "blight-tainted-hammer",
+    "name": "Blight-Tainted Hammer",
+    "badge": "Tier 3",
+    "subtitle": "Tier 3 · Poison / On-Kill · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 3",
+    "sources": [
+      "Poison",
+      "On-Kill"
+    ],
+    "tags": [
+      "Poison",
+      "On-Kill",
+      "Price 1"
+    ],
+    "icon": "Icon_PassivePropsIcon_MiasmaTaintedHandHammer"
+  },
+  {
+    "slug": "demon-siphoning-blade-oil",
+    "name": "Demon-Siphoning Blade Oil",
+    "badge": "Tier 4",
+    "subtitle": "Tier 4 · Direct Damage / Mana · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 4",
+    "sources": [
+      "Direct Damage",
+      "Mana"
+    ],
+    "tags": [
+      "Direct Damage",
+      "Mana",
+      "Price 1"
+    ],
+    "icon": "Icon_PassivePropsIcon_SuckingMagicKnifeOil"
+  },
+  {
+    "slug": "whetstone",
+    "name": "Whetstone",
+    "badge": "Tier 4",
+    "subtitle": "Tier 4 · Cyclical / Green Rune · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 4",
+    "sources": [
+      "Cyclical",
+      "Green Rune"
+    ],
+    "tags": [
+      "Cyclical",
+      "Green Rune",
+      "Price 1"
+    ],
+    "icon": "Icon_PassivePropsIcon_AtkUpByTime"
+  },
+  {
+    "slug": "akhil-s-red-axe",
+    "name": "Akhil's Red Axe",
+    "badge": "Tier 5",
+    "subtitle": "Tier 5 · Rune Break / Crit · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 5",
+    "sources": [
+      "Rune Break",
+      "Crit"
+    ],
+    "tags": [
+      "Rune Break",
+      "Crit",
+      "Price 1"
+    ],
+    "icon": "Icon_PassivePropsIcon_AxeOfAkhil"
+  },
+  {
+    "slug": "vengeful-thorn-seed",
+    "name": "Vengeful Thorn Seed",
+    "badge": "Tier 5",
+    "subtitle": "Tier 5 · On-Hit / Counter / Cyclical · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 5",
+    "sources": [
+      "On-Hit / Counter",
+      "Cyclical"
+    ],
+    "tags": [
+      "On-Hit / Counter",
+      "Cyclical",
+      "Price 1"
+    ],
+    "icon": "Icon_PassivePropsIcon_TheSeedOfThorns"
+  },
+  {
+    "slug": "bone-knuckle-guard",
+    "name": "Bone Knuckle Guard",
+    "badge": "Tier 2",
+    "subtitle": "Tier 2 · Throw · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 2",
+    "sources": [
+      "Throw"
+    ],
+    "tags": [
+      "Throw",
+      "Price 1"
+    ],
+    "icon": "Icon_PassiveProps_Fingerstall"
+  },
+  {
+    "slug": "cryovore-fur-gloves",
+    "name": "Cryovore Fur Gloves",
+    "badge": "Tier 3",
+    "subtitle": "Tier 3 · On-Hit / Counter / Rune Bullet · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 3",
+    "sources": [
+      "On-Hit / Counter",
+      "Rune Bullet"
+    ],
+    "tags": [
+      "On-Hit / Counter",
+      "Rune Bullet",
+      "Price 1"
+    ],
+    "icon": "Icon_PassivePropsIcon_BehitGetRuneBullet"
+  },
+  {
+    "slug": "berserker-armor",
+    "name": "Berserker Armor",
+    "badge": "Tier 4",
+    "subtitle": "Tier 4 · Direct Damage · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 4",
+    "sources": [
+      "Direct Damage"
+    ],
+    "tags": [
+      "Direct Damage",
+      "Price 1"
+    ],
+    "icon": "Icon_PassiveProps_BerserkerArmplates"
+  },
+  {
+    "slug": "icebound-wand",
+    "name": "Icebound Wand",
+    "badge": "Tier 5",
+    "subtitle": "Tier 5 · Ice / Rune Quake · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 5",
+    "sources": [
+      "Ice",
+      "Rune Quake",
+      "Shield",
+      "Cyclical"
+    ],
+    "tags": [
+      "Ice",
+      "Rune Quake",
+      "Shield",
+      "Price 1"
+    ],
+    "icon": "Icon_PassiveProps_Frozen_Wand"
+  },
+  {
+    "slug": "permafrost-orb",
+    "name": "Permafrost Orb",
+    "badge": "Tier 3",
+    "subtitle": "Tier 3 · Ice · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 3",
+    "sources": [
+      "Ice"
+    ],
+    "tags": [
+      "Ice",
+      "Price 1"
+    ],
+    "icon": "Icon_PassivePropsIcon_TheCrownOfIce_Lv2"
+  },
+  {
+    "slug": "small-black-powder-flask",
+    "name": "Small Black Powder Flask",
+    "badge": "Tier 2",
+    "subtitle": "Tier 2 · Fire · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 2",
+    "sources": [
+      "Fire"
+    ],
+    "tags": [
+      "Fire",
+      "Price 1"
+    ],
+    "icon": "Icon_PassivePropsIcon_BlackPowder_Lv1"
+  },
+  {
+    "slug": "black-powder-flask",
+    "name": "Black Powder Flask",
+    "badge": "Tier 3",
+    "subtitle": "Tier 3 · Fire · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 3",
+    "sources": [
+      "Fire"
+    ],
+    "tags": [
+      "Fire",
+      "Price 1"
+    ],
+    "icon": "Icon_PassivePropsIcon_BlackPowder_Lv2"
+  },
+  {
+    "slug": "large-black-powder-flask",
+    "name": "Large Black Powder Flask",
+    "badge": "Tier 4",
+    "subtitle": "Tier 4 · Fire · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 4",
+    "sources": [
+      "Fire"
+    ],
+    "tags": [
+      "Fire",
+      "Price 1"
+    ],
+    "icon": "Icon_PassivePropsIcon_BlackPowder_Lv3"
+  },
+  {
+    "slug": "large-black-powder-flask-2",
+    "name": "Large Black Powder Flask",
+    "badge": "Tier 4",
+    "subtitle": "Tier 4 · Fire · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 4",
+    "sources": [
+      "Fire"
+    ],
+    "tags": [
+      "Fire",
+      "Price 1"
+    ],
+    "icon": "Icon_PassivePropsIcon_BlackPowder_Lv3_1"
+  },
+  {
+    "slug": "overflowing-black-powder-flask",
+    "name": "Overflowing Black Powder Flask",
+    "badge": "Tier 5",
+    "subtitle": "Tier 5 · Fire · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 5",
+    "sources": [
+      "Fire"
+    ],
+    "tags": [
+      "Fire",
+      "Price 1"
+    ],
+    "icon": "Icon_PassivePropsIcon_BlackPowder_Lv3_12"
+  },
+  {
+    "slug": "large-black-powder-flask-3",
+    "name": "Large Black Powder Flask",
+    "badge": "Tier 4",
+    "subtitle": "Tier 4 · Fire · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 4",
+    "sources": [
+      "Fire"
+    ],
+    "tags": [
+      "Fire",
+      "Price 1"
+    ],
+    "icon": "Icon_PassivePropsIcon_BlackPowder_Lv3_2"
+  },
+  {
+    "slug": "endless-gold-bag",
+    "name": "Endless Gold Bag",
+    "badge": "Tier 4",
+    "subtitle": "Tier 4 · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 4",
+    "sources": [
+      "General"
+    ],
+    "tags": [
+      "Price 1"
+    ],
+    "icon": "Icon_PassiveProps_BloodCollectionBottle"
+  },
+  {
+    "slug": "nairu-s-ring",
+    "name": "Nairu's Ring",
+    "badge": "Tier 4",
+    "subtitle": "Tier 4 · Rune Bullet · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 4",
+    "sources": [
+      "Rune Bullet"
+    ],
+    "tags": [
+      "Rune Bullet",
+      "Price 1"
+    ],
+    "icon": "Icon_PassivePropsIcon_BlueRuneRing"
+  },
+  {
+    "slug": "scepter-of-nairu",
+    "name": "Scepter of Nairu",
+    "badge": "Tier 5",
+    "subtitle": "Tier 5 · Rune Bullet / Rune Quake · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 5",
+    "sources": [
+      "Rune Bullet",
+      "Rune Quake",
+      "Weapon Skill"
+    ],
+    "tags": [
+      "Rune Bullet",
+      "Rune Quake",
+      "Weapon Skill",
+      "Price 1"
+    ],
+    "icon": "Icon_PassivePropsIcon_BlueRuneStaff"
+  },
+  {
+    "slug": "blue-patterned-rapier",
+    "name": "Blue-Patterned Rapier",
+    "badge": "Tier 4",
+    "subtitle": "Tier 4 · Crit / Electric · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 4",
+    "sources": [
+      "Crit",
+      "Electric",
+      "Thunderbolt"
+    ],
+    "tags": [
+      "Crit",
+      "Electric",
+      "Thunderbolt",
+      "Price 1"
+    ],
+    "icon": "Icon_PassivePropsIcon_BlueveinedRapier"
+  },
+  {
+    "slug": "exotic-beast-skull",
+    "name": "Exotic Beast Skull",
+    "badge": "Tier 4",
+    "subtitle": "Tier 4 · On-Hit / Counter / Rune Quake · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 4",
+    "sources": [
+      "On-Hit / Counter",
+      "Rune Quake"
+    ],
+    "tags": [
+      "On-Hit / Counter",
+      "Rune Quake",
+      "Price 1"
+    ],
+    "icon": "Icon_PassiveProps_AcientAmulet"
+  },
+  {
+    "slug": "trial-hourglass",
+    "name": "Trial Hourglass",
+    "badge": "Tier 5",
+    "subtitle": "Tier 5 · Rune Break / Cyclical · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 5",
+    "sources": [
+      "Rune Break",
+      "Cyclical",
+      "Electric",
+      "Fire",
+      "Crit",
+      "Poison",
+      "Ice"
+    ],
+    "tags": [
+      "Rune Break",
+      "Cyclical",
+      "Electric",
+      "Price 1"
+    ],
+    "icon": "Icon_PassiveProps_BootsOfSwiftness"
+  },
+  {
+    "slug": "chaos-rune-orb",
+    "name": "Chaos Rune Orb",
+    "badge": "Tier 5",
+    "subtitle": "Tier 5 · Rune Break / Rune Quake · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 5",
+    "sources": [
+      "Rune Break",
+      "Rune Quake",
+      "Rune Bullet"
+    ],
+    "tags": [
+      "Rune Break",
+      "Rune Quake",
+      "Rune Bullet",
+      "Price 1"
+    ],
+    "icon": "Icon_PassivePropsIcon_TheVoidPearl"
+  },
+  {
+    "slug": "rune-bullet-amplifier",
+    "name": "Rune Bullet Amplifier",
+    "badge": "Tier 4",
+    "subtitle": "Tier 4 · Rune Bullet · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 4",
+    "sources": [
+      "Rune Bullet"
+    ],
+    "tags": [
+      "Rune Bullet",
+      "Price 1"
+    ],
+    "icon": "Icon_PassiveProps_MagicAmplifier"
+  },
+  {
+    "slug": "antique-beak-mask",
+    "name": "Antique Beak Mask",
+    "badge": "Tier 5",
+    "subtitle": "Tier 5 · Poison / Fire · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 5",
+    "sources": [
+      "Poison",
+      "Fire",
+      "Poison Fog",
+      "Cyclical"
+    ],
+    "tags": [
+      "Poison",
+      "Fire",
+      "Poison Fog",
+      "Price 1"
+    ],
+    "icon": "Icon_PassiveProps_Old_Bird_beak"
+  },
+  {
+    "slug": "eerie-glasses",
+    "name": "Eerie Glasses",
+    "badge": "Tier 5",
+    "subtitle": "Tier 5 · Crit / Thunderbolt · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 5",
+    "sources": [
+      "Crit",
+      "Thunderbolt"
+    ],
+    "tags": [
+      "Crit",
+      "Thunderbolt",
+      "Price 1"
+    ],
+    "icon": "Icon_PassiveProps_BrokenGlasses"
+  },
+  {
+    "slug": "thunderous-ring",
+    "name": "Thunderous Ring",
+    "badge": "Tier 3",
+    "subtitle": "Tier 3 · Electric / Thunderbolt · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 3",
+    "sources": [
+      "Electric",
+      "Thunderbolt",
+      "Crit"
+    ],
+    "tags": [
+      "Electric",
+      "Thunderbolt",
+      "Crit",
+      "Price 1"
+    ],
+    "icon": "Icon_PassiveProps_BrokenRing"
+  },
+  {
+    "slug": "seal-of-nairu",
+    "name": "Seal of Nairu",
+    "badge": "Tier 5",
+    "subtitle": "Tier 5 · Rune Bullet / Mana · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 5",
+    "sources": [
+      "Rune Bullet",
+      "Mana"
+    ],
+    "tags": [
+      "Rune Bullet",
+      "Mana",
+      "Price 1"
+    ],
+    "icon": "Icon_PassiveProps_SealofNairu"
+  },
+  {
+    "slug": "hilal-s-gem-sword",
+    "name": "Hilal's Gem Sword",
+    "badge": "Tier 4",
+    "subtitle": "Tier 4 · Rune Bullet · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 4",
+    "sources": [
+      "Rune Bullet"
+    ],
+    "tags": [
+      "Rune Bullet",
+      "Price 1"
+    ],
+    "icon": "Icon_PassiveProps_GemSword"
+  },
+  {
+    "slug": "cloth-armor-manual",
+    "name": "Cloth Armor Manual",
+    "badge": "Tier 3",
+    "subtitle": "Tier 3 · Blue Rune · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 3",
+    "sources": [
+      "Blue Rune"
+    ],
+    "tags": [
+      "Blue Rune",
+      "Price 1"
+    ],
+    "icon": "Icon_PassiveProps_ClothArmorStrength"
+  },
+  {
+    "slug": "blue-rune-stone",
+    "name": "Blue Rune Stone",
+    "badge": "Tier 1",
+    "subtitle": "Tier 1 · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 1",
+    "sources": [
+      "General"
+    ],
+    "tags": [
+      "Price 1"
+    ],
+    "icon": "Icon_Power_blue"
+  },
+  {
+    "slug": "green-rune-stone",
+    "name": "Green Rune Stone",
+    "badge": "Tier 1",
+    "subtitle": "Tier 1 · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 1",
+    "sources": [
+      "General"
+    ],
+    "tags": [
+      "Price 1"
+    ],
+    "icon": "Icon_Power_Green"
+  },
+  {
+    "slug": "red-rune-stone",
+    "name": "Red Rune Stone",
+    "badge": "Tier 1",
+    "subtitle": "Tier 1 · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 1",
+    "sources": [
+      "General"
+    ],
+    "tags": [
+      "Price 1"
+    ],
+    "icon": "Icon_Power_Red"
+  },
+  {
+    "slug": "chaos-rune-stone",
+    "name": "Chaos Rune Stone",
+    "badge": "Tier 1",
+    "subtitle": "Tier 1 · Gold 1",
+    "summary": "Upon being picked up, a Chaos Rune Stone will transform into one of the following at the Treasure Hunter’s request: ·Red Rune Stone: +1. ·Green Rune Stone: +1. ·Blue Rune Stone: +1. Rune Stones automatically stack and have no weight.",
+    "filterGroup": "Tier 1",
+    "sources": [
+      "General"
+    ],
+    "tags": [
+      "Price 1"
+    ],
+    "icon": "Icon_Power_All"
+  },
+  {
+    "slug": "ivilia-s-torrent-lantern",
+    "name": "Ivilia's Torrent Lantern",
+    "badge": "Tier 5",
+    "subtitle": "Tier 5 · Rune Quake / Summon · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 5",
+    "sources": [
+      "Rune Quake",
+      "Summon"
+    ],
+    "tags": [
+      "Rune Quake",
+      "Summon",
+      "Price 1"
+    ],
+    "icon": "Icon_PassiveProps_Shocklamp"
+  },
+  {
+    "slug": "ivilia-s-golden-egg",
+    "name": "Ivilia's Golden Egg",
+    "badge": "Tier 4",
+    "subtitle": "Tier 4 · Summon · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 4",
+    "sources": [
+      "Summon"
+    ],
+    "tags": [
+      "Summon",
+      "Price 1"
+    ],
+    "icon": "Icon_PassiveProps_GoldenEgg"
+  },
+  {
+    "slug": "wandering-soul-contract",
+    "name": "Wandering Soul Contract",
+    "badge": "Tier 3",
+    "subtitle": "Tier 3 · Summon · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 3",
+    "sources": [
+      "Summon"
+    ],
+    "tags": [
+      "Summon",
+      "Price 1"
+    ],
+    "icon": "Icon_PassiveProps_ContractOfSoulSoldier"
+  },
+  {
+    "slug": "stray-boar-contract",
+    "name": "Stray Boar Contract",
+    "badge": "Tier 4",
+    "subtitle": "Tier 4 · Summon / Throw · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 4",
+    "sources": [
+      "Summon",
+      "Throw"
+    ],
+    "tags": [
+      "Summon",
+      "Throw",
+      "Price 1"
+    ],
+    "icon": "Icon_PassiveProps_BoarCall"
+  },
+  {
+    "slug": "demon-soldier-contract",
+    "name": "Demon Soldier Contract",
+    "badge": "Tier 3",
+    "subtitle": "Tier 3 · Summon · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 3",
+    "sources": [
+      "Summon"
+    ],
+    "tags": [
+      "Summon",
+      "Price 1"
+    ],
+    "icon": "Icon_PassiveProps_ContractOfDemonSoldier"
+  },
+  {
+    "slug": "rusty-treasured-blade",
+    "name": "Rusty Treasured Blade",
+    "badge": "Tier 4",
+    "subtitle": "Tier 4 · Crit / Poison · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 4",
+    "sources": [
+      "Crit",
+      "Poison"
+    ],
+    "tags": [
+      "Crit",
+      "Poison",
+      "Price 1"
+    ],
+    "icon": "Icon_PassivePropsIcon_RustyTreasureKnife"
+  },
+  {
+    "slug": "ruin-demon-spike",
+    "name": "Ruin Demon Spike",
+    "badge": "Tier 4",
+    "subtitle": "Tier 4 · Crit · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 4",
+    "sources": [
+      "Crit"
+    ],
+    "tags": [
+      "Crit",
+      "Price 1"
+    ],
+    "icon": "Icon_PassivePropsIcon_DestroyingTheMagicCone"
+  },
+  {
+    "slug": "meteor-shard",
+    "name": "Meteor Shard",
+    "badge": "Tier 3",
+    "subtitle": "Tier 3 · Crit / Mana · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 3",
+    "sources": [
+      "Crit",
+      "Mana"
+    ],
+    "tags": [
+      "Crit",
+      "Mana",
+      "Price 1"
+    ],
+    "icon": "Icon_PassivePropsIcon_MeteorFragments"
+  },
+  {
+    "slug": "brutal-punch-badge",
+    "name": "Brutal Punch Badge",
+    "badge": "Tier 4",
+    "subtitle": "Tier 4 · Crit · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 4",
+    "sources": [
+      "Crit"
+    ],
+    "tags": [
+      "Crit",
+      "Price 1"
+    ],
+    "icon": "Icon_PassivePropsIcon_DestroyTheHeavyFistBadge"
+  },
+  {
+    "slug": "mana-conversion-talisman",
+    "name": "Mana Conversion Talisman",
+    "badge": "Tier 3",
+    "subtitle": "Tier 3 · On-Hit / Counter / Mana · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 3",
+    "sources": [
+      "On-Hit / Counter",
+      "Mana"
+    ],
+    "tags": [
+      "On-Hit / Counter",
+      "Mana",
+      "Price 1"
+    ],
+    "icon": "Icon_PassiveProps_CritDmgUp"
+  },
+  {
+    "slug": "venom-pendant",
+    "name": "Venom Pendant",
+    "badge": "Tier 4",
+    "subtitle": "Tier 4 · Poison / Poison Fog · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 4",
+    "sources": [
+      "Poison",
+      "Poison Fog",
+      "Throw",
+      "Fire",
+      "Cyclical"
+    ],
+    "tags": [
+      "Poison",
+      "Poison Fog",
+      "Throw",
+      "Price 1"
+    ],
+    "icon": "Icon_PassiveProps_CritUp"
+  },
+  {
+    "slug": "silvery-mint-leaf",
+    "name": "Silvery Mint Leaf",
+    "badge": "Tier 4",
+    "subtitle": "Tier 4 · Ice · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 4",
+    "sources": [
+      "Ice"
+    ],
+    "tags": [
+      "Ice",
+      "Price 1"
+    ],
+    "icon": "Icon_PassiveProps_SilverWhiteMintLeaves"
+  },
+  {
+    "slug": "north-wind-horn",
+    "name": "North Wind Horn",
+    "badge": "Tier 4",
+    "subtitle": "Tier 4 · Ice / Green Rune · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 4",
+    "sources": [
+      "Ice",
+      "Green Rune",
+      "Blue Rune"
+    ],
+    "tags": [
+      "Ice",
+      "Green Rune",
+      "Blue Rune",
+      "Price 1"
+    ],
+    "icon": "Icon_PassiveProps_NorthWindHorn"
+  },
+  {
+    "slug": "cursed-rune-shield",
+    "name": "Cursed Rune Shield",
+    "badge": "Tier 4",
+    "subtitle": "Tier 4 · Rune Quake · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 4",
+    "sources": [
+      "Rune Quake"
+    ],
+    "tags": [
+      "Rune Quake",
+      "Price 1"
+    ],
+    "icon": "Icon_PassiveProps_CurseParathiShield"
+  },
+  {
+    "slug": "apocalyptic-wedge",
+    "name": "Apocalyptic Wedge",
+    "badge": "Tier 4",
+    "subtitle": "Tier 4 · Throw · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 4",
+    "sources": [
+      "Throw"
+    ],
+    "tags": [
+      "Throw",
+      "Price 1"
+    ],
+    "icon": "Icon_PassivePropsIcon_Curse_RuneBladeSheath"
+  },
+  {
+    "slug": "blunted-horn-of-the-malbeast",
+    "name": "Blunted Horn of the Malbeast",
+    "badge": "Tier 4",
+    "subtitle": "Tier 4 · Green Rune / Survival · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 4",
+    "sources": [
+      "Green Rune",
+      "Survival"
+    ],
+    "tags": [
+      "Green Rune",
+      "Survival",
+      "Price 1"
+    ],
+    "icon": "Icon_PassiveProps_EvilBeastObtuseAngle"
+  },
+  {
+    "slug": "cursed-magic-crystal",
+    "name": "Cursed Magic Crystal",
+    "badge": "Tier 4",
+    "subtitle": "Tier 4 · Mana · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 4",
+    "sources": [
+      "Mana"
+    ],
+    "tags": [
+      "Mana",
+      "Price 1"
+    ],
+    "icon": "Icon_PassiveProps_CurseMagicCrystal"
+  },
+  {
+    "slug": "claw-of-annihilation",
+    "name": "Claw of Annihilation",
+    "badge": "Tier 4",
+    "subtitle": "Tier 4 · Throw · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 4",
+    "sources": [
+      "Throw"
+    ],
+    "tags": [
+      "Throw",
+      "Price 1"
+    ],
+    "icon": "Icon_PassiveProps_AnnihilationClaw"
+  },
+  {
+    "slug": "cursed-crystal-flask",
+    "name": "Cursed Crystal Flask",
+    "badge": "Tier 4",
+    "subtitle": "Tier 4 · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 4",
+    "sources": [
+      "General"
+    ],
+    "tags": [
+      "Price 1"
+    ],
+    "icon": "Icon_PassiveProps_CurseCrystalBottle"
+  },
+  {
+    "slug": "cursed-spellbook",
+    "name": "Cursed Spellbook",
+    "badge": "Tier 4",
+    "subtitle": "Tier 4 · Rune Bullet · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 4",
+    "sources": [
+      "Rune Bullet"
+    ],
+    "tags": [
+      "Rune Bullet",
+      "Price 1"
+    ],
+    "icon": "Icon_PassiveProps_CurseMagicBook"
+  },
+  {
+    "slug": "fallen-mage-s-cloak",
+    "name": "Fallen Mage's Cloak",
+    "badge": "Tier 4",
+    "subtitle": "Tier 4 · Fire / Poison · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 4",
+    "sources": [
+      "Fire",
+      "Poison",
+      "Electric",
+      "Ice",
+      "On-Kill"
+    ],
+    "tags": [
+      "Fire",
+      "Poison",
+      "Electric",
+      "Price 1"
+    ],
+    "icon": "Icon_PassivePropsIcon_Curse_Enforcer_Cape"
+  },
+  {
+    "slug": "fallen-dragon-s-heart",
+    "name": "Fallen Dragon's Heart",
+    "badge": "Tier 4",
+    "subtitle": "Tier 4 · Fire / Flame Ring · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 4",
+    "sources": [
+      "Fire",
+      "Flame Ring"
+    ],
+    "tags": [
+      "Fire",
+      "Flame Ring",
+      "Price 1"
+    ],
+    "icon": "Icon_PassiveProps_HeartOfFallenFlamDragon"
+  },
+  {
+    "slug": "forbidden-parchment",
+    "name": "Forbidden Parchment",
+    "badge": "Tier 4",
+    "subtitle": "Tier 4 · Mana · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 4",
+    "sources": [
+      "Mana"
+    ],
+    "tags": [
+      "Mana",
+      "Price 1"
+    ],
+    "icon": "Icon_PassiveProps_ProhibitedCurseSheepskin"
+  },
+  {
+    "slug": "vessel-of-avarice",
+    "name": "Vessel of Avarice",
+    "badge": "Tier 4",
+    "subtitle": "Tier 4 · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 4",
+    "sources": [
+      "General"
+    ],
+    "tags": [
+      "Price 1"
+    ],
+    "icon": "Icon_PassivePropsIcon_Curse_FourLeafClover"
+  },
+  {
+    "slug": "glacial-corrupted-blade",
+    "name": "Glacial Corrupted Blade",
+    "badge": "Tier 4",
+    "subtitle": "Tier 4 · Ice / Shield · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 4",
+    "sources": [
+      "Ice",
+      "Shield",
+      "Survival"
+    ],
+    "tags": [
+      "Ice",
+      "Shield",
+      "Survival",
+      "Price 1"
+    ],
+    "icon": "Icon_PassiveProps_ColdIceEvilBlade"
+  },
+  {
+    "slug": "chaos-cocoon",
+    "name": "Chaos Cocoon",
+    "badge": "Tier 4",
+    "subtitle": "Tier 4 · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 4",
+    "sources": [
+      "General"
+    ],
+    "tags": [
+      "Price 1"
+    ],
+    "icon": "Icon_PassivePropsIcon_Curse_TheCocoonOfChaos"
+  },
+  {
+    "slug": "bloodstained-champion-s-belt",
+    "name": "Bloodstained Champion's Belt",
+    "badge": "Tier 4",
+    "subtitle": "Tier 4 · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 4",
+    "sources": [
+      "General"
+    ],
+    "tags": [
+      "Price 1"
+    ],
+    "icon": "Icon_PassiveProps_BloodstainedChampionBelt"
+  },
+  {
+    "slug": "cursed-coin",
+    "name": "Cursed Coin",
+    "badge": "Tier 4",
+    "subtitle": "Tier 4 · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 4",
+    "sources": [
+      "General"
+    ],
+    "tags": [
+      "Price 1"
+    ],
+    "icon": "Icon_PassiveProps_CurseCoin"
+  },
+  {
+    "slug": "cursed-mica-shield",
+    "name": "Cursed Mica Shield",
+    "badge": "Tier 4",
+    "subtitle": "Tier 4 · Survival · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 4",
+    "sources": [
+      "Survival"
+    ],
+    "tags": [
+      "Survival",
+      "Price 1"
+    ],
+    "icon": "Icon_PassiveProps_CurseMicaShield"
+  },
+  {
+    "slug": "broken-demon-blade",
+    "name": "Broken Demon Blade",
+    "badge": "Tier 4",
+    "subtitle": "Tier 4 · On-Hit / Counter / Direct Damage · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 4",
+    "sources": [
+      "On-Hit / Counter",
+      "Direct Damage"
+    ],
+    "tags": [
+      "On-Hit / Counter",
+      "Direct Damage",
+      "Price 1"
+    ],
+    "icon": "Icon_PassiveProps_BrokenDemonSword"
+  },
+  {
+    "slug": "cursed-evil-box",
+    "name": "Cursed Evil Box",
+    "badge": "Tier 4",
+    "subtitle": "Tier 4 · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 4",
+    "sources": [
+      "General"
+    ],
+    "tags": [
+      "Price 1"
+    ],
+    "icon": "Icon_PassivePropsIcon_Curse_TheCursedbox"
+  },
+  {
+    "slug": "cursed-pocket-watch",
+    "name": "Cursed Pocket Watch",
+    "badge": "Tier 4",
+    "subtitle": "Tier 4 · Mana / Cyclical · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 4",
+    "sources": [
+      "Mana",
+      "Cyclical"
+    ],
+    "tags": [
+      "Mana",
+      "Cyclical",
+      "Price 1"
+    ],
+    "icon": "Icon_PassiveProps_CursePocketWatch"
+  },
+  {
+    "slug": "corroded-cryovore-s-ivory",
+    "name": "Corroded Cryovore's Ivory",
+    "badge": "Tier 4",
+    "subtitle": "Tier 4 · On-Hit / Counter / Survival · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 4",
+    "sources": [
+      "On-Hit / Counter",
+      "Survival"
+    ],
+    "tags": [
+      "On-Hit / Counter",
+      "Survival",
+      "Price 1"
+    ],
+    "icon": "Icon_PassivePropsIcon_Curse_CryovoresIvory"
+  },
+  {
+    "slug": "cursed-rusty-blade",
+    "name": "Cursed Rusty Blade",
+    "badge": "Tier 4",
+    "subtitle": "Tier 4 · Rune Break · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 4",
+    "sources": [
+      "Rune Break"
+    ],
+    "tags": [
+      "Rune Break",
+      "Price 1"
+    ],
+    "icon": "Icon_PassiveProps_CurseRustBlade"
+  },
+  {
+    "slug": "evil-spirit-binding-bottle",
+    "name": "Evil Spirit-Binding Bottle",
+    "badge": "Tier 4",
+    "subtitle": "Tier 4 · Survival · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 4",
+    "sources": [
+      "Survival"
+    ],
+    "tags": [
+      "Survival",
+      "Price 1"
+    ],
+    "icon": "Icon_PassiveProps_EvilSpiritBottle"
+  },
+  {
+    "slug": "evil-soul-collecting-bottle",
+    "name": "Evil Soul-Collecting Bottle",
+    "badge": "Tier 4",
+    "subtitle": "Tier 4 · Survival / On-Kill · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 4",
+    "sources": [
+      "Survival",
+      "On-Kill"
+    ],
+    "tags": [
+      "Survival",
+      "On-Kill",
+      "Price 1"
+    ],
+    "icon": "Icon_PassiveProps_EvilSoulBottle"
+  },
+  {
+    "slug": "soul-siphoning-wedge",
+    "name": "Soul-Siphoning Wedge",
+    "badge": "Tier 4",
+    "subtitle": "Tier 4 · Crit / Direct Damage · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 4",
+    "sources": [
+      "Crit",
+      "Direct Damage"
+    ],
+    "tags": [
+      "Crit",
+      "Direct Damage",
+      "Price 1"
+    ],
+    "icon": "Icon_PassiveProps_SoulNail"
+  },
+  {
+    "slug": "butcher-s-hook",
+    "name": "Butcher's Hook",
+    "badge": "Tier 4",
+    "subtitle": "Tier 4 · Summon · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 4",
+    "sources": [
+      "Summon"
+    ],
+    "tags": [
+      "Summon",
+      "Price 1"
+    ],
+    "icon": "Icon_PassivePropsIcon_Curse_Butcher_Hook"
+  },
+  {
+    "slug": "ivilia-s-inspiring-gem",
+    "name": "Ivilia's Inspiring Gem",
+    "badge": "Tier 4",
+    "subtitle": "Tier 4 · Summon / Cyclical · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 4",
+    "sources": [
+      "Summon",
+      "Cyclical"
+    ],
+    "tags": [
+      "Summon",
+      "Cyclical",
+      "Price 1"
+    ],
+    "icon": "Icon_PassivePropsIcon_CyclicalSummonAtkUp"
+  },
+  {
+    "slug": "broken-ethereal-blade",
+    "name": "Broken Ethereal Blade",
+    "badge": "Tier 3",
+    "subtitle": "Tier 3 · Rune Break · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 3",
+    "sources": [
+      "Rune Break"
+    ],
+    "tags": [
+      "Rune Break",
+      "Price 1"
+    ],
+    "icon": "Icon_PassivePropsIcon_DaggerOfAkhil"
+  },
+  {
+    "slug": "shield-charger",
+    "name": "Shield Charger",
+    "badge": "Tier 4",
+    "subtitle": "Tier 4 · Survival / Green Rune · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 4",
+    "sources": [
+      "Survival",
+      "Green Rune"
+    ],
+    "tags": [
+      "Survival",
+      "Green Rune",
+      "Price 1"
+    ],
+    "icon": "Icon_PassivePropsIcon_DamageReducePerRoom"
+  },
+  {
+    "slug": "hunter-s-mark",
+    "name": "Hunter's Mark",
+    "badge": "Tier 4",
+    "subtitle": "Tier 4 · Rune Break · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 4",
+    "sources": [
+      "Rune Break"
+    ],
+    "tags": [
+      "Rune Break",
+      "Price 1"
+    ],
+    "icon": "Icon_PassiveProps_DemonHand"
+  },
+  {
+    "slug": "corrupted-bracers",
+    "name": "Corrupted Bracers",
+    "badge": "Tier 4",
+    "subtitle": "Tier 4 · Rune Break / On-Kill · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 4",
+    "sources": [
+      "Rune Break",
+      "On-Kill"
+    ],
+    "tags": [
+      "Rune Break",
+      "On-Kill",
+      "Price 1"
+    ],
+    "icon": "Icon_PassiveProps_DemonWristband"
+  },
+  {
+    "slug": "coin-of-destiny",
+    "name": "Coin of Destiny",
+    "badge": "Tier 4",
+    "subtitle": "Tier 4 · Direct Damage · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 4",
+    "sources": [
+      "Direct Damage"
+    ],
+    "tags": [
+      "Direct Damage",
+      "Price 1"
+    ],
+    "icon": "Icon_PassiveProps_DestinyCoin"
+  },
+  {
+    "slug": "detonation-reagent",
+    "name": "Detonation Reagent",
+    "badge": "Tier 3",
+    "subtitle": "Tier 3 · Fire / On-Kill · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 3",
+    "sources": [
+      "Fire",
+      "On-Kill",
+      "Fireball",
+      "Poison Fog"
+    ],
+    "tags": [
+      "Fire",
+      "On-Kill",
+      "Fireball",
+      "Price 1"
+    ],
+    "icon": "Icon_PassivePropsIcon_DetonationAgent"
+  },
+  {
+    "slug": "corrupted-tome",
+    "name": "Corrupted Tome",
+    "badge": "Tier 4",
+    "subtitle": "Tier 4 · Summon / Rune Quake · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 4",
+    "sources": [
+      "Summon",
+      "Rune Quake",
+      "Mana"
+    ],
+    "tags": [
+      "Summon",
+      "Rune Quake",
+      "Mana",
+      "Price 1"
+    ],
+    "icon": "Icon_PassiveProps_DevilBible"
+  },
+  {
+    "slug": "devouring-fang",
+    "name": "Devouring Fang",
+    "badge": "Tier 5",
+    "subtitle": "Tier 5 · On-Kill · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 5",
+    "sources": [
+      "On-Kill"
+    ],
+    "tags": [
+      "On-Kill",
+      "Price 1"
+    ],
+    "icon": "Icon_PassiveProps_DevouringTeeth"
+  },
+  {
+    "slug": "brawler-belt",
+    "name": "Brawler Belt",
+    "badge": "Tier 3",
+    "subtitle": "Tier 3 · Direct Damage · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 3",
+    "sources": [
+      "Direct Damage"
+    ],
+    "tags": [
+      "Direct Damage",
+      "Price 1"
+    ],
+    "icon": "Icon_PassivePropsIcon_BoxerBelt"
+  },
+  {
+    "slug": "broken-blade-shard",
+    "name": "Broken Blade Shard",
+    "badge": "Tier 2",
+    "subtitle": "Tier 2 · Direct Damage · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 2",
+    "sources": [
+      "Direct Damage"
+    ],
+    "tags": [
+      "Direct Damage",
+      "Price 1"
+    ],
+    "icon": "Icon_PassivePropsIcon_SwordOfTheBrave_Lv1"
+  },
+  {
+    "slug": "ornate-hilt",
+    "name": "Ornate Hilt",
+    "badge": "Tier 3",
+    "subtitle": "Tier 3 · Direct Damage · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 3",
+    "sources": [
+      "Direct Damage"
+    ],
+    "tags": [
+      "Direct Damage",
+      "Price 1"
+    ],
+    "icon": "Icon_PassivePropsIcon_SwordOfTheBrave_Lv3"
+  },
+  {
+    "slug": "sheath-of-valor",
+    "name": "Sheath of Valor",
+    "badge": "Tier 4",
+    "subtitle": "Tier 4 · Direct Damage · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 4",
+    "sources": [
+      "Direct Damage"
+    ],
+    "tags": [
+      "Direct Damage",
+      "Price 1"
+    ],
+    "icon": "Icon_PassivePropsIcon_SwordOfTheBrave_Lv2"
+  },
+  {
+    "slug": "cracked-hero-sword",
+    "name": "Cracked Hero Sword",
+    "badge": "Tier 4",
+    "subtitle": "Tier 4 · Direct Damage · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 4",
+    "sources": [
+      "Direct Damage"
+    ],
+    "tags": [
+      "Direct Damage",
+      "Price 1"
+    ],
+    "icon": "Icon_PassivePropsIcon_SwordOfTheBrave_Lv3_1"
+  },
+  {
+    "slug": "hero-sword",
+    "name": "Hero Sword",
+    "badge": "Tier 5",
+    "subtitle": "Tier 5 · Direct Damage · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 5",
+    "sources": [
+      "Direct Damage"
+    ],
+    "tags": [
+      "Direct Damage",
+      "Price 1"
+    ],
+    "icon": "Icon_PassivePropsIcon_SwordOfTheBrave_Lv3_12"
+  },
+  {
+    "slug": "cracked-hero-sword-2",
+    "name": "Cracked Hero Sword",
+    "badge": "Tier 4",
+    "subtitle": "Tier 4 · Direct Damage · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 4",
+    "sources": [
+      "Direct Damage"
+    ],
+    "tags": [
+      "Direct Damage",
+      "Price 1"
+    ],
+    "icon": "Icon_PassivePropsIcon_SwordOfTheBrave_Lv3_2"
+  },
+  {
+    "slug": "venom-devouring-wraith",
+    "name": "Venom-Devouring Wraith",
+    "badge": "Tier 4",
+    "subtitle": "Tier 4 · Poison / Direct Damage · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 4",
+    "sources": [
+      "Poison",
+      "Direct Damage"
+    ],
+    "tags": [
+      "Poison",
+      "Direct Damage",
+      "Price 1"
+    ],
+    "icon": "Icon_PassivePropsIcon_PoisonDevouringEvilSoul"
+  },
+  {
+    "slug": "assault-vest",
+    "name": "Assault Vest",
+    "badge": "Tier 3",
+    "subtitle": "Tier 3 · Direct Damage · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 3",
+    "sources": [
+      "Direct Damage"
+    ],
+    "tags": [
+      "Direct Damage",
+      "Price 1"
+    ],
+    "icon": "Icon_PassivePropsIcon_AssaultVest"
+  },
+  {
+    "slug": "enchanted-counterweight-ring",
+    "name": "Enchanted Counterweight Ring",
+    "badge": "Tier 3",
+    "subtitle": "Tier 3 · Direct Damage · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 3",
+    "sources": [
+      "Direct Damage"
+    ],
+    "tags": [
+      "Direct Damage",
+      "Price 1"
+    ],
+    "icon": "Icon_PassivePropsIcon_EnchantedCounterweightRing"
+  },
+  {
+    "slug": "soul-eating-ring",
+    "name": "Soul-Eating Ring",
+    "badge": "Tier 4",
+    "subtitle": "Tier 4 · Direct Damage / On-Kill · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 4",
+    "sources": [
+      "Direct Damage",
+      "On-Kill"
+    ],
+    "tags": [
+      "Direct Damage",
+      "On-Kill",
+      "Price 1"
+    ],
+    "icon": "Icon_PassivePropsIcon_TheLordOfSouls"
+  },
+  {
+    "slug": "kinetic-recovery-harness",
+    "name": "Kinetic Recovery Harness",
+    "badge": "Tier 3",
+    "subtitle": "Tier 3 · Direct Damage / Throw · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 3",
+    "sources": [
+      "Direct Damage",
+      "Throw"
+    ],
+    "tags": [
+      "Direct Damage",
+      "Throw",
+      "Price 1"
+    ],
+    "icon": "Icon_PassivePropsIcon_EnergyRecoveryHarness"
+  },
+  {
+    "slug": "charged-scepter",
+    "name": "Charged Scepter",
+    "badge": "Tier 3",
+    "subtitle": "Tier 3 · Direct Damage / Weapon Skill · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 3",
+    "sources": [
+      "Direct Damage",
+      "Weapon Skill"
+    ],
+    "tags": [
+      "Direct Damage",
+      "Weapon Skill",
+      "Price 1"
+    ],
+    "icon": "Icon_PassivePropsIcon_ChargingStaff"
+  },
+  {
+    "slug": "thunder-spirit-s-dancing-shoes",
+    "name": "Thunder Spirit's Dancing Shoes",
+    "badge": "Tier 3",
+    "subtitle": "Tier 3 · Electric Flower / Electric · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 3",
+    "sources": [
+      "Electric Flower",
+      "Electric"
+    ],
+    "tags": [
+      "Electric Flower",
+      "Electric",
+      "Price 1"
+    ],
+    "icon": "Icon_PassiveProps_DodgeGetElectricFlower"
+  },
+  {
+    "slug": "glacier-badge",
+    "name": "Glacier Badge",
+    "badge": "Tier 4",
+    "subtitle": "Tier 4 · Rune Quake / Ice · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 4",
+    "sources": [
+      "Rune Quake",
+      "Ice"
+    ],
+    "tags": [
+      "Rune Quake",
+      "Ice",
+      "Price 1"
+    ],
+    "icon": "Icon_PassiveProps_BlessingBadge"
+  },
+  {
+    "slug": "thunder-dragon-wing-membrane",
+    "name": "Thunder Dragon Wing Membrane",
+    "badge": "Tier 3",
+    "subtitle": "Tier 3 · Electric / Thunderbolt · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 3",
+    "sources": [
+      "Electric",
+      "Thunderbolt",
+      "Crit"
+    ],
+    "tags": [
+      "Electric",
+      "Thunderbolt",
+      "Crit",
+      "Price 1"
+    ],
+    "icon": "Icon_PassiveProps_DodgeThunder"
+  },
+  {
+    "slug": "dragon-s-flame-crest",
+    "name": "Dragon's Flame Crest",
+    "badge": "Tier 5",
+    "subtitle": "Tier 5 · Fire / Flame Ring · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 5",
+    "sources": [
+      "Fire",
+      "Flame Ring",
+      "Cyclical"
+    ],
+    "tags": [
+      "Fire",
+      "Flame Ring",
+      "Cyclical",
+      "Price 1"
+    ],
+    "icon": "Icon_PassiveProps_Firefaucet"
+  },
+  {
+    "slug": "crystal-stone-powder",
+    "name": "Crystal Stone Powder",
+    "badge": "Tier 4",
+    "subtitle": "Tier 4 · Rune Quake / Electric · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 4",
+    "sources": [
+      "Rune Quake",
+      "Electric"
+    ],
+    "tags": [
+      "Rune Quake",
+      "Electric",
+      "Price 1"
+    ],
+    "icon": "Icon_PassivePropsIcon_ElecRuneQuake"
+  },
+  {
+    "slug": "arc-bud",
+    "name": "Arc Bud",
+    "badge": "Tier 3",
+    "subtitle": "Tier 3 · Electric Flower / Electric · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 3",
+    "sources": [
+      "Electric Flower",
+      "Electric",
+      "Mana"
+    ],
+    "tags": [
+      "Electric Flower",
+      "Electric",
+      "Mana",
+      "Price 1"
+    ],
+    "icon": "Icon_PassivePropsIcon_ElectricArcFlowerBud"
+  },
+  {
+    "slug": "static-rune-handkerchief",
+    "name": "Static Rune Handkerchief",
+    "badge": "Tier 4",
+    "subtitle": "Tier 4 · Rune Bullet / Electric · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 4",
+    "sources": [
+      "Rune Bullet",
+      "Electric"
+    ],
+    "tags": [
+      "Rune Bullet",
+      "Electric",
+      "Price 1"
+    ],
+    "icon": "Icon_PassiveProps_ElectricAttrRuneBullet"
+  },
+  {
+    "slug": "arcane-capacitor",
+    "name": "Arcane Capacitor",
+    "badge": "Tier 2",
+    "subtitle": "Tier 2 · Electric · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 2",
+    "sources": [
+      "Electric"
+    ],
+    "tags": [
+      "Electric",
+      "Price 1"
+    ],
+    "icon": "Icon_PassiveProps_ElectricBall_Lv1"
+  },
+  {
+    "slug": "arcane-electrode",
+    "name": "Arcane Electrode",
+    "badge": "Tier 3",
+    "subtitle": "Tier 3 · Electric · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 3",
+    "sources": [
+      "Electric"
+    ],
+    "tags": [
+      "Electric",
+      "Price 1"
+    ],
+    "icon": "Icon_PassiveProps_ElectricBall_Lv2"
+  },
+  {
+    "slug": "damaged-amplifier",
+    "name": "Damaged Amplifier",
+    "badge": "Tier 4",
+    "subtitle": "Tier 4 · Electric · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 4",
+    "sources": [
+      "Electric"
+    ],
+    "tags": [
+      "Electric",
+      "Price 1"
+    ],
+    "icon": "Icon_PassiveProps_ElectricBall_Lv3"
+  },
+  {
+    "slug": "damaged-amplifier-2",
+    "name": "Damaged Amplifier",
+    "badge": "Tier 4",
+    "subtitle": "Tier 4 · Electric · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 4",
+    "sources": [
+      "Electric"
+    ],
+    "tags": [
+      "Electric",
+      "Price 1"
+    ],
+    "icon": "Icon_PassiveProps_ElectricBall_Lv3_1"
+  },
+  {
+    "slug": "lightning-amplifier",
+    "name": "Lightning Amplifier",
+    "badge": "Tier 5",
+    "subtitle": "Tier 5 · Electric · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 5",
+    "sources": [
+      "Electric"
+    ],
+    "tags": [
+      "Electric",
+      "Price 1"
+    ],
+    "icon": "Icon_PassiveProps_ElectricBall_Lv3_12"
+  },
+  {
+    "slug": "damaged-amplifier-3",
+    "name": "Damaged Amplifier",
+    "badge": "Tier 4",
+    "subtitle": "Tier 4 · Electric · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 4",
+    "sources": [
+      "Electric"
+    ],
+    "tags": [
+      "Electric",
+      "Price 1"
+    ],
+    "icon": "Icon_PassiveProps_ElectricBall_Lv3_2"
+  },
+  {
+    "slug": "magnetized-sporangium",
+    "name": "Magnetized Sporangium",
+    "badge": "Tier 4",
+    "subtitle": "Tier 4 · Thunderbolt / Poison Fog · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 4",
+    "sources": [
+      "Thunderbolt",
+      "Poison Fog"
+    ],
+    "tags": [
+      "Thunderbolt",
+      "Poison Fog",
+      "Price 1"
+    ],
+    "icon": "Icon_PassivePropsIcon_MagnetizedSporangia"
+  },
+  {
+    "slug": "crystal-dragon-claw",
+    "name": "Crystal Dragon Claw",
+    "badge": "Tier 5",
+    "subtitle": "Tier 5 · Electric / Thunderbolt · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 5",
+    "sources": [
+      "Electric",
+      "Thunderbolt",
+      "Thunderbolt+",
+      "Crit",
+      "Cyclical"
+    ],
+    "tags": [
+      "Electric",
+      "Thunderbolt",
+      "Thunderbolt+",
+      "Price 1"
+    ],
+    "icon": "Icon_PassiveProps_CrystalDragonClaw"
+  },
+  {
+    "slug": "thunder-attracting-stone",
+    "name": "Thunder-Attracting Stone",
+    "badge": "Tier 4",
+    "subtitle": "Tier 4 · Electric / Rune Bullet · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 4",
+    "sources": [
+      "Electric",
+      "Rune Bullet",
+      "Thunderbolt"
+    ],
+    "tags": [
+      "Electric",
+      "Rune Bullet",
+      "Thunderbolt",
+      "Price 1"
+    ],
+    "icon": "Icon_PassiveProps_ElectricFlowerEnemiesMove"
+  },
+  {
+    "slug": "electric-amplification-device",
+    "name": "Electric Amplification Device",
+    "badge": "Tier 4",
+    "subtitle": "Tier 4 · Electric / Electric Flower · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 4",
+    "sources": [
+      "Electric",
+      "Electric Flower"
+    ],
+    "tags": [
+      "Electric",
+      "Electric Flower",
+      "Price 1"
+    ],
+    "icon": "Icon_PassivePropsIcon_ElectricFlowerGetMoreElecAttr"
+  },
+  {
+    "slug": "lightning-drawing-dart",
+    "name": "Lightning-Drawing Dart",
+    "badge": "Tier 4",
+    "subtitle": "Tier 4 · Electric Flower / Thunderbolt · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 4",
+    "sources": [
+      "Electric Flower",
+      "Thunderbolt"
+    ],
+    "tags": [
+      "Electric Flower",
+      "Thunderbolt",
+      "Price 1"
+    ],
+    "icon": "Icon_PassivePropsIcon_ThunderDart"
+  },
+  {
+    "slug": "lightning-ring-buckle",
+    "name": "Lightning Ring Buckle",
+    "badge": "Tier 4",
+    "subtitle": "Tier 4 · Electric / Electric Flower · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 4",
+    "sources": [
+      "Electric",
+      "Electric Flower",
+      "Rune Break"
+    ],
+    "tags": [
+      "Electric",
+      "Electric Flower",
+      "Rune Break",
+      "Price 1"
+    ],
+    "icon": "Icon_PassivePropsIcon_ElectricFlowerLighteningChain"
+  },
+  {
+    "slug": "polar-magnetic-ring",
+    "name": "Polar Magnetic Ring",
+    "badge": "Tier 4",
+    "subtitle": "Tier 4 · Ice / Electric · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 4",
+    "sources": [
+      "Ice",
+      "Electric"
+    ],
+    "tags": [
+      "Ice",
+      "Electric",
+      "Price 1"
+    ],
+    "icon": "Icon_PassiveProps_ElectricFrozenExtraTime"
+  },
+  {
+    "slug": "magnetized-toxic-needle",
+    "name": "Magnetized Toxic Needle",
+    "badge": "Tier 4",
+    "subtitle": "Tier 4 · Electric / Poison · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 4",
+    "sources": [
+      "Electric",
+      "Poison"
+    ],
+    "tags": [
+      "Electric",
+      "Poison",
+      "Price 1"
+    ],
+    "icon": "Icon_PassivePropsIcon_MagnetizedPoisonousNeedle"
+  },
+  {
+    "slug": "strong-magnetic-gloves",
+    "name": "Strong Magnetic Gloves",
+    "badge": "Tier 4",
+    "subtitle": "Tier 4 · Electric · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 4",
+    "sources": [
+      "Electric"
+    ],
+    "tags": [
+      "Electric",
+      "Price 1"
+    ],
+    "icon": "Icon_PassiveProps_ElectricGlove"
+  },
+  {
+    "slug": "tome-of-thunder",
+    "name": "Tome of Thunder",
+    "badge": "Tier 4",
+    "subtitle": "Tier 4 · Electric / Mana · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 4",
+    "sources": [
+      "Electric",
+      "Mana"
+    ],
+    "tags": [
+      "Electric",
+      "Mana",
+      "Price 1"
+    ],
+    "icon": "Icon_PassiveProps_ElectricMagicBook"
+  },
+  {
+    "slug": "nairu-rune-amulet",
+    "name": "Nairu Rune Amulet",
+    "badge": "Tier 4",
+    "subtitle": "Tier 4 · Rune Bullet / Mana · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 4",
+    "sources": [
+      "Rune Bullet",
+      "Mana"
+    ],
+    "tags": [
+      "Rune Bullet",
+      "Mana",
+      "Price 1"
+    ],
+    "icon": "Icon_PassiveProps_NairuTalisman"
+  },
+  {
+    "slug": "crystal-heart-protector",
+    "name": "Crystal Heart Protector",
+    "badge": "Tier 3",
+    "subtitle": "Tier 3 · Mana / Shield · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 3",
+    "sources": [
+      "Mana",
+      "Shield"
+    ],
+    "tags": [
+      "Mana",
+      "Shield",
+      "Price 1"
+    ],
+    "icon": "Icon_PassiveProps_SoulArmor"
+  },
+  {
+    "slug": "evil-spore",
+    "name": "Evil Spore",
+    "badge": "Tier 3",
+    "subtitle": "Tier 3 · Summon / On-Kill · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 3",
+    "sources": [
+      "Summon",
+      "On-Kill"
+    ],
+    "tags": [
+      "Summon",
+      "On-Kill",
+      "Price 1"
+    ],
+    "icon": "Icon_PassiveProps_EvilBlade"
+  },
+  {
+    "slug": "wretch-s-stone",
+    "name": "Wretch's Stone",
+    "badge": "Tier 5",
+    "subtitle": "Tier 5 · Direct Damage / Crit · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 5",
+    "sources": [
+      "Direct Damage",
+      "Crit"
+    ],
+    "tags": [
+      "Direct Damage",
+      "Crit",
+      "Price 1"
+    ],
+    "icon": "Icon_PassivePropsIcon_EvilSpirit"
+  },
+  {
+    "slug": "lightning-flask",
+    "name": "Lightning Flask",
+    "badge": "Tier 3",
+    "subtitle": "Tier 3 · Electric / Thunderbolt · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 3",
+    "sources": [
+      "Electric",
+      "Thunderbolt",
+      "On-Kill"
+    ],
+    "tags": [
+      "Electric",
+      "Thunderbolt",
+      "On-Kill",
+      "Price 1"
+    ],
+    "icon": "Icon_PassiveProps_EyePatch"
+  },
+  {
+    "slug": "charmpion-s-belt",
+    "name": "Charmpion's Belt",
+    "badge": "Special",
+    "subtitle": "Special · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Special",
+    "sources": [
+      "General"
+    ],
+    "tags": [
+      "Price 1"
+    ],
+    "icon": "Icon_PassiveProps_FakeProps_RunnerUpBelt"
+  },
+  {
+    "slug": "ruina-rune-amulet",
+    "name": "Ruina Rune Amulet",
+    "badge": "Special",
+    "subtitle": "Special · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Special",
+    "sources": [
+      "General"
+    ],
+    "tags": [
+      "Price 1"
+    ],
+    "icon": "Icon_PassiveProps_FakeProps_NairuTalisman"
+  },
+  {
+    "slug": "stray-hog-contract",
+    "name": "Stray Hog Contract",
+    "badge": "Special",
+    "subtitle": "Special · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Special",
+    "sources": [
+      "General"
+    ],
+    "tags": [
+      "Price 1"
+    ],
+    "icon": "Icon_PassiveProps_FakeProps_ForestPigContract"
+  },
+  {
+    "slug": "plastic-key",
+    "name": "Plastic Key",
+    "badge": "Special",
+    "subtitle": "Special · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Special",
+    "sources": [
+      "General"
+    ],
+    "tags": [
+      "Price 1"
+    ],
+    "icon": "Icon_PassiveProps_FakeProps_TheKeyToPilates"
+  },
+  {
+    "slug": "core-of-life",
+    "name": "Core of Life",
+    "badge": "Special",
+    "subtitle": "Special · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Special",
+    "sources": [
+      "General"
+    ],
+    "tags": [
+      "Price 1"
+    ],
+    "icon": "Icon_PassiveProps_FakeProps_HeartOfLife"
+  },
+  {
+    "slug": "mana-goblet",
+    "name": "Mana Goblet",
+    "badge": "Special",
+    "subtitle": "Special · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Special",
+    "sources": [
+      "General"
+    ],
+    "tags": [
+      "Price 1"
+    ],
+    "icon": "Icon_PassiveProps_FakeProps_MagicHolyGrail"
+  },
+  {
+    "slug": "arhil-rune-amulet",
+    "name": "Arhil Rune Amulet",
+    "badge": "Special",
+    "subtitle": "Special · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Special",
+    "sources": [
+      "General"
+    ],
+    "tags": [
+      "Price 1"
+    ],
+    "icon": "Icon_PassiveProps_FakeProps_AlphaPendant"
+  },
+  {
+    "slug": "life-ish-stopwatch",
+    "name": "Life-ish Stopwatch",
+    "badge": "Special",
+    "subtitle": "Special · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Special",
+    "sources": [
+      "General"
+    ],
+    "tags": [
+      "Price 1"
+    ],
+    "icon": "Icon_PassiveProps_FakeProps_LifeStopwatch"
+  },
+  {
+    "slug": "heretic-healing-manual",
+    "name": "Heretic Healing Manual",
+    "badge": "Tier 4",
+    "subtitle": "Tier 4 · Poison · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 4",
+    "sources": [
+      "Poison"
+    ],
+    "tags": [
+      "Poison",
+      "Price 1"
+    ],
+    "icon": "Icon_PassivePropsIcon_FasterPoisonDmg"
+  },
+  {
+    "slug": "hourglass-of-time",
+    "name": "Hourglass of Time",
+    "badge": "Tier 4",
+    "subtitle": "Tier 4 · Cyclical · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 4",
+    "sources": [
+      "Cyclical"
+    ],
+    "tags": [
+      "Cyclical",
+      "Price 1"
+    ],
+    "icon": "Icon_PassivePropsIcon_FasterTimeInterval"
+  },
+  {
+    "slug": "explosive-poison-sac",
+    "name": "Explosive Poison Sac",
+    "badge": "Tier 5",
+    "subtitle": "Tier 5 · Poison · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 5",
+    "sources": [
+      "Poison"
+    ],
+    "tags": [
+      "Poison",
+      "Price 1"
+    ],
+    "icon": "Icon_PassivePropsIcon_FireDebuffEndPoisonDebuff"
+  },
+  {
+    "slug": "dragon-s-blood",
+    "name": "Dragon's Blood",
+    "badge": "Tier 3",
+    "subtitle": "Tier 3 · Fire / Flame Ring · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 3",
+    "sources": [
+      "Fire",
+      "Flame Ring"
+    ],
+    "tags": [
+      "Fire",
+      "Flame Ring",
+      "Price 1"
+    ],
+    "icon": "Icon_PassivePropsIcon_FireDragonBloodI"
+  },
+  {
+    "slug": "dragon-scale",
+    "name": "Dragon Scale",
+    "badge": "Tier 3",
+    "subtitle": "Tier 3 · Fire / Flame Ring · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 3",
+    "sources": [
+      "Fire",
+      "Flame Ring"
+    ],
+    "tags": [
+      "Fire",
+      "Flame Ring",
+      "Price 1"
+    ],
+    "icon": "Icon_PassivePropsIcon_FireDragonScale"
+  },
+  {
+    "slug": "bottled-fire-spirit",
+    "name": "Bottled Fire Spirit",
+    "badge": "Tier 4",
+    "subtitle": "Tier 4 · Fire / Summon · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 4",
+    "sources": [
+      "Fire",
+      "Summon",
+      "Poison Fog"
+    ],
+    "tags": [
+      "Fire",
+      "Summon",
+      "Poison Fog",
+      "Price 1"
+    ],
+    "icon": "Icon_PassiveProps_FireElement"
+  },
+  {
+    "slug": "nitrated-electric-pendant",
+    "name": "Nitrated Electric Pendant",
+    "badge": "Tier 4",
+    "subtitle": "Tier 4 · Electric Flower / Fire · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 4",
+    "sources": [
+      "Electric Flower",
+      "Fire",
+      "Cyclical"
+    ],
+    "tags": [
+      "Electric Flower",
+      "Fire",
+      "Cyclical",
+      "Price 1"
+    ],
+    "icon": "Icon_PassivePropsIcon_RuneBulleGetElectricFlower2"
+  },
+  {
+    "slug": "courage-emblem",
+    "name": "Courage Emblem",
+    "badge": "Tier 4",
+    "subtitle": "Tier 4 · Rune Quake / Fire · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 4",
+    "sources": [
+      "Rune Quake",
+      "Fire",
+      "Poison Fog"
+    ],
+    "tags": [
+      "Rune Quake",
+      "Fire",
+      "Poison Fog",
+      "Price 1"
+    ],
+    "icon": "Icon_PassiveProps_CourageEscutcheon"
+  },
+  {
+    "slug": "flint-dagger",
+    "name": "Flint Dagger",
+    "badge": "Tier 4",
+    "subtitle": "Tier 4 · Rune Bullet / Fire · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 4",
+    "sources": [
+      "Rune Bullet",
+      "Fire",
+      "Flame Ring"
+    ],
+    "tags": [
+      "Rune Bullet",
+      "Fire",
+      "Flame Ring",
+      "Price 1"
+    ],
+    "icon": "Icon_PassivePropsIcon_FireShard"
+  },
+  {
+    "slug": "arm-blade",
+    "name": "Arm Blade",
+    "badge": "Tier 2",
+    "subtitle": "Tier 2 · Crit · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 2",
+    "sources": [
+      "Crit"
+    ],
+    "tags": [
+      "Crit",
+      "Price 1"
+    ],
+    "icon": "Icon_PassiveProps_FirstAid"
+  },
+  {
+    "slug": "flame-coat",
+    "name": "Flame Coat",
+    "badge": "Tier 3",
+    "subtitle": "Tier 3 · Fire / Poison Fog · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 3",
+    "sources": [
+      "Fire",
+      "Poison Fog"
+    ],
+    "tags": [
+      "Fire",
+      "Poison Fog",
+      "Price 1"
+    ],
+    "icon": "Icon_PassivePropsIcon_FlameCoat"
+  },
+  {
+    "slug": "blazing-whetstone",
+    "name": "Blazing Whetstone",
+    "badge": "Tier 4",
+    "subtitle": "Tier 4 · Rune Break / Fire · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 4",
+    "sources": [
+      "Rune Break",
+      "Fire"
+    ],
+    "tags": [
+      "Rune Break",
+      "Fire",
+      "Price 1"
+    ],
+    "icon": "Icon_PassivePropsIcon_FlameWhetstone"
+  },
+  {
+    "slug": "swearing-pumpkin",
+    "name": "Swearing Pumpkin",
+    "badge": "Tier 4",
+    "subtitle": "Tier 4 · Rune Quake / Poison Fog · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 4",
+    "sources": [
+      "Rune Quake",
+      "Poison Fog",
+      "Fire"
+    ],
+    "tags": [
+      "Rune Quake",
+      "Poison Fog",
+      "Fire",
+      "Price 1"
+    ],
+    "icon": "Icon_PassiveProps_Flintstone"
+  },
+  {
+    "slug": "four-leaf-clover",
+    "name": "Four-Leaf Clover",
+    "badge": "Tier 4",
+    "subtitle": "Tier 4 · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 4",
+    "sources": [
+      "General"
+    ],
+    "tags": [
+      "Price 1"
+    ],
+    "icon": "Icon_PassiveProps_PotionProbe"
+  },
+  {
+    "slug": "frost-whetstone",
+    "name": "Frost Whetstone",
+    "badge": "Tier 4",
+    "subtitle": "Tier 4 · Rune Break / Ice · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 4",
+    "sources": [
+      "Rune Break",
+      "Ice"
+    ],
+    "tags": [
+      "Rune Break",
+      "Ice",
+      "Price 1"
+    ],
+    "icon": "Icon_PassivePropsIcon_FrostWhetstone"
+  },
+  {
+    "slug": "polar-parasite",
+    "name": "Polar Parasite",
+    "badge": "Tier 4",
+    "subtitle": "Tier 4 · Ice / Poison · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 4",
+    "sources": [
+      "Ice",
+      "Poison"
+    ],
+    "tags": [
+      "Ice",
+      "Poison",
+      "Price 1"
+    ],
+    "icon": "Icon_PassivePropsIcon_PolarParasites"
+  },
+  {
+    "slug": "reinforcement-beacon",
+    "name": "Reinforcement Beacon",
+    "badge": "Tier 5",
+    "subtitle": "Tier 5 · Summon / Direct Damage · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 5",
+    "sources": [
+      "Summon",
+      "Direct Damage"
+    ],
+    "tags": [
+      "Summon",
+      "Direct Damage",
+      "Price 1"
+    ],
+    "icon": "Icon_PassivePropsIcon_RemoteControl"
+  },
+  {
+    "slug": "healing-soul-s-blessing",
+    "name": "Healing Soul's Blessing",
+    "badge": "Tier 4",
+    "subtitle": "Tier 4 · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 4",
+    "sources": [
+      "General"
+    ],
+    "tags": [
+      "Price 1"
+    ],
+    "icon": "Icon_Soul_1"
+  },
+  {
+    "slug": "cumulus-ring",
+    "name": "Cumulus Ring",
+    "badge": "Tier 3",
+    "subtitle": "Tier 3 · Electric / Thunderbolt · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 3",
+    "sources": [
+      "Electric",
+      "Thunderbolt",
+      "Crit"
+    ],
+    "tags": [
+      "Electric",
+      "Thunderbolt",
+      "Crit",
+      "Price 1"
+    ],
+    "icon": "Icon_PassiveProps_MaxMPUp_5"
+  },
+  {
+    "slug": "giant-axe-mark",
+    "name": "Giant Axe Mark",
+    "badge": "Tier 2",
+    "subtitle": "Tier 2 · Direct Damage · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 2",
+    "sources": [
+      "Direct Damage"
+    ],
+    "tags": [
+      "Direct Damage",
+      "Price 1"
+    ],
+    "icon": "Icon_PassiveProps_GiantKiller"
+  },
+  {
+    "slug": "ring-of-life-arcane",
+    "name": "Ring of Life Arcane",
+    "badge": "Tier 5",
+    "subtitle": "Tier 5 · Rune Bullet / Rune Quake · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 5",
+    "sources": [
+      "Rune Bullet",
+      "Rune Quake",
+      "Cyclical"
+    ],
+    "tags": [
+      "Rune Bullet",
+      "Rune Quake",
+      "Cyclical",
+      "Price 1"
+    ],
+    "icon": "Icon_PassiveProps_VineRing"
+  },
+  {
+    "slug": "rune-gloves",
+    "name": "Rune Gloves",
+    "badge": "Tier 4",
+    "subtitle": "Tier 4 · Rune Quake / Throw · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 4",
+    "sources": [
+      "Rune Quake",
+      "Throw"
+    ],
+    "tags": [
+      "Rune Quake",
+      "Throw",
+      "Price 1"
+    ],
+    "icon": "Icon_PassiveProps_RuneGloves"
+  },
+  {
+    "slug": "parati-s-boots",
+    "name": "Parati's Boots",
+    "badge": "Tier 3",
+    "subtitle": "Tier 3 · Rune Quake / Poison Fog · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 3",
+    "sources": [
+      "Rune Quake",
+      "Poison Fog"
+    ],
+    "tags": [
+      "Rune Quake",
+      "Poison Fog",
+      "Price 1"
+    ],
+    "icon": "Icon_PassiveProps_Palati_Boots"
+  },
+  {
+    "slug": "parati-s-key",
+    "name": "Parati's Key",
+    "badge": "Tier 5",
+    "subtitle": "Tier 5 · Rune Quake / Rune Bullet · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 5",
+    "sources": [
+      "Rune Quake",
+      "Rune Bullet",
+      "Poison Fog"
+    ],
+    "tags": [
+      "Rune Quake",
+      "Rune Bullet",
+      "Poison Fog",
+      "Price 1"
+    ],
+    "icon": "Icon_PassiveProps_Parati_Staff"
+  },
+  {
+    "slug": "fishoid-guardian-s-totem",
+    "name": "Fishoid Guardian's Totem",
+    "badge": "Tier 4",
+    "subtitle": "Tier 4 · Shield · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 4",
+    "sources": [
+      "Shield"
+    ],
+    "tags": [
+      "Shield",
+      "Price 1"
+    ],
+    "icon": "Icon_PassiveProps_FishManPillarGreen"
+  },
+  {
+    "slug": "weird-seed-bag",
+    "name": "Weird Seed Bag",
+    "badge": "Tier 4",
+    "subtitle": "Tier 4 · Summon / Cyclical · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 4",
+    "sources": [
+      "Summon",
+      "Cyclical"
+    ],
+    "tags": [
+      "Summon",
+      "Cyclical",
+      "Price 1"
+    ],
+    "icon": "Icon_PassiveProps_GrowingSeedBag"
+  },
+  {
+    "slug": "dangerous-ignition-potion",
+    "name": "Dangerous Ignition Potion",
+    "badge": "Tier 5",
+    "subtitle": "Tier 5 · Fire / Poison Fog · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 5",
+    "sources": [
+      "Fire",
+      "Poison Fog"
+    ],
+    "tags": [
+      "Fire",
+      "Poison Fog",
+      "Price 1"
+    ],
+    "icon": "Icon_PassivePropsIcon_HazardousOxidizingAgent"
+  },
+  {
+    "slug": "time-hourglass",
+    "name": "Time Hourglass",
+    "badge": "Tier 3",
+    "subtitle": "Tier 3 · Mana / Weapon Skill · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 3",
+    "sources": [
+      "Mana",
+      "Weapon Skill",
+      "Rune Bullet"
+    ],
+    "tags": [
+      "Mana",
+      "Weapon Skill",
+      "Rune Bullet",
+      "Price 1"
+    ],
+    "icon": "Icon_PassiveProps_HeartOfRevenge"
+  },
+  {
+    "slug": "heavy-armor-manual",
+    "name": "Heavy Armor Manual",
+    "badge": "Tier 3",
+    "subtitle": "Tier 3 · Green Rune · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 3",
+    "sources": [
+      "Green Rune"
+    ],
+    "tags": [
+      "Green Rune",
+      "Price 1"
+    ],
+    "icon": "Icon_PassiveProps_HeavyArmorStrength"
+  },
+  {
+    "slug": "demon-slaying-wakizashi",
+    "name": "Demon-Slaying Wakizashi",
+    "badge": "Tier 4",
+    "subtitle": "Tier 4 · Direct Damage · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 4",
+    "sources": [
+      "Direct Damage"
+    ],
+    "tags": [
+      "Direct Damage",
+      "Price 1"
+    ],
+    "icon": "Icon_PassiveProps_Wakizashi"
+  },
+  {
+    "slug": "high-explosive-gunpowder",
+    "name": "High-Explosive Gunpowder",
+    "badge": "Tier 3",
+    "subtitle": "Tier 3 · Fire / Crit · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 3",
+    "sources": [
+      "Fire",
+      "Crit",
+      "Thunderbolt"
+    ],
+    "tags": [
+      "Fire",
+      "Crit",
+      "Thunderbolt",
+      "Price 1"
+    ],
+    "icon": "Icon_PassivePropsIcon_HighExplosivePowder"
+  },
+  {
+    "slug": "high-purity-saltpeter",
+    "name": "High-Purity Saltpeter",
+    "badge": "Tier 4",
+    "subtitle": "Tier 4 · Fire / Poison Fog · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 4",
+    "sources": [
+      "Fire",
+      "Poison Fog"
+    ],
+    "tags": [
+      "Fire",
+      "Poison Fog",
+      "Price 1"
+    ],
+    "icon": "Icon_PassiveProps_HighpuritySaltpeter"
+  },
+  {
+    "slug": "life-jade",
+    "name": "Life Jade",
+    "badge": "Tier 3",
+    "subtitle": "Tier 3 · Survival / Green Rune · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 3",
+    "sources": [
+      "Survival",
+      "Green Rune"
+    ],
+    "tags": [
+      "Survival",
+      "Green Rune",
+      "Price 1"
+    ],
+    "icon": "Icon_PassivePropsIcon_LifeJadeSeal_Lv2"
+  },
+  {
+    "slug": "cracked-seal-disc",
+    "name": "Cracked Seal Disc",
+    "badge": "Tier 4",
+    "subtitle": "Tier 4 · Survival / Green Rune · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 4",
+    "sources": [
+      "Survival",
+      "Green Rune"
+    ],
+    "tags": [
+      "Survival",
+      "Green Rune",
+      "Price 1"
+    ],
+    "icon": "Icon_PassivePropsIcon_LifeJadeSeal_Lv3_2"
+  },
+  {
+    "slug": "eternal-life-jade-seal",
+    "name": "Eternal Life Jade Seal",
+    "badge": "Tier 5",
+    "subtitle": "Tier 5 · Survival / Green Rune · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 5",
+    "sources": [
+      "Survival",
+      "Green Rune"
+    ],
+    "tags": [
+      "Survival",
+      "Green Rune",
+      "Price 1"
+    ],
+    "icon": "Icon_PassivePropsIcon_LifeJadeSeal_Lv3_12"
+  },
+  {
+    "slug": "cracked-seal-disc-2",
+    "name": "Cracked Seal Disc",
+    "badge": "Tier 4",
+    "subtitle": "Tier 4 · Survival / Green Rune · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 4",
+    "sources": [
+      "Survival",
+      "Green Rune"
+    ],
+    "tags": [
+      "Survival",
+      "Green Rune",
+      "Price 1"
+    ],
+    "icon": "Icon_PassivePropsIcon_LifeJadeSeal_Lv3_1"
+  },
+  {
+    "slug": "soulstone-chunk",
+    "name": "Soulstone Chunk",
+    "badge": "Tier 3",
+    "subtitle": "Tier 3 · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 3",
+    "sources": [
+      "General"
+    ],
+    "tags": [
+      "Price 1"
+    ],
+    "icon": "Icon_PassiveProps_HugeCrystal"
+  },
+  {
+    "slug": "dull-soulstone-chunk",
+    "name": "Dull Soulstone Chunk",
+    "badge": "Tier 2",
+    "subtitle": "Tier 2 · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 2",
+    "sources": [
+      "General"
+    ],
+    "tags": [
+      "Price 1"
+    ],
+    "icon": "Icon_PassiveProps_HugeCrystalB"
+  },
+  {
+    "slug": "avali-s-frozen-shield",
+    "name": "Avali's Frozen Shield",
+    "badge": "Tier 5",
+    "subtitle": "Tier 5 · Ice / Shield · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 5",
+    "sources": [
+      "Ice",
+      "Shield",
+      "Cyclical",
+      "Survival"
+    ],
+    "tags": [
+      "Ice",
+      "Shield",
+      "Cyclical",
+      "Price 1"
+    ],
+    "icon": "Icon_PassivePropsIcon_TheShieldOfIce"
+  },
+  {
+    "slug": "unmelting-ice",
+    "name": "Unmelting Ice",
+    "badge": "Tier 3",
+    "subtitle": "Tier 3 · Ice / Cyclical · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 3",
+    "sources": [
+      "Ice",
+      "Cyclical"
+    ],
+    "tags": [
+      "Ice",
+      "Cyclical",
+      "Price 1"
+    ],
+    "icon": "Icon_PassivePropsIcon_NotMeltingIce"
+  },
+  {
+    "slug": "ice-shard-talisman",
+    "name": "Ice Shard Talisman",
+    "badge": "Tier 2",
+    "subtitle": "Tier 2 · Ice · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 2",
+    "sources": [
+      "Ice"
+    ],
+    "tags": [
+      "Ice",
+      "Price 1"
+    ],
+    "icon": "Icon_PassivePropsIcon_TheCrownOfIce_Lv1"
+  },
+  {
+    "slug": "gloomy-ice-crown",
+    "name": "Gloomy Ice Crown",
+    "badge": "Tier 4",
+    "subtitle": "Tier 4 · Ice · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 4",
+    "sources": [
+      "Ice"
+    ],
+    "tags": [
+      "Ice",
+      "Price 1"
+    ],
+    "icon": "Icon_PassivePropsIcon_TheCrownOfIce_Lv3_1"
+  },
+  {
+    "slug": "unmelting-adamant-crown",
+    "name": "Unmelting Adamant Crown",
+    "badge": "Tier 5",
+    "subtitle": "Tier 5 · Ice · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 5",
+    "sources": [
+      "Ice"
+    ],
+    "tags": [
+      "Ice",
+      "Price 1"
+    ],
+    "icon": "Icon_PassivePropsIcon_TheCrownOfIce_Lv3_12"
+  },
+  {
+    "slug": "gloomy-ice-crown-2",
+    "name": "Gloomy Ice Crown",
+    "badge": "Tier 4",
+    "subtitle": "Tier 4 · Ice · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 4",
+    "sources": [
+      "Ice"
+    ],
+    "tags": [
+      "Ice",
+      "Price 1"
+    ],
+    "icon": "Icon_PassivePropsIcon_TheCrownOfIce_Lv3_2"
+  },
+  {
+    "slug": "frost-in-a-bottle",
+    "name": "Frost in a Bottle",
+    "badge": "Tier 4",
+    "subtitle": "Tier 4 · Summon / Ice · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 4",
+    "sources": [
+      "Summon",
+      "Ice"
+    ],
+    "tags": [
+      "Summon",
+      "Ice",
+      "Price 1"
+    ],
+    "icon": "Icon_PassiveProps_IceElement"
+  },
+  {
+    "slug": "sealed-ice-spirit",
+    "name": "Sealed Ice Spirit",
+    "badge": "Tier 4",
+    "subtitle": "Tier 4 · Ice · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 4",
+    "sources": [
+      "Ice"
+    ],
+    "tags": [
+      "Ice",
+      "Price 1"
+    ],
+    "icon": "Icon_PassiveProps_IceSpiritPendant"
+  },
+  {
+    "slug": "ice-crystal-dagger",
+    "name": "Ice Crystal Dagger",
+    "badge": "Tier 4",
+    "subtitle": "Tier 4 · Rune Bullet / Ice · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 4",
+    "sources": [
+      "Rune Bullet",
+      "Ice"
+    ],
+    "tags": [
+      "Rune Bullet",
+      "Ice",
+      "Price 1"
+    ],
+    "icon": "Icon_PassiveProps_IceCrystalDagger"
+  },
+  {
+    "slug": "precision-igniter",
+    "name": "Precision Igniter",
+    "badge": "Tier 4",
+    "subtitle": "Tier 4 · Electric / Fire · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 4",
+    "sources": [
+      "Electric",
+      "Fire"
+    ],
+    "tags": [
+      "Electric",
+      "Fire",
+      "Price 1"
+    ],
+    "icon": "Icon_PassivePropsIcon_Igniter"
+  },
+  {
+    "slug": "greedy-spirit",
+    "name": "Greedy Spirit",
+    "badge": "Tier 4",
+    "subtitle": "Tier 4 · Mana / Weapon Skill · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 4",
+    "sources": [
+      "Mana",
+      "Weapon Skill",
+      "Rune Bullet"
+    ],
+    "tags": [
+      "Mana",
+      "Weapon Skill",
+      "Rune Bullet",
+      "Price 1"
+    ],
+    "icon": "Icon_PassiveProps_IronCaliga"
+  },
+  {
+    "slug": "earth-shaking-gloves",
+    "name": "Earth-Shaking Gloves",
+    "badge": "Tier 3",
+    "subtitle": "Tier 3 · Rune Quake · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 3",
+    "sources": [
+      "Rune Quake"
+    ],
+    "tags": [
+      "Rune Quake",
+      "Price 1"
+    ],
+    "icon": "Icon_PassivePropsIcon_JumpRuneQuake"
+  },
+  {
+    "slug": "thunder-pattern-mark",
+    "name": "Thunder Pattern Mark",
+    "badge": "Tier 3",
+    "subtitle": "Tier 3 · Electric Flower / Electric · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 3",
+    "sources": [
+      "Electric Flower",
+      "Electric",
+      "On-Kill"
+    ],
+    "tags": [
+      "Electric Flower",
+      "Electric",
+      "On-Kill",
+      "Price 1"
+    ],
+    "icon": "Icon_PassivePropsIcon_KillGetElectricFLower"
+  },
+  {
+    "slug": "surprise-box",
+    "name": "Surprise Box",
+    "badge": "Tier 4",
+    "subtitle": "Tier 4 · Throw / On-Kill · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 4",
+    "sources": [
+      "Throw",
+      "On-Kill"
+    ],
+    "tags": [
+      "Throw",
+      "On-Kill",
+      "Price 1"
+    ],
+    "icon": "Icon_PassiveProps_KillGetThrowItem"
+  },
+  {
+    "slug": "fortitude-soul-s-blessing",
+    "name": "Fortitude Soul's Blessing",
+    "badge": "Tier 4",
+    "subtitle": "Tier 4 · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 4",
+    "sources": [
+      "General"
+    ],
+    "tags": [
+      "Price 1"
+    ],
+    "icon": "Icon_Soul_2"
+  },
+  {
+    "slug": "ripple-ring",
+    "name": "Ripple Ring",
+    "badge": "Tier 3",
+    "subtitle": "Tier 3 · Electric / Electric Flower · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 3",
+    "sources": [
+      "Electric",
+      "Electric Flower",
+      "Cyclical"
+    ],
+    "tags": [
+      "Electric",
+      "Electric Flower",
+      "Cyclical",
+      "Price 1"
+    ],
+    "icon": "Icon_PassiveProps_KryssRing"
+  },
+  {
+    "slug": "eerie-accordion",
+    "name": "Eerie Accordion",
+    "badge": "Tier 3",
+    "subtitle": "Tier 3 · Poison Fog · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 3",
+    "sources": [
+      "Poison Fog"
+    ],
+    "tags": [
+      "Poison Fog",
+      "Price 1"
+    ],
+    "icon": "Icon_PassivePropsIcon_LargePoisonSpring"
+  },
+  {
+    "slug": "maintenance-kit",
+    "name": "Maintenance Kit",
+    "badge": "Tier 3",
+    "subtitle": "Tier 3 · Throw · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 3",
+    "sources": [
+      "Throw"
+    ],
+    "tags": [
+      "Throw",
+      "Price 1"
+    ],
+    "icon": "Icon_PassivePropsIcon_MaintainToolbox"
+  },
+  {
+    "slug": "life-crystal-cluster",
+    "name": "Life Crystal Cluster",
+    "badge": "Special",
+    "subtitle": "Special · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Special",
+    "sources": [
+      "General"
+    ],
+    "tags": [
+      "Price 1"
+    ],
+    "icon": "Icon_ItemLifeGem_a03"
+  },
+  {
+    "slug": "thunder-chain",
+    "name": "Thunder Chain",
+    "badge": "Tier 4",
+    "subtitle": "Tier 4 · Electric / Cyclical · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 4",
+    "sources": [
+      "Electric",
+      "Cyclical"
+    ],
+    "tags": [
+      "Electric",
+      "Cyclical",
+      "Price 1"
+    ],
+    "icon": "Icon_PassiveProps_BoneResistance"
+  },
+  {
+    "slug": "lightning-scale",
+    "name": "Lightning Scale",
+    "badge": "Tier 3",
+    "subtitle": "Tier 3 · Thunderbolt+ / Electric · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 3",
+    "sources": [
+      "Thunderbolt+",
+      "Electric",
+      "Thunderbolt"
+    ],
+    "tags": [
+      "Thunderbolt+",
+      "Electric",
+      "Thunderbolt",
+      "Price 1"
+    ],
+    "icon": "Icon_PassivePropsIcon_LightningScale"
+  },
+  {
+    "slug": "thunder-spear",
+    "name": "Thunder Spear",
+    "badge": "Tier 4",
+    "subtitle": "Tier 4 · Electric / Thunderbolt · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 4",
+    "sources": [
+      "Electric",
+      "Thunderbolt"
+    ],
+    "tags": [
+      "Electric",
+      "Thunderbolt",
+      "Price 1"
+    ],
+    "icon": "Icon_PassivePropsIcon_thunderGun"
+  },
+  {
+    "slug": "magic-pouch",
+    "name": "Magic Pouch",
+    "badge": "Tier 5",
+    "subtitle": "Tier 5 · Throw / Cyclical · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 5",
+    "sources": [
+      "Throw",
+      "Cyclical"
+    ],
+    "tags": [
+      "Throw",
+      "Cyclical",
+      "Price 1"
+    ],
+    "icon": "Icon_PassivePropsIcon_magicBag"
+  },
+  {
+    "slug": "guardian-council-badge",
+    "name": "Guardian Council Badge",
+    "badge": "Tier 3",
+    "subtitle": "Tier 3 · Mana · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 3",
+    "sources": [
+      "Mana"
+    ],
+    "tags": [
+      "Mana",
+      "Price 1"
+    ],
+    "icon": "Icon_PassiveProps_MagicBook"
+  },
+  {
+    "slug": "vitality-soul-s-blessing",
+    "name": "Vitality Soul's Blessing",
+    "badge": "Tier 4",
+    "subtitle": "Tier 4 · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 4",
+    "sources": [
+      "General"
+    ],
+    "tags": [
+      "Price 1"
+    ],
+    "icon": "Icon_Soul_3"
+  },
+  {
+    "slug": "magician-s-boots",
+    "name": "Magician's Boots",
+    "badge": "Tier 3",
+    "subtitle": "Tier 3 · Rune Bullet / Rune Quake · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 3",
+    "sources": [
+      "Rune Bullet",
+      "Rune Quake"
+    ],
+    "tags": [
+      "Rune Bullet",
+      "Rune Quake",
+      "Price 1"
+    ],
+    "icon": "Icon_PassiveProps_PropMasterOfRunning"
+  },
+  {
+    "slug": "mana-cell",
+    "name": "Mana Cell",
+    "badge": "Tier 3",
+    "subtitle": "Tier 3 · Electric / Electric Flower · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 3",
+    "sources": [
+      "Electric",
+      "Electric Flower",
+      "Mana"
+    ],
+    "tags": [
+      "Electric",
+      "Electric Flower",
+      "Mana",
+      "Price 1"
+    ],
+    "icon": "Icon_PassivePropsIcon_HitGetElectricFlower"
+  },
+  {
+    "slug": "mana-circuit",
+    "name": "Mana Circuit",
+    "badge": "Tier 3",
+    "subtitle": "Tier 3 · Mana · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 3",
+    "sources": [
+      "Mana"
+    ],
+    "tags": [
+      "Mana",
+      "Price 1"
+    ],
+    "icon": "Icon_PassivePropsIcon_MagicCircuit"
+  },
+  {
+    "slug": "energy-concentrating-crown",
+    "name": "Energy-Concentrating Crown",
+    "badge": "Tier 4",
+    "subtitle": "Tier 4 · Weapon Skill / Mana · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 4",
+    "sources": [
+      "Weapon Skill",
+      "Mana"
+    ],
+    "tags": [
+      "Weapon Skill",
+      "Mana",
+      "Price 1"
+    ],
+    "icon": "Icon_PassivePropsIcon_CrownOfEnergyGathering"
+  },
+  {
+    "slug": "great-sword-badge",
+    "name": "Great Sword Badge",
+    "badge": "Tier 4",
+    "subtitle": "Tier 4 · Rune Break · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 4",
+    "sources": [
+      "Rune Break"
+    ],
+    "tags": [
+      "Rune Break",
+      "Price 1"
+    ],
+    "icon": "Icon_PassivePropsIcon_MarkOfGreatsword"
+  },
+  {
+    "slug": "musket-badge",
+    "name": "Musket Badge",
+    "badge": "Tier 3",
+    "subtitle": "Tier 3 · Crit · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 3",
+    "sources": [
+      "Crit"
+    ],
+    "tags": [
+      "Crit",
+      "Price 1"
+    ],
+    "icon": "Icon_PassivePropsIcon_MarkOfMusket"
+  },
+  {
+    "slug": "dragon-s-flame-boot-l",
+    "name": "Dragon's Flame Boot (L)",
+    "badge": "Tier 3",
+    "subtitle": "Tier 3 · Fire / Flame Ring · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 3",
+    "sources": [
+      "Fire",
+      "Flame Ring"
+    ],
+    "tags": [
+      "Fire",
+      "Flame Ring",
+      "Price 1"
+    ],
+    "icon": "Icon_PassiveProps_DragonFootLeft"
+  },
+  {
+    "slug": "jadeite-talisman",
+    "name": "Jadeite Talisman",
+    "badge": "Tier 2",
+    "subtitle": "Tier 2 · Survival / Green Rune · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 2",
+    "sources": [
+      "Survival",
+      "Green Rune"
+    ],
+    "tags": [
+      "Survival",
+      "Green Rune",
+      "Price 1"
+    ],
+    "icon": "Icon_PassivePropsIcon_LifeJadeSeal_Lv1"
+  },
+  {
+    "slug": "brass-badge-base",
+    "name": "Brass Badge Base",
+    "badge": "Tier 2",
+    "subtitle": "Tier 2 · Mana · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 2",
+    "sources": [
+      "Mana"
+    ],
+    "tags": [
+      "Mana",
+      "Price 1"
+    ],
+    "icon": "Icon_PassivePropsIcon_MaxMana_Lv1"
+  },
+  {
+    "slug": "mana-badge-pattern",
+    "name": "Mana Badge Pattern",
+    "badge": "Tier 3",
+    "subtitle": "Tier 3 · Mana · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 3",
+    "sources": [
+      "Mana"
+    ],
+    "tags": [
+      "Mana",
+      "Price 1"
+    ],
+    "icon": "Icon_PassivePropsIcon_MaxMana_Lv2"
+  },
+  {
+    "slug": "broken-owl-badge",
+    "name": "Broken Owl Badge",
+    "badge": "Tier 4",
+    "subtitle": "Tier 4 · Mana · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 4",
+    "sources": [
+      "Mana"
+    ],
+    "tags": [
+      "Mana",
+      "Price 1"
+    ],
+    "icon": "Icon_PassivePropsIcon_MaxMana_Lv3"
+  },
+  {
+    "slug": "broken-owl-badge-2",
+    "name": "Broken Owl Badge",
+    "badge": "Tier 4",
+    "subtitle": "Tier 4 · Mana · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 4",
+    "sources": [
+      "Mana"
+    ],
+    "tags": [
+      "Mana",
+      "Price 1"
+    ],
+    "icon": "Icon_PassivePropsIcon_MaxMana_Lv3_1"
+  },
+  {
+    "slug": "owl-guardian-badge",
+    "name": "Owl Guardian Badge",
+    "badge": "Tier 5",
+    "subtitle": "Tier 5 · Mana · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 5",
+    "sources": [
+      "Mana"
+    ],
+    "tags": [
+      "Mana",
+      "Price 1"
+    ],
+    "icon": "Icon_PassivePropsIcon_MaxMana_Lv3_12"
+  },
+  {
+    "slug": "broken-owl-badge-3",
+    "name": "Broken Owl Badge",
+    "badge": "Tier 4",
+    "subtitle": "Tier 4 · Mana · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 4",
+    "sources": [
+      "Mana"
+    ],
+    "tags": [
+      "Mana",
+      "Price 1"
+    ],
+    "icon": "Icon_PassivePropsIcon_MaxMana_Lv3_2"
+  },
+  {
+    "slug": "riyado-energy-crystal",
+    "name": "Riyado Energy Crystal",
+    "badge": "Tier 4",
+    "subtitle": "Tier 4 · Mana / Survival · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 4",
+    "sources": [
+      "Mana",
+      "Survival",
+      "Blue Rune"
+    ],
+    "tags": [
+      "Mana",
+      "Survival",
+      "Blue Rune",
+      "Price 1"
+    ],
+    "icon": "Icon_PassivePropsIcon_MaxMpGetDef"
+  },
+  {
+    "slug": "spirit-fox-amulet",
+    "name": "Spirit Fox Amulet",
+    "badge": "Tier 2",
+    "subtitle": "Tier 2 · Mana · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 2",
+    "sources": [
+      "Mana"
+    ],
+    "tags": [
+      "Mana",
+      "Price 1"
+    ],
+    "icon": "Icon_PassiveProps_MaxMpToAtk"
+  },
+  {
+    "slug": "parati-s-crown",
+    "name": "Parati's Crown",
+    "badge": "Tier 5",
+    "subtitle": "Tier 5 · Rune Quake / Poison Fog · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 5",
+    "sources": [
+      "Rune Quake",
+      "Poison Fog",
+      "Rune Bullet",
+      "Cyclical"
+    ],
+    "tags": [
+      "Rune Quake",
+      "Poison Fog",
+      "Rune Bullet",
+      "Price 1"
+    ],
+    "icon": "Icon_PassiveProps_Crownof_Palati"
+  },
+  {
+    "slug": "last-stand-bandana",
+    "name": "Last-Stand Bandana",
+    "badge": "Tier 4",
+    "subtitle": "Tier 4 · Crit · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 4",
+    "sources": [
+      "Crit"
+    ],
+    "tags": [
+      "Crit",
+      "Price 1"
+    ],
+    "icon": "Icon_PassiveProps_Moonstone"
+  },
+  {
+    "slug": "electricity-storage-stone",
+    "name": "Electricity Storage Stone",
+    "badge": "Tier 3",
+    "subtitle": "Tier 3 · Electric Flower / Electric · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 3",
+    "sources": [
+      "Electric Flower",
+      "Electric"
+    ],
+    "tags": [
+      "Electric Flower",
+      "Electric",
+      "Price 1"
+    ],
+    "icon": "Icon_PassivePropsIcon_MoreElectricFlowerLimit"
+  },
+  {
+    "slug": "toxic-poison-vial",
+    "name": "Toxic Poison Vial",
+    "badge": "Tier 3",
+    "subtitle": "Tier 3 · Poison · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 3",
+    "sources": [
+      "Poison"
+    ],
+    "tags": [
+      "Poison",
+      "Price 1"
+    ],
+    "icon": "Icon_PassivePropsIcon_MorePoisonTime"
+  },
+  {
+    "slug": "life-rune-crystal",
+    "name": "Life Rune Crystal",
+    "badge": "Tier 3",
+    "subtitle": "Tier 3 · Rune Quake · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 3",
+    "sources": [
+      "Rune Quake"
+    ],
+    "tags": [
+      "Rune Quake",
+      "Price 1"
+    ],
+    "icon": "Icon_PassivePropsIcon_MoreRuneQuakeStack"
+  },
+  {
+    "slug": "rat-tail",
+    "name": "Rat Tail",
+    "badge": "Tier 3",
+    "subtitle": "Tier 3 · Poison Fog / Poison · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 3",
+    "sources": [
+      "Poison Fog",
+      "Poison",
+      "On-Kill"
+    ],
+    "tags": [
+      "Poison Fog",
+      "Poison",
+      "On-Kill",
+      "Price 1"
+    ],
+    "icon": "Icon_PassiveProps_MouseTail"
+  },
+  {
+    "slug": "static-leg-ornament",
+    "name": "Static Leg Ornament",
+    "badge": "Tier 4",
+    "subtitle": "Tier 4 · Electric Flower / Electric · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 4",
+    "sources": [
+      "Electric Flower",
+      "Electric"
+    ],
+    "tags": [
+      "Electric Flower",
+      "Electric",
+      "Price 1"
+    ],
+    "icon": "Icon_PassivePropsIcon_MoveGetElectricFlower"
+  },
+  {
+    "slug": "portable-black-hole",
+    "name": "Portable Black Hole",
+    "badge": "Tier 4",
+    "subtitle": "Tier 4 · Throw · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 4",
+    "sources": [
+      "Throw"
+    ],
+    "tags": [
+      "Throw",
+      "Price 1"
+    ],
+    "icon": "Icon_PassiveProps_MoveGetThrowItem"
+  },
+  {
+    "slug": "rune-boots",
+    "name": "Rune Boots",
+    "badge": "Tier 3",
+    "subtitle": "Tier 3 · Rune Quake · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 3",
+    "sources": [
+      "Rune Quake"
+    ],
+    "tags": [
+      "Rune Quake",
+      "Price 1"
+    ],
+    "icon": "Icon_PassivePropsIcon_MoveRuneQuake"
+  },
+  {
+    "slug": "fishoid-shaman-s-totem",
+    "name": "Fishoid Shaman's Totem",
+    "badge": "Tier 3",
+    "subtitle": "Tier 3 · Mana · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 3",
+    "sources": [
+      "Mana"
+    ],
+    "tags": [
+      "Mana",
+      "Price 1"
+    ],
+    "icon": "Icon_PassiveProps_FishManPillarBule"
+  },
+  {
+    "slug": "assassin-s-mask",
+    "name": "Assassin’s Mask",
+    "badge": "Tier 3",
+    "subtitle": "Tier 3 · Rune Break · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 3",
+    "sources": [
+      "Rune Break"
+    ],
+    "tags": [
+      "Rune Break",
+      "Price 1"
+    ],
+    "icon": "Icon_PassiveProps_NecklaceOfBerserker"
+  },
+  {
+    "slug": "rune-bamboo-joint",
+    "name": "Rune Bamboo Joint",
+    "badge": "Tier 3",
+    "subtitle": "Tier 3 · Rune Quake / Poison Fog · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 3",
+    "sources": [
+      "Rune Quake",
+      "Poison Fog",
+      "Rune Bullet"
+    ],
+    "tags": [
+      "Rune Quake",
+      "Poison Fog",
+      "Rune Bullet",
+      "Price 1"
+    ],
+    "icon": "Icon_PassivePropsIcon_NewRoomRuneQuake"
+  },
+  {
+    "slug": "nightmare-knight-puppet",
+    "name": "Nightmare Knight Puppet",
+    "badge": "Tier 4",
+    "subtitle": "Tier 4 · Summon · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 4",
+    "sources": [
+      "Summon"
+    ],
+    "tags": [
+      "Summon",
+      "Price 1"
+    ],
+    "icon": "Icon_PassiveProps_MaidKnight"
+  },
+  {
+    "slug": "saltpeter-blade",
+    "name": "Saltpeter Blade",
+    "badge": "Tier 5",
+    "subtitle": "Tier 5 · Fire / Poison Fog · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 5",
+    "sources": [
+      "Fire",
+      "Poison Fog"
+    ],
+    "tags": [
+      "Fire",
+      "Poison Fog",
+      "Price 1"
+    ],
+    "icon": "Icon_PassivePropsIcon_NitrateBlade"
+  },
+  {
+    "slug": "nitrated-mushroom",
+    "name": "Nitrated Mushroom",
+    "badge": "Tier 3",
+    "subtitle": "Tier 3 · Fire / Mana · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 3",
+    "sources": [
+      "Fire",
+      "Mana"
+    ],
+    "tags": [
+      "Fire",
+      "Mana",
+      "Price 1"
+    ],
+    "icon": "Icon_PassivePropsIcon_NitrifyingMushroom"
+  },
+  {
+    "slug": "light-armor-manual",
+    "name": "Light Armor Manual",
+    "badge": "Tier 3",
+    "subtitle": "Tier 3 · Red Rune · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 3",
+    "sources": [
+      "Red Rune"
+    ],
+    "tags": [
+      "Red Rune",
+      "Price 1"
+    ],
+    "icon": "Icon_PassiveProps_NormalArmorStrength"
+  },
+  {
+    "slug": "old-oil-jug",
+    "name": "Old Oil Jug",
+    "badge": "Tier 3",
+    "subtitle": "Tier 3 · Fire · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 3",
+    "sources": [
+      "Fire"
+    ],
+    "tags": [
+      "Fire",
+      "Price 1"
+    ],
+    "icon": "Icon_PassivePropsIcon_OilJar"
+  },
+  {
+    "slug": "outlaw-bracers",
+    "name": "Outlaw Bracers",
+    "badge": "Tier 3",
+    "subtitle": "Tier 3 · Rune Break / Throw · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 3",
+    "sources": [
+      "Rune Break",
+      "Throw"
+    ],
+    "tags": [
+      "Rune Break",
+      "Throw",
+      "Price 1"
+    ],
+    "icon": "Icon_PassiveProps_MadmanWristGuard"
+  },
+  {
+    "slug": "patience-amulet",
+    "name": "Patience Amulet",
+    "badge": "Tier 3",
+    "subtitle": "Tier 3 · Survival · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 3",
+    "sources": [
+      "Survival"
+    ],
+    "tags": [
+      "Survival",
+      "Price 1"
+    ],
+    "icon": "Icon_PassiveProps_PatientAmulet"
+  },
+  {
+    "slug": "full-porcupine-hide",
+    "name": "Full Porcupine Hide",
+    "badge": "Tier 3",
+    "subtitle": "Tier 3 · On-Hit / Counter · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 3",
+    "sources": [
+      "On-Hit / Counter"
+    ],
+    "tags": [
+      "On-Hit / Counter",
+      "Price 1"
+    ],
+    "icon": "Icon_PassiveProps_PerfectPorcupine"
+  },
+  {
+    "slug": "phosphor-stone-shard",
+    "name": "Phosphor Stone Shard",
+    "badge": "Tier 3",
+    "subtitle": "Tier 3 · Fire / Poison Fog · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 3",
+    "sources": [
+      "Fire",
+      "Poison Fog",
+      "Fireball"
+    ],
+    "tags": [
+      "Fire",
+      "Poison Fog",
+      "Fireball",
+      "Price 1"
+    ],
+    "icon": "Icon_PassivePropsIcon_PhosphoriteFragment"
+  },
+  {
+    "slug": "dragon-glove-l",
+    "name": "Dragon Glove (L)",
+    "badge": "Tier 4",
+    "subtitle": "Tier 4 · Fire / Flame Ring · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 4",
+    "sources": [
+      "Fire",
+      "Flame Ring"
+    ],
+    "tags": [
+      "Fire",
+      "Flame Ring",
+      "Price 1"
+    ],
+    "icon": "Icon_PassiveProps_PiggyBank"
+  },
+  {
+    "slug": "magic-spike-shoes",
+    "name": "Magic Spike Shoes",
+    "badge": "Tier 3",
+    "subtitle": "Tier 3 · Rune Bullet / Rune Quake · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 3",
+    "sources": [
+      "Rune Bullet",
+      "Rune Quake"
+    ],
+    "tags": [
+      "Rune Bullet",
+      "Rune Quake",
+      "Price 1"
+    ],
+    "icon": "Icon_PassiveProps_PlatformHeels"
+  },
+  {
+    "slug": "paralyzing-toxin",
+    "name": "Paralyzing Toxin",
+    "badge": "Tier 3",
+    "subtitle": "Tier 3 · Poison · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 3",
+    "sources": [
+      "Poison"
+    ],
+    "tags": [
+      "Poison",
+      "Price 1"
+    ],
+    "icon": "Icon_PassivePropsIcon_PoisonAtkDownDebuff"
+  },
+  {
+    "slug": "eugene-s-handkerchief",
+    "name": "Eugene's Handkerchief",
+    "badge": "Tier 4",
+    "subtitle": "Tier 4 · Poison / Cyclical · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 4",
+    "sources": [
+      "Poison",
+      "Cyclical"
+    ],
+    "tags": [
+      "Poison",
+      "Cyclical",
+      "Price 1"
+    ],
+    "icon": "Icon_PassivePropsIcon_PoisonAttrByTime"
+  },
+  {
+    "slug": "gardener-s-horticultural-gloves",
+    "name": "Gardener's Horticultural Gloves",
+    "badge": "Tier 4",
+    "subtitle": "Tier 4 · Poison / Summon · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 4",
+    "sources": [
+      "Poison",
+      "Summon"
+    ],
+    "tags": [
+      "Poison",
+      "Summon",
+      "Price 1"
+    ],
+    "icon": "Icon_PassivePropsIcon_PoisonBomberBySlash"
+  },
+  {
+    "slug": "small-venom-lump",
+    "name": "Small Venom Lump",
+    "badge": "Tier 2",
+    "subtitle": "Tier 2 · Poison · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 2",
+    "sources": [
+      "Poison"
+    ],
+    "tags": [
+      "Poison",
+      "Price 1"
+    ],
+    "icon": "Icon_PassivePropsIcon_PoisonDmgUp_Lv1"
+  },
+  {
+    "slug": "toxic-lump",
+    "name": "Toxic Lump",
+    "badge": "Tier 3",
+    "subtitle": "Tier 3 · Poison · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 3",
+    "sources": [
+      "Poison"
+    ],
+    "tags": [
+      "Poison",
+      "Price 1"
+    ],
+    "icon": "Icon_PassivePropsIcon_PoisonDmgUp_Lv2"
+  },
+  {
+    "slug": "broken-toxic-orb",
+    "name": "Broken Toxic Orb",
+    "badge": "Tier 4",
+    "subtitle": "Tier 4 · Poison · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 4",
+    "sources": [
+      "Poison"
+    ],
+    "tags": [
+      "Poison",
+      "Price 1"
+    ],
+    "icon": "Icon_PassivePropsIcon_PoisonDmgUp_Lv3"
+  },
+  {
+    "slug": "broken-toxic-orb-2",
+    "name": "Broken Toxic Orb",
+    "badge": "Tier 4",
+    "subtitle": "Tier 4 · Poison · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 4",
+    "sources": [
+      "Poison"
+    ],
+    "tags": [
+      "Poison",
+      "Price 1"
+    ],
+    "icon": "Icon_PassivePropsIcon_PoisonDmgUp_Lv3_1"
+  },
+  {
+    "slug": "triple-toxic-orb",
+    "name": "Triple Toxic Orb",
+    "badge": "Tier 5",
+    "subtitle": "Tier 5 · Poison · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 5",
+    "sources": [
+      "Poison"
+    ],
+    "tags": [
+      "Poison",
+      "Price 1"
+    ],
+    "icon": "Icon_PassivePropsIcon_PoisonDmgUp_Lv3_12"
+  },
+  {
+    "slug": "broken-toxic-orb-3",
+    "name": "Broken Toxic Orb",
+    "badge": "Tier 4",
+    "subtitle": "Tier 4 · Poison · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 4",
+    "sources": [
+      "Poison"
+    ],
+    "tags": [
+      "Poison",
+      "Price 1"
+    ],
+    "icon": "Icon_PassivePropsIcon_PoisonDmgUp_Lv3_2"
+  },
+  {
+    "slug": "rotten-poison-doll",
+    "name": "Rotten Poison Doll",
+    "badge": "Tier 4",
+    "subtitle": "Tier 4 · Poison / Summon · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 4",
+    "sources": [
+      "Poison",
+      "Summon"
+    ],
+    "tags": [
+      "Poison",
+      "Summon",
+      "Price 1"
+    ],
+    "icon": "Icon_PassiveProps_PoisonElement"
+  },
+  {
+    "slug": "toxic-frog-flippers",
+    "name": "Toxic Frog Flippers",
+    "badge": "Tier 3",
+    "subtitle": "Tier 3 · Poison / Poison Fog · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 3",
+    "sources": [
+      "Poison",
+      "Poison Fog",
+      "Fire"
+    ],
+    "tags": [
+      "Poison",
+      "Poison Fog",
+      "Fire",
+      "Price 1"
+    ],
+    "icon": "Icon_PassiveProps_Frogflipper"
+  },
+  {
+    "slug": "poison-gas-mushroom",
+    "name": "Poison Gas Mushroom",
+    "badge": "Tier 4",
+    "subtitle": "Tier 4 · Poison / Poison Fog · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 4",
+    "sources": [
+      "Poison",
+      "Poison Fog",
+      "Fire"
+    ],
+    "tags": [
+      "Poison",
+      "Poison Fog",
+      "Fire",
+      "Price 1"
+    ],
+    "icon": "Icon_PassivePropsIcon_PoisonGetPoisonSpring"
+  },
+  {
+    "slug": "bone-eating-venom",
+    "name": "Bone-Eating Venom",
+    "badge": "Tier 4",
+    "subtitle": "Tier 4 · Poison · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 4",
+    "sources": [
+      "Poison"
+    ],
+    "tags": [
+      "Poison",
+      "Price 1"
+    ],
+    "icon": "Icon_PassivePropsIcon_BoneLossVenom"
+  },
+  {
+    "slug": "dangerous-syringe",
+    "name": "Dangerous Syringe",
+    "badge": "Tier 3",
+    "subtitle": "Tier 3 · Poison / Fire · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 3",
+    "sources": [
+      "Poison",
+      "Fire",
+      "Ice",
+      "Electric"
+    ],
+    "tags": [
+      "Poison",
+      "Fire",
+      "Ice",
+      "Price 1"
+    ],
+    "icon": "Icon_PassivePropsIcon_PoisonLowerAttrR"
+  },
+  {
+    "slug": "venom-catalyst",
+    "name": "Venom Catalyst",
+    "badge": "Tier 5",
+    "subtitle": "Tier 5 · Poison · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 5",
+    "sources": [
+      "Poison"
+    ],
+    "tags": [
+      "Poison",
+      "Price 1"
+    ],
+    "icon": "Icon_PassivePropsIcon_PoisonousCatalyst"
+  },
+  {
+    "slug": "giant-moth-s-broken-wing",
+    "name": "Giant Moth's Broken Wing",
+    "badge": "Tier 4",
+    "subtitle": "Tier 4 · Rune Quake / Poison · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 4",
+    "sources": [
+      "Rune Quake",
+      "Poison"
+    ],
+    "tags": [
+      "Rune Quake",
+      "Poison",
+      "Price 1"
+    ],
+    "icon": "Icon_PassivePropsIcon_PoisonRuneQuake"
+  },
+  {
+    "slug": "eerie-crucible",
+    "name": "Eerie Crucible",
+    "badge": "Tier 3",
+    "subtitle": "Tier 3 · Poison Fog / Poison · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 3",
+    "sources": [
+      "Poison Fog",
+      "Poison"
+    ],
+    "tags": [
+      "Poison Fog",
+      "Poison",
+      "Price 1"
+    ],
+    "icon": "Icon_PassivePropsIcon_PoisonSpringAttr"
+  },
+  {
+    "slug": "spore-dandelion",
+    "name": "Spore Dandelion",
+    "badge": "Tier 4",
+    "subtitle": "Tier 4 · Poison Fog / Fire · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 4",
+    "sources": [
+      "Poison Fog",
+      "Fire"
+    ],
+    "tags": [
+      "Poison Fog",
+      "Fire",
+      "Price 1"
+    ],
+    "icon": "Icon_PassivePropsIcon_PoisonSpringMove"
+  },
+  {
+    "slug": "toxic-eau-de-parfum",
+    "name": "Toxic Eau de Parfum",
+    "badge": "Tier 4",
+    "subtitle": "Tier 4 · Poison Fog / Poison · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 4",
+    "sources": [
+      "Poison Fog",
+      "Poison",
+      "Fire"
+    ],
+    "tags": [
+      "Poison Fog",
+      "Poison",
+      "Fire",
+      "Price 1"
+    ],
+    "icon": "Icon_PassivePropsIcon_PoisonSpringRunner"
+  },
+  {
+    "slug": "toxic-aerosol",
+    "name": "Toxic Aerosol",
+    "badge": "Tier 3",
+    "subtitle": "Tier 3 · Poison Fog / Poison · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 3",
+    "sources": [
+      "Poison Fog",
+      "Poison"
+    ],
+    "tags": [
+      "Poison Fog",
+      "Poison",
+      "Price 1"
+    ],
+    "icon": "Icon_PassivePropsIcon_PoisonSpringSpdDown"
+  },
+  {
+    "slug": "dangerous-retort",
+    "name": "Dangerous Retort",
+    "badge": "Tier 4",
+    "subtitle": "Tier 4 · Poison / Fire · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 4",
+    "sources": [
+      "Poison",
+      "Fire",
+      "Poison Fog"
+    ],
+    "tags": [
+      "Poison",
+      "Fire",
+      "Poison Fog",
+      "Price 1"
+    ],
+    "icon": "Icon_PassivePropsIcon_PoisonStack"
+  },
+  {
+    "slug": "gloomy-ice-crown-3",
+    "name": "Gloomy Ice Crown",
+    "badge": "Tier 4",
+    "subtitle": "Tier 4 · Ice · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 4",
+    "sources": [
+      "Ice"
+    ],
+    "tags": [
+      "Ice",
+      "Price 1"
+    ],
+    "icon": "Icon_PassivePropsIcon_TheCrownOfIce_Lv3"
+  },
+  {
+    "slug": "red-insignia-base",
+    "name": "Red Insignia Base",
+    "badge": "Tier 2",
+    "subtitle": "Tier 2 · Rune Break · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 2",
+    "sources": [
+      "Rune Break"
+    ],
+    "tags": [
+      "Rune Break",
+      "Price 1"
+    ],
+    "icon": "Icon_PassivePropsIcon_ProofOfAkhil_Lv1"
+  },
+  {
+    "slug": "red-patten-component",
+    "name": "Red Patten Component",
+    "badge": "Tier 3",
+    "subtitle": "Tier 3 · Rune Break · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 3",
+    "sources": [
+      "Rune Break"
+    ],
+    "tags": [
+      "Rune Break",
+      "Price 1"
+    ],
+    "icon": "Icon_PassivePropsIcon_ProofOfAkhil_Lv2"
+  },
+  {
+    "slug": "broken-akhil-insignia",
+    "name": "Broken Akhil Insignia",
+    "badge": "Tier 4",
+    "subtitle": "Tier 4 · Rune Break · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 4",
+    "sources": [
+      "Rune Break"
+    ],
+    "tags": [
+      "Rune Break",
+      "Price 1"
+    ],
+    "icon": "Icon_PassivePropsIcon_ProofOfAkhil_Lv3"
+  },
+  {
+    "slug": "broken-akhil-insignia-2",
+    "name": "Broken Akhil Insignia",
+    "badge": "Tier 4",
+    "subtitle": "Tier 4 · Rune Break · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 4",
+    "sources": [
+      "Rune Break"
+    ],
+    "tags": [
+      "Rune Break",
+      "Price 1"
+    ],
+    "icon": "Icon_PassivePropsIcon_ProofOfAkhil_Lv3_1"
+  },
+  {
+    "slug": "akhil-insignia",
+    "name": "Akhil Insignia",
+    "badge": "Tier 5",
+    "subtitle": "Tier 5 · Rune Break · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 5",
+    "sources": [
+      "Rune Break"
+    ],
+    "tags": [
+      "Rune Break",
+      "Price 1"
+    ],
+    "icon": "Icon_PassivePropsIcon_ProofOfAkhil_Lv3_12"
+  },
+  {
+    "slug": "broken-akhil-insignia-3",
+    "name": "Broken Akhil Insignia",
+    "badge": "Tier 4",
+    "subtitle": "Tier 4 · Rune Break · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 4",
+    "sources": [
+      "Rune Break"
+    ],
+    "tags": [
+      "Rune Break",
+      "Price 1"
+    ],
+    "icon": "Icon_PassivePropsIcon_ProofOfAkhil_Lv3_2"
+  },
+  {
+    "slug": "suppression-emblem",
+    "name": "Suppression Emblem",
+    "badge": "Tier 3",
+    "subtitle": "Tier 3 · Rune Break / Crit · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 3",
+    "sources": [
+      "Rune Break",
+      "Crit"
+    ],
+    "tags": [
+      "Rune Break",
+      "Crit",
+      "Price 1"
+    ],
+    "icon": "Icon_PassiveProps_ProofOfZealot"
+  },
+  {
+    "slug": "mercenary-mage-handbook",
+    "name": "Mercenary Mage Handbook",
+    "badge": "Tier 3",
+    "subtitle": "Tier 3 · Weapon Skill / Rune Bullet · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 3",
+    "sources": [
+      "Weapon Skill",
+      "Rune Bullet"
+    ],
+    "tags": [
+      "Weapon Skill",
+      "Rune Bullet",
+      "Price 1"
+    ],
+    "icon": "Icon_PassiveProps_PropManual"
+  },
+  {
+    "slug": "shield-of-adherence",
+    "name": "Shield of Adherence",
+    "badge": "Tier 4",
+    "subtitle": "Tier 4 · Survival / Green Rune · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 4",
+    "sources": [
+      "Survival",
+      "Green Rune"
+    ],
+    "tags": [
+      "Survival",
+      "Green Rune",
+      "Price 1"
+    ],
+    "icon": "Icon_PassiveProps_PunishImprint"
+  },
+  {
+    "slug": "life-dew",
+    "name": "Life Dew",
+    "badge": "Tier 2",
+    "subtitle": "Tier 2 · Survival · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 2",
+    "sources": [
+      "Survival"
+    ],
+    "tags": [
+      "Survival",
+      "Price 1"
+    ],
+    "icon": "Icon_PassiveProps_ProtectOfPotion"
+  },
+  {
+    "slug": "exotic-beast-heart",
+    "name": "Exotic Beast Heart",
+    "badge": "Tier 5",
+    "subtitle": "Tier 5 · Rune Quake / Cyclical · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 5",
+    "sources": [
+      "Rune Quake",
+      "Cyclical",
+      "Survival"
+    ],
+    "tags": [
+      "Rune Quake",
+      "Cyclical",
+      "Survival",
+      "Price 1"
+    ],
+    "icon": "Icon_PassiveProps_ProofOfHero"
+  },
+  {
+    "slug": "dragon-s-flame-boot-r",
+    "name": "Dragon's Flame Boot (R)",
+    "badge": "Tier 3",
+    "subtitle": "Tier 3 · Fire / Flame Ring · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 3",
+    "sources": [
+      "Fire",
+      "Flame Ring"
+    ],
+    "tags": [
+      "Fire",
+      "Flame Ring",
+      "Price 1"
+    ],
+    "icon": "Icon_PassiveProps_DragonFootRight"
+  },
+  {
+    "slug": "puppet-s-broken-arm",
+    "name": "Puppet's Broken Arm",
+    "badge": "Tier 4",
+    "subtitle": "Tier 4 · Electric Flower / Electric · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 4",
+    "sources": [
+      "Electric Flower",
+      "Electric"
+    ],
+    "tags": [
+      "Electric Flower",
+      "Electric",
+      "Price 1"
+    ],
+    "icon": "Icon_PassivePropsIcon_DollArm"
+  },
+  {
+    "slug": "mana-chalice",
+    "name": "Mana Chalice",
+    "badge": "Tier 4",
+    "subtitle": "Tier 4 · Mana · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 4",
+    "sources": [
+      "Mana"
+    ],
+    "tags": [
+      "Mana",
+      "Price 1"
+    ],
+    "icon": "Icon_PassiveProps_Ruiyaduograil"
+  },
+  {
+    "slug": "ranger-s-feather-adornment",
+    "name": "Ranger's Feather Adornment",
+    "badge": "Tier 2",
+    "subtitle": "Tier 2 · Crit · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 2",
+    "sources": [
+      "Crit"
+    ],
+    "tags": [
+      "Crit",
+      "Price 1"
+    ],
+    "icon": "Icon_PassivePropsIcon_RangerHood_Lv1"
+  },
+  {
+    "slug": "ranger-s-cloak",
+    "name": "Ranger's Cloak",
+    "badge": "Tier 3",
+    "subtitle": "Tier 3 · Crit · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 3",
+    "sources": [
+      "Crit"
+    ],
+    "tags": [
+      "Crit",
+      "Price 1"
+    ],
+    "icon": "Icon_PassivePropsIcon_RangerHood_Lv2"
+  },
+  {
+    "slug": "broken-ranger-s-hood",
+    "name": "Broken Ranger's Hood",
+    "badge": "Tier 4",
+    "subtitle": "Tier 4 · Crit · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 4",
+    "sources": [
+      "Crit"
+    ],
+    "tags": [
+      "Crit",
+      "Price 1"
+    ],
+    "icon": "Icon_PassivePropsIcon_RangerHood_Lv3"
+  },
+  {
+    "slug": "broken-ranger-s-hood-2",
+    "name": "Broken Ranger's Hood",
+    "badge": "Tier 4",
+    "subtitle": "Tier 4 · Crit · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 4",
+    "sources": [
+      "Crit"
+    ],
+    "tags": [
+      "Crit",
+      "Price 1"
+    ],
+    "icon": "Icon_PassivePropsIcon_RangerHood_Lv3_1"
+  },
+  {
+    "slug": "legendary-ranger-s-coat",
+    "name": "Legendary Ranger's Coat",
+    "badge": "Tier 5",
+    "subtitle": "Tier 5 · Crit · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 5",
+    "sources": [
+      "Crit"
+    ],
+    "tags": [
+      "Crit",
+      "Price 1"
+    ],
+    "icon": "Icon_PassivePropsIcon_RangerHood_Lv3_12"
+  },
+  {
+    "slug": "broken-ranger-s-hood-3",
+    "name": "Broken Ranger's Hood",
+    "badge": "Tier 4",
+    "subtitle": "Tier 4 · Crit · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 4",
+    "sources": [
+      "Crit"
+    ],
+    "tags": [
+      "Crit",
+      "Price 1"
+    ],
+    "icon": "Icon_PassivePropsIcon_RangerHood_Lv3_2"
+  },
+  {
+    "slug": "red-blade-rapier",
+    "name": "Red Blade Rapier",
+    "badge": "Tier 3",
+    "subtitle": "Tier 3 · Rune Break / Crit · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 3",
+    "sources": [
+      "Rune Break",
+      "Crit"
+    ],
+    "tags": [
+      "Rune Break",
+      "Crit",
+      "Price 1"
+    ],
+    "icon": "Icon_PassivePropsIcon_RapierOfAkhil"
+  },
+  {
+    "slug": "recycling-gloves",
+    "name": "Recycling Gloves",
+    "badge": "Tier 4",
+    "subtitle": "Tier 4 · Throw / Cyclical · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 4",
+    "sources": [
+      "Throw",
+      "Cyclical"
+    ],
+    "tags": [
+      "Throw",
+      "Cyclical",
+      "Price 1"
+    ],
+    "icon": "Icon_PassiveProps_RecyclingGloves"
+  },
+  {
+    "slug": "demon-wanted-poster",
+    "name": "Demon Wanted Poster",
+    "badge": "Tier 4",
+    "subtitle": "Tier 4 · Crit · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 4",
+    "sources": [
+      "Crit"
+    ],
+    "tags": [
+      "Crit",
+      "Price 1"
+    ],
+    "icon": "Icon_PassiveProps_Rebirth"
+  },
+  {
+    "slug": "rebirth-amulet",
+    "name": "Rebirth Amulet",
+    "badge": "Tier 4",
+    "subtitle": "Tier 4 · Survival · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 4",
+    "sources": [
+      "Survival"
+    ],
+    "tags": [
+      "Survival",
+      "Price 1"
+    ],
+    "icon": "Icon_PassiveProps_RebirthTalisman"
+  },
+  {
+    "slug": "broken-rebirth-amulet",
+    "name": "Broken Rebirth Amulet",
+    "badge": "Tier 4",
+    "subtitle": "Tier 4 · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 4",
+    "sources": [
+      "General"
+    ],
+    "tags": [
+      "Price 1"
+    ],
+    "icon": "Icon_PassiveProps_RebirthTalismanB"
+  },
+  {
+    "slug": "reconstruction-gloves",
+    "name": "Reconstruction Gloves",
+    "badge": "Tier 3",
+    "subtitle": "Tier 3 · Throw · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 3",
+    "sources": [
+      "Throw"
+    ],
+    "tags": [
+      "Throw",
+      "Price 1"
+    ],
+    "icon": "Icon_PassiveProps_RefactoringGloves"
+  },
+  {
+    "slug": "elixir-of-immortality",
+    "name": "Elixir of Immortality",
+    "badge": "Tier 3",
+    "subtitle": "Tier 3 · Survival · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 3",
+    "sources": [
+      "Survival"
+    ],
+    "tags": [
+      "Survival",
+      "Price 1"
+    ],
+    "icon": "Icon_PassiveProps_ProtectorOfLife"
+  },
+  {
+    "slug": "mana-recovery-furnace",
+    "name": "Mana Recovery Furnace",
+    "badge": "Tier 3",
+    "subtitle": "Tier 3 · Mana · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 3",
+    "sources": [
+      "Mana"
+    ],
+    "tags": [
+      "Mana",
+      "Price 1"
+    ],
+    "icon": "Icon_PassiveProps_MagicRecyclingFurnace"
+  },
+  {
+    "slug": "fishoid-warrior-s-totem",
+    "name": "Fishoid Warrior's Totem",
+    "badge": "Tier 4",
+    "subtitle": "Tier 4 · Summon · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 4",
+    "sources": [
+      "Summon"
+    ],
+    "tags": [
+      "Summon",
+      "Price 1"
+    ],
+    "icon": "Icon_PassiveProps_FishManPillarRed"
+  },
+  {
+    "slug": "auto-repair-device",
+    "name": "Auto-Repair Device",
+    "badge": "Tier 4",
+    "subtitle": "Tier 4 · On-Kill / Weapon Skill · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 4",
+    "sources": [
+      "On-Kill",
+      "Weapon Skill",
+      "Throw"
+    ],
+    "tags": [
+      "On-Kill",
+      "Weapon Skill",
+      "Throw",
+      "Price 1"
+    ],
+    "icon": "Icon_PassivePropsIcon_AutomaticMaintenanceDevice"
+  },
+  {
+    "slug": "werther-s-flawless-crystal-ball",
+    "name": "Werther's Flawless Crystal Ball",
+    "badge": "Tier 4",
+    "subtitle": "Tier 4 · Mana / Survival · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 4",
+    "sources": [
+      "Mana",
+      "Survival",
+      "Blue Rune"
+    ],
+    "tags": [
+      "Mana",
+      "Survival",
+      "Blue Rune",
+      "Price 1"
+    ],
+    "icon": "Icon_PassivePropsIcon_ReduceDamageByMP"
+  },
+  {
+    "slug": "dragon-glove-r",
+    "name": "Dragon Glove (R)",
+    "badge": "Tier 4",
+    "subtitle": "Tier 4 · Fire / Flame Ring · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 4",
+    "sources": [
+      "Fire",
+      "Flame Ring"
+    ],
+    "tags": [
+      "Fire",
+      "Flame Ring",
+      "Price 1"
+    ],
+    "icon": "Icon_PassiveProps_RingOfEarth"
+  },
+  {
+    "slug": "holy-son-icon",
+    "name": "Holy Son Icon",
+    "badge": "Tier 4",
+    "subtitle": "Tier 4 · Rune Quake / Survival · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 4",
+    "sources": [
+      "Rune Quake",
+      "Survival"
+    ],
+    "tags": [
+      "Rune Quake",
+      "Survival",
+      "Price 1"
+    ],
+    "icon": "Icon_PassiveProps_RingOfThief"
+  },
+  {
+    "slug": "tough-carapace",
+    "name": "Tough Carapace",
+    "badge": "Tier 3",
+    "subtitle": "Tier 3 · Cyclical / Survival · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 3",
+    "sources": [
+      "Cyclical",
+      "Survival"
+    ],
+    "tags": [
+      "Cyclical",
+      "Survival",
+      "Price 1"
+    ],
+    "icon": "Icon_PassiveProps_RobustShell"
+  },
+  {
+    "slug": "last-stand-bracers",
+    "name": "Last-Stand Bracers",
+    "badge": "Tier 3",
+    "subtitle": "Tier 3 · Rune Break · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 3",
+    "sources": [
+      "Rune Break"
+    ],
+    "tags": [
+      "Rune Break",
+      "Price 1"
+    ],
+    "icon": "Icon_PassivePropsIcon_BackWaterWristGuard"
+  },
+  {
+    "slug": "redstone-carver",
+    "name": "Redstone Carver",
+    "badge": "Tier 4",
+    "subtitle": "Tier 4 · Rune Break / Direct Damage · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 4",
+    "sources": [
+      "Rune Break",
+      "Direct Damage"
+    ],
+    "tags": [
+      "Rune Break",
+      "Direct Damage",
+      "Price 1"
+    ],
+    "icon": "Icon_PassivePropsIcon_RedstoneCarvingKnife"
+  },
+  {
+    "slug": "red-soul-relic",
+    "name": "Red Soul Relic",
+    "badge": "Tier 4",
+    "subtitle": "Tier 4 · Rune Break · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 4",
+    "sources": [
+      "Rune Break"
+    ],
+    "tags": [
+      "Rune Break",
+      "Price 1"
+    ],
+    "icon": "Icon_PassivePropsIcon_RedSoulArtifact"
+  },
+  {
+    "slug": "green-insignia-base",
+    "name": "Green Insignia Base",
+    "badge": "Tier 2",
+    "subtitle": "Tier 2 · Rune Quake · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 2",
+    "sources": [
+      "Rune Quake"
+    ],
+    "tags": [
+      "Rune Quake",
+      "Price 1"
+    ],
+    "icon": "Icon_PassivePropsIcon_RuneBreakDmgUp_Lv1"
+  },
+  {
+    "slug": "green-patten-component",
+    "name": "Green Patten Component",
+    "badge": "Tier 3",
+    "subtitle": "Tier 3 · Rune Quake · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 3",
+    "sources": [
+      "Rune Quake"
+    ],
+    "tags": [
+      "Rune Quake",
+      "Price 1"
+    ],
+    "icon": "Icon_PassivePropsIcon_RuneBreakDmgUp_Lv2"
+  },
+  {
+    "slug": "broken-parati-s-insignia",
+    "name": "Broken Parati's Insignia",
+    "badge": "Tier 4",
+    "subtitle": "Tier 4 · Rune Quake · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 4",
+    "sources": [
+      "Rune Quake"
+    ],
+    "tags": [
+      "Rune Quake",
+      "Price 1"
+    ],
+    "icon": "Icon_PassivePropsIcon_RuneBreakDmgUp_Lv3"
+  },
+  {
+    "slug": "broken-parati-s-insignia-2",
+    "name": "Broken Parati's Insignia",
+    "badge": "Tier 4",
+    "subtitle": "Tier 4 · Rune Quake · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 4",
+    "sources": [
+      "Rune Quake"
+    ],
+    "tags": [
+      "Rune Quake",
+      "Price 1"
+    ],
+    "icon": "Icon_PassivePropsIcon_RuneBreakDmgUp_Lv3_2"
+  },
+  {
+    "slug": "parati-s-insignia",
+    "name": "Parati's Insignia",
+    "badge": "Tier 5",
+    "subtitle": "Tier 5 · Rune Quake · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 5",
+    "sources": [
+      "Rune Quake"
+    ],
+    "tags": [
+      "Rune Quake",
+      "Price 1"
+    ],
+    "icon": "Icon_PassivePropsIcon_RuneBreakDmgUp_Lv3_12"
+  },
+  {
+    "slug": "broken-parati-s-insignia-3",
+    "name": "Broken Parati's Insignia",
+    "badge": "Tier 4",
+    "subtitle": "Tier 4 · Rune Quake · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 4",
+    "sources": [
+      "Rune Quake"
+    ],
+    "tags": [
+      "Rune Quake",
+      "Price 1"
+    ],
+    "icon": "Icon_PassivePropsIcon_RuneBreakDmgUp_Lv3_1"
+  },
+  {
+    "slug": "redstone-knuckles",
+    "name": "Redstone Knuckles",
+    "badge": "Tier 3",
+    "subtitle": "Tier 3 · Rune Break / Direct Damage · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 3",
+    "sources": [
+      "Rune Break",
+      "Direct Damage"
+    ],
+    "tags": [
+      "Rune Break",
+      "Direct Damage",
+      "Price 1"
+    ],
+    "icon": "Icon_PassivePropsIcon_RedstoneRefersToTheTiger"
+  },
+  {
+    "slug": "rune-blade-sheath",
+    "name": "Rune Blade Sheath",
+    "badge": "Tier 4",
+    "subtitle": "Tier 4 · Rune Break / Shield · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 4",
+    "sources": [
+      "Rune Break",
+      "Shield",
+      "Ice"
+    ],
+    "tags": [
+      "Rune Break",
+      "Shield",
+      "Ice",
+      "Price 1"
+    ],
+    "icon": "Icon_PassivePropsIcon_RunBladeSheath"
+  },
+  {
+    "slug": "toxic-whetstone",
+    "name": "Toxic Whetstone",
+    "badge": "Tier 4",
+    "subtitle": "Tier 4 · Rune Break / Poison · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 4",
+    "sources": [
+      "Rune Break",
+      "Poison"
+    ],
+    "tags": [
+      "Rune Break",
+      "Poison",
+      "Price 1"
+    ],
+    "icon": "Icon_PassivePropsIcon_PoisonousGrindingstone"
+  },
+  {
+    "slug": "blue-insignia-base",
+    "name": "Blue Insignia Base",
+    "badge": "Tier 2",
+    "subtitle": "Tier 2 · Rune Bullet · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 2",
+    "sources": [
+      "Rune Bullet"
+    ],
+    "tags": [
+      "Rune Bullet",
+      "Price 1"
+    ],
+    "icon": "Icon_PassivePropsIcon_RuneBulletDamageUP_Lv1"
+  },
+  {
+    "slug": "blue-pattern-component",
+    "name": "Blue Pattern Component",
+    "badge": "Tier 3",
+    "subtitle": "Tier 3 · Rune Bullet · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 3",
+    "sources": [
+      "Rune Bullet"
+    ],
+    "tags": [
+      "Rune Bullet",
+      "Price 1"
+    ],
+    "icon": "Icon_PassivePropsIcon_RuneBulletDamageUP_Lv2"
+  },
+  {
+    "slug": "broken-nairu-insignia",
+    "name": "Broken Nairu Insignia",
+    "badge": "Tier 4",
+    "subtitle": "Tier 4 · Rune Bullet · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 4",
+    "sources": [
+      "Rune Bullet"
+    ],
+    "tags": [
+      "Rune Bullet",
+      "Price 1"
+    ],
+    "icon": "Icon_PassivePropsIcon_RuneBulletDamageUP_Lv3"
+  },
+  {
+    "slug": "broken-nairu-insignia-2",
+    "name": "Broken Nairu Insignia",
+    "badge": "Tier 4",
+    "subtitle": "Tier 4 · Rune Bullet · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 4",
+    "sources": [
+      "Rune Bullet"
+    ],
+    "tags": [
+      "Rune Bullet",
+      "Price 1"
+    ],
+    "icon": "Icon_PassivePropsIcon_RuneBulletDamageUP_Lv3_1"
+  },
+  {
+    "slug": "nairu-insignia",
+    "name": "Nairu Insignia",
+    "badge": "Tier 5",
+    "subtitle": "Tier 5 · Rune Bullet · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 5",
+    "sources": [
+      "Rune Bullet"
+    ],
+    "tags": [
+      "Rune Bullet",
+      "Price 1"
+    ],
+    "icon": "Icon_PassivePropsIcon_RuneBulletDamageUP_Lv3_12"
+  },
+  {
+    "slug": "broken-nairu-insignia-3",
+    "name": "Broken Nairu Insignia",
+    "badge": "Tier 4",
+    "subtitle": "Tier 4 · Rune Bullet · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 4",
+    "sources": [
+      "Rune Bullet"
+    ],
+    "tags": [
+      "Rune Bullet",
+      "Price 1"
+    ],
+    "icon": "Icon_PassivePropsIcon_RuneBulletDamageUP_Lv3_2"
+  },
+  {
+    "slug": "blue-soul-relic",
+    "name": "Blue Soul Relic",
+    "badge": "Tier 4",
+    "subtitle": "Tier 4 · Rune Bullet · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 4",
+    "sources": [
+      "Rune Bullet"
+    ],
+    "tags": [
+      "Rune Bullet",
+      "Price 1"
+    ],
+    "icon": "Icon_PassivePropsIcon_BlueSoulArtifact"
+  },
+  {
+    "slug": "staff-of-the-black-mage",
+    "name": "Staff of the Black Mage",
+    "badge": "Tier 5",
+    "subtitle": "Tier 5 · Rune Bullet / Mana · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 5",
+    "sources": [
+      "Rune Bullet",
+      "Mana",
+      "Rune Quake"
+    ],
+    "tags": [
+      "Rune Bullet",
+      "Mana",
+      "Rune Quake",
+      "Price 1"
+    ],
+    "icon": "Icon_PassivePropsIcon_RuneBulletDmgUpBySA"
+  },
+  {
+    "slug": "demonic-crystal-ball",
+    "name": "Demonic Crystal Ball",
+    "badge": "Tier 3",
+    "subtitle": "Tier 3 · Rune Bullet · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 3",
+    "sources": [
+      "Rune Bullet"
+    ],
+    "tags": [
+      "Rune Bullet",
+      "Price 1"
+    ],
+    "icon": "Icon_PassivePropsIcon_RuneBulletGetSkillAtkUp"
+  },
+  {
+    "slug": "green-soul-relic",
+    "name": "Green Soul Relic",
+    "badge": "Tier 4",
+    "subtitle": "Tier 4 · Rune Quake · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 4",
+    "sources": [
+      "Rune Quake"
+    ],
+    "tags": [
+      "Rune Quake",
+      "Price 1"
+    ],
+    "icon": "Icon_PassivePropsIcon_GreenSoulWeapon"
+  },
+  {
+    "slug": "parati-s-rune-dagger",
+    "name": "Parati's Rune Dagger",
+    "badge": "Tier 4",
+    "subtitle": "Tier 4 · Rune Quake · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 4",
+    "sources": [
+      "Rune Quake"
+    ],
+    "tags": [
+      "Rune Quake",
+      "Price 1"
+    ],
+    "icon": "Icon_PassivePropsIcon_RuneQuakeMark"
+  },
+  {
+    "slug": "guardian-amulet",
+    "name": "Guardian Amulet",
+    "badge": "Tier 3",
+    "subtitle": "Tier 3 · Green Rune / Shield · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 3",
+    "sources": [
+      "Green Rune",
+      "Shield"
+    ],
+    "tags": [
+      "Green Rune",
+      "Shield",
+      "Price 1"
+    ],
+    "icon": "Icon_PassiveProps_113"
+  },
+  {
+    "slug": "cracked-seal-disc-3",
+    "name": "Cracked Seal Disc",
+    "badge": "Tier 4",
+    "subtitle": "Tier 4 · Survival / Green Rune · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 4",
+    "sources": [
+      "Survival",
+      "Green Rune"
+    ],
+    "tags": [
+      "Survival",
+      "Green Rune",
+      "Price 1"
+    ],
+    "icon": "Icon_PassivePropsIcon_LifeJadeSeal_Lv3"
+  },
+  {
+    "slug": "life-stopwatch",
+    "name": "Life Stopwatch",
+    "badge": "Tier 4",
+    "subtitle": "Tier 4 · Cyclical / Green Rune · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 4",
+    "sources": [
+      "Cyclical",
+      "Green Rune",
+      "Shield"
+    ],
+    "tags": [
+      "Cyclical",
+      "Green Rune",
+      "Shield",
+      "Price 1"
+    ],
+    "icon": "Icon_PassiveProps_EmergencyEscape"
+  },
+  {
+    "slug": "mystic-soul-s-blessing",
+    "name": "Mystic Soul's Blessing",
+    "badge": "Tier 4",
+    "subtitle": "Tier 4 · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 4",
+    "sources": [
+      "General"
+    ],
+    "tags": [
+      "Price 1"
+    ],
+    "icon": "Icon_Soul_4"
+  },
+  {
+    "slug": "mana-saw-blade-shard",
+    "name": "Mana Saw Blade Shard",
+    "badge": "Tier 4",
+    "subtitle": "Tier 4 · Direct Damage · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 4",
+    "sources": [
+      "Direct Damage"
+    ],
+    "tags": [
+      "Direct Damage",
+      "Price 1"
+    ],
+    "icon": "Icon_PassivePropsIcon_SawbladeFragments"
+  },
+  {
+    "slug": "burst-crystal-shard",
+    "name": "Burst Crystal Shard",
+    "badge": "Tier 4",
+    "subtitle": "Tier 4 · Fire / Fireball · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 4",
+    "sources": [
+      "Fire",
+      "Fireball"
+    ],
+    "tags": [
+      "Fire",
+      "Fireball",
+      "Price 1"
+    ],
+    "icon": "Icon_PassivePropsIcon_ShardOfDetonation"
+  },
+  {
+    "slug": "thunderbolt-core",
+    "name": "Thunderbolt Core",
+    "badge": "Tier 5",
+    "subtitle": "Tier 5 · Electric / Thunderbolt · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 5",
+    "sources": [
+      "Electric",
+      "Thunderbolt",
+      "Crit"
+    ],
+    "tags": [
+      "Electric",
+      "Thunderbolt",
+      "Crit",
+      "Price 1"
+    ],
+    "icon": "Icon_PassivePropsIcon_shockCore"
+  },
+  {
+    "slug": "magical-agate",
+    "name": "Magical Agate",
+    "badge": "Tier 2",
+    "subtitle": "Tier 2 · Weapon Skill / Rune Bullet · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 2",
+    "sources": [
+      "Weapon Skill",
+      "Rune Bullet"
+    ],
+    "tags": [
+      "Weapon Skill",
+      "Rune Bullet",
+      "Price 1"
+    ],
+    "icon": "Icon_PassivePropsIcon_SkillAtkUp_Lv1"
+  },
+  {
+    "slug": "magical-sapphire",
+    "name": "Magical Sapphire",
+    "badge": "Tier 3",
+    "subtitle": "Tier 3 · Weapon Skill / Rune Bullet · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 3",
+    "sources": [
+      "Weapon Skill",
+      "Rune Bullet"
+    ],
+    "tags": [
+      "Weapon Skill",
+      "Rune Bullet",
+      "Price 1"
+    ],
+    "icon": "Icon_PassivePropsIcon_SkillAtkUp_Lv2"
+  },
+  {
+    "slug": "broken-mage-s-adornment",
+    "name": "Broken Mage's Adornment",
+    "badge": "Tier 4",
+    "subtitle": "Tier 4 · Weapon Skill / Rune Bullet · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 4",
+    "sources": [
+      "Weapon Skill",
+      "Rune Bullet",
+      "Blue Rune"
+    ],
+    "tags": [
+      "Weapon Skill",
+      "Rune Bullet",
+      "Blue Rune",
+      "Price 1"
+    ],
+    "icon": "Icon_PassivePropsIcon_SkillAtkUp_Lv3"
+  },
+  {
+    "slug": "broken-mage-s-adornment-2",
+    "name": "Broken Mage's Adornment",
+    "badge": "Tier 4",
+    "subtitle": "Tier 4 · Weapon Skill / Rune Bullet · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 4",
+    "sources": [
+      "Weapon Skill",
+      "Rune Bullet",
+      "Blue Rune"
+    ],
+    "tags": [
+      "Weapon Skill",
+      "Rune Bullet",
+      "Blue Rune",
+      "Price 1"
+    ],
+    "icon": "Icon_PassivePropsIcon_SkillAtkUp_Lv3_1"
+  },
+  {
+    "slug": "archmage-s-adornment",
+    "name": "Archmage's Adornment",
+    "badge": "Tier 5",
+    "subtitle": "Tier 5 · Weapon Skill / Rune Bullet · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 5",
+    "sources": [
+      "Weapon Skill",
+      "Rune Bullet",
+      "Blue Rune"
+    ],
+    "tags": [
+      "Weapon Skill",
+      "Rune Bullet",
+      "Blue Rune",
+      "Price 1"
+    ],
+    "icon": "Icon_PassivePropsIcon_SkillAtkUp_Lv3_12"
+  },
+  {
+    "slug": "broken-mage-s-adornment-3",
+    "name": "Broken Mage's Adornment",
+    "badge": "Tier 4",
+    "subtitle": "Tier 4 · Weapon Skill / Rune Bullet · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 4",
+    "sources": [
+      "Weapon Skill",
+      "Rune Bullet",
+      "Blue Rune"
+    ],
+    "tags": [
+      "Weapon Skill",
+      "Rune Bullet",
+      "Blue Rune",
+      "Price 1"
+    ],
+    "icon": "Icon_PassivePropsIcon_SkillAtkUp_Lv3_2"
+  },
+  {
+    "slug": "wounding-evil-dagger",
+    "name": "Wounding Evil Dagger",
+    "badge": "Tier 3",
+    "subtitle": "Tier 3 · Weapon Skill / Crit · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 3",
+    "sources": [
+      "Weapon Skill",
+      "Crit"
+    ],
+    "tags": [
+      "Weapon Skill",
+      "Crit",
+      "Price 1"
+    ],
+    "icon": "Icon_PassivePropsIcon_TheDemonDaggerOfSevereInjury"
+  },
+  {
+    "slug": "rotted-bone-spell-disk",
+    "name": "Rotted Bone Spell Disk",
+    "badge": "Tier 4",
+    "subtitle": "Tier 4 · Poison / Crit · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 4",
+    "sources": [
+      "Poison",
+      "Crit",
+      "Weapon Skill"
+    ],
+    "tags": [
+      "Poison",
+      "Crit",
+      "Weapon Skill",
+      "Price 1"
+    ],
+    "icon": "Icon_PassivePropsIcon_DecayedBoneCursePlate"
+  },
+  {
+    "slug": "overload-talisman",
+    "name": "Overload Talisman",
+    "badge": "Tier 4",
+    "subtitle": "Tier 4 · Weapon Skill / Mana · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 4",
+    "sources": [
+      "Weapon Skill",
+      "Mana"
+    ],
+    "tags": [
+      "Weapon Skill",
+      "Mana",
+      "Price 1"
+    ],
+    "icon": "Icon_PassivePropsIcon_OverloadMagicTalisman"
+  },
+  {
+    "slug": "slime-armor-plates",
+    "name": "Slime Armor Plates",
+    "badge": "Tier 3",
+    "subtitle": "Tier 3 · On-Hit / Counter / Survival · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 3",
+    "sources": [
+      "On-Hit / Counter",
+      "Survival",
+      "Green Rune"
+    ],
+    "tags": [
+      "On-Hit / Counter",
+      "Survival",
+      "Green Rune",
+      "Price 1"
+    ],
+    "icon": "Icon_PassiveProps_MucousArmorTablets"
+  },
+  {
+    "slug": "perfect-golem-core",
+    "name": "Perfect Golem Core",
+    "badge": "Tier 4",
+    "subtitle": "Tier 4 · Rune Bullet / Mana · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 4",
+    "sources": [
+      "Rune Bullet",
+      "Mana"
+    ],
+    "tags": [
+      "Rune Bullet",
+      "Mana",
+      "Price 1"
+    ],
+    "icon": "Icon_PassiveProps_SmallCore"
+  },
+  {
+    "slug": "supply-beacon",
+    "name": "Supply Beacon",
+    "badge": "Tier 4",
+    "subtitle": "Tier 4 · Throw / Cyclical · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 4",
+    "sources": [
+      "Throw",
+      "Cyclical"
+    ],
+    "tags": [
+      "Throw",
+      "Cyclical",
+      "Price 1"
+    ],
+    "icon": "Icon_PassiveProps_BirdCallingMachine"
+  },
+  {
+    "slug": "smelly-headband",
+    "name": "Smelly Headband",
+    "badge": "Tier 2",
+    "subtitle": "Tier 2 · Mana · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 2",
+    "sources": [
+      "Mana"
+    ],
+    "tags": [
+      "Mana",
+      "Price 1"
+    ],
+    "icon": "Icon_PassiveProps_SmellHeadBand"
+  },
+  {
+    "slug": "soul-convergence-satchel",
+    "name": "Soul Convergence Satchel",
+    "badge": "Tier 4",
+    "subtitle": "Tier 4 · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 4",
+    "sources": [
+      "General"
+    ],
+    "tags": [
+      "Price 1"
+    ],
+    "icon": "Icon_PassiveProps_SoulGatheringFurnace"
+  },
+  {
+    "slug": "shriveled-orange",
+    "name": "Shriveled Orange",
+    "badge": "Tier 3",
+    "subtitle": "Tier 3 · Poison / Mana · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 3",
+    "sources": [
+      "Poison",
+      "Mana"
+    ],
+    "tags": [
+      "Poison",
+      "Mana",
+      "Price 1"
+    ],
+    "icon": "Icon_PassiveProps_SoulCrystalCore"
+  },
+  {
+    "slug": "sinister-dagger",
+    "name": "Sinister Dagger",
+    "badge": "Tier 3",
+    "subtitle": "Tier 3 · Crit · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 3",
+    "sources": [
+      "Crit"
+    ],
+    "tags": [
+      "Crit",
+      "Price 1"
+    ],
+    "icon": "Icon_PassiveProps_SourceOfFreeze"
+  },
+  {
+    "slug": "heart-of-life",
+    "name": "Heart of Life",
+    "badge": "Tier 4",
+    "subtitle": "Tier 4 · Survival / Green Rune · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 4",
+    "sources": [
+      "Survival",
+      "Green Rune"
+    ],
+    "tags": [
+      "Survival",
+      "Green Rune",
+      "Price 1"
+    ],
+    "icon": "Icon_PassiveProps_SourceOfPoison"
+  },
+  {
+    "slug": "akhil-s-spear-tip",
+    "name": "Akhil's Spear Tip",
+    "badge": "Tier 4",
+    "subtitle": "Tier 4 · Rune Break · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 4",
+    "sources": [
+      "Rune Break"
+    ],
+    "tags": [
+      "Rune Break",
+      "Price 1"
+    ],
+    "icon": "Icon_PassivePropsIcon_SpearOfAkhil"
+  },
+  {
+    "slug": "sturdy-leather-boots",
+    "name": "Sturdy Leather Boots",
+    "badge": "Tier 3",
+    "subtitle": "Tier 3 · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 3",
+    "sources": [
+      "General"
+    ],
+    "tags": [
+      "Price 1"
+    ],
+    "icon": "Icon_PassiveProps_SpeedUp"
+  },
+  {
+    "slug": "spore-nest",
+    "name": "Spore Nest",
+    "badge": "Tier 4",
+    "subtitle": "Tier 4 · Summon / Poison Fog · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 4",
+    "sources": [
+      "Summon",
+      "Poison Fog",
+      "Poison"
+    ],
+    "tags": [
+      "Summon",
+      "Poison Fog",
+      "Poison",
+      "Price 1"
+    ],
+    "icon": "Icon_PassivePropsIcon_SpiderNest"
+  },
+  {
+    "slug": "venomous-spider-chela",
+    "name": "Venomous Spider Chela",
+    "badge": "Tier 4",
+    "subtitle": "Tier 4 · Poison · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 4",
+    "sources": [
+      "Poison"
+    ],
+    "tags": [
+      "Poison",
+      "Price 1"
+    ],
+    "icon": "Icon_PassiveProps_QueenSpider"
+  },
+  {
+    "slug": "overflowing-elixir-flask",
+    "name": "Overflowing Elixir Flask",
+    "badge": "Tier 3",
+    "subtitle": "Tier 3 · Survival · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 3",
+    "sources": [
+      "Survival"
+    ],
+    "tags": [
+      "Survival",
+      "Price 1"
+    ],
+    "icon": "Icon_PassiveProps_OverflowAlchemyBottle"
+  },
+  {
+    "slug": "horn-of-the-storm",
+    "name": "Horn of the Storm",
+    "badge": "Tier 4",
+    "subtitle": "Tier 4 · Electric / Thunderbolt · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 4",
+    "sources": [
+      "Electric",
+      "Thunderbolt",
+      "Cyclical"
+    ],
+    "tags": [
+      "Electric",
+      "Thunderbolt",
+      "Cyclical",
+      "Price 1"
+    ],
+    "icon": "Icon_PassivePropsIcon_CapeOfStorms"
+  },
+  {
+    "slug": "sulfur-crystal",
+    "name": "Sulfur Crystal",
+    "badge": "Tier 4",
+    "subtitle": "Tier 4 · Fire / Cyclical · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 4",
+    "sources": [
+      "Fire",
+      "Cyclical",
+      "Poison Fog",
+      "Fireball"
+    ],
+    "tags": [
+      "Fire",
+      "Cyclical",
+      "Poison Fog",
+      "Price 1"
+    ],
+    "icon": "Icon_PassivePropsIcon_SulfurCrystal"
+  },
+  {
+    "slug": "warlord-s-war-drum",
+    "name": "Warlord's War Drum",
+    "badge": "Tier 5",
+    "subtitle": "Tier 5 · Summon / Crit · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 5",
+    "sources": [
+      "Summon",
+      "Crit"
+    ],
+    "tags": [
+      "Summon",
+      "Crit",
+      "Price 1"
+    ],
+    "icon": "Icon_PassivePropsIcon_ViolentWarDrum"
+  },
+  {
+    "slug": "ivilia-s-badge",
+    "name": "Ivilia's Badge",
+    "badge": "Tier 4",
+    "subtitle": "Tier 4 · Summon / On-Kill · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 4",
+    "sources": [
+      "Summon",
+      "On-Kill"
+    ],
+    "tags": [
+      "Summon",
+      "On-Kill",
+      "Price 1"
+    ],
+    "icon": "Icon_PassivePropsIcon_SummonRebirthFaster"
+  },
+  {
+    "slug": "invisible-blade",
+    "name": "Invisible Blade",
+    "badge": "Tier 5",
+    "subtitle": "Tier 5 · Rune Break / Fire · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 5",
+    "sources": [
+      "Rune Break",
+      "Fire",
+      "Electric",
+      "Crit"
+    ],
+    "tags": [
+      "Rune Break",
+      "Fire",
+      "Electric",
+      "Price 1"
+    ],
+    "icon": "Icon_PassiveProps_Sunstone"
+  },
+  {
+    "slug": "mass-produced-frisbee",
+    "name": "Mass-Produced Frisbee",
+    "badge": "Tier 3",
+    "subtitle": "Tier 3 · Throw · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 3",
+    "sources": [
+      "Throw"
+    ],
+    "tags": [
+      "Throw",
+      "Price 1"
+    ],
+    "icon": "Icon_PassivePropsIcon_MassProductionFlyingBlade"
+  },
+  {
+    "slug": "parati-s-rune-belt",
+    "name": "Parati's Rune Belt",
+    "badge": "Tier 3",
+    "subtitle": "Tier 3 · Rune Quake · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 3",
+    "sources": [
+      "Rune Quake"
+    ],
+    "tags": [
+      "Rune Quake",
+      "Price 1"
+    ],
+    "icon": "Icon_PassivePropsIcon_SurroundRuneQuake"
+  },
+  {
+    "slug": "akhil-s-scepter",
+    "name": "Akhil's Scepter",
+    "badge": "Tier 4",
+    "subtitle": "Tier 4 · Rune Break / Mana · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 4",
+    "sources": [
+      "Rune Break",
+      "Mana"
+    ],
+    "tags": [
+      "Rune Break",
+      "Mana",
+      "Price 1"
+    ],
+    "icon": "Icon_PassivePropsIcon_SwordStaffOfAkhil"
+  },
+  {
+    "slug": "swordsman-s-bracers",
+    "name": "Swordsman's Bracers",
+    "badge": "Tier 2",
+    "subtitle": "Tier 2 · Crit / Thunderbolt · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 2",
+    "sources": [
+      "Crit",
+      "Thunderbolt"
+    ],
+    "tags": [
+      "Crit",
+      "Thunderbolt",
+      "Price 1"
+    ],
+    "icon": "Icon_PassivePropsIcon_SwordsmanshipGloves_Lv1"
+  },
+  {
+    "slug": "lost-sword-insignia",
+    "name": "Lost Sword Insignia",
+    "badge": "Tier 3",
+    "subtitle": "Tier 3 · Crit / Thunderbolt · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 3",
+    "sources": [
+      "Crit",
+      "Thunderbolt"
+    ],
+    "tags": [
+      "Crit",
+      "Thunderbolt",
+      "Price 1"
+    ],
+    "icon": "Icon_PassivePropsIcon_SwordsmanshipGloves_Lv2"
+  },
+  {
+    "slug": "broken-swordsman-s-gloves",
+    "name": "Broken Swordsman's Gloves",
+    "badge": "Tier 4",
+    "subtitle": "Tier 4 · Thunderbolt / Crit · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 4",
+    "sources": [
+      "Thunderbolt",
+      "Crit"
+    ],
+    "tags": [
+      "Thunderbolt",
+      "Crit",
+      "Price 1"
+    ],
+    "icon": "Icon_PassivePropsIcon_SwordsmanshipGloves_Lv3"
+  },
+  {
+    "slug": "broken-swordsman-s-gloves-2",
+    "name": "Broken Swordsman's Gloves",
+    "badge": "Tier 4",
+    "subtitle": "Tier 4 · Thunderbolt / Crit · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 4",
+    "sources": [
+      "Thunderbolt",
+      "Crit"
+    ],
+    "tags": [
+      "Thunderbolt",
+      "Crit",
+      "Price 1"
+    ],
+    "icon": "Icon_PassivePropsIcon_SwordsmanshipGloves_Lv3_1"
+  },
+  {
+    "slug": "legendary-swordsman-s-gloves",
+    "name": "Legendary Swordsman's Gloves",
+    "badge": "Tier 5",
+    "subtitle": "Tier 5 · Thunderbolt / Crit · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 5",
+    "sources": [
+      "Thunderbolt",
+      "Crit"
+    ],
+    "tags": [
+      "Thunderbolt",
+      "Crit",
+      "Price 1"
+    ],
+    "icon": "Icon_PassivePropsIcon_SwordsmanshipGloves_Lv3_12"
+  },
+  {
+    "slug": "broken-swordsman-s-gloves-3",
+    "name": "Broken Swordsman's Gloves",
+    "badge": "Tier 4",
+    "subtitle": "Tier 4 · Thunderbolt / Crit · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 4",
+    "sources": [
+      "Thunderbolt",
+      "Crit"
+    ],
+    "tags": [
+      "Thunderbolt",
+      "Crit",
+      "Price 1"
+    ],
+    "icon": "Icon_PassivePropsIcon_SwordsmanshipGloves_Lv3_2"
+  },
+  {
+    "slug": "gadfly-ring",
+    "name": "Gadfly Ring",
+    "badge": "Tier 3",
+    "subtitle": "Tier 3 · Crit · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 3",
+    "sources": [
+      "Crit"
+    ],
+    "tags": [
+      "Crit",
+      "Price 1"
+    ],
+    "icon": "Icon_PassiveProps_TheGadFly"
+  },
+  {
+    "slug": "bile-ring",
+    "name": "Bile Ring",
+    "badge": "Tier 3",
+    "subtitle": "Tier 3 · On-Hit / Counter / Shield · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 3",
+    "sources": [
+      "On-Hit / Counter",
+      "Shield"
+    ],
+    "tags": [
+      "On-Hit / Counter",
+      "Shield",
+      "Price 1"
+    ],
+    "icon": "Icon_PassiveProps_TheRingOfBile"
+  },
+  {
+    "slug": "thunder-crystal-earring",
+    "name": "Thunder Crystal Earring",
+    "badge": "Tier 4",
+    "subtitle": "Tier 4 · Rune Bullet / Electric Flower · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 4",
+    "sources": [
+      "Rune Bullet",
+      "Electric Flower",
+      "Electric"
+    ],
+    "tags": [
+      "Rune Bullet",
+      "Electric Flower",
+      "Electric",
+      "Price 1"
+    ],
+    "icon": "Icon_PassiveProps_ThunderCrystalEarrings"
+  },
+  {
+    "slug": "thunder-in-a-bottle",
+    "name": "Thunder in a Bottle",
+    "badge": "Tier 4",
+    "subtitle": "Tier 4 · Summon / Electric · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 4",
+    "sources": [
+      "Summon",
+      "Electric",
+      "Electric Flower"
+    ],
+    "tags": [
+      "Summon",
+      "Electric",
+      "Electric Flower",
+      "Price 1"
+    ],
+    "icon": "Icon_PassiveProps_ThunderElement"
+  },
+  {
+    "slug": "lightning-rod",
+    "name": "Lightning Rod",
+    "badge": "Tier 3",
+    "subtitle": "Tier 3 · Electric / Thunderbolt · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 3",
+    "sources": [
+      "Electric",
+      "Thunderbolt",
+      "Crit"
+    ],
+    "tags": [
+      "Electric",
+      "Thunderbolt",
+      "Crit",
+      "Price 1"
+    ],
+    "icon": "Icon_PassiveProps_ThunderGatherNeedle"
+  },
+  {
+    "slug": "thunder-whetstone",
+    "name": "Thunder Whetstone",
+    "badge": "Tier 4",
+    "subtitle": "Tier 4 · Rune Break / Electric · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 4",
+    "sources": [
+      "Rune Break",
+      "Electric",
+      "Electric Flower"
+    ],
+    "tags": [
+      "Rune Break",
+      "Electric",
+      "Electric Flower",
+      "Price 1"
+    ],
+    "icon": "Icon_PassivePropsIcon_ThunderWhetstone"
+  },
+  {
+    "slug": "thunder-wreathed-saber",
+    "name": "Thunder-Wreathed Saber",
+    "badge": "Tier 5",
+    "subtitle": "Tier 5 · Electric / Electric Flower · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 5",
+    "sources": [
+      "Electric",
+      "Electric Flower"
+    ],
+    "tags": [
+      "Electric",
+      "Electric Flower",
+      "Price 1"
+    ],
+    "icon": "Icon_PassiveProps_EntangledThunderArmyBlade"
+  },
+  {
+    "slug": "toxic-sprayer",
+    "name": "Toxic Sprayer",
+    "badge": "Tier 4",
+    "subtitle": "Tier 4 · Poison Fog / Fire · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 4",
+    "sources": [
+      "Poison Fog",
+      "Fire",
+      "Cyclical"
+    ],
+    "tags": [
+      "Poison Fog",
+      "Fire",
+      "Cyclical",
+      "Price 1"
+    ],
+    "icon": "Icon_PassivePropsIcon_TimeGetPoisonSpring"
+  },
+  {
+    "slug": "thunder-spirit-s-head-ring",
+    "name": "Thunder Spirit's Head Ring",
+    "badge": "Tier 5",
+    "subtitle": "Tier 5 · Electric Flower / Electric · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 5",
+    "sources": [
+      "Electric Flower",
+      "Electric",
+      "Rune Bullet",
+      "Mana"
+    ],
+    "tags": [
+      "Electric Flower",
+      "Electric",
+      "Rune Bullet",
+      "Price 1"
+    ],
+    "icon": "Icon_PassiveProps_LeiLingCrown"
+  },
+  {
+    "slug": "thunder-stomping-boots",
+    "name": "Thunder-Stomping Boots",
+    "badge": "Tier 3",
+    "subtitle": "Tier 3 · Electric Flower / Electric · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 3",
+    "sources": [
+      "Electric Flower",
+      "Electric"
+    ],
+    "tags": [
+      "Electric Flower",
+      "Electric",
+      "Price 1"
+    ],
+    "icon": "Icon_PassivePropsIcon_TriggerElectricFlowerGetSpd"
+  },
+  {
+    "slug": "lightning-twin-chains",
+    "name": "Lightning Twin Chains",
+    "badge": "Tier 4",
+    "subtitle": "Tier 4 · Electric Flower / Electric · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 4",
+    "sources": [
+      "Electric Flower",
+      "Electric",
+      "Rune Bullet"
+    ],
+    "tags": [
+      "Electric Flower",
+      "Electric",
+      "Rune Bullet",
+      "Price 1"
+    ],
+    "icon": "Icon_PassivePropsIcon_TriggerGetElectricFlower"
+  },
+  {
+    "slug": "energy-orb",
+    "name": "Energy Orb",
+    "badge": "Tier 4",
+    "subtitle": "Tier 4 · Mana · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 4",
+    "sources": [
+      "Mana"
+    ],
+    "tags": [
+      "Mana",
+      "Price 1"
+    ],
+    "icon": "Icon_PassiveProps_Energy_serve"
+  },
+  {
+    "slug": "rune-echo-stone",
+    "name": "Rune Echo Stone",
+    "badge": "Tier 3",
+    "subtitle": "Tier 3 · Rune Bullet / Mana · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 3",
+    "sources": [
+      "Rune Bullet",
+      "Mana"
+    ],
+    "tags": [
+      "Rune Bullet",
+      "Mana",
+      "Price 1"
+    ],
+    "icon": "Icon_PassivePropsIcon_RuneEchoStone"
+  },
+  {
+    "slug": "orc-hero-badge",
+    "name": "Orc Hero Badge",
+    "badge": "Tier 3",
+    "subtitle": "Tier 3 · Crit / On-Kill · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 3",
+    "sources": [
+      "Crit",
+      "On-Kill"
+    ],
+    "tags": [
+      "Crit",
+      "On-Kill",
+      "Price 1"
+    ],
+    "icon": "Icon_PassiveProps_VoucherOfOrcishHero"
+  },
+  {
+    "slug": "endless-crystal-bag",
+    "name": "Endless Crystal Bag",
+    "badge": "Tier 4",
+    "subtitle": "Tier 4 · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 4",
+    "sources": [
+      "General"
+    ],
+    "tags": [
+      "Price 1"
+    ],
+    "icon": "Icon_PassiveProps_WeirdCarapax"
+  },
+  {
+    "slug": "kinetic-conversion-furnace",
+    "name": "Kinetic Conversion Furnace",
+    "badge": "Tier 4",
+    "subtitle": "Tier 4 · Direct Damage · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 4",
+    "sources": [
+      "Direct Damage"
+    ],
+    "tags": [
+      "Direct Damage",
+      "Price 1"
+    ],
+    "icon": "Icon_PassiveProps_KineticEnergyConversionFurnace"
+  },
+  {
+    "slug": "pulsating-tree-knot",
+    "name": "Pulsating Tree Knot",
+    "badge": "Tier 4",
+    "subtitle": "Tier 4 · Survival · Gold 1",
+    "summary": "Passive treasure.",
+    "filterGroup": "Tier 4",
+    "sources": [
+      "Survival"
+    ],
+    "tags": [
+      "Survival",
+      "Price 1"
+    ],
+    "icon": "Icon_PassiveProps_WoodKnightBurl"
+  }
+]

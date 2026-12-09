@@ -49,6 +49,11 @@ import {
 import { slotboundAllGuideEntries } from '@/lib/slotbound-guides-data';
 import { slotboundStageGuides } from '@/lib/slotbound-stages-data';
 import {
+  lostCastle2Paths,
+  lostCastle2WikiCategories,
+  lostCastle2WikiMeta,
+} from '@/components/game-wiki/lost-castle-2-config';
+import {
   evaluateEntityIndexability,
   evaluateGameHubIndexability,
   evaluateKindIndexability,
@@ -360,6 +365,36 @@ const slotboundSitemapPages = slotboundHubSeo.indexable
     ]
   : [];
 
+const lostCastle2LastModified = `${lostCastle2WikiMeta.extractedAt}T00:00:00.000Z`;
+const lostCastle2WikiSitemapPages = [
+  {
+    url: `${siteUrl}${lostCastle2Paths.guides}`,
+    lastModified: lostCastle2LastModified,
+    changeFrequency: 'monthly' as const,
+    priority: 0.85,
+  },
+  {
+    url: `${siteUrl}${lostCastle2Paths.wiki}`,
+    lastModified: lostCastle2LastModified,
+    changeFrequency: 'monthly' as const,
+    priority: 0.9,
+  },
+  ...lostCastle2WikiCategories
+    .filter(
+      (category) =>
+        evaluateKindIndexability({
+          count: category.count,
+          entities: [],
+        }).indexable,
+    )
+    .map((category) => ({
+      url: `${siteUrl}${category.href}`,
+      lastModified: lostCastle2LastModified,
+      changeFrequency: 'monthly' as const,
+      priority: 0.8,
+    })),
+];
+
 export default function sitemap(): MetadataRoute.Sitemap {
   return [
     ...voidBreakerReleasePaths.map((pathname) => ({
@@ -425,6 +460,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ...hadesIIWikiSitemapPages,
     ...brotatoWikiSitemapPages,
     ...slotboundSitemapPages,
+    ...lostCastle2WikiSitemapPages,
     {
       url: `${siteUrl}/games/cult-of-the-lamb/systems`,
       lastModified: '2026-11-28T00:00:00.000Z',

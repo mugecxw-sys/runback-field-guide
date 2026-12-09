@@ -1,0 +1,1895 @@
+[
+  {
+    "slug": "sacramental-robes",
+    "name": "Sacramental Robes",
+    "badge": "Cloth Armor",
+    "subtitle": "Max HP +57 → +171 (Lv.0–5) · Max MP +20 · Gold 1",
+    "summary": "The long robes of the Empire's clergy are commonly seen on the holy priests of the Empire.",
+    "filterGroup": "Cloth Armor",
+    "sources": [
+      "Has Sub-Stat"
+    ],
+    "tags": [
+      "Max MP +20",
+      "Price 1"
+    ],
+    "icon": "Icon_suit_CA_001"
+  },
+  {
+    "slug": "guardian-s-gray-robes",
+    "name": "Guardian’s Gray Robes",
+    "badge": "Cloth Armor",
+    "subtitle": "Max HP +56 → +174 (Lv.0–5) · Max MP +25 · Gold 1",
+    "summary": "The robes of the mages from Rhea Multa's Guardian Council. Gray robes and silver owl masks are the insignia of the mid-tier council mages.",
+    "filterGroup": "Cloth Armor",
+    "sources": [
+      "Has Sub-Stat"
+    ],
+    "tags": [
+      "Max MP +25",
+      "Price 1"
+    ],
+    "icon": "Icon_suit_CA_002"
+  },
+  {
+    "slug": "werther-s-fraudulent-robes",
+    "name": "Werther's Fraudulent Robes",
+    "badge": "Cloth Armor",
+    "subtitle": "Max HP +26 → +60 (Lv.0–5) · Max MP +30 · Gold 1",
+    "summary": "The previous owner of these robes was a famous con artist who was exiled by the Empire. The mouth on the hat appears to have the power to bewitch the minds of others.",
+    "filterGroup": "Cloth Armor",
+    "sources": [
+      "Has Sub-Stat"
+    ],
+    "tags": [
+      "Max MP +30",
+      "Price 1"
+    ],
+    "icon": "Icon_suit_CA_003"
+  },
+  {
+    "slug": "augur-s-robes",
+    "name": "Augur’s Robes",
+    "badge": "Cloth Armor",
+    "subtitle": "Max HP +49 → +160 (Lv.0–5) · Gold 1",
+    "summary": "The forest demi-humans possess a strong affinity for natural magic, and some of the most distinguished among them can even communicate with nature to divine the future.",
+    "filterGroup": "Cloth Armor",
+    "sources": [
+      "Max HP Only"
+    ],
+    "tags": [
+      "Price 1"
+    ],
+    "icon": "Icon_suit_CA_004"
+  },
+  {
+    "slug": "corrupt-clergy-robes",
+    "name": "Corrupt Clergy Robes",
+    "badge": "Cloth Armor",
+    "subtitle": "Max HP +55 → +164 (Lv.0–5) · Gold 1",
+    "summary": "When facing a devastating catastrophe, an old priest from a small village on the border abandoned his faith and responded to the call of an evil deity. Ultimately, the evil deity \"saved\" that village... at the cost of every villager’s soul.",
+    "filterGroup": "Cloth Armor",
+    "sources": [
+      "Max HP Only"
+    ],
+    "tags": [
+      "Price 1"
+    ],
+    "icon": "Icon_suit_CA_005"
+  },
+  {
+    "slug": "fallen-apprentice-s-robes",
+    "name": "Fallen Apprentice’s Robes",
+    "badge": "Cloth Armor",
+    "subtitle": "Max HP +54 → +162 (Lv.0–5) · Skill ATK +10% · Gold 1",
+    "summary": "Riyado, known as a nation of magic, has various official magical organizations and societies as well as many clandestine societies that engage in the forbidden study of dark magic.",
+    "filterGroup": "Cloth Armor",
+    "sources": [
+      "Has Sub-Stat"
+    ],
+    "tags": [
+      "Skill ATK +10%",
+      "Price 1"
+    ],
+    "icon": "Icon_suit_CA_006"
+  },
+  {
+    "slug": "village-prophet-s-outfit",
+    "name": "Village Prophet’s Outfit",
+    "badge": "Cloth Armor",
+    "subtitle": "Max HP +51 → +150 (Lv.0–5) · Gold 1",
+    "summary": "Every remote village seems to have eccentric seers with a bit of influence among the villagers. They believe that garlic and onions offer the best path to get closer to the divine.",
+    "filterGroup": "Cloth Armor",
+    "sources": [
+      "Max HP Only"
+    ],
+    "tags": [
+      "Price 1"
+    ],
+    "icon": "Icon_suit_CA_007"
+  },
+  {
+    "slug": "tracker-s-mask",
+    "name": "Tracker’s Mask",
+    "badge": "Cloth Armor",
+    "subtitle": "Max HP +54 → +159 (Lv.0–5) · Gold 1",
+    "summary": "The secret agents of the Riyado Guardian Council often conduct covert investigations, but their disguises cannot fully conceal their profound expertise in magic.",
+    "filterGroup": "Cloth Armor",
+    "sources": [
+      "Max HP Only"
+    ],
+    "tags": [
+      "Price 1"
+    ],
+    "icon": "Icon_suit_CA_008"
+  },
+  {
+    "slug": "evil-alchemy-robes",
+    "name": "Evil Alchemy Robes",
+    "badge": "Cloth Armor",
+    "subtitle": "Max HP +49 → +148 (Lv.0–5) · Gold 1",
+    "summary": "The evil alchemist Eugene was once a black-robed guardian of Riyado, and these peculiar robes, as it is known, were transformed from the guardian's black robes he used to wear.",
+    "filterGroup": "Cloth Armor",
+    "sources": [
+      "Max HP Only"
+    ],
+    "tags": [
+      "Price 1"
+    ],
+    "icon": "Icon_suit_CA_009"
+  },
+  {
+    "slug": "dummy",
+    "name": "(Dummy)",
+    "badge": "Cloth Armor",
+    "subtitle": "Max HP +55 → +173 (Lv.0–5) · Gold 1",
+    "summary": "(Dummy)",
+    "filterGroup": "Cloth Armor",
+    "sources": [
+      "Max HP Only"
+    ],
+    "tags": [
+      "Price 1"
+    ],
+    "icon": "Icon_suit_CA_010"
+  },
+  {
+    "slug": "thunderbolt-robes",
+    "name": "Thunderbolt Robes",
+    "badge": "Cloth Armor",
+    "subtitle": "Max HP +48 → +150 (Lv.0–5) · Gold 1",
+    "summary": "In the past, a powerful thunder spirit fell in love with a young mage who was practicing in the mountains. However, the mountains were just one stop on the young mage's journey. Before parting, the thunder spirit blessed the mage's robes with its potent energy.",
+    "filterGroup": "Cloth Armor",
+    "sources": [
+      "Max HP Only"
+    ],
+    "tags": [
+      "Price 1"
+    ],
+    "icon": "Icon_suit_CA_011"
+  },
+  {
+    "slug": "melancholy-pumpkin",
+    "name": "Melancholy Pumpkin",
+    "badge": "Cloth Armor",
+    "subtitle": "Max HP +46 → +144 (Lv.0–5) · Gold 1",
+    "summary": "This is a sentient pumpkin that does not know why it exists or where it should go. After some consideration, it hopes that you put it on your head and travel with it.",
+    "filterGroup": "Cloth Armor",
+    "sources": [
+      "Max HP Only"
+    ],
+    "tags": [
+      "Price 1"
+    ],
+    "icon": "Icon_suit_CA_012"
+  },
+  {
+    "slug": "rain-bringer",
+    "name": "Rain-Bringer",
+    "badge": "Cloth Armor",
+    "subtitle": "Max HP +52 → +157 (Lv.0–5) · Max MP +30 · Gold 1",
+    "summary": "In the remote areas of eastern countries, there is a group of marvelous traveling witches who often wear odd masks and cast spells to bring bountiful harvests to the villages they pass.",
+    "filterGroup": "Cloth Armor",
+    "sources": [
+      "Has Sub-Stat"
+    ],
+    "tags": [
+      "Max MP +30",
+      "Price 1"
+    ],
+    "icon": "Icon_suit_CA_013"
+  },
+  {
+    "slug": "mercenary-mage-s-robes",
+    "name": "Mercenary Mage’s Robes",
+    "badge": "Cloth Armor",
+    "subtitle": "Max HP +56 → +164 (Lv.0–5) · Gold 1",
+    "summary": "The borders of Riyado are home to many mage mercenaries who work for money, specializing in using magic to solve various \"problems\" for their clients.",
+    "filterGroup": "Cloth Armor",
+    "sources": [
+      "Max HP Only"
+    ],
+    "tags": [
+      "Price 1"
+    ],
+    "icon": "Icon_suit_CA_014"
+  },
+  {
+    "slug": "war-pastor-s-uniform",
+    "name": "War Pastor’s Uniform",
+    "badge": "Cloth Armor",
+    "subtitle": "Max HP +56 → +168 (Lv.0–5) · Gold 1",
+    "summary": "This uniform is worn by battlefield priests of the Empire's high-ranking knights. These warrior priests are not only able to heal the wounded through prayer and miracles on the battlefield, but they are also more than capable of holding their own on the battlefield.",
+    "filterGroup": "Cloth Armor",
+    "sources": [
+      "Max HP Only"
+    ],
+    "tags": [
+      "Price 1"
+    ],
+    "icon": "Icon_suit_CA_015"
+  },
+  {
+    "slug": "guardian-s-white-robes",
+    "name": "Guardian’s White Robes",
+    "badge": "Cloth Armor",
+    "subtitle": "Max HP +55 → +183 (Lv.0–5) · Max MP +30 · Gold 1",
+    "summary": "The robes of a Riyado Guardian Council mage. White robes and a golden owl mask signify a high-ranking council mage. The robes enhance the wearer's magical affinity, as if blessed by the god Hilal himself.",
+    "filterGroup": "Cloth Armor",
+    "sources": [
+      "Has Sub-Stat"
+    ],
+    "tags": [
+      "Max MP +30",
+      "Price 1"
+    ],
+    "icon": "Icon_suit_CA_016"
+  },
+  {
+    "slug": "ruby-mage-s-robes",
+    "name": "Ruby Mage's Robes",
+    "badge": "Cloth Armor",
+    "subtitle": "Max HP +53 → +172 (Lv.0–5) · Gold 1",
+    "summary": "The Redstone Society is an independent and neutral mage organization that focuses on the study of magic and its history. Its members often gather for expeditions in and around magical ruins.",
+    "filterGroup": "Cloth Armor",
+    "sources": [
+      "Max HP Only"
+    ],
+    "tags": [
+      "Price 1"
+    ],
+    "icon": "Icon_suit_CA_017"
+  },
+  {
+    "slug": "wandering-mage-s-robes",
+    "name": "Wandering Mage’s Robes",
+    "badge": "Cloth Armor",
+    "subtitle": "Max HP +55 → +163 (Lv.0–5) · Max MP +15 · Gold 1",
+    "summary": "As a nation of mages, Riyado attracts wizards from every country. Some are pursuing careers but have yet to find their place, while others enjoy the nation’s atmosphere and travel around the kingdom. These ubiquitous wandering mages are common within the nation.",
+    "filterGroup": "Cloth Armor",
+    "sources": [
+      "Has Sub-Stat"
+    ],
+    "tags": [
+      "Max MP +15",
+      "Price 1"
+    ],
+    "icon": "Icon_suit_CA_018"
+  },
+  {
+    "slug": "high-wizard-s-mask",
+    "name": "High Wizard’s Mask",
+    "badge": "Cloth Armor",
+    "subtitle": "Max HP +56 → +182 (Lv.0–5) · Gold 1",
+    "summary": "The mages of the Far Eastern Red-Jade Empire are skilled at channeling natural magical forces. In addition to using various these forces to defeat enemies in war, they also use their powers to pray for favorable weather.",
+    "filterGroup": "Cloth Armor",
+    "sources": [
+      "Max HP Only"
+    ],
+    "tags": [
+      "Price 1"
+    ],
+    "icon": "Icon_suit_CA_019"
+  },
+  {
+    "slug": "sorcery-soldier-s-robes",
+    "name": "Sorcery Soldier’s Robes",
+    "badge": "Cloth Armor",
+    "subtitle": "Max HP +56 → +167 (Lv.0–5) · DEF +1 · Gold 1",
+    "summary": "The short robes worn by the lower-ranking soldiers of the Imperial Magic Troops. Even these soldiers can use magic to aid in combat.",
+    "filterGroup": "Cloth Armor",
+    "sources": [
+      "Has Sub-Stat"
+    ],
+    "tags": [
+      "DEF +1",
+      "Price 1"
+    ],
+    "icon": "Icon_suit_CA_020"
+  },
+  {
+    "slug": "netherworld-robes",
+    "name": "Netherworld Robes",
+    "badge": "Cloth Armor",
+    "subtitle": "Max HP +51 → +159 (Lv.0–5) · Gold 1",
+    "summary": "The far eastern island nation of Ryosen’s secret magical society don robes with a white fox insignia, symbolizing mystery and spirituality.",
+    "filterGroup": "Cloth Armor",
+    "sources": [
+      "Max HP Only"
+    ],
+    "tags": [
+      "Price 1"
+    ],
+    "icon": "Icon_suit_CA_021"
+  },
+  {
+    "slug": "guardian-s-black-robes",
+    "name": "Guardian’s Black Robes",
+    "badge": "Cloth Armor",
+    "subtitle": "Max HP +54 → +162 (Lv.0–5) · Max MP +20 · Gold 1",
+    "summary": "Riyado is governed by the Guardian Council, whose members use robes and masks to signify hierarchy among its members. Black robes and brass owl masks are the identifying marks of the lower-tier council mages.",
+    "filterGroup": "Cloth Armor",
+    "sources": [
+      "Has Sub-Stat"
+    ],
+    "tags": [
+      "Max MP +20",
+      "Price 1"
+    ],
+    "icon": "Icon_suit_CA_022"
+  },
+  {
+    "slug": "runed-robes-of-nairu",
+    "name": "Runed Robes of Nairu",
+    "badge": "Cloth Armor",
+    "subtitle": "Max HP +53 → +171 (Lv.0–5) · Skill ATK +20% · Gold 1",
+    "summary": "The robes woven by the Nairu Ethereals have wisdom and magical power flowing through every thread.",
+    "filterGroup": "Cloth Armor",
+    "sources": [
+      "Has Sub-Stat"
+    ],
+    "tags": [
+      "Skill ATK +20%",
+      "Price 1"
+    ],
+    "icon": "Icon_suit_CA_023"
+  },
+  {
+    "slug": "arcane-battle-robes",
+    "name": "Arcane Battle Robes",
+    "badge": "Cloth Armor",
+    "subtitle": "Max HP +50 → +161 (Lv.0–5) · DEF +2 · Gold 1",
+    "summary": "The non-commissioned officers in the Imperial Magic Troops are powerful combat mages skilled in using various battle spells to crush the Empire's enemies.",
+    "filterGroup": "Cloth Armor",
+    "sources": [
+      "Has Sub-Stat"
+    ],
+    "tags": [
+      "DEF +2",
+      "Price 1"
+    ],
+    "icon": "Icon_suit_CA_024"
+  },
+  {
+    "slug": "white-mage-s-robes",
+    "name": "White Mage’s Robes",
+    "badge": "Cloth Armor",
+    "subtitle": "Max HP +29 → +93 (Lv.0–5) · Gold 1",
+    "summary": "White mages are adept at using various types of support magic. In the magic nation of Riyado, these robes belong to those non-council white mages who have reached masterful levels of magical prowess.",
+    "filterGroup": "Cloth Armor",
+    "sources": [
+      "Max HP Only"
+    ],
+    "tags": [
+      "Price 1"
+    ],
+    "icon": "Icon_suit_CA_025"
+  },
+  {
+    "slug": "black-mage-s-robes",
+    "name": "Black Mage’s Robes",
+    "badge": "Cloth Armor",
+    "subtitle": "Max HP +55 → +177 (Lv.0–5) · Skill ATK +15% · Gold 1",
+    "summary": "The robes of a black mage are not worn by a practitioner of evil magic, but rather by a mage who specializes in various offensive magic spells. In the nation of Riyado, those wearing these black robes are often the most powerful of all battle mages.",
+    "filterGroup": "Cloth Armor",
+    "sources": [
+      "Has Sub-Stat"
+    ],
+    "tags": [
+      "Skill ATK +15%",
+      "Price 1"
+    ],
+    "icon": "Icon_suit_CA_026"
+  },
+  {
+    "slug": "sky-pyromaniac",
+    "name": "Sky Pyromaniac",
+    "badge": "Cloth Armor",
+    "subtitle": "Max HP +57 → +190 (Lv.0–5) · Gold 1",
+    "summary": "These robes belonged to a famous mage from the Eastern Red-Jade Empire in the past. The powerful enchantment brings great power to the wearer, but how these robes appeared in a border region is unknown.",
+    "filterGroup": "Cloth Armor",
+    "sources": [
+      "Max HP Only"
+    ],
+    "tags": [
+      "Price 1"
+    ],
+    "icon": "Icon_suit_CA_027"
+  },
+  {
+    "slug": "legendary-mage-s-robes",
+    "name": "Legendary Mage’s Robes",
+    "badge": "Cloth Armor",
+    "subtitle": "Max HP +57 → +162 (Lv.0–5) · Gold 1",
+    "summary": "The robes left behind by a legendary black mage who became an Ethereal being. They carry the immense energy of their previous owner. Even the Ethereals treasure it as a precious artifact.",
+    "filterGroup": "Cloth Armor",
+    "sources": [
+      "Max HP Only"
+    ],
+    "tags": [
+      "Price 1"
+    ],
+    "icon": "Icon_suit_CA_028"
+  },
+  {
+    "slug": "rebel-lord-s-robes",
+    "name": "Rebel Lord's Robes",
+    "badge": "Cloth Armor",
+    "subtitle": "Max HP +57 → +184 (Lv.0–5) · Gold 1",
+    "summary": "These robes once belonged to a border lord who wanted to overthrow the Olias Empire. It has a demon power core embedded in each shoulder, possessing strong but unstable evil powers.",
+    "filterGroup": "Cloth Armor",
+    "sources": [
+      "Max HP Only"
+    ],
+    "tags": [
+      "Price 1"
+    ],
+    "icon": "Icon_suit_CA_029"
+  },
+  {
+    "slug": "blue-rune-robe",
+    "name": "Blue Rune Robe",
+    "badge": "Cloth Armor",
+    "subtitle": "Max HP +66 → +66 (Lv.0–5) · Max MP +30 · Gold 1",
+    "summary": "A robe imbued with pure Nairu rune power.",
+    "filterGroup": "Cloth Armor",
+    "sources": [
+      "Has Sub-Stat"
+    ],
+    "tags": [
+      "Max MP +30",
+      "Price 1"
+    ],
+    "icon": "Icon_suit_CA_030"
+  },
+  {
+    "slug": "aged-maid-outfit",
+    "name": "Aged Maid Outfit",
+    "badge": "Cloth Armor",
+    "subtitle": "Max HP +48 → +144 (Lv.0–5) · Max MP +50 · Gold 1",
+    "summary": "\"Truly, truly sorry!\"",
+    "filterGroup": "Cloth Armor",
+    "sources": [
+      "Has Sub-Stat"
+    ],
+    "tags": [
+      "Max MP +50",
+      "Price 1"
+    ],
+    "icon": "Icon_suit_CA_031"
+  },
+  {
+    "slug": "placeholder-visual-appearance-only",
+    "name": "(Placeholder) Visual appearance only",
+    "badge": "Cloth Armor",
+    "subtitle": "Max HP +48 → +144 (Lv.0–5) · Max MP +50 · Gold 1",
+    "summary": "(Placeholder) Visual appearance only",
+    "filterGroup": "Cloth Armor",
+    "sources": [
+      "Has Sub-Stat"
+    ],
+    "tags": [
+      "Max MP +50",
+      "Price 1"
+    ],
+    "icon": "Icon_suit_CA_031"
+  },
+  {
+    "slug": "vampire-costume",
+    "name": "Vampire Costume",
+    "badge": "Cloth Armor",
+    "subtitle": "Max HP +53 → +172 (Lv.0–5) · Gold 1",
+    "summary": "Wearing this costume, you can almost feel the call of the night, exuding an aura of mystery and danger.",
+    "filterGroup": "Cloth Armor",
+    "sources": [
+      "Max HP Only"
+    ],
+    "tags": [
+      "Price 1"
+    ],
+    "icon": "Icon_suit_CA_033"
+  },
+  {
+    "slug": "evil-scarecrow",
+    "name": "Evil Scarecrow",
+    "badge": "Cloth Armor",
+    "subtitle": "Max HP +62 → +193 (Lv.0–5) · DEF +2 · Gold 1",
+    "summary": "Malice seems to lurk within the straw, enough to scare away any timid soul… but it might just attract powerful monsters to come after you.",
+    "filterGroup": "Cloth Armor",
+    "sources": [
+      "Has Sub-Stat"
+    ],
+    "tags": [
+      "DEF +2",
+      "Price 1"
+    ],
+    "icon": "Icon_suit_CA_034"
+  },
+  {
+    "slug": "santa-claus",
+    "name": "Santa Claus",
+    "badge": "Cloth Armor",
+    "subtitle": "Max HP +53 → +158 (Lv.0–5) · Max MP +30 · Gold 1",
+    "summary": "Merry Christmas!",
+    "filterGroup": "Cloth Armor",
+    "sources": [
+      "Has Sub-Stat"
+    ],
+    "tags": [
+      "Max MP +30",
+      "Price 1"
+    ],
+    "icon": "Icon_suit_CA_035"
+  },
+  {
+    "slug": "polar-wizard-s-garb",
+    "name": "Polar Wizard's Garb",
+    "badge": "Cloth Armor",
+    "subtitle": "Max HP +57 → +179 (Lv.0–5) · Gold 1",
+    "summary": "A robe worn by wizards from the extremely cold regions. It is more akin to a thick winter coat than a standard robe.",
+    "filterGroup": "Cloth Armor",
+    "sources": [
+      "Max HP Only"
+    ],
+    "tags": [
+      "Price 1"
+    ],
+    "icon": "Icon_suit_CA_036"
+  },
+  {
+    "slug": "frozen-robe",
+    "name": "Frozen Robe",
+    "badge": "Cloth Armor",
+    "subtitle": "Max HP +57 → +184 (Lv.0–5) · Gold 1",
+    "summary": "A robe said to have been worn by a famous eccentric mage. He believed that to achieve higher magical prowess, one must first have a calm mind. Thus, he cast a peculiar spell on his robe, encasing the wearer's head in ice.",
+    "filterGroup": "Cloth Armor",
+    "sources": [
+      "Max HP Only"
+    ],
+    "tags": [
+      "Price 1"
+    ],
+    "icon": "Icon_suit_CA_037"
+  },
+  {
+    "slug": "phantom-feather-robe",
+    "name": "Phantom Feather Robe",
+    "badge": "Cloth Armor",
+    "subtitle": "Max HP +60 → +194 (Lv.0–5) · Gold 1",
+    "summary": "This robe is adorned with numerous raven feathers and is said to have once belonged to a legendary mage proficient in Ethereal flame magic.",
+    "filterGroup": "Cloth Armor",
+    "sources": [
+      "Max HP Only"
+    ],
+    "tags": [
+      "Price 1"
+    ],
+    "icon": "Icon_suit_CA_038"
+  },
+  {
+    "slug": "ominous-maid-outfit",
+    "name": "Ominous Maid Outfit",
+    "badge": "Cloth Armor",
+    "subtitle": "Max HP +63 → +203 (Lv.0–5) · Summon ATK +10% · Gold 1",
+    "summary": "A bizarre maid costume that exudes an ominous aura, despite showing no traces of being corrupted by demons.",
+    "filterGroup": "Cloth Armor",
+    "sources": [
+      "Has Sub-Stat"
+    ],
+    "tags": [
+      "Summon ATK +10%",
+      "Price 1"
+    ],
+    "icon": "Icon_suit_CA_039"
+  },
+  {
+    "slug": "nightmare-robe",
+    "name": "Nightmare Robe",
+    "badge": "Cloth Armor",
+    "subtitle": "Max HP +60 → +194 (Lv.0–5) · Gold 1",
+    "summary": "A grotesque robe composed of unstable magical energy, seemingly with its mana capable of devouring the robe's wearer.",
+    "filterGroup": "Cloth Armor",
+    "sources": [
+      "Max HP Only"
+    ],
+    "tags": [
+      "Price 1"
+    ],
+    "icon": "Icon_suit_CA_040"
+  },
+  {
+    "slug": "fishbone-mask",
+    "name": "Fishbone Mask",
+    "badge": "Cloth Armor",
+    "subtitle": "Max HP +60 → +180 (Lv.0–5) · Gold 1",
+    "summary": "A mask crafted from fish bones, worn by the shamans of the Mudfish Tribe. Imbued with eerie magical power, it subtly warps the wearer's psyche, blurring the line between reality and hallucination.",
+    "filterGroup": "Cloth Armor",
+    "sources": [
+      "Max HP Only"
+    ],
+    "tags": [
+      "Price 1"
+    ],
+    "icon": "Icon_suit_CA_041"
+  },
+  {
+    "slug": "void-arcane-robe",
+    "name": "Void Arcane Robe",
+    "badge": "Cloth Armor",
+    "subtitle": "Max HP +53 → +180 (Lv.0–5) · Gold 1",
+    "summary": "A mysterious robe woven from threads of Ethereal rune magic. Yet beyond its pure Ethereal runic essence, Chaos power seems to lie hidden within the fabric.",
+    "filterGroup": "Cloth Armor",
+    "sources": [
+      "Max HP Only"
+    ],
+    "tags": [
+      "Price 1"
+    ],
+    "icon": "Icon_suit_CA_042"
+  },
+  {
+    "slug": "bastion-heavy-armor",
+    "name": "Bastion Heavy Armor",
+    "badge": "Heavy Armor",
+    "subtitle": "Max HP +57 → +172 (Lv.0–5) · Gold 1",
+    "summary": "Sturdy armor enveloping the body with hard minerals, effectively warding off physical attacks.",
+    "filterGroup": "Heavy Armor",
+    "sources": [
+      "Max HP Only"
+    ],
+    "tags": [
+      "Price 1"
+    ],
+    "icon": "Icon_suit_HA_001"
+  },
+  {
+    "slug": "northern-heavy-armor",
+    "name": "Northern Heavy Armor",
+    "badge": "Heavy Armor",
+    "subtitle": "Max HP +66 → +197 (Lv.0–5) · Gold 1",
+    "summary": "Plate armor worn by the brave knights of the northern regions, adorned with fur from northern animals for a unique appearance and extra warmth.",
+    "filterGroup": "Heavy Armor",
+    "sources": [
+      "Max HP Only"
+    ],
+    "tags": [
+      "Price 1"
+    ],
+    "icon": "Icon_suit_HA_002"
+  },
+  {
+    "slug": "golden-knight-s-armor",
+    "name": "Golden Knight’s Armor",
+    "badge": "Heavy Armor",
+    "subtitle": "Max HP +59 → +190 (Lv.0–5) · Skill ATK +10% · Gold 1",
+    "summary": "Elegant and extremely tough armor made of special metals, with a fantastic affinity for magic.",
+    "filterGroup": "Heavy Armor",
+    "sources": [
+      "Has Sub-Stat"
+    ],
+    "tags": [
+      "Skill ATK +10%",
+      "Price 1"
+    ],
+    "icon": "Icon_suit_HA_003"
+  },
+  {
+    "slug": "samurai-s-armor",
+    "name": "Samurai’s Armor",
+    "badge": "Heavy Armor",
+    "subtitle": "Max HP +56 → +169 (Lv.0–5) · Crit +5% · Gold 1",
+    "summary": "Warrior armor from the far eastern island nation of Ryosen, made from ironwood. Very solid.",
+    "filterGroup": "Heavy Armor",
+    "sources": [
+      "Has Sub-Stat"
+    ],
+    "tags": [
+      "Crit +5%",
+      "Price 1"
+    ],
+    "icon": "Icon_suit_HA_004"
+  },
+  {
+    "slug": "ghost-warrior-s-armor",
+    "name": "Ghost Warrior’s Armor",
+    "badge": "Heavy Armor",
+    "subtitle": "Max HP +52 → +162 (Lv.0–5) · Skill ATK +10% · Gold 1",
+    "summary": "Enchanted armor from the far eastern island nation of Ryosen, imbued with the power of ghosts.",
+    "filterGroup": "Heavy Armor",
+    "sources": [
+      "Has Sub-Stat"
+    ],
+    "tags": [
+      "Skill ATK +10%",
+      "Price 1"
+    ],
+    "icon": "Icon_suit_HA_005"
+  },
+  {
+    "slug": "eagle-guardian",
+    "name": "Eagle Guardian",
+    "badge": "Heavy Armor",
+    "subtitle": "Max HP +56 → +176 (Lv.0–5) · Move SPD +10% · Gold 1",
+    "summary": "Imperial knights’ \"Eagle Guardian\" standard plate armor. Provides excellent protection to the user while remaining agile and flexible.",
+    "filterGroup": "Heavy Armor",
+    "sources": [
+      "Has Sub-Stat"
+    ],
+    "tags": [
+      "Move SPD +10%",
+      "Price 1"
+    ],
+    "icon": "Icon_suit_HA_006"
+  },
+  {
+    "slug": "iron-knight-armor",
+    "name": "Iron Knight Armor",
+    "badge": "Heavy Armor",
+    "subtitle": "Max HP +63 → +197 (Lv.0–5) · Gold 1",
+    "summary": "Constructed from thick iron plates, a practical suit of armor covering the whole body. It effectively withstands most attacks.",
+    "filterGroup": "Heavy Armor",
+    "sources": [
+      "Max HP Only"
+    ],
+    "tags": [
+      "Price 1"
+    ],
+    "icon": "Icon_suit_HA_007"
+  },
+  {
+    "slug": "demon-slayer-s-armor",
+    "name": "Demon Slayer’s Armor",
+    "badge": "Heavy Armor",
+    "subtitle": "Max HP +51 → +165 (Lv.0–5) · Crit +10% · Gold 1",
+    "summary": "It is rumored that a legendary demon hunter made this plate armor from the bodies of his kills. It radiates a chilling intent to kill when facing the demonic.",
+    "filterGroup": "Heavy Armor",
+    "sources": [
+      "Has Sub-Stat"
+    ],
+    "tags": [
+      "Crit +10%",
+      "Price 1"
+    ],
+    "icon": "Icon_suit_HA_008"
+  },
+  {
+    "slug": "ironforge-knight-s-armor",
+    "name": "Ironforge Knight’s Armor",
+    "badge": "Heavy Armor",
+    "subtitle": "Max HP +61 → +198 (Lv.0–5) · Gold 1",
+    "summary": "The Ironforge Knight Order, well-renowned on the continent, continuously dispense justice and righteousness. They perpetually radiate their passion towards those around them, both spiritually and physically.",
+    "filterGroup": "Heavy Armor",
+    "sources": [
+      "Max HP Only"
+    ],
+    "tags": [
+      "Price 1"
+    ],
+    "icon": "Icon_suit_HA_009"
+  },
+  {
+    "slug": "black-knight-s-armor",
+    "name": "Black Knight’s Armor",
+    "badge": "Heavy Armor",
+    "subtitle": "Max HP +61 → +198 (Lv.0–5) · Gold 1",
+    "summary": "Mysterious black armor worn by members of the Black Knight Order, known for their dragon-slaying skills. Although their movements are hard to track, people occasionally witness these knights exchanging the heads of dragons for bounties at the Monster Hunters Guild.",
+    "filterGroup": "Heavy Armor",
+    "sources": [
+      "Max HP Only"
+    ],
+    "tags": [
+      "Price 1"
+    ],
+    "icon": "Icon_suit_HA_010"
+  },
+  {
+    "slug": "bull-shackles",
+    "name": "Bull Shackles",
+    "badge": "Heavy Armor",
+    "subtitle": "Max HP +62 → +202 (Lv.0–5) · Gold 1",
+    "summary": "Armor forged from the enchanted steel of strong siege minotaurs. Incredibly durable and tough.",
+    "filterGroup": "Heavy Armor",
+    "sources": [
+      "Max HP Only"
+    ],
+    "tags": [
+      "Price 1"
+    ],
+    "icon": "Icon_suit_HA_011"
+  },
+  {
+    "slug": "evil-god-s-armor",
+    "name": "Evil God’s Armor",
+    "badge": "Heavy Armor",
+    "subtitle": "Max HP +54 → +169 (Lv.0–5) · Gold 1",
+    "summary": "The armor of an evil god worshiped by an ancient sinister country. Its putrid power has faded, but the wearer can still hear the deity’s whispers.",
+    "filterGroup": "Heavy Armor",
+    "sources": [
+      "Max HP Only"
+    ],
+    "tags": [
+      "Price 1"
+    ],
+    "icon": "Icon_suit_HA_012"
+  },
+  {
+    "slug": "spirit-vine-armor",
+    "name": "Spirit Vine Armor",
+    "badge": "Heavy Armor",
+    "subtitle": "Max HP +62 → +183 (Lv.0–5) · Gold 1",
+    "summary": "Armor made of spirit tree bark and vines, with the vitality of life itself imbuing the wearer with energy.",
+    "filterGroup": "Heavy Armor",
+    "sources": [
+      "Max HP Only"
+    ],
+    "tags": [
+      "Price 1"
+    ],
+    "icon": "Icon_suit_HA_013"
+  },
+  {
+    "slug": "rock-solid-armor",
+    "name": "Rock Solid Armor",
+    "badge": "Heavy Armor",
+    "subtitle": "Max HP +68 → +213 (Lv.0–5) · Move SPD +-10% · Gold 1",
+    "summary": "Armor made of magically solidified sturdy rocks, possessing excellent defensive and arcane affinity, but lacking in mobility.",
+    "filterGroup": "Heavy Armor",
+    "sources": [
+      "Has Sub-Stat"
+    ],
+    "tags": [
+      "Move SPD +-10%",
+      "Price 1"
+    ],
+    "icon": "Icon_suit_HA_014"
+  },
+  {
+    "slug": "soul-devouring-armor",
+    "name": "Soul-Devouring Armor",
+    "badge": "Heavy Armor",
+    "subtitle": "Max HP +38 → +113 (Lv.0–5) · ATK +5 · Gold 1",
+    "summary": "The armor of a knight who failed to fulfill his vow to protect his village. He became a monster, killing the very people he swore to protect. The armor he once wore has transformed into a sinister object that devours souls.",
+    "filterGroup": "Heavy Armor",
+    "sources": [
+      "Has Sub-Stat"
+    ],
+    "tags": [
+      "ATK +5",
+      "Price 1"
+    ],
+    "icon": "Icon_suit_HA_015"
+  },
+  {
+    "slug": "rotten-scale-armor",
+    "name": "Rotten Scale Armor",
+    "badge": "Heavy Armor",
+    "subtitle": "Max HP +61 → +190 (Lv.0–5) · Max MP +30 · Gold 1",
+    "summary": "Armor forged from the scales of a corrupted dragon. The blood of the fallen beast and its energy still flow within the armor’s scales.",
+    "filterGroup": "Heavy Armor",
+    "sources": [
+      "Has Sub-Stat"
+    ],
+    "tags": [
+      "Max MP +30",
+      "Price 1"
+    ],
+    "icon": "Icon_suit_HA_016"
+  },
+  {
+    "slug": "fallen-knight-s-armor",
+    "name": "Fallen Knight’s Armor",
+    "badge": "Heavy Armor",
+    "subtitle": "Max HP +58 → +189 (Lv.0–5) · ATK +10 · Gold 1",
+    "summary": "Armor heavily corroded by demonic flesh, belonging to a very ancient order of Imperial knights. Its master seems to be a renegade knight whose name is long lost to history. The armor has been corrupted by the power of demons, and the wearer can faintly hear their whispers.",
+    "filterGroup": "Heavy Armor",
+    "sources": [
+      "Has Sub-Stat"
+    ],
+    "tags": [
+      "ATK +10",
+      "Price 1"
+    ],
+    "icon": "Icon_suit_HA_017"
+  },
+  {
+    "slug": "red-lined-dark-armor",
+    "name": "Red-Lined Dark Armor",
+    "badge": "Heavy Armor",
+    "subtitle": "Max HP +64 → +199 (Lv.0–5) · Gold 1",
+    "summary": "Armor for mid-ranking warriors of the Far Eastern Red-Jade Empire, crafted from hard black iron and offering superb defensive capabilities.",
+    "filterGroup": "Heavy Armor",
+    "sources": [
+      "Max HP Only"
+    ],
+    "tags": [
+      "Price 1"
+    ],
+    "icon": "Icon_suit_HA_018"
+  },
+  {
+    "slug": "great-beast-s-armor",
+    "name": "Great Beast's Armor",
+    "badge": "Heavy Armor",
+    "subtitle": "Max HP +56 → +187 (Lv.0–5) · Crit +20% · Gold 1",
+    "summary": "Armor of the Great General of the Far Eastern Red-Jade Empire, with unmatched defensive power and the blessing of the Flame God. The wearer can feel the momentum of a thousand troops coursing through the armor",
+    "filterGroup": "Heavy Armor",
+    "sources": [
+      "Has Sub-Stat"
+    ],
+    "tags": [
+      "Crit +20%",
+      "Price 1"
+    ],
+    "icon": "Icon_suit_HA_019"
+  },
+  {
+    "slug": "parati-runic-armor",
+    "name": "Parati Runic Armor",
+    "badge": "Heavy Armor",
+    "subtitle": "Max HP +58 → +189 (Lv.0–5) · DEF +2 · Gold 1",
+    "summary": "Runic armor crafted by the Parati Ethreals that allows the wearer to feel the pure force of life.",
+    "filterGroup": "Heavy Armor",
+    "sources": [
+      "Has Sub-Stat"
+    ],
+    "tags": [
+      "DEF +2",
+      "Price 1"
+    ],
+    "icon": "Icon_suit_HA_020"
+  },
+  {
+    "slug": "mage-killer",
+    "name": "Mage Killer",
+    "badge": "Heavy Armor",
+    "subtitle": "Max HP +58 → +181 (Lv.0–5) · Skill ATK +15% · Gold 1",
+    "summary": "The Mage Killers, a legion formed by the old Empire to combat the Riyado Legions, strike fear in the heart of magic users. Their armor is specially crafted to resist spells, and all members wear protective masks.",
+    "filterGroup": "Heavy Armor",
+    "sources": [
+      "Has Sub-Stat"
+    ],
+    "tags": [
+      "Skill ATK +15%",
+      "Price 1"
+    ],
+    "icon": "Icon_suit_HA_021"
+  },
+  {
+    "slug": "keeper-armor",
+    "name": "Keeper Armor",
+    "badge": "Heavy Armor",
+    "subtitle": "Max HP +69 → +231 (Lv.0–5) · Gold 1",
+    "summary": "The Keepers are a mysterious organization of unknown size. They are rumored to have entered into a contract with a powerful deity to serve as its proxy in this world. Their deal has bestowed them with great power, but it is not easily controlled by ordinary people.",
+    "filterGroup": "Heavy Armor",
+    "sources": [
+      "Max HP Only"
+    ],
+    "tags": [
+      "Price 1"
+    ],
+    "icon": "Icon_suit_HA_022"
+  },
+  {
+    "slug": "molten-knight-s-armor",
+    "name": "Molten Knight’s Armor",
+    "badge": "Heavy Armor",
+    "subtitle": "Max HP +58 → +183 (Lv.0–5) · Gold 1",
+    "summary": "Unlike the Ironforge Knights, the Molten Iron Knights are not as passionate as their armor, forming a cold-blooded and merciless mercenary order.",
+    "filterGroup": "Heavy Armor",
+    "sources": [
+      "Max HP Only"
+    ],
+    "tags": [
+      "Price 1"
+    ],
+    "icon": "Icon_suit_HA_023"
+  },
+  {
+    "slug": "infantry-armor",
+    "name": "Infantry Armor",
+    "badge": "Heavy Armor",
+    "subtitle": "Max HP +65 → +190 (Lv.0–5) · Gold 1",
+    "summary": "Heavy armor popular among mercenaries of various nations. Crafted from heavy cast iron, it offers superior defensive capabilities against powerful monsters.",
+    "filterGroup": "Heavy Armor",
+    "sources": [
+      "Max HP Only"
+    ],
+    "tags": [
+      "Price 1"
+    ],
+    "icon": "Icon_suit_HA_024"
+  },
+  {
+    "slug": "worn-knight-s-armor",
+    "name": "Worn Knight’s Armor",
+    "badge": "Heavy Armor",
+    "subtitle": "Max HP +58 → +174 (Lv.0–5) · DEF +3 · Gold 1",
+    "summary": "Armor of lower-ranking knights. Though seemingly well-maintained without much rust, the wear and tear speak of its age and history.",
+    "filterGroup": "Heavy Armor",
+    "sources": [
+      "Has Sub-Stat"
+    ],
+    "tags": [
+      "DEF +3",
+      "Price 1"
+    ],
+    "icon": "Icon_suit_HA_025"
+  },
+  {
+    "slug": "wandering-knight-s-armor",
+    "name": "Wandering Knight’s Armor",
+    "badge": "Heavy Armor",
+    "subtitle": "Max HP +62 → +185 (Lv.0–5) · Gold 1",
+    "summary": "Knights who have abandoned their original organizations work as treasure hunters or mercenaries on the frontier and cover their armor with robes and burlap to hide the emblems of past affiliations.",
+    "filterGroup": "Heavy Armor",
+    "sources": [
+      "Max HP Only"
+    ],
+    "tags": [
+      "Price 1"
+    ],
+    "icon": "Icon_suit_HA_026"
+  },
+  {
+    "slug": "blood-knight-s-armor",
+    "name": "Blood Knight’s Armor",
+    "badge": "Heavy Armor",
+    "subtitle": "Max HP +68 → +219 (Lv.0–5) · DEF +-2 · Gold 1",
+    "summary": "Special armor made from blood-red magic crystals and fine steel. The powerful magic crystals greatly enhance the constitution of the wearer, but their instability makes the defense properties unimpressive.",
+    "filterGroup": "Heavy Armor",
+    "sources": [
+      "Has Sub-Stat"
+    ],
+    "tags": [
+      "DEF +-2",
+      "Price 1"
+    ],
+    "icon": "Icon_suit_HA_027"
+  },
+  {
+    "slug": "armor-of-the-forgotten",
+    "name": "Armor of the Forgotten",
+    "badge": "Heavy Armor",
+    "subtitle": "Max HP +62 → +199 (Lv.0–5) · DEF +-3 · Gold 1",
+    "summary": "The princess of an ancient kingdom had a loyal guardian knight. The warrior stood by his ward for years, protecting her through thick and thin. This is that forgotten guardian's armor.",
+    "filterGroup": "Heavy Armor",
+    "sources": [
+      "Has Sub-Stat"
+    ],
+    "tags": [
+      "DEF +-3",
+      "Price 1"
+    ],
+    "icon": "Icon_suit_HA_028"
+  },
+  {
+    "slug": "paladin-s-armor",
+    "name": "Paladin's Armor",
+    "badge": "Heavy Armor",
+    "subtitle": "Max HP +61 → +198 (Lv.0–5) · DEF +2 · Gold 1",
+    "summary": "Enchanted armor of the Empire's elite holy knights, typically worn only by the loyalest and most senior knights of the Imperial Order.",
+    "filterGroup": "Heavy Armor",
+    "sources": [
+      "Has Sub-Stat"
+    ],
+    "tags": [
+      "DEF +2",
+      "Price 1"
+    ],
+    "icon": "Icon_suit_HA_029"
+  },
+  {
+    "slug": "green-rune-armor",
+    "name": "Green Rune Armor",
+    "badge": "Heavy Armor",
+    "subtitle": "Max HP +96 → +96 (Lv.0–5) · Gold 1",
+    "summary": "An armor imbued with pure Parati rune power.",
+    "filterGroup": "Heavy Armor",
+    "sources": [
+      "Max HP Only"
+    ],
+    "tags": [
+      "Price 1"
+    ],
+    "icon": "Icon_suit_HA_031"
+  },
+  {
+    "slug": "wasteland-hooligan",
+    "name": "Wasteland Hooligan",
+    "badge": "Heavy Armor",
+    "subtitle": "Max HP +58 → +175 (Lv.0–5) · Move SPD +10% · Gold 1",
+    "summary": "Some wandering gangs have taken up residence in the border region’s deserts. Like the Lizardmen, they mainly rely on looting and scavenging for survival.",
+    "filterGroup": "Heavy Armor",
+    "sources": [
+      "Has Sub-Stat"
+    ],
+    "tags": [
+      "Move SPD +10%",
+      "Price 1"
+    ],
+    "icon": "Icon_suit_HA_032"
+  },
+  {
+    "slug": "wasteland-rust-armor",
+    "name": "Wasteland Rust Armor",
+    "badge": "Heavy Armor",
+    "subtitle": "Max HP +63 → +189 (Lv.0–5) · Crit +15% · Gold 1",
+    "summary": "Armor made from the steel plates of broken sand ships, covered with rust saltpeter shards.",
+    "filterGroup": "Heavy Armor",
+    "sources": [
+      "Has Sub-Stat"
+    ],
+    "tags": [
+      "Crit +15%",
+      "Price 1"
+    ],
+    "icon": "Icon_suit_HA_033"
+  },
+  {
+    "slug": "mechanized-ice-armor",
+    "name": "Mechanized Ice Armor",
+    "badge": "Heavy Armor",
+    "subtitle": "Max HP +60 → +187 (Lv.0–5) · Max MP +50 · Gold 1",
+    "summary": "A suit of armor with special magical mechanisms infused with the blood of an ice spirit.",
+    "filterGroup": "Heavy Armor",
+    "sources": [
+      "Has Sub-Stat"
+    ],
+    "tags": [
+      "Max MP +50",
+      "Price 1"
+    ],
+    "icon": "Icon_suit_HA_034"
+  },
+  {
+    "slug": "enchanted-brass-armor",
+    "name": "Enchanted Brass Armor",
+    "badge": "Heavy Armor",
+    "subtitle": "Max HP +63 → +204 (Lv.0–5) · Gold 1",
+    "summary": "A heavy plate armor forged from the outer shells of Riyado Arcane Automatons, boasting excellent defensive capabilities and mana-enhancing effects.",
+    "filterGroup": "Heavy Armor",
+    "sources": [
+      "Max HP Only"
+    ],
+    "tags": [
+      "Price 1"
+    ],
+    "icon": "Icon_suit_HA_035"
+  },
+  {
+    "slug": "swamp-stalker-armor",
+    "name": "Swamp Stalker Armor",
+    "badge": "Heavy Armor",
+    "subtitle": "Max HP +60 → +180 (Lv.0–5) · Poison ATK +20% · Gold 1",
+    "summary": "Armor forged from the dense carapace of the Huntspider Matriarch. Her specialized glands secrete anabolic hormones that augment the wearer's physical prowess.",
+    "filterGroup": "Heavy Armor",
+    "sources": [
+      "Has Sub-Stat"
+    ],
+    "tags": [
+      "Poison ATK +20%",
+      "Price 1"
+    ],
+    "icon": "Icon_suit_HA_036"
+  },
+  {
+    "slug": "sinful-lord-heavy-robe",
+    "name": "Sinful Lord Heavy Robe",
+    "badge": "Heavy Armor",
+    "subtitle": "Max HP +69 → +210 (Lv.0–5) · Gold 1",
+    "summary": "Cursed Archmage Lord's robe. Its curse make it unbearably heavy, threatening to devour its wearer.",
+    "filterGroup": "Heavy Armor",
+    "sources": [
+      "Max HP Only"
+    ],
+    "tags": [
+      "Price 1"
+    ],
+    "icon": "Icon_suit_HA_038"
+  },
+  {
+    "slug": "basic-clothing",
+    "name": "Basic Clothing",
+    "badge": "Light Armor",
+    "subtitle": "Max HP +0 → +0 (Lv.0–5) · Gold 1",
+    "summary": "People don't always wear armor, and Treasure Hunters are no exception.",
+    "filterGroup": "Light Armor",
+    "sources": [
+      "Max HP Only"
+    ],
+    "tags": [
+      "Price 1"
+    ],
+    "icon": "Icon_suit_NA_000"
+  },
+  {
+    "slug": "hunter-s-armor",
+    "name": "Hunter’s Armor",
+    "badge": "Light Armor",
+    "subtitle": "Max HP +60 → +172 (Lv.0–5) · Gold 1",
+    "summary": "A type of light leather armor that is widely worn among explorers. It is lightweight and provides a certain level of basic protection, but is not a great choice for battling powerful monsters.",
+    "filterGroup": "Light Armor",
+    "sources": [
+      "Max HP Only"
+    ],
+    "tags": [
+      "Price 1"
+    ],
+    "icon": "Icon_suit_NA_001"
+  },
+  {
+    "slug": "explorer-s-armor",
+    "name": "Explorer’s Armor",
+    "badge": "Light Armor",
+    "subtitle": "Max HP +59 → +174 (Lv.0–5) · Move SPD +5% · Gold 1",
+    "summary": "Lightweight leather armor that is sewn from leather and linen for ease of movement. The materials suggest its functionality might be far greater than its protective qualities.",
+    "filterGroup": "Light Armor",
+    "sources": [
+      "Has Sub-Stat"
+    ],
+    "tags": [
+      "Move SPD +5%",
+      "Price 1"
+    ],
+    "icon": "Icon_suit_NA_002"
+  },
+  {
+    "slug": "guard-s-armor",
+    "name": "Guard’s Armor",
+    "badge": "Light Armor",
+    "subtitle": "Max HP +56 → +168 (Lv.0–5) · Move SPD +5% · Gold 1",
+    "summary": "This chainmail is typically worn by the town guards of Riyado. While the heavy iron helmet provides some protection for the head, the simple materials only offer basic protection against powerful monsters.",
+    "filterGroup": "Light Armor",
+    "sources": [
+      "Has Sub-Stat"
+    ],
+    "tags": [
+      "Move SPD +5%",
+      "Price 1"
+    ],
+    "icon": "Icon_suit_NA_003"
+  },
+  {
+    "slug": "ceremonial-jacket",
+    "name": "Ceremonial Jacket",
+    "badge": "Light Armor",
+    "subtitle": "Max HP +60 → +179 (Lv.0–5) · Max MP +10 · Gold 1",
+    "summary": "The ceremonial garb of the Olias Empire is more decorative than practical.",
+    "filterGroup": "Light Armor",
+    "sources": [
+      "Has Sub-Stat"
+    ],
+    "tags": [
+      "Max MP +10",
+      "Price 1"
+    ],
+    "icon": "Icon_suit_NA_004"
+  },
+  {
+    "slug": "dragon-skin-armor",
+    "name": "Dragon Skin Armor",
+    "badge": "Light Armor",
+    "subtitle": "Max HP +55 → +177 (Lv.0–5) · Gold 1",
+    "summary": "Crafted from the shed skin of young dragons, this armor is effective in resisting magical attacks.",
+    "filterGroup": "Light Armor",
+    "sources": [
+      "Max HP Only"
+    ],
+    "tags": [
+      "Price 1"
+    ],
+    "icon": "Icon_suit_NA_005"
+  },
+  {
+    "slug": "white-bat-boneplate",
+    "name": "White Bat Boneplate",
+    "badge": "Light Armor",
+    "subtitle": "Max HP +59 → +192 (Lv.0–5) · Gold 1",
+    "summary": "The Batwing Knights are a famous demon-hunting organization. The white bat bone armor that features their insignia is extremely light and agile, despite being a full-body set.",
+    "filterGroup": "Light Armor",
+    "sources": [
+      "Max HP Only"
+    ],
+    "tags": [
+      "Price 1"
+    ],
+    "icon": "Icon_suit_NA_006"
+  },
+  {
+    "slug": "ethereal-cloak",
+    "name": "Ethereal Cloak",
+    "badge": "Light Armor",
+    "subtitle": "Max HP +51 → +166 (Lv.0–5) · Crit +10% · Gold 1",
+    "summary": "This mystical cloak enchanted by the Ethereals seems to be able to channel the power of Ethereal magic.",
+    "filterGroup": "Light Armor",
+    "sources": [
+      "Has Sub-Stat"
+    ],
+    "tags": [
+      "Crit +10%",
+      "Price 1"
+    ],
+    "icon": "Icon_suit_NA_007"
+  },
+  {
+    "slug": "ranger-s-attire",
+    "name": "Ranger's Attire",
+    "badge": "Light Armor",
+    "subtitle": "Max HP +54 → +170 (Lv.0–5) · Crit DMG +10% · Gold 1",
+    "summary": "The ranger organization's high-end outfit is both glamorous and practical.",
+    "filterGroup": "Light Armor",
+    "sources": [
+      "Has Sub-Stat"
+    ],
+    "tags": [
+      "Crit DMG +10%",
+      "Price 1"
+    ],
+    "icon": "Icon_suit_NA_008"
+  },
+  {
+    "slug": "bandit-s-armor",
+    "name": "Bandit’s Armor",
+    "badge": "Light Armor",
+    "subtitle": "Max HP +60 → +181 (Lv.0–5) · DEF +-1 · Gold 1",
+    "summary": "Bandits in the border areas often raid passing caravans. Many bandits prefer light armor to more quickly escape after looting.",
+    "filterGroup": "Light Armor",
+    "sources": [
+      "Has Sub-Stat"
+    ],
+    "tags": [
+      "DEF +-1",
+      "Price 1"
+    ],
+    "icon": "Icon_suit_NA_009"
+  },
+  {
+    "slug": "imperial-soldier-s-armor",
+    "name": "Imperial Soldier’s Armor",
+    "badge": "Light Armor",
+    "subtitle": "Max HP +58 → +171 (Lv.0–5) · Gold 1",
+    "summary": "The standard infantry armor for the lower ranks of the Empire. Its greatest feature is its lightness and comfort when marching.",
+    "filterGroup": "Light Armor",
+    "sources": [
+      "Max HP Only"
+    ],
+    "tags": [
+      "Price 1"
+    ],
+    "icon": "Icon_suit_NA_010"
+  },
+  {
+    "slug": "swordsman-s-leather-armor",
+    "name": "Swordsman’s Leather Armor",
+    "badge": "Light Armor",
+    "subtitle": "Max HP +57 → +168 (Lv.0–5) · ATK +5 · Gold 1",
+    "summary": "The hooded leather armor worn by an unknown wandering swordsman. At the nation's border, there are many such unnamed swordsmen who hunt demons for bounties.",
+    "filterGroup": "Light Armor",
+    "sources": [
+      "Has Sub-Stat"
+    ],
+    "tags": [
+      "ATK +5",
+      "Price 1"
+    ],
+    "icon": "Icon_suit_NA_011"
+  },
+  {
+    "slug": "soldier-s-uniform",
+    "name": "Soldier’s Uniform",
+    "badge": "Light Armor",
+    "subtitle": "Max HP +61 → +179 (Lv.0–5) · Crit +15% · Gold 1",
+    "summary": "Typically worn by the crew or scouts of the far eastern island nation of Ryosen, this light armor is made from linen and woven grass.",
+    "filterGroup": "Light Armor",
+    "sources": [
+      "Has Sub-Stat"
+    ],
+    "tags": [
+      "Crit +15%",
+      "Price 1"
+    ],
+    "icon": "Icon_suit_NA_012"
+  },
+  {
+    "slug": "light-combat-armor",
+    "name": "Light Combat Armor",
+    "badge": "Light Armor",
+    "subtitle": "Max HP +57 → +172 (Lv.0–5) · ATK +5 · Gold 1",
+    "summary": "In the border regions, light and practical leather armor is popular among swordsmen from the East, with its lightness and utility as its main draws.",
+    "filterGroup": "Light Armor",
+    "sources": [
+      "Has Sub-Stat"
+    ],
+    "tags": [
+      "ATK +5",
+      "Price 1"
+    ],
+    "icon": "Icon_suit_NA_013"
+  },
+  {
+    "slug": "spy-s-robes",
+    "name": "Spy's Robes",
+    "badge": "Light Armor",
+    "subtitle": "Max HP +56 → +164 (Lv.0–5) · Max MP +20 · Gold 1",
+    "summary": "The official light armor of Imperial spies. Due to the high recognizability of the black hoods and white armor, it is usually only worn during formal occasions and certain public operations.",
+    "filterGroup": "Light Armor",
+    "sources": [
+      "Has Sub-Stat"
+    ],
+    "tags": [
+      "Max MP +20",
+      "Price 1"
+    ],
+    "icon": "Icon_suit_NA_014"
+  },
+  {
+    "slug": "cloud-pattern-helmet",
+    "name": "Cloud-Pattern Helmet",
+    "badge": "Light Armor",
+    "subtitle": "Max HP +58 → +182 (Lv.0–5) · Move SPD +10% · Gold 1",
+    "summary": "Crafted by Red-Jade artisans, the armor of the high-level light cavalry of the Red-Jade Empire is lightweight and has excellent defensive capabilities.",
+    "filterGroup": "Light Armor",
+    "sources": [
+      "Has Sub-Stat"
+    ],
+    "tags": [
+      "Move SPD +10%",
+      "Price 1"
+    ],
+    "icon": "Icon_suit_NA_015"
+  },
+  {
+    "slug": "swordsman-s-robes",
+    "name": "Swordsman’s Robes",
+    "badge": "Light Armor",
+    "subtitle": "Max HP +58 → +181 (Lv.0–5) · Crit DMG +15% · Gold 1",
+    "summary": "The wandering warriors of the Red-Jade Empire favor this attire, vanishing after performing acts of chivalry in order to conceal their identities and reputations.",
+    "filterGroup": "Light Armor",
+    "sources": [
+      "Has Sub-Stat"
+    ],
+    "tags": [
+      "Crit DMG +15%",
+      "Price 1"
+    ],
+    "icon": "Icon_suit_NA_016"
+  },
+  {
+    "slug": "thief-s-hood",
+    "name": "Thief’s Hood",
+    "badge": "Light Armor",
+    "subtitle": "Max HP +43 → +134 (Lv.0–5) · Gold 1",
+    "summary": "The enchanted hoods that have recently become popular among thieves' organizations are such that when you wear the hood and mask together, no one can see your face clearly. (Seriously?)",
+    "filterGroup": "Light Armor",
+    "sources": [
+      "Max HP Only"
+    ],
+    "tags": [
+      "Price 1"
+    ],
+    "icon": "Icon_suit_NA_017"
+  },
+  {
+    "slug": "watcher-s-armor",
+    "name": "Watcher’s Armor",
+    "badge": "Light Armor",
+    "subtitle": "Max HP +55 → +176 (Lv.0–5) · Skill ATK +20% · Gold 1",
+    "summary": "The Watchers are an independent special operations organization within the Riyado Guardian Council, mainly responsible for punishing various abusers of magic and overseeing the rest of the Council.",
+    "filterGroup": "Light Armor",
+    "sources": [
+      "Has Sub-Stat"
+    ],
+    "tags": [
+      "Skill ATK +20%",
+      "Price 1"
+    ],
+    "icon": "Icon_suit_NA_018"
+  },
+  {
+    "slug": "broker-s-hat",
+    "name": "Broker’s Hat",
+    "badge": "Light Armor",
+    "subtitle": "Max HP +36 → +109 (Lv.0–5) · Gold 1",
+    "summary": "Working as a broker in the border regions is a dangerous occupation. Hats and leather jackets made from specially treated monster hides offer a small degree of defense.",
+    "filterGroup": "Light Armor",
+    "sources": [
+      "Max HP Only"
+    ],
+    "tags": [
+      "Price 1"
+    ],
+    "icon": "Icon_suit_NA_019"
+  },
+  {
+    "slug": "wanderer-s-leather-armor",
+    "name": "Wanderer’s Leather Armor",
+    "badge": "Light Armor",
+    "subtitle": "Max HP +62 → +185 (Lv.0–5) · Gold 1",
+    "summary": "Leather armor worn by some of the lower-class wandering mercenaries in the border areas. The leather hoods protect against all but the harshest weather.",
+    "filterGroup": "Light Armor",
+    "sources": [
+      "Max HP Only"
+    ],
+    "tags": [
+      "Price 1"
+    ],
+    "icon": "Icon_suit_NA_020"
+  },
+  {
+    "slug": "footman-s-armor",
+    "name": "Footman’s Armor",
+    "badge": "Light Armor",
+    "subtitle": "Max HP +56 → +169 (Lv.0–5) · DEF +1 · Gold 1",
+    "summary": "The standard armor for lower-ranking soldiers of the Eastern Red-Jade Empire is lightweight and provides a fair level of protection.",
+    "filterGroup": "Light Armor",
+    "sources": [
+      "Has Sub-Stat"
+    ],
+    "tags": [
+      "DEF +1",
+      "Price 1"
+    ],
+    "icon": "Icon_suit_NA_021"
+  },
+  {
+    "slug": "dark-iron-armor",
+    "name": "Dark Iron Armor",
+    "badge": "Light Armor",
+    "subtitle": "Max HP +54 → +169 (Lv.0–5) · DEF +2 · Gold 1",
+    "summary": "The standard armor worn by lower-ranking officers of the Eastern Red-Jade Empire offers better defensive capabilities than the infantry armor.",
+    "filterGroup": "Light Armor",
+    "sources": [
+      "Has Sub-Stat"
+    ],
+    "tags": [
+      "DEF +2",
+      "Price 1"
+    ],
+    "icon": "Icon_suit_NA_022"
+  },
+  {
+    "slug": "turtle-armor",
+    "name": "Turtle Armor",
+    "badge": "Light Armor",
+    "subtitle": "Max HP +65 → +203 (Lv.0–5) · Gold 1",
+    "summary": "Armor made from the shells of Missile Turtles. While one would think that the shells would be imposing, it somehow manages to be somewhat cute!",
+    "filterGroup": "Light Armor",
+    "sources": [
+      "Max HP Only"
+    ],
+    "tags": [
+      "Price 1"
+    ],
+    "icon": "Icon_suit_NA_023"
+  },
+  {
+    "slug": "akhil-runic-armor",
+    "name": "Akhil Runic Armor",
+    "badge": "Light Armor",
+    "subtitle": "Max HP +54 → +176 (Lv.0–5) · Crit DMG +30% · Gold 1",
+    "summary": "Forged by the Akhil Ethereals, this armor is said to fill the body of the wearer with courage and strength.",
+    "filterGroup": "Light Armor",
+    "sources": [
+      "Has Sub-Stat"
+    ],
+    "tags": [
+      "Crit DMG +30%",
+      "Price 1"
+    ],
+    "icon": "Icon_suit_NA_024"
+  },
+  {
+    "slug": "shadow-lurker",
+    "name": "Shadow Lurker",
+    "badge": "Light Armor",
+    "subtitle": "Max HP +55 → +176 (Lv.0–5) · Gold 1",
+    "summary": "The outfit of the infamous Shadow assassin organization that worships Viskalo, the Lord of Shadows. They’re known for their proficiency in magic and alchemy.",
+    "filterGroup": "Light Armor",
+    "sources": [
+      "Max HP Only"
+    ],
+    "tags": [
+      "Price 1"
+    ],
+    "icon": "Icon_suit_NA_025"
+  },
+  {
+    "slug": "hill-elf-s-clothes",
+    "name": "Hill Elf’s Clothes",
+    "badge": "Light Armor",
+    "subtitle": "Max HP +56 → +168 (Lv.0–5) · Gold 1",
+    "summary": "Ancient Wood Elf mountain dwellers often dwell in the border regions so as to worship nature away from civilization.",
+    "filterGroup": "Light Armor",
+    "sources": [
+      "Max HP Only"
+    ],
+    "tags": [
+      "Price 1"
+    ],
+    "icon": "Icon_suit_NA_026"
+  },
+  {
+    "slug": "malicious-mask",
+    "name": "Malicious Mask",
+    "badge": "Light Armor",
+    "subtitle": "Max HP +53 → +170 (Lv.0–5) · Max MP +30 · Gold 1",
+    "summary": "This mask originates from a sinister alchemical cult's set. Due to frequent engagement in perilous alchemical experiments, members of the cult often wear chilling beaked masks, and their clothing is made from leather with protective properties.",
+    "filterGroup": "Light Armor",
+    "sources": [
+      "Has Sub-Stat"
+    ],
+    "tags": [
+      "Max MP +30",
+      "Price 1"
+    ],
+    "icon": "Icon_suit_NA_027"
+  },
+  {
+    "slug": "broker-s-flashy-outfit",
+    "name": "Broker’s Flashy Outfit",
+    "badge": "Light Armor",
+    "subtitle": "Max HP +42 → +137 (Lv.0–5) · Gold 1",
+    "summary": "In the border regions, being a broker is a dangerous yet profitable profession. If your business is booming, you might need this flashy suit to keep you safe.",
+    "filterGroup": "Light Armor",
+    "sources": [
+      "Max HP Only"
+    ],
+    "tags": [
+      "Price 1"
+    ],
+    "icon": "Icon_suit_NA_028"
+  },
+  {
+    "slug": "gardener-s-work-clothes",
+    "name": "Gardener's Work Clothes",
+    "badge": "Light Armor",
+    "subtitle": "Max HP +60 → +176 (Lv.0–5) · Gold 1",
+    "summary": "There are many mysterious monsters around the Black Castle, and this powerful monster, known as the Gardener, seems to have some connection to the castle's past…",
+    "filterGroup": "Light Armor",
+    "sources": [
+      "Max HP Only"
+    ],
+    "tags": [
+      "Price 1"
+    ],
+    "icon": "Icon_suit_NA_029"
+  },
+  {
+    "slug": "short-furry-robe",
+    "name": "Short Furry Robe",
+    "badge": "Light Armor",
+    "subtitle": "Max HP +60 → +188 (Lv.0–5) · Gold 1",
+    "summary": "A famous treasure hunter adept skilled in multiple weapon styles wore these robes. Although the robes appear ordinary, they contain various mechanisms to assist in combat.",
+    "filterGroup": "Light Armor",
+    "sources": [
+      "Max HP Only"
+    ],
+    "tags": [
+      "Price 1"
+    ],
+    "icon": "Icon_suit_NA_030"
+  },
+  {
+    "slug": "wood-elf-s-tree-clothes",
+    "name": "Wood Elf’s Tree Clothes",
+    "badge": "Light Armor",
+    "subtitle": "Max HP +66 → +189 (Lv.0–5) · Gold 1",
+    "summary": "In the elven settlements along the borders of Riyado, young elven hunters often wear “tree garments.” These garments are made from leather and special bark, vines, and leaves. The tree garment's primary feature is to help its wearer blend into the forest.",
+    "filterGroup": "Light Armor",
+    "sources": [
+      "Max HP Only"
+    ],
+    "tags": [
+      "Price 1"
+    ],
+    "icon": "Icon_suit_NA_031"
+  },
+  {
+    "slug": "trainee-hunter-s-light-armor",
+    "name": "Trainee Hunter’s Light Armor",
+    "badge": "Light Armor",
+    "subtitle": "Max HP +66 → +189 (Lv.0–5) · Gold 1",
+    "summary": "This modified light armor performs similarly to an ordinary hunter's light armor.",
+    "filterGroup": "Light Armor",
+    "sources": [
+      "Max HP Only"
+    ],
+    "tags": [
+      "Price 1"
+    ],
+    "icon": "Icon_suit_NA_032"
+  },
+  {
+    "slug": "victor-s-battle-clothes",
+    "name": "Victor's Battle Clothes",
+    "badge": "Light Armor",
+    "subtitle": "Max HP +66 → +194 (Lv.0–5) · Skill ATK +-20% · Gold 1",
+    "summary": "The Goblin Legion crafted a splendid suit of battle attire for their proud and mighty champion, but they completely overlooked taking measurements to ensure their champion could fit into it.",
+    "filterGroup": "Light Armor",
+    "sources": [
+      "Has Sub-Stat"
+    ],
+    "tags": [
+      "Skill ATK +-20%",
+      "Price 1"
+    ],
+    "icon": "Icon_suit_NA_033"
+  },
+  {
+    "slug": "lost-puppet-costume",
+    "name": "Lost Puppet Costume",
+    "badge": "Light Armor",
+    "subtitle": "Max HP +66 → +194 (Lv.0–5) · Gold 1",
+    "summary": "Once, a Goblin King had a cute doggy that he had raised from a pup. To keep the doggy from feeling lonely, the king often wore this puppet costume that matched the doggy to play with it… What, you’re saying this puppet outfit doesn't look at all like a doggy? Well, that's how the documents are written. Translating goblin literature is hard!",
+    "filterGroup": "Light Armor",
+    "sources": [
+      "Max HP Only"
+    ],
+    "tags": [
+      "Price 1"
+    ],
+    "icon": "Icon_suit_NA_034"
+  },
+  {
+    "slug": "holy-warrior",
+    "name": "Holy Warrior",
+    "badge": "Light Armor",
+    "subtitle": "Max HP +45 → +150 (Lv.0–5) · ATK +15 · Gold 1",
+    "summary": "This powerful armor emits a holy golden glow. It may have been collected by the Ethereals from powerful demon slayers from another time and place.",
+    "filterGroup": "Light Armor",
+    "sources": [
+      "Has Sub-Stat"
+    ],
+    "tags": [
+      "ATK +15",
+      "Price 1"
+    ],
+    "icon": "Icon_suit_NA_035"
+  },
+  {
+    "slug": "carapace-of-the-lord",
+    "name": "Carapace of the Lord",
+    "badge": "Light Armor",
+    "subtitle": "Max HP +60 → +200 (Lv.0–5) · ATK SPD +10% · Gold 1",
+    "summary": "Armor enveloped in an evil black mist. When worn, it can convert Ethereal rune power to activate a powerful demonic force. However, the Guild suspects that excessive use of demonic power carries the risk of being corrupted or possessed by the demon.",
+    "filterGroup": "Light Armor",
+    "sources": [
+      "Has Sub-Stat"
+    ],
+    "tags": [
+      "ATK SPD +10%",
+      "Price 1"
+    ],
+    "icon": "Icon_suit_NA_036"
+  },
+  {
+    "slug": "red-rune-armor",
+    "name": "Red Rune Armor",
+    "badge": "Light Armor",
+    "subtitle": "Max HP +76 → +76 (Lv.0–5) · Crit +10% · Gold 1",
+    "summary": "An armor imbued with pure Akhil rune power.",
+    "filterGroup": "Light Armor",
+    "sources": [
+      "Has Sub-Stat"
+    ],
+    "tags": [
+      "Crit +10%",
+      "Price 1"
+    ],
+    "icon": "Icon_suit_NA_037"
+  },
+  {
+    "slug": "cursed-barbarian-armor",
+    "name": "Cursed Barbarian Armor",
+    "badge": "Light Armor",
+    "subtitle": "Max HP +51 → +160 (Lv.0–5) · Gold 1",
+    "summary": "The bone and hide armor worn by a brutal exiled brutal barbarian leader. It is rumored that this armor is cursed, capable of transferring the defeated enemies’ power to the wearer.",
+    "filterGroup": "Light Armor",
+    "sources": [
+      "Max HP Only"
+    ],
+    "tags": [
+      "Price 1"
+    ],
+    "icon": "Icon_suit_NA_038"
+  },
+  {
+    "slug": "storm-captain-s-armor",
+    "name": "Storm Captain's Armor",
+    "badge": "Light Armor",
+    "subtitle": "Max HP +56 → +181 (Lv.0–5) · Crit DMG +30% · Gold 1",
+    "summary": "The armor of the captain of the Storm Mercenary Corps, who worship Carrion the Storm God. This regiment is renowned for their expertise with javelins and other throwing weapons.",
+    "filterGroup": "Light Armor",
+    "sources": [
+      "Has Sub-Stat"
+    ],
+    "tags": [
+      "Crit DMG +30%",
+      "Price 1"
+    ],
+    "icon": "Icon_suit_NA_039"
+  },
+  {
+    "slug": "scary-doll-costume",
+    "name": "Scary Doll Costume",
+    "badge": "Light Armor",
+    "subtitle": "Max HP +66 → +198 (Lv.0–5) · Gold 1",
+    "summary": "\"Trick or Treat!\"",
+    "filterGroup": "Light Armor",
+    "sources": [
+      "Max HP Only"
+    ],
+    "tags": [
+      "Price 1"
+    ],
+    "icon": "Icon_suit_NA_040"
+  },
+  {
+    "slug": "devouring-armor",
+    "name": "Devouring Armor",
+    "badge": "Light Armor",
+    "subtitle": "Max HP +54 → +161 (Lv.0–5) · DEF +3 · Gold 1",
+    "summary": "Leather armor crafted from the materials of the Treasure Anglerfish. Putting it on is said to inspire hunger in its wearer.",
+    "filterGroup": "Light Armor",
+    "sources": [
+      "Has Sub-Stat"
+    ],
+    "tags": [
+      "DEF +3",
+      "Price 1"
+    ],
+    "icon": "Icon_suit_NA_041"
+  },
+  {
+    "slug": "mystic-swordsman-coat",
+    "name": "Mystic Swordsman Coat",
+    "badge": "Light Armor",
+    "subtitle": "Max HP +58 → +183 (Lv.0–5) · Crit +15% · Gold 1",
+    "summary": "The costume of a Ryosen warrior with a spirit fox mask. It is said to possess the power to ward off evil and drive away demons.",
+    "filterGroup": "Light Armor",
+    "sources": [
+      "Has Sub-Stat"
+    ],
+    "tags": [
+      "Crit +15%",
+      "Price 1"
+    ],
+    "icon": "Icon_suit_NA_042"
+  },
+  {
+    "slug": "insidious-chaos-armor",
+    "name": "Insidious Chaos Armor",
+    "badge": "Light Armor",
+    "subtitle": "Max HP +60 → +200 (Lv.0–5) · ATK SPD +10% · Gold 1",
+    "summary": "In ancient Riyado legends, the insidious Chaos God once tempted mankind, driving them to madness and endless strife. True to the tales, this armor brims with chaotic power that twists all who wear it into insanity.",
+    "filterGroup": "Light Armor",
+    "sources": [
+      "Has Sub-Stat"
+    ],
+    "tags": [
+      "ATK SPD +10%",
+      "Price 1"
+    ],
+    "icon": "Icon_suit_NA_046"
+  }
+]

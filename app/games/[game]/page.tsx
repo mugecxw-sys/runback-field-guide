@@ -7,6 +7,7 @@ import { siteUrl } from '@/lib/repo-guide-pages';
 import { WanderburgHub } from '@/components/game-wiki/wanderburg-hub';
 import { HadesIIHub } from '@/components/game-wiki/hades-ii-hub';
 import { BrotatoHub } from '@/components/game-wiki/brotato-hub';
+import { LostCastle2Hub } from '@/components/game-wiki/lost-castle-2-hub';
 type Props = { params: Promise<{ game: string }> };
 export function generateStaticParams() {
   return articleLibraries.map((g) => ({ game: g.slug }));
@@ -41,6 +42,7 @@ export default async function GamePage({ params }: Props) {
   if (g.slug === 'wanderburg') return <WanderburgHub />;
   if (g.slug === 'hades-ii') return <HadesIIHub library={g} />;
   if (g.slug === 'brotato') return <BrotatoHub library={g} />;
+  if (g.slug === 'lost-castle-2') return <LostCastle2Hub library={g} />;
   const sections = [...new Set(g.articles.map((a) => a.category))].map(
     (c, i) => ({
       id: 'category-' + i,

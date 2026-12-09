@@ -1,0 +1,158 @@
+[
+  {
+    "slug": "miraculous-banana-vine",
+    "name": "Miraculous Banana Vine",
+    "badge": "Active Item",
+    "subtitle": "Gold 1",
+    "summary": "to eat a banana and restore a small amount of HP. The banana vine grows 4 bananas for each valid Area passed through, with a maximum of 12 bananas on this vine. “Don't throw banana peels around! Okay, guess no one is listening.”",
+    "filterGroup": "Active Item",
+    "tags": [
+      "Price 1"
+    ],
+    "icon": "Icon_PassiveProps_Banana"
+  },
+  {
+    "slug": "bomb",
+    "name": "Bomb",
+    "badge": "Active Item",
+    "subtitle": "Gold 1",
+    "summary": "to draw a powerful Bomb! The bomb’s explosion triggers Detonation effect. There's no problem a bomb can’t solve. If there is, use another!",
+    "filterGroup": "Active Item",
+    "tags": [
+      "Price 1"
+    ],
+    "icon": "Icon_PassiveProps_Bomb"
+  },
+  {
+    "slug": "enchanted-boomerang",
+    "name": "Enchanted Boomerang",
+    "badge": "Active Item",
+    "subtitle": "Gold 1",
+    "summary": "to throw this special throwing weapon. Forged from magic-affinity materials, it gains elemental enchantment based on the treasures in your backpack.",
+    "filterGroup": "Active Item",
+    "tags": [
+      "Price 1"
+    ],
+    "icon": "Icon_PassiveProps_Boomerang"
+  },
+  {
+    "slug": "magic-powered-frisbee",
+    "name": "Magic-Powered Frisbee",
+    "badge": "Active Item",
+    "subtitle": "Gold 1",
+    "summary": "to pull out a Magic-Powered Frisbee. Magic-Powered Frisbee can only be duplicated up to 3 times by the retrieval effect of Treasure Recycling Gloves. When exceeding the duplication limit, the earliest spawned Frisbees will despawn automatically. A newly developed combat tool by Riyado's craftsmen, capable of converting incoming force into kinetic energy for spinning attacks.",
+    "filterGroup": "Active Item",
+    "tags": [
+      "Price 1"
+    ],
+    "icon": "Icon_PassiveProps_MagicFrisbee"
+  },
+  {
+    "slug": "emergency-hp-bottle",
+    "name": "Emergency HP Bottle",
+    "badge": "Active Item",
+    "subtitle": "Gold 1",
+    "summary": "to drink the healing potion which will gradually restore HP. This potion can only be consumed once per valid area. The healing effect is mediocre but reliable. An indispensable last resort during perilous adventures.",
+    "filterGroup": "Active Item",
+    "tags": [
+      "Price 1"
+    ],
+    "icon": "Icon_PassiveProps_HealthPotion"
+  },
+  {
+    "slug": "freeze-bomb",
+    "name": "Freeze Bomb",
+    "badge": "Active Item",
+    "subtitle": "Gold 1",
+    "summary": "to draw a bomb that can freeze enemies into solid blocks of ice! Brand new flash-freezing technology! If one doesn't do the trick, try another!",
+    "filterGroup": "Active Item",
+    "tags": [
+      "Price 1"
+    ],
+    "icon": "Icon_PassiveProps_IceBomb"
+  },
+  {
+    "slug": "jumping-shoes",
+    "name": "Jumping Shoes",
+    "badge": "Active Item",
+    "subtitle": "Gold 1",
+    "summary": "to jump. Each type of weapon has a different jumping attack action. With those on, Treasure Hunters can even leap over each others' heads! Amazing!",
+    "filterGroup": "Active Item",
+    "tags": [
+      "Price 1"
+    ],
+    "icon": "Icon_PassiveProps_JumpingShoes"
+  },
+  {
+    "slug": "magic-pouch",
+    "name": "Magic Pouch",
+    "badge": "Active Item",
+    "subtitle": "Gold 1",
+    "summary": "to randomly pull out a powerful throwing item!",
+    "filterGroup": "Active Item",
+    "tags": [
+      "Price 1"
+    ],
+    "icon": "Icon_PassivePropsIcon_magicBag"
+  },
+  {
+    "slug": "emergency-mp-bottle",
+    "name": "Emergency MP Bottle",
+    "badge": "Active Item",
+    "subtitle": "Gold 1",
+    "summary": "to drink this potion to restore MP. Popular among Riyado Mages. You can even cast the Magic Burst spell at will!",
+    "filterGroup": "Active Item",
+    "tags": [
+      "Price 1"
+    ],
+    "icon": "Icon_PassiveProps_MagicPotion"
+  },
+  {
+    "slug": "unstable-alchemist-barrel",
+    "name": "Unstable Alchemist Barrel",
+    "badge": "Active Item",
+    "subtitle": "Gold 1",
+    "summary": "to place down an unstable explosive barrel; press to kick it away quickly before detonation! The alchemists of Riyado keep cooking up these volatile contraptions.",
+    "filterGroup": "Active Item",
+    "tags": [
+      "Price 1"
+    ],
+    "icon": "Icon_PassiveProps_SmokeBarrel"
+  },
+  {
+    "slug": "huge-snowball",
+    "name": "Huge Snowball",
+    "badge": "Active Item",
+    "subtitle": "Gold 1",
+    "summary": "to unleash a colossal snowball! Let those monsters witness the might and magic of a Christmas snowball!",
+    "filterGroup": "Active Item",
+    "tags": [
+      "Price 1"
+    ],
+    "icon": "Icon_PassiveProps_Snowball"
+  },
+  {
+    "slug": "weapon-sling",
+    "name": "Weapon Sling",
+    "badge": "Active Item",
+    "subtitle": "Gold 1",
+    "summary": "Allows Treasure Hunters to carry a secondary weapon. to switch to the secondary weapon and perform a Switch Attack.",
+    "filterGroup": "Active Item",
+    "tags": [
+      "Price 1"
+    ],
+    "icon": "Icon_PassiveProps_WeaponStrap"
+  },
+  {
+    "slug": "portable-magic-turret",
+    "name": "Portable Magic Turret",
+    "badge": "Active Item",
+    "subtitle": "Gold 1",
+    "summary": "A light, portable turret made with Riyado magic. A good partner on adventures! * The Portable Magic Turret is considered a Summoned Creature, and its HP and ATK are influenced by the current Treasure Hunter's . When reaches 10, the turret will gain a new attack mode based on whichever runic power is currently highest.",
+    "filterGroup": "Active Item",
+    "tags": [
+      "Price 1"
+    ],
+    "icon": "Icon_PassiveProps_Artillery"
+  }
+]

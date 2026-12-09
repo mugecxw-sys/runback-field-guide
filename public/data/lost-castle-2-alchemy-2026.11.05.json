@@ -1,0 +1,870 @@
+[
+  {
+    "slug": "vial-of-strange-matter",
+    "name": "Vial of Strange Matter",
+    "badge": "1 Socket",
+    "subtitle": "Gold 1",
+    "summary": "A bottle full of a strange alchemical substance found on an evil alchemist. It can be used as alchemical material.",
+    "filterGroup": "1 Socket",
+    "tags": [
+      "1 Socket",
+      "Price 1",
+      "Effect: Mysterious Substance"
+    ],
+    "icon": "Icon_Drug_Stuff_LV1"
+  },
+  {
+    "slug": "strange-alchemic-matter",
+    "name": "Strange Alchemic Matter",
+    "badge": "1 Socket",
+    "subtitle": "Gold 1",
+    "summary": "A bottle full of a strange alchemical substance found on an evil alchemist. It can be used as alchemical material.",
+    "filterGroup": "1 Socket",
+    "tags": [
+      "1 Socket",
+      "Price 1",
+      "Effect: Mysterious Substance"
+    ],
+    "icon": "Icon_Drug_Stuff_LV2"
+  },
+  {
+    "slug": "arcane-alchemic-matter",
+    "name": "Arcane Alchemic Matter",
+    "badge": "1 Socket",
+    "subtitle": "Gold 1",
+    "summary": "A bottle full of a strange alchemical substance found on an evil alchemist. It can be used as alchemical material.",
+    "filterGroup": "1 Socket",
+    "tags": [
+      "1 Socket",
+      "Price 1",
+      "Effect: Mysterious Substance"
+    ],
+    "icon": "Icon_Drug_Stuff_LV3"
+  },
+  {
+    "slug": "small-gunpowder-pouch",
+    "name": "Small Gunpowder Pouch",
+    "badge": "1 Socket",
+    "subtitle": "Gold 1",
+    "summary": "This powder bag contains ores collected by Lizardmen, including some special alchemical materials.",
+    "filterGroup": "1 Socket",
+    "tags": [
+      "1 Socket",
+      "Price 1",
+      "Effect: Gunpowder Bag"
+    ],
+    "icon": "Icon_LizardmanCaptain_Stuff_lV1"
+  },
+  {
+    "slug": "gunpowder-pouch",
+    "name": "Gunpowder Pouch",
+    "badge": "1 Socket",
+    "subtitle": "Gold 1",
+    "summary": "This powder bag contains rare ores collected by Lizardmen, including some special alchemical materials.",
+    "filterGroup": "1 Socket",
+    "tags": [
+      "1 Socket",
+      "Price 1",
+      "Effect: Gunpowder Bag"
+    ],
+    "icon": "Icon_LizardmanCaptain_Stuff_lV2"
+  },
+  {
+    "slug": "large-gunpowder-pouch",
+    "name": "Large Gunpowder Pouch",
+    "badge": "1 Socket",
+    "subtitle": "Gold 1",
+    "summary": "This powder bag contains many uncommon ores collected by Lizardmen, including some extremely rare alchemical materials.",
+    "filterGroup": "1 Socket",
+    "tags": [
+      "1 Socket",
+      "Price 1",
+      "Effect: Gunpowder Bag"
+    ],
+    "icon": "Icon_LizardmanCaptain_Stuff_lV3"
+  },
+  {
+    "slug": "small-sarcoma-chunk",
+    "name": "Small Sarcoma Chunk",
+    "badge": "1 Socket",
+    "subtitle": "Gold 1",
+    "summary": "Moaning faces can be seen on this eerie sarcoma. The life force of a Mutant is contained within; perhaps we can obtain its power through alchemy.",
+    "filterGroup": "1 Socket",
+    "tags": [
+      "1 Socket",
+      "Price 1",
+      "Effect: Human Sarcoma"
+    ],
+    "icon": "Icon_Priest_Stuff_lV1"
+  },
+  {
+    "slug": "humanoid-sarcoma",
+    "name": "Humanoid Sarcoma",
+    "badge": "1 Socket",
+    "subtitle": "Gold 1",
+    "summary": "Moaning faces can be seen on this eerie sarcoma. The life force of a Mutant is contained within; perhaps we can obtain its power through alchemy.",
+    "filterGroup": "1 Socket",
+    "tags": [
+      "1 Socket",
+      "Price 1",
+      "Effect: Human Sarcoma"
+    ],
+    "icon": "Icon_Priest_Stuff_lV2"
+  },
+  {
+    "slug": "giant-humanoid-sarcoma",
+    "name": "Giant Humanoid Sarcoma",
+    "badge": "1 Socket",
+    "subtitle": "Gold 1",
+    "summary": "Moaning faces can be seen on this eerie sarcoma. The life force of a Mutant is contained within; perhaps we can obtain its power through alchemy.",
+    "filterGroup": "1 Socket",
+    "tags": [
+      "1 Socket",
+      "Price 1",
+      "Effect: Human Sarcoma"
+    ],
+    "icon": "Icon_Priest_Stuff_lV3"
+  },
+  {
+    "slug": "tainted-rune-wedge",
+    "name": "Tainted Rune Wedge",
+    "badge": "1 Socket",
+    "subtitle": "Gold 1",
+    "summary": "A bizarre substance recovered from an uncanny colossal Ethereal, seemingly possessing an immense concentration of runic arcane energy.",
+    "filterGroup": "1 Socket",
+    "tags": [
+      "1 Socket",
+      "Price 1",
+      "Effect: The Source of Ethereal Nightmares"
+    ],
+    "icon": "Icon_Ethereal_Stuff_lV3"
+  },
+  {
+    "slug": "mutant-residual-blood",
+    "name": "Mutant Residual Blood",
+    "badge": "1 Socket",
+    "subtitle": "Gold 1",
+    "summary": "The bandage is stained with the magic-infused blood of the Mutant Knight. Perhaps our camp’s Alchemist would be interested in this find.",
+    "filterGroup": "1 Socket",
+    "tags": [
+      "1 Socket",
+      "Price 1",
+      "Effect: Blood of Mutation"
+    ],
+    "icon": "Icon_Dlood_Stuff_LV1"
+  },
+  {
+    "slug": "mutant-blood",
+    "name": "Mutant Blood",
+    "badge": "1 Socket",
+    "subtitle": "Gold 1",
+    "summary": "The bandage is stained with the magic-infused blood of the Mutant Knight. Perhaps our camp’s Alchemist would be interested in this find.",
+    "filterGroup": "1 Socket",
+    "tags": [
+      "1 Socket",
+      "Price 1",
+      "Effect: Blood of Mutation"
+    ],
+    "icon": "Icon_Dlood_Stuff_LV2"
+  },
+  {
+    "slug": "corrupted-mutant-blood",
+    "name": "Corrupted Mutant Blood",
+    "badge": "1 Socket",
+    "subtitle": "Gold 1",
+    "summary": "The bandage is stained with the magic-infused blood of the Mutant Knight. Perhaps our camp’s Alchemist would be interested in this find.",
+    "filterGroup": "1 Socket",
+    "tags": [
+      "1 Socket",
+      "Price 1",
+      "Effect: Blood of Mutation"
+    ],
+    "icon": "Icon_Dlood_Stuff_LV3"
+  },
+  {
+    "slug": "chaos-heart",
+    "name": "Chaos Heart",
+    "badge": "1 Socket",
+    "subtitle": "Gold 1",
+    "summary": "Are you sure you want to use this in alchemy?",
+    "filterGroup": "1 Socket",
+    "tags": [
+      "1 Socket",
+      "Price 1",
+      "Effect: Heart of Chaos"
+    ],
+    "icon": "Icon_PassivePropsIcon_TheWedgeOfDestruction"
+  },
+  {
+    "slug": "tattered-petal",
+    "name": "Tattered Petal",
+    "badge": "1 Socket",
+    "subtitle": "Gold 1",
+    "summary": "Although this petal has already withered, it is very resilient and seems to be infused with a powerful life force. Wonder if an Alchemist could extract its power…",
+    "filterGroup": "1 Socket",
+    "tags": [
+      "1 Socket",
+      "Price 1",
+      "Effect: Withered Petal"
+    ],
+    "icon": "Icon_Flower_Stuff_LV1"
+  },
+  {
+    "slug": "withered-petal",
+    "name": "Withered Petal",
+    "badge": "1 Socket",
+    "subtitle": "Gold 1",
+    "summary": "Although this petal has already withered, it is very resilient and seems to be infused with a powerful life force. Wonder if an Alchemist could extract its power…",
+    "filterGroup": "1 Socket",
+    "tags": [
+      "1 Socket",
+      "Price 1",
+      "Effect: Withered Petal"
+    ],
+    "icon": "Icon_Flower_Stuff_LV2"
+  },
+  {
+    "slug": "withered-wreath",
+    "name": "Withered Wreath",
+    "badge": "1 Socket",
+    "subtitle": "Gold 1",
+    "summary": "Although this petal has already withered, it is very resilient and seems to be infused with a powerful life force. Wonder if an Alchemist could extract its power…",
+    "filterGroup": "1 Socket",
+    "tags": [
+      "1 Socket",
+      "Price 1",
+      "Effect: Withered Petal"
+    ],
+    "icon": "Icon_Flower_Stuff_LV3"
+  },
+  {
+    "slug": "mutant-filament",
+    "name": "Mutant Filament",
+    "badge": "1 Socket",
+    "subtitle": "Gold 1",
+    "summary": "The coarse hair of a giant mutated Goblin. The Goblin must have been influenced by some sort of magic to have grown so large. We can try to access this power through alchemy.",
+    "filterGroup": "1 Socket",
+    "tags": [
+      "1 Socket",
+      "Price 1",
+      "Effect: Mutated Hair"
+    ],
+    "icon": "Icon_Hair_Stuff_LV1"
+  },
+  {
+    "slug": "mutant-fur",
+    "name": "Mutant Fur",
+    "badge": "1 Socket",
+    "subtitle": "Gold 1",
+    "summary": "The coarse hair of a giant mutated Goblin. The Goblin must have been influenced by some sort of magic to have grown so large. We can try to access this power through alchemy.",
+    "filterGroup": "1 Socket",
+    "tags": [
+      "1 Socket",
+      "Price 1",
+      "Effect: Mutated Hair"
+    ],
+    "icon": "Icon_Hair_Stuff_LV2"
+  },
+  {
+    "slug": "mutant-sturdy-fur",
+    "name": "Mutant Sturdy Fur",
+    "badge": "1 Socket",
+    "subtitle": "Gold 1",
+    "summary": "The coarse hair of a giant mutated Goblin. The Goblin must have been influenced by some sort of magic to have grown so large. We can try to access this power through alchemy.",
+    "filterGroup": "1 Socket",
+    "tags": [
+      "1 Socket",
+      "Price 1",
+      "Effect: Mutated Hair"
+    ],
+    "icon": "Icon_Hair_Stuff_LV3"
+  },
+  {
+    "slug": "crystal-core-shard",
+    "name": "Crystal Core Shard",
+    "badge": "1 Socket",
+    "subtitle": "Gold 1",
+    "summary": "This crystal core formed at the center of a powerful magical golem. The power contained is stronger than the core of other magical rock creatures. We may be able to use alchemy to make this power work for us.",
+    "filterGroup": "1 Socket",
+    "tags": [
+      "1 Socket",
+      "Price 1",
+      "Effect: Crystal Core Fragment"
+    ],
+    "icon": "Icon_Stone_Stuff_lV1"
+  },
+  {
+    "slug": "crystal-core-fragment",
+    "name": "Crystal Core Fragment",
+    "badge": "1 Socket",
+    "subtitle": "Gold 1",
+    "summary": "This crystal core formed at the center of a powerful magical golem. The power contained is stronger than the core of other magical rock creatures. We may be able to use alchemy to make this power work for us.",
+    "filterGroup": "1 Socket",
+    "tags": [
+      "1 Socket",
+      "Price 1",
+      "Effect: Crystal Core Fragment"
+    ],
+    "icon": "Icon_Stone_Stuff_lV2"
+  },
+  {
+    "slug": "large-crystal-core-shard",
+    "name": "Large Crystal Core Shard",
+    "badge": "1 Socket",
+    "subtitle": "Gold 1",
+    "summary": "This crystal core formed at the center of a powerful magical golem. The power contained is stronger than the core of other magical rock creatures. We may be able to use alchemy to make this power work for us.",
+    "filterGroup": "1 Socket",
+    "tags": [
+      "1 Socket",
+      "Price 1",
+      "Effect: Crystal Core Fragment"
+    ],
+    "icon": "Icon_Stone_Stuff_lV3"
+  },
+  {
+    "slug": "broken-mask-shard",
+    "name": "Broken Mask Shard",
+    "badge": "1 Socket",
+    "subtitle": "Gold 1",
+    "summary": "Mask fragments found in the Ice Cave. The fragments retain Ethereal energy and can serve as alchemical materials.",
+    "filterGroup": "1 Socket",
+    "tags": [
+      "1 Socket",
+      "Price 1",
+      "Effect: Hideyoshi's Mask Fragments"
+    ],
+    "icon": "Icon_BrokenMask_Stuff_lV1"
+  },
+  {
+    "slug": "broken-mask",
+    "name": "Broken Mask",
+    "badge": "1 Socket",
+    "subtitle": "Gold 1",
+    "summary": "Half of a mask found in the Ice Cave. This half of the mask emits powerful Ethereal energy and can serve as a special alchemical material.",
+    "filterGroup": "1 Socket",
+    "tags": [
+      "1 Socket",
+      "Price 1",
+      "Effect: Hideyoshi's Mask Fragments"
+    ],
+    "icon": "Icon_BrokenMask_Stuff_lV2"
+  },
+  {
+    "slug": "umbral-mask",
+    "name": "Umbral Mask",
+    "badge": "1 Socket",
+    "subtitle": "Gold 1",
+    "summary": "An ominous mask found in the Ice Cave. The owner's obsession has attached itself to the mask in the form of powerful Ethereal energy. It’s unknown what kind of power it will unleash when used as an alchemical material.",
+    "filterGroup": "1 Socket",
+    "tags": [
+      "1 Socket",
+      "Price 1",
+      "Effect: Hideyoshi's Mask Fragments"
+    ],
+    "icon": "Icon_BrokenMask_Stuff_lV3"
+  },
+  {
+    "slug": "diluted-ice-spirit-essence",
+    "name": "Diluted Ice Spirit Essence",
+    "badge": "1 Socket",
+    "subtitle": "Gold 1",
+    "summary": "These frigid liquids are the blood of the Ice Spirit. If pure, they indeed make for excellent alchemical materials.",
+    "filterGroup": "1 Socket",
+    "tags": [
+      "1 Socket",
+      "Price 1",
+      "Effect: Ice Spirit Snow Water"
+    ],
+    "icon": "Icon_snowWater_Stuff_lV1"
+  },
+  {
+    "slug": "ice-spirit-fluid",
+    "name": "Ice Spirit Fluid",
+    "badge": "1 Socket",
+    "subtitle": "Gold 1",
+    "summary": "This purity of Ice Spirit Blood is a rare and high-quality alchemical material!",
+    "filterGroup": "1 Socket",
+    "tags": [
+      "1 Socket",
+      "Price 1",
+      "Effect: Ice Spirit Snow Water"
+    ],
+    "icon": "Icon_snowWater_Stuff_lV2"
+  },
+  {
+    "slug": "ice-spirit-fresh-snow",
+    "name": "Ice Spirit Fresh Snow",
+    "badge": "1 Socket",
+    "subtitle": "Gold 1",
+    "summary": "The highest purity of Ice Spirit Blood, undoubtedly one of the finest alchemical materials around!",
+    "filterGroup": "1 Socket",
+    "tags": [
+      "1 Socket",
+      "Price 1",
+      "Effect: Ice Spirit Snow Water"
+    ],
+    "icon": "Icon_snowWater_Stuff_lV3"
+  },
+  {
+    "slug": "corroded-armor-fragment",
+    "name": "Corroded Armor Fragment",
+    "badge": "2 Sockets",
+    "subtitle": "Gold 1",
+    "summary": "These armor fragments are tainted with demonic blood and are undoubtedly dangerous, but Marquion will surely have a use for them.",
+    "filterGroup": "2 Sockets",
+    "tags": [
+      "2 Sockets",
+      "Price 1",
+      "Effect: Corroded Armor Fragment"
+    ],
+    "icon": "Icon_Knight_Stuff_lV1"
+  },
+  {
+    "slug": "corroded-armor-chunk",
+    "name": "Corroded Armor Chunk",
+    "badge": "1 Socket",
+    "subtitle": "Gold 1",
+    "summary": "These armor fragments are tainted with demonic blood and are undoubtedly dangerous, but Marquion will surely have a use for them.",
+    "filterGroup": "1 Socket",
+    "tags": [
+      "1 Socket",
+      "Price 1",
+      "Effect: Corroded Armor Fragment"
+    ],
+    "icon": "Icon_Knight_Stuff_lV2"
+  },
+  {
+    "slug": "corroded-armor-helmet",
+    "name": "Corroded Armor Helmet",
+    "badge": "1 Socket",
+    "subtitle": "Gold 1",
+    "summary": "These armor fragments are tainted with demonic blood and are undoubtedly dangerous, but Marquion will surely have a use for them.",
+    "filterGroup": "1 Socket",
+    "tags": [
+      "1 Socket",
+      "Price 1",
+      "Effect: Corroded Armor Fragment"
+    ],
+    "icon": "Icon_Knight_Stuff_lV3"
+  },
+  {
+    "slug": "black-soul-stone-fragment",
+    "name": "Black Soul Stone Fragment",
+    "badge": "1 Socket",
+    "subtitle": "Gold 1",
+    "summary": "This black Soulstone contains unstable and primordial power, possessing mana that grants death and rebirth.",
+    "filterGroup": "1 Socket",
+    "tags": [
+      "1 Socket",
+      "Price 1",
+      "Effect: Black Soulstone"
+    ],
+    "icon": "Icon_MagePhantom_Stuff_lV1"
+  },
+  {
+    "slug": "black-soul-stone",
+    "name": "Black Soul Stone",
+    "badge": "1 Socket",
+    "subtitle": "Gold 1",
+    "summary": "This black Soulstone contains unstable and primordial power, possessing mana that grants death and rebirth.",
+    "filterGroup": "1 Socket",
+    "tags": [
+      "1 Socket",
+      "Price 1",
+      "Effect: Black Soulstone"
+    ],
+    "icon": "Icon_MagePhantom_Stuff_lV2"
+  },
+  {
+    "slug": "giant-black-soul-stone",
+    "name": "Giant Black Soul Stone",
+    "badge": "1 Socket",
+    "subtitle": "Gold 1",
+    "summary": "This black Soulstone contains unstable and primordial power, possessing mana that grants death and rebirth.",
+    "filterGroup": "1 Socket",
+    "tags": [
+      "1 Socket",
+      "Price 1",
+      "Effect: Black Soulstone"
+    ],
+    "icon": "Icon_MagePhantom_Stuff_lV3"
+  },
+  {
+    "slug": "nightmare-flesh-scrap",
+    "name": "Nightmare Flesh Scrap",
+    "badge": "1 Socket",
+    "subtitle": "Gold 1",
+    "summary": "This strange piece of flesh, found deep in the Ethereal Nightmare, does not belong to any known creature and bears a terrifying aura. Are we really going to use this eerie substance in alchemy?",
+    "filterGroup": "1 Socket",
+    "tags": [
+      "1 Socket",
+      "Price 1",
+      "Effect: Nightmare Mince"
+    ],
+    "icon": "Icon_Maid_Stuff_lV1"
+  },
+  {
+    "slug": "nightmare-flesh",
+    "name": "Nightmare Flesh",
+    "badge": "1 Socket",
+    "subtitle": "Gold 1",
+    "summary": "This strange piece of flesh, found deep in the Ethereal Nightmare, does not belong to any known creature and bears a terrifying aura. Are we really going to use this eerie substance in alchemy?",
+    "filterGroup": "1 Socket",
+    "tags": [
+      "1 Socket",
+      "Price 1",
+      "Effect: Nightmare Mince"
+    ],
+    "icon": "Icon_Maid_Stuff_lV2"
+  },
+  {
+    "slug": "large-nightmare-flesh",
+    "name": "Large Nightmare Flesh",
+    "badge": "1 Socket",
+    "subtitle": "Gold 1",
+    "summary": "This strange piece of flesh, found deep in the Ethereal Nightmare, does not belong to any known creature and bears a terrifying aura. Are we really going to use this eerie substance in alchemy?",
+    "filterGroup": "1 Socket",
+    "tags": [
+      "1 Socket",
+      "Price 1",
+      "Effect: Nightmare Mince"
+    ],
+    "icon": "Icon_Maid_Stuff_lV3"
+  },
+  {
+    "slug": "inferior-anglerfish-liver",
+    "name": "Inferior Anglerfish Liver",
+    "badge": "1 Socket",
+    "subtitle": "Gold 1",
+    "summary": "The Treasure Anglerfish liver is not only a rare alchemy material, but also a very delicious and nutritious cooking ingredient.",
+    "filterGroup": "1 Socket",
+    "tags": [
+      "1 Socket",
+      "Price 1",
+      "Effect: Anglerfish Liver"
+    ],
+    "icon": "Icon_AnglerFish_Stuff_lV1"
+  },
+  {
+    "slug": "anglerfish-liver",
+    "name": "Anglerfish Liver",
+    "badge": "1 Socket",
+    "subtitle": "Gold 1",
+    "summary": "A high-grade Treasure Anglerfish liver is not only a rare alchemy material, but also a very delicious and healthy cooking ingredient.",
+    "filterGroup": "1 Socket",
+    "tags": [
+      "1 Socket",
+      "Price 1",
+      "Effect: Anglerfish Liver"
+    ],
+    "icon": "Icon_AnglerFish_Stuff_lV2"
+  },
+  {
+    "slug": "premium-anglerfish-liver",
+    "name": "Premium Anglerfish Liver",
+    "badge": "1 Socket",
+    "subtitle": "Gold 1",
+    "summary": "The top-tier Treasure Anglerfish liver is not only a rare alchemy material, but also a very delicious and healthy cooking ingredient.",
+    "filterGroup": "1 Socket",
+    "tags": [
+      "1 Socket",
+      "Price 1",
+      "Effect: Anglerfish Liver"
+    ],
+    "icon": "Icon_AnglerFish_Stuff_lV3"
+  },
+  {
+    "slug": "bog-bone-fragment",
+    "name": "Bog Bone Fragment",
+    "badge": "1 Socket",
+    "subtitle": "Gold 1",
+    "summary": "Small amounts of monster bone fragments left behind by the Mudfish Tribe Shamans. They seem to be used to make spellcasting bone powder during shamanic rituals and may produce unknown and wonderful effects when used in alchemy.",
+    "filterGroup": "1 Socket",
+    "tags": [
+      "1 Socket",
+      "Price 1",
+      "Effect: Divination Fish Bones"
+    ],
+    "icon": "Icon_fishbone_Stuff_lV1"
+  },
+  {
+    "slug": "bog-bone",
+    "name": "Bog Bone",
+    "badge": "1 Socket",
+    "subtitle": "Gold 1",
+    "summary": "Monster bones left behind by the Mudfish Tribe Shamans. They seem to be used to make spellcasting bone powder during shamanic rituals and may produce unknown and wonderful effects when used in alchemy.",
+    "filterGroup": "1 Socket",
+    "tags": [
+      "1 Socket",
+      "Price 1",
+      "Effect: Divination Fish Bones"
+    ],
+    "icon": "Icon_fishbone_Stuff_lV2"
+  },
+  {
+    "slug": "bog-mystic-bone",
+    "name": "Bog Mystic Bone",
+    "badge": "1 Socket",
+    "subtitle": "Gold 1",
+    "summary": "High-quality mixed monster bones left behind by the Mudfish Tribe Shamans. They seem to be used to make spellcasting bone powder during shamanic rituals and may produce unknown and wonderful effects when used in alchemy.",
+    "filterGroup": "1 Socket",
+    "tags": [
+      "1 Socket",
+      "Price 1",
+      "Effect: Divination Fish Bones"
+    ],
+    "icon": "Icon_fishbone_Stuff_lV3"
+  },
+  {
+    "slug": "broken-hunter-tibia",
+    "name": "Broken Hunter Tibia",
+    "badge": "1 Socket",
+    "subtitle": "Gold 1",
+    "summary": "A single Huntspider Matriarch tibia. All materials from the Huntspider Matriarch are valuable reagents.",
+    "filterGroup": "1 Socket",
+    "tags": [
+      "1 Socket",
+      "Price 1",
+      "Effect: Huntspider Legs"
+    ],
+    "icon": "Icon_SpiderArm_Stuff_lV1"
+  },
+  {
+    "slug": "hunter-spider-tibia",
+    "name": "Hunter Spider Tibia",
+    "badge": "1 Socket",
+    "subtitle": "Gold 1",
+    "summary": "A pair of Huntspider Matriarch tibiae. Many alchemists in the Royal Capital covet these for their experiments.",
+    "filterGroup": "1 Socket",
+    "tags": [
+      "1 Socket",
+      "Price 1",
+      "Effect: Huntspider Legs"
+    ],
+    "icon": "Icon_SpiderArm_Stuff_lV2"
+  },
+  {
+    "slug": "intact-hunter-tibia",
+    "name": "Intact Hunter Tibia",
+    "badge": "1 Socket",
+    "subtitle": "Gold 1",
+    "summary": "A set of pristine Huntspider Matriarch tibiae! It’s likely the finest poison-type monster alchemical reagent in the whole kingdom!",
+    "filterGroup": "1 Socket",
+    "tags": [
+      "1 Socket",
+      "Price 1",
+      "Effect: Huntspider Legs"
+    ],
+    "icon": "Icon_SpiderArm_Stuff_lV3"
+  },
+  {
+    "slug": "demon-lord-carapace-fragment",
+    "name": "Demon Lord Carapace Fragment",
+    "badge": "2 Sockets",
+    "subtitle": "Gold 1",
+    "summary": "This fragmented piece of a Demon Lord's carapace was found in the depths of the Black Castle. Monsters of this magnitude are extremely rare, making such a large piece of a Demon Lord's carapace incredibly valuable!",
+    "filterGroup": "2 Sockets",
+    "tags": [
+      "2 Sockets",
+      "Price 1",
+      "Effect: Fragment of the Demon Lord"
+    ],
+    "icon": "Icon_Sebastian_Stuff_LV1"
+  },
+  {
+    "slug": "demon-lord-carapace",
+    "name": "Demon Lord Carapace",
+    "badge": "1 Socket",
+    "subtitle": "Gold 1",
+    "summary": "This fragmented piece of a Demon Lord's carapace was found in the depths of the Black Castle. Monsters of this magnitude are extremely rare, making such a large piece of a Demon Lord's carapace incredibly valuable!",
+    "filterGroup": "1 Socket",
+    "tags": [
+      "1 Socket",
+      "Price 1",
+      "Effect: Fragment of the Demon Lord"
+    ],
+    "icon": "Icon_Sebastian_Stuff_LV2"
+  },
+  {
+    "slug": "demon-lord-skull-cap",
+    "name": "Demon Lord Skull Cap",
+    "badge": "1 Socket",
+    "subtitle": "Gold 1",
+    "summary": "This fragmented piece of a Demon Lord's carapace was found in the depths of the Black Castle. Monsters of this magnitude are extremely rare, making such a large piece of a Demon Lord's carapace incredibly valuable!",
+    "filterGroup": "1 Socket",
+    "tags": [
+      "1 Socket",
+      "Price 1",
+      "Effect: Fragment of the Demon Lord"
+    ],
+    "icon": "Icon_Sebastian_Stuff_LV3"
+  },
+  {
+    "slug": "low-purity-aether",
+    "name": "Low‑Purity Aether",
+    "badge": "1 Socket",
+    "subtitle": "Gold 1",
+    "summary": "A magical energy substance used to power arcane automatons. Of course, it can also serve as an ingredient for alchemical potions!",
+    "filterGroup": "1 Socket",
+    "tags": [
+      "1 Socket",
+      "Price 1",
+      "Effect: High Purity Ether"
+    ],
+    "icon": "Icon_SewerWarden_Stuff_lV1"
+  },
+  {
+    "slug": "high-purity-aether",
+    "name": "High‑Purity Aether",
+    "badge": "1 Socket",
+    "subtitle": "Gold 1",
+    "summary": "A magical energy substance used to power arcane automatons. Of course, it can also serve as an ingredient for alchemical potions!",
+    "filterGroup": "1 Socket",
+    "tags": [
+      "1 Socket",
+      "Price 1",
+      "Effect: High Purity Ether"
+    ],
+    "icon": "Icon_SewerWarden_Stuff_lV2"
+  },
+  {
+    "slug": "ultra-purity-aether",
+    "name": "Ultra‑Purity Aether",
+    "badge": "1 Socket",
+    "subtitle": "Gold 1",
+    "summary": "A magical energy substance used to power arcane automatons. Of course, it can also serve as an ingredient for alchemical potions!",
+    "filterGroup": "1 Socket",
+    "tags": [
+      "1 Socket",
+      "Price 1",
+      "Effect: High Purity Ether"
+    ],
+    "icon": "Icon_SewerWarden_Stuff_lV3"
+  },
+  {
+    "slug": "tiny-crystal-dragon-scale",
+    "name": "Tiny Crystal Dragon Scale",
+    "badge": "1 Socket",
+    "subtitle": "Gold 1",
+    "summary": "Every part of an adult Dragon's body can be used as high-quality magical and alchemical material. This crystal scale of the decayed Blue Dragon, which had devoured too many magic crystals.",
+    "filterGroup": "1 Socket",
+    "tags": [
+      "1 Socket",
+      "Price 1",
+      "Effect: Crystal Dragon Scale"
+    ],
+    "icon": "Icon_Dragon_Stuff_LV1"
+  },
+  {
+    "slug": "crystal-dragon-scale",
+    "name": "Crystal Dragon Scale",
+    "badge": "1 Socket",
+    "subtitle": "Gold 1",
+    "summary": "Every part of an adult Dragon's body can be used as high-quality magical and alchemical material. This crystal scale of the decayed Blue Dragon, which had devoured too many magic crystals.",
+    "filterGroup": "1 Socket",
+    "tags": [
+      "1 Socket",
+      "Price 1",
+      "Effect: Crystal Dragon Scale"
+    ],
+    "icon": "Icon_Dragon_Stuff_LV2"
+  },
+  {
+    "slug": "crystal-reverse-scale",
+    "name": "Crystal Reverse Scale",
+    "badge": "1 Socket",
+    "subtitle": "Gold 1",
+    "summary": "Every part of an adult Dragon's body can be used as high-quality magical and alchemical material. This crystal scale of the decayed Blue Dragon, which had devoured too many magic crystals.",
+    "filterGroup": "1 Socket",
+    "tags": [
+      "1 Socket",
+      "Price 1",
+      "Effect: Crystal Dragon Scale"
+    ],
+    "icon": "Icon_Dragon_Stuff_LV3"
+  },
+  {
+    "slug": "cracked-lightning-shard",
+    "name": "Cracked Lightning Shard",
+    "badge": "1 Socket",
+    "subtitle": "Gold 1",
+    "summary": "These crystalline fragments of condensed “lightning” are rare, and only elemental creatures of great power can produce them. Marquion may be eager to study their unusual properties.",
+    "filterGroup": "1 Socket",
+    "tags": [
+      "1 Socket",
+      "Price 1",
+      "Effect: Thunderbolt Fragment"
+    ],
+    "icon": "Icon_Thunder_Stuff_lv1"
+  },
+  {
+    "slug": "lightning-shard",
+    "name": "Lightning Shard",
+    "badge": "1 Socket",
+    "subtitle": "Gold 1",
+    "summary": "These crystalline fragments of condensed “lightning” are rare, and only elemental creatures of great power can produce them. Marquion may be eager to study their unusual properties.",
+    "filterGroup": "1 Socket",
+    "tags": [
+      "1 Socket",
+      "Price 1",
+      "Effect: Thunderbolt Fragment"
+    ],
+    "icon": "Icon_Thunder_Stuff_lv2"
+  },
+  {
+    "slug": "intact-lightning-shard",
+    "name": "Intact Lightning Shard",
+    "badge": "1 Socket",
+    "subtitle": "Gold 1",
+    "summary": "These crystalline fragments of condensed “lightning” are rare, and only elemental creatures of great power can produce them. Marquion may be eager to study their unusual properties.",
+    "filterGroup": "1 Socket",
+    "tags": [
+      "1 Socket",
+      "Price 1",
+      "Effect: Thunderbolt Fragment"
+    ],
+    "icon": "Icon_Thunder_Stuff_lv3"
+  },
+  {
+    "slug": "dryad-sprout",
+    "name": "Dryad Sprout",
+    "badge": "1 Socket",
+    "subtitle": "Gold 1",
+    "summary": "This young branch of the Forest Guardian is a precious material to alchemists. Although the Forest Guardian has been corrupted, this newly sprouted branch should still be useful.",
+    "filterGroup": "1 Socket",
+    "tags": [
+      "1 Socket",
+      "Price 1",
+      "Effect: Forest Guardian's Bud"
+    ],
+    "icon": "Icon_Branch_Stuff_LV1"
+  },
+  {
+    "slug": "dryad-fresh-twig",
+    "name": "Dryad Fresh Twig",
+    "badge": "1 Socket",
+    "subtitle": "Gold 1",
+    "summary": "This young branch of the Forest Guardian is a precious material to alchemists. Although the Forest Guardian has been corrupted, this newly sprouted branch should still be useful.",
+    "filterGroup": "1 Socket",
+    "tags": [
+      "1 Socket",
+      "Price 1",
+      "Effect: Forest Guardian's Bud"
+    ],
+    "icon": "Icon_Branch_Stuff_LV2"
+  },
+  {
+    "slug": "dryad-tough-twig",
+    "name": "Dryad Tough Twig",
+    "badge": "1 Socket",
+    "subtitle": "Gold 1",
+    "summary": "This young branch of the Forest Guardian is a precious material to alchemists. Although the Forest Guardian has been corrupted, this newly sprouted branch should still be useful.",
+    "filterGroup": "1 Socket",
+    "tags": [
+      "1 Socket",
+      "Price 1",
+      "Effect: Forest Guardian's Bud"
+    ],
+    "icon": "Icon_Branch_Stuff_LV3"
+  }
+]

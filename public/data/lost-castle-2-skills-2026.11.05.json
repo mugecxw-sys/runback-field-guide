@@ -1,0 +1,6447 @@
+[
+  {
+    "slug": "thermal-loading",
+    "name": "Thermal Loading",
+    "badge": "Gun",
+    "subtitle": "MP 50",
+    "summary": "Quick reload enhances the magazine, increasing Ammo damage and generating more Heat for a period of time.",
+    "filterGroup": "Gun",
+    "sources": [
+      "Utility / Buff"
+    ],
+    "tags": [
+      "MP 50"
+    ],
+    "icon": "Gun_001"
+  },
+  {
+    "slug": "dual-barrage",
+    "name": "Dual Barrage",
+    "badge": "Gun",
+    "subtitle": "MP 50",
+    "summary": "Fires two rounds of cannon shots.",
+    "filterGroup": "Gun",
+    "sources": [
+      "Utility / Buff"
+    ],
+    "tags": [
+      "MP 50"
+    ],
+    "icon": "Staff_032"
+  },
+  {
+    "slug": "grenade-throw",
+    "name": "Grenade Throw",
+    "badge": "Gun",
+    "subtitle": "MP 50",
+    "summary": "Throw a sticky grenade. Shooting the grenade will trigger an additional explosion.",
+    "filterGroup": "Gun",
+    "sources": [
+      "Utility / Buff"
+    ],
+    "tags": [
+      "MP 50"
+    ],
+    "icon": "THW_019"
+  },
+  {
+    "slug": "alchemical-grenade",
+    "name": "Alchemical Grenade",
+    "badge": "Gun",
+    "subtitle": "MP 30",
+    "summary": "Quickly fires a dangerous vial that shatters upon landing, generating Poison Mist.",
+    "filterGroup": "Gun",
+    "sources": [
+      "Utility / Buff"
+    ],
+    "tags": [
+      "MP 30"
+    ],
+    "icon": "Staff_030"
+  },
+  {
+    "slug": "steam-turbine",
+    "name": "Steam Turbine",
+    "badge": "Gun",
+    "subtitle": "MP 9 · Hit Mult x0.5 · 1 hit box",
+    "summary": "Activates the steam turbine, continuously consuming MP to generate Heat and increase SPD.",
+    "filterGroup": "Gun",
+    "sources": [
+      "Damaging Skill"
+    ],
+    "tags": [
+      "MP 9",
+      "Max Mult x0.5",
+      "Poise 35"
+    ],
+    "icon": "SHW_053"
+  },
+  {
+    "slug": "venom-spray",
+    "name": "Venom Spray",
+    "badge": "Gun",
+    "subtitle": "MP 20 · Hit Mult x0.53 · 1 hit box",
+    "summary": "Fires a high-pressure stream of toxic liquid, damaging enemies in a straight line.",
+    "filterGroup": "Gun",
+    "sources": [
+      "Damaging Skill"
+    ],
+    "tags": [
+      "MP 20",
+      "Max Mult x0.53",
+      "Poise 5"
+    ],
+    "icon": "FD_002"
+  },
+  {
+    "slug": "toxic-sludge-cannon",
+    "name": "Toxic Sludge Cannon",
+    "badge": "Gun",
+    "subtitle": "MP 50",
+    "summary": "Infuses the Wood Spirit's arm with mana to launch a bombardment of poison sludge.",
+    "filterGroup": "Gun",
+    "sources": [
+      "Utility / Buff"
+    ],
+    "tags": [
+      "MP 50"
+    ],
+    "icon": "FD_025"
+  },
+  {
+    "slug": "lightning-blast",
+    "name": "Lightning Blast",
+    "badge": "Gun",
+    "subtitle": "MP 50",
+    "summary": "Channel “lightning in a barrel\" to strike forward. Hitting an enemy generates Electric Spark.",
+    "filterGroup": "Gun",
+    "sources": [
+      "Utility / Buff"
+    ],
+    "tags": [
+      "MP 50"
+    ],
+    "icon": "Bow_069"
+  },
+  {
+    "slug": "lightning-strike",
+    "name": "Lightning Strike",
+    "badge": "Gun",
+    "subtitle": "MP 50 · Hit Mult x0.6–2.5 · 2 hit boxes",
+    "summary": "Dash forward quickly and blast electrical energy.",
+    "filterGroup": "Gun",
+    "sources": [
+      "Damaging Skill"
+    ],
+    "tags": [
+      "MP 50",
+      "Max Mult x2.5",
+      "Poise 35"
+    ],
+    "icon": "Bow_069"
+  },
+  {
+    "slug": "volcanic-blast",
+    "name": "Volcanic Blast",
+    "badge": "Gun",
+    "subtitle": "MP 30 · Hit Mult x0.6 · 1 hit box",
+    "summary": "Hold to gain Heat and set the muzzle ablaze. Releasing the key consumes all Ammos and Heat for a blast; the more Heat & Ammo consumed, the higher the damage. *This weapon comes with a weak Enchantment.",
+    "filterGroup": "Gun",
+    "sources": [
+      "Damaging Skill"
+    ],
+    "tags": [
+      "MP 30",
+      "Max Mult x0.6",
+      "Poise 25"
+    ],
+    "icon": "Staff_038"
+  },
+  {
+    "slug": "soul-reaper",
+    "name": "Soul Reaper",
+    "badge": "Gun",
+    "subtitle": "MP 20 · Hit Mult x4 · 1 hit box",
+    "summary": "Activate the malevolent spirit residing within this weapon to continuously generate Wraiths that attack nearby enemies and bring back Heat. Additionally, no longer requires charging.",
+    "filterGroup": "Gun",
+    "sources": [
+      "Damaging Skill"
+    ],
+    "tags": [
+      "MP 20",
+      "Max Mult x4",
+      "Poise 45"
+    ],
+    "icon": "Gun_002"
+  },
+  {
+    "slug": "barrel-explosion",
+    "name": "Barrel Explosion",
+    "badge": "Gun",
+    "subtitle": "MP 50 · Hit Mult x0.25 · 1 hit box",
+    "summary": "Violently fires every bullet, causing a chamber explosion. The more bullets consumed, the greater the damage and the amount of Heat generated.",
+    "filterGroup": "Gun",
+    "sources": [
+      "Damaging Skill"
+    ],
+    "tags": [
+      "MP 50",
+      "Max Mult x0.25",
+      "Poise 45"
+    ],
+    "icon": "THW_019"
+  },
+  {
+    "slug": "sniping-arc",
+    "name": "Sniping Arc",
+    "badge": "Gun",
+    "subtitle": "MP 40 · Charges 4",
+    "summary": "Concentrates lightning energy in the barrel, generating Electric Spark when it hits an enemy.",
+    "filterGroup": "Gun",
+    "sources": [
+      "Utility / Buff"
+    ],
+    "tags": [
+      "MP 40"
+    ],
+    "icon": "DB_023"
+  },
+  {
+    "slug": "sniper-burst",
+    "name": "Sniper Burst",
+    "badge": "Gun",
+    "subtitle": "MP 50 · Charges 3",
+    "summary": "Quickly perform 2 powerful penetrating sniper shots.",
+    "filterGroup": "Gun",
+    "sources": [
+      "Utility / Buff"
+    ],
+    "tags": [
+      "MP 50"
+    ],
+    "icon": "Gun_005"
+  },
+  {
+    "slug": "zero-frost-shot",
+    "name": "Zero Frost Shot",
+    "badge": "Gun",
+    "subtitle": "MP 60",
+    "summary": "Fire a freezing energy shot that explodes on impact, creating 2 icy cracks. *This weapon comes with a weak Enchantment.",
+    "filterGroup": "Gun",
+    "sources": [
+      "Utility / Buff"
+    ],
+    "tags": [
+      "MP 60"
+    ],
+    "icon": "SHW_031"
+  },
+  {
+    "slug": "blast-wave",
+    "name": "Blast Wave",
+    "badge": "Gun",
+    "subtitle": "MP 70 · Hit Mult x4.5 · 1 hit box",
+    "summary": "Generates a massive sonic blast forward, followed by a residual wave lasting 3s.",
+    "filterGroup": "Gun",
+    "sources": [
+      "Damaging Skill"
+    ],
+    "tags": [
+      "MP 70",
+      "Max Mult x4.5",
+      "Poise 55"
+    ],
+    "icon": "Gun_006"
+  },
+  {
+    "slug": "steam-overload",
+    "name": "Steam Overload",
+    "badge": "Gun",
+    "subtitle": "MP 24 · Hit Mult x0.5 · 1 hit box",
+    "summary": "Overloads the steam furnace, continuously consuming MP to generate a large amount of Heat.",
+    "filterGroup": "Gun",
+    "sources": [
+      "Damaging Skill"
+    ],
+    "tags": [
+      "MP 24",
+      "Max Mult x0.5",
+      "Poise 35"
+    ],
+    "icon": "SHW_053"
+  },
+  {
+    "slug": "quick-shot",
+    "name": "Quick Shot",
+    "badge": "Gun",
+    "subtitle": "MP 50",
+    "summary": "Quickly projects fragments from the barrel.",
+    "filterGroup": "Gun",
+    "sources": [
+      "Utility / Buff"
+    ],
+    "tags": [
+      "MP 50"
+    ],
+    "icon": "Staff_049"
+  },
+  {
+    "slug": "dragon-s-breath",
+    "name": "Dragon's Breath",
+    "badge": "Gun",
+    "subtitle": "MP 80 · Charges 2",
+    "summary": "Shoots out a stream of dragon breath, generating a large amount of Heat with its intense heat. *Hold to consume Heat and unleash dragon flames forward.",
+    "filterGroup": "Gun",
+    "sources": [
+      "Utility / Buff"
+    ],
+    "tags": [
+      "MP 80"
+    ],
+    "icon": "FD_036"
+  },
+  {
+    "slug": "flower-cannon",
+    "name": "Flower Cannon",
+    "badge": "Gun",
+    "subtitle": "MP 50",
+    "summary": "Channels the power of life itself to fire an energy projectile.",
+    "filterGroup": "Gun",
+    "sources": [
+      "Utility / Buff"
+    ],
+    "tags": [
+      "MP 50"
+    ],
+    "icon": "Gun_003"
+  },
+  {
+    "slug": "mana-focus",
+    "name": "Mana Focus",
+    "badge": "Gun",
+    "subtitle": "MP 20 · Hit Mult x0.5 · 1 hit box",
+    "summary": "Once activated, continuously consumes MP to restore Ammo. fires twice as many Ammo and tracks targets.",
+    "filterGroup": "Gun",
+    "sources": [
+      "Damaging Skill"
+    ],
+    "tags": [
+      "MP 20",
+      "Max Mult x0.5",
+      "Poise 35"
+    ],
+    "icon": "Staff_031"
+  },
+  {
+    "slug": "soul-burst",
+    "name": "Soul Burst",
+    "badge": "Gun",
+    "subtitle": "MP 60 · Hit Mult x0.7 · 1 hit box",
+    "summary": "Hold to continuously bombard the area ahead of you with soul energy.",
+    "filterGroup": "Gun",
+    "sources": [
+      "Damaging Skill"
+    ],
+    "tags": [
+      "MP 60",
+      "Max Mult x0.7",
+      "Poise 25"
+    ],
+    "icon": "FD_030"
+  },
+  {
+    "slug": "beast-split",
+    "name": "Beast Split",
+    "badge": "Gun",
+    "subtitle": "MP 50 · Charges 3",
+    "summary": "This monster can actually split. It’s terrifying! *The summoned “Beast” counts as a Summoned Creature.",
+    "filterGroup": "Gun",
+    "sources": [
+      "Utility / Buff"
+    ],
+    "tags": [
+      "MP 50"
+    ],
+    "icon": "Gun_007"
+  },
+  {
+    "slug": "head-of-gluttony",
+    "name": "Head of Gluttony",
+    "badge": "Gun",
+    "subtitle": "MP 30 · Charges 3",
+    "summary": "Summon an Anglerfish skull that continuously attacks nearby enemies and generates Heat. Lasts for 10s.The Anglerfish skull counts as a Summoned Creature.",
+    "filterGroup": "Gun",
+    "sources": [
+      "Utility / Buff"
+    ],
+    "tags": [
+      "MP 30"
+    ],
+    "icon": "Gun_008"
+  },
+  {
+    "slug": "corn-missile",
+    "name": "Corn Missile",
+    "badge": "Gun",
+    "subtitle": "MP 60",
+    "summary": "Fires a corn missile that bombs the area ahead. When Heat is high, it also produces popcorn. *When Heat exceeds 50, the weapon gains Enchantment.",
+    "filterGroup": "Gun",
+    "sources": [
+      "Utility / Buff"
+    ],
+    "tags": [
+      "MP 60"
+    ],
+    "icon": "Gun_009"
+  },
+  {
+    "slug": "alfreid-s-ascension",
+    "name": "Alfreid’s Ascension",
+    "badge": "Gun",
+    "subtitle": "MP 50",
+    "summary": "Leveraging the recoil from a cannon blast, Alfreid leaps into the air to evade enemy attacks and seizes the opportunity to counterattack.",
+    "filterGroup": "Gun",
+    "sources": [
+      "Utility / Buff"
+    ],
+    "tags": [
+      "MP 50"
+    ],
+    "icon": "Bow_058"
+  },
+  {
+    "slug": "electric-base",
+    "name": "Electric Base",
+    "badge": "Gun",
+    "subtitle": "MP 50",
+    "summary": "Place an electric base that links to the musket, granting it an Enchantment. Enemies touching the pulse connection take damage.",
+    "filterGroup": "Gun",
+    "sources": [
+      "Utility / Buff"
+    ],
+    "tags": [
+      "MP 50"
+    ],
+    "icon": "Gun_011"
+  },
+  {
+    "slug": "black-hole-bullet",
+    "name": "Black Hole Bullet",
+    "badge": "Gun",
+    "subtitle": "MP 60",
+    "summary": "Fires a void energy projectile, which creates a gravity field at its endpoint and explodes.",
+    "filterGroup": "Gun",
+    "sources": [
+      "Utility / Buff"
+    ],
+    "tags": [
+      "MP 60"
+    ],
+    "icon": "THW_037"
+  },
+  {
+    "slug": "nitre-heatwave",
+    "name": "Nitre Heatwave",
+    "badge": "Gun",
+    "subtitle": "MP 30 · Hit Mult x0.45 · 1 hit box",
+    "summary": "Hold to spray and ignite flammable materials, continuously scorching the area ahead and generating Heat.",
+    "filterGroup": "Gun",
+    "sources": [
+      "Damaging Skill"
+    ],
+    "tags": [
+      "MP 30",
+      "Max Mult x0.45",
+      "Poise 25"
+    ],
+    "icon": "FD_001"
+  },
+  {
+    "slug": "saltpeter-burn",
+    "name": "Saltpeter Burn",
+    "badge": "Gun",
+    "subtitle": "MP 50 · Charges 2",
+    "summary": "Quickly loads saltpeter powder, blasting and igniting while generating a certain amount of Heat.",
+    "filterGroup": "Gun",
+    "sources": [
+      "Utility / Buff"
+    ],
+    "tags": [
+      "MP 50"
+    ],
+    "icon": "FD_001"
+  },
+  {
+    "slug": "gunblade-assault",
+    "name": "Gunblade Assault",
+    "badge": "Gun",
+    "subtitle": "MP 30 · Hit Mult x3.5 · 1 hit box",
+    "summary": "Quickly dashes forward and slashes the enemy. Follow with to consume and fire every bullet, or to consume all Heat and blast the enemy.",
+    "filterGroup": "Gun",
+    "sources": [
+      "Damaging Skill"
+    ],
+    "tags": [
+      "MP 30",
+      "Max Mult x3.5",
+      "Poise 35"
+    ],
+    "icon": "DB_010"
+  },
+  {
+    "slug": "dragon-s-roar",
+    "name": "Dragon's Roar",
+    "badge": "Gun",
+    "subtitle": "MP 50",
+    "summary": "Channels the power of an evil dragon to unleash an electrically-charged roar, generating a large amount of Heat. *Hold to consume Heat and release thunder flames.",
+    "filterGroup": "Gun",
+    "sources": [
+      "Utility / Buff"
+    ],
+    "tags": [
+      "MP 50"
+    ],
+    "icon": "Staff_050"
+  },
+  {
+    "slug": "thermal-overload",
+    "name": "Thermal Overload",
+    "badge": "Gun",
+    "subtitle": "MP 15",
+    "summary": "Continuously consumes MP to overload the engine, generating a steady flow of Heat for the weapon while granting Resilience.",
+    "filterGroup": "Gun",
+    "sources": [
+      "Utility / Buff"
+    ],
+    "tags": [
+      "MP 15"
+    ],
+    "icon": "Gun_010"
+  },
+  {
+    "slug": "frost-strike",
+    "name": "Frost Strike",
+    "badge": "Gun",
+    "subtitle": "MP 60",
+    "summary": "Releases a burst of freezing air from the gun.",
+    "filterGroup": "Gun",
+    "sources": [
+      "Utility / Buff"
+    ],
+    "tags": [
+      "MP 60"
+    ],
+    "icon": "Gun_012"
+  },
+  {
+    "slug": "blast-cannonade",
+    "name": "Blast Cannonade",
+    "badge": "Gun",
+    "subtitle": "MP 45 · Charges 2 · Hit Mult x0.25–0.8 · 2 hit boxes",
+    "summary": "Leap into the air using the blast from an explosion and expend all Ammo to fire cannons, using the recoil to perform a powerful downward strike. The more Ammos consumed, the higher the damage.",
+    "filterGroup": "Gun",
+    "sources": [
+      "Damaging Skill"
+    ],
+    "tags": [
+      "MP 45",
+      "Max Mult x0.8",
+      "Poise 55"
+    ],
+    "icon": "FD_028"
+  },
+  {
+    "slug": "suppressive-artillery",
+    "name": "Suppressive Artillery",
+    "badge": "Gun",
+    "subtitle": "MP 30",
+    "summary": "Rapidly fire highly-explosive shells and gain a small amount of Heat. *When this weapon uses , it will consume all Heat at once to fire multiple cannon shots.",
+    "filterGroup": "Gun",
+    "sources": [
+      "Utility / Buff"
+    ],
+    "tags": [
+      "MP 30",
+      "Poise 35"
+    ],
+    "icon": "Gun_013"
+  },
+  {
+    "slug": "multi-arrows",
+    "name": "Multi-Arrows",
+    "badge": "Bow",
+    "subtitle": "MP 45 · Hit Mult x1.53 · 1 hit box",
+    "summary": "Shoot a large number of arrows.",
+    "filterGroup": "Bow",
+    "sources": [
+      "Damaging Skill"
+    ],
+    "tags": [
+      "MP 45",
+      "Max Mult x1.53",
+      "Poise 25"
+    ],
+    "icon": "Bow_001"
+  },
+  {
+    "slug": "disengaging-shots",
+    "name": "Disengaging Shots",
+    "badge": "Bow",
+    "subtitle": "MP 40",
+    "summary": "Quickly dodge backwards and shoot a series of arrows.",
+    "filterGroup": "Bow",
+    "sources": [
+      "Utility / Buff"
+    ],
+    "tags": [
+      "MP 40"
+    ],
+    "icon": "Bow_001"
+  },
+  {
+    "slug": "miasma-arrow",
+    "name": "Miasma Arrow",
+    "badge": "Bow",
+    "subtitle": "MP 50",
+    "summary": "Fire a piercing arrow that creates Poison Mist.",
+    "filterGroup": "Bow",
+    "sources": [
+      "Utility / Buff"
+    ],
+    "tags": [
+      "MP 50"
+    ],
+    "icon": "Bow_002"
+  },
+  {
+    "slug": "lightning-arrow",
+    "name": "Lightning Arrow",
+    "badge": "Bow",
+    "subtitle": "MP 70",
+    "summary": "Shoot a powerful lightning arrow that delivers a continuous electric shock.",
+    "filterGroup": "Bow",
+    "sources": [
+      "Utility / Buff"
+    ],
+    "tags": [
+      "MP 70"
+    ],
+    "icon": "Bow_003"
+  },
+  {
+    "slug": "trap",
+    "name": "Trap",
+    "badge": "Bow",
+    "subtitle": "MP 50",
+    "summary": "Randomly place up to 6 animal traps, stunning and injuring enemies.",
+    "filterGroup": "Bow",
+    "sources": [
+      "Utility / Buff"
+    ],
+    "tags": [
+      "MP 50"
+    ],
+    "icon": "Bow_004"
+  },
+  {
+    "slug": "aerial-shots",
+    "name": "Aerial Shots",
+    "badge": "Bow",
+    "subtitle": "MP 40 · Charges 3",
+    "summary": "Can perform forward or backward aerial flips to evade while simultaneously shooting arrows.",
+    "filterGroup": "Bow",
+    "sources": [
+      "Utility / Buff"
+    ],
+    "tags": [
+      "MP 40"
+    ],
+    "icon": "Bow_005"
+  },
+  {
+    "slug": "fang-of-ruin",
+    "name": "Fang of Ruin",
+    "badge": "Bow",
+    "subtitle": "MP 60",
+    "summary": "Hold to charge, shooting an arrow that pierces through everything.",
+    "filterGroup": "Bow",
+    "sources": [
+      "Utility / Buff"
+    ],
+    "tags": [
+      "MP 60"
+    ],
+    "icon": "Bow_006"
+  },
+  {
+    "slug": "ice-arrows",
+    "name": "Ice Arrows",
+    "badge": "Bow",
+    "subtitle": "MP 40",
+    "summary": "Quickly shoot 5 ice arrows with homing ability.",
+    "filterGroup": "Bow",
+    "sources": [
+      "Utility / Buff"
+    ],
+    "tags": [
+      "MP 40"
+    ],
+    "icon": "Bow_008"
+  },
+  {
+    "slug": "flame-shots",
+    "name": "Flame Shots",
+    "badge": "Bow",
+    "subtitle": "MP 70 · Hit Mult x1 · 1 hit box",
+    "summary": "The next 8 shots cause explosions.",
+    "filterGroup": "Bow",
+    "sources": [
+      "Damaging Skill"
+    ],
+    "tags": [
+      "MP 70",
+      "Max Mult x1",
+      "Poise 25"
+    ],
+    "icon": "Bow_010"
+  },
+  {
+    "slug": "swift-arrows",
+    "name": "Swift Arrows",
+    "badge": "Bow",
+    "subtitle": "MP 15",
+    "summary": "Quickly shoot several arrows charged with lightning energy.",
+    "filterGroup": "Bow",
+    "sources": [
+      "Utility / Buff"
+    ],
+    "tags": [
+      "MP 15"
+    ],
+    "icon": "Bow_012"
+  },
+  {
+    "slug": "spore-barrage",
+    "name": "Spore Barrage",
+    "badge": "Bow",
+    "subtitle": "MP 55",
+    "summary": "Fire a spore arrow barrage that creates a Poison Mist area.",
+    "filterGroup": "Bow",
+    "sources": [
+      "Utility / Buff"
+    ],
+    "tags": [
+      "MP 55"
+    ],
+    "icon": "Bow_017"
+  },
+  {
+    "slug": "rapid-shots",
+    "name": "Rapid Shots",
+    "badge": "Bow",
+    "subtitle": "MP 25",
+    "summary": "Hold to unleash countless arrows at enemies. The arrows count as Attack.",
+    "filterGroup": "Bow",
+    "sources": [
+      "Utility / Buff"
+    ],
+    "tags": [
+      "MP 25"
+    ],
+    "icon": "Bow_019"
+  },
+  {
+    "slug": "descent",
+    "name": "Descent",
+    "badge": "Bow",
+    "subtitle": "MP 15",
+    "summary": "Consumes MP each second to continuously attack nearby enemies. When Spread Shot hits an enemy, consumes additional MP for the Dominator to follow up with a heavy strike.",
+    "filterGroup": "Bow",
+    "sources": [
+      "Utility / Buff"
+    ],
+    "tags": [
+      "MP 15",
+      "Poise 25"
+    ],
+    "icon": "Bow_020"
+  },
+  {
+    "slug": "take-a-sip",
+    "name": "Take a Sip",
+    "badge": "Bow",
+    "subtitle": "MP 60",
+    "summary": "Drink a potion that looks somewhat dangerous and is of random alchemical composition.",
+    "filterGroup": "Bow",
+    "sources": [
+      "Utility / Buff"
+    ],
+    "tags": [
+      "MP 60"
+    ],
+    "icon": "Bow_022"
+  },
+  {
+    "slug": "flame-enchantment",
+    "name": "Flame Enchantment",
+    "badge": "Bow",
+    "subtitle": "MP 50",
+    "summary": "Enchant the weapon with flame. Every 5 seconds, the next attack will deal additional fire damage.",
+    "filterGroup": "Bow",
+    "sources": [
+      "Utility / Buff"
+    ],
+    "tags": [
+      "MP 50"
+    ],
+    "icon": "Bow_010"
+  },
+  {
+    "slug": "ice-enchantment",
+    "name": "Ice Enchantment",
+    "badge": "Bow",
+    "subtitle": "MP 50",
+    "summary": "Enchant the weapon with frost. Every 5 seconds, the next attack will deal additional ice damage.",
+    "filterGroup": "Bow",
+    "sources": [
+      "Utility / Buff"
+    ],
+    "tags": [
+      "MP 50"
+    ],
+    "icon": "Default_000"
+  },
+  {
+    "slug": "poison-enchantment",
+    "name": "Poison Enchantment",
+    "badge": "Bow",
+    "subtitle": "MP 50",
+    "summary": "Enchant the weapon with toxins. Every 5 seconds, the next attack will deal additional poison damage.",
+    "filterGroup": "Bow",
+    "sources": [
+      "Utility / Buff"
+    ],
+    "tags": [
+      "MP 50"
+    ],
+    "icon": "Default_000"
+  },
+  {
+    "slug": "lightning-enchantment",
+    "name": "Lightning Enchantment",
+    "badge": "Bow",
+    "subtitle": "MP 50",
+    "summary": "Enchant the weapon with lightning. Every 5 seconds, the next attack will deal additional lightning damage.",
+    "filterGroup": "Bow",
+    "sources": [
+      "Utility / Buff"
+    ],
+    "tags": [
+      "MP 50"
+    ],
+    "icon": "Default_000"
+  },
+  {
+    "slug": "crystal-projection",
+    "name": "Crystal Projection",
+    "badge": "Bow",
+    "subtitle": "MP 60",
+    "summary": "Project explosive crystal arrows that cover an area.",
+    "filterGroup": "Bow",
+    "sources": [
+      "Utility / Buff"
+    ],
+    "tags": [
+      "MP 60"
+    ],
+    "icon": "Bow_026"
+  },
+  {
+    "slug": "royal-arrow-rain",
+    "name": "Royal Arrow Rain",
+    "badge": "Bow",
+    "subtitle": "MP 50",
+    "summary": "Shoot a slowly advancing rain of arrows.",
+    "filterGroup": "Bow",
+    "sources": [
+      "Utility / Buff"
+    ],
+    "tags": [
+      "MP 50"
+    ],
+    "icon": "Bow_027"
+  },
+  {
+    "slug": "disengaging-shots-2",
+    "name": "Disengaging Shots",
+    "badge": "Bow",
+    "subtitle": "MP 40",
+    "summary": "Quickly dodge backwards and shoot a series of arrows.",
+    "filterGroup": "Bow",
+    "sources": [
+      "Utility / Buff"
+    ],
+    "tags": [
+      "MP 40"
+    ],
+    "icon": "Bow_028"
+  },
+  {
+    "slug": "holy-arrow",
+    "name": "Holy Arrow",
+    "badge": "Bow",
+    "subtitle": "MP 50",
+    "summary": "Fires an arrow imbued with holy light that jolts enemies.",
+    "filterGroup": "Bow",
+    "sources": [
+      "Utility / Buff"
+    ],
+    "tags": [
+      "MP 50"
+    ],
+    "icon": "Bow_053"
+  },
+  {
+    "slug": "headhunter",
+    "name": "Headhunter",
+    "badge": "Bow",
+    "subtitle": "MP 40",
+    "summary": "Marks a random target. For 10 seconds, attacks against it are guaranteed critical hits and grant a large amount of Concentration Value.",
+    "filterGroup": "Bow",
+    "sources": [
+      "Utility / Buff"
+    ],
+    "tags": [
+      "MP 40"
+    ],
+    "icon": "Default_000"
+  },
+  {
+    "slug": "heartseeker",
+    "name": "Heartseeker",
+    "badge": "Bow",
+    "subtitle": "MP 40",
+    "summary": "Fires 2 arrows that track enemies and grant a large amount of Concentration Value on hit. The target takes extra damage each time it is hit by 2 Heartseeker Arrows.",
+    "filterGroup": "Bow",
+    "sources": [
+      "Utility / Buff"
+    ],
+    "tags": [
+      "MP 40"
+    ],
+    "icon": "Bow_055"
+  },
+  {
+    "slug": "shadow-assault",
+    "name": "Shadow Assault",
+    "badge": "Bow",
+    "subtitle": "MP 45 · Charges 3",
+    "summary": "Leap up to dodge an attack, then strafe to the ground.",
+    "filterGroup": "Bow",
+    "sources": [
+      "Utility / Buff"
+    ],
+    "tags": [
+      "MP 45"
+    ],
+    "icon": "Bow_056"
+  },
+  {
+    "slug": "hunting-torrent",
+    "name": "Hunting Torrent",
+    "badge": "Bow",
+    "subtitle": "MP 40",
+    "summary": "Charge forward with a 3 stage shot. You can press the opposite direction movement key at any time to switch to a dodge and 2 stage hit.",
+    "filterGroup": "Bow",
+    "sources": [
+      "Utility / Buff"
+    ],
+    "tags": [
+      "MP 40"
+    ],
+    "icon": "Bow_057"
+  },
+  {
+    "slug": "earthsplitter-arrow",
+    "name": "Earthsplitter Arrow",
+    "badge": "Bow",
+    "subtitle": "MP 60 · Hit Mult x1.2 · 1 hit box",
+    "summary": "Fire an earth magic arrow into the ground, which will target and strike enemies.",
+    "filterGroup": "Bow",
+    "sources": [
+      "Damaging Skill"
+    ],
+    "tags": [
+      "MP 60",
+      "Max Mult x1.2",
+      "Poise 25"
+    ],
+    "icon": "Bow_058"
+  },
+  {
+    "slug": "gale-force",
+    "name": "Gale-Force",
+    "badge": "Bow",
+    "subtitle": "MP 30",
+    "summary": "Hold to unleash torrents of arrows. These arrow attacks count as Attack.",
+    "filterGroup": "Bow",
+    "sources": [
+      "Utility / Buff"
+    ],
+    "tags": [
+      "MP 30"
+    ],
+    "icon": "Bow_059"
+  },
+  {
+    "slug": "black-hole-arrow",
+    "name": "Black Hole Arrow",
+    "badge": "Bow",
+    "subtitle": "MP 60",
+    "summary": "Fire a void energy arrow that can create a black hole.",
+    "filterGroup": "Bow",
+    "sources": [
+      "Utility / Buff"
+    ],
+    "tags": [
+      "MP 60"
+    ],
+    "icon": "Bow_060"
+  },
+  {
+    "slug": "powered-shot",
+    "name": "Powered Shot",
+    "badge": "Bow",
+    "subtitle": "MP 45",
+    "summary": "Hold to charge and release a powerful penetrating arrow. Movement is allowed while charging.",
+    "filterGroup": "Bow",
+    "sources": [
+      "Utility / Buff"
+    ],
+    "tags": [
+      "MP 45"
+    ],
+    "icon": "Bow_061"
+  },
+  {
+    "slug": "piercing-blast",
+    "name": "Piercing Blast",
+    "badge": "Bow",
+    "subtitle": "MP 50",
+    "summary": "Shoot an arrow that pierces through enemies, causing an explosion for each penetrated foe.",
+    "filterGroup": "Bow",
+    "sources": [
+      "Utility / Buff"
+    ],
+    "tags": [
+      "MP 50"
+    ],
+    "icon": "Bow_062"
+  },
+  {
+    "slug": "spirit-arrows",
+    "name": "Spirit Arrows",
+    "badge": "Bow",
+    "subtitle": "MP 65 · Hit Mult x1.3 · 1 hit box",
+    "summary": "Release a barrage of homing poison arrows at enemies.",
+    "filterGroup": "Bow",
+    "sources": [
+      "Damaging Skill"
+    ],
+    "tags": [
+      "MP 65",
+      "Max Mult x1.3",
+      "Poise 5"
+    ],
+    "icon": "Bow_063"
+  },
+  {
+    "slug": "explosive-arrow-rain",
+    "name": "Explosive Arrow Rain",
+    "badge": "Bow",
+    "subtitle": "MP 50",
+    "summary": "Launch a volley of explosive arrows that bombards enemies.",
+    "filterGroup": "Bow",
+    "sources": [
+      "Utility / Buff"
+    ],
+    "tags": [
+      "MP 50"
+    ],
+    "icon": "Default_000"
+  },
+  {
+    "slug": "magnetic-arrow",
+    "name": "Magnetic Arrow",
+    "badge": "Bow",
+    "subtitle": "MP 40",
+    "summary": "Bow skill.",
+    "filterGroup": "Bow",
+    "sources": [
+      "Utility / Buff"
+    ],
+    "tags": [
+      "MP 40"
+    ],
+    "icon": "Default_000"
+  },
+  {
+    "slug": "corruption-arrows",
+    "name": "Corruption Arrows",
+    "badge": "Bow",
+    "subtitle": "MP 60",
+    "summary": "Summon a Corrupter after hitting an enemy with 2 arrows. Enemies hit by the Corrupter will receive guaranteed critical damage for a short duration.",
+    "filterGroup": "Bow",
+    "sources": [
+      "Utility / Buff"
+    ],
+    "tags": [
+      "MP 60"
+    ],
+    "icon": "Bow_066"
+  },
+  {
+    "slug": "holy-arrow-rain",
+    "name": "Holy Arrow Rain",
+    "badge": "Bow",
+    "subtitle": "MP 100",
+    "summary": "Fire a rain of holy arrows that randomly bombards surrounding enemies.",
+    "filterGroup": "Bow",
+    "sources": [
+      "Utility / Buff"
+    ],
+    "tags": [
+      "MP 100"
+    ],
+    "icon": "Bow_067_Arrow"
+  },
+  {
+    "slug": "flame-barrage",
+    "name": "Flame Barrage",
+    "badge": "Bow",
+    "subtitle": "MP 50 · Charges 3",
+    "summary": "Leap into the air and unleash a sweeping barrage in a straight line. Imbued with the power of surging lava.",
+    "filterGroup": "Bow",
+    "sources": [
+      "Utility / Buff"
+    ],
+    "tags": [
+      "MP 50"
+    ],
+    "icon": "Bow_068"
+  },
+  {
+    "slug": "lightning-strafing",
+    "name": "Lightning Strafing",
+    "badge": "Bow",
+    "subtitle": "MP 50",
+    "summary": "Dodge backwards and shoot a series of lightning arrows, which will gain Concentration Value when hit.",
+    "filterGroup": "Bow",
+    "sources": [
+      "Utility / Buff"
+    ],
+    "tags": [
+      "MP 50"
+    ],
+    "icon": "Bow_069"
+  },
+  {
+    "slug": "arctic-hunt",
+    "name": "Arctic Hunt",
+    "badge": "Bow",
+    "subtitle": "MP 50 · Charges 4",
+    "summary": "Leaps into the air, fires 3 ice arrows, and gains a large amount of Concentration Value. When the arrows hit the ground, they create 3 spreading ice fissures.",
+    "filterGroup": "Bow",
+    "sources": [
+      "Utility / Buff"
+    ],
+    "tags": [
+      "MP 50"
+    ],
+    "icon": "SHW_031"
+  },
+  {
+    "slug": "lure",
+    "name": "Lure",
+    "badge": "Bow",
+    "subtitle": "MP 55",
+    "summary": "Shoot a lure arrow at an enemy to provoke an attack from the following Anglerfish. *Anglerfish is considered a Summoned Creature.",
+    "filterGroup": "Bow",
+    "sources": [
+      "Utility / Buff"
+    ],
+    "tags": [
+      "MP 55"
+    ],
+    "icon": "Bow_071"
+  },
+  {
+    "slug": "ghost-fox-step",
+    "name": "Ghost Fox Step",
+    "badge": "Bow",
+    "subtitle": "MP 35",
+    "summary": "Enters a phantom state to quickly dodge and gain Concentration Value. This move can quickly chain into Special Action.",
+    "filterGroup": "Bow",
+    "sources": [
+      "Utility / Buff"
+    ],
+    "tags": [
+      "MP 35"
+    ],
+    "icon": "Bow_072"
+  },
+  {
+    "slug": "nightmare-descent",
+    "name": "Nightmare Descent",
+    "badge": "Bow",
+    "subtitle": "MP 60",
+    "summary": "Fire an eerie arrow. Summon 2 Nightmare Dolls upon impact.",
+    "filterGroup": "Bow",
+    "sources": [
+      "Utility / Buff"
+    ],
+    "tags": [
+      "MP 60"
+    ],
+    "icon": "PL_011"
+  },
+  {
+    "slug": "evil-lightning-pierce",
+    "name": "Evil Lightning Pierce",
+    "badge": "Bow",
+    "subtitle": "MP 60 · Hit Mult x2.5 · 1 hit box",
+    "summary": "Concentrate lightning elemental mana to fire a lightning arrow that pierces through enemies, with nearby enemies taking additional damage.",
+    "filterGroup": "Bow",
+    "sources": [
+      "Damaging Skill"
+    ],
+    "tags": [
+      "MP 60",
+      "Max Mult x2.5",
+      "Poise 45"
+    ],
+    "icon": "Bow_012"
+  },
+  {
+    "slug": "venomous-rapid-shot",
+    "name": "Venomous Rapid Shot",
+    "badge": "Bow",
+    "subtitle": "MP 20",
+    "summary": "Hold to continuously shoot multiple arrows coated in poison.",
+    "filterGroup": "Bow",
+    "sources": [
+      "Utility / Buff"
+    ],
+    "tags": [
+      "MP 20"
+    ],
+    "icon": "DB_022"
+  },
+  {
+    "slug": "chaotic-barrage",
+    "name": "Chaotic Barrage",
+    "badge": "Bow",
+    "subtitle": "MP 60",
+    "summary": "Fire a random elemental arrow volley. More Treasure with matching elements raise the chance of that volley.",
+    "filterGroup": "Bow",
+    "sources": [
+      "Utility / Buff"
+    ],
+    "tags": [
+      "MP 60"
+    ],
+    "icon": "Bow_074"
+  },
+  {
+    "slug": "chaos-starfall",
+    "name": "Chaos Starfall",
+    "badge": "Bow",
+    "subtitle": "MP 50 · Charges 3",
+    "summary": "Leap up and shoot with the power of the Chaos God and gain a large amount of Concentration Value. Invulnerable for the duration.",
+    "filterGroup": "Bow",
+    "sources": [
+      "Utility / Buff"
+    ],
+    "tags": [
+      "MP 50"
+    ],
+    "icon": "KA_015"
+  },
+  {
+    "slug": "shadow-attack",
+    "name": "Shadow Attack",
+    "badge": "Dual Blades",
+    "subtitle": "MP 25 · Hit Mult x0.8 · 1 hit box",
+    "summary": "Quickly attack and gain Combo Points.",
+    "filterGroup": "Dual Blades",
+    "sources": [
+      "Damaging Skill"
+    ],
+    "tags": [
+      "MP 25",
+      "Max Mult x0.8",
+      "Poise 25"
+    ],
+    "icon": "DB_001"
+  },
+  {
+    "slug": "punishment",
+    "name": "Punishment",
+    "badge": "Dual Blades",
+    "subtitle": "MP 50 · Hit Mult x1.55 · 1 hit box",
+    "summary": "Strike hard on the ground and knock enemies back.",
+    "filterGroup": "Dual Blades",
+    "sources": [
+      "Damaging Skill"
+    ],
+    "tags": [
+      "MP 50",
+      "Max Mult x1.55",
+      "Poise 25"
+    ],
+    "icon": "DB_005"
+  },
+  {
+    "slug": "holy-assault",
+    "name": "Holy Assault",
+    "badge": "Dual Blades",
+    "subtitle": "MP 50 · Hit Mult x0.8 · 1 hit box",
+    "summary": "Teleport directly in front of enemies and strike with a blast of holy light.",
+    "filterGroup": "Dual Blades",
+    "sources": [
+      "Damaging Skill"
+    ],
+    "tags": [
+      "MP 50",
+      "Max Mult x0.8",
+      "Poise 25"
+    ],
+    "icon": "DB_005"
+  },
+  {
+    "slug": "prayer",
+    "name": "Prayer",
+    "badge": "Dual Blades",
+    "subtitle": "MP 50",
+    "summary": "Strengthens you. When Combo Points is 2 or higher, negates one instance of damage.",
+    "filterGroup": "Dual Blades",
+    "sources": [
+      "Utility / Buff"
+    ],
+    "tags": [
+      "MP 50"
+    ],
+    "icon": "Default_000"
+  },
+  {
+    "slug": "slam",
+    "name": "Slam",
+    "badge": "Dual Blades",
+    "subtitle": "MP 50 · Hit Mult x1.5 · 2 hit boxes",
+    "summary": "Attack enemies in front of you and gain a lot of Combo Points when your attack hits.",
+    "filterGroup": "Dual Blades",
+    "sources": [
+      "Damaging Skill"
+    ],
+    "tags": [
+      "MP 50",
+      "Max Mult x1.5",
+      "Poise 35"
+    ],
+    "icon": "DB_010"
+  },
+  {
+    "slug": "bone-removal",
+    "name": "Bone Removal",
+    "badge": "Dual Blades",
+    "subtitle": "MP 50 · Hit Mult x0.5–2 · 2 hit boxes",
+    "summary": "Tear into the enemy. Power increases based on your current Combo Points.",
+    "filterGroup": "Dual Blades",
+    "sources": [
+      "Damaging Skill"
+    ],
+    "tags": [
+      "MP 50",
+      "Max Mult x2",
+      "Poise 3"
+    ],
+    "icon": "DB_015"
+  },
+  {
+    "slug": "cleaver-throw",
+    "name": "Cleaver Throw",
+    "badge": "Dual Blades",
+    "subtitle": "MP 10",
+    "summary": "Throw your knife. Hitting an enemy restores MP.",
+    "filterGroup": "Dual Blades",
+    "sources": [
+      "Utility / Buff"
+    ],
+    "tags": [
+      "MP 10"
+    ],
+    "icon": "DB_016"
+  },
+  {
+    "slug": "fish-splash",
+    "name": "Fish Splash",
+    "badge": "Dual Blades",
+    "subtitle": "MP 35 · Hit Mult x0.45–0.9 · 2 hit boxes",
+    "summary": "Charge through the enemy!",
+    "filterGroup": "Dual Blades",
+    "sources": [
+      "Damaging Skill"
+    ],
+    "tags": [
+      "MP 35",
+      "Max Mult x0.9",
+      "Poise 35"
+    ],
+    "icon": "DB_018"
+  },
+  {
+    "slug": "toxic-spin",
+    "name": "Toxic Spin",
+    "badge": "Dual Blades",
+    "subtitle": "MP 50 · Hit Mult x0.44 · 1 hit box",
+    "summary": "Leap up and throw poison daggers at surrounding enemies.",
+    "filterGroup": "Dual Blades",
+    "sources": [
+      "Damaging Skill"
+    ],
+    "tags": [
+      "MP 50",
+      "Max Mult x0.44",
+      "Poise 11"
+    ],
+    "icon": "DB_022"
+  },
+  {
+    "slug": "lightning-strike-2",
+    "name": "Lightning Strike",
+    "badge": "Dual Blades",
+    "subtitle": "MP 25 · Hit Mult x0.6–0.9 · 2 hit boxes",
+    "summary": "Homing attack! Consecutive uses have a reduced MP cost.",
+    "filterGroup": "Dual Blades",
+    "sources": [
+      "Damaging Skill"
+    ],
+    "tags": [
+      "MP 25",
+      "Max Mult x0.9",
+      "Poise 25"
+    ],
+    "icon": "DB_023"
+  },
+  {
+    "slug": "thunder-blitz",
+    "name": "Thunder Blitz",
+    "badge": "Dual Blades",
+    "subtitle": "MP 50 · Hit Mult x0.6–4.8 · 2 hit boxes",
+    "summary": "Perform a swift Thunder Slash. Holding until fully charged will allow for an additional slash attack.",
+    "filterGroup": "Dual Blades",
+    "sources": [
+      "Damaging Skill"
+    ],
+    "tags": [
+      "MP 50",
+      "Max Mult x4.8",
+      "Poise 25"
+    ],
+    "icon": "DB_025"
+  },
+  {
+    "slug": "marching-drum",
+    "name": "Marching Drum",
+    "badge": "Dual Blades",
+    "subtitle": "MP 33 · Hit Mult x1.5–2.2 · 3 hit boxes",
+    "summary": "Hold to attack continuously; higher Combo Points means faster speed. Restore allies' MP per hit.",
+    "filterGroup": "Dual Blades",
+    "sources": [
+      "Damaging Skill"
+    ],
+    "tags": [
+      "MP 33",
+      "Max Mult x2.2",
+      "Poise 45"
+    ],
+    "icon": "DB_026"
+  },
+  {
+    "slug": "flame-vortex",
+    "name": "Flame Vortex",
+    "badge": "Dual Blades",
+    "subtitle": "MP 20 · Hit Mult x0.4 · 1 hit box",
+    "summary": "Inflict and attack surrounding enemies, and use it again to launch Flame Blades forward.",
+    "filterGroup": "Dual Blades",
+    "sources": [
+      "Damaging Skill"
+    ],
+    "tags": [
+      "MP 20",
+      "Max Mult x0.4",
+      "Poise 5"
+    ],
+    "icon": "Staff_034"
+  },
+  {
+    "slug": "freezing-sun",
+    "name": "Freezing Sun",
+    "badge": "Dual Blades",
+    "subtitle": "MP 25 · Hit Mult x0.4–0.5 · 2 hit boxes",
+    "summary": "Hold to spin and sustain slashes. Release to unleash an Blast boosted by current Combo Points.",
+    "filterGroup": "Dual Blades",
+    "sources": [
+      "Damaging Skill"
+    ],
+    "tags": [
+      "MP 25",
+      "Max Mult x0.5",
+      "Poise 5"
+    ],
+    "icon": "DB_028"
+  },
+  {
+    "slug": "devil-s-cunning",
+    "name": "Devil's Cunning",
+    "badge": "Dual Blades",
+    "subtitle": "MP 50 · Hit Mult x0.75 · 1 hit box",
+    "summary": "Fast dash and double the next damage taken by the enemy hit.",
+    "filterGroup": "Dual Blades",
+    "sources": [
+      "Damaging Skill"
+    ],
+    "tags": [
+      "MP 50",
+      "Max Mult x0.75",
+      "Poise 25"
+    ],
+    "icon": "DB_029"
+  },
+  {
+    "slug": "soul-power",
+    "name": "Soul Power",
+    "badge": "Dual Blades",
+    "subtitle": "MP 60",
+    "summary": "Awakens the soul power within the weapon. For a time, Attack and Special Action generate soul shockwaves.",
+    "filterGroup": "Dual Blades",
+    "sources": [
+      "Utility / Buff"
+    ],
+    "tags": [
+      "MP 60"
+    ],
+    "icon": "DB_030"
+  },
+  {
+    "slug": "power-field",
+    "name": "Power Field",
+    "badge": "Dual Blades",
+    "subtitle": "MP 75 · Hit Mult x1.35 · 2 hit boxes",
+    "summary": "Smash and generate a buffing area, where allies gain ATK and DEF bonuses and restore Weapon Energy.",
+    "filterGroup": "Dual Blades",
+    "sources": [
+      "Damaging Skill"
+    ],
+    "tags": [
+      "MP 75",
+      "Max Mult x1.35",
+      "Poise 35"
+    ],
+    "icon": "DB_031"
+  },
+  {
+    "slug": "holy-dash",
+    "name": "Holy Dash",
+    "badge": "Dual Blades",
+    "subtitle": "MP 60 · Hit Mult x1 · 1 hit box",
+    "summary": "Dash forward and unleash blasts of holy light blast each time you strike a target.",
+    "filterGroup": "Dual Blades",
+    "sources": [
+      "Damaging Skill"
+    ],
+    "tags": [
+      "MP 60",
+      "Max Mult x1",
+      "Poise 25"
+    ],
+    "icon": "THW_003"
+  },
+  {
+    "slug": "dark-wave",
+    "name": "Dark Wave",
+    "badge": "Dual Blades",
+    "subtitle": "MP 50 · Hit Mult x2.1 · 1 hit box",
+    "summary": "Generate dark gravity to pull in and blow up enemies.",
+    "filterGroup": "Dual Blades",
+    "sources": [
+      "Damaging Skill"
+    ],
+    "tags": [
+      "MP 50",
+      "Max Mult x2.1",
+      "Poise 25"
+    ],
+    "icon": "DB_033"
+  },
+  {
+    "slug": "oboroguruma",
+    "name": "Oboroguruma",
+    "badge": "Dual Blades",
+    "subtitle": "MP 50 · Hit Mult x0.8 · 1 hit box",
+    "summary": "Perform a rapid spinning thrust with a weapon coated in poison.",
+    "filterGroup": "Dual Blades",
+    "sources": [
+      "Damaging Skill"
+    ],
+    "tags": [
+      "MP 50",
+      "Max Mult x0.8",
+      "Poise 25"
+    ],
+    "icon": "DB_034"
+  },
+  {
+    "slug": "storm-hammer",
+    "name": "Storm Hammer",
+    "badge": "Dual Blades",
+    "subtitle": "MP 50",
+    "summary": "Throw the Hammer and deal ranged damage.",
+    "filterGroup": "Dual Blades",
+    "sources": [
+      "Utility / Buff"
+    ],
+    "tags": [
+      "MP 50"
+    ],
+    "icon": "DB_035"
+  },
+  {
+    "slug": "slice",
+    "name": "Slice",
+    "badge": "Dual Blades",
+    "subtitle": "MP 25 · Hit Mult x2.2 · 1 hit box",
+    "summary": "Quickly slash an enemy to gain a large amount of Combo Points. You can press repeatedly to perform combos.",
+    "filterGroup": "Dual Blades",
+    "sources": [
+      "Damaging Skill"
+    ],
+    "tags": [
+      "MP 25",
+      "Max Mult x2.2",
+      "Poise 5"
+    ],
+    "icon": "DB_036"
+  },
+  {
+    "slug": "shadow-flash",
+    "name": "Shadow Flash",
+    "badge": "Dual Blades",
+    "subtitle": "MP 45 · Charges 3 · Hit Mult x0.36–1.8 · 4 hit boxes",
+    "summary": "Quickly shadow-step behind nearby enemies and slash at them rapidly.",
+    "filterGroup": "Dual Blades",
+    "sources": [
+      "Damaging Skill"
+    ],
+    "tags": [
+      "MP 45",
+      "Max Mult x1.8",
+      "Poise 45"
+    ],
+    "icon": "DB_043"
+  },
+  {
+    "slug": "resonance",
+    "name": "Resonance",
+    "badge": "Dual Blades",
+    "subtitle": "MP 25 · Hit Mult x0.3–0.55 · 3 hit boxes",
+    "summary": "Hold to enchant the blade and unleash a Whirlwind Slash, during which can be used to perform a strong spin and change the Enchantment.",
+    "filterGroup": "Dual Blades",
+    "sources": [
+      "Damaging Skill"
+    ],
+    "tags": [
+      "MP 25",
+      "Max Mult x0.55",
+      "Poise 25"
+    ],
+    "icon": "DB_038"
+  },
+  {
+    "slug": "ice-flame-resonance",
+    "name": "Ice-Flame Resonance",
+    "badge": "Dual Blades",
+    "subtitle": "MP 30 · Hit Mult x2.3 · 1 hit box",
+    "summary": "Slam the ground to leave a delayed detonation mark. Casting while airborne or grounded unleashes distinct elemental energies, which trigger high-energy explosions when they converge.",
+    "filterGroup": "Dual Blades",
+    "sources": [
+      "Damaging Skill"
+    ],
+    "tags": [
+      "MP 30",
+      "Max Mult x2.3",
+      "Poise 45"
+    ],
+    "icon": "DB_038"
+  },
+  {
+    "slug": "thunderous-hammer",
+    "name": "Thunderous Hammer",
+    "badge": "Dual Blades",
+    "subtitle": "MP 40 · Hit Mult x0.8 · 2 hit boxes",
+    "summary": "Hold to sprint, gain a Tenacity boost, and swing weapons wildly. Spawns shockwaves when hitting enemies.",
+    "filterGroup": "Dual Blades",
+    "sources": [
+      "Damaging Skill"
+    ],
+    "tags": [
+      "MP 40",
+      "Max Mult x0.8",
+      "Poise 35"
+    ],
+    "icon": "DB_039"
+  },
+  {
+    "slug": "giant-scissors",
+    "name": "Giant Scissors",
+    "badge": "Dual Blades",
+    "subtitle": "MP 55 · Hit Mult x2.4 · 1 hit box",
+    "summary": "Fuse the weapon into giant scissors and slash forward. The target will receive additional damage if its current HP is below 30%.",
+    "filterGroup": "Dual Blades",
+    "sources": [
+      "Damaging Skill"
+    ],
+    "tags": [
+      "MP 55",
+      "Max Mult x2.4",
+      "Poise 45"
+    ],
+    "icon": "DB_040"
+  },
+  {
+    "slug": "void-blast",
+    "name": "Void Blast",
+    "badge": "Dual Blades",
+    "subtitle": "MP 60 · Hit Mult x1.6 · 1 hit box",
+    "summary": "Enter the void state and dash forward, triggering a void explosion slash upon casting.",
+    "filterGroup": "Dual Blades",
+    "sources": [
+      "Damaging Skill"
+    ],
+    "tags": [
+      "MP 60",
+      "Max Mult x1.6",
+      "Poise 55"
+    ],
+    "icon": "DB_041"
+  },
+  {
+    "slug": "aura-burst-slash",
+    "name": "Aura Burst Slash",
+    "badge": "Dual Blades",
+    "subtitle": "MP 50 · Hit Mult x0.2–5 · 3 hit boxes",
+    "summary": "Hold to charge up and unleash a powerful spinning slash. Hitting enemies grants Combo Points.",
+    "filterGroup": "Dual Blades",
+    "sources": [
+      "Damaging Skill"
+    ],
+    "tags": [
+      "MP 50",
+      "Max Mult x5",
+      "Poise 55"
+    ],
+    "icon": "DB_042"
+  },
+  {
+    "slug": "phantom-slash",
+    "name": "Phantom Slash",
+    "badge": "Dual Blades",
+    "subtitle": "MP 70",
+    "summary": "Swiftly hunt down enemies in front of you, dodging any attacks during the assault.",
+    "filterGroup": "Dual Blades",
+    "sources": [
+      "Utility / Buff"
+    ],
+    "tags": [
+      "MP 70"
+    ],
+    "icon": "DB_043"
+  },
+  {
+    "slug": "electroshock",
+    "name": "Electroshock",
+    "badge": "Dual Blades",
+    "subtitle": "MP 50 · Hit Mult x0.34–1.74 · 2 hit boxes",
+    "summary": "Swing blades infused with lightning, slashing through enemies and striking the ground. Leaping can evade damage.",
+    "filterGroup": "Dual Blades",
+    "sources": [
+      "Damaging Skill"
+    ],
+    "tags": [
+      "MP 50",
+      "Max Mult x1.74",
+      "Poise 35"
+    ],
+    "icon": "DB_044"
+  },
+  {
+    "slug": "savage-throw",
+    "name": "Savage Throw",
+    "badge": "Dual Blades",
+    "subtitle": "MP 15",
+    "summary": "Throw a throwing axe that restores 30 points of MP when it hits an enemy.",
+    "filterGroup": "Dual Blades",
+    "sources": [
+      "Utility / Buff"
+    ],
+    "tags": [
+      "MP 15"
+    ],
+    "icon": "DB_045"
+  },
+  {
+    "slug": "frenzied-throw",
+    "name": "Frenzied Throw",
+    "badge": "Dual Blades",
+    "subtitle": "MP 35",
+    "summary": "Hold to continuously throw axes. * Special Attack is replaced with consuming Combo Points to throw a boomerang axe.",
+    "filterGroup": "Dual Blades",
+    "sources": [
+      "Utility / Buff"
+    ],
+    "tags": [
+      "MP 35"
+    ],
+    "icon": "DB_045"
+  },
+  {
+    "slug": "blade-feather",
+    "name": "Blade Feather",
+    "badge": "Dual Blades",
+    "subtitle": "MP 30 · Hit Mult x0.45 · 1 hit box",
+    "summary": "Continuously fire a barrage of sharp feathers forward.",
+    "filterGroup": "Dual Blades",
+    "sources": [
+      "Damaging Skill"
+    ],
+    "tags": [
+      "MP 30",
+      "Max Mult x0.45",
+      "Poise 9"
+    ],
+    "icon": "DB_026"
+  },
+  {
+    "slug": "storm-throw",
+    "name": "Storm Throw",
+    "badge": "Dual Blades",
+    "subtitle": "MP 40 · Hit Mult x0.3–0.4 · 2 hit boxes",
+    "summary": "Throw the Storm Axe, which deals continuous damage wherever it lands and grants Combo Points. Touching the grounded axe restores its use count and deals a powerful blow.",
+    "filterGroup": "Dual Blades",
+    "sources": [
+      "Damaging Skill"
+    ],
+    "tags": [
+      "MP 40",
+      "Max Mult x0.4",
+      "Poise 35"
+    ],
+    "icon": "DB_035"
+  },
+  {
+    "slug": "frost-flash",
+    "name": "Frost Flash",
+    "badge": "Dual Blades",
+    "subtitle": "MP 40 · Charges 3",
+    "summary": "Leap into the air and slash out with multiple icy sword auras, gaining Combo Points upon hitting an enemy. Can be cast while airborne.",
+    "filterGroup": "Dual Blades",
+    "sources": [
+      "Utility / Buff"
+    ],
+    "tags": [
+      "MP 40"
+    ],
+    "icon": "THW_042"
+  },
+  {
+    "slug": "sand-dive",
+    "name": "Sand Dive",
+    "badge": "Dual Blades",
+    "subtitle": "MP 25 · Hit Mult x0.42–1.4 · 3 hit boxes",
+    "summary": "Hold to burrow into the sand and continuously gain Combo Points. Releasing will allow you to burst out of the sand to slash enemies.",
+    "filterGroup": "Dual Blades",
+    "sources": [
+      "Damaging Skill"
+    ],
+    "tags": [
+      "MP 25",
+      "Max Mult x1.4",
+      "Poise 35"
+    ],
+    "icon": "DB_050"
+  },
+  {
+    "slug": "nightmare-parade",
+    "name": "Nightmare Parade",
+    "badge": "Dual Blades",
+    "subtitle": "MP 60 · Hit Mult x0.85 · 1 hit box",
+    "summary": "Spin forward while summoning 2 Nightmare Dolls to aid in battle.",
+    "filterGroup": "Dual Blades",
+    "sources": [
+      "Damaging Skill"
+    ],
+    "tags": [
+      "MP 60",
+      "Max Mult x0.85",
+      "Poise 25"
+    ],
+    "icon": "PL_011"
+  },
+  {
+    "slug": "witchcraft-piercing",
+    "name": "Witchcraft Piercing",
+    "badge": "Dual Blades",
+    "subtitle": "MP 50 · Hit Mult x0.4 · 1 hit box",
+    "summary": "Rapidly create a multitude of fishbone thorns to impale nearby enemies. During this action, the player is guarded against incoming attacks.",
+    "filterGroup": "Dual Blades",
+    "sources": [
+      "Damaging Skill"
+    ],
+    "tags": [
+      "MP 50",
+      "Max Mult x0.4",
+      "Poise 35"
+    ],
+    "icon": "DB_051"
+  },
+  {
+    "slug": "demonic-blade",
+    "name": "Demonic Blade",
+    "badge": "Dual Blades",
+    "subtitle": "MP 50 · Hit Mult x1.3–1.8 · 3 hit boxes",
+    "summary": "Execute a fast back-and-forth slash. During this action, the player is guarded against incoming attacks.",
+    "filterGroup": "Dual Blades",
+    "sources": [
+      "Damaging Skill"
+    ],
+    "tags": [
+      "MP 50",
+      "Max Mult x1.8",
+      "Poise 55"
+    ],
+    "icon": "DB_029"
+  },
+  {
+    "slug": "shadow-assault-2",
+    "name": "Shadow Assault",
+    "badge": "Dual Blades",
+    "subtitle": "MP 45 · Hit Mult x1–3 · 3 hit boxes",
+    "summary": "Quickly shadow-step and deliver continuous stabs. Press again to unleash a finale slash.",
+    "filterGroup": "Dual Blades",
+    "sources": [
+      "Damaging Skill"
+    ],
+    "tags": [
+      "MP 45",
+      "Max Mult x3",
+      "Poise 25"
+    ],
+    "icon": "DB_001"
+  },
+  {
+    "slug": "chaos-dash",
+    "name": "Chaos Dash",
+    "badge": "Dual Blades",
+    "subtitle": "MP 50 · Charges 2 · Hit Mult x0.8 · 1 hit box",
+    "summary": "Dash and unleash the power of the Chaos God, gaining Combo Points. *When Combo Points exceeds 5, Finisher grants invulnerability.",
+    "filterGroup": "Dual Blades",
+    "sources": [
+      "Damaging Skill"
+    ],
+    "tags": [
+      "MP 50",
+      "Max Mult x0.8",
+      "Poise 25"
+    ],
+    "icon": "KA_015"
+  },
+  {
+    "slug": "devil-flame",
+    "name": "Devil Flame",
+    "badge": "Fist & Drill",
+    "subtitle": "MP 35 · Hit Mult x1.55 · 1 hit box",
+    "summary": "Quickly shoot a fireball that burns the enemy and gain Pressure Value.",
+    "filterGroup": "Fist & Drill",
+    "sources": [
+      "Damaging Skill"
+    ],
+    "tags": [
+      "MP 35",
+      "Max Mult x1.55",
+      "Poise 25"
+    ],
+    "icon": "FD_001"
+  },
+  {
+    "slug": "poison-ejection",
+    "name": "Poison Ejection",
+    "badge": "Fist & Drill",
+    "subtitle": "MP 20 · Hit Mult x0.53–1.8 · 2 hit boxes",
+    "summary": "Fires a high-pressure stream of toxic liquid, damaging enemies in a straight line.",
+    "filterGroup": "Fist & Drill",
+    "sources": [
+      "Damaging Skill"
+    ],
+    "tags": [
+      "MP 20",
+      "Max Mult x1.8",
+      "Poise 10"
+    ],
+    "icon": "FD_002"
+  },
+  {
+    "slug": "lightning-strike-3",
+    "name": "Lightning Strike",
+    "badge": "Fist & Drill",
+    "subtitle": "MP 50 · Hit Mult x0.9–1.2 · 2 hit boxes",
+    "summary": "Transform into a lightning spear and sprint forward. Avoid all attacks during this time.",
+    "filterGroup": "Fist & Drill",
+    "sources": [
+      "Damaging Skill"
+    ],
+    "tags": [
+      "MP 50",
+      "Max Mult x1.2",
+      "Poise 25"
+    ],
+    "icon": "FD_003"
+  },
+  {
+    "slug": "sanctuary",
+    "name": "Sanctuary",
+    "badge": "Fist & Drill",
+    "subtitle": "MP 60",
+    "summary": "Knock back enemies and leave behind a stronghold. The stronghold grants allies within its range an ATK and DEF bonus, as well as Weapon Energy regeneration.",
+    "filterGroup": "Fist & Drill",
+    "sources": [
+      "Utility / Buff"
+    ],
+    "tags": [
+      "MP 60"
+    ],
+    "icon": "Default_000"
+  },
+  {
+    "slug": "ignite",
+    "name": "Ignite",
+    "badge": "Fist & Drill",
+    "subtitle": "MP 50 · Hit Mult x0.1–1.1 · 2 hit boxes",
+    "summary": "Perform a fire element thrust and increase Pressure Value.",
+    "filterGroup": "Fist & Drill",
+    "sources": [
+      "Damaging Skill"
+    ],
+    "tags": [
+      "MP 50",
+      "Max Mult x1.1",
+      "Poise 25"
+    ],
+    "icon": "FD_006"
+  },
+  {
+    "slug": "blocking-posture",
+    "name": "Blocking Posture",
+    "badge": "Fist & Drill",
+    "subtitle": "MP 25",
+    "summary": "Reduce damage taken and knock back attacking enemies. Can be used during Turbo Cooling.",
+    "filterGroup": "Fist & Drill",
+    "sources": [
+      "Utility / Buff"
+    ],
+    "tags": [
+      "MP 25"
+    ],
+    "icon": "FD_007"
+  },
+  {
+    "slug": "skyfire",
+    "name": "Skyfire",
+    "badge": "Fist & Drill",
+    "subtitle": "MP 80 · Charges 2",
+    "summary": "Fires a flame cluster bomb into the sky, calling down 2 waves of projectiles around you.",
+    "filterGroup": "Fist & Drill",
+    "sources": [
+      "Utility / Buff"
+    ],
+    "tags": [
+      "MP 80",
+      "Poise 25"
+    ],
+    "icon": "FD_008"
+  },
+  {
+    "slug": "dragon-regeneration",
+    "name": "Dragon Regeneration",
+    "badge": "Fist & Drill",
+    "subtitle": "MP 30 · Hit Mult x1.4–2 · 3 hit boxes",
+    "summary": "Throw your weapon and attack the enemy with Pressure-Release Cannon.",
+    "filterGroup": "Fist & Drill",
+    "sources": [
+      "Damaging Skill"
+    ],
+    "tags": [
+      "MP 30",
+      "Max Mult x2",
+      "Poise 35"
+    ],
+    "icon": "FD_012"
+  },
+  {
+    "slug": "alfreid-s-backlash",
+    "name": "Alfreid’s Backlash",
+    "badge": "Fist & Drill",
+    "subtitle": "MP 30 · Hit Mult x1.5 · 3 hit boxes",
+    "summary": "Utilize recoil to retreat and evade any attacks. Hold for an extended backward dash.",
+    "filterGroup": "Fist & Drill",
+    "sources": [
+      "Damaging Skill"
+    ],
+    "tags": [
+      "MP 30",
+      "Max Mult x1.5",
+      "Poise 45"
+    ],
+    "icon": "FD_013"
+  },
+  {
+    "slug": "flame-slash",
+    "name": "Flame Slash",
+    "badge": "Fist & Drill",
+    "subtitle": "MP 25 · Hit Mult x1.8 · 1 hit box",
+    "summary": "A flame slash. When Pressure Value is high, it will generate a flame wave.",
+    "filterGroup": "Fist & Drill",
+    "sources": [
+      "Damaging Skill"
+    ],
+    "tags": [
+      "MP 25",
+      "Max Mult x1.8",
+      "Poise 25"
+    ],
+    "icon": "FD_016"
+  },
+  {
+    "slug": "iceberg-eruption",
+    "name": "Iceberg Eruption",
+    "badge": "Fist & Drill",
+    "subtitle": "MP 65",
+    "summary": "Hold to charge and form a giant ice blade that slams down on enemies. The charge instantly completed when Turbo Overload is active.",
+    "filterGroup": "Fist & Drill",
+    "sources": [
+      "Utility / Buff"
+    ],
+    "tags": [
+      "MP 65"
+    ],
+    "icon": "FD_017"
+  },
+  {
+    "slug": "volcanic-eruption",
+    "name": "Volcanic Eruption",
+    "badge": "Fist & Drill",
+    "subtitle": "MP 40",
+    "summary": "Hold to continuously shoot fireballs. You can move during the attack.",
+    "filterGroup": "Fist & Drill",
+    "sources": [
+      "Utility / Buff"
+    ],
+    "tags": [
+      "MP 40"
+    ],
+    "icon": "FD_018"
+  },
+  {
+    "slug": "poisonous-dive",
+    "name": "Poisonous Dive",
+    "badge": "Fist & Drill",
+    "subtitle": "MP 60 · Hit Mult x0.5 · 1 hit box",
+    "summary": "Leaps up and plunges into the ground, leaving Poison Mist behind.",
+    "filterGroup": "Fist & Drill",
+    "sources": [
+      "Damaging Skill"
+    ],
+    "tags": [
+      "MP 60",
+      "Max Mult x0.5",
+      "Poise 65"
+    ],
+    "icon": "Staff_025"
+  },
+  {
+    "slug": "lightning-hammer",
+    "name": "Lightning Hammer",
+    "badge": "Fist & Drill",
+    "subtitle": "MP 50 · Hit Mult x4.8 · 1 hit box",
+    "summary": "Infuse with lightning, then strike with force.",
+    "filterGroup": "Fist & Drill",
+    "sources": [
+      "Damaging Skill"
+    ],
+    "tags": [
+      "MP 50",
+      "Max Mult x4.8",
+      "Poise 55"
+    ],
+    "icon": "FD_023"
+  },
+  {
+    "slug": "sweeping",
+    "name": "Sweeping",
+    "badge": "Fist & Drill",
+    "subtitle": "MP 20 · Hit Mult x1.8 · 1 hit box",
+    "summary": "Swing the weapon to deal 5s of bleeding damage to the enemy.",
+    "filterGroup": "Fist & Drill",
+    "sources": [
+      "Damaging Skill"
+    ],
+    "tags": [
+      "MP 20",
+      "Max Mult x1.8",
+      "Poise 25"
+    ],
+    "icon": "FD_024"
+  },
+  {
+    "slug": "venom-burst",
+    "name": "Venom Burst",
+    "badge": "Fist & Drill",
+    "subtitle": "MP 50 · Hit Mult x3.3 · 1 hit box",
+    "summary": "Shoot a highly corrosive burst of poison",
+    "filterGroup": "Fist & Drill",
+    "sources": [
+      "Damaging Skill"
+    ],
+    "tags": [
+      "MP 50",
+      "Max Mult x3.3",
+      "Poise 35"
+    ],
+    "icon": "FD_025"
+  },
+  {
+    "slug": "supercharged-slash",
+    "name": "Supercharged Slash",
+    "badge": "Fist & Drill",
+    "subtitle": "MP 7",
+    "summary": "Hold to rapidly charge weapon energy. Press for a slash.",
+    "filterGroup": "Fist & Drill",
+    "sources": [
+      "Utility / Buff"
+    ],
+    "tags": [
+      "MP 7"
+    ],
+    "icon": "FD_026"
+  },
+  {
+    "slug": "starfall",
+    "name": "Starfall",
+    "badge": "Fist & Drill",
+    "subtitle": "MP 100 · Hit Mult x1 · 1 hit box",
+    "summary": "Take to the sky, choose a location, and turn yourself into a meteor to bombard the ground.",
+    "filterGroup": "Fist & Drill",
+    "sources": [
+      "Damaging Skill"
+    ],
+    "tags": [
+      "MP 100",
+      "Max Mult x1",
+      "Poise 25"
+    ],
+    "icon": "FD_028"
+  },
+  {
+    "slug": "phantom-gun",
+    "name": "Phantom Gun",
+    "badge": "Fist & Drill",
+    "subtitle": "MP 35 · Hit Mult x4.2 · 1 hit box",
+    "summary": "Pierce through enemies with a shadow. Press to warp alongside the shadow.",
+    "filterGroup": "Fist & Drill",
+    "sources": [
+      "Damaging Skill"
+    ],
+    "tags": [
+      "MP 35",
+      "Max Mult x4.2",
+      "Poise 25"
+    ],
+    "icon": "FD_029"
+  },
+  {
+    "slug": "soul-burst-2",
+    "name": "Soul Burst",
+    "badge": "Fist & Drill",
+    "subtitle": "MP 60",
+    "summary": "Hold to continuously attack with soul energy.",
+    "filterGroup": "Fist & Drill",
+    "sources": [
+      "Utility / Buff"
+    ],
+    "tags": [
+      "MP 60"
+    ],
+    "icon": "FD_030"
+  },
+  {
+    "slug": "soul-mechanism",
+    "name": "Soul Mechanism",
+    "badge": "Fist & Drill",
+    "subtitle": "MP 30 · Hit Mult x1 · 1 hit box",
+    "summary": "Hold to rapidly consume magic and gather Pressure Value, pulling enemies in front of you..",
+    "filterGroup": "Fist & Drill",
+    "sources": [
+      "Damaging Skill"
+    ],
+    "tags": [
+      "MP 30",
+      "Max Mult x1",
+      "Poise 9"
+    ],
+    "icon": "THW_037"
+  },
+  {
+    "slug": "warm-up",
+    "name": "Warm Up",
+    "badge": "Fist & Drill",
+    "subtitle": "MP 25",
+    "summary": "Hold to rapidly consume magic and gather Pressure Value.",
+    "filterGroup": "Fist & Drill",
+    "sources": [
+      "Utility / Buff"
+    ],
+    "tags": [
+      "MP 25"
+    ],
+    "icon": "FD_032"
+  },
+  {
+    "slug": "heat-surge",
+    "name": "Heat Surge",
+    "badge": "Fist & Drill",
+    "subtitle": "MP 30 · Hit Mult x0.52 · 1 hit box",
+    "summary": "Hold to unleash flames, and rapidly increase Pressure Value.",
+    "filterGroup": "Fist & Drill",
+    "sources": [
+      "Damaging Skill"
+    ],
+    "tags": [
+      "MP 30",
+      "Max Mult x0.52",
+      "Poise 9"
+    ],
+    "icon": "FD_033"
+  },
+  {
+    "slug": "holy-blast",
+    "name": "Holy Blast",
+    "badge": "Fist & Drill",
+    "subtitle": "MP 40",
+    "summary": "Shoot a beam of holy light into the sky that descends upon the nearest enemy.",
+    "filterGroup": "Fist & Drill",
+    "sources": [
+      "Utility / Buff"
+    ],
+    "tags": [
+      "MP 40",
+      "Poise 25"
+    ],
+    "icon": "FD_034"
+  },
+  {
+    "slug": "scorching-rain",
+    "name": "Scorching Rain",
+    "badge": "Fist & Drill",
+    "subtitle": "MP 40",
+    "summary": "Fire a barrage of flame cluster projectiles into the air. Targets the closest enemy and rains down a burning shower.",
+    "filterGroup": "Fist & Drill",
+    "sources": [
+      "Utility / Buff"
+    ],
+    "tags": [
+      "MP 40",
+      "Poise 25"
+    ],
+    "icon": "FD_043"
+  },
+  {
+    "slug": "annihilation-blaze",
+    "name": "Annihilation Blaze",
+    "badge": "Fist & Drill",
+    "subtitle": "MP 80",
+    "summary": "Release a massive burst of dragon's breath, filling Pressure Value with scorching flames.",
+    "filterGroup": "Fist & Drill",
+    "sources": [
+      "Utility / Buff"
+    ],
+    "tags": [
+      "MP 80"
+    ],
+    "icon": "FD_036"
+  },
+  {
+    "slug": "sow-seeds",
+    "name": "Sow Seeds",
+    "badge": "Fist & Drill",
+    "subtitle": "MP 60 · Hit Mult x1 · 1 hit box",
+    "summary": "Swing the weapon while spreading Acid Spitter seeds.",
+    "filterGroup": "Fist & Drill",
+    "sources": [
+      "Damaging Skill"
+    ],
+    "tags": [
+      "MP 60",
+      "Max Mult x1",
+      "Poise 25"
+    ],
+    "icon": "FD_037"
+  },
+  {
+    "slug": "flask-projection",
+    "name": "Flask Projection",
+    "badge": "Fist & Drill",
+    "subtitle": "MP 65 · Hit Mult x1 · 1 hit box",
+    "summary": "Throw a fan-shaped cluster of dangerous flasks that create Poison Mist.",
+    "filterGroup": "Fist & Drill",
+    "sources": [
+      "Damaging Skill"
+    ],
+    "tags": [
+      "MP 65",
+      "Max Mult x1",
+      "Poise 25"
+    ],
+    "icon": "FD_038"
+  },
+  {
+    "slug": "frenzied-charge",
+    "name": "Frenzied Charge",
+    "badge": "Fist & Drill",
+    "subtitle": "MP 50 · Hit Mult x2 · 1 hit box",
+    "summary": "Thrust forward and summon a group of frenzied Corrupters to charge alongside you.",
+    "filterGroup": "Fist & Drill",
+    "sources": [
+      "Damaging Skill"
+    ],
+    "tags": [
+      "MP 50",
+      "Max Mult x2",
+      "Poise 25"
+    ],
+    "icon": "FD_039"
+  },
+  {
+    "slug": "rock-blaster",
+    "name": "Rock Blaster",
+    "badge": "Fist & Drill",
+    "subtitle": "MP 50",
+    "summary": "Fire magical energy that triggers an avalanche upon impact.",
+    "filterGroup": "Fist & Drill",
+    "sources": [
+      "Utility / Buff"
+    ],
+    "tags": [
+      "MP 50"
+    ],
+    "icon": "FD_040"
+  },
+  {
+    "slug": "ring-of-slaughter",
+    "name": "Ring of Slaughter",
+    "badge": "Fist & Drill",
+    "subtitle": "MP 35 · Hit Mult x0.3–4.3 · 5 hit boxes",
+    "summary": "Unleash a powerful circular slash that boosts Pressure Value. The skill's power and MP consumption varies based on the current Pressure Value.",
+    "filterGroup": "Fist & Drill",
+    "sources": [
+      "Damaging Skill"
+    ],
+    "tags": [
+      "MP 35",
+      "Max Mult x4.3",
+      "Poise 55"
+    ],
+    "icon": "FD_041"
+  },
+  {
+    "slug": "shadow-assault-3",
+    "name": "Shadow Assault",
+    "badge": "Fist & Drill",
+    "subtitle": "MP 40 · Charges 4 · Hit Mult x1–5.5 · 4 hit boxes",
+    "summary": "Vanish into the shadows, leap to attack an enemy from behind, and gain Pressure Value.",
+    "filterGroup": "Fist & Drill",
+    "sources": [
+      "Damaging Skill"
+    ],
+    "tags": [
+      "MP 40",
+      "Max Mult x5.5",
+      "Poise 35"
+    ],
+    "icon": "FD_042"
+  },
+  {
+    "slug": "black-hole-cannon",
+    "name": "Black Hole Cannon",
+    "badge": "Fist & Drill",
+    "subtitle": "MP 60 · Hit Mult x1 · 1 hit box",
+    "summary": "Fires a void energy blast, which creates a gravity field at its endpoint before exploding.",
+    "filterGroup": "Fist & Drill",
+    "sources": [
+      "Damaging Skill"
+    ],
+    "tags": [
+      "MP 60",
+      "Max Mult x1",
+      "Poise 25"
+    ],
+    "icon": "THW_037"
+  },
+  {
+    "slug": "ice-blade-thrust",
+    "name": "Ice Blade Thrust",
+    "badge": "Fist & Drill",
+    "subtitle": "MP 50 · Hit Mult x0.57–4.4 · 2 hit boxes",
+    "summary": "Temporarily boosts the freezing core's output, forming an extended sharp ice blade at the gun's tip.",
+    "filterGroup": "Fist & Drill",
+    "sources": [
+      "Damaging Skill"
+    ],
+    "tags": [
+      "MP 50",
+      "Max Mult x4.4",
+      "Poise 35"
+    ],
+    "icon": "FD_017"
+  },
+  {
+    "slug": "impact-blast",
+    "name": "Impact Blast",
+    "badge": "Fist & Drill",
+    "subtitle": "MP 50 · Hit Mult x1–4 · 2 hit boxes",
+    "summary": "Use blast’s impact to leap upward, then slam down to strike enemies, gaining Pressure Value.",
+    "filterGroup": "Fist & Drill",
+    "sources": [
+      "Damaging Skill"
+    ],
+    "tags": [
+      "MP 50",
+      "Max Mult x4",
+      "Poise 55"
+    ],
+    "icon": "THW_019"
+  },
+  {
+    "slug": "glacial-impact",
+    "name": "Glacial Impact",
+    "badge": "Fist & Drill",
+    "subtitle": "MP 35 · Hit Mult x1 · 1 hit box",
+    "summary": "Strike the ground with ice elemental energy, generating a glacial attack on enemies. Can be cast consecutively.",
+    "filterGroup": "Fist & Drill",
+    "sources": [
+      "Damaging Skill"
+    ],
+    "tags": [
+      "MP 35",
+      "Max Mult x1",
+      "Poise 25"
+    ],
+    "icon": "SHW_031"
+  },
+  {
+    "slug": "bombarding-barrage",
+    "name": "Bombarding Barrage",
+    "badge": "Fist & Drill",
+    "subtitle": "MP 50",
+    "summary": "Fire a barrage forward and gain Pressure Value. Following up with allows an immediate forward pursuit.",
+    "filterGroup": "Fist & Drill",
+    "sources": [
+      "Utility / Buff"
+    ],
+    "tags": [
+      "MP 50"
+    ],
+    "icon": "FD_043"
+  },
+  {
+    "slug": "chaos-torrent",
+    "name": "Chaos Torrent",
+    "badge": "Fist & Drill",
+    "subtitle": "MP 75 · Hit Mult x0.4–1.1 · 2 hit boxes",
+    "summary": "Gather Chaos God's power to unleash a mighty cannon blast, gaining massive Pressure Value. Chain into follow-up strikes.Invulnerable while casting.",
+    "filterGroup": "Fist & Drill",
+    "sources": [
+      "Damaging Skill"
+    ],
+    "tags": [
+      "MP 75",
+      "Max Mult x1.1",
+      "Poise 35"
+    ],
+    "icon": "KA_015"
+  },
+  {
+    "slug": "chaos-surge",
+    "name": "Chaos Surge",
+    "badge": "Gun",
+    "subtitle": "MP 45 · Hit Mult x1.8 · 1 hit box",
+    "summary": "Surge forward wrapped in Chaos power and reload all Ammos. *This weapon: hold Attack for boosted fire rate.",
+    "filterGroup": "Gun",
+    "sources": [
+      "Damaging Skill"
+    ],
+    "tags": [
+      "MP 45",
+      "Max Mult x1.8",
+      "Poise 25"
+    ],
+    "icon": "KA_015"
+  },
+  {
+    "slug": "harpoon-charge",
+    "name": "Harpoon Charge",
+    "badge": "Gun",
+    "subtitle": "MP 40",
+    "summary": "Fire a harpoon, then follow up with one Thermal Shot without charging.",
+    "filterGroup": "Gun",
+    "sources": [
+      "Utility / Buff"
+    ],
+    "tags": [
+      "MP 40"
+    ],
+    "icon": "SHW_054"
+  },
+  {
+    "slug": "fast-sword-skill",
+    "name": "Fast Sword Skill",
+    "badge": "Katana",
+    "subtitle": "MP 40 · Hit Mult x0.6–2.5 · 2 hit boxes",
+    "summary": "Quickly performs a sequence of double slashes and gain additional Focus Gauge when hitting enemies.",
+    "filterGroup": "Katana",
+    "sources": [
+      "Damaging Skill"
+    ],
+    "tags": [
+      "MP 40",
+      "Max Mult x2.5",
+      "Poise 25"
+    ],
+    "icon": "THW_039"
+  },
+  {
+    "slug": "destructive-slash",
+    "name": "Destructive Slash",
+    "badge": "Katana",
+    "subtitle": "MP 80 · Hit Mult x0.5–6.8 · 3 hit boxes",
+    "summary": "Consume all Focus Point to unleash a powerful and heavy strike. Each layer of Focus Point consumed generates an additional shockwave.",
+    "filterGroup": "Katana",
+    "sources": [
+      "Damaging Skill"
+    ],
+    "tags": [
+      "MP 80",
+      "Max Mult x6.8",
+      "Poise 65"
+    ],
+    "icon": "THW_027"
+  },
+  {
+    "slug": "energy-slash",
+    "name": "Energy Slash",
+    "badge": "Katana",
+    "subtitle": "MP 50 · Hit Mult x0.4 · 2 hit boxes",
+    "summary": "After sheathing the blade to build up power, draw and slash instantly, bursting forth with several sharp sword auras. Can quickly chain into (Charge) Iai Slash.",
+    "filterGroup": "Katana",
+    "sources": [
+      "Damaging Skill"
+    ],
+    "tags": [
+      "MP 50",
+      "Max Mult x0.4",
+      "Poise 25"
+    ],
+    "icon": "DB_043"
+  },
+  {
+    "slug": "spirit-root-impact",
+    "name": "Spirit Root Impact",
+    "badge": "Katana",
+    "subtitle": "MP 40 · Hit Mult x0.25–0.75 · 2 hit boxes",
+    "summary": "Creates a homing spiritual shockwave. After it explodes, several roots grow and attack enemies. Can be cast repeatedly with low MP consumption.",
+    "filterGroup": "Katana",
+    "sources": [
+      "Damaging Skill"
+    ],
+    "tags": [
+      "MP 40",
+      "Max Mult x0.75",
+      "Poise 35"
+    ],
+    "icon": "SHW_039"
+  },
+  {
+    "slug": "aerial-sword-dance",
+    "name": "Aerial Sword Dance",
+    "badge": "Katana",
+    "subtitle": "MP 20 · Hit Mult x0.8–1.5 · 2 hit boxes",
+    "summary": "Perform a swift upward slash and leap skyward on a gust of sword wind. While airborne, press to chain a follow-up energy slash.",
+    "filterGroup": "Katana",
+    "sources": [
+      "Damaging Skill"
+    ],
+    "tags": [
+      "MP 20",
+      "Max Mult x1.5",
+      "Poise 25"
+    ],
+    "icon": "THW_012"
+  },
+  {
+    "slug": "splitting-slash",
+    "name": "Splitting Slash",
+    "badge": "Katana",
+    "subtitle": "MP 40 · Hit Mult x0.8 · 1 hit box",
+    "summary": "Activate the steam mechanism and slash with a high-speed vibrating saw blade.",
+    "filterGroup": "Katana",
+    "sources": [
+      "Damaging Skill"
+    ],
+    "tags": [
+      "MP 40",
+      "Max Mult x0.8",
+      "Poise 59"
+    ],
+    "icon": "THW_057"
+  },
+  {
+    "slug": "facial-hit",
+    "name": "Facial Hit",
+    "badge": "Katana",
+    "subtitle": "MP 30 · Hit Mult x1 · 1 hit box",
+    "summary": "Unleash a powerful vertical slash. Gain Focus Gauge when hitting an enemy.",
+    "filterGroup": "Katana",
+    "sources": [
+      "Damaging Skill"
+    ],
+    "tags": [
+      "MP 30",
+      "Max Mult x1",
+      "Poise 25"
+    ],
+    "icon": "KA_002"
+  },
+  {
+    "slug": "swift-fang-lunge",
+    "name": "Swift Fang Lunge",
+    "badge": "Katana",
+    "subtitle": "MP 50 · Hit Mult x3 · 1 hit box",
+    "summary": "Leap forward to pursue enemies and strike with a swift lunge. After casting, gain a high ATK SPD boost for a short duration.",
+    "filterGroup": "Katana",
+    "sources": [
+      "Damaging Skill"
+    ],
+    "tags": [
+      "MP 50",
+      "Max Mult x3",
+      "Poise 25"
+    ],
+    "icon": "THW_027"
+  },
+  {
+    "slug": "deflect-stance",
+    "name": "Deflect Stance",
+    "badge": "Katana",
+    "subtitle": "MP 25",
+    "summary": "Hold to continuously consume MP and fend off enemies in a parrying stance. When attacked, quickly redirects the force into a counterattack.",
+    "filterGroup": "Katana",
+    "sources": [
+      "Utility / Buff"
+    ],
+    "tags": [
+      "MP 25"
+    ],
+    "icon": "KA_004"
+  },
+  {
+    "slug": "salted-thrust",
+    "name": "Salted Thrust",
+    "badge": "Katana",
+    "subtitle": "MP 55 · Hit Mult x0.85–3.3 · 3 hit boxes",
+    "summary": "Thrust forward with the salted fish! When hitting enemies, you gain additional Focus Gauge!",
+    "filterGroup": "Katana",
+    "sources": [
+      "Damaging Skill"
+    ],
+    "tags": [
+      "MP 55",
+      "Max Mult x3.3",
+      "Poise 25"
+    ],
+    "icon": "KA_003"
+  },
+  {
+    "slug": "yaneurao",
+    "name": "Yaneurao",
+    "badge": "Katana",
+    "subtitle": "MP 50 · Hit Mult x0.3–2 · 3 hit boxes",
+    "summary": "Execute a swift backflip to evade enemy attacks, then counter with 2 slash waves.",
+    "filterGroup": "Katana",
+    "sources": [
+      "Damaging Skill"
+    ],
+    "tags": [
+      "MP 50",
+      "Max Mult x2",
+      "Poise 35"
+    ],
+    "icon": "THW_042"
+  },
+  {
+    "slug": "wind-stepping",
+    "name": "Wind-Stepping",
+    "badge": "Katana",
+    "subtitle": "MP 35 · Charges 3 · Hit Mult x1.1 · 1 hit box",
+    "summary": "Dash forward, then press to chain combos. Can consume Focus Point for Enhancement. Moving grants additional Focus Gauge.",
+    "filterGroup": "Katana",
+    "sources": [
+      "Damaging Skill"
+    ],
+    "tags": [
+      "MP 35",
+      "Max Mult x1.1",
+      "Poise 25"
+    ],
+    "icon": "THW_040"
+  },
+  {
+    "slug": "flowing-sword",
+    "name": "Flowing Sword",
+    "badge": "Katana",
+    "subtitle": "MP 25",
+    "summary": "Hold to continuously unleash ice elemental sword auras.",
+    "filterGroup": "Katana",
+    "sources": [
+      "Utility / Buff"
+    ],
+    "tags": [
+      "MP 25"
+    ],
+    "icon": "THW_052"
+  },
+  {
+    "slug": "fire-dance",
+    "name": "Fire Dance",
+    "badge": "Katana",
+    "subtitle": "MP 35 · Hit Mult x0.7–1.35 · 3 hit boxes",
+    "summary": "Unleash a fire elemental spinning sword dance.",
+    "filterGroup": "Katana",
+    "sources": [
+      "Damaging Skill"
+    ],
+    "tags": [
+      "MP 35",
+      "Max Mult x1.35",
+      "Poise 35"
+    ],
+    "icon": "FD_016"
+  },
+  {
+    "slug": "kamaitachi",
+    "name": "Kamaitachi",
+    "badge": "Katana",
+    "subtitle": "MP 60 · Hit Mult x1–1.8 · 5 hit boxes",
+    "summary": "Perform instantaneous forward slashes like a gust of wind and gain Focus Gauge. Invulnerable to damage during the slashing phase.",
+    "filterGroup": "Katana",
+    "sources": [
+      "Damaging Skill"
+    ],
+    "tags": [
+      "MP 60",
+      "Max Mult x1.8",
+      "Poise 45"
+    ],
+    "icon": "THW_056"
+  },
+  {
+    "slug": "breakthrough",
+    "name": "Breakthrough",
+    "badge": "Katana",
+    "subtitle": "MP 50 · Hit Mult x2.6 · 1 hit box",
+    "summary": "Unleash a powerful thrust forward. Can quickly chain into (Thrust Derivation) Leaping Slash.",
+    "filterGroup": "Katana",
+    "sources": [
+      "Damaging Skill"
+    ],
+    "tags": [
+      "MP 50",
+      "Max Mult x2.6",
+      "Poise 25"
+    ],
+    "icon": "THW_041"
+  },
+  {
+    "slug": "shadow-slash",
+    "name": "Shadow Slash",
+    "badge": "Katana",
+    "subtitle": "MP 25 · Hit Mult x1–2.5 · 3 hit boxes",
+    "summary": "Dash forward into the shadows for an upward slash at enemies. Follow up with / for special combo. Invulnerable to damage when switching skill actions.",
+    "filterGroup": "Katana",
+    "sources": [
+      "Damaging Skill"
+    ],
+    "tags": [
+      "MP 25",
+      "Max Mult x2.5",
+      "Poise 35"
+    ],
+    "icon": "THW_055"
+  },
+  {
+    "slug": "phantom-slash-2",
+    "name": "Phantom Slash",
+    "badge": "Katana",
+    "subtitle": "MP 50 · Hit Mult x0.72 · 1 hit box",
+    "summary": "Turn into an Ethereal shadow to dash and slash quickly. Gain Focus Gauge when hitting an enemy. This action is considered a Dodge.",
+    "filterGroup": "Katana",
+    "sources": [
+      "Damaging Skill"
+    ],
+    "tags": [
+      "MP 50",
+      "Max Mult x0.72",
+      "Poise 25"
+    ],
+    "icon": "THW_055"
+  },
+  {
+    "slug": "headlong-rush",
+    "name": "Headlong Rush",
+    "badge": "Katana",
+    "subtitle": "MP 30 · Hit Mult x0.44–2.3 · 4 hit boxes",
+    "summary": "Charge forward while slashing wildly!",
+    "filterGroup": "Katana",
+    "sources": [
+      "Damaging Skill"
+    ],
+    "tags": [
+      "MP 30",
+      "Max Mult x2.3",
+      "Poise 45"
+    ],
+    "icon": "KA_005"
+  },
+  {
+    "slug": "poison-mist-dispersion",
+    "name": "Poison Mist Dispersion",
+    "badge": "Katana",
+    "subtitle": "MP 45 · Charges 2 · Hit Mult x2.2 · 1 hit box",
+    "summary": "Activate the venom atomization device on the blade to perform a quick thrust, generating Poison Mist along the way.",
+    "filterGroup": "Katana",
+    "sources": [
+      "Damaging Skill"
+    ],
+    "tags": [
+      "MP 45",
+      "Max Mult x2.2",
+      "Poise 25"
+    ],
+    "icon": "Staff_025"
+  },
+  {
+    "slug": "chaotic-sword-dance",
+    "name": "Chaotic Sword Dance",
+    "badge": "Katana",
+    "subtitle": "MP 55 · Hit Mult x0.2–2.4 · 16 hit boxes",
+    "summary": "Cast a random elemental sword dance. More Treasure with matching element raises the chance of that sword dance.",
+    "filterGroup": "Katana",
+    "sources": [
+      "Damaging Skill"
+    ],
+    "tags": [
+      "MP 55",
+      "Max Mult x2.4",
+      "Poise 35"
+    ],
+    "icon": "KA_007"
+  },
+  {
+    "slug": "sand-dive-2",
+    "name": "Sand Dive",
+    "badge": "Katana",
+    "subtitle": "MP 30 · Hit Mult x5.55 · 1 hit box",
+    "summary": "Hold to burrow into the sand and continuously gain Focus Gauge. Releasing will cause you to quickly burst out of the sand to slash enemies.",
+    "filterGroup": "Katana",
+    "sources": [
+      "Damaging Skill"
+    ],
+    "tags": [
+      "MP 30",
+      "Max Mult x5.55",
+      "Poise 45"
+    ],
+    "icon": "DB_050"
+  },
+  {
+    "slug": "frigid-blade-dance",
+    "name": "Frigid Blade Dance",
+    "badge": "Katana",
+    "subtitle": "MP 50 · Hit Mult x1–1.4 · 4 hit boxes",
+    "summary": "Unleash a flurry of frigid slashes infused with power.",
+    "filterGroup": "Katana",
+    "sources": [
+      "Damaging Skill"
+    ],
+    "tags": [
+      "MP 50",
+      "Max Mult x1.4",
+      "Poise 35"
+    ],
+    "icon": "DB_031"
+  },
+  {
+    "slug": "rising-dragon",
+    "name": "Rising Dragon",
+    "badge": "Katana",
+    "subtitle": "MP 60",
+    "summary": "Hold to charge and gain Focus Gauge. Release to unleash the power of the Fire Dragon. When Focus Point exceeds 2, gain Enchantment.",
+    "filterGroup": "Katana",
+    "sources": [
+      "Utility / Buff"
+    ],
+    "tags": [
+      "MP 60"
+    ],
+    "icon": "THW_011"
+  },
+  {
+    "slug": "witchcraft-piercing-2",
+    "name": "Witchcraft Piercing",
+    "badge": "Katana",
+    "subtitle": "MP 50 · Hit Mult x0.2 · 1 hit box",
+    "summary": "Leap forward to strike, impaling nearby enemies with a barrage of fishbone thorns. Invulnerable to damage when impaling enemies.",
+    "filterGroup": "Katana",
+    "sources": [
+      "Damaging Skill"
+    ],
+    "tags": [
+      "MP 50",
+      "Max Mult x0.2",
+      "Poise 25"
+    ],
+    "icon": "DB_051"
+  },
+  {
+    "slug": "soul-power-2",
+    "name": "Soul Power",
+    "badge": "Katana",
+    "subtitle": "MP 60",
+    "summary": "Awakens the soul power within the weapon. For a time, Attack and Special Action generate soul shockwaves.",
+    "filterGroup": "Katana",
+    "sources": [
+      "Utility / Buff"
+    ],
+    "tags": [
+      "MP 60",
+      "Poise 25"
+    ],
+    "icon": "KA_012"
+  },
+  {
+    "slug": "thunderclap-strike",
+    "name": "Thunderclap Strike",
+    "badge": "Katana",
+    "subtitle": "MP 65 · Hit Mult x0.1–2.2 · 2 hit boxes",
+    "summary": "Leaps into the air and delivers a lightning-charged slash. Each current point of Focus Point generates 1 additional .",
+    "filterGroup": "Katana",
+    "sources": [
+      "Damaging Skill"
+    ],
+    "tags": [
+      "MP 65",
+      "Max Mult x2.2",
+      "Poise 35"
+    ],
+    "icon": "Staff_016"
+  },
+  {
+    "slug": "soul-reaper-2",
+    "name": "Soul Reaper",
+    "badge": "Katana",
+    "subtitle": "MP 20 · Hit Mult x4 · 1 hit box",
+    "summary": "Activate the malevolent force within the weapon to attack nearby enemies and bring back Focus Gauge. Additionally, grounded is replaced with a devastating finisher that consumes all Focus Point.",
+    "filterGroup": "Katana",
+    "sources": [
+      "Damaging Skill"
+    ],
+    "tags": [
+      "MP 20",
+      "Max Mult x4",
+      "Poise 45"
+    ],
+    "icon": "Gun_002"
+  },
+  {
+    "slug": "malevolent-possession",
+    "name": "Malevolent Possession",
+    "badge": "Katana",
+    "subtitle": "MP 15",
+    "summary": "Enter the Malevolent Possession state. While in this state, and actions are altered. Press again to execute the Final Flash and exit the state.",
+    "filterGroup": "Katana",
+    "sources": [
+      "Utility / Buff"
+    ],
+    "tags": [
+      "MP 15"
+    ],
+    "icon": "KA_011"
+  },
+  {
+    "slug": "malevolent-possession-2",
+    "name": "Malevolent Possession",
+    "badge": "Katana",
+    "subtitle": "MP 15",
+    "summary": "Enter the Malevolent Possession state. While in this state, and actions are altered. Press again to execute the Final Flash and exit the state.",
+    "filterGroup": "Katana",
+    "sources": [
+      "Utility / Buff"
+    ],
+    "tags": [
+      "MP 15"
+    ],
+    "icon": "KA_011"
+  },
+  {
+    "slug": "malevolent-possession-3",
+    "name": "Malevolent Possession",
+    "badge": "Katana",
+    "subtitle": "MP 15 · Hit Mult x0.3 · 1 hit box",
+    "summary": "Enter the Malevolent Possession state. While in this state, and actions are altered. Press again to execute the Final Flash and exit the state.",
+    "filterGroup": "Katana",
+    "sources": [
+      "Damaging Skill"
+    ],
+    "tags": [
+      "MP 15",
+      "Max Mult x0.3",
+      "Poise 45"
+    ],
+    "icon": "KA_013"
+  },
+  {
+    "slug": "lightning-surge",
+    "name": "Lightning Surge",
+    "badge": "Katana",
+    "subtitle": "MP 25 · Charges 4 · Hit Mult x1.5 · 1 hit box",
+    "summary": "Surge forward with lightning for a quick thrust slash and generate Electric Spark when hit. Can be cast consecutively.",
+    "filterGroup": "Katana",
+    "sources": [
+      "Damaging Skill"
+    ],
+    "tags": [
+      "MP 25",
+      "Max Mult x1.5",
+      "Poise 35"
+    ],
+    "icon": "KA_006"
+  },
+  {
+    "slug": "demonic-power-burst",
+    "name": "Demonic Power Burst",
+    "badge": "Katana",
+    "subtitle": "MP 60 · Hit Mult x0.3 · 1 hit box",
+    "summary": "Consumes 1 stack of Focus Point to slash the ground and unleash demonic power. *This weapon's Attack grants more Focus Gauge.",
+    "filterGroup": "Katana",
+    "sources": [
+      "Damaging Skill"
+    ],
+    "tags": [
+      "MP 60",
+      "Max Mult x0.3",
+      "Poise 25"
+    ],
+    "icon": "Bow_058"
+  },
+  {
+    "slug": "nightmare-weave",
+    "name": "Nightmare Weave",
+    "badge": "Katana",
+    "subtitle": "MP 70 · Hit Mult x3.2 · 1 hit box",
+    "summary": "Thrust forward and summon 2 Nightmare Dolls to encircle enemies.",
+    "filterGroup": "Katana",
+    "sources": [
+      "Damaging Skill"
+    ],
+    "tags": [
+      "MP 70",
+      "Max Mult x3.2",
+      "Poise 25"
+    ],
+    "icon": "PL_011"
+  },
+  {
+    "slug": "toxic-scabbard",
+    "name": "Toxic Scabbard",
+    "badge": "Katana",
+    "subtitle": "MP 60",
+    "summary": "Hold to sheathe the blade in a spider-venom scabbard and temper it with poison. Release to perform a draw slash and grant the weapon a enchantment. A full sheathed charge strengthens both the draw slash and the enchantment.",
+    "filterGroup": "Katana",
+    "sources": [
+      "Utility / Buff"
+    ],
+    "tags": [
+      "MP 60"
+    ],
+    "icon": "Staff_029"
+  },
+  {
+    "slug": "chaos-ascension",
+    "name": "Chaos Ascension",
+    "badge": "Katana",
+    "subtitle": "MP 75 · Hit Mult x1.5 · 1 hit box",
+    "summary": "Unleash the power of the Chaos God to gain massive Focus Gauge. Can be followed up with a .",
+    "filterGroup": "Katana",
+    "sources": [
+      "Damaging Skill"
+    ],
+    "tags": [
+      "MP 75",
+      "Max Mult x1.5",
+      "Poise 35"
+    ],
+    "icon": "KA_015"
+  },
+  {
+    "slug": "gunburst-flash",
+    "name": "Gunburst Flash",
+    "badge": "Katana",
+    "subtitle": "MP 60",
+    "summary": "Uses the explosive force of gunpowder to perform a swift draw slash and gain Focus Gauge. This skill benefits from Special Action damage bonuses.",
+    "filterGroup": "Katana",
+    "sources": [
+      "Utility / Buff"
+    ],
+    "tags": [
+      "MP 60"
+    ],
+    "icon": "KA_017"
+  },
+  {
+    "slug": "phantom-enhancement",
+    "name": "Phantom Enhancement",
+    "badge": "Phantom Lantern",
+    "subtitle": "MP 50",
+    "summary": "Inject Phantom Energy into the Phantom and command it to suppress enemies.",
+    "filterGroup": "Phantom Lantern",
+    "sources": [
+      "Utility / Buff"
+    ],
+    "tags": [
+      "MP 50"
+    ],
+    "icon": "PL_001"
+  },
+  {
+    "slug": "brave-charge",
+    "name": "Brave Charge",
+    "badge": "Phantom Lantern",
+    "subtitle": "MP 20",
+    "summary": "Hold to fuse with the Phantom, then charge forward. At the end of the action, the Phantom will warp behind the enemy and deliver a heavy strike.",
+    "filterGroup": "Phantom Lantern",
+    "sources": [
+      "Utility / Buff"
+    ],
+    "tags": [
+      "MP 20"
+    ],
+    "icon": "PL_006"
+  },
+  {
+    "slug": "gravity-cyclone",
+    "name": "Gravity Cyclone",
+    "badge": "Phantom Lantern",
+    "subtitle": "MP 75",
+    "summary": "Command the Phantom to charge forward and deploy a void gravity field.",
+    "filterGroup": "Phantom Lantern",
+    "sources": [
+      "Utility / Buff"
+    ],
+    "tags": [
+      "MP 75"
+    ],
+    "icon": "THW_037"
+  },
+  {
+    "slug": "soul-reaper-3",
+    "name": "Soul Reaper",
+    "badge": "Phantom Lantern",
+    "subtitle": "MP 10",
+    "summary": "Continuously infuse the Phantom with mana to activate the malevolent spirit residing within it, which constantly generates wraiths to attack nearby enemies and retrieve Phantom Energy.",
+    "filterGroup": "Phantom Lantern",
+    "sources": [
+      "Utility / Buff"
+    ],
+    "tags": [
+      "MP 10"
+    ],
+    "icon": "Gun_002"
+  },
+  {
+    "slug": "soul-reaper-4",
+    "name": "Soul Reaper",
+    "badge": "Phantom Lantern",
+    "subtitle": "MP 10 · Hit Mult x4 · 1 hit box",
+    "summary": "Continuously infuse the Phantom with mana to activate the malevolent spirit residing within it, which constantly generates wraiths to attack nearby enemies and retrieve Phantom Energy.",
+    "filterGroup": "Phantom Lantern",
+    "sources": [
+      "Damaging Skill"
+    ],
+    "tags": [
+      "MP 10",
+      "Max Mult x4",
+      "Poise 45"
+    ],
+    "icon": "Gun_002"
+  },
+  {
+    "slug": "soul-reaper-5",
+    "name": "Soul Reaper",
+    "badge": "Phantom Lantern",
+    "subtitle": "MP 10",
+    "summary": "Continuously infuse the Phantom with mana to activate the malevolent spirit residing within it, which constantly generates wraiths to attack nearby enemies and retrieve Phantom Energy.",
+    "filterGroup": "Phantom Lantern",
+    "sources": [
+      "Utility / Buff"
+    ],
+    "tags": [
+      "MP 10"
+    ],
+    "icon": "Gun_002"
+  },
+  {
+    "slug": "soul-burst-3",
+    "name": "Soul Burst",
+    "badge": "Phantom Lantern",
+    "subtitle": "MP 60",
+    "summary": "Continuously infuse the Phantom with mana and unleash a barrage of soul energy.",
+    "filterGroup": "Phantom Lantern",
+    "sources": [
+      "Utility / Buff"
+    ],
+    "tags": [
+      "MP 60"
+    ],
+    "icon": "FD_030"
+  },
+  {
+    "slug": "soul-burst-4",
+    "name": "Soul Burst",
+    "badge": "Phantom Lantern",
+    "subtitle": "MP 60",
+    "summary": "Continuously infuse the Phantom with mana and unleash a barrage of soul energy.",
+    "filterGroup": "Phantom Lantern",
+    "sources": [
+      "Utility / Buff"
+    ],
+    "tags": [
+      "MP 60"
+    ],
+    "icon": "FD_030"
+  },
+  {
+    "slug": "soul-burst-5",
+    "name": "Soul Burst",
+    "badge": "Phantom Lantern",
+    "subtitle": "MP 15",
+    "summary": "Continuously infuse the Phantom with mana and unleash a barrage of soul energy.",
+    "filterGroup": "Phantom Lantern",
+    "sources": [
+      "Utility / Buff"
+    ],
+    "tags": [
+      "MP 15"
+    ],
+    "icon": "FD_030"
+  },
+  {
+    "slug": "frenzied-charge-2",
+    "name": "Frenzied Charge",
+    "badge": "Phantom Lantern",
+    "subtitle": "MP 50",
+    "summary": "Command the Phantom to summon mutated villagers to charge forward together, gaining Phantom Energy.",
+    "filterGroup": "Phantom Lantern",
+    "sources": [
+      "Utility / Buff"
+    ],
+    "tags": [
+      "MP 50"
+    ],
+    "icon": "FD_039"
+  },
+  {
+    "slug": "dragon-impact",
+    "name": "Dragon Impact",
+    "badge": "Phantom Lantern",
+    "subtitle": "MP 80",
+    "summary": "Infuse the Phantom with mana to activate its power core, transforming it into a Fire Dragon that strikes enemies and gains a large amount of Phantom Energy.",
+    "filterGroup": "Phantom Lantern",
+    "sources": [
+      "Utility / Buff"
+    ],
+    "tags": [
+      "MP 80"
+    ],
+    "icon": "FD_036"
+  },
+  {
+    "slug": "shadow-dodge",
+    "name": "Shadow Dodge",
+    "badge": "Phantom Lantern",
+    "subtitle": "MP 50 · Charges 2",
+    "summary": "Recall the Phantom and command it to quickly pull its master back for a dodge that unleashes a magical barrage forward.",
+    "filterGroup": "Phantom Lantern",
+    "sources": [
+      "Utility / Buff"
+    ],
+    "tags": [
+      "MP 50"
+    ],
+    "icon": "THW_016"
+  },
+  {
+    "slug": "spirit-root-hammer",
+    "name": "Spirit Root Hammer",
+    "badge": "Phantom Lantern",
+    "subtitle": "MP 50",
+    "summary": "Command the Phantom to use the power of the Wood Spirit to strike enemies and spread roots.",
+    "filterGroup": "Phantom Lantern",
+    "sources": [
+      "Utility / Buff"
+    ],
+    "tags": [
+      "MP 50"
+    ],
+    "icon": "SHW_039"
+  },
+  {
+    "slug": "devour-all",
+    "name": "Devour All",
+    "badge": "Phantom Lantern",
+    "subtitle": "MP 20",
+    "summary": "Hold to continuously infuse mana into the Phantom to activate its power core, transforming it into an Anglerfish Phantom that devours enemies before it.",
+    "filterGroup": "Phantom Lantern",
+    "sources": [
+      "Utility / Buff"
+    ],
+    "tags": [
+      "MP 20"
+    ],
+    "icon": "PL_005"
+  },
+  {
+    "slug": "venom-shoot",
+    "name": "Venom Shoot",
+    "badge": "Phantom Lantern",
+    "subtitle": "MP 55",
+    "summary": "Command the Phantom to fire a piercing venom shot that generates Poison Mist.",
+    "filterGroup": "Phantom Lantern",
+    "sources": [
+      "Utility / Buff"
+    ],
+    "tags": [
+      "MP 55"
+    ],
+    "icon": "FD_025"
+  },
+  {
+    "slug": "poison-ejection-2",
+    "name": "Poison Ejection",
+    "badge": "Phantom Lantern",
+    "subtitle": "MP 45",
+    "summary": "Command the Phantom to continuously spray venom forward.",
+    "filterGroup": "Phantom Lantern",
+    "sources": [
+      "Utility / Buff"
+    ],
+    "tags": [
+      "MP 45"
+    ],
+    "icon": "FD_002"
+  },
+  {
+    "slug": "poison-ejection-3",
+    "name": "Poison Ejection",
+    "badge": "Phantom Lantern",
+    "subtitle": "MP 45",
+    "summary": "Command the Phantom to continuously spray venom forward.",
+    "filterGroup": "Phantom Lantern",
+    "sources": [
+      "Utility / Buff"
+    ],
+    "tags": [
+      "MP 45"
+    ],
+    "icon": "FD_002"
+  },
+  {
+    "slug": "poison-ejection-4",
+    "name": "Poison Ejection",
+    "badge": "Phantom Lantern",
+    "subtitle": "MP 10",
+    "summary": "Command the Phantom to continuously spray venom forward.",
+    "filterGroup": "Phantom Lantern",
+    "sources": [
+      "Utility / Buff"
+    ],
+    "tags": [
+      "MP 10"
+    ],
+    "icon": "FD_002"
+  },
+  {
+    "slug": "rockfall",
+    "name": "Rockfall",
+    "badge": "Phantom Lantern",
+    "subtitle": "MP 55",
+    "summary": "Command the Phantom to smash the ground, summoning 2 falling boulders.",
+    "filterGroup": "Phantom Lantern",
+    "sources": [
+      "Utility / Buff"
+    ],
+    "tags": [
+      "MP 55"
+    ],
+    "icon": "SHW_052"
+  },
+  {
+    "slug": "legion-charge",
+    "name": "Legion Charge",
+    "badge": "Phantom Lantern",
+    "subtitle": "MP 50 · Charges 2",
+    "summary": "Command the Phantom to create Phantom Legionnaires and lead you in an aggressive forward charge.",
+    "filterGroup": "Phantom Lantern",
+    "sources": [
+      "Utility / Buff"
+    ],
+    "tags": [
+      "MP 50"
+    ],
+    "icon": "PL_003"
+  },
+  {
+    "slug": "power-field-2",
+    "name": "Power Field",
+    "badge": "Phantom Lantern",
+    "subtitle": "MP 80",
+    "summary": "Both you and the Phantom deploy a buffing area, where allies gain ATK & DEF bonuses and restore Weapon Energy.",
+    "filterGroup": "Phantom Lantern",
+    "sources": [
+      "Utility / Buff"
+    ],
+    "tags": [
+      "MP 80"
+    ],
+    "icon": "THW_034"
+  },
+  {
+    "slug": "magic-barrage",
+    "name": "Magic Barrage",
+    "badge": "Phantom Lantern",
+    "subtitle": "MP 40",
+    "summary": "Command the Phantom to unleash a magical barrage to strike enemies.",
+    "filterGroup": "Phantom Lantern",
+    "sources": [
+      "Utility / Buff"
+    ],
+    "tags": [
+      "MP 40"
+    ],
+    "icon": "Staff_046"
+  },
+  {
+    "slug": "lord-s-rampage",
+    "name": "Lord's Rampage",
+    "badge": "Phantom Lantern",
+    "subtitle": "MP 40",
+    "summary": "Infuse mana to empower the Phantom to unleash its ferocious strength, continuously attacking enemies in front while shielding allies behind from attacks.",
+    "filterGroup": "Phantom Lantern",
+    "sources": [
+      "Utility / Buff"
+    ],
+    "tags": [
+      "MP 40"
+    ],
+    "icon": "PL_007"
+  },
+  {
+    "slug": "lord-s-rampage-2",
+    "name": "Lord's Rampage",
+    "badge": "Phantom Lantern",
+    "subtitle": "MP 40",
+    "summary": "Infuse mana to empower the Phantom to unleash its ferocious strength, continuously attacking enemies in front while shielding allies behind from attacks.",
+    "filterGroup": "Phantom Lantern",
+    "sources": [
+      "Utility / Buff"
+    ],
+    "tags": [
+      "MP 40"
+    ],
+    "icon": "PL_007"
+  },
+  {
+    "slug": "lord-s-rampage-3",
+    "name": "Lord's Rampage",
+    "badge": "Phantom Lantern",
+    "subtitle": "MP 6",
+    "summary": "Infuse mana to empower the Phantom to unleash its ferocious strength, continuously attacking enemies in front while shielding allies behind from attacks.",
+    "filterGroup": "Phantom Lantern",
+    "sources": [
+      "Utility / Buff"
+    ],
+    "tags": [
+      "MP 6"
+    ],
+    "icon": "PL_007"
+  },
+  {
+    "slug": "frost-fortress",
+    "name": "Frost Fortress",
+    "badge": "Phantom Lantern",
+    "subtitle": "MP 25",
+    "summary": "Recall the Phantom into a defensive stance, where it absorbs damage for the player and continuously damages surrounding enemies, releasing a Frost Shockwave at the end.",
+    "filterGroup": "Phantom Lantern",
+    "sources": [
+      "Utility / Buff"
+    ],
+    "tags": [
+      "MP 25"
+    ],
+    "icon": "Staff_024"
+  },
+  {
+    "slug": "frost-fortress-2",
+    "name": "Frost Fortress",
+    "badge": "Phantom Lantern",
+    "subtitle": "MP 25",
+    "summary": "Recall the Phantom into a defensive stance, where it absorbs damage for the player and continuously damages surrounding enemies, releasing a Frost Shockwave at the end.",
+    "filterGroup": "Phantom Lantern",
+    "sources": [
+      "Utility / Buff"
+    ],
+    "tags": [
+      "MP 25"
+    ],
+    "icon": "Staff_024"
+  },
+  {
+    "slug": "frost-fortress-3",
+    "name": "Frost Fortress",
+    "badge": "Phantom Lantern",
+    "subtitle": "MP 25",
+    "summary": "Recall the Phantom into a defensive stance, where it absorbs damage for the player and continuously damages surrounding enemies, releasing a Frost Shockwave at the end.",
+    "filterGroup": "Phantom Lantern",
+    "sources": [
+      "Utility / Buff"
+    ],
+    "tags": [
+      "MP 25"
+    ],
+    "icon": "Staff_024"
+  },
+  {
+    "slug": "lightning-shot",
+    "name": "Lightning Shot",
+    "badge": "Phantom Lantern",
+    "subtitle": "MP 50",
+    "summary": "Infuse the Phantom with mana to unleash its origin lightning magic power, firing lightning bolts and generating Electric Spark.",
+    "filterGroup": "Phantom Lantern",
+    "sources": [
+      "Utility / Buff"
+    ],
+    "tags": [
+      "MP 50"
+    ],
+    "icon": "Staff_050"
+  },
+  {
+    "slug": "lightning-resonance",
+    "name": "Lightning Resonance",
+    "badge": "Phantom Lantern",
+    "subtitle": "MP 60",
+    "summary": "Release a lightning pulse to damage nearby enemies. If the pulse hits any allies, it will trigger again at the location of the ally.",
+    "filterGroup": "Phantom Lantern",
+    "sources": [
+      "Utility / Buff"
+    ],
+    "tags": [
+      "MP 60"
+    ],
+    "icon": "Staff_035"
+  },
+  {
+    "slug": "offensive-command",
+    "name": "Offensive Command",
+    "badge": "Phantom Lantern",
+    "subtitle": "MP 50",
+    "summary": "Command the Phantom to perform a war cry, temporarily increasing the ATK SPD of nearby allies and unleashing a powerful forward strike.",
+    "filterGroup": "Phantom Lantern",
+    "sources": [
+      "Utility / Buff"
+    ],
+    "tags": [
+      "MP 50"
+    ],
+    "icon": "PL_002"
+  },
+  {
+    "slug": "iron-fist",
+    "name": "Iron Fist",
+    "badge": "Phantom Lantern",
+    "subtitle": "MP 50",
+    "summary": "Command the Phantom to deliver a powerful punch attack to the enemy.",
+    "filterGroup": "Phantom Lantern",
+    "sources": [
+      "Utility / Buff"
+    ],
+    "tags": [
+      "MP 50"
+    ],
+    "icon": "PL_010"
+  },
+  {
+    "slug": "illusion",
+    "name": "Illusion",
+    "badge": "Phantom Lantern",
+    "subtitle": "MP 50 · Charges 2",
+    "summary": "Command the Phantom to create an illusion that can continuously attack.",
+    "filterGroup": "Phantom Lantern",
+    "sources": [
+      "Utility / Buff"
+    ],
+    "tags": [
+      "MP 50"
+    ],
+    "icon": "PL_004"
+  },
+  {
+    "slug": "ice-bolt",
+    "name": "Ice Bolt",
+    "badge": "Phantom Lantern",
+    "subtitle": "MP 40",
+    "summary": "Command the Phantom to condense frost magic and shoot it forward.",
+    "filterGroup": "Phantom Lantern",
+    "sources": [
+      "Utility / Buff"
+    ],
+    "tags": [
+      "MP 40"
+    ],
+    "icon": "Staff_008"
+  },
+  {
+    "slug": "blade-frenzy",
+    "name": "Blade Frenzy",
+    "badge": "Phantom Lantern",
+    "subtitle": "MP 55",
+    "summary": "Command the Phantom to use rapid sword dance to continuously attack nearby enemies.",
+    "filterGroup": "Phantom Lantern",
+    "sources": [
+      "Utility / Buff"
+    ],
+    "tags": [
+      "MP 55"
+    ],
+    "icon": "THW_055"
+  },
+  {
+    "slug": "glacial-smash",
+    "name": "Glacial Smash",
+    "badge": "Phantom Lantern",
+    "subtitle": "MP 60",
+    "summary": "Ferociously strike forward, generating a glacial impact that deals damage to enemies and grants a small amount of Phantom Energy.",
+    "filterGroup": "Phantom Lantern",
+    "sources": [
+      "Utility / Buff"
+    ],
+    "tags": [
+      "MP 60"
+    ],
+    "icon": "Staff_024"
+  },
+  {
+    "slug": "storm-armor",
+    "name": "Storm Armor",
+    "badge": "Phantom Lantern",
+    "subtitle": "MP 60",
+    "summary": "Transform the Phantom into Storm Armor and enter Possession State. While in this state, using the skill will unleash a thunderstorm and gain Phantom Energy.",
+    "filterGroup": "Phantom Lantern",
+    "sources": [
+      "Utility / Buff"
+    ],
+    "tags": [
+      "MP 60"
+    ],
+    "icon": "PL_008"
+  },
+  {
+    "slug": "evil-whirl",
+    "name": "Evil Whirl",
+    "badge": "Phantom Lantern",
+    "subtitle": "MP 40 · Charges 2",
+    "summary": "Infuse the Phantom with mana and command it to perform a demon-powered spinning slash, gaining Phantom Energy. Can be cast consecutively.",
+    "filterGroup": "Phantom Lantern",
+    "sources": [
+      "Utility / Buff"
+    ],
+    "tags": [
+      "MP 40"
+    ],
+    "icon": "FD_041"
+  },
+  {
+    "slug": "scorching-blast",
+    "name": "Scorching Blast",
+    "badge": "Phantom Lantern",
+    "subtitle": "MP 35",
+    "summary": "Release a forward burst of flame towards the nearest enemy, gaining a small amount of Phantom Energy.",
+    "filterGroup": "Phantom Lantern",
+    "sources": [
+      "Utility / Buff"
+    ],
+    "tags": [
+      "MP 35"
+    ],
+    "icon": "FD_033"
+  },
+  {
+    "slug": "ghost-slash",
+    "name": "Ghost Slash",
+    "badge": "Phantom Lantern",
+    "subtitle": "MP 50",
+    "summary": "Command the Phantom to perform a downward slash strike. * In Phantom Possession State, it transforms into a rapid dash slash. Treated as a Dodge.",
+    "filterGroup": "Phantom Lantern",
+    "sources": [
+      "Utility / Buff"
+    ],
+    "tags": [
+      "MP 50"
+    ],
+    "icon": "THW_055"
+  },
+  {
+    "slug": "defensive-roar",
+    "name": "Defensive Roar",
+    "badge": "Phantom Lantern",
+    "subtitle": "MP 40",
+    "summary": "Let out a battle cry to gain Phantom Energy and deliver a fierce forward attack, temporarily boosting nearby allies' DEF by 3.",
+    "filterGroup": "Phantom Lantern",
+    "sources": [
+      "Utility / Buff"
+    ],
+    "tags": [
+      "MP 40"
+    ],
+    "icon": "PL_001"
+  },
+  {
+    "slug": "energy-shield",
+    "name": "Energy Shield",
+    "badge": "Phantom Lantern",
+    "subtitle": "MP 50",
+    "summary": "Recall the Phantom and channel energy to form a shield, gaining Phantom Energy and blocking damage for 1s.",
+    "filterGroup": "Phantom Lantern",
+    "sources": [
+      "Utility / Buff"
+    ],
+    "tags": [
+      "MP 50"
+    ],
+    "icon": "SHW_007"
+  },
+  {
+    "slug": "nightmare-incarnation",
+    "name": "Nightmare Incarnation",
+    "badge": "Phantom Lantern",
+    "subtitle": "MP 60",
+    "summary": "Turn the Phantom into a dreadful puppet and enter Possession State. While in Possession State, press to summon 2 Nightmare Dolls.",
+    "filterGroup": "Phantom Lantern",
+    "sources": [
+      "Utility / Buff"
+    ],
+    "tags": [
+      "MP 60"
+    ],
+    "icon": "PL_011"
+  },
+  {
+    "slug": "tiger-might",
+    "name": "Tiger Might",
+    "badge": "Phantom Lantern",
+    "subtitle": "MP 70",
+    "summary": "Transform into a mighty tiger.",
+    "filterGroup": "Phantom Lantern",
+    "sources": [
+      "Utility / Buff"
+    ],
+    "tags": [
+      "MP 70"
+    ]
+  },
+  {
+    "slug": "chaos-drive",
+    "name": "Chaos Drive",
+    "badge": "Phantom Lantern",
+    "subtitle": "MP 50",
+    "summary": "Activates the Chaos God's power within the Phantom and commands it to charge forward, gaining a large amount of Phantom Energy. *Enhances the Phantom's throw.",
+    "filterGroup": "Phantom Lantern",
+    "sources": [
+      "Utility / Buff"
+    ],
+    "tags": [
+      "MP 50"
+    ],
+    "icon": "KA_015"
+  },
+  {
+    "slug": "forgefire-charge",
+    "name": "Forgefire Charge",
+    "badge": "Single-Handed",
+    "subtitle": "MP 45 · Hit Mult x2.5 · 1 hit box",
+    "summary": "Cast a fiery shielded charge and enchant weapon with . Counterattack instantly when struck by enemies.",
+    "filterGroup": "Single-Handed",
+    "sources": [
+      "Damaging Skill"
+    ],
+    "tags": [
+      "MP 45",
+      "Max Mult x2.5",
+      "Poise 35"
+    ],
+    "icon": "Staff_034"
+  },
+  {
+    "slug": "cultivate",
+    "name": "Cultivate",
+    "badge": "Single-Handed",
+    "subtitle": "MP 45 · Hit Mult x2 · 1 hit box",
+    "summary": "Summon an Acid Spitter.",
+    "filterGroup": "Single-Handed",
+    "sources": [
+      "Damaging Skill"
+    ],
+    "tags": [
+      "MP 45",
+      "Max Mult x2",
+      "Poise 25"
+    ],
+    "icon": "SHW_002"
+  },
+  {
+    "slug": "sword-flash",
+    "name": "Sword Flash",
+    "badge": "Single-Handed",
+    "subtitle": "MP 50 · Hit Mult x3 · 1 hit box",
+    "summary": "Dash and deliver an elemental slash. Hold to charge. Block with your shield while charging.",
+    "filterGroup": "Single-Handed",
+    "sources": [
+      "Damaging Skill"
+    ],
+    "tags": [
+      "MP 50",
+      "Max Mult x3",
+      "Poise 25"
+    ],
+    "icon": "SHW_003"
+  },
+  {
+    "slug": "soul-power-3",
+    "name": "Soul Power",
+    "badge": "Single-Handed",
+    "subtitle": "MP 60 · Hit Mult x2 · 1 hit box",
+    "summary": "Awakens the soul power within the weapon. For a time, Attack and Special Action unleash soul impacts.",
+    "filterGroup": "Single-Handed",
+    "sources": [
+      "Damaging Skill"
+    ],
+    "tags": [
+      "MP 60",
+      "Max Mult x2",
+      "Poise 25"
+    ],
+    "icon": "SHW_004"
+  },
+  {
+    "slug": "holy-smite",
+    "name": "Holy Smite",
+    "badge": "Single-Handed",
+    "subtitle": "MP 50 · Hit Mult x0.2 · 1 hit box",
+    "summary": "Raise shield and leap, smiting enemies with holy light.",
+    "filterGroup": "Single-Handed",
+    "sources": [
+      "Damaging Skill"
+    ],
+    "tags": [
+      "MP 50",
+      "Max Mult x0.2",
+      "Poise 25"
+    ],
+    "icon": "SHW_033"
+  },
+  {
+    "slug": "shield-strike",
+    "name": "Shield Strike",
+    "badge": "Single-Handed",
+    "subtitle": "MP 50 · Hit Mult x3.9 · 1 hit box",
+    "summary": "Strengthen your shield with magic and immediately launch a powerful shield strike.",
+    "filterGroup": "Single-Handed",
+    "sources": [
+      "Damaging Skill"
+    ],
+    "tags": [
+      "MP 50",
+      "Max Mult x3.9",
+      "Poise 45"
+    ],
+    "icon": "Bow_026"
+  },
+  {
+    "slug": "magic-sword-formation",
+    "name": "Magic Sword Formation",
+    "badge": "Single-Handed",
+    "subtitle": "MP 60 · Hit Mult x0.8 · 1 hit box",
+    "summary": "Summon 5 magic swords that auto-fire when enemies approach.",
+    "filterGroup": "Single-Handed",
+    "sources": [
+      "Damaging Skill"
+    ],
+    "tags": [
+      "MP 60",
+      "Max Mult x0.8",
+      "Poise 35"
+    ],
+    "icon": "Bow_026"
+  },
+  {
+    "slug": "power-field-3",
+    "name": "Power Field",
+    "badge": "Single-Handed",
+    "subtitle": "MP 80 · Hit Mult x6 · 1 hit box",
+    "summary": "Smash the ground and generate a buffing area where allies gain ATK & DEF bonuses and restore Weapon Energy.",
+    "filterGroup": "Single-Handed",
+    "sources": [
+      "Damaging Skill"
+    ],
+    "tags": [
+      "MP 80",
+      "Max Mult x6",
+      "Poise 35"
+    ],
+    "icon": "SHW_011"
+  },
+  {
+    "slug": "anchor-drop",
+    "name": "Anchor Drop",
+    "badge": "Single-Handed",
+    "subtitle": "MP 60 · Hit Mult x0.33–5 · 2 hit boxes",
+    "summary": "Swing heavy a anchor before leaping high and crashing down, fully restoring Block Points.",
+    "filterGroup": "Single-Handed",
+    "sources": [
+      "Damaging Skill"
+    ],
+    "tags": [
+      "MP 60",
+      "Max Mult x5",
+      "Poise 45"
+    ],
+    "icon": "DB_010"
+  },
+  {
+    "slug": "food-waste-recycling",
+    "name": "Food Waste Recycling",
+    "badge": "Single-Handed",
+    "subtitle": "MP 55 · Hit Mult x2.2 · 1 hit box",
+    "summary": "Restore a small amount of Alchemy Elixir upon attacking.",
+    "filterGroup": "Single-Handed",
+    "sources": [
+      "Damaging Skill"
+    ],
+    "tags": [
+      "MP 55",
+      "Max Mult x2.2",
+      "Poise 35"
+    ],
+    "icon": "SHW_014"
+  },
+  {
+    "slug": "dragon-breath",
+    "name": "Dragon Breath",
+    "badge": "Single-Handed",
+    "subtitle": "MP 30 · Hit Mult x0.35 · 1 hit box",
+    "summary": "Hold to raise shield and continuously spew dragon fire breath. Trigger Dragon's Wrathfire when struck.",
+    "filterGroup": "Single-Handed",
+    "sources": [
+      "Damaging Skill"
+    ],
+    "tags": [
+      "MP 30",
+      "Max Mult x0.35",
+      "Poise 5"
+    ],
+    "icon": "FD_033"
+  },
+  {
+    "slug": "fearless-thrust",
+    "name": "Fearless Thrust",
+    "badge": "Single-Handed",
+    "subtitle": "MP 50 · Hit Mult x0.5–1.4 · 3 hit boxes",
+    "summary": "Maintain defense and thrust forward.",
+    "filterGroup": "Single-Handed",
+    "sources": [
+      "Damaging Skill"
+    ],
+    "tags": [
+      "MP 50",
+      "Max Mult x1.4",
+      "Poise 45"
+    ],
+    "icon": "SHW_021"
+  },
+  {
+    "slug": "imperial-high-wall",
+    "name": "Imperial High Wall",
+    "badge": "Single-Handed",
+    "subtitle": "MP 15 · Hit Mult x0.88 · 1 hit box",
+    "summary": "Hold to maintain a stable defense stance; trigger Precise Defense when struck.",
+    "filterGroup": "Single-Handed",
+    "sources": [
+      "Damaging Skill"
+    ],
+    "tags": [
+      "MP 15",
+      "Max Mult x0.88",
+      "Poise 35"
+    ],
+    "icon": "SHW_022"
+  },
+  {
+    "slug": "battle-roar",
+    "name": "Battle Roar",
+    "badge": "Single-Handed",
+    "subtitle": "MP 40",
+    "summary": "Shock the enemy backwards and significantly increase ATK for a short time.",
+    "filterGroup": "Single-Handed",
+    "sources": [
+      "Utility / Buff"
+    ],
+    "tags": [
+      "MP 40",
+      "Poise 25"
+    ],
+    "icon": "SHW_023"
+  },
+  {
+    "slug": "shield-charge",
+    "name": "Shield Charge",
+    "badge": "Single-Handed",
+    "subtitle": "MP 50 · Hit Mult x0.7–1.7 · 2 hit boxes",
+    "summary": "Maintain defense and move forward.",
+    "filterGroup": "Single-Handed",
+    "sources": [
+      "Damaging Skill"
+    ],
+    "tags": [
+      "MP 50",
+      "Max Mult x1.7",
+      "Poise 35"
+    ],
+    "icon": "SHW_024"
+  },
+  {
+    "slug": "sting-assault",
+    "name": "Sting Assault",
+    "badge": "Single-Handed",
+    "subtitle": "MP 40 · Hit Mult x2.4 · 1 hit box",
+    "summary": "Swiftly strike enemies to gain a blood Enchantment. Blood-enchanted attacks apply a Bleed effect to struck enemies..",
+    "filterGroup": "Single-Handed",
+    "sources": [
+      "Damaging Skill"
+    ],
+    "tags": [
+      "MP 40",
+      "Max Mult x2.4",
+      "Poise 45"
+    ],
+    "icon": "SHW_025"
+  },
+  {
+    "slug": "screw-attack",
+    "name": "Screw Attack",
+    "badge": "Single-Handed",
+    "subtitle": "MP 25 · Hit Mult x0.47 · 2 hit boxes",
+    "summary": "Hold to maintain assault form and skewer the enemy. You can change direction at any time.",
+    "filterGroup": "Single-Handed",
+    "sources": [
+      "Damaging Skill"
+    ],
+    "tags": [
+      "MP 25",
+      "Max Mult x0.47",
+      "Poise 5"
+    ],
+    "icon": "SHW_026"
+  },
+  {
+    "slug": "evil-eyesight",
+    "name": "Evil Eyesight",
+    "badge": "Single-Handed",
+    "subtitle": "MP 60 · Hit Mult x0.88 · 1 hit box",
+    "summary": "Hold to maintain a special defense stance. Release or take damage to trigger the special Precise Defense.",
+    "filterGroup": "Single-Handed",
+    "sources": [
+      "Damaging Skill"
+    ],
+    "tags": [
+      "MP 60",
+      "Max Mult x0.88",
+      "Poise 35"
+    ],
+    "icon": "SHW_027"
+  },
+  {
+    "slug": "parasitic-insects",
+    "name": "Parasitic Insects",
+    "badge": "Single-Handed",
+    "subtitle": "MP 30",
+    "summary": "Maintain defense and launch explosive insect larvae, which will hatch when the target is defeated.",
+    "filterGroup": "Single-Handed",
+    "sources": [
+      "Utility / Buff"
+    ],
+    "tags": [
+      "MP 30"
+    ],
+    "icon": "SHW_028"
+  },
+  {
+    "slug": "curse-power",
+    "name": "Curse Power",
+    "badge": "Single-Handed",
+    "subtitle": "MP 8",
+    "summary": "changes state, significantly increasing ATK power at the cost of consuming MP and HP.",
+    "filterGroup": "Single-Handed",
+    "sources": [
+      "Utility / Buff"
+    ],
+    "tags": [
+      "MP 8"
+    ],
+    "icon": "Default_000"
+  },
+  {
+    "slug": "thunder",
+    "name": "Thunder",
+    "badge": "Single-Handed",
+    "subtitle": "MP 65 · Hit Mult x1 · 2 hit boxes",
+    "summary": "Hold to raise shield and charge up, unleashing a blast with . Trigger max charge effect instantly when struck.",
+    "filterGroup": "Single-Handed",
+    "sources": [
+      "Damaging Skill"
+    ],
+    "tags": [
+      "MP 65",
+      "Max Mult x1",
+      "Poise 45"
+    ],
+    "icon": "SHW_030"
+  },
+  {
+    "slug": "avalanche-sword",
+    "name": "Avalanche Sword",
+    "badge": "Single-Handed",
+    "subtitle": "MP 50 · Hit Mult x0.33–6.4 · 2 hit boxes",
+    "summary": "Charge forward with the power of and slash the enemy.",
+    "filterGroup": "Single-Handed",
+    "sources": [
+      "Damaging Skill"
+    ],
+    "tags": [
+      "MP 50",
+      "Max Mult x6.4",
+      "Poise 35"
+    ],
+    "icon": "SHW_031"
+  },
+  {
+    "slug": "soul-harvest-curse",
+    "name": "Soul Harvest Curse",
+    "badge": "Single-Handed",
+    "subtitle": "MP 70 · Hit Mult x4 · 1 hit box",
+    "summary": "Hold to raise shield and charge up, unleashing a Curse Blast. Trigger max charge effect instantly when struck.",
+    "filterGroup": "Single-Handed",
+    "sources": [
+      "Damaging Skill"
+    ],
+    "tags": [
+      "MP 70",
+      "Max Mult x4",
+      "Poise 45"
+    ],
+    "icon": "SHW_032"
+  },
+  {
+    "slug": "glacier-charge",
+    "name": "Glacier Charge",
+    "badge": "Single-Handed",
+    "subtitle": "MP 40 · Charges 3 · Hit Mult x4 · 1 hit box",
+    "summary": "Encase the weapon with power and dash forward.",
+    "filterGroup": "Single-Handed",
+    "sources": [
+      "Damaging Skill"
+    ],
+    "tags": [
+      "MP 40",
+      "Max Mult x4",
+      "Poise 45"
+    ],
+    "icon": "SHW_031"
+  },
+  {
+    "slug": "erosion-slash",
+    "name": "Erosion Slash",
+    "badge": "Single-Handed",
+    "subtitle": "MP 50 · Hit Mult x0.6–2.5 · 2 hit boxes",
+    "summary": "After leaping into the air, unleash a wave of dark energy toward the ground, pulling all enemies within range directly in front of you.",
+    "filterGroup": "Single-Handed",
+    "sources": [
+      "Damaging Skill"
+    ],
+    "tags": [
+      "MP 50",
+      "Max Mult x2.5",
+      "Poise 45"
+    ],
+    "icon": "SHW_035"
+  },
+  {
+    "slug": "justice-charge",
+    "name": "Justice Charge",
+    "badge": "Single-Handed",
+    "subtitle": "MP 40 · Hit Mult x1 · 1 hit box",
+    "summary": "Consumes stance to unleash a shield-bash shock wave. Each target hit restores stance, and the skill can be cast repeatedly.",
+    "filterGroup": "Single-Handed",
+    "sources": [
+      "Damaging Skill"
+    ],
+    "tags": [
+      "MP 40",
+      "Max Mult x1",
+      "Poise 35"
+    ],
+    "icon": "SHW_036"
+  },
+  {
+    "slug": "brilliant-burst",
+    "name": "Brilliant Burst",
+    "badge": "Single-Handed",
+    "subtitle": "MP 40 · Hit Mult x3 · 2 hit boxes",
+    "summary": "Envelop yourself in blazing flames to perform a quick dash attack, gaining a Enchantment. *The holding action is replaced with a rapid thrust.",
+    "filterGroup": "Single-Handed",
+    "sources": [
+      "Damaging Skill"
+    ],
+    "tags": [
+      "MP 40",
+      "Max Mult x3",
+      "Poise 35"
+    ],
+    "icon": "SHW_037"
+  },
+  {
+    "slug": "aerial-slash",
+    "name": "Aerial Slash",
+    "badge": "Single-Handed",
+    "subtitle": "MP 60 · Hit Mult x1–1.5 · 3 hit boxes",
+    "summary": "Enchant blade with and deliver a flurry of graceful slashes to enemies.",
+    "filterGroup": "Single-Handed",
+    "sources": [
+      "Damaging Skill"
+    ],
+    "tags": [
+      "MP 60",
+      "Max Mult x1.5",
+      "Poise 35"
+    ],
+    "icon": "SHW_038"
+  },
+  {
+    "slug": "spirit-root-impact-2",
+    "name": "Spirit Root Impact",
+    "badge": "Single-Handed",
+    "subtitle": "MP 45 · Hit Mult x1.4 · 1 hit box",
+    "summary": "Strike forward with a homing shock wave that, upon explosion, grows roots to attack enemies.",
+    "filterGroup": "Single-Handed",
+    "sources": [
+      "Damaging Skill"
+    ],
+    "tags": [
+      "MP 45",
+      "Max Mult x1.4",
+      "Poise 45"
+    ],
+    "icon": "SHW_039"
+  },
+  {
+    "slug": "shielded-advance",
+    "name": "Shielded Advance",
+    "badge": "Single-Handed",
+    "subtitle": "MP 50 · Hit Mult x0.9–2.4 · 2 hit boxes",
+    "summary": "Maintain a defensive stance to advance, then deliver a powerful blow that knocks enemies back.",
+    "filterGroup": "Single-Handed",
+    "sources": [
+      "Damaging Skill"
+    ],
+    "tags": [
+      "MP 50",
+      "Max Mult x2.4",
+      "Poise 35"
+    ],
+    "icon": "SHW_040"
+  },
+  {
+    "slug": "starry-shield",
+    "name": "Starry Shield",
+    "badge": "Single-Handed",
+    "subtitle": "MP 30",
+    "summary": "Enter a stance that mitigates half the damage using MP. Press again or end the state to release a shock wave, dealing damage based on the activation time.",
+    "filterGroup": "Single-Handed",
+    "sources": [
+      "Utility / Buff"
+    ],
+    "tags": [
+      "MP 30"
+    ],
+    "icon": "SHW_041"
+  },
+  {
+    "slug": "starry-shield-2",
+    "name": "Starry Shield",
+    "badge": "Single-Handed",
+    "subtitle": "MP 30",
+    "summary": "Enter a stance that mitigates half the damage using MP. Press again or end the state to release a shock wave, dealing damage based on the activation time.",
+    "filterGroup": "Single-Handed",
+    "sources": [
+      "Utility / Buff"
+    ],
+    "tags": [
+      "MP 30",
+      "Poise 25"
+    ],
+    "icon": "SHW_041"
+  },
+  {
+    "slug": "starry-shield-3",
+    "name": "Starry Shield",
+    "badge": "Single-Handed",
+    "subtitle": "MP 1",
+    "summary": "Enter a stance that mitigates half the damage using MP. Press again or end the state to release a shock wave, dealing damage based on the activation time.",
+    "filterGroup": "Single-Handed",
+    "sources": [
+      "Utility / Buff"
+    ],
+    "tags": [
+      "MP 1"
+    ],
+    "icon": "SHW_041"
+  },
+  {
+    "slug": "random-assault",
+    "name": "Random Assault",
+    "badge": "Single-Handed",
+    "subtitle": "MP 35",
+    "summary": "Unleash a random melee skill.",
+    "filterGroup": "Single-Handed",
+    "sources": [
+      "Utility / Buff"
+    ],
+    "tags": [
+      "MP 35"
+    ],
+    "icon": "SHW_042"
+  },
+  {
+    "slug": "savage-throw-2",
+    "name": "Savage Throw",
+    "badge": "Single-Handed",
+    "subtitle": "MP 25",
+    "summary": "Throw a flying axe. Defeating an enemy with the axe restores 30 MP.",
+    "filterGroup": "Single-Handed",
+    "sources": [
+      "Utility / Buff"
+    ],
+    "tags": [
+      "MP 25"
+    ],
+    "icon": "DB_045"
+  },
+  {
+    "slug": "javelin-throw",
+    "name": "Javelin Throw",
+    "badge": "Single-Handed",
+    "subtitle": "MP 30 · Charges 4",
+    "summary": "Maintain a defensive stance and throw a javelin. Touching the javelin embedded in the ground restores 1 use and 15 points of MP.",
+    "filterGroup": "Single-Handed",
+    "sources": [
+      "Utility / Buff"
+    ],
+    "tags": [
+      "MP 30"
+    ],
+    "icon": "SHW_044"
+  },
+  {
+    "slug": "kalion-stance",
+    "name": "Kalion Stance",
+    "badge": "Single-Handed",
+    "subtitle": "MP 45",
+    "summary": "Hold to maintain defense, during which or will throw the Kalion Javelin. *The holding action is replaced with a Javelin throw.",
+    "filterGroup": "Single-Handed",
+    "sources": [
+      "Utility / Buff"
+    ],
+    "tags": [
+      "MP 45"
+    ],
+    "icon": "DB_023"
+  },
+  {
+    "slug": "thunder-convergence",
+    "name": "Thunder Convergence",
+    "badge": "Single-Handed",
+    "subtitle": "MP 20 · Hit Mult x3 · 1 hit box",
+    "summary": "Enters Thunder Convergence state, continuously consuming MP, imbuing the weapon with energy and altering the holding action. Using the skill again end the state in order to perform a lightning dash.",
+    "filterGroup": "Single-Handed",
+    "sources": [
+      "Damaging Skill"
+    ],
+    "tags": [
+      "MP 20",
+      "Max Mult x3",
+      "Poise 35"
+    ],
+    "icon": "Staff_016"
+  },
+  {
+    "slug": "harpoon-charge-2",
+    "name": "Harpoon Charge",
+    "badge": "Single-Handed",
+    "subtitle": "MP 40",
+    "summary": "Fires a harpoon. Upon hitting an enemy, you will charge forward and perform a follow-up attack.",
+    "filterGroup": "Single-Handed",
+    "sources": [
+      "Utility / Buff"
+    ],
+    "tags": [
+      "MP 40"
+    ],
+    "icon": "SHW_054"
+  },
+  {
+    "slug": "demon-slayer",
+    "name": "Demon Slayer",
+    "badge": "Single-Handed",
+    "subtitle": "MP 65 · Hit Mult x4.6 · 1 hit box",
+    "summary": "Perform a powerful leap attack. Hitting an enemy will release hungry demon souls and Attack may also generate additional demon souls.",
+    "filterGroup": "Single-Handed",
+    "sources": [
+      "Damaging Skill"
+    ],
+    "tags": [
+      "MP 65",
+      "Max Mult x4.6",
+      "Poise 45"
+    ],
+    "icon": "FD_039"
+  },
+  {
+    "slug": "venomous-spit",
+    "name": "Venomous Spit",
+    "badge": "Single-Handed",
+    "subtitle": "MP 20 · Hit Mult x0.48–1.8 · 2 hit boxes",
+    "summary": "Raises a plant-based monster shield and sprays venom forward while in a defensive stance.",
+    "filterGroup": "Single-Handed",
+    "sources": [
+      "Damaging Skill"
+    ],
+    "tags": [
+      "MP 20",
+      "Max Mult x1.8",
+      "Poise 10"
+    ],
+    "icon": "FD_002"
+  },
+  {
+    "slug": "rolling-stone",
+    "name": "Rolling Stone",
+    "badge": "Single-Handed",
+    "subtitle": "MP 50",
+    "summary": "Raise that extremely heavy “shield.”",
+    "filterGroup": "Single-Handed",
+    "sources": [
+      "Utility / Buff"
+    ],
+    "tags": [
+      "MP 50"
+    ],
+    "icon": "SHW_052"
+  },
+  {
+    "slug": "fast-craft",
+    "name": "Fast Craft",
+    "badge": "Single-Handed",
+    "subtitle": "MP 60",
+    "summary": "Quickly craft a simple cannon!",
+    "filterGroup": "Single-Handed",
+    "sources": [
+      "Utility / Buff"
+    ],
+    "tags": [
+      "MP 60"
+    ],
+    "icon": "SHW_053"
+  },
+  {
+    "slug": "black-hole-slash",
+    "name": "Black Hole Slash",
+    "badge": "Single-Handed",
+    "subtitle": "MP 60 · Hit Mult x1.4 · 1 hit box",
+    "summary": "Strike the ground to generate an energy wave, which creates a void gravity field at its endpoint and explodes.",
+    "filterGroup": "Single-Handed",
+    "sources": [
+      "Damaging Skill"
+    ],
+    "tags": [
+      "MP 60",
+      "Max Mult x1.4",
+      "Poise 25"
+    ],
+    "icon": "THW_037"
+  },
+  {
+    "slug": "frostwind-slash",
+    "name": "Frostwind Slash",
+    "badge": "Single-Handed",
+    "subtitle": "MP 35",
+    "summary": "Rapidly slash with multiple icy sword auras.",
+    "filterGroup": "Single-Handed",
+    "sources": [
+      "Utility / Buff"
+    ],
+    "tags": [
+      "MP 35"
+    ],
+    "icon": "DB_043"
+  },
+  {
+    "slug": "sand-dive-3",
+    "name": "Sand Dive",
+    "badge": "Single-Handed",
+    "subtitle": "MP 25 · Hit Mult x0.3–4.6 · 4 hit boxes",
+    "summary": "Hold to burrow into the sand. Release to burst out of the sand and launch a surprise attack.",
+    "filterGroup": "Single-Handed",
+    "sources": [
+      "Damaging Skill"
+    ],
+    "tags": [
+      "MP 25",
+      "Max Mult x4.6",
+      "Poise 45"
+    ],
+    "icon": "DB_050"
+  },
+  {
+    "slug": "war-soul-possession",
+    "name": "War Soul Possession",
+    "badge": "Single-Handed",
+    "subtitle": "MP 30 · Hit Mult x6 · 1 hit box",
+    "summary": "Enters War-Soul Possession, increasing all stats and enhancing every action. Taking a hit triggers Precise Defense once.",
+    "filterGroup": "Single-Handed",
+    "sources": [
+      "Damaging Skill"
+    ],
+    "tags": [
+      "MP 30",
+      "Max Mult x6",
+      "Poise 55"
+    ],
+    "icon": "SHW_033"
+  },
+  {
+    "slug": "war-soul-possession-2",
+    "name": "War Soul Possession",
+    "badge": "Single-Handed",
+    "subtitle": "MP 30 · Hit Mult x6 · 1 hit box",
+    "summary": "Enters War-Soul Possession, increasing all stats and enhancing every action. Taking a hit triggers Precise Defense once.",
+    "filterGroup": "Single-Handed",
+    "sources": [
+      "Damaging Skill"
+    ],
+    "tags": [
+      "MP 30",
+      "Max Mult x6",
+      "Poise 55"
+    ],
+    "icon": "SHW_033"
+  },
+  {
+    "slug": "war-soul-possession-3",
+    "name": "War Soul Possession",
+    "badge": "Single-Handed",
+    "subtitle": "MP 8",
+    "summary": "Enters War-Soul Possession, increasing all stats and enhancing every action. Taking a hit triggers Precise Defense once.",
+    "filterGroup": "Single-Handed",
+    "sources": [
+      "Utility / Buff"
+    ],
+    "tags": [
+      "MP 8"
+    ],
+    "icon": "SHW_033"
+  },
+  {
+    "slug": "chaotic-slash",
+    "name": "Chaotic Slash",
+    "badge": "Single-Handed",
+    "subtitle": "MP 55 · Hit Mult x0.3–3 · 8 hit boxes",
+    "summary": "Cast a random elemental slash. More Treasure with matching elements raise the chance of that slash.",
+    "filterGroup": "Single-Handed",
+    "sources": [
+      "Damaging Skill"
+    ],
+    "tags": [
+      "MP 55",
+      "Max Mult x3",
+      "Poise 35"
+    ],
+    "icon": "KA_007"
+  },
+  {
+    "slug": "runic-swift-strike",
+    "name": "Runic Swift Strike",
+    "badge": "Single-Handed",
+    "subtitle": "MP 60 · Hit Mult x1–1.75 · 5 hit boxes",
+    "summary": "Slash fast and unleash massive runic power on impact. The power's form varies with your current rune count.",
+    "filterGroup": "Single-Handed",
+    "sources": [
+      "Damaging Skill"
+    ],
+    "tags": [
+      "MP 60",
+      "Max Mult x1.75",
+      "Poise 25"
+    ],
+    "icon": "KA_014"
+  },
+  {
+    "slug": "cursebound-slash",
+    "name": "Cursebound Slash",
+    "badge": "Single-Handed",
+    "subtitle": "MP 50 · Hit Mult x0.8–5 · 2 hit boxes",
+    "summary": "Unleash cursed power to pull enemies close and deliver a slash.",
+    "filterGroup": "Single-Handed",
+    "sources": [
+      "Damaging Skill"
+    ],
+    "tags": [
+      "MP 50",
+      "Max Mult x5",
+      "Poise 35"
+    ]
+  },
+  {
+    "slug": "chaos-armor",
+    "name": "Chaos Armor",
+    "badge": "Single-Handed",
+    "subtitle": "MP 25",
+    "summary": "Empower yourself with the might of the Chaos God. Halve damage taken using Block Points and strengthen certain attacks.",
+    "filterGroup": "Single-Handed",
+    "sources": [
+      "Utility / Buff"
+    ],
+    "tags": [
+      "MP 25"
+    ],
+    "icon": "KA_015"
+  },
+  {
+    "slug": "arcane-bombardment",
+    "name": "Arcane Bombardment",
+    "badge": "Staff",
+    "subtitle": "MP 100",
+    "summary": "Staff skill.",
+    "filterGroup": "Staff",
+    "sources": [
+      "Utility / Buff"
+    ],
+    "tags": [
+      "MP 100"
+    ],
+    "icon": "Staff_016"
+  },
+  {
+    "slug": "flame-meteor",
+    "name": "Flame Meteor",
+    "badge": "Staff",
+    "subtitle": "MP 30",
+    "summary": "Cast a burning meteor fragment.",
+    "filterGroup": "Staff",
+    "sources": [
+      "Utility / Buff"
+    ],
+    "tags": [
+      "MP 30"
+    ],
+    "icon": "Staff_001"
+  },
+  {
+    "slug": "ice-explosion",
+    "name": "Ice Explosion",
+    "badge": "Staff",
+    "subtitle": "MP 25",
+    "summary": "Hold to continuously release an attack of ice blocks.",
+    "filterGroup": "Staff",
+    "sources": [
+      "Utility / Buff"
+    ],
+    "tags": [
+      "MP 25"
+    ],
+    "icon": "Staff_008"
+  },
+  {
+    "slug": "eye-of-the-storm",
+    "name": "Eye of the Storm",
+    "badge": "Staff",
+    "subtitle": "MP 100",
+    "summary": "Summon a companion, Storm Eye, to deal lightning damage to nearby enemies.",
+    "filterGroup": "Staff",
+    "sources": [
+      "Utility / Buff"
+    ],
+    "tags": [
+      "MP 100"
+    ],
+    "icon": "Staff_009"
+  },
+  {
+    "slug": "flamethrower",
+    "name": "Flamethrower",
+    "badge": "Staff",
+    "subtitle": "MP 30 · Hit Mult x0.55 · 1 hit box",
+    "summary": "Hold to continuously spew flames.",
+    "filterGroup": "Staff",
+    "sources": [
+      "Damaging Skill"
+    ],
+    "tags": [
+      "MP 30",
+      "Max Mult x0.55",
+      "Poise 5"
+    ],
+    "icon": "Staff_014"
+  },
+  {
+    "slug": "thunderbolt",
+    "name": "Thunderbolt",
+    "badge": "Staff",
+    "subtitle": "MP 30",
+    "summary": "Summon lightning to strike enemies in front of you.",
+    "filterGroup": "Staff",
+    "sources": [
+      "Utility / Buff"
+    ],
+    "tags": [
+      "MP 30"
+    ],
+    "icon": "Staff_016"
+  },
+  {
+    "slug": "chain-lightning",
+    "name": "Chain Lightning",
+    "badge": "Staff",
+    "subtitle": "MP 50 · Hit Mult x1.75–2.4 · 2 hit boxes",
+    "summary": "Cast lightning that can bounce between enemies up to 6 times.",
+    "filterGroup": "Staff",
+    "sources": [
+      "Damaging Skill"
+    ],
+    "tags": [
+      "MP 50",
+      "Max Mult x2.4",
+      "Poise 1"
+    ],
+    "icon": "Staff_022"
+  },
+  {
+    "slug": "holy-word",
+    "name": "Holy Word",
+    "badge": "Staff",
+    "subtitle": "MP 60 · Hit Mult x2.9 · 1 hit box",
+    "summary": "Attack surrounding enemies, strengthen ATK and DEF, and provide temporary shields to allies within range.",
+    "filterGroup": "Staff",
+    "sources": [
+      "Damaging Skill"
+    ],
+    "tags": [
+      "MP 60",
+      "Max Mult x2.9",
+      "Poise 25"
+    ],
+    "icon": "Staff_023"
+  },
+  {
+    "slug": "protruding-icicle",
+    "name": "Protruding Icicle",
+    "badge": "Staff",
+    "subtitle": "MP 50 · Hit Mult x4.3 · 1 hit box",
+    "summary": "Cast a huge icicle.",
+    "filterGroup": "Staff",
+    "sources": [
+      "Damaging Skill"
+    ],
+    "tags": [
+      "MP 50",
+      "Max Mult x4.3",
+      "Poise 45"
+    ],
+    "icon": "Staff_024"
+  },
+  {
+    "slug": "infection-area",
+    "name": "Infection Area",
+    "badge": "Staff",
+    "subtitle": "MP 60 · Hit Mult x0.3 · 1 hit box",
+    "summary": "Release toxic spores to create an area filled with Poison Mist.",
+    "filterGroup": "Staff",
+    "sources": [
+      "Damaging Skill"
+    ],
+    "tags": [
+      "MP 60",
+      "Max Mult x0.3",
+      "Poise 25"
+    ],
+    "icon": "Staff_025"
+  },
+  {
+    "slug": "red-giant",
+    "name": "Red Giant",
+    "badge": "Staff",
+    "subtitle": "MP 60",
+    "summary": "Cast a powerful fireball.",
+    "filterGroup": "Staff",
+    "sources": [
+      "Utility / Buff"
+    ],
+    "tags": [
+      "MP 60"
+    ],
+    "icon": "Staff_026"
+  },
+  {
+    "slug": "blessed-aura",
+    "name": "Blessed Aura",
+    "badge": "Staff",
+    "subtitle": "MP 65 · Hit Mult x2.9 · 1 hit box",
+    "summary": "Releases a holy ring. Hitting an enemy creates a blessed orb that restores HP.",
+    "filterGroup": "Staff",
+    "sources": [
+      "Damaging Skill"
+    ],
+    "tags": [
+      "MP 65",
+      "Max Mult x2.9",
+      "Poise 25"
+    ],
+    "icon": "Staff_027"
+  },
+  {
+    "slug": "electric-ring",
+    "name": "Electric Ring",
+    "badge": "Staff",
+    "subtitle": "MP 55 · Hit Mult x2.9 · 1 hit box",
+    "summary": "Cast a spreading ring of lightning that electrifies enemies.",
+    "filterGroup": "Staff",
+    "sources": [
+      "Damaging Skill"
+    ],
+    "tags": [
+      "MP 55",
+      "Max Mult x2.9",
+      "Poise 25"
+    ],
+    "icon": "Staff_027"
+  },
+  {
+    "slug": "dissolving-ray",
+    "name": "Dissolving Ray",
+    "badge": "Staff",
+    "subtitle": "MP 50 · Hit Mult x2.5 · 1 hit box",
+    "summary": "Create waves of necrotic energy that significantly reduce the DEF of the hit enemies.",
+    "filterGroup": "Staff",
+    "sources": [
+      "Damaging Skill"
+    ],
+    "tags": [
+      "MP 50",
+      "Max Mult x2.5",
+      "Poise 25"
+    ],
+    "icon": "Staff_028"
+  },
+  {
+    "slug": "homing-soul",
+    "name": "Homing Soul",
+    "badge": "Staff",
+    "subtitle": "MP 50 · Hit Mult x1.5 · 1 hit box",
+    "summary": "Release several corrosive souls that automatically target enemies.",
+    "filterGroup": "Staff",
+    "sources": [
+      "Damaging Skill"
+    ],
+    "tags": [
+      "MP 50",
+      "Max Mult x1.5",
+      "Poise 25"
+    ],
+    "icon": "Staff_029"
+  },
+  {
+    "slug": "alchemy-grenade",
+    "name": "Alchemy Grenade",
+    "badge": "Staff",
+    "subtitle": "MP 60",
+    "summary": "Throw a cluster of unstable alchemical flasks that shatter upon landing and create Poison Mist.",
+    "filterGroup": "Staff",
+    "sources": [
+      "Utility / Buff"
+    ],
+    "tags": [
+      "MP 60"
+    ],
+    "icon": "Staff_030"
+  },
+  {
+    "slug": "dark-arrow",
+    "name": "Dark Arrow",
+    "badge": "Staff",
+    "subtitle": "MP 40 · Hit Mult x1 · 1 hit box",
+    "summary": "Shoot dark magic arrows at all enemies in front of you, causing a significant decrease in the ATK and SPD of hit targets.",
+    "filterGroup": "Staff",
+    "sources": [
+      "Damaging Skill"
+    ],
+    "tags": [
+      "MP 40",
+      "Max Mult x1",
+      "Poise 25"
+    ],
+    "icon": "Staff_031"
+  },
+  {
+    "slug": "meteor-shower",
+    "name": "Meteor Shower",
+    "badge": "Staff",
+    "subtitle": "MP 40 · Charges 3",
+    "summary": "Project a stream of flaming meteors.",
+    "filterGroup": "Staff",
+    "sources": [
+      "Utility / Buff"
+    ],
+    "tags": [
+      "MP 40"
+    ],
+    "icon": "Staff_032"
+  },
+  {
+    "slug": "burning-sacrifice",
+    "name": "Burning Sacrifice",
+    "badge": "Staff",
+    "subtitle": "MP 60 · Hit Mult x0.5 · 1 hit box",
+    "summary": "Release many corrosive souls that automatically target enemies.",
+    "filterGroup": "Staff",
+    "sources": [
+      "Damaging Skill"
+    ],
+    "tags": [
+      "MP 60",
+      "Max Mult x0.5",
+      "Poise 25"
+    ],
+    "icon": "Staff_033"
+  },
+  {
+    "slug": "flame-vortex-2",
+    "name": "Flame Vortex",
+    "badge": "Staff",
+    "subtitle": "MP 50 · Hit Mult x1.45–4.2 · 2 hit boxes",
+    "summary": "Swing your weapon to cast arcs of fire.",
+    "filterGroup": "Staff",
+    "sources": [
+      "Damaging Skill"
+    ],
+    "tags": [
+      "MP 50",
+      "Max Mult x4.2",
+      "Poise 45"
+    ],
+    "icon": "Staff_034"
+  },
+  {
+    "slug": "dragon-thunderbolt",
+    "name": "Dragon Thunderbolt",
+    "badge": "Staff",
+    "subtitle": "MP 75",
+    "summary": "Hold to chant. Release to stop chanting and cast a lightning attack.",
+    "filterGroup": "Staff",
+    "sources": [
+      "Utility / Buff"
+    ],
+    "tags": [
+      "MP 75"
+    ],
+    "icon": "Staff_035"
+  },
+  {
+    "slug": "avalanche",
+    "name": "Avalanche",
+    "badge": "Staff",
+    "subtitle": "MP 60 · Hit Mult x1.45–5.3 · 2 hit boxes",
+    "summary": "Cast a large snowstorm to blow enemies back.",
+    "filterGroup": "Staff",
+    "sources": [
+      "Damaging Skill"
+    ],
+    "tags": [
+      "MP 60",
+      "Max Mult x5.3",
+      "Poise 25"
+    ],
+    "icon": "Staff_036"
+  },
+  {
+    "slug": "chant-of-fate",
+    "name": "Chant of Fate",
+    "badge": "Staff",
+    "subtitle": "MP 60",
+    "summary": "Cast a random spell.",
+    "filterGroup": "Staff",
+    "sources": [
+      "Utility / Buff"
+    ],
+    "tags": [
+      "MP 60"
+    ],
+    "icon": "Staff_037"
+  },
+  {
+    "slug": "volcanic-eruption-2",
+    "name": "Volcanic Eruption",
+    "badge": "Staff",
+    "subtitle": "MP 125",
+    "summary": "Generate a volcano spewing lava under enemies.",
+    "filterGroup": "Staff",
+    "sources": [
+      "Utility / Buff"
+    ],
+    "tags": [
+      "MP 125"
+    ],
+    "icon": "Staff_038"
+  },
+  {
+    "slug": "frozen-ball",
+    "name": "Frozen Ball",
+    "badge": "Staff",
+    "subtitle": "MP 35 · Hit Mult x0.2 · 1 hit box",
+    "summary": "Turn yourself into an floating icy sphere.",
+    "filterGroup": "Staff",
+    "sources": [
+      "Damaging Skill"
+    ],
+    "tags": [
+      "MP 35",
+      "Max Mult x0.2"
+    ],
+    "icon": "Staff_039"
+  },
+  {
+    "slug": "toxic-rain",
+    "name": "Toxic Rain",
+    "badge": "Staff",
+    "subtitle": "MP 70 · Hit Mult x0.7 · 1 hit box",
+    "summary": "Toxic rain falls from the sky in a straight line to bombard enemies.",
+    "filterGroup": "Staff",
+    "sources": [
+      "Damaging Skill"
+    ],
+    "tags": [
+      "MP 70",
+      "Max Mult x0.7",
+      "Poise 35"
+    ],
+    "icon": "Staff_040"
+  },
+  {
+    "slug": "lightning-crystal",
+    "name": "Lightning Crystal",
+    "badge": "Staff",
+    "subtitle": "MP 80 · Hit Mult x1.2 · 1 hit box",
+    "summary": "Summons a cluster of lightning cores that fire at enemies until their power is depleted. They self-destruct and heavily damage nearby enemies.",
+    "filterGroup": "Staff",
+    "sources": [
+      "Damaging Skill"
+    ],
+    "tags": [
+      "MP 80",
+      "Max Mult x1.2",
+      "Poise 25"
+    ],
+    "icon": "Staff_041"
+  },
+  {
+    "slug": "lightning-storm",
+    "name": "Lightning Storm",
+    "badge": "Staff",
+    "subtitle": "MP 35 · Hit Mult x2 · 1 hit box",
+    "summary": "Upon activation, movement speed is increased, and continuously summon a random bombardment of and Electric Spark.",
+    "filterGroup": "Staff",
+    "sources": [
+      "Damaging Skill"
+    ],
+    "tags": [
+      "MP 35",
+      "Max Mult x2",
+      "Poise 25"
+    ],
+    "icon": "Staff_042"
+  },
+  {
+    "slug": "supernova",
+    "name": "Supernova",
+    "badge": "Staff",
+    "subtitle": "MP 75",
+    "summary": "Gather flames at the location of the closest enemy in front and then detonate them, causing massive area-of-effect damage.",
+    "filterGroup": "Staff",
+    "sources": [
+      "Utility / Buff"
+    ],
+    "tags": [
+      "MP 75"
+    ],
+    "icon": "Staff_043"
+  },
+  {
+    "slug": "flash",
+    "name": "Flash",
+    "badge": "Staff",
+    "subtitle": "MP 50 · Hit Mult x3 · 1 hit box",
+    "summary": "Release a dazzling flash of light from your staff to intimidate enemies.",
+    "filterGroup": "Staff",
+    "sources": [
+      "Damaging Skill"
+    ],
+    "tags": [
+      "MP 50",
+      "Max Mult x3",
+      "Poise 65"
+    ],
+    "icon": "Staff_044"
+  },
+  {
+    "slug": "inspiration",
+    "name": "Inspiration",
+    "badge": "Staff",
+    "subtitle": "MP 20 · Hit Mult x0.5 · 2 hit boxes",
+    "summary": "Performs an odd Goblin dance, greatly increasing nearby allies’ attack and movement speed for 2.5s. Repeated casts stack the duration.",
+    "filterGroup": "Staff",
+    "sources": [
+      "Damaging Skill"
+    ],
+    "tags": [
+      "MP 20",
+      "Max Mult x0.5",
+      "Poise 35"
+    ],
+    "icon": "Staff_045"
+  },
+  {
+    "slug": "rapid-cast",
+    "name": "Rapid Cast",
+    "badge": "Staff",
+    "subtitle": "MP 40",
+    "summary": "Unleash a barrage of magic projectiles to bombard enemies in front of you. *This skill benefits from the Attack Enhancement effect.",
+    "filterGroup": "Staff",
+    "sources": [
+      "Utility / Buff"
+    ],
+    "tags": [
+      "MP 40"
+    ],
+    "icon": "Staff_046"
+  },
+  {
+    "slug": "savage-growth",
+    "name": "Savage Growth",
+    "badge": "Staff",
+    "subtitle": "MP 60",
+    "summary": "Spread Acid Spitter seeds, some of which will successfully grow.",
+    "filterGroup": "Staff",
+    "sources": [
+      "Utility / Buff"
+    ],
+    "tags": [
+      "MP 60"
+    ],
+    "icon": "Staff_047"
+  },
+  {
+    "slug": "malicious-summon",
+    "name": "Malicious Summon",
+    "badge": "Staff",
+    "subtitle": "MP 18",
+    "summary": "Hold down to continuously summon Corrupters to attack the nearest enemy.",
+    "filterGroup": "Staff",
+    "sources": [
+      "Utility / Buff"
+    ],
+    "tags": [
+      "MP 18"
+    ],
+    "icon": "Staff_048"
+  },
+  {
+    "slug": "stardust-impact",
+    "name": "Stardust Impact",
+    "badge": "Staff",
+    "subtitle": "MP 80",
+    "summary": "Summon a shower of stardust and meteors, raining down upon the enemies.",
+    "filterGroup": "Staff",
+    "sources": [
+      "Utility / Buff"
+    ],
+    "tags": [
+      "MP 80"
+    ],
+    "icon": "Staff_049"
+  },
+  {
+    "slug": "lightning-whip",
+    "name": "Lightning Whip",
+    "badge": "Staff",
+    "subtitle": "MP 35 · Hit Mult x1.75 · 4 hit boxes",
+    "summary": "Hold to cast a lightning beam that chains to multiple enemies. If no enemies are available to chain, it will target the caster instead.",
+    "filterGroup": "Staff",
+    "sources": [
+      "Damaging Skill"
+    ],
+    "tags": [
+      "MP 35",
+      "Max Mult x1.75"
+    ],
+    "icon": "Staff_050"
+  },
+  {
+    "slug": "power-of-the-lord",
+    "name": "Power of the Lord",
+    "badge": "Staff",
+    "subtitle": "MP 55",
+    "summary": "Summon a demon claw to attack enemies. *Hold Attack to consume MP and cast Monarch's Edict.",
+    "filterGroup": "Staff",
+    "sources": [
+      "Utility / Buff"
+    ],
+    "tags": [
+      "MP 55"
+    ],
+    "icon": "Staff_051"
+  },
+  {
+    "slug": "guild-supply",
+    "name": "Guild Supply",
+    "badge": "Staff",
+    "subtitle": "MP 45",
+    "summary": "Quickly teleport a few supply crates from the Guild's supply warehouse!",
+    "filterGroup": "Staff",
+    "sources": [
+      "Utility / Buff"
+    ],
+    "tags": [
+      "MP 45"
+    ],
+    "icon": "THW_037"
+  },
+  {
+    "slug": "random-teleport",
+    "name": "Random Teleport",
+    "badge": "Staff",
+    "subtitle": "MP 40 · Charges 4",
+    "summary": "Randomly teleport several items.",
+    "filterGroup": "Staff",
+    "sources": [
+      "Utility / Buff"
+    ],
+    "tags": [
+      "MP 40"
+    ],
+    "icon": "THW_037"
+  },
+  {
+    "slug": "black-hole-bullet-2",
+    "name": "Black Hole Bullet",
+    "badge": "Staff",
+    "subtitle": "MP 60",
+    "summary": "Fires a void energy projectile, which creates a gravity field at its endpoint before exploding.",
+    "filterGroup": "Staff",
+    "sources": [
+      "Utility / Buff"
+    ],
+    "tags": [
+      "MP 60"
+    ],
+    "icon": "THW_037"
+  },
+  {
+    "slug": "lure-2",
+    "name": "Lure",
+    "badge": "Staff",
+    "subtitle": "MP 55",
+    "summary": "Throw a lure to compel following Anglerfish to attack. *Anglerfish is considered a Summoned Creature.",
+    "filterGroup": "Staff",
+    "sources": [
+      "Utility / Buff"
+    ],
+    "tags": [
+      "MP 55"
+    ],
+    "icon": "Bow_071"
+  },
+  {
+    "slug": "mortar",
+    "name": "Mortar",
+    "badge": "Staff",
+    "subtitle": "MP 45",
+    "summary": "Fire several artillery shells to bombard nearby enemies.",
+    "filterGroup": "Staff",
+    "sources": [
+      "Utility / Buff"
+    ],
+    "tags": [
+      "MP 45"
+    ],
+    "icon": "Staff_032"
+  },
+  {
+    "slug": "icicle-crash",
+    "name": "Icicle Crash",
+    "badge": "Staff",
+    "subtitle": "MP 60 · Charges 2",
+    "summary": "Summon several icicles to attack in front of you.",
+    "filterGroup": "Staff",
+    "sources": [
+      "Utility / Buff"
+    ],
+    "tags": [
+      "MP 60"
+    ],
+    "icon": "Staff_052"
+  },
+  {
+    "slug": "chaotic-magic-orb",
+    "name": "Chaotic Magic Orb",
+    "badge": "Staff",
+    "subtitle": "MP 50",
+    "summary": "Cast a random elemental orb. More Treasure with matching elements raises the chance of that orb.",
+    "filterGroup": "Staff",
+    "sources": [
+      "Utility / Buff"
+    ],
+    "tags": [
+      "MP 50"
+    ],
+    "icon": "Staff_054"
+  },
+  {
+    "slug": "fel-sunflare",
+    "name": "Fel Sunflare",
+    "badge": "Staff",
+    "subtitle": "MP 50",
+    "summary": "Concentrate fire elemental mana to cast a fireball that slowly homes in on enemies and spews fire at them.",
+    "filterGroup": "Staff",
+    "sources": [
+      "Utility / Buff"
+    ],
+    "tags": [
+      "MP 50"
+    ],
+    "icon": "Staff_026"
+  },
+  {
+    "slug": "hex-curse",
+    "name": "Hex Curse",
+    "badge": "Staff",
+    "subtitle": "MP 70 · Hit Mult x4 · 1 hit box",
+    "summary": "Unleash an eerie hex, transforming weak enemies into mud frogs and decreasing strong enemies' ATK SPD.",
+    "filterGroup": "Staff",
+    "sources": [
+      "Damaging Skill"
+    ],
+    "tags": [
+      "MP 70",
+      "Max Mult x4",
+      "Poise 65"
+    ],
+    "icon": "Staff_044"
+  },
+  {
+    "slug": "runic-burst",
+    "name": "Runic Burst",
+    "badge": "Staff",
+    "subtitle": "MP 60 · Hit Mult x1.75 · 4 hit boxes",
+    "summary": "Hold to constantly channel runic energy. The energy's form is dependent on your current rune count.",
+    "filterGroup": "Staff",
+    "sources": [
+      "Damaging Skill"
+    ],
+    "tags": [
+      "MP 60",
+      "Max Mult x1.75"
+    ],
+    "icon": "KA_014"
+  },
+  {
+    "slug": "chaos-cataclysm",
+    "name": "Chaos Cataclysm",
+    "badge": "Staff",
+    "subtitle": "MP 50",
+    "summary": "Hold to continuously bombard enemies with the power of the Chaos God and gain massive Magic Energy.",
+    "filterGroup": "Staff",
+    "sources": [
+      "Utility / Buff"
+    ],
+    "tags": [
+      "MP 50"
+    ],
+    "icon": "KA_015"
+  },
+  {
+    "slug": "rainbow",
+    "name": "Rainbow",
+    "badge": "Staff",
+    "subtitle": "MP 40",
+    "summary": "Fires rainbow magic bullets. *This weapon has a unique enchantment pool!",
+    "filterGroup": "Staff",
+    "sources": [
+      "Utility / Buff"
+    ],
+    "tags": [
+      "MP 40"
+    ],
+    "icon": "Staff_055"
+  },
+  {
+    "slug": "summon-bobo",
+    "name": "Summon Bobo",
+    "badge": "Staff",
+    "subtitle": "MP 50",
+    "summary": "Summons Bobo. *This weapon has a unique enchantment pool!",
+    "filterGroup": "Staff",
+    "sources": [
+      "Utility / Buff"
+    ],
+    "tags": [
+      "MP 50"
+    ],
+    "icon": "Staff_056"
+  },
+  {
+    "slug": "focus-slash",
+    "name": "Focus Slash",
+    "badge": "Two-Handed",
+    "subtitle": "MP 50 · Hit Mult x2.7 · 1 hit box",
+    "summary": "Gain Charge Value after hitting enemies. Can be followed with Whirlwind or Charged Attack.",
+    "filterGroup": "Two-Handed",
+    "sources": [
+      "Damaging Skill"
+    ],
+    "tags": [
+      "MP 50",
+      "Max Mult x2.7",
+      "Poise 35"
+    ],
+    "icon": "THW_001"
+  },
+  {
+    "slug": "shock-waves",
+    "name": "Shock Waves",
+    "badge": "Two-Handed",
+    "subtitle": "MP 35 · Hit Mult x2 · 1 hit box",
+    "summary": "A heavy blow to the ground generates a series of shock waves.",
+    "filterGroup": "Two-Handed",
+    "sources": [
+      "Damaging Skill"
+    ],
+    "tags": [
+      "MP 35",
+      "Max Mult x2",
+      "Poise 45"
+    ],
+    "icon": "THW_003"
+  },
+  {
+    "slug": "ground-shaker",
+    "name": "Ground Shaker",
+    "badge": "Two-Handed",
+    "subtitle": "MP 65 · Hit Mult x1 · 1 hit box",
+    "summary": "Generates shock waves that strike surrounding enemies.",
+    "filterGroup": "Two-Handed",
+    "sources": [
+      "Damaging Skill"
+    ],
+    "tags": [
+      "MP 65",
+      "Max Mult x1"
+    ],
+    "icon": "THW_006"
+  },
+  {
+    "slug": "flying-assault",
+    "name": "Flying Assault",
+    "badge": "Two-Handed",
+    "subtitle": "MP 20 · Hit Mult x2.15 · 1 hit box",
+    "summary": "Jump up and attack the enemy. Press immediately after hitting to jump and attack the enemy again.",
+    "filterGroup": "Two-Handed",
+    "sources": [
+      "Damaging Skill"
+    ],
+    "tags": [
+      "MP 20",
+      "Max Mult x2.15",
+      "Poise 35"
+    ],
+    "icon": "THW_006"
+  },
+  {
+    "slug": "lightning-thrust",
+    "name": "Lightning Thrust",
+    "badge": "Two-Handed",
+    "subtitle": "MP 60 · Hit Mult x1.3 · 1 hit box",
+    "summary": "Gather power to thrust forward; after hitting an enemy, follow up with a powerful slash and gain a long-duration Enchantment.",
+    "filterGroup": "Two-Handed",
+    "sources": [
+      "Damaging Skill"
+    ],
+    "tags": [
+      "MP 60",
+      "Max Mult x1.3",
+      "Poise 35"
+    ],
+    "icon": "THW_007"
+  },
+  {
+    "slug": "rapid-hacks",
+    "name": "Rapid Hacks",
+    "badge": "Two-Handed",
+    "subtitle": "MP 10 · Hit Mult x3.2 · 1 hit box",
+    "summary": "Press consecutively for fast strikes.",
+    "filterGroup": "Two-Handed",
+    "sources": [
+      "Damaging Skill"
+    ],
+    "tags": [
+      "MP 10",
+      "Max Mult x3.2",
+      "Poise 35"
+    ],
+    "icon": "THW_009"
+  },
+  {
+    "slug": "aerial-hammer",
+    "name": "Aerial Hammer",
+    "badge": "Two-Handed",
+    "subtitle": "MP 50 · Hit Mult x1.8–4.5 · 2 hit boxes",
+    "summary": "Jump into the air for a moment before dropping down to attack.",
+    "filterGroup": "Two-Handed",
+    "sources": [
+      "Damaging Skill"
+    ],
+    "tags": [
+      "MP 50",
+      "Max Mult x4.5",
+      "Poise 55"
+    ],
+    "icon": "THW_012"
+  },
+  {
+    "slug": "shadow-cloak",
+    "name": "Shadow Cloak",
+    "badge": "Two-Handed",
+    "subtitle": "MP 30",
+    "summary": "Use shadow powers to leap vertically, and press or while in the air to unleash a shadow strike.",
+    "filterGroup": "Two-Handed",
+    "sources": [
+      "Utility / Buff"
+    ],
+    "tags": [
+      "MP 30"
+    ],
+    "icon": "THW_016"
+  },
+  {
+    "slug": "ancient-flames",
+    "name": "Ancient Flames",
+    "badge": "Two-Handed",
+    "subtitle": "MP 70 · Hit Mult x0.7 · 1 hit box",
+    "summary": "Release fiery waves and gain the Flame Enchantment for a short period of time.",
+    "filterGroup": "Two-Handed",
+    "sources": [
+      "Damaging Skill"
+    ],
+    "tags": [
+      "MP 70",
+      "Max Mult x0.7",
+      "Poise 45"
+    ],
+    "icon": "THW_017"
+  },
+  {
+    "slug": "explosion-slash",
+    "name": "Explosion Slash",
+    "badge": "Two-Handed",
+    "subtitle": "MP 50 · Hit Mult x0.1–4.3 · 2 hit boxes",
+    "summary": "Guide the power of fire to strike and cause an explosion, gaining Charge Value and producing thick smoke.",
+    "filterGroup": "Two-Handed",
+    "sources": [
+      "Damaging Skill"
+    ],
+    "tags": [
+      "MP 50",
+      "Max Mult x4.3",
+      "Poise 59"
+    ],
+    "icon": "THW_019"
+  },
+  {
+    "slug": "evil-strike",
+    "name": "Evil Strike",
+    "badge": "Two-Handed",
+    "subtitle": "MP 65 · Hit Mult x0.7–3.5 · 3 hit boxes",
+    "summary": "Perform a spinning jump and slam into the ground, unleashing a poweful quake wave.",
+    "filterGroup": "Two-Handed",
+    "sources": [
+      "Damaging Skill"
+    ],
+    "tags": [
+      "MP 65",
+      "Max Mult x3.5",
+      "Poise 55"
+    ],
+    "icon": "THW_021"
+  },
+  {
+    "slug": "poison-slash",
+    "name": "Poison Slash",
+    "badge": "Two-Handed",
+    "subtitle": "MP 50 · Hit Mult x1.5–5 · 2 hit boxes",
+    "summary": "Use poison to slay your enemies and enchant your weapon.",
+    "filterGroup": "Two-Handed",
+    "sources": [
+      "Damaging Skill"
+    ],
+    "tags": [
+      "MP 50",
+      "Max Mult x5",
+      "Poise 35"
+    ],
+    "icon": "THW_025"
+  },
+  {
+    "slug": "expel",
+    "name": "Expel",
+    "badge": "Two-Handed",
+    "subtitle": "MP 50 · Hit Mult x0.55–1 · 2 hit boxes",
+    "summary": "Quickly charge towards the enemy and deal a heavy blow.",
+    "filterGroup": "Two-Handed",
+    "sources": [
+      "Damaging Skill"
+    ],
+    "tags": [
+      "MP 50",
+      "Max Mult x1",
+      "Poise 55"
+    ],
+    "icon": "THW_026"
+  },
+  {
+    "slug": "lumbering-hit",
+    "name": "Lumbering Hit",
+    "badge": "Two-Handed",
+    "subtitle": "MP 30 · Hit Mult x2 · 1 hit box",
+    "summary": "Slash the enemy. Hitting the enemy gains Charge Value.",
+    "filterGroup": "Two-Handed",
+    "sources": [
+      "Damaging Skill"
+    ],
+    "tags": [
+      "MP 30",
+      "Max Mult x2",
+      "Poise 55"
+    ],
+    "icon": "THW_027"
+  },
+  {
+    "slug": "thunder-slash",
+    "name": "Thunder Slash",
+    "badge": "Two-Handed",
+    "subtitle": "MP 65 · Hit Mult x2 · 1 hit box",
+    "summary": "Unleashes a powerful lightning slash and inflicts .",
+    "filterGroup": "Two-Handed",
+    "sources": [
+      "Damaging Skill"
+    ],
+    "tags": [
+      "MP 65",
+      "Max Mult x2",
+      "Poise 55"
+    ],
+    "icon": "THW_029"
+  },
+  {
+    "slug": "execution",
+    "name": "Execution",
+    "badge": "Two-Handed",
+    "subtitle": "MP 50 · Hit Mult x2–6 · 2 hit boxes",
+    "summary": "Defeating enemies with Execution recovers some MP.",
+    "filterGroup": "Two-Handed",
+    "sources": [
+      "Damaging Skill"
+    ],
+    "tags": [
+      "MP 50",
+      "Max Mult x6",
+      "Poise 45"
+    ],
+    "icon": "THW_030"
+  },
+  {
+    "slug": "forging-blow",
+    "name": "Forging Blow",
+    "badge": "Two-Handed",
+    "subtitle": "MP 30 · Hit Mult x0.55–1 · 2 hit boxes",
+    "summary": "Hold to enchant the weapon and quickly gather Charge Value, then release the button to launch the attack. Blocks incoming attacks while charging.",
+    "filterGroup": "Two-Handed",
+    "sources": [
+      "Damaging Skill"
+    ],
+    "tags": [
+      "MP 30",
+      "Max Mult x1",
+      "Poise 35"
+    ],
+    "icon": "Staff_038"
+  },
+  {
+    "slug": "freezing-slash",
+    "name": "Freezing Slash",
+    "badge": "Two-Handed",
+    "subtitle": "MP 65 · Hit Mult x0.6–9 · 3 hit boxes",
+    "summary": "Enchant your weapon and perform a slashing strike accompanied by a huge icicle.",
+    "filterGroup": "Two-Handed",
+    "sources": [
+      "Damaging Skill"
+    ],
+    "tags": [
+      "MP 65",
+      "Max Mult x9",
+      "Poise 55"
+    ],
+    "icon": "THW_033"
+  },
+  {
+    "slug": "exhilarating-field",
+    "name": "Exhilarating Field",
+    "badge": "Two-Handed",
+    "subtitle": "MP 90 · Hit Mult x1 · 1 hit box",
+    "summary": "Generate a field of powerful beneficial magic, where allies gain ATK & DEF bonuses and restore Weapon Energy.",
+    "filterGroup": "Two-Handed",
+    "sources": [
+      "Damaging Skill"
+    ],
+    "tags": [
+      "MP 90",
+      "Max Mult x1",
+      "Poise 25"
+    ],
+    "icon": "THW_034"
+  },
+  {
+    "slug": "soul-power-4",
+    "name": "Soul Power",
+    "badge": "Two-Handed",
+    "subtitle": "MP 60",
+    "summary": "Awakens the soul power within the weapon. For a time, Attack and Special Action unleash soul impacts.",
+    "filterGroup": "Two-Handed",
+    "sources": [
+      "Utility / Buff"
+    ],
+    "tags": [
+      "MP 60"
+    ],
+    "icon": "THW_035"
+  },
+  {
+    "slug": "head-slash",
+    "name": "Head Slash",
+    "badge": "Two-Handed",
+    "subtitle": "MP 25 · Hit Mult x3 · 1 hit box",
+    "summary": "Quickly charge towards the enemy and launch a powerful slash that causes bleeding damage.",
+    "filterGroup": "Two-Handed",
+    "sources": [
+      "Damaging Skill"
+    ],
+    "tags": [
+      "MP 25",
+      "Max Mult x3",
+      "Poise 35"
+    ],
+    "icon": "THW_036"
+  },
+  {
+    "slug": "devour",
+    "name": "Devour",
+    "badge": "Two-Handed",
+    "subtitle": "MP 50 · Hit Mult x1.8 · 1 hit box",
+    "summary": "Pull the enemy toward you and gain Charge Value. It can be followed by Whirlwind or Charged Attack.",
+    "filterGroup": "Two-Handed",
+    "sources": [
+      "Damaging Skill"
+    ],
+    "tags": [
+      "MP 50",
+      "Max Mult x1.8",
+      "Poise 69"
+    ],
+    "icon": "THW_037"
+  },
+  {
+    "slug": "strike",
+    "name": "Strike",
+    "badge": "Two-Handed",
+    "subtitle": "MP 30 · Hit Mult x1.5 · 1 hit box",
+    "summary": "Rapidly thrust forward. Gain Charge Value when hit.",
+    "filterGroup": "Two-Handed",
+    "sources": [
+      "Damaging Skill"
+    ],
+    "tags": [
+      "MP 30",
+      "Max Mult x1.5",
+      "Poise 65"
+    ],
+    "icon": "THW_038"
+  },
+  {
+    "slug": "half-moon-slash",
+    "name": "Half-Moon Slash",
+    "badge": "Two-Handed",
+    "subtitle": "MP 50 · Hit Mult x1.4 · 1 hit box",
+    "summary": "Gain Charge Value by hitting the enemy.",
+    "filterGroup": "Two-Handed",
+    "sources": [
+      "Damaging Skill"
+    ],
+    "tags": [
+      "MP 50",
+      "Max Mult x1.4",
+      "Poise 25"
+    ],
+    "icon": "THW_039"
+  },
+  {
+    "slug": "vortex-sword",
+    "name": "Vortex Sword",
+    "badge": "Two-Handed",
+    "subtitle": "MP 75 · Hit Mult x0.1 · 3 hit boxes",
+    "summary": "Hold to continuously draw surrounding enemies to you, then spin and slay them.",
+    "filterGroup": "Two-Handed",
+    "sources": [
+      "Damaging Skill"
+    ],
+    "tags": [
+      "MP 75",
+      "Max Mult x0.1",
+      "Poise 35"
+    ],
+    "icon": "THW_040"
+  },
+  {
+    "slug": "breakthrough-2",
+    "name": "Breakthrough",
+    "badge": "Two-Handed",
+    "subtitle": "MP 20 · Charges 3 · Hit Mult x3.5 · 1 hit box",
+    "summary": "Push back all enemies in front of you!",
+    "filterGroup": "Two-Handed",
+    "sources": [
+      "Damaging Skill"
+    ],
+    "tags": [
+      "MP 20",
+      "Max Mult x3.5",
+      "Poise 45"
+    ],
+    "icon": "THW_041"
+  },
+  {
+    "slug": "spinning-hack",
+    "name": "Spinning Hack",
+    "badge": "Two-Handed",
+    "subtitle": "MP 50 · Hit Mult x0.85–6.5 · 2 hit boxes",
+    "summary": "Jump up and spin forward, then hack at the enemy.",
+    "filterGroup": "Two-Handed",
+    "sources": [
+      "Damaging Skill"
+    ],
+    "tags": [
+      "MP 50",
+      "Max Mult x6.5",
+      "Poise 55"
+    ],
+    "icon": "THW_042"
+  },
+  {
+    "slug": "magma-collapse",
+    "name": "Magma Collapse",
+    "badge": "Two-Handed",
+    "subtitle": "MP 35 · Hit Mult x4.3 · 1 hit box",
+    "summary": "Use the force of a volcano to slash. Hitting an enemy will gain Charge Value.",
+    "filterGroup": "Two-Handed",
+    "sources": [
+      "Damaging Skill"
+    ],
+    "tags": [
+      "MP 35",
+      "Max Mult x4.3",
+      "Poise 61"
+    ],
+    "icon": "THW_043"
+  },
+  {
+    "slug": "master-s-stance",
+    "name": "Master's Stance",
+    "badge": "Two-Handed",
+    "subtitle": "MP 40",
+    "summary": "Hold to charge while blocking. The charge fills immediately after a successful block.",
+    "filterGroup": "Two-Handed",
+    "sources": [
+      "Utility / Buff"
+    ],
+    "tags": [
+      "MP 40"
+    ],
+    "icon": "THW_044"
+  },
+  {
+    "slug": "impact-lv-3",
+    "name": "Impact Lv. 3",
+    "badge": "Two-Handed",
+    "subtitle": "MP 65 · Hit Mult x2–4.4 · 2 hit boxes",
+    "summary": "Perform a powerful cleave to release the weapon's energy and create a strong shock wave.",
+    "filterGroup": "Two-Handed",
+    "sources": [
+      "Damaging Skill"
+    ],
+    "tags": [
+      "MP 65",
+      "Max Mult x4.4",
+      "Poise 55"
+    ],
+    "icon": "THW_045"
+  },
+  {
+    "slug": "strike-2",
+    "name": "Strike",
+    "badge": "Two-Handed",
+    "subtitle": "MP 50 · Hit Mult x2–3.5 · 2 hit boxes",
+    "summary": "Strike two blows against the enemy. This attack is capable of blocking incoming attacks.",
+    "filterGroup": "Two-Handed",
+    "sources": [
+      "Damaging Skill"
+    ],
+    "tags": [
+      "MP 50",
+      "Max Mult x3.5",
+      "Poise 45"
+    ],
+    "icon": "THW_046"
+  },
+  {
+    "slug": "judgement",
+    "name": "Judgement",
+    "badge": "Two-Handed",
+    "subtitle": "MP 60 · Hit Mult x0.7–1.5 · 2 hit boxes",
+    "summary": "Strike and summon an ancient sacred sword that descends from the sky, striking a large area.",
+    "filterGroup": "Two-Handed",
+    "sources": [
+      "Damaging Skill"
+    ],
+    "tags": [
+      "MP 60",
+      "Max Mult x1.5",
+      "Poise 45"
+    ],
+    "icon": "THW_047"
+  },
+  {
+    "slug": "root-quake",
+    "name": "Root-Quake",
+    "badge": "Two-Handed",
+    "subtitle": "MP 50 · Hit Mult x2.45 · 1 hit box",
+    "summary": "Smash the ground and grow roots from the earth to attack enemies.",
+    "filterGroup": "Two-Handed",
+    "sources": [
+      "Damaging Skill"
+    ],
+    "tags": [
+      "MP 50",
+      "Max Mult x2.45",
+      "Poise 35"
+    ],
+    "icon": "THW_048"
+  },
+  {
+    "slug": "earthquake",
+    "name": "Earthquake",
+    "badge": "Two-Handed",
+    "subtitle": "MP 30 · Charges 5 · Hit Mult x2.45 · 1 hit box",
+    "summary": "Fiercely smash the ground, causing multiple magical avalanches ahead. The skill can be repeatedly used by continuously pressing .",
+    "filterGroup": "Two-Handed",
+    "sources": [
+      "Damaging Skill"
+    ],
+    "tags": [
+      "MP 30",
+      "Max Mult x2.45",
+      "Poise 35"
+    ],
+    "icon": "THW_049"
+  },
+  {
+    "slug": "champion-s-charge",
+    "name": "Champion's Charge",
+    "badge": "Two-Handed",
+    "subtitle": "MP 40 · Hit Mult x0.7–2 · 3 hit boxes",
+    "summary": "Hold to keep advancing. Each enemy hit grants a small amount of Charge Value.",
+    "filterGroup": "Two-Handed",
+    "sources": [
+      "Damaging Skill"
+    ],
+    "tags": [
+      "MP 40",
+      "Max Mult x2",
+      "Poise 55"
+    ],
+    "icon": "THW_050"
+  },
+  {
+    "slug": "facial-smash",
+    "name": "Facial Smash",
+    "badge": "Two-Handed",
+    "subtitle": "MP 25 · Hit Mult x1.5 · 1 hit box",
+    "summary": "Deliver a powerful vertical cleave that gains Charge Value upon hitting enemies. Following up with Charged Attack unleashes a special charged attack.",
+    "filterGroup": "Two-Handed",
+    "sources": [
+      "Damaging Skill"
+    ],
+    "tags": [
+      "MP 25",
+      "Max Mult x1.5",
+      "Poise 45"
+    ],
+    "icon": "THW_051"
+  },
+  {
+    "slug": "moonrise",
+    "name": "Moonrise",
+    "badge": "Two-Handed",
+    "subtitle": "MP 20 · Hit Mult x2–2.86 · 2 hit boxes",
+    "summary": "Enchant and charge forward with a slashing attack. Press again to cast the “Rising Slash.” Gain Charge Value upon hitting enemies with this skill.",
+    "filterGroup": "Two-Handed",
+    "sources": [
+      "Damaging Skill"
+    ],
+    "tags": [
+      "MP 20",
+      "Max Mult x2.86",
+      "Poise 35"
+    ],
+    "icon": "THW_052"
+  },
+  {
+    "slug": "sunset",
+    "name": "Sunset",
+    "badge": "Two-Handed",
+    "subtitle": "MP 40 · Hit Mult x1.1 · 1 hit box",
+    "summary": "Launch enemies into the air with a cleaving motion. Hitting them will restore 25 MP. Pressing in mid-air unleashes Sunset Slash.",
+    "filterGroup": "Two-Handed",
+    "sources": [
+      "Damaging Skill"
+    ],
+    "tags": [
+      "MP 40",
+      "Max Mult x1.1",
+      "Poise 45"
+    ],
+    "icon": "THW_053"
+  },
+  {
+    "slug": "soul-extinguish",
+    "name": "Soul Extinguish",
+    "badge": "Two-Handed",
+    "subtitle": "MP 50 · Hit Mult x1.1 · 1 hit box",
+    "summary": "Launch enemies into the air with a cleaving motion. Following up with or can trigger a special skill combo.",
+    "filterGroup": "Two-Handed",
+    "sources": [
+      "Damaging Skill"
+    ],
+    "tags": [
+      "MP 50",
+      "Max Mult x1.1",
+      "Poise 45"
+    ],
+    "icon": "THW_054"
+  },
+  {
+    "slug": "shadow-slash-2",
+    "name": "Shadow Slash",
+    "badge": "Two-Handed",
+    "subtitle": "MP 20 · Hit Mult x1–2.5 · 3 hit boxes",
+    "summary": "Vanish into the shadows and slash the enemy, chaining with or to perform special skill combos. Each action transition grants brief invincibility.",
+    "filterGroup": "Two-Handed",
+    "sources": [
+      "Damaging Skill"
+    ],
+    "tags": [
+      "MP 20",
+      "Max Mult x2.5",
+      "Poise 35"
+    ],
+    "icon": "THW_055"
+  },
+  {
+    "slug": "berserker",
+    "name": "Berserker",
+    "badge": "Two-Handed",
+    "subtitle": "MP 30 · Hit Mult x2.8–3.08 · 2 hit boxes",
+    "summary": "Release the resentment within the sword and unleash a frenzy of slashes. This skill performs different combo attacks when consecutively used.",
+    "filterGroup": "Two-Handed",
+    "sources": [
+      "Damaging Skill"
+    ],
+    "tags": [
+      "MP 30",
+      "Max Mult x3.08",
+      "Poise 45"
+    ],
+    "icon": "THW_056"
+  },
+  {
+    "slug": "spinning-blade",
+    "name": "Spinning Blade",
+    "badge": "Two-Handed",
+    "subtitle": "MP 50 · Hit Mult x2 · 1 hit box",
+    "summary": "Swing the weapon to throw a spinning blade that bounces between enemies. Recovering the blade grants Charge Value.",
+    "filterGroup": "Two-Handed",
+    "sources": [
+      "Damaging Skill"
+    ],
+    "tags": [
+      "MP 50",
+      "Max Mult x2",
+      "Poise 35"
+    ],
+    "icon": "THW_056"
+  },
+  {
+    "slug": "axe-of-convergence",
+    "name": "Axe of Convergence",
+    "badge": "Two-Handed",
+    "subtitle": "MP 65",
+    "summary": "Throw a great axe, creating a Power Field. Allies within it continuously gain weapon energy.",
+    "filterGroup": "Two-Handed",
+    "sources": [
+      "Utility / Buff"
+    ],
+    "tags": [
+      "MP 65"
+    ],
+    "icon": "THW_021"
+  },
+  {
+    "slug": "frigid-burst",
+    "name": "Frigid Burst",
+    "badge": "Two-Handed",
+    "subtitle": "MP 55 · Hit Mult x0.6 · 1 hit box",
+    "summary": "Unleashes a powerful icy sword aura and gains Charge Value.",
+    "filterGroup": "Two-Handed",
+    "sources": [
+      "Damaging Skill"
+    ],
+    "tags": [
+      "MP 55",
+      "Max Mult x0.6",
+      "Poise 35"
+    ],
+    "icon": "THW_042"
+  },
+  {
+    "slug": "impact-blast-2",
+    "name": "Impact Blast",
+    "badge": "Two-Handed",
+    "subtitle": "MP 50 · Hit Mult x1–2.4 · 2 hit boxes",
+    "summary": "Causes an explosion. Uses the blast's force to deliver a powerful exploding slash on the enemy and gains Charge Value.",
+    "filterGroup": "Two-Handed",
+    "sources": [
+      "Damaging Skill"
+    ],
+    "tags": [
+      "MP 50",
+      "Max Mult x2.4",
+      "Poise 55"
+    ],
+    "icon": "THW_019"
+  },
+  {
+    "slug": "ghost-weasel-slash",
+    "name": "Ghost Weasel Slash",
+    "badge": "Two-Handed",
+    "subtitle": "MP 45 · Hit Mult x0.9 · 1 hit box",
+    "summary": "Transform into a Phantom state to perform a rapid dash slash, gaining Charge Value upon hitting enemies/ This action is treated as a Dodge.",
+    "filterGroup": "Two-Handed",
+    "sources": [
+      "Damaging Skill"
+    ],
+    "tags": [
+      "MP 45",
+      "Max Mult x0.9",
+      "Poise 25"
+    ],
+    "icon": "THW_055"
+  },
+  {
+    "slug": "ripping-slash",
+    "name": "Ripping Slash",
+    "badge": "Two-Handed",
+    "subtitle": "MP 60 · Hit Mult x0.7 · 1 hit box",
+    "summary": "Activate the chainsaw to perform a slash and gain Charge Value. Can quickly follow up with Whirlwind or Charged Attack.",
+    "filterGroup": "Two-Handed",
+    "sources": [
+      "Damaging Skill"
+    ],
+    "tags": [
+      "MP 60",
+      "Max Mult x0.7",
+      "Poise 59"
+    ],
+    "icon": "THW_056"
+  },
+  {
+    "slug": "venomous-outburst",
+    "name": "Venomous Outburst",
+    "badge": "Two-Handed",
+    "subtitle": "MP 30 · Hit Mult x1.3 · 1 hit box",
+    "summary": "Impale enemy with the claw. When hit, to inject venom, trigger a venom blast, and then use the force for a heavy slash. Grants Enchantment after the combo.",
+    "filterGroup": "Two-Handed",
+    "sources": [
+      "Damaging Skill"
+    ],
+    "tags": [
+      "MP 30",
+      "Max Mult x1.3",
+      "Poise 35"
+    ],
+    "icon": "THW_058"
+  },
+  {
+    "slug": "runic-judgment",
+    "name": "Runic Judgment",
+    "badge": "Two-Handed",
+    "subtitle": "MP 60 · Hit Mult x0.6–1.75 · 4 hit boxes",
+    "summary": "Swing hard and unleash massive runic power on impact. The power's form varies with your current rune count.",
+    "filterGroup": "Two-Handed",
+    "sources": [
+      "Damaging Skill"
+    ],
+    "tags": [
+      "MP 60",
+      "Max Mult x1.75",
+      "Poise 35"
+    ],
+    "icon": "KA_014"
+  },
+  {
+    "slug": "chaos-godfall",
+    "name": "Chaos Godfall",
+    "badge": "Two-Handed",
+    "subtitle": "MP 75 · Hit Mult x2–2.5 · 2 hit boxes",
+    "summary": "Consume all Charge Value, leap into the air, and unleash a devastating strike infused with the power of the Chaos God.",
+    "filterGroup": "Two-Handed",
+    "sources": [
+      "Damaging Skill"
+    ],
+    "tags": [
+      "MP 75",
+      "Max Mult x2.5",
+      "Poise 35"
+    ],
+    "icon": "KA_015"
+  },
+  {
+    "slug": "ultimate-slash",
+    "name": "Ultimate Slash",
+    "badge": "Two-Handed",
+    "subtitle": "MP 15 · Hit Mult x2.4 · 1 hit box",
+    "summary": "Press repeatedly to unleash an ultimate sword combo. Damage increases with your current HP percentage (including Injury HP).",
+    "filterGroup": "Two-Handed",
+    "sources": [
+      "Damaging Skill"
+    ],
+    "tags": [
+      "MP 15",
+      "Max Mult x2.4",
+      "Poise 65"
+    ],
+    "icon": "THW_060"
+  },
+  {
+    "slug": "evasive-stance",
+    "name": "Evasive Stance",
+    "badge": "Two-Handed",
+    "subtitle": "MP 25",
+    "summary": "Two-Handed skill.",
+    "filterGroup": "Two-Handed",
+    "sources": [
+      "Utility / Buff"
+    ],
+    "tags": [
+      "MP 25"
+    ],
+    "icon": "THW_057"
+  }
+]

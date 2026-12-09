@@ -1,0 +1,999 @@
+[
+  {
+    "slug": "mad-dog-bobby",
+    "name": "Mad Dog Bobby",
+    "badge": "Boss",
+    "subtitle": "HP 3400 · ATK 32 · DEF 0 · Poise 80",
+    "summary": "Eugene's proudest creation is one he calls Bobby, an alchemically animated creature. This eerie patchwork monster seems to have been created through experiments involving powerful creatures, humans, spirits, and other beings. Eugene proudly proclaimed himself as the first alchemist to create life.",
+    "filterGroup": "Early / Phase Boss",
+    "sources": [
+      "Global / Event Encounter"
+    ],
+    "tags": [
+      "SPD 1.2"
+    ],
+    "icon": "BossB003_DogP1"
+  },
+  {
+    "slug": "alchemist-eugene",
+    "name": "Alchemist Eugene",
+    "badge": "Boss",
+    "subtitle": "HP 3200 · ATK 30 · DEF 0 · Poise 68",
+    "summary": "Eugene, once a black-robed Mage in the Riyado Guardians Council, was exiled by the Council for delving into forbidden evil alchemical research. Eugene paid no heed to this and continued his studies while hidden in Riyado, harming many innocent people as a result. Consequently, this evil alchemist became one of the most wanted individuals by the Riyado Sentinel Corps. Even Marquion, known as the Alchemical Madman, feared Eugene’s unpredictable methods. Eugene's proudest creation is one he calls Bobby, an alchemically animated creature. This eerie patchwork monster seems to have been created through experiments involving powerful creatures, humans, spirits, and other beings. Eugene proudly proclaimed himself as the first alchemist to create life. Upon learning of the discovery of Ethereals near the Black Castle, Eugene immediately rushed to the area. Like Marquion, he couldn't resist the temptation of their legendary spectral alchemical materials and what they could mean for his twisted research.",
+    "filterGroup": "Early / Phase Boss",
+    "sources": [
+      "CampTicket_UnLockActiveProp"
+    ],
+    "tags": [
+      "SPD 2.2",
+      "Drops: CampTicket_UnLockActiveProp"
+    ],
+    "icon": "BossB002_AlchemistDoctor"
+  },
+  {
+    "slug": "treasure-anglerfish",
+    "name": "Treasure Anglerfish",
+    "badge": "Boss",
+    "subtitle": "HP 5000 · ATK 38 · DEF 0 · Poise 90",
+    "summary": "Adult Treasure Anglerfish are perhaps the most terrifying native creatures in the Mitre Desert. They lurk beneath the sand and use the lures on their heads to attract prey, which they then devour in a single gulp. Due to a mutation originating from the Black Castle, the Treasure Anglerfish of the Mitre Desert have become extremely more aggressive and ravenous.",
+    "filterGroup": "Mid-to-Late Boss",
+    "sources": [
+      "CampTicket_UnLockActiveProp"
+    ],
+    "tags": [
+      "SPD 4",
+      "Drops: CampTicket_UnLockActiveProp"
+    ],
+    "icon": "BossB004_Anglerfish"
+  },
+  {
+    "slug": "mutated-priest",
+    "name": "Mutated Priest",
+    "badge": "Boss",
+    "subtitle": "HP 4800 · ATK 50 · DEF 0 · Poise 100",
+    "summary": "In the Abandoned Village, Treasure Hunters have reported encountering a terrifying malformed abomination. Through a diary recovered from the village, it has been discovered that this monster was once the eldest priest in the village church and also served as the village chief. During the disaster, this holy man protected the villagers with the power of his faith, but ultimately was struck down, possessed, and transformed into a dreadful monster. Leading other mutated undead creatures, he attacked the small church sheltering his flock, bringing deep despair to the remaining survivors.",
+    "filterGroup": "Mid-to-Late Boss",
+    "sources": [
+      "CampTicket_UnLockActiveProp"
+    ],
+    "tags": [
+      "SPD 4",
+      "Drops: CampTicket_UnLockActiveProp"
+    ],
+    "icon": "BossB005_Bishop"
+  },
+  {
+    "slug": "source-of-the-nightmare",
+    "name": "Source of the Nightmare",
+    "badge": "Boss",
+    "subtitle": "HP 4550 · ATK 48 · DEF 0 · Poise 100",
+    "summary": "Each Ethereal clan shares a collective consciousness, with every individual's thoughts interconnected for communal thinking. Yet, a bizarre foreign entity seems to have infiltrated the collective consciousness of the Ethereal clan discovered near Black Castle—a massive creature with an Ethereal form that corrupts their thoughts. This colossal being appears to be crafted by higher-order deities, serving as a tool to control this Ethereal clan… and who knows what else.",
+    "filterGroup": "Mid-to-Late Boss",
+    "sources": [
+      "CampTicket_UnLockActiveProp",
+      "SoulFlower"
+    ],
+    "tags": [
+      "SPD 4",
+      "Drops: CampTicket_UnLockActiveProp, SoulFlower"
+    ],
+    "icon": "BossF002_BrainOfEthereal"
+  },
+  {
+    "slug": "crystal-devourer",
+    "name": "Crystal Devourer",
+    "badge": "Boss",
+    "subtitle": "HP 5800 · ATK 40 · DEF 0 · Poise 100",
+    "summary": "Dragons are some of the oldest and most powerful native species on the continent. Apart from being at the top of the food chain and having an insatiable appetites, they also enjoy feeding on magical energy. As they grow, young Dragons mature into adults capable of manipulating different elemental forces, depending on their environment and the type of energy they consume. In Riyado’s border mountains, for example, they typically become Storm Dragons capable of harnessing the power of lightning. The Guild had prepared to confront potential attacks from powerful Storm Dragons before entering the mountains. However, the Treasure Hunters encountered a Dragon far more ferocious and unique than anticipated. It seems to have become particularly aggressive after consuming large quantities of demon-corrupted mana crystals and bears clear signs of corruption.",
+    "filterGroup": "Mid-to-Late Boss",
+    "sources": [
+      "CampTicket_UnLockActiveProp"
+    ],
+    "tags": [
+      "SPD 2.5",
+      "Drops: CampTicket_UnLockActiveProp"
+    ],
+    "icon": "BossC001_CryStalDragonP1"
+  },
+  {
+    "slug": "the-last-guardian",
+    "name": "The Last Guardian",
+    "badge": "Boss",
+    "subtitle": "HP 4600 · ATK 40 · DEF 0 · Poise 20",
+    "summary": "A group of Treasure Hunters advancing through the Abandoned Village was attacked by a powerful aberration wielding a large sword and dressed in ancient mercenary knight attire. The survivors described the creature as something other than human, likely mutated by necromantic spells. It exhibited clear signs of demonic corruption and acted with remarkable aggression, not only attacking living beings but sometimes even attacking other undead fiends. Through subsequent investigations, Treasure Hunters found evidence of a guardian protecting the last batch of survivors during the disaster who fell bravely in a heroic last stand. However, judging from a piercing wound in its back, it may have been killed by the very people it was protecting, making this betrayal the source of its relentless fury.",
+    "filterGroup": "Mid-to-Late Boss",
+    "sources": [
+      "CampTicket_UnLockActiveProp"
+    ],
+    "tags": [
+      "SPD 1.5",
+      "Drops: CampTicket_UnLockActiveProp"
+    ],
+    "icon": "BossB007_Guardian"
+  },
+  {
+    "slug": "phantom-of-the-lost-swordsman",
+    "name": "Phantom of the Lost Swordsman",
+    "badge": "Boss",
+    "subtitle": "HP 3700 · ATK 30 · DEF 0 · Poise 20",
+    "summary": "In a subzero cavern beneath Castle Hill, our advanced expedition team discovered a large number of peculiar man-made magical devices. It seems this place was once a site of some kind of magical experimentation. During their initial exploration, the Treasure Hunters accidentally triggered a dangerous Phantom Lantern. This lantern was filled with vitriol and unstable magical power, and the Phantom within it began to rampage and attack everything within its reach. This Phantom is undeniably unique. It appears to be an incomplete product of a magical experiment and displays unheard of offensive techniques. If you encounter it during your adventure, do not attempt to tame this Phantom.",
+    "filterGroup": "Mid-to-Late Boss",
+    "sources": [
+      "Global / Event Encounter"
+    ],
+    "tags": [
+      "SPD 3.5"
+    ],
+    "icon": "BossC003_PhantomSamurai"
+  },
+  {
+    "slug": "phantom-of-the-lost-swordsman-2",
+    "name": "Phantom of the Lost Swordsman",
+    "badge": "Boss",
+    "subtitle": "HP 4000 · ATK 30 · DEF 0 · Poise 20",
+    "summary": "In a subzero cavern beneath Castle Hill, our advanced expedition team discovered a large number of peculiar man-made magical devices. It seems this place was once a site of some kind of magical experimentation. During their initial exploration, the Treasure Hunters accidentally triggered a dangerous Phantom Lantern. This lantern was filled with vitriol and unstable magical power, and the Phantom within it began to rampage and attack everything within its reach. This Phantom is undeniably unique. It appears to be an incomplete product of a magical experiment and displays unheard of offensive techniques. If you encounter it during your adventure, do not attempt to tame this Phantom.",
+    "filterGroup": "Mid-to-Late Boss",
+    "sources": [
+      "CampTicket_UnLockActiveProp"
+    ],
+    "tags": [
+      "SPD 3.5",
+      "Drops: CampTicket_UnLockActiveProp"
+    ],
+    "icon": "BossC003_PhantomSamurai"
+  },
+  {
+    "slug": "lord-alfred",
+    "name": "Lord Alfred",
+    "badge": "Boss",
+    "subtitle": "HP 4500 · ATK 33 · DEF 0 · Poise 100",
+    "summary": "Lord of the Black Castle and the descendant of the forefathers of Riyado. A Mage of exceptional talent and power, and once the youngest member of the Riyado Council of Guardians. For all his brilliance and talent, Alfred bore a streak of arrogance and a blurred sense of right and wrong—seeds that would grow into the roots of his tragedy. Within his family’s ancient castle, a terrible shadow had long set its sights on this once-great lord, preparing to use him to further its own schemes…",
+    "filterGroup": "Mid-to-Late Boss",
+    "sources": [
+      "Global / Event Encounter"
+    ],
+    "tags": [
+      "SPD 3.5"
+    ],
+    "icon": "BossF001_EvilSpiritP1"
+  },
+  {
+    "slug": "the-deceitful-chaos-god",
+    "name": "The Deceitful Chaos God",
+    "badge": "Boss",
+    "subtitle": "HP 12000 · ATK 35 · DEF 0 · Poise 100",
+    "summary": "One of the Chaos Gods recorded in legend. He excels at manipulating mortal hearts with lies, deceit, and betrayal, drawing power from despairing mortals and devouring their souls. In ages past, he lurked in the region of Riyado, sowing strife to amass strength. In the end, he was defeated by the Order Gods and their mortal champions, then sealed deep within the castle in the ruins of the Riyado Mountains.",
+    "filterGroup": "Endgame / Final Boss",
+    "sources": [
+      "Global / Event Encounter"
+    ],
+    "tags": [
+      "SPD 3.5"
+    ],
+    "icon": "BossF003_EvSFinal"
+  },
+  {
+    "slug": "mad-dog-bobby-2",
+    "name": "Mad Dog Bobby",
+    "badge": "Boss",
+    "subtitle": "HP 4080 · ATK 32 · DEF 0 · Poise 80",
+    "summary": "Eugene's proudest creation is one he calls Bobby, an alchemically animated creature. This eerie patchwork monster seems to have been created through experiments involving powerful creatures, humans, spirits, and other beings. Eugene proudly proclaimed himself as the first alchemist to create life.",
+    "filterGroup": "Mid-to-Late Boss",
+    "sources": [
+      "Global / Event Encounter"
+    ],
+    "tags": [
+      "SPD 1.2"
+    ],
+    "icon": "BossB003_DogP1"
+  },
+  {
+    "slug": "alchemist-eugene-2",
+    "name": "Alchemist Eugene",
+    "badge": "Boss",
+    "subtitle": "HP 3840 · ATK 30 · DEF 0 · Poise 68",
+    "summary": "Eugene, once a black-robed Mage in the Riyado Guardians Council, was exiled by the Council for delving into forbidden evil alchemical research. Eugene paid no heed to this and continued his studies while hidden in Riyado, harming many innocent people as a result. Consequently, this evil alchemist became one of the most wanted individuals by the Riyado Sentinel Corps. Even Marquion, known as the Alchemical Madman, feared Eugene’s unpredictable methods. Eugene's proudest creation is one he calls Bobby, an alchemically animated creature. This eerie patchwork monster seems to have been created through experiments involving powerful creatures, humans, spirits, and other beings. Eugene proudly proclaimed himself as the first alchemist to create life. Upon learning of the discovery of Ethereals near the Black Castle, Eugene immediately rushed to the area. Like Marquion, he couldn't resist the temptation of their legendary spectral alchemical materials and what they could mean for his twisted research.",
+    "filterGroup": "Mid-to-Late Boss",
+    "sources": [
+      "CampTicket_UnLockActiveProp"
+    ],
+    "tags": [
+      "SPD 2.2",
+      "Drops: CampTicket_UnLockActiveProp"
+    ],
+    "icon": "BossB002_AlchemistDoctor"
+  },
+  {
+    "slug": "treasure-anglerfish-2",
+    "name": "Treasure Anglerfish",
+    "badge": "Boss",
+    "subtitle": "HP 6850 · ATK 40 · DEF 0 · Poise 90",
+    "summary": "Adult Treasure Anglerfish are perhaps the most terrifying native creatures in the Mitre Desert. They lurk beneath the sand and use the lures on their heads to attract prey, which they then devour in a single gulp. Due to a mutation originating from the Black Castle, the Treasure Anglerfish of the Mitre Desert have become extremely more aggressive and ravenous.",
+    "filterGroup": "Mid-to-Late Boss",
+    "sources": [
+      "CampTicket_UnLockActiveProp"
+    ],
+    "tags": [
+      "SPD 4",
+      "Drops: CampTicket_UnLockActiveProp"
+    ],
+    "icon": "BossB004_Anglerfish"
+  },
+  {
+    "slug": "mutated-priest-2",
+    "name": "Mutated Priest",
+    "badge": "Boss",
+    "subtitle": "HP 5760 · ATK 50 · DEF 0 · Poise 100",
+    "summary": "In the Abandoned Village, Treasure Hunters have reported encountering a terrifying malformed abomination. Through a diary recovered from the village, it has been discovered that this monster was once the eldest priest in the village church and also served as the village chief. During the disaster, this holy man protected the villagers with the power of his faith, but ultimately was struck down, possessed, and transformed into a dreadful monster. Leading other mutated undead creatures, he attacked the small church sheltering his flock, bringing deep despair to the remaining survivors.",
+    "filterGroup": "Mid-to-Late Boss",
+    "sources": [
+      "CampTicket_UnLockActiveProp"
+    ],
+    "tags": [
+      "SPD 4",
+      "Drops: CampTicket_UnLockActiveProp"
+    ],
+    "icon": "BossB005_Bishop"
+  },
+  {
+    "slug": "crystal-devourer-2",
+    "name": "Crystal Devourer",
+    "badge": "Boss",
+    "subtitle": "HP 6960 · ATK 40 · DEF 0 · Poise 100",
+    "summary": "Dragons are some of the oldest and most powerful native species on the continent. Apart from being at the top of the food chain and having an insatiable appetites, they also enjoy feeding on magical energy. As they grow, young Dragons mature into adults capable of manipulating different elemental forces, depending on their environment and the type of energy they consume. In Riyado’s border mountains, for example, they typically become Storm Dragons capable of harnessing the power of lightning. The Guild had prepared to confront potential attacks from powerful Storm Dragons before entering the mountains. However, the Treasure Hunters encountered a Dragon far more ferocious and unique than anticipated. It seems to have become particularly aggressive after consuming large quantities of demon-corrupted mana crystals and bears clear signs of corruption.",
+    "filterGroup": "Mid-to-Late Boss",
+    "sources": [
+      "CampTicket_UnLockActiveProp"
+    ],
+    "tags": [
+      "SPD 2.5",
+      "Drops: CampTicket_UnLockActiveProp"
+    ],
+    "icon": "BossC001_CryStalDragonP1"
+  },
+  {
+    "slug": "the-last-guardian-2",
+    "name": "The Last Guardian",
+    "badge": "Boss",
+    "subtitle": "HP 5520 · ATK 40 · DEF 0 · Poise 20",
+    "summary": "A group of Treasure Hunters advancing through the Abandoned Village was attacked by a powerful aberration wielding a large sword and dressed in ancient mercenary knight attire. The survivors described the creature as something other than human, likely mutated by necromantic spells. It exhibited clear signs of demonic corruption and acted with remarkable aggression, not only attacking living beings but sometimes even attacking other undead fiends. Through subsequent investigations, Treasure Hunters found evidence of a guardian protecting the last batch of survivors during the disaster who fell bravely in a heroic last stand. However, judging from a piercing wound in its back, it may have been killed by the very people it was protecting, making this betrayal the source of its relentless fury.",
+    "filterGroup": "Mid-to-Late Boss",
+    "sources": [
+      "CampTicket_UnLockActiveProp"
+    ],
+    "tags": [
+      "SPD 1.5",
+      "Drops: CampTicket_UnLockActiveProp"
+    ],
+    "icon": "BossB007_Guardian"
+  },
+  {
+    "slug": "mad-gardener",
+    "name": "Mad Gardener",
+    "badge": "Boss",
+    "subtitle": "HP 2400 · ATK 35 · DEF 0 · Poise 68",
+    "summary": "In the Black Forest, there roams a powerful mutated creature. It appears to be a human transformed by potent demonic forces, and judging by its fighting style, it was once a skilled warrior. Known as the Mad Gardener by the Treasure Hunters Guild due to the pair of huge garden shears it wields as a weapon and the mutated plants in its backpack. If you encounter the Mad Gardener while adventuring in the Black Forest, be cautious when it combines its two blades into one. It is often the last move Treasure Hunters see.",
+    "filterGroup": "Early / Phase Boss",
+    "sources": [
+      "Global / Event Encounter"
+    ],
+    "tags": [
+      "SPD 2.5"
+    ],
+    "icon": "BossA001_Gardener"
+  },
+  {
+    "slug": "mad-gardener-2",
+    "name": "Mad Gardener",
+    "badge": "Boss",
+    "subtitle": "HP 2400 · ATK 35 · DEF 0 · Poise 70",
+    "summary": "In the Black Forest, there roams a powerful mutated creature. It appears to be a human transformed by potent demonic forces, and judging by its fighting style, it was once a skilled warrior. Known as the Mad Gardener by the Treasure Hunters Guild due to the pair of huge garden shears it wields as a weapon and the mutated plants in its backpack. If you encounter the Mad Gardener while adventuring in the Black Forest, be cautious when it combines its two blades into one. It is often the last move Treasure Hunters see.",
+    "filterGroup": "Early / Phase Boss",
+    "sources": [
+      "CampTicket_UnLockActiveProp"
+    ],
+    "tags": [
+      "SPD 2.5",
+      "Drops: CampTicket_UnLockActiveProp"
+    ],
+    "icon": "BossA001_GardenerP2"
+  },
+  {
+    "slug": "goblin-champion",
+    "name": "Goblin Champion",
+    "badge": "Boss",
+    "subtitle": "HP 4320 · ATK 42 · DEF 0 · Poise 70",
+    "summary": "The Goblin Legion was formed by Goblins who were corrupted by demonic forces during the invasion of Harwood Castle. In the years since the invasion, the influence of demonic power accumulated within these green-skinned Goblin tribes, resulting in various mutations. One year, a remarkably strong baby was born in the Goblin Legion. At birth, he broke his father's wooden bow in half, showing signs of a natural-born warrior. In just a few short years, this strong Goblin had grown taller than even the burliest brutes and quickly rose to prominence in the Legion's gladiatorial arena, becoming the undisputed champion. As time passed, the Goblin Champion continued to grow larger, now capable of dismantling wooden war chariots with his bare hands. Due to his abnormal size, the Goblin King—for whom the chariots were a source of pride—greatly feared this warrior and constantly sought reasons to keep him at a distance. And so, he dispatched the Goblin Champion to lead a squad into the forests on the border of Riyado…",
+    "filterGroup": "Mid-to-Late Boss",
+    "sources": [
+      "CampTicket_UnLockActiveProp"
+    ],
+    "tags": [
+      "SPD 3",
+      "Drops: CampTicket_UnLockActiveProp"
+    ],
+    "icon": "BossA003_GiantGoblin"
+  },
+  {
+    "slug": "behemoth",
+    "name": "Behemoth",
+    "badge": "Boss",
+    "subtitle": "HP 5760 · ATK 42 · DEF 0 · Poise 100",
+    "summary": "In the ruins of the Border Mountain's teleportation array, there is a relatively well-preserved enormous magic crystal core belonging to the largest and most powerful guardian Golem from the past. Although its original body has long since turned to dust, it can still form a huge body using other stones in the ruins and attack anyone deemed a threat. Perhaps due to the passage of time or other influences, this powerful Golem seems to have developed a degree of self-awareness. It's evident that it takes great satisfaction in its colossal and robust body.",
+    "filterGroup": "Mid-to-Late Boss",
+    "sources": [
+      "CampTicket_UnLockActiveProp"
+    ],
+    "tags": [
+      "SPD 4",
+      "Drops: CampTicket_UnLockActiveProp"
+    ],
+    "icon": "BossC004_StoneGolem"
+  },
+  {
+    "slug": "frost-colossus",
+    "name": "Frost Colossus",
+    "badge": "Boss",
+    "subtitle": "HP 8112 · ATK 42 · DEF 0 · Poise 100",
+    "summary": "In the frozen cave beneath Castle Hill, a large number of Ice Spirits are gathering. They appear to have been magically controlled and altered by humans. Though dangerous and frenzied, these Ice Spirits seem to be guarding something deep within the caverns. It would seem that we have found the treasure that the Ice Spirits were guarding: a crystal protected by extremely powerful magic. We ultimately failed to break through the magical barrier surrounding the crystal, and in this deepest room, advanced Treasure Hunters were also subjected to the ferocious attacks from the Ice Spirits...",
+    "filterGroup": "Endgame / Final Boss",
+    "sources": [
+      "CampTicket_UnLockActiveProp"
+    ],
+    "tags": [
+      "SPD 4",
+      "Drops: CampTicket_UnLockActiveProp"
+    ],
+    "icon": "BossC002_IceGolemP1"
+  },
+  {
+    "slug": "wandering-knight",
+    "name": "Wandering Knight",
+    "badge": "Boss",
+    "subtitle": "HP 7200 · ATK 45 · DEF 0 · Poise 90",
+    "summary": "Atop a tower in the Black Castle, a knight clad in heavy armor sits astride a warhorse, gazing down at the bridge. This formidable knight was mutated by demonic magic and exudes a suffocating aura of evil. The knight forbids anyone from entering the castle, and the moment the Treasure Hunters set foot on the bridge, they become the target of the knight's expulsion. \"Leave...\" The Treasure Hunters—halted in their tracks by this initial encounter—seem to hear the knight whisper these words over and over again.",
+    "filterGroup": "Mid-to-Late Boss",
+    "sources": [
+      "Global / Event Encounter"
+    ],
+    "tags": [
+      "SPD 1.5"
+    ],
+    "icon": "BossD001_KnightP1"
+  },
+  {
+    "slug": "wandering-knight-2",
+    "name": "Wandering Knight",
+    "badge": "Boss",
+    "subtitle": "HP 8184 · ATK 45 · DEF 0 · Poise 80",
+    "summary": "Atop a tower in the Black Castle, a knight clad in heavy armor sits astride a warhorse, gazing down at the bridge. This formidable knight was mutated by demonic magic and exudes a suffocating aura of evil. The knight forbids anyone from entering the castle, and the moment the Treasure Hunters set foot on the bridge, they become the target of the knight's expulsion. \"Leave...\" The Treasure Hunters—halted in their tracks by this initial encounter—seem to hear the knight whisper these words over and over again.",
+    "filterGroup": "Endgame / Final Boss",
+    "sources": [
+      "CampTicket_UnLockActiveProp",
+      "SoulFlower"
+    ],
+    "tags": [
+      "SPD 1.5",
+      "Drops: CampTicket_UnLockActiveProp, SoulFlower"
+    ],
+    "icon": "BossD001_KnightP2"
+  },
+  {
+    "slug": "the-captain",
+    "name": "The Captain",
+    "badge": "Boss",
+    "subtitle": "HP 6120 · ATK 40 · DEF 0 · Poise 90",
+    "summary": "The Captain was once an experienced desert helmsman. With a more imposing physique than that of any other Lizardmen, the Captain quickly rose to become the leader of its tribe whereupon it commanded their roaming desert gunboats. However, after being afflicted with a mutation from the Black Castle, the Lizardmen lost their gunboats, and the Captain became a crazed and fearsome monster.",
+    "filterGroup": "Mid-to-Late Boss",
+    "sources": [
+      "CampTicket_UnLockActiveProp"
+    ],
+    "tags": [
+      "SPD 3.7",
+      "Drops: CampTicket_UnLockActiveProp"
+    ],
+    "icon": "BossB006_Captain"
+  },
+  {
+    "slug": "frenzy-fishoid-shaman",
+    "name": "Frenzy Fishoid Shaman",
+    "badge": "Boss",
+    "subtitle": "HP 5400 · ATK 40 · DEF 0 · Poise 90",
+    "summary": "Fishoid tribes typically choose to live in seclusion deep in swamps and have no fondness for conflict. However, the Fishoid tribe of Mudfish Swamp is currently in a peculiar state of frenzy. Through communication with the last rational Fishoid sages, we learned that their Shaman suddenly became violently insane. Shortly after, almost all of the other tribe members sank into the same inexplicable state of frenzy and aggression.",
+    "filterGroup": "Mid-to-Late Boss",
+    "sources": [
+      "CampTicket_UnLockActiveProp"
+    ],
+    "tags": [
+      "SPD 4",
+      "Drops: CampTicket_UnLockActiveProp"
+    ],
+    "icon": "BossB009_Shaman"
+  },
+  {
+    "slug": "giant-huntspider-queen",
+    "name": "Giant Huntspider Queen",
+    "badge": "Boss",
+    "subtitle": "HP 5400 · ATK 40 · DEF 0 · Poise 90",
+    "summary": "Huntspiders are among the most dangerous large-scale monsters in Riyado. They usually inhabit trees and ambush prey using venom, spider silk, and their massive claws. The adult Huntspider Matriarchs are particularly enormous in size, and they continuously lay eggs that hatch into Spiderlings to assist them in hunting.",
+    "filterGroup": "Mid-to-Late Boss",
+    "sources": [
+      "CampTicket_UnLockActiveProp"
+    ],
+    "tags": [
+      "SPD 4",
+      "Drops: CampTicket_UnLockActiveProp"
+    ],
+    "icon": "BossB008_QueenSpider"
+  },
+  {
+    "slug": "the-demon-lord-of-destruction",
+    "name": "The Demon Lord of Destruction",
+    "badge": "Boss",
+    "subtitle": "HP 8000 · ATK 43 · DEF 0 · Poise 80",
+    "summary": "The Demon Lord of Destruction",
+    "filterGroup": "Endgame / Final Boss",
+    "sources": [
+      "Global / Event Encounter"
+    ],
+    "tags": [
+      "SPD 2.8"
+    ],
+    "icon": "BossE001_SebastianP1"
+  },
+  {
+    "slug": "the-demon-lord-of-destruction-2",
+    "name": "The Demon Lord of Destruction",
+    "badge": "Boss",
+    "subtitle": "HP 11200 · ATK 45 · DEF 0 · Poise 100",
+    "summary": "The Demon Lord of Destruction",
+    "filterGroup": "Endgame / Final Boss",
+    "sources": [
+      "CampTicket_UnLockActiveProp",
+      "SoulFlower",
+      "Weapon"
+    ],
+    "tags": [
+      "SPD 4",
+      "Drops: CampTicket_UnLockActiveProp, SoulFlower, Weapon"
+    ]
+  },
+  {
+    "slug": "warden",
+    "name": "Warden",
+    "badge": "Boss",
+    "subtitle": "HP 11900 · ATK 40 · DEF 0 · Poise 100",
+    "summary": "Within the dungeons of the Black Castle lie numerous retrofitted Riyado magical machines, as well as various dangerous test subjects imprisoned and controlled by these machines. Among them, the colossal mechanical soldier dubbed the Warden by Treasure Hunters is the most powerful entity. Its equipment does not seem to be designed for combat, but rather retrofitted for capturing and dismembering large creatures.",
+    "filterGroup": "Endgame / Final Boss",
+    "sources": [
+      "CampTicket_UnLockActiveProp",
+      "SoulFlower"
+    ],
+    "tags": [
+      "SPD 3",
+      "Drops: CampTicket_UnLockActiveProp, SoulFlower"
+    ],
+    "icon": "BossD004_Warden"
+  },
+  {
+    "slug": "angry-thunder-spirit",
+    "name": "Angry Thunder Spirit",
+    "badge": "Boss",
+    "subtitle": "HP 6600 · ATK 40 · DEF 0 · Poise 14",
+    "summary": "Elemental spirits are magical beings born from high concentrations of elemental energy. They possess a certain level of intelligence and often assist humans in dangerous situations. In some areas, where magical energy flows converge, more powerful elemental spirits are often born. Some elemental spirits may even manifest in physical form but in the Crystal Mountains, the Treasure Hunters Guild has discovered traces of such powerful Thunder Spirits. However, this particular spirit appears to be unfriendly…",
+    "filterGroup": "Mid-to-Late Boss",
+    "sources": [
+      "CampTicket_UnLockActiveProp"
+    ],
+    "tags": [
+      "SPD 4.5",
+      "Drops: CampTicket_UnLockActiveProp"
+    ],
+    "icon": "BossC005_ThunderSpirit"
+  },
+  {
+    "slug": "forest-guardian",
+    "name": "Forest Guardian",
+    "badge": "Boss",
+    "subtitle": "HP 4080 · ATK 38 · DEF 0 · Poise 90",
+    "summary": "The Wood Spirits often dwell in ancient forest groves where they serve as guardians against those who seek to harm the forest’s ecology. The origin of these peculiar magical creatures remains a mystery. Some scholars in Riyado speculate that Wood Spirits might have been summoned by ancient Woodland Elves as forest protectors, while others believe they may have arisen naturally. They often thrive in forests with strong flows of magical energy, making them susceptible to corruption by malevolent forces. The powerful Wood Spirit in the Black Forest is one such creature that has been corrupted by evil and transformed from a noble protector into a rampaging force.",
+    "filterGroup": "Mid-to-Late Boss",
+    "sources": [
+      "CampTicket_UnLockActiveProp"
+    ],
+    "tags": [
+      "SPD 3.8",
+      "Drops: CampTicket_UnLockActiveProp"
+    ],
+    "icon": "BossA002_WoodKnight"
+  },
+  {
+    "slug": "mad-gardener-3",
+    "name": "Mad Gardener",
+    "badge": "Boss",
+    "subtitle": "HP 2000 · ATK 35 · DEF 0 · Poise 68",
+    "summary": "In the Black Forest, there roams a powerful mutated creature. It appears to be a human transformed by potent demonic forces, and judging by its fighting style, it was once a skilled warrior. Known as the Mad Gardener by the Treasure Hunters Guild due to the pair of huge garden shears it wields as a weapon and the mutated plants in its backpack. If you encounter the Mad Gardener while adventuring in the Black Forest, be cautious when it combines its two blades into one. It is often the last move Treasure Hunters see.",
+    "filterGroup": "Early / Phase Boss",
+    "sources": [
+      "Global / Event Encounter"
+    ],
+    "tags": [
+      "SPD 2.5"
+    ],
+    "icon": "BossA001_Gardener"
+  },
+  {
+    "slug": "mad-gardener-4",
+    "name": "Mad Gardener",
+    "badge": "Boss",
+    "subtitle": "HP 2000 · ATK 35 · DEF 0 · Poise 70",
+    "summary": "In the Black Forest, there roams a powerful mutated creature. It appears to be a human transformed by potent demonic forces, and judging by its fighting style, it was once a skilled warrior. Known as the Mad Gardener by the Treasure Hunters Guild due to the pair of huge garden shears it wields as a weapon and the mutated plants in its backpack. If you encounter the Mad Gardener while adventuring in the Black Forest, be cautious when it combines its two blades into one. It is often the last move Treasure Hunters see.",
+    "filterGroup": "Early / Phase Boss",
+    "sources": [
+      "CampTicket_UnLockActiveProp"
+    ],
+    "tags": [
+      "SPD 2.5",
+      "Drops: CampTicket_UnLockActiveProp"
+    ],
+    "icon": "BossA001_GardenerP2"
+  },
+  {
+    "slug": "goblin-champion-2",
+    "name": "Goblin Champion",
+    "badge": "Boss",
+    "subtitle": "HP 3600 · ATK 40 · DEF 0 · Poise 70",
+    "summary": "The Goblin Legion was formed by Goblins who were corrupted by demonic forces during the invasion of Harwood Castle. In the years since the invasion, the influence of demonic power accumulated within these green-skinned Goblin tribes, resulting in various mutations. One year, a remarkably strong baby was born in the Goblin Legion. At birth, he broke his father's wooden bow in half, showing signs of a natural-born warrior. In just a few short years, this strong Goblin had grown taller than even the burliest brutes and quickly rose to prominence in the Legion's gladiatorial arena, becoming the undisputed champion. As time passed, the Goblin Champion continued to grow larger, now capable of dismantling wooden war chariots with his bare hands. Due to his abnormal size, the Goblin King—for whom the chariots were a source of pride—greatly feared this warrior and constantly sought reasons to keep him at a distance. And so, he dispatched the Goblin Champion to lead a squad into the forests on the border of Riyado…",
+    "filterGroup": "Mid-to-Late Boss",
+    "sources": [
+      "CampTicket_UnLockActiveProp"
+    ],
+    "tags": [
+      "SPD 3",
+      "Drops: CampTicket_UnLockActiveProp"
+    ],
+    "icon": "BossA003_GiantGoblin"
+  },
+  {
+    "slug": "behemoth-2",
+    "name": "Behemoth",
+    "badge": "Boss",
+    "subtitle": "HP 4800 · ATK 42 · DEF 0 · Poise 100",
+    "summary": "In the ruins of the Border Mountain's teleportation array, there is a relatively well-preserved enormous magic crystal core belonging to the largest and most powerful guardian Golem from the past. Although its original body has long since turned to dust, it can still form a huge body using other stones in the ruins and attack anyone deemed a threat. Perhaps due to the passage of time or other influences, this powerful Golem seems to have developed a degree of self-awareness. It's evident that it takes great satisfaction in its colossal and robust body.",
+    "filterGroup": "Mid-to-Late Boss",
+    "sources": [
+      "CampTicket_UnLockActiveProp"
+    ],
+    "tags": [
+      "SPD 4",
+      "Drops: CampTicket_UnLockActiveProp"
+    ],
+    "icon": "BossC004_StoneGolem"
+  },
+  {
+    "slug": "unstable-demon-armor",
+    "name": "Unstable Demon Armor",
+    "badge": "Boss",
+    "subtitle": "HP 1800 · ATK 40 · DEF 0 · Poise 50",
+    "summary": "Unstable Demon Armor",
+    "filterGroup": "Early / Phase Boss",
+    "sources": [
+      "CampTicket_UnLockActiveProp"
+    ],
+    "tags": [
+      "SPD 1.5",
+      "Drops: CampTicket_UnLockActiveProp"
+    ],
+    "icon": "MonD004_DemonArmorP1"
+  },
+  {
+    "slug": "phantom-of-the-lost-swordsman-3",
+    "name": "Phantom of the Lost Swordsman",
+    "badge": "Boss",
+    "subtitle": "HP 3100 · ATK 30 · DEF 0 · Poise 26",
+    "summary": "In a subzero cavern beneath Castle Hill, our advanced expedition team discovered a large number of peculiar man-made magical devices. It seems this place was once a site of some kind of magical experimentation. During their initial exploration, the Treasure Hunters accidentally triggered a dangerous Phantom Lantern. This lantern was filled with vitriol and unstable magical power, and the Phantom within it began to rampage and attack everything within its reach. This Phantom is undeniably unique. It appears to be an incomplete product of a magical experiment and displays unheard of offensive techniques. If you encounter it during your adventure, do not attempt to tame this Phantom.",
+    "filterGroup": "Early / Phase Boss",
+    "sources": [
+      "Global / Event Encounter"
+    ],
+    "tags": [
+      "SPD 3.5"
+    ],
+    "icon": "BossC003_PhantomSamurai"
+  },
+  {
+    "slug": "phantom-of-the-lost-swordsman-4",
+    "name": "Phantom of the Lost Swordsman",
+    "badge": "Boss",
+    "subtitle": "HP 3400 · ATK 30 · DEF 0 · Poise 20",
+    "summary": "In a subzero cavern beneath Castle Hill, our advanced expedition team discovered a large number of peculiar man-made magical devices. It seems this place was once a site of some kind of magical experimentation. During their initial exploration, the Treasure Hunters accidentally triggered a dangerous Phantom Lantern. This lantern was filled with vitriol and unstable magical power, and the Phantom within it began to rampage and attack everything within its reach. This Phantom is undeniably unique. It appears to be an incomplete product of a magical experiment and displays unheard of offensive techniques. If you encounter it during your adventure, do not attempt to tame this Phantom.",
+    "filterGroup": "Early / Phase Boss",
+    "sources": [
+      "CampTicket_UnLockActiveProp"
+    ],
+    "tags": [
+      "SPD 3.5",
+      "Drops: CampTicket_UnLockActiveProp"
+    ],
+    "icon": "BossC003_PhantomSamurai"
+  },
+  {
+    "slug": "frost-colossus-2",
+    "name": "Frost Colossus",
+    "badge": "Boss",
+    "subtitle": "HP 7254 · ATK 42 · DEF 0 · Poise 100",
+    "summary": "In the frozen cave beneath Castle Hill, a large number of Ice Spirits are gathering. They appear to have been magically controlled and altered by humans. Though dangerous and frenzied, these Ice Spirits seem to be guarding something deep within the caverns. It would seem that we have found the treasure that the Ice Spirits were guarding: a crystal protected by extremely powerful magic. We ultimately failed to break through the magical barrier surrounding the crystal, and in this deepest room, advanced Treasure Hunters were also subjected to the ferocious attacks from the Ice Spirits...",
+    "filterGroup": "Mid-to-Late Boss",
+    "sources": [
+      "CampTicket_UnLockActiveProp"
+    ],
+    "tags": [
+      "SPD 4",
+      "Drops: CampTicket_UnLockActiveProp"
+    ],
+    "icon": "BossC002_IceGolemP1"
+  },
+  {
+    "slug": "wandering-knight-3",
+    "name": "Wandering Knight",
+    "badge": "Boss",
+    "subtitle": "HP 6000 · ATK 45 · DEF 0 · Poise 90",
+    "summary": "Atop a tower in the Black Castle, a knight clad in heavy armor sits astride a warhorse, gazing down at the bridge. This formidable knight was mutated by demonic magic and exudes a suffocating aura of evil. The knight forbids anyone from entering the castle, and the moment the Treasure Hunters set foot on the bridge, they become the target of the knight's expulsion. \"Leave...\" The Treasure Hunters—halted in their tracks by this initial encounter—seem to hear the knight whisper these words over and over again.",
+    "filterGroup": "Mid-to-Late Boss",
+    "sources": [
+      "Global / Event Encounter"
+    ],
+    "tags": [
+      "SPD 1.5"
+    ],
+    "icon": "BossD001_KnightP1"
+  },
+  {
+    "slug": "wandering-knight-4",
+    "name": "Wandering Knight",
+    "badge": "Boss",
+    "subtitle": "HP 7440 · ATK 45 · DEF 0 · Poise 80",
+    "summary": "Atop a tower in the Black Castle, a knight clad in heavy armor sits astride a warhorse, gazing down at the bridge. This formidable knight was mutated by demonic magic and exudes a suffocating aura of evil. The knight forbids anyone from entering the castle, and the moment the Treasure Hunters set foot on the bridge, they become the target of the knight's expulsion. \"Leave...\" The Treasure Hunters—halted in their tracks by this initial encounter—seem to hear the knight whisper these words over and over again.",
+    "filterGroup": "Mid-to-Late Boss",
+    "sources": [
+      "CampTicket_UnLockActiveProp",
+      "SoulFlower"
+    ],
+    "tags": [
+      "SPD 1.5",
+      "Drops: CampTicket_UnLockActiveProp, SoulFlower"
+    ],
+    "icon": "BossD001_KnightP2"
+  },
+  {
+    "slug": "ghost-of-the-knight",
+    "name": "Ghost of the Knight",
+    "badge": "Boss",
+    "subtitle": "HP 5000 · ATK 20 · DEF 0 · Poise 100",
+    "summary": "Ghost of the Knight",
+    "filterGroup": "Mid-to-Late Boss",
+    "sources": [
+      "CampTicket_UnLockActiveProp"
+    ],
+    "tags": [
+      "SPD 1.2",
+      "Drops: CampTicket_UnLockActiveProp"
+    ]
+  },
+  {
+    "slug": "the-captain-2",
+    "name": "The Captain",
+    "badge": "Boss",
+    "subtitle": "HP 4600 · ATK 40 · DEF 0 · Poise 90",
+    "summary": "The Captain was once an experienced desert helmsman. With a more imposing physique than that of any other Lizardmen, the Captain quickly rose to become the leader of its tribe whereupon it commanded their roaming desert gunboats. However, after being afflicted with a mutation from the Black Castle, the Lizardmen lost their gunboats, and the Captain became a crazed and fearsome monster.",
+    "filterGroup": "Mid-to-Late Boss",
+    "sources": [
+      "CampTicket_UnLockActiveProp"
+    ],
+    "tags": [
+      "SPD 3.7",
+      "Drops: CampTicket_UnLockActiveProp"
+    ],
+    "icon": "BossB006_Captain"
+  },
+  {
+    "slug": "a-mysterious-shadow",
+    "name": "A Mysterious Shadow",
+    "badge": "Boss",
+    "subtitle": "HP 5000 · ATK 31 · DEF 0 · Poise 100",
+    "summary": "In a hidden laboratory deep within the Black Castle's dungeon, highly unstable dark magic energy seems to occasionally manifest the past into tangible entities. It is impossible to discern the true identity and history of this mysterious mage shadow, who was born from chaotic energy that draws upon the collective memories of Ethereals.",
+    "filterGroup": "Mid-to-Late Boss",
+    "sources": [
+      "Global / Event Encounter"
+    ],
+    "tags": [
+      "SPD 3.5"
+    ],
+    "icon": "BossD003_MageShadow"
+  },
+  {
+    "slug": "a-mysterious-shadow-2",
+    "name": "A Mysterious Shadow",
+    "badge": "Boss",
+    "subtitle": "HP 6500 · ATK 31 · DEF 0 · Poise 100",
+    "summary": "In a hidden laboratory deep within the Black Castle's dungeon, highly unstable dark magic energy seems to occasionally manifest the past into tangible entities. It is impossible to discern the true identity and history of this mysterious mage shadow, who was born from chaotic energy that draws upon the collective memories of Ethereals.",
+    "filterGroup": "Mid-to-Late Boss",
+    "sources": [
+      "CampTicket_UnLockActiveProp",
+      "SoulFlower"
+    ],
+    "tags": [
+      "SPD 3.5",
+      "Drops: CampTicket_UnLockActiveProp, SoulFlower"
+    ],
+    "icon": "BossD003_MageShadow"
+  },
+  {
+    "slug": "a-mysterious-shadow-3",
+    "name": "A Mysterious Shadow",
+    "badge": "Boss",
+    "subtitle": "HP 7500 · ATK 31 · DEF 0 · Poise 100",
+    "summary": "In a hidden laboratory deep within the Black Castle's dungeon, highly unstable dark magic energy seems to occasionally manifest the past into tangible entities. It is impossible to discern the true identity and history of this mysterious mage shadow, who was born from chaotic energy that draws upon the collective memories of Ethereals.",
+    "filterGroup": "Mid-to-Late Boss",
+    "sources": [
+      "CampTicket_UnLockActiveProp",
+      "SoulFlower"
+    ],
+    "tags": [
+      "SPD 3.5",
+      "Drops: CampTicket_UnLockActiveProp, SoulFlower"
+    ],
+    "icon": "BossD003_MageShadow"
+  },
+  {
+    "slug": "a-mysterious-shadow-4",
+    "name": "A Mysterious Shadow",
+    "badge": "Boss",
+    "subtitle": "HP 6000 · ATK 31 · DEF 0 · Poise 100",
+    "summary": "In a hidden laboratory deep within the Black Castle's dungeon, highly unstable dark magic energy seems to occasionally manifest the past into tangible entities. It is impossible to discern the true identity and history of this mysterious mage shadow, who was born from chaotic energy that draws upon the collective memories of Ethereals.",
+    "filterGroup": "Mid-to-Late Boss",
+    "sources": [
+      "Global / Event Encounter"
+    ],
+    "tags": [
+      "SPD 3.5"
+    ],
+    "icon": "BossD003_MageShadow"
+  },
+  {
+    "slug": "lord-bear",
+    "name": "Lord Bear",
+    "badge": "Boss",
+    "subtitle": "HP 3840 · ATK 42 · DEF 0 · Poise 90",
+    "summary": "One of the Nightmare Maid's puppets.",
+    "filterGroup": "Mid-to-Late Boss",
+    "sources": [
+      "Global / Event Encounter"
+    ],
+    "tags": [
+      "SPD 3.5"
+    ],
+    "icon": "BossD002_Maid"
+  },
+  {
+    "slug": "lord-bear-2",
+    "name": "Lord Bear",
+    "badge": "Boss",
+    "subtitle": "HP 4500 · ATK 42 · DEF 0 · Poise 90",
+    "summary": "One of the Nightmare Maid's puppets.",
+    "filterGroup": "Mid-to-Late Boss",
+    "sources": [
+      "Global / Event Encounter"
+    ],
+    "tags": [
+      "SPD 3.5"
+    ],
+    "icon": "BossD002_Maid"
+  },
+  {
+    "slug": "sir-leopard",
+    "name": "Sir Leopard",
+    "badge": "Boss",
+    "subtitle": "HP 3720 · ATK 42 · DEF 0 · Poise 60",
+    "summary": "One of the Nightmare Maid's puppets.",
+    "filterGroup": "Mid-to-Late Boss",
+    "sources": [
+      "Global / Event Encounter"
+    ],
+    "tags": [
+      "SPD 3.5"
+    ],
+    "icon": "BossD002_Maid"
+  },
+  {
+    "slug": "sir-leopard-2",
+    "name": "Sir Leopard",
+    "badge": "Boss",
+    "subtitle": "HP 4440 · ATK 42 · DEF 0 · Poise 60",
+    "summary": "One of the Nightmare Maid's puppets.",
+    "filterGroup": "Mid-to-Late Boss",
+    "sources": [
+      "Global / Event Encounter"
+    ],
+    "tags": [
+      "SPD 3.5"
+    ],
+    "icon": "BossD002_Maid"
+  },
+  {
+    "slug": "nightmare-maid",
+    "name": "Nightmare Maid",
+    "badge": "Boss",
+    "subtitle": "HP 99999 · ATK 42 · DEF 0 · Poise 100",
+    "summary": "As the exploration proceeds deeper, formidable new enemies have emerged within the Black Castle. The Nightmare Maid seems to have manifested following the opening of the castle gates. Much like the enigmatic Wandering Knight, her true identity remains shrouded in mystery. Treasure Hunters who have crossed paths with her consistently report that, while she outwardly appears to be manipulating puppets using the bizarre creature clutched in her hand, the creature itself may be the monster's true form. Indeed, the Maid's own body could be just another puppet for the eldritch horror.",
+    "filterGroup": "Endgame / Final Boss",
+    "sources": [
+      "Global / Event Encounter"
+    ],
+    "tags": [
+      "SPD 3.5"
+    ],
+    "icon": "BossD002_Maid"
+  },
+  {
+    "slug": "nightmare-maid-2",
+    "name": "Nightmare Maid",
+    "badge": "Boss",
+    "subtitle": "HP 99999 · ATK 42 · DEF 0 · Poise 100",
+    "summary": "As the exploration proceeds deeper, formidable new enemies have emerged within the Black Castle. The Nightmare Maid seems to have manifested following the opening of the castle gates. Much like the enigmatic Wandering Knight, her true identity remains shrouded in mystery. Treasure Hunters who have crossed paths with her consistently report that, while she outwardly appears to be manipulating puppets using the bizarre creature clutched in her hand, the creature itself may be the monster's true form. Indeed, the Maid's own body could be just another puppet for the eldritch horror.",
+    "filterGroup": "Endgame / Final Boss",
+    "sources": [
+      "Global / Event Encounter"
+    ],
+    "tags": [
+      "SPD 3.5"
+    ],
+    "icon": "BossD002_Maid"
+  },
+  {
+    "slug": "nightmare-maid-3",
+    "name": "Nightmare Maid",
+    "badge": "Boss",
+    "subtitle": "HP 7860 · ATK 42 · DEF 0 · Poise 100",
+    "summary": "As the exploration proceeds deeper, formidable new enemies have emerged within the Black Castle. The Nightmare Maid seems to have manifested following the opening of the castle gates. Much like the enigmatic Wandering Knight, her true identity remains shrouded in mystery. Treasure Hunters who have crossed paths with her consistently report that, while she outwardly appears to be manipulating puppets using the bizarre creature clutched in her hand, the creature itself may be the monster's true form. Indeed, the Maid's own body could be just another puppet for the eldritch horror.",
+    "filterGroup": "Mid-to-Late Boss",
+    "sources": [
+      "CampTicket_UnLockActiveProp",
+      "SoulFlower"
+    ],
+    "tags": [
+      "SPD 3.5",
+      "Drops: CampTicket_UnLockActiveProp, SoulFlower"
+    ],
+    "icon": "BossD002_Maid"
+  },
+  {
+    "slug": "nightmare-maid-4",
+    "name": "Nightmare Maid",
+    "badge": "Boss",
+    "subtitle": "HP 8880 · ATK 42 · DEF 0 · Poise 100",
+    "summary": "As the exploration proceeds deeper, formidable new enemies have emerged within the Black Castle. The Nightmare Maid seems to have manifested following the opening of the castle gates. Much like the enigmatic Wandering Knight, her true identity remains shrouded in mystery. Treasure Hunters who have crossed paths with her consistently report that, while she outwardly appears to be manipulating puppets using the bizarre creature clutched in her hand, the creature itself may be the monster's true form. Indeed, the Maid's own body could be just another puppet for the eldritch horror.",
+    "filterGroup": "Endgame / Final Boss",
+    "sources": [
+      "CampTicket_UnLockActiveProp",
+      "SoulFlower"
+    ],
+    "tags": [
+      "SPD 3.5",
+      "Drops: CampTicket_UnLockActiveProp, SoulFlower"
+    ],
+    "icon": "BossD002_Maid"
+  },
+  {
+    "slug": "frenzy-fishoid-shaman-2",
+    "name": "Frenzy Fishoid Shaman",
+    "badge": "Boss",
+    "subtitle": "HP 4500 · ATK 38 · DEF 0 · Poise 90",
+    "summary": "Fishoid tribes typically choose to live in seclusion deep in swamps and have no fondness for conflict. However, the Fishoid tribe of Mudfish Swamp is currently in a peculiar state of frenzy. Through communication with the last rational Fishoid sages, we learned that their Shaman suddenly became violently insane. Shortly after, almost all of the other tribe members sank into the same inexplicable state of frenzy and aggression.",
+    "filterGroup": "Mid-to-Late Boss",
+    "sources": [
+      "CampTicket_UnLockActiveProp"
+    ],
+    "tags": [
+      "SPD 4",
+      "Drops: CampTicket_UnLockActiveProp"
+    ],
+    "icon": "BossB009_Shaman"
+  },
+  {
+    "slug": "giant-huntspider-queen-2",
+    "name": "Giant Huntspider Queen",
+    "badge": "Boss",
+    "subtitle": "HP 4500 · ATK 38 · DEF 0 · Poise 90",
+    "summary": "Huntspiders are among the most dangerous large-scale monsters in Riyado. They usually inhabit trees and ambush prey using venom, spider silk, and their massive claws. The adult Huntspider Matriarchs are particularly enormous in size, and they continuously lay eggs that hatch into Spiderlings to assist them in hunting.",
+    "filterGroup": "Mid-to-Late Boss",
+    "sources": [
+      "CampTicket_UnLockActiveProp"
+    ],
+    "tags": [
+      "SPD 4",
+      "Drops: CampTicket_UnLockActiveProp"
+    ],
+    "icon": "BossB008_QueenSpider"
+  },
+  {
+    "slug": "the-demon-lord-of-destruction-3",
+    "name": "The Demon Lord of Destruction",
+    "badge": "Boss",
+    "subtitle": "HP 6200 · ATK 43 · DEF 0 · Poise 80",
+    "summary": "The Demon Lord of Destruction",
+    "filterGroup": "Mid-to-Late Boss",
+    "sources": [
+      "Global / Event Encounter"
+    ],
+    "tags": [
+      "SPD 2.8"
+    ],
+    "icon": "BossE001_SebastianP1"
+  },
+  {
+    "slug": "the-demon-lord-of-destruction-4",
+    "name": "The Demon Lord of Destruction",
+    "badge": "Boss",
+    "subtitle": "HP 9500 · ATK 45 · DEF 0 · Poise 100",
+    "summary": "The Demon Lord of Destruction",
+    "filterGroup": "Endgame / Final Boss",
+    "sources": [
+      "CampTicket_UnLockActiveProp",
+      "SoulFlower"
+    ],
+    "tags": [
+      "SPD 4",
+      "Drops: CampTicket_UnLockActiveProp, SoulFlower"
+    ]
+  },
+  {
+    "slug": "warden-2",
+    "name": "Warden",
+    "badge": "Boss",
+    "subtitle": "HP 9775 · ATK 40 · DEF 0 · Poise 100",
+    "summary": "Within the dungeons of the Black Castle lie numerous retrofitted Riyado magical machines, as well as various dangerous test subjects imprisoned and controlled by these machines. Among them, the colossal mechanical soldier dubbed the Warden by Treasure Hunters is the most powerful entity. Its equipment does not seem to be designed for combat, but rather retrofitted for capturing and dismembering large creatures.",
+    "filterGroup": "Endgame / Final Boss",
+    "sources": [
+      "CampTicket_UnLockActiveProp",
+      "SoulFlower"
+    ],
+    "tags": [
+      "SPD 3",
+      "Drops: CampTicket_UnLockActiveProp, SoulFlower"
+    ],
+    "icon": "BossD004_Warden"
+  },
+  {
+    "slug": "angry-thunder-spirit-2",
+    "name": "Angry Thunder Spirit",
+    "badge": "Boss",
+    "subtitle": "HP 4583 · ATK 40 · DEF 0 · Poise 14",
+    "summary": "Elemental spirits are magical beings born from high concentrations of elemental energy. They possess a certain level of intelligence and often assist humans in dangerous situations. In some areas, where magical energy flows converge, more powerful elemental spirits are often born. Some elemental spirits may even manifest in physical form but in the Crystal Mountains, the Treasure Hunters Guild has discovered traces of such powerful Thunder Spirits. However, this particular spirit appears to be unfriendly…",
+    "filterGroup": "Mid-to-Late Boss",
+    "sources": [
+      "CampTicket_UnLockActiveProp"
+    ],
+    "tags": [
+      "SPD 4.5",
+      "Drops: CampTicket_UnLockActiveProp"
+    ],
+    "icon": "BossC005_ThunderSpirit"
+  },
+  {
+    "slug": "forest-guardian-2",
+    "name": "Forest Guardian",
+    "badge": "Boss",
+    "subtitle": "HP 3400 · ATK 38 · DEF 0 · Poise 90",
+    "summary": "The Wood Spirits often dwell in ancient forest groves where they serve as guardians against those who seek to harm the forest’s ecology. The origin of these peculiar magical creatures remains a mystery. Some scholars in Riyado speculate that Wood Spirits might have been summoned by ancient Woodland Elves as forest protectors, while others believe they may have arisen naturally. They often thrive in forests with strong flows of magical energy, making them susceptible to corruption by malevolent forces. The powerful Wood Spirit in the Black Forest is one such creature that has been corrupted by evil and transformed from a noble protector into a rampaging force.",
+    "filterGroup": "Early / Phase Boss",
+    "sources": [
+      "CampTicket_UnLockActiveProp"
+    ],
+    "tags": [
+      "SPD 3.8",
+      "Drops: CampTicket_UnLockActiveProp"
+    ],
+    "icon": "BossA002_WoodKnight"
+  }
+]

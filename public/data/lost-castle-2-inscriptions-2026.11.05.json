@@ -1,0 +1,353 @@
+[
+  {
+    "slug": "treasure-hunter-s-spirit",
+    "name": "Treasure Hunter's Spirit",
+    "badge": "Bow",
+    "subtitle": "Bow Soul Inscription",
+    "summary": "Combat techniques familiar to guild Treasure Hunters can be further enhanced through Soul Inscription.",
+    "filterGroup": "Bow",
+    "tags": [
+      "Bow",
+      "Soul Inscription"
+    ],
+    "icon": "InscriptionItem_Relic_Bow_002"
+  },
+  {
+    "slug": "strong-arm-archer-s-relic",
+    "name": "Strong Arm Archer's Relic",
+    "badge": "Bow",
+    "subtitle": "Bow Soul Inscription",
+    "summary": "A relic that contains the battle memories of a powerful archer. In the Ethereal Dream, it can engrave the hero's combat skills onto a willing soul.",
+    "filterGroup": "Bow",
+    "tags": [
+      "Bow",
+      "Soul Inscription"
+    ],
+    "icon": "InscriptionItem_Relic_Bow_001"
+  },
+  {
+    "slug": "thundering-ranger-s-relic",
+    "name": "Thundering Ranger's Relic",
+    "badge": "Bow",
+    "subtitle": "Bow Soul Inscription",
+    "summary": "A relic that contains the battle memories of a legendary ranger. In the Ethereal Dream, it can engrave the hero's combat skills onto a willing soul.",
+    "filterGroup": "Bow",
+    "tags": [
+      "Bow",
+      "Soul Inscription"
+    ],
+    "icon": "InscriptionItem_Relic_Bow_002"
+  },
+  {
+    "slug": "treasure-hunter-s-spirit-2",
+    "name": "Treasure Hunter's Spirit",
+    "badge": "Dual Blades",
+    "subtitle": "Dual Blades Soul Inscription",
+    "summary": "Combat techniques familiar to guild Treasure Hunters can be further enhanced through Soul Inscription.",
+    "filterGroup": "Dual Blades",
+    "tags": [
+      "Dual Blades",
+      "Soul Inscription"
+    ],
+    "icon": "InscriptionItem_Relic_DB_002"
+  },
+  {
+    "slug": "blade-warrior-s-relic",
+    "name": "Blade Warrior's Relic",
+    "badge": "Dual Blades",
+    "subtitle": "Dual Blades Soul Inscription",
+    "summary": "A relic that contains the battle memories of a powerful archer. In the Ethereal Dream, it can engrave the hero's combat skills onto a willing soul.",
+    "filterGroup": "Dual Blades",
+    "tags": [
+      "Dual Blades",
+      "Soul Inscription"
+    ],
+    "icon": "InscriptionItem_Relic_DB_001"
+  },
+  {
+    "slug": "blade-dancer-s-relic",
+    "name": "Blade Dancer's Relic",
+    "badge": "Dual Blades",
+    "subtitle": "Dual Blades Soul Inscription",
+    "summary": "A relic that contains the battle memories of a mysterious dual-blade dancer. In the Ethereal Dream, it can engrave the hero's combat skills onto a willing soul.",
+    "filterGroup": "Dual Blades",
+    "tags": [
+      "Dual Blades",
+      "Soul Inscription"
+    ],
+    "icon": "InscriptionItem_Relic_DB_002"
+  },
+  {
+    "slug": "treasure-hunter-s-spirit-3",
+    "name": "Treasure Hunter's Spirit",
+    "badge": "Fist & Drill",
+    "subtitle": "Fist & Drill Soul Inscription",
+    "summary": "Combat techniques familiar to guild Treasure Hunters can be further enhanced through Soul Inscription.",
+    "filterGroup": "Fist & Drill",
+    "tags": [
+      "Fist & Drill",
+      "Soul Inscription"
+    ],
+    "icon": "InscriptionItem_Relic_FD_002"
+  },
+  {
+    "slug": "cannon-fighter-s-relic",
+    "name": "Cannon Fighter's Relic",
+    "badge": "Fist & Drill",
+    "subtitle": "Fist & Drill Soul Inscription",
+    "summary": "A relic that contains the battle memories of a passionate turbo lance hero. In the Ethereal Dream, it can engrave the hero's combat skills onto a willing soul.",
+    "filterGroup": "Fist & Drill",
+    "tags": [
+      "Fist & Drill",
+      "Soul Inscription"
+    ],
+    "icon": "InscriptionItem_Relic_FD_001"
+  },
+  {
+    "slug": "volcano-warrior-s-relic",
+    "name": "Volcano Warrior's Relic",
+    "badge": "Fist & Drill",
+    "subtitle": "Fist & Drill Soul Inscription",
+    "summary": "A relic that contains the battle memories of an artillery master. In the Ethereal Dream, it can engrave the hero's combat skills onto a willing soul.",
+    "filterGroup": "Fist & Drill",
+    "tags": [
+      "Fist & Drill",
+      "Soul Inscription"
+    ],
+    "icon": "InscriptionItem_Relic_FD_002"
+  },
+  {
+    "slug": "treasure-hunter-s-spirit-4",
+    "name": "Treasure Hunter's Spirit",
+    "badge": "Gun",
+    "subtitle": "Gun Soul Inscription",
+    "summary": "Combat techniques familiar to guild Treasure Hunters can be further enhanced through Soul Inscription.",
+    "filterGroup": "Gun",
+    "tags": [
+      "Gun",
+      "Soul Inscription"
+    ],
+    "icon": "InscriptionItem_Relic_Gun_002"
+  },
+  {
+    "slug": "lucky-hunter-s-relic",
+    "name": "Lucky Hunter's Relic",
+    "badge": "Gun",
+    "subtitle": "Gun Soul Inscription",
+    "summary": "A relic that contains the battle memories of a legendary bounty hunter. In the Ethereal Dream, it can engrave the hero's combat skills onto a willing soul.",
+    "filterGroup": "Gun",
+    "tags": [
+      "Gun",
+      "Soul Inscription"
+    ],
+    "icon": "InscriptionItem_Relic_Gun_001"
+  },
+  {
+    "slug": "special-gunner-s-relic",
+    "name": "Special Gunner's Relic",
+    "badge": "Gun",
+    "subtitle": "Gun Soul Inscription",
+    "summary": "A relic that contains the battle memories of a legendary musketeer. In the Ethereal Dream, it can engrave the hero's combat skills onto a willing soul.",
+    "filterGroup": "Gun",
+    "tags": [
+      "Gun",
+      "Soul Inscription"
+    ],
+    "icon": "InscriptionItem_Relic_Gun_002"
+  },
+  {
+    "slug": "treasure-hunter-s-spirit-5",
+    "name": "Treasure Hunter's Spirit",
+    "badge": "Katana",
+    "subtitle": "Katana Soul Inscription",
+    "summary": "Combat techniques familiar to guild Treasure Hunters can be further enhanced through Soul Inscription.",
+    "filterGroup": "Katana",
+    "tags": [
+      "Katana",
+      "Soul Inscription"
+    ],
+    "icon": "InscriptionItem_Relic_PL_001"
+  },
+  {
+    "slug": "sword-master-s-relic",
+    "name": "Sword Master's Relic",
+    "badge": "Katana",
+    "subtitle": "Katana Soul Inscription",
+    "summary": "A relic that contains the battle memories of a legendary wandering swordsman. In the Ethereal Dream, it can engrave the hero's combat skills onto a willing soul.",
+    "filterGroup": "Katana",
+    "tags": [
+      "Katana",
+      "Soul Inscription"
+    ],
+    "icon": "InscriptionItem_Relic_KA_001"
+  },
+  {
+    "slug": "vagabond-s-relic",
+    "name": "Vagabond's Relic",
+    "badge": "Katana",
+    "subtitle": "Katana Soul Inscription",
+    "summary": "A relic that contains the battle memories of a mysterious wandering duelist. In the Ethereal Dream, it can engrave the hero's combat skills onto a willing soul.",
+    "filterGroup": "Katana",
+    "tags": [
+      "Katana",
+      "Soul Inscription"
+    ],
+    "icon": "InscriptionItem_Relic_KA_002"
+  },
+  {
+    "slug": "treasure-hunter-s-spirit-6",
+    "name": "Treasure Hunter's Spirit",
+    "badge": "Phantom Lantern",
+    "subtitle": "Phantom Lantern Soul Inscription",
+    "summary": "Combat techniques familiar to guild Treasure Hunters can be further enhanced through Soul Inscription.",
+    "filterGroup": "Phantom Lantern",
+    "tags": [
+      "Phantom Lantern",
+      "Soul Inscription"
+    ],
+    "icon": "InscriptionItem_Relic_PL_002"
+  },
+  {
+    "slug": "dark-flame-walker-s-relic",
+    "name": "Dark Flame Walker's Relic",
+    "badge": "Phantom Lantern",
+    "subtitle": "Phantom Lantern Soul Inscription",
+    "summary": "A relic that contains the battle memories of a Phantom adept at enhancing and supporting allies. In the Ethereal Dream, it can engrave the hero's combat skills onto a willing soul.",
+    "filterGroup": "Phantom Lantern",
+    "tags": [
+      "Phantom Lantern",
+      "Soul Inscription"
+    ],
+    "icon": "InscriptionItem_Relic_PL_001"
+  },
+  {
+    "slug": "shadow-stepper-s-relic",
+    "name": "Shadow Stepper's Relic",
+    "badge": "Phantom Lantern",
+    "subtitle": "Phantom Lantern Soul Inscription",
+    "summary": "A relic that contains the battle memories of a mysterious warrior who can merge with a Phantom to fight together. In the Ethereal Dream, it can engrave the hero's combat skills onto a willing soul.",
+    "filterGroup": "Phantom Lantern",
+    "tags": [
+      "Phantom Lantern",
+      "Soul Inscription"
+    ],
+    "icon": "InscriptionItem_Relic_PL_002"
+  },
+  {
+    "slug": "treasure-hunter-s-spirit-7",
+    "name": "Treasure Hunter's Spirit",
+    "badge": "Single-Handed",
+    "subtitle": "Single-Handed Soul Inscription",
+    "summary": "Combat techniques familiar to Treasure Hunters can be further enhanced through Soul Inscription.",
+    "filterGroup": "Single-Handed",
+    "tags": [
+      "Single-Handed",
+      "Soul Inscription"
+    ],
+    "icon": "InscriptionItem_Relic_SHW_002"
+  },
+  {
+    "slug": "avenger-warrior-s-relic",
+    "name": "Avenger Warrior's Relic",
+    "badge": "Single-Handed",
+    "subtitle": "Single-Handed Soul Inscription",
+    "summary": "A relic that contains the battle memories of a shield-bearing hero. In the Ethereal Dream, it can engrave the hero's combat skills onto a willing soul.",
+    "filterGroup": "Single-Handed",
+    "tags": [
+      "Single-Handed",
+      "Soul Inscription"
+    ],
+    "icon": "InscriptionItem_Relic_SHW_001"
+  },
+  {
+    "slug": "fearless-warrior-s-relic",
+    "name": "Fearless Warrior's Relic",
+    "badge": "Single-Handed",
+    "subtitle": "Single-Handed Soul Inscription",
+    "summary": "A relic that contains the battle memories of a fearless warrior. In the Ethereal Dream, it can engrave the hero's combat skills onto a willing soul.",
+    "filterGroup": "Single-Handed",
+    "tags": [
+      "Single-Handed",
+      "Soul Inscription"
+    ],
+    "icon": "InscriptionItem_Relic_SHW_002"
+  },
+  {
+    "slug": "treasure-hunter-s-spirit-8",
+    "name": "Treasure Hunter's Spirit",
+    "badge": "Staff",
+    "subtitle": "Staff Soul Inscription",
+    "summary": "Combat techniques familiar to guild Treasure Hunters can be further enhanced through Soul Inscription.",
+    "filterGroup": "Staff",
+    "tags": [
+      "Staff",
+      "Soul Inscription"
+    ],
+    "icon": "InscriptionItem_Relic_Staff_002"
+  },
+  {
+    "slug": "arcane-master-s-relic",
+    "name": "Arcane Master's Relic",
+    "badge": "Staff",
+    "subtitle": "Staff Soul Inscription",
+    "summary": "A relic that contains the battle memories of a renowned arcanist. In the Ethereal Dream, it can engrave the hero's combat skills onto a willing soul.",
+    "filterGroup": "Staff",
+    "tags": [
+      "Staff",
+      "Soul Inscription"
+    ],
+    "icon": "InscriptionItem_Relic_Staff_001"
+  },
+  {
+    "slug": "ethereal-mage-s-relic",
+    "name": "Ethereal Mage's Relic",
+    "badge": "Staff",
+    "subtitle": "Staff Soul Inscription",
+    "summary": "A relic that contains the battle memories of a mysterious mage. In the Ethereal Dream, it can engrave the hero's combat skills onto a willing soul.",
+    "filterGroup": "Staff",
+    "tags": [
+      "Staff",
+      "Soul Inscription"
+    ],
+    "icon": "InscriptionItem_Relic_Staff_002"
+  },
+  {
+    "slug": "treasure-hunter-s-spirit-9",
+    "name": "Treasure Hunter's Spirit",
+    "badge": "Two-Handed",
+    "subtitle": "Two-Handed Soul Inscription",
+    "summary": "Combat techniques familiar to Treasure Hunters can be further enhanced through Soul Inscription.",
+    "filterGroup": "Two-Handed",
+    "tags": [
+      "Two-Handed",
+      "Soul Inscription"
+    ],
+    "icon": "InscriptionItem_Relic_THW_002"
+  },
+  {
+    "slug": "furious-warrior-s-relic",
+    "name": "Furious Warrior's Relic",
+    "badge": "Two-Handed",
+    "subtitle": "Two-Handed Soul Inscription",
+    "summary": "A relic that contains the battle memories of a heavy weapon master. In the Ethereal Dream, it can engrave the hero's combat skills onto a willing soul.",
+    "filterGroup": "Two-Handed",
+    "tags": [
+      "Two-Handed",
+      "Soul Inscription"
+    ],
+    "icon": "InscriptionItem_Relic_THW_001"
+  },
+  {
+    "slug": "ironbone-brute-s-relic",
+    "name": "Ironbone Brute's Relic",
+    "badge": "Two-Handed",
+    "subtitle": "Two-Handed Soul Inscription",
+    "summary": "A relic that contains the battle memories of an unparalleled warrior. In the Ethereal Dream, it can engrave the hero's combat skills onto a willing soul.",
+    "filterGroup": "Two-Handed",
+    "tags": [
+      "Two-Handed",
+      "Soul Inscription"
+    ],
+    "icon": "InscriptionItem_Relic_THW_002"
+  }
+]

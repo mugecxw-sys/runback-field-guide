@@ -15,6 +15,17 @@ export type GameLibrary = {
 
 export const gameLibraries: GameLibrary[] = [
   {
+    slug: 'lost-castle-2',
+    title: 'Lost Castle 2',
+    type: 'Co-op action roguelite',
+    version: 'Data 2026.11.05',
+    description: 'Browse 2,769 weapons, armors, skills, perks, treasures, potions, bosses, monsters, and 10 source-backed guides.',
+    status: 'LIVE',
+    guideCount: 10,
+    categories: ['Weapons', 'Armors', 'Skills', 'Treasures', 'Bosses', 'Guides'],
+    sourceHref: 'https://store.steampowered.com/app/2445690/Lost_Castle_2/',
+  },
+  {
     slug: 'slotbound',
     title: 'Slotbound',
     type: 'Slot-machine roguelike autobattler',
@@ -136,17 +147,6 @@ export const gameLibraries: GameLibrary[] = [
     guideCount: 10,
     categories: ['Start', 'Tickets', 'Items', 'Minigames', 'Achievements', 'Strategy'],
     sourceHref: 'https://www.gamblewithyourfriends.wiki/gameplay/gamble-with-your-friends-minigames',
-  },
-  {
-    slug: 'lost-castle-2',
-    title: 'Lost Castle 2',
-    type: 'Co-op action roguelite',
-    version: 'Source-backed guides · September 2026',
-    description: 'Connect weapons, runes, treasures, inscriptions, and resonance into a build that survives depth.',
-    status: 'LIVE',
-    guideCount: 10,
-    categories: ['Start', 'Weapons', 'Runes', 'Resonance', 'Builds', 'Multiplayer'],
-    sourceHref: 'https://steamdb.info/patchnotes/23666497/',
   },
   {
     slug: 'risk-of-rain-2',

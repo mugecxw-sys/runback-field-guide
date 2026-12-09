@@ -1,0 +1,2965 @@
+[
+  {
+    "slug": "focused-shot",
+    "name": "Focused Shot",
+    "badge": "Bow",
+    "emblem": {
+      "top": "BO",
+      "bottom": "PERK"
+    },
+    "subtitle": "Slot 1/Slot 2/Slot 3/Slot 4 · Below Normal–Normal",
+    "summary": "Arrows fired by Spread Shot and Burst Shot +[Dynamic Value].",
+    "filterGroup": "Bow",
+    "sources": [
+      "Standard Perk"
+    ],
+    "tags": [
+      "Bow",
+      "Below Normal–Normal",
+      "Slot 1",
+      "Slot 2",
+      "Standard Perk"
+    ],
+    "actionHref": "/games/lost-castle-2/wiki/weapons?group=Bow",
+    "actionLabel": "Browse Bow Weapons"
+  },
+  {
+    "slug": "preparation",
+    "name": "Preparation",
+    "badge": "Bow",
+    "emblem": {
+      "top": "BO",
+      "bottom": "PERK"
+    },
+    "subtitle": "Slot 1/Slot 2/Slot 3/Slot 4 · Below Normal–Normal",
+    "summary": "Concentration Value accumulation speed +[Dynamic Value], and max Concentration Point +[Dynamic Value].",
+    "filterGroup": "Bow",
+    "sources": [
+      "Standard Perk"
+    ],
+    "tags": [
+      "Bow",
+      "Below Normal–Normal",
+      "Slot 1",
+      "Slot 2",
+      "Standard Perk"
+    ],
+    "actionHref": "/games/lost-castle-2/wiki/weapons?group=Bow",
+    "actionLabel": "Browse Bow Weapons"
+  },
+  {
+    "slug": "hunting-mark",
+    "name": "Hunting Mark",
+    "badge": "Bow",
+    "emblem": {
+      "top": "BO",
+      "bottom": "PERK"
+    },
+    "subtitle": "Slot 1/Slot 2/Slot 3/Slot 4 · Lowest–Normal",
+    "summary": "Charged Shot hits can summon a Falcon Attack [Dynamic Value] times, with a [Dynamic Value]s cooldown.",
+    "filterGroup": "Bow",
+    "sources": [
+      "Standard Perk"
+    ],
+    "tags": [
+      "Bow",
+      "Lowest–Normal",
+      "Slot 1",
+      "Slot 2",
+      "Standard Perk"
+    ],
+    "actionHref": "/games/lost-castle-2/wiki/weapons?group=Bow",
+    "actionLabel": "Browse Bow Weapons"
+  },
+  {
+    "slug": "lucky-mark",
+    "name": "Lucky Mark",
+    "badge": "Bow",
+    "emblem": {
+      "top": "BO",
+      "bottom": "PERK"
+    },
+    "subtitle": "Slot 1/Slot 2/Slot 3/Slot 4 · Lowest–Normal",
+    "summary": "[Dynamic Value] chance to summon a Falcon Attack on hit.",
+    "filterGroup": "Bow",
+    "sources": [
+      "Standard Perk"
+    ],
+    "tags": [
+      "Bow",
+      "Lowest–Normal",
+      "Slot 1",
+      "Slot 2",
+      "Standard Perk"
+    ],
+    "actionHref": "/games/lost-castle-2/wiki/weapons?group=Bow",
+    "actionLabel": "Browse Bow Weapons"
+  },
+  {
+    "slug": "melee-archery",
+    "name": "Melee Archery",
+    "badge": "Bow",
+    "emblem": {
+      "top": "BO",
+      "bottom": "PERK"
+    },
+    "subtitle": "Slot 1/Slot 2/Slot 3/Slot 4 · Lowest–Normal",
+    "summary": "All arrow damage +[Dynamic Value], but -[Dynamic Value] per meter flown.",
+    "filterGroup": "Bow",
+    "sources": [
+      "Standard Perk"
+    ],
+    "tags": [
+      "Bow",
+      "Lowest–Normal",
+      "Slot 1",
+      "Slot 2",
+      "Standard Perk"
+    ],
+    "actionHref": "/games/lost-castle-2/wiki/weapons?group=Bow",
+    "actionLabel": "Browse Bow Weapons"
+  },
+  {
+    "slug": "abundant-arrows",
+    "name": "Abundant Arrows",
+    "badge": "Bow",
+    "emblem": {
+      "top": "BO",
+      "bottom": "PERK"
+    },
+    "subtitle": "Slot 1/Slot 2/Slot 3/Slot 4 · Below Normal–Rare",
+    "summary": "Arrows fired by Fast Shoot and Charged Shot +[Dynamic Value].",
+    "filterGroup": "Bow",
+    "sources": [
+      "Standard Perk"
+    ],
+    "tags": [
+      "Bow",
+      "Below Normal–Rare",
+      "Slot 1",
+      "Slot 2",
+      "Standard Perk"
+    ],
+    "actionHref": "/games/lost-castle-2/wiki/weapons?group=Bow",
+    "actionLabel": "Browse Bow Weapons"
+  },
+  {
+    "slug": "multi-shot",
+    "name": "Multi-Shot",
+    "badge": "Bow",
+    "emblem": {
+      "top": "BO",
+      "bottom": "PERK"
+    },
+    "subtitle": "Slot 1/Slot 2/Slot 3/Slot 4 · Rare",
+    "summary": "Arrows fired by Fast Shoot and Charged Shot form a fan-shaped spread and +2 arrows.",
+    "filterGroup": "Bow",
+    "sources": [
+      "Unique Perk"
+    ],
+    "tags": [
+      "Bow",
+      "Rare",
+      "Slot 1",
+      "Slot 2",
+      "Unique Perk"
+    ],
+    "actionHref": "/games/lost-castle-2/wiki/weapons?group=Bow",
+    "actionLabel": "Browse Bow Weapons"
+  },
+  {
+    "slug": "eagle-s-strike",
+    "name": "Eagle's Strike",
+    "badge": "Bow",
+    "emblem": {
+      "top": "BO",
+      "bottom": "PERK"
+    },
+    "subtitle": "Slot 1/Slot 2/Slot 3/Slot 4 · Below Normal–Normal",
+    "summary": "Using Burst Shot in the air summons a Falcon Attack [Dynamic Value] times.",
+    "filterGroup": "Bow",
+    "sources": [
+      "Standard Perk"
+    ],
+    "tags": [
+      "Bow",
+      "Below Normal–Normal",
+      "Slot 1",
+      "Slot 2",
+      "Standard Perk"
+    ],
+    "actionHref": "/games/lost-castle-2/wiki/weapons?group=Bow",
+    "actionLabel": "Browse Bow Weapons"
+  },
+  {
+    "slug": "vengeance-mark",
+    "name": "Vengeance Mark",
+    "badge": "Bow",
+    "emblem": {
+      "top": "BO",
+      "bottom": "PERK"
+    },
+    "subtitle": "Slot 1/Slot 2/Slot 3/Slot 4 · Normal",
+    "summary": "Damage +[Dynamic Value] for the first [Dynamic Value] hits on targets struck by the Falcon Attack.",
+    "filterGroup": "Bow",
+    "sources": [
+      "Unique Perk"
+    ],
+    "tags": [
+      "Bow",
+      "Normal",
+      "Slot 1",
+      "Slot 2",
+      "Unique Perk"
+    ],
+    "actionHref": "/games/lost-castle-2/wiki/weapons?group=Bow",
+    "actionLabel": "Browse Bow Weapons"
+  },
+  {
+    "slug": "sniper-archery",
+    "name": "Sniper Archery",
+    "badge": "Bow",
+    "emblem": {
+      "top": "BO",
+      "bottom": "PERK"
+    },
+    "subtitle": "Slot 1/Slot 2/Slot 3/Slot 4 · Lowest–Normal",
+    "summary": "All arrows gain [Dynamic Value] damage per meter flown, up to a max increase of [Dynamic Value].",
+    "filterGroup": "Bow",
+    "sources": [
+      "Standard Perk"
+    ],
+    "tags": [
+      "Bow",
+      "Lowest–Normal",
+      "Slot 1",
+      "Slot 2",
+      "Standard Perk"
+    ],
+    "actionHref": "/games/lost-castle-2/wiki/weapons?group=Bow",
+    "actionLabel": "Browse Bow Weapons"
+  },
+  {
+    "slug": "deadly-strike",
+    "name": "Deadly Strike",
+    "badge": "Bow",
+    "emblem": {
+      "top": "BO",
+      "bottom": "PERK"
+    },
+    "subtitle": "Slot 1/Slot 2/Slot 3/Slot 4 · Below Normal–Legend",
+    "summary": "Fast Shoot's Combo Finale changes to Charged Shot.",
+    "filterGroup": "Bow",
+    "sources": [
+      "Unique Perk"
+    ],
+    "tags": [
+      "Bow",
+      "Below Normal–Legend",
+      "Slot 1",
+      "Slot 2",
+      "Unique Perk"
+    ],
+    "actionHref": "/games/lost-castle-2/wiki/weapons?group=Bow",
+    "actionLabel": "Browse Bow Weapons"
+  },
+  {
+    "slug": "combo-master",
+    "name": "Combo Master",
+    "badge": "Dual Blades",
+    "emblem": {
+      "top": "DU",
+      "bottom": "PERK"
+    },
+    "subtitle": "Slot 1/Slot 2/Slot 3 · Below Normal–Rare",
+    "summary": "Max Combo Points +[Dynamic Value].",
+    "filterGroup": "Dual Blades",
+    "sources": [
+      "Standard Perk"
+    ],
+    "tags": [
+      "Dual Blades",
+      "Below Normal–Rare",
+      "Slot 1",
+      "Slot 2",
+      "Standard Perk"
+    ],
+    "actionHref": "/games/lost-castle-2/wiki/weapons?group=Dual%20Blades",
+    "actionLabel": "Browse Dual Blades Weapons"
+  },
+  {
+    "slug": "swift-slash",
+    "name": "Swift Slash",
+    "badge": "Dual Blades",
+    "emblem": {
+      "top": "DU",
+      "bottom": "PERK"
+    },
+    "subtitle": "Slot 1/Slot 2/Slot 3/Slot 4 · Lowest–Normal",
+    "summary": "Gains more [Dynamic Value] Combo Accumulation from attacking.",
+    "filterGroup": "Dual Blades",
+    "sources": [
+      "Standard Perk"
+    ],
+    "tags": [
+      "Dual Blades",
+      "Lowest–Normal",
+      "Slot 1",
+      "Slot 2",
+      "Standard Perk"
+    ],
+    "actionHref": "/games/lost-castle-2/wiki/weapons?group=Dual%20Blades",
+    "actionLabel": "Browse Dual Blades Weapons"
+  },
+  {
+    "slug": "precision-strike",
+    "name": "Precision Strike",
+    "badge": "Dual Blades",
+    "emblem": {
+      "top": "DU",
+      "bottom": "PERK"
+    },
+    "subtitle": "Slot 1/Slot 2/Slot 3/Slot 4 · Lowest–Normal",
+    "summary": "Crit DMG +[Dynamic Value].",
+    "filterGroup": "Dual Blades",
+    "sources": [
+      "Standard Perk"
+    ],
+    "tags": [
+      "Dual Blades",
+      "Lowest–Normal",
+      "Slot 1",
+      "Slot 2",
+      "Standard Perk"
+    ],
+    "actionHref": "/games/lost-castle-2/wiki/weapons?group=Dual%20Blades",
+    "actionLabel": "Browse Dual Blades Weapons"
+  },
+  {
+    "slug": "wrist-flick",
+    "name": "Wrist Flick",
+    "badge": "Dual Blades",
+    "emblem": {
+      "top": "DU",
+      "bottom": "PERK"
+    },
+    "subtitle": "Slot 1/Slot 2/Slot 3/Slot 4 · Normal–Legend",
+    "summary": "When an attack hits and does not trigger a critical hit, perform another critical strike check.",
+    "filterGroup": "Dual Blades",
+    "sources": [
+      "Unique Perk"
+    ],
+    "tags": [
+      "Dual Blades",
+      "Normal–Legend",
+      "Slot 1",
+      "Slot 2",
+      "Unique Perk"
+    ],
+    "actionHref": "/games/lost-castle-2/wiki/weapons?group=Dual%20Blades",
+    "actionLabel": "Browse Dual Blades Weapons"
+  },
+  {
+    "slug": "finishing-blow",
+    "name": "Finishing Blow",
+    "badge": "Dual Blades",
+    "emblem": {
+      "top": "DU",
+      "bottom": "PERK"
+    },
+    "subtitle": "Slot 1/Slot 2/Slot 3/Slot 4 · Lowest–Normal",
+    "summary": "Finisher damage +[Dynamic Value].",
+    "filterGroup": "Dual Blades",
+    "sources": [
+      "Standard Perk"
+    ],
+    "tags": [
+      "Dual Blades",
+      "Lowest–Normal",
+      "Slot 1",
+      "Slot 2",
+      "Standard Perk"
+    ],
+    "actionHref": "/games/lost-castle-2/wiki/weapons?group=Dual%20Blades",
+    "actionLabel": "Browse Dual Blades Weapons"
+  },
+  {
+    "slug": "building-momentum",
+    "name": "Building Momentum",
+    "badge": "Dual Blades",
+    "emblem": {
+      "top": "DU",
+      "bottom": "PERK"
+    },
+    "subtitle": "Slot 1/Slot 2/Slot 3 · Below Normal–Rare",
+    "summary": "For every Combo Points, ATK +[Dynamic Value].",
+    "filterGroup": "Dual Blades",
+    "sources": [
+      "Standard Perk"
+    ],
+    "tags": [
+      "Dual Blades",
+      "Below Normal–Rare",
+      "Slot 1",
+      "Slot 2",
+      "Standard Perk"
+    ],
+    "actionHref": "/games/lost-castle-2/wiki/weapons?group=Dual%20Blades",
+    "actionLabel": "Browse Dual Blades Weapons"
+  },
+  {
+    "slug": "rising-anger",
+    "name": "Rising Anger",
+    "badge": "Dual Blades",
+    "emblem": {
+      "top": "DU",
+      "bottom": "PERK"
+    },
+    "subtitle": "Slot 1/Slot 2/Slot 3/Slot 4 · Below Normal–Rare",
+    "summary": "Gain [Dynamic Value] ATK per hit, max [Dynamic Value], lasts [Dynamic Value]s.",
+    "filterGroup": "Dual Blades",
+    "sources": [
+      "Standard Perk"
+    ],
+    "tags": [
+      "Dual Blades",
+      "Below Normal–Rare",
+      "Slot 1",
+      "Slot 2",
+      "Standard Perk"
+    ],
+    "actionHref": "/games/lost-castle-2/wiki/weapons?group=Dual%20Blades",
+    "actionLabel": "Browse Dual Blades Weapons"
+  },
+  {
+    "slug": "keen-reflexes",
+    "name": "Keen Reflexes",
+    "badge": "Dual Blades",
+    "emblem": {
+      "top": "DU",
+      "bottom": "PERK"
+    },
+    "subtitle": "Slot 1/Slot 2/Slot 3/Slot 4 · Below Normal–Rare",
+    "summary": "When any attack hits, [Dynamic Value]% chance to make the next Finisher have no Combo Points cost.",
+    "filterGroup": "Dual Blades",
+    "sources": [
+      "Standard Perk"
+    ],
+    "tags": [
+      "Dual Blades",
+      "Below Normal–Rare",
+      "Slot 1",
+      "Slot 2",
+      "Standard Perk"
+    ],
+    "actionHref": "/games/lost-castle-2/wiki/weapons?group=Dual%20Blades",
+    "actionLabel": "Browse Dual Blades Weapons"
+  },
+  {
+    "slug": "path-of-the-wanderer",
+    "name": "Path of the Wanderer",
+    "badge": "Dual Blades",
+    "emblem": {
+      "top": "DU",
+      "bottom": "PERK"
+    },
+    "subtitle": "Slot 2/Slot 3/Slot 4 · Lowest–Rare",
+    "summary": "When moving, gain Combo Accumulation, but Combo Accumulation will be cleared after getting hurt.",
+    "filterGroup": "Dual Blades",
+    "sources": [
+      "Standard Perk"
+    ],
+    "tags": [
+      "Dual Blades",
+      "Lowest–Rare",
+      "Slot 2",
+      "Slot 3",
+      "Standard Perk"
+    ],
+    "actionHref": "/games/lost-castle-2/wiki/weapons?group=Dual%20Blades",
+    "actionLabel": "Browse Dual Blades Weapons"
+  },
+  {
+    "slug": "shadow-of-truth",
+    "name": "Shadow of Truth",
+    "badge": "Dual Blades",
+    "emblem": {
+      "top": "DU",
+      "bottom": "PERK"
+    },
+    "subtitle": "Slot 1/Slot 2/Slot 3/Slot 4 · Rare–Legend",
+    "summary": "When consuming Combo Accumulation, gain <power name=Battle#Battle_DB_ShadowsHitTwice>, which creates a shadow that repeats your attacks.",
+    "filterGroup": "Dual Blades",
+    "sources": [
+      "Unique Perk"
+    ],
+    "tags": [
+      "Dual Blades",
+      "Rare–Legend",
+      "Slot 1",
+      "Slot 2",
+      "Unique Perk"
+    ],
+    "actionHref": "/games/lost-castle-2/wiki/weapons?group=Dual%20Blades",
+    "actionLabel": "Browse Dual Blades Weapons"
+  },
+  {
+    "slug": "blade-s-edge",
+    "name": "Blade's Edge",
+    "badge": "Dual Blades",
+    "emblem": {
+      "top": "DU",
+      "bottom": "PERK"
+    },
+    "subtitle": "Slot 1/Slot 2/Slot 3/Slot 4 · Lowest–Rare",
+    "summary": "For every Combo Points spent, recover [Dynamic Value] MP.",
+    "filterGroup": "Dual Blades",
+    "sources": [
+      "Standard Perk"
+    ],
+    "tags": [
+      "Dual Blades",
+      "Lowest–Rare",
+      "Slot 1",
+      "Slot 2",
+      "Standard Perk"
+    ],
+    "actionHref": "/games/lost-castle-2/wiki/weapons?group=Dual%20Blades",
+    "actionLabel": "Browse Dual Blades Weapons"
+  },
+  {
+    "slug": "artillery-drill",
+    "name": "Artillery Drill",
+    "badge": "Fist & Drill",
+    "emblem": {
+      "top": "FI",
+      "bottom": "PERK"
+    },
+    "subtitle": "Slot 1/Slot 2/Slot 3/Slot 4 · Lowest–Normal",
+    "summary": "Pressure-Release CannonIncreases ATK by [Dynamic Value] upon hitting an enemy, lasting for [Dynamic Value]s. Stackable up to [Dynamic Value] times.",
+    "filterGroup": "Fist & Drill",
+    "sources": [
+      "Standard Perk"
+    ],
+    "tags": [
+      "Fist & Drill",
+      "Lowest–Normal",
+      "Slot 1",
+      "Slot 2",
+      "Standard Perk"
+    ],
+    "actionHref": "/games/lost-castle-2/wiki/weapons?group=Fist%20&%20Drill",
+    "actionLabel": "Browse Fist & Drill Weapons"
+  },
+  {
+    "slug": "booster-gun",
+    "name": "Booster Gun",
+    "badge": "Fist & Drill",
+    "emblem": {
+      "top": "FI",
+      "bottom": "PERK"
+    },
+    "subtitle": "Slot 1/Slot 2/Slot 3 · Below Normal–Normal",
+    "summary": "Obtains [Dynamic Value] more Pressure Value from Light Attack.",
+    "filterGroup": "Fist & Drill",
+    "sources": [
+      "Standard Perk"
+    ],
+    "tags": [
+      "Fist & Drill",
+      "Below Normal–Normal",
+      "Slot 1",
+      "Slot 2",
+      "Standard Perk"
+    ],
+    "actionHref": "/games/lost-castle-2/wiki/weapons?group=Fist%20&%20Drill",
+    "actionLabel": "Browse Fist & Drill Weapons"
+  },
+  {
+    "slug": "huge-cannon",
+    "name": "Huge Cannon",
+    "badge": "Fist & Drill",
+    "emblem": {
+      "top": "FI",
+      "bottom": "PERK"
+    },
+    "subtitle": "Slot 1/Slot 2/Slot 3/Slot 4 · Lowest–Normal",
+    "summary": "Pressure-Release Cannon and the artillery weapon skill deal increased damage by [Dynamic Value].",
+    "filterGroup": "Fist & Drill",
+    "sources": [
+      "Standard Perk"
+    ],
+    "tags": [
+      "Fist & Drill",
+      "Lowest–Normal",
+      "Slot 1",
+      "Slot 2",
+      "Standard Perk"
+    ],
+    "actionHref": "/games/lost-castle-2/wiki/weapons?group=Fist%20&%20Drill",
+    "actionLabel": "Browse Fist & Drill Weapons"
+  },
+  {
+    "slug": "light-gun",
+    "name": "Light Gun",
+    "badge": "Fist & Drill",
+    "emblem": {
+      "top": "FI",
+      "bottom": "PERK"
+    },
+    "subtitle": "Slot 1/Slot 2/Slot 3 · Normal–Legend",
+    "summary": "You can move when performing All-Out Attack, and damage +[Dynamic Value].",
+    "filterGroup": "Fist & Drill",
+    "sources": [
+      "Unique Perk"
+    ],
+    "tags": [
+      "Fist & Drill",
+      "Normal–Legend",
+      "Slot 1",
+      "Slot 2",
+      "Unique Perk"
+    ],
+    "actionHref": "/games/lost-castle-2/wiki/weapons?group=Fist%20&%20Drill",
+    "actionLabel": "Browse Fist & Drill Weapons"
+  },
+  {
+    "slug": "turbo-modification",
+    "name": "Turbo Modification",
+    "badge": "Fist & Drill",
+    "emblem": {
+      "top": "FI",
+      "bottom": "PERK"
+    },
+    "subtitle": "Slot 1/Slot 2/Slot 3 · Below Normal–Normal",
+    "summary": "Converts [Dynamic Value] of the MP spent when using weapon skills into Pressure Value.",
+    "filterGroup": "Fist & Drill",
+    "sources": [
+      "Standard Perk"
+    ],
+    "tags": [
+      "Fist & Drill",
+      "Below Normal–Normal",
+      "Slot 1",
+      "Slot 2",
+      "Standard Perk"
+    ],
+    "actionHref": "/games/lost-castle-2/wiki/weapons?group=Fist%20&%20Drill",
+    "actionLabel": "Browse Fist & Drill Weapons"
+  },
+  {
+    "slug": "magic-turbo",
+    "name": "Magic Turbo",
+    "badge": "Fist & Drill",
+    "emblem": {
+      "top": "FI",
+      "bottom": "PERK"
+    },
+    "subtitle": "Slot 1/Slot 2/Slot 3 · Below Normal–Rare",
+    "summary": "While in Turbo Overload, using weapon skills converts [Dynamic Value] of MP cost into Pressure Value cost.",
+    "filterGroup": "Fist & Drill",
+    "sources": [
+      "Standard Perk"
+    ],
+    "tags": [
+      "Fist & Drill",
+      "Below Normal–Rare",
+      "Slot 1",
+      "Slot 2",
+      "Standard Perk"
+    ],
+    "actionHref": "/games/lost-castle-2/wiki/weapons?group=Fist%20&%20Drill",
+    "actionLabel": "Browse Fist & Drill Weapons"
+  },
+  {
+    "slug": "safety-switch",
+    "name": "Safety Switch",
+    "badge": "Fist & Drill",
+    "emblem": {
+      "top": "FI",
+      "bottom": "PERK"
+    },
+    "subtitle": "Slot 1/Slot 2/Slot 3 · Below Normal",
+    "summary": "No longer switches to Turbo Cooling after Turbo Overload ends.",
+    "filterGroup": "Fist & Drill",
+    "sources": [
+      "Standard Perk"
+    ],
+    "tags": [
+      "Fist & Drill",
+      "Below Normal",
+      "Slot 1",
+      "Slot 2",
+      "Standard Perk"
+    ],
+    "actionHref": "/games/lost-castle-2/wiki/weapons?group=Fist%20&%20Drill",
+    "actionLabel": "Browse Fist & Drill Weapons"
+  },
+  {
+    "slug": "pressure-converter",
+    "name": "Pressure Converter",
+    "badge": "Fist & Drill",
+    "emblem": {
+      "top": "FI",
+      "bottom": "PERK"
+    },
+    "subtitle": "Slot 1/Slot 2 · Lowest–Normal",
+    "summary": "While in Turbo Overload, ATK increases by [Dynamic Value].",
+    "filterGroup": "Fist & Drill",
+    "sources": [
+      "Standard Perk"
+    ],
+    "tags": [
+      "Fist & Drill",
+      "Lowest–Normal",
+      "Slot 1",
+      "Slot 2",
+      "Standard Perk"
+    ],
+    "actionHref": "/games/lost-castle-2/wiki/weapons?group=Fist%20&%20Drill",
+    "actionLabel": "Browse Fist & Drill Weapons"
+  },
+  {
+    "slug": "extreme-turbo",
+    "name": "Extreme Turbo",
+    "badge": "Fist & Drill",
+    "emblem": {
+      "top": "FI",
+      "bottom": "PERK"
+    },
+    "subtitle": "Slot 1/Slot 2/Slot 3/Slot 4 · Below Normal–Rare",
+    "summary": "At Turbo Overload, every [Dynamic Value] Pressure Value consumed will increase Pressure-Release Cannon damage by [Dynamic Value], up to a max of [Dynamic Value].",
+    "filterGroup": "Fist & Drill",
+    "sources": [
+      "Standard Perk"
+    ],
+    "tags": [
+      "Fist & Drill",
+      "Below Normal–Rare",
+      "Slot 1",
+      "Slot 2",
+      "Standard Perk"
+    ],
+    "actionHref": "/games/lost-castle-2/wiki/weapons?group=Fist%20&%20Drill",
+    "actionLabel": "Browse Fist & Drill Weapons"
+  },
+  {
+    "slug": "extreme-drill",
+    "name": "Extreme Drill",
+    "badge": "Fist & Drill",
+    "emblem": {
+      "top": "FI",
+      "bottom": "PERK"
+    },
+    "subtitle": "Slot 1/Slot 2/Slot 3/Slot 4 · Below Normal–Rare",
+    "summary": "At Turbo Overload, every [Dynamic Value] point consumed Pressure Value will increase Attack by [Dynamic Value], up to a max of [Dynamic Value].",
+    "filterGroup": "Fist & Drill",
+    "sources": [
+      "Standard Perk"
+    ],
+    "tags": [
+      "Fist & Drill",
+      "Below Normal–Rare",
+      "Slot 1",
+      "Slot 2",
+      "Standard Perk"
+    ],
+    "actionHref": "/games/lost-castle-2/wiki/weapons?group=Fist%20&%20Drill",
+    "actionLabel": "Browse Fist & Drill Weapons"
+  },
+  {
+    "slug": "perpetual-turbo",
+    "name": "Perpetual Turbo",
+    "badge": "Fist & Drill",
+    "emblem": {
+      "top": "FI",
+      "bottom": "PERK"
+    },
+    "subtitle": "Slot 1/Slot 2/Slot 3 · Lowest–Normal",
+    "summary": "Gain [Dynamic Value] Pressure Value per second.",
+    "filterGroup": "Fist & Drill",
+    "sources": [
+      "Standard Perk"
+    ],
+    "tags": [
+      "Fist & Drill",
+      "Lowest–Normal",
+      "Slot 1",
+      "Slot 2",
+      "Standard Perk"
+    ],
+    "actionHref": "/games/lost-castle-2/wiki/weapons?group=Fist%20&%20Drill",
+    "actionLabel": "Browse Fist & Drill Weapons"
+  },
+  {
+    "slug": "ricochet",
+    "name": "Ricochet",
+    "badge": "Gun",
+    "emblem": {
+      "top": "GU",
+      "bottom": "PERK"
+    },
+    "subtitle": "Slot 1/Slot 2/Slot 3/Slot 4 · Below Normal–Normal",
+    "summary": "Attack and Special Action have a [Dynamic Value] chance to bounce to other enemies after hitting an enemy.",
+    "filterGroup": "Gun",
+    "sources": [
+      "Standard Perk"
+    ],
+    "tags": [
+      "Gun",
+      "Below Normal–Normal",
+      "Slot 1",
+      "Slot 2",
+      "Standard Perk"
+    ],
+    "actionHref": "/games/lost-castle-2/wiki/weapons?group=Gun",
+    "actionLabel": "Browse Gun Weapons"
+  },
+  {
+    "slug": "elastic-ammunition",
+    "name": "Elastic Ammunition",
+    "badge": "Gun",
+    "emblem": {
+      "top": "GU",
+      "bottom": "PERK"
+    },
+    "subtitle": "Slot 1/Slot 2/Slot 3/Slot 4 · Rare",
+    "summary": "Special Action's projectiles bounce once on the ground.",
+    "filterGroup": "Gun",
+    "sources": [
+      "Unique Perk"
+    ],
+    "tags": [
+      "Gun",
+      "Rare",
+      "Slot 1",
+      "Slot 2",
+      "Unique Perk"
+    ],
+    "actionHref": "/games/lost-castle-2/wiki/weapons?group=Gun",
+    "actionLabel": "Browse Gun Weapons"
+  },
+  {
+    "slug": "micro-trigger",
+    "name": "Micro Trigger",
+    "badge": "Gun",
+    "emblem": {
+      "top": "GU",
+      "bottom": "PERK"
+    },
+    "subtitle": "Slot 1/Slot 2/Slot 3/Slot 4 · Below Normal–Rare",
+    "summary": "Dodge Attack quickly fires [Dynamic Value] Ammo(s).",
+    "filterGroup": "Gun",
+    "sources": [
+      "Standard Perk"
+    ],
+    "tags": [
+      "Gun",
+      "Below Normal–Rare",
+      "Slot 1",
+      "Slot 2",
+      "Standard Perk"
+    ],
+    "actionHref": "/games/lost-castle-2/wiki/weapons?group=Gun",
+    "actionLabel": "Browse Gun Weapons"
+  },
+  {
+    "slug": "quick-reload",
+    "name": "Quick Reload",
+    "badge": "Gun",
+    "emblem": {
+      "top": "GU",
+      "bottom": "PERK"
+    },
+    "subtitle": "Slot 1/Slot 2/Slot 3/Slot 4 · Lowest–Normal",
+    "summary": "Dodge restores an additional [Dynamic Value] Ammo(s).",
+    "filterGroup": "Gun",
+    "sources": [
+      "Standard Perk"
+    ],
+    "tags": [
+      "Gun",
+      "Lowest–Normal",
+      "Slot 1",
+      "Slot 2",
+      "Standard Perk"
+    ],
+    "actionHref": "/games/lost-castle-2/wiki/weapons?group=Gun",
+    "actionLabel": "Browse Gun Weapons"
+  },
+  {
+    "slug": "breakthrough-strike",
+    "name": "Breakthrough Strike",
+    "badge": "Gun",
+    "emblem": {
+      "top": "GU",
+      "bottom": "PERK"
+    },
+    "subtitle": "Slot 1/Slot 2/Slot 3/Slot 4 · Lowest–Normal",
+    "summary": "Ammo capacity -1, and damage +[Dynamic Value] when the first Ammo is consumed. Lasts for 1s.",
+    "filterGroup": "Gun",
+    "sources": [
+      "Standard Perk"
+    ],
+    "tags": [
+      "Gun",
+      "Lowest–Normal",
+      "Slot 1",
+      "Slot 2",
+      "Standard Perk"
+    ],
+    "actionHref": "/games/lost-castle-2/wiki/weapons?group=Gun",
+    "actionLabel": "Browse Gun Weapons"
+  },
+  {
+    "slug": "quick-charge",
+    "name": "Quick Charge",
+    "badge": "Gun",
+    "emblem": {
+      "top": "GU",
+      "bottom": "PERK"
+    },
+    "subtitle": "Slot 1/Slot 2/Slot 3/Slot 4 · Rare",
+    "summary": "Special Action no longer requires charging.",
+    "filterGroup": "Gun",
+    "sources": [
+      "Unique Perk"
+    ],
+    "tags": [
+      "Gun",
+      "Rare",
+      "Slot 1",
+      "Slot 2",
+      "Unique Perk"
+    ],
+    "actionHref": "/games/lost-castle-2/wiki/weapons?group=Gun",
+    "actionLabel": "Browse Gun Weapons"
+  },
+  {
+    "slug": "trump-card",
+    "name": "Trump Card",
+    "badge": "Gun",
+    "emblem": {
+      "top": "GU",
+      "bottom": "PERK"
+    },
+    "subtitle": "Slot 1/Slot 2/Slot 3/Slot 4 · Lowest–Normal",
+    "summary": "Ammo capacity -1, and damage increases by [Dynamic Value] when the last bullet is consumed, Lasts for 1s.",
+    "filterGroup": "Gun",
+    "sources": [
+      "Standard Perk"
+    ],
+    "tags": [
+      "Gun",
+      "Lowest–Normal",
+      "Slot 1",
+      "Slot 2",
+      "Standard Perk"
+    ],
+    "actionHref": "/games/lost-castle-2/wiki/weapons?group=Gun",
+    "actionLabel": "Browse Gun Weapons"
+  },
+  {
+    "slug": "high-heat-gunpowder",
+    "name": "High Heat Gunpowder",
+    "badge": "Gun",
+    "emblem": {
+      "top": "GU",
+      "bottom": "PERK"
+    },
+    "subtitle": "Slot 1/Slot 2/Slot 3/Slot 4 · Lowest–Below Normal",
+    "summary": "The amount of Heat gained from consuming Ammo +[Dynamic Value].",
+    "filterGroup": "Gun",
+    "sources": [
+      "Standard Perk"
+    ],
+    "tags": [
+      "Gun",
+      "Lowest–Below Normal",
+      "Slot 1",
+      "Slot 2",
+      "Standard Perk"
+    ],
+    "actionHref": "/games/lost-castle-2/wiki/weapons?group=Gun",
+    "actionLabel": "Browse Gun Weapons"
+  },
+  {
+    "slug": "thermal-amplification",
+    "name": "Thermal Amplification",
+    "badge": "Gun",
+    "emblem": {
+      "top": "GU",
+      "bottom": "PERK"
+    },
+    "subtitle": "Slot 1/Slot 2/Slot 3/Slot 4 · Lowest–Normal",
+    "summary": "Special Action damage increases by [Dynamic Value].",
+    "filterGroup": "Gun",
+    "sources": [
+      "Standard Perk"
+    ],
+    "tags": [
+      "Gun",
+      "Lowest–Normal",
+      "Slot 1",
+      "Slot 2",
+      "Standard Perk"
+    ],
+    "actionHref": "/games/lost-castle-2/wiki/weapons?group=Gun",
+    "actionLabel": "Browse Gun Weapons"
+  },
+  {
+    "slug": "assault-maneuver",
+    "name": "Assault Maneuver",
+    "badge": "Gun",
+    "emblem": {
+      "top": "GU",
+      "bottom": "PERK"
+    },
+    "subtitle": "Slot 1/Slot 2/Slot 3/Slot 4 · Lowest–Normal",
+    "summary": "Dodge increases ATK by [Dynamic Value] for [Dynamic Value]s and can knock small enemies away.",
+    "filterGroup": "Gun",
+    "sources": [
+      "Standard Perk"
+    ],
+    "tags": [
+      "Gun",
+      "Lowest–Normal",
+      "Slot 1",
+      "Slot 2",
+      "Standard Perk"
+    ],
+    "actionHref": "/games/lost-castle-2/wiki/weapons?group=Gun",
+    "actionLabel": "Browse Gun Weapons"
+  },
+  {
+    "slug": "thermal-accumulation",
+    "name": "Thermal Accumulation",
+    "badge": "Gun",
+    "emblem": {
+      "top": "GU",
+      "bottom": "PERK"
+    },
+    "subtitle": "Slot 1/Slot 2/Slot 3/Slot 4 · Rare",
+    "summary": "For every Ammo consumed, ATK +[Dynamic Value], up to [Dynamic Value]. Resets after reloading.",
+    "filterGroup": "Gun",
+    "sources": [
+      "Unique Perk"
+    ],
+    "tags": [
+      "Gun",
+      "Rare",
+      "Slot 1",
+      "Slot 2",
+      "Unique Perk"
+    ],
+    "actionHref": "/games/lost-castle-2/wiki/weapons?group=Gun",
+    "actionLabel": "Browse Gun Weapons"
+  },
+  {
+    "slug": "firepower-barrage",
+    "name": "Firepower Barrage",
+    "badge": "Gun",
+    "emblem": {
+      "top": "GU",
+      "bottom": "PERK"
+    },
+    "subtitle": "Slot 2/Slot 3/Slot 4 · Rare",
+    "summary": "Every time an enemy is hit, ATK +[Dynamic Value], up to [Dynamic Value], lasting for [Dynamic Value]s.",
+    "filterGroup": "Gun",
+    "sources": [
+      "Unique Perk"
+    ],
+    "tags": [
+      "Gun",
+      "Rare",
+      "Slot 2",
+      "Slot 3",
+      "Unique Perk"
+    ],
+    "actionHref": "/games/lost-castle-2/wiki/weapons?group=Gun",
+    "actionLabel": "Browse Gun Weapons"
+  },
+  {
+    "slug": "efficiency-optimization",
+    "name": "Efficiency Optimization",
+    "badge": "Gun",
+    "emblem": {
+      "top": "GU",
+      "bottom": "PERK"
+    },
+    "subtitle": "Slot 1/Slot 2/Slot 3/Slot 4 · Below Normal–Normal",
+    "summary": "The Heat consumed by Special Action -[Dynamic Value].",
+    "filterGroup": "Gun",
+    "sources": [
+      "Standard Perk"
+    ],
+    "tags": [
+      "Gun",
+      "Below Normal–Normal",
+      "Slot 1",
+      "Slot 2",
+      "Standard Perk"
+    ],
+    "actionHref": "/games/lost-castle-2/wiki/weapons?group=Gun",
+    "actionLabel": "Browse Gun Weapons"
+  },
+  {
+    "slug": "auto-reload",
+    "name": "Auto-Reload",
+    "badge": "Gun",
+    "emblem": {
+      "top": "GU",
+      "bottom": "PERK"
+    },
+    "subtitle": "Slot 1/Slot 2/Slot 3/Slot 4 · Lowest–Normal",
+    "summary": "Special Action restores [Dynamic Value] Ammo upon hitting an enemy.",
+    "filterGroup": "Gun",
+    "sources": [
+      "Standard Perk"
+    ],
+    "tags": [
+      "Gun",
+      "Lowest–Normal",
+      "Slot 1",
+      "Slot 2",
+      "Standard Perk"
+    ],
+    "actionHref": "/games/lost-castle-2/wiki/weapons?group=Gun",
+    "actionLabel": "Browse Gun Weapons"
+  },
+  {
+    "slug": "fishing-haul",
+    "name": "Fishing Haul",
+    "badge": "Gun",
+    "emblem": {
+      "top": "GU",
+      "bottom": "PERK"
+    },
+    "subtitle": "Slot 1/Slot 2/Slot 3/Slot 4 · Rare",
+    "summary": "Weapon Skill hits may drop , , or .",
+    "filterGroup": "Gun",
+    "sources": [
+      "Unique Perk",
+      "Exclusive Weapon Perk"
+    ],
+    "tags": [
+      "Gun",
+      "Rare",
+      "Slot 1",
+      "Slot 2",
+      "Unique Perk"
+    ],
+    "actionHref": "/games/lost-castle-2/wiki/weapons?group=Gun",
+    "actionLabel": "Browse Gun Weapons"
+  },
+  {
+    "slug": "magazine-expansion",
+    "name": "Magazine Expansion",
+    "badge": "Gun",
+    "emblem": {
+      "top": "GU",
+      "bottom": "PERK"
+    },
+    "subtitle": "Slot 1/Slot 2/Slot 3/Slot 4 · Lowest–Rare",
+    "summary": "Ammo capacity +[Dynamic Value].",
+    "filterGroup": "Gun",
+    "sources": [
+      "Standard Perk"
+    ],
+    "tags": [
+      "Gun",
+      "Lowest–Rare",
+      "Slot 1",
+      "Slot 2",
+      "Standard Perk"
+    ],
+    "actionHref": "/games/lost-castle-2/wiki/weapons?group=Gun",
+    "actionLabel": "Browse Gun Weapons"
+  },
+  {
+    "slug": "gas-vent",
+    "name": "Gas Vent",
+    "badge": "Gun",
+    "emblem": {
+      "top": "GU",
+      "bottom": "PERK"
+    },
+    "subtitle": "Slot 1/Slot 2/Slot 3/Slot 4 · Lowest–Normal",
+    "summary": "When using Weapon Skill, [Dynamic Value] of the consumed MP is converted into Heat.",
+    "filterGroup": "Gun",
+    "sources": [
+      "Standard Perk"
+    ],
+    "tags": [
+      "Gun",
+      "Lowest–Normal",
+      "Slot 1",
+      "Slot 2",
+      "Standard Perk"
+    ],
+    "actionHref": "/games/lost-castle-2/wiki/weapons?group=Gun",
+    "actionLabel": "Browse Gun Weapons"
+  },
+  {
+    "slug": "magical-return-spring",
+    "name": "Magical Return Spring",
+    "badge": "Gun",
+    "emblem": {
+      "top": "GU",
+      "bottom": "PERK"
+    },
+    "subtitle": "Slot 1/Slot 2/Slot 3/Slot 4 · Normal",
+    "summary": "Using Weapon Skill restores all Ammos.",
+    "filterGroup": "Gun",
+    "sources": [
+      "Unique Perk"
+    ],
+    "tags": [
+      "Gun",
+      "Normal",
+      "Slot 1",
+      "Slot 2",
+      "Unique Perk"
+    ],
+    "actionHref": "/games/lost-castle-2/wiki/weapons?group=Gun",
+    "actionLabel": "Browse Gun Weapons"
+  },
+  {
+    "slug": "gun-sheath-flash",
+    "name": "Gun-Sheath Flash",
+    "badge": "Katana",
+    "emblem": {
+      "top": "KA",
+      "bottom": "PERK"
+    },
+    "subtitle": "Slot 1/Slot 2/Slot 3/Slot 4 · Rare",
+    "summary": "Counter Flash damage scales with Skill PWR and grants an additional [Dynamic Value] points of Focus Gauge.",
+    "filterGroup": "Katana",
+    "sources": [
+      "Unique Perk",
+      "Exclusive Weapon Perk"
+    ],
+    "tags": [
+      "Katana",
+      "Rare",
+      "Slot 1",
+      "Slot 2",
+      "Unique Perk"
+    ],
+    "actionHref": "/games/lost-castle-2/wiki/weapons?group=Katana",
+    "actionLabel": "Browse Katana Weapons"
+  },
+  {
+    "slug": "focus",
+    "name": "Focus",
+    "badge": "Katana",
+    "emblem": {
+      "top": "KA",
+      "bottom": "PERK"
+    },
+    "subtitle": "Slot 1/Slot 2/Slot 3/Slot 4 · Lowest–Normal",
+    "summary": "Max Focus Point +[Dynamic Value].",
+    "filterGroup": "Katana",
+    "sources": [
+      "Standard Perk"
+    ],
+    "tags": [
+      "Katana",
+      "Lowest–Normal",
+      "Slot 1",
+      "Slot 2",
+      "Standard Perk"
+    ],
+    "actionHref": "/games/lost-castle-2/wiki/weapons?group=Katana",
+    "actionLabel": "Browse Katana Weapons"
+  },
+  {
+    "slug": "stormy-blade",
+    "name": "Stormy Blade",
+    "badge": "Katana",
+    "emblem": {
+      "top": "KA",
+      "bottom": "PERK"
+    },
+    "subtitle": "Slot 1/Slot 2/Slot 3/Slot 4 · Rare",
+    "summary": "Consuming Focus Point for Special Action also generates blade waves.",
+    "filterGroup": "Katana",
+    "sources": [
+      "Unique Perk"
+    ],
+    "tags": [
+      "Katana",
+      "Rare",
+      "Slot 1",
+      "Slot 2",
+      "Unique Perk"
+    ],
+    "actionHref": "/games/lost-castle-2/wiki/weapons?group=Katana",
+    "actionLabel": "Browse Katana Weapons"
+  },
+  {
+    "slug": "alertness",
+    "name": "Alertness",
+    "badge": "Katana",
+    "emblem": {
+      "top": "KA",
+      "bottom": "PERK"
+    },
+    "subtitle": "Slot 1/Slot 2/Slot 3/Slot 4 · Rare",
+    "summary": "After consuming [Dynamic Value] Focus Point within [Dynamic Value]s, gain [Dynamic Value] Shield, lasting for [Dynamic Value]s.",
+    "filterGroup": "Katana",
+    "sources": [
+      "Unique Perk"
+    ],
+    "tags": [
+      "Katana",
+      "Rare",
+      "Slot 1",
+      "Slot 2",
+      "Unique Perk"
+    ],
+    "actionHref": "/games/lost-castle-2/wiki/weapons?group=Katana",
+    "actionLabel": "Browse Katana Weapons"
+  },
+  {
+    "slug": "soar-flash",
+    "name": "Soar Flash",
+    "badge": "Katana",
+    "emblem": {
+      "top": "KA",
+      "bottom": "PERK"
+    },
+    "subtitle": "Slot 1/Slot 2/Slot 3/Slot 4 · Below Normal–Rare",
+    "summary": "Consuming Focus Point for (Thrust Derivation) Leaping Slash generates [Dynamic Value] additional attacks.",
+    "filterGroup": "Katana",
+    "sources": [
+      "Standard Perk"
+    ],
+    "tags": [
+      "Katana",
+      "Below Normal–Rare",
+      "Slot 1",
+      "Slot 2",
+      "Standard Perk"
+    ],
+    "actionHref": "/games/lost-castle-2/wiki/weapons?group=Katana",
+    "actionLabel": "Browse Katana Weapons"
+  },
+  {
+    "slug": "breathing-exercise",
+    "name": "Breathing Exercise",
+    "badge": "Katana",
+    "emblem": {
+      "top": "KA",
+      "bottom": "PERK"
+    },
+    "subtitle": "Slot 1/Slot 2/Slot 3/Slot 4 · Lowest–Normal",
+    "summary": "When HP is below [Dynamic Value], gain [Dynamic Value] Focus Gauge per second.",
+    "filterGroup": "Katana",
+    "sources": [
+      "Standard Perk"
+    ],
+    "tags": [
+      "Katana",
+      "Lowest–Normal",
+      "Slot 1",
+      "Slot 2",
+      "Standard Perk"
+    ],
+    "actionHref": "/games/lost-castle-2/wiki/weapons?group=Katana",
+    "actionLabel": "Browse Katana Weapons"
+  },
+  {
+    "slug": "sword-master",
+    "name": "Sword Master",
+    "badge": "Katana",
+    "emblem": {
+      "top": "KA",
+      "bottom": "PERK"
+    },
+    "subtitle": "Slot 1/Slot 2/Slot 3/Slot 4 · Below Normal–Normal",
+    "summary": "(Charge) Iai Slash damage +[Dynamic Value].",
+    "filterGroup": "Katana",
+    "sources": [
+      "Standard Perk"
+    ],
+    "tags": [
+      "Katana",
+      "Below Normal–Normal",
+      "Slot 1",
+      "Slot 2",
+      "Standard Perk"
+    ],
+    "actionHref": "/games/lost-castle-2/wiki/weapons?group=Katana",
+    "actionLabel": "Browse Katana Weapons"
+  },
+  {
+    "slug": "battle-will",
+    "name": "Battle Will",
+    "badge": "Katana",
+    "emblem": {
+      "top": "KA",
+      "bottom": "PERK"
+    },
+    "subtitle": "Slot 1/Slot 2/Slot 3/Slot 4 · Lowest–Normal",
+    "summary": "Hitting with Attack grants [Dynamic Value] extra Focus Gauge.",
+    "filterGroup": "Katana",
+    "sources": [
+      "Standard Perk"
+    ],
+    "tags": [
+      "Katana",
+      "Lowest–Normal",
+      "Slot 1",
+      "Slot 2",
+      "Standard Perk"
+    ],
+    "actionHref": "/games/lost-castle-2/wiki/weapons?group=Katana",
+    "actionLabel": "Browse Katana Weapons"
+  },
+  {
+    "slug": "rending",
+    "name": "Rending",
+    "badge": "Katana",
+    "emblem": {
+      "top": "KA",
+      "bottom": "PERK"
+    },
+    "subtitle": "Slot 1/Slot 2/Slot 3/Slot 4 · Below Normal–Normal",
+    "summary": "Attack has a [Dynamic Value] chance to deal an additional hit.",
+    "filterGroup": "Katana",
+    "sources": [
+      "Standard Perk"
+    ],
+    "tags": [
+      "Katana",
+      "Below Normal–Normal",
+      "Slot 1",
+      "Slot 2",
+      "Standard Perk"
+    ],
+    "actionHref": "/games/lost-castle-2/wiki/weapons?group=Katana",
+    "actionLabel": "Browse Katana Weapons"
+  },
+  {
+    "slug": "sharpness",
+    "name": "Sharpness",
+    "badge": "Katana",
+    "emblem": {
+      "top": "KA",
+      "bottom": "PERK"
+    },
+    "subtitle": "Slot 1/Slot 2/Slot 3/Slot 4 · Lowest–Normal",
+    "summary": "Attack damage +[Dynamic Value].",
+    "filterGroup": "Katana",
+    "sources": [
+      "Standard Perk"
+    ],
+    "tags": [
+      "Katana",
+      "Lowest–Normal",
+      "Slot 1",
+      "Slot 2",
+      "Standard Perk"
+    ],
+    "actionHref": "/games/lost-castle-2/wiki/weapons?group=Katana",
+    "actionLabel": "Browse Katana Weapons"
+  },
+  {
+    "slug": "fighting-stance",
+    "name": "Fighting Stance",
+    "badge": "Katana",
+    "emblem": {
+      "top": "KA",
+      "bottom": "PERK"
+    },
+    "subtitle": "Slot 1/Slot 2/Slot 3/Slot 4 · Lowest–Normal",
+    "summary": "After using Weapon Skill, ATK +[Dynamic Value] for [Dynamic Value]s.",
+    "filterGroup": "Katana",
+    "sources": [
+      "Standard Perk"
+    ],
+    "tags": [
+      "Katana",
+      "Lowest–Normal",
+      "Slot 1",
+      "Slot 2",
+      "Standard Perk"
+    ],
+    "actionHref": "/games/lost-castle-2/wiki/weapons?group=Katana",
+    "actionLabel": "Browse Katana Weapons"
+  },
+  {
+    "slug": "energy-drain",
+    "name": "Energy Drain",
+    "badge": "Katana",
+    "emblem": {
+      "top": "KA",
+      "bottom": "PERK"
+    },
+    "subtitle": "Slot 1/Slot 2/Slot 3/Slot 4 · Lowest–Normal",
+    "summary": "Hitting with Weapon Skill grants [Dynamic Value] extra Focus Gauge with a cooldown of [Dynamic Value]s.",
+    "filterGroup": "Katana",
+    "sources": [
+      "Standard Perk"
+    ],
+    "tags": [
+      "Katana",
+      "Lowest–Normal",
+      "Slot 1",
+      "Slot 2",
+      "Standard Perk"
+    ],
+    "actionHref": "/games/lost-castle-2/wiki/weapons?group=Katana",
+    "actionLabel": "Browse Katana Weapons"
+  },
+  {
+    "slug": "etherealization",
+    "name": "Etherealization",
+    "badge": "Phantom Lantern",
+    "emblem": {
+      "top": "PH",
+      "bottom": "PERK"
+    },
+    "subtitle": "Slot 1/Slot 2/Slot 3/Slot 4 · Rare",
+    "summary": "grants the player and Phantom super armor and reduces damage taken by [Dynamic Value], lasting for [Dynamic Value]s.",
+    "filterGroup": "Phantom Lantern",
+    "sources": [
+      "Unique Perk"
+    ],
+    "tags": [
+      "Phantom Lantern",
+      "Rare",
+      "Slot 1",
+      "Slot 2",
+      "Unique Perk"
+    ],
+    "actionHref": "/games/lost-castle-2/wiki/weapons?group=Phantom%20Lantern",
+    "actionLabel": "Browse Phantom Lantern Weapons"
+  },
+  {
+    "slug": "overload-amplification",
+    "name": "Overload Amplification",
+    "badge": "Phantom Lantern",
+    "emblem": {
+      "top": "PH",
+      "bottom": "PERK"
+    },
+    "subtitle": "Slot 1/Slot 2/Slot 3/Slot 4 · Lowest–Rare",
+    "summary": "When in Phantom Overload, damage dealt by Summoned Creature is increased by [Dynamic Value].",
+    "filterGroup": "Phantom Lantern",
+    "sources": [
+      "Standard Perk"
+    ],
+    "tags": [
+      "Phantom Lantern",
+      "Lowest–Rare",
+      "Slot 1",
+      "Slot 2",
+      "Standard Perk"
+    ],
+    "actionHref": "/games/lost-castle-2/wiki/weapons?group=Phantom%20Lantern",
+    "actionLabel": "Browse Phantom Lantern Weapons"
+  },
+  {
+    "slug": "energy-extraction",
+    "name": "Energy Extraction",
+    "badge": "Phantom Lantern",
+    "emblem": {
+      "top": "PH",
+      "bottom": "PERK"
+    },
+    "subtitle": "Slot 1/Slot 2/Slot 3/Slot 4 · Lowest–Normal",
+    "summary": "Attack gains an additional [Dynamic Value] Phantom Energy.",
+    "filterGroup": "Phantom Lantern",
+    "sources": [
+      "Standard Perk"
+    ],
+    "tags": [
+      "Phantom Lantern",
+      "Lowest–Normal",
+      "Slot 1",
+      "Slot 2",
+      "Standard Perk"
+    ],
+    "actionHref": "/games/lost-castle-2/wiki/weapons?group=Phantom%20Lantern",
+    "actionLabel": "Browse Phantom Lantern Weapons"
+  },
+  {
+    "slug": "recall-incentive",
+    "name": "Recall Incentive",
+    "badge": "Phantom Lantern",
+    "emblem": {
+      "top": "PH",
+      "bottom": "PERK"
+    },
+    "subtitle": "Slot 1/Slot 2/Slot 3/Slot 4 · Below Normal–Normal",
+    "summary": "Special Action damage +[Dynamic Value].",
+    "filterGroup": "Phantom Lantern",
+    "sources": [
+      "Standard Perk"
+    ],
+    "tags": [
+      "Phantom Lantern",
+      "Below Normal–Normal",
+      "Slot 1",
+      "Slot 2",
+      "Standard Perk"
+    ],
+    "actionHref": "/games/lost-castle-2/wiki/weapons?group=Phantom%20Lantern",
+    "actionLabel": "Browse Phantom Lantern Weapons"
+  },
+  {
+    "slug": "resilient-whip",
+    "name": "Resilient Whip",
+    "badge": "Phantom Lantern",
+    "emblem": {
+      "top": "PH",
+      "bottom": "PERK"
+    },
+    "subtitle": "Slot 1/Slot 2/Slot 3/Slot 4 · Lowest–Normal",
+    "summary": "Attack damage +[Dynamic Value].",
+    "filterGroup": "Phantom Lantern",
+    "sources": [
+      "Standard Perk"
+    ],
+    "tags": [
+      "Phantom Lantern",
+      "Lowest–Normal",
+      "Slot 1",
+      "Slot 2",
+      "Standard Perk"
+    ],
+    "actionHref": "/games/lost-castle-2/wiki/weapons?group=Phantom%20Lantern",
+    "actionLabel": "Browse Phantom Lantern Weapons"
+  },
+  {
+    "slug": "phantom-power",
+    "name": "Phantom Power",
+    "badge": "Phantom Lantern",
+    "emblem": {
+      "top": "PH",
+      "bottom": "PERK"
+    },
+    "subtitle": "Slot 1/Slot 2/Slot 3/Slot 4 · Below Normal–Rare",
+    "summary": "For every [Dynamic Value] Phantom Energy consumed, ATK increases by [Dynamic Value], up to [Dynamic Value]. This bonus resets when entering a new area.",
+    "filterGroup": "Phantom Lantern",
+    "sources": [
+      "Standard Perk"
+    ],
+    "tags": [
+      "Phantom Lantern",
+      "Below Normal–Rare",
+      "Slot 1",
+      "Slot 2",
+      "Standard Perk"
+    ],
+    "actionHref": "/games/lost-castle-2/wiki/weapons?group=Phantom%20Lantern",
+    "actionLabel": "Browse Phantom Lantern Weapons"
+  },
+  {
+    "slug": "shadowy-pact",
+    "name": "Shadowy Pact",
+    "badge": "Phantom Lantern",
+    "emblem": {
+      "top": "PH",
+      "bottom": "PERK"
+    },
+    "subtitle": "Slot 1/Slot 2/Slot 3/Slot 4 · Lowest–Rare",
+    "summary": "Phantom Energy consumption reduced by [Dynamic Value].",
+    "filterGroup": "Phantom Lantern",
+    "sources": [
+      "Standard Perk"
+    ],
+    "tags": [
+      "Phantom Lantern",
+      "Lowest–Rare",
+      "Slot 1",
+      "Slot 2",
+      "Standard Perk"
+    ],
+    "actionHref": "/games/lost-castle-2/wiki/weapons?group=Phantom%20Lantern",
+    "actionLabel": "Browse Phantom Lantern Weapons"
+  },
+  {
+    "slug": "ash-afterglow",
+    "name": "Ash Afterglow",
+    "badge": "Phantom Lantern",
+    "emblem": {
+      "top": "PH",
+      "bottom": "PERK"
+    },
+    "subtitle": "Slot 1/Slot 2/Slot 3/Slot 4 · Lowest–Normal",
+    "summary": "When not in Phantom Overload, gain [Dynamic Value] Phantom Energy per second.",
+    "filterGroup": "Phantom Lantern",
+    "sources": [
+      "Standard Perk"
+    ],
+    "tags": [
+      "Phantom Lantern",
+      "Lowest–Normal",
+      "Slot 1",
+      "Slot 2",
+      "Standard Perk"
+    ],
+    "actionHref": "/games/lost-castle-2/wiki/weapons?group=Phantom%20Lantern",
+    "actionLabel": "Browse Phantom Lantern Weapons"
+  },
+  {
+    "slug": "energy-conversion",
+    "name": "Energy Conversion",
+    "badge": "Phantom Lantern",
+    "emblem": {
+      "top": "PH",
+      "bottom": "PERK"
+    },
+    "subtitle": "Slot 1/Slot 2/Slot 3/Slot 4 · Below Normal–Rare",
+    "summary": "Gain [Dynamic Value] Phantom Energy for every [Dynamic Value] points of MP used.",
+    "filterGroup": "Phantom Lantern",
+    "sources": [
+      "Standard Perk"
+    ],
+    "tags": [
+      "Phantom Lantern",
+      "Below Normal–Rare",
+      "Slot 1",
+      "Slot 2",
+      "Standard Perk"
+    ],
+    "actionHref": "/games/lost-castle-2/wiki/weapons?group=Phantom%20Lantern",
+    "actionLabel": "Browse Phantom Lantern Weapons"
+  },
+  {
+    "slug": "soul-of-the-hound",
+    "name": "Soul of the Hound",
+    "badge": "Phantom Lantern",
+    "emblem": {
+      "top": "PH",
+      "bottom": "PERK"
+    },
+    "subtitle": "Slot 1/Slot 2/Slot 3/Slot 4 · Lowest–Normal",
+    "summary": "Summoned Creature damage +[Dynamic Value].",
+    "filterGroup": "Phantom Lantern",
+    "sources": [
+      "Standard Perk"
+    ],
+    "tags": [
+      "Phantom Lantern",
+      "Lowest–Normal",
+      "Slot 1",
+      "Slot 2",
+      "Standard Perk"
+    ],
+    "actionHref": "/games/lost-castle-2/wiki/weapons?group=Phantom%20Lantern",
+    "actionLabel": "Browse Phantom Lantern Weapons"
+  },
+  {
+    "slug": "soul-of-the-tortoise",
+    "name": "Soul of the Tortoise",
+    "badge": "Phantom Lantern",
+    "emblem": {
+      "top": "PH",
+      "bottom": "PERK"
+    },
+    "subtitle": "Slot 1/Slot 2/Slot 3/Slot 4 · Lowest–Normal",
+    "summary": "Summoned Creature Max HP +[Dynamic Value].",
+    "filterGroup": "Phantom Lantern",
+    "sources": [
+      "Standard Perk"
+    ],
+    "tags": [
+      "Phantom Lantern",
+      "Lowest–Normal",
+      "Slot 1",
+      "Slot 2",
+      "Standard Perk"
+    ],
+    "actionHref": "/games/lost-castle-2/wiki/weapons?group=Phantom%20Lantern",
+    "actionLabel": "Browse Phantom Lantern Weapons"
+  },
+  {
+    "slug": "mana-siphon",
+    "name": "Mana Siphon",
+    "badge": "Single-Handed",
+    "emblem": {
+      "top": "SI",
+      "bottom": "PERK"
+    },
+    "subtitle": "Slot 1/Slot 2/Slot 3/Slot 4 · Lowest–Normal",
+    "summary": "Attack grants [Dynamic Value] MP when hitting enemies.",
+    "filterGroup": "Single-Handed",
+    "sources": [
+      "Standard Perk"
+    ],
+    "tags": [
+      "Single-Handed",
+      "Lowest–Normal",
+      "Slot 1",
+      "Slot 2",
+      "Standard Perk"
+    ],
+    "actionHref": "/games/lost-castle-2/wiki/weapons?group=Single-Handed",
+    "actionLabel": "Browse Single-Handed Weapons"
+  },
+  {
+    "slug": "follow-up-suppression",
+    "name": "Follow-Up Suppression",
+    "badge": "Single-Handed",
+    "emblem": {
+      "top": "SI",
+      "bottom": "PERK"
+    },
+    "subtitle": "Slot 1/Slot 2/Slot 3/Slot 4 · Rare",
+    "summary": "Each hit of Direct Attack +[Dynamic Value] Attack damage (max [Dynamic Value]). Lose the bonus when taking damage.",
+    "filterGroup": "Single-Handed",
+    "sources": [
+      "Unique Perk"
+    ],
+    "tags": [
+      "Single-Handed",
+      "Rare",
+      "Slot 1",
+      "Slot 2",
+      "Unique Perk"
+    ],
+    "actionHref": "/games/lost-castle-2/wiki/weapons?group=Single-Handed",
+    "actionLabel": "Browse Single-Handed Weapons"
+  },
+  {
+    "slug": "charged-defense",
+    "name": "Charged Defense",
+    "badge": "Single-Handed",
+    "emblem": {
+      "top": "SI",
+      "bottom": "PERK"
+    },
+    "subtitle": "Slot 1/Slot 2/Slot 3/Slot 4 · Below Normal–Normal",
+    "summary": "When hit or defending, ATK +[Dynamic Value] for [Dynamic Value].",
+    "filterGroup": "Single-Handed",
+    "sources": [
+      "Standard Perk"
+    ],
+    "tags": [
+      "Single-Handed",
+      "Below Normal–Normal",
+      "Slot 1",
+      "Slot 2",
+      "Standard Perk"
+    ],
+    "actionHref": "/games/lost-castle-2/wiki/weapons?group=Single-Handed",
+    "actionLabel": "Browse Single-Handed Weapons"
+  },
+  {
+    "slug": "status-effect-boost",
+    "name": "Status Effect Boost",
+    "badge": "Single-Handed",
+    "emblem": {
+      "top": "SI",
+      "bottom": "PERK"
+    },
+    "subtitle": "Slot 1/Slot 2/Slot 3/Slot 4 · Normal",
+    "summary": "DMG against enemies affected by Frozen, Electrified, or Poisoned +[Dynamic Value].",
+    "filterGroup": "Single-Handed",
+    "sources": [
+      "Unique Perk"
+    ],
+    "tags": [
+      "Single-Handed",
+      "Normal",
+      "Slot 1",
+      "Slot 2",
+      "Unique Perk"
+    ],
+    "actionHref": "/games/lost-castle-2/wiki/weapons?group=Single-Handed",
+    "actionLabel": "Browse Single-Handed Weapons"
+  },
+  {
+    "slug": "crit-dmg",
+    "name": "Crit DMG",
+    "badge": "Single-Handed",
+    "emblem": {
+      "top": "SI",
+      "bottom": "PERK"
+    },
+    "subtitle": "Slot 1/Slot 2/Slot 3/Slot 4 · Lowest",
+    "summary": "Crit DMG +[Dynamic Value].",
+    "filterGroup": "Single-Handed",
+    "sources": [
+      "Unique Perk"
+    ],
+    "tags": [
+      "Single-Handed",
+      "Lowest",
+      "Slot 1",
+      "Slot 2",
+      "Unique Perk"
+    ],
+    "actionHref": "/games/lost-castle-2/wiki/weapons?group=Single-Handed",
+    "actionLabel": "Browse Single-Handed Weapons"
+  },
+  {
+    "slug": "dodge-bomb",
+    "name": "Dodge Bomb",
+    "badge": "Single-Handed",
+    "emblem": {
+      "top": "SI",
+      "bottom": "PERK"
+    },
+    "subtitle": "Slot 1/Slot 2/Slot 3/Slot 4 · Normal",
+    "summary": "Using Dodge throws a bomb.",
+    "filterGroup": "Single-Handed",
+    "sources": [
+      "Unique Perk"
+    ],
+    "tags": [
+      "Single-Handed",
+      "Normal",
+      "Slot 1",
+      "Slot 2",
+      "Unique Perk"
+    ],
+    "actionHref": "/games/lost-castle-2/wiki/weapons?group=Single-Handed",
+    "actionLabel": "Browse Single-Handed Weapons"
+  },
+  {
+    "slug": "counterattack-shield",
+    "name": "Counterattack Shield",
+    "badge": "Single-Handed",
+    "emblem": {
+      "top": "SI",
+      "bottom": "PERK"
+    },
+    "subtitle": "Slot 1/Slot 2/Slot 3/Slot 4 · Lowest–Normal",
+    "summary": "Being hit or defending will deal damage to the nearest enemy [Dynamic Value] times.",
+    "filterGroup": "Single-Handed",
+    "sources": [
+      "Standard Perk"
+    ],
+    "tags": [
+      "Single-Handed",
+      "Lowest–Normal",
+      "Slot 1",
+      "Slot 2",
+      "Standard Perk"
+    ],
+    "actionHref": "/games/lost-castle-2/wiki/weapons?group=Single-Handed",
+    "actionLabel": "Browse Single-Handed Weapons"
+  },
+  {
+    "slug": "shield-bash-mastery",
+    "name": "Shield Bash Mastery",
+    "badge": "Single-Handed",
+    "emblem": {
+      "top": "SI",
+      "bottom": "PERK"
+    },
+    "subtitle": "Slot 1/Slot 2/Slot 3/Slot 4 · Lowest–Rare",
+    "summary": "The damage of Special Action +[Dynamic Value].",
+    "filterGroup": "Single-Handed",
+    "sources": [
+      "Standard Perk"
+    ],
+    "tags": [
+      "Single-Handed",
+      "Lowest–Rare",
+      "Slot 1",
+      "Slot 2",
+      "Standard Perk"
+    ],
+    "actionHref": "/games/lost-castle-2/wiki/weapons?group=Single-Handed",
+    "actionLabel": "Browse Single-Handed Weapons"
+  },
+  {
+    "slug": "tactical-strike",
+    "name": "Tactical Strike",
+    "badge": "Single-Handed",
+    "emblem": {
+      "top": "SI",
+      "bottom": "PERK"
+    },
+    "subtitle": "Slot 1/Slot 2/Slot 3/Slot 4 · Normal",
+    "summary": "Striking an enemy redirects their attack target to yourself.",
+    "filterGroup": "Single-Handed",
+    "sources": [
+      "Standard Perk"
+    ],
+    "tags": [
+      "Single-Handed",
+      "Normal",
+      "Slot 1",
+      "Slot 2",
+      "Standard Perk"
+    ],
+    "actionHref": "/games/lost-castle-2/wiki/weapons?group=Single-Handed",
+    "actionLabel": "Browse Single-Handed Weapons"
+  },
+  {
+    "slug": "fishing-haul-2",
+    "name": "Fishing Haul",
+    "badge": "Single-Handed",
+    "emblem": {
+      "top": "SI",
+      "bottom": "PERK"
+    },
+    "subtitle": "Slot 1/Slot 2/Slot 3/Slot 4 · Rare",
+    "summary": "Weapon Skill hits may drop , , or .",
+    "filterGroup": "Single-Handed",
+    "sources": [
+      "Unique Perk",
+      "Exclusive Weapon Perk"
+    ],
+    "tags": [
+      "Single-Handed",
+      "Rare",
+      "Slot 1",
+      "Slot 2",
+      "Unique Perk"
+    ],
+    "actionHref": "/games/lost-castle-2/wiki/weapons?group=Single-Handed",
+    "actionLabel": "Browse Single-Handed Weapons"
+  },
+  {
+    "slug": "shield-of-tenacity",
+    "name": "Shield of Tenacity",
+    "badge": "Single-Handed",
+    "emblem": {
+      "top": "SI",
+      "bottom": "PERK"
+    },
+    "subtitle": "Slot 1/Slot 2/Slot 3/Slot 4 · Lowest–Normal",
+    "summary": "Block Points cost -[Dynamic Value] when defending against attacks.",
+    "filterGroup": "Single-Handed",
+    "sources": [
+      "Standard Perk"
+    ],
+    "tags": [
+      "Single-Handed",
+      "Lowest–Normal",
+      "Slot 1",
+      "Slot 2",
+      "Standard Perk"
+    ],
+    "actionHref": "/games/lost-castle-2/wiki/weapons?group=Single-Handed",
+    "actionLabel": "Browse Single-Handed Weapons"
+  },
+  {
+    "slug": "vanguard-edge",
+    "name": "Vanguard Edge",
+    "badge": "Single-Handed",
+    "emblem": {
+      "top": "SI",
+      "bottom": "PERK"
+    },
+    "subtitle": "Slot 1/Slot 2/Slot 3/Slot 4 · Lowest–Normal",
+    "summary": "Attack damage +[Dynamic Value].",
+    "filterGroup": "Single-Handed",
+    "sources": [
+      "Standard Perk"
+    ],
+    "tags": [
+      "Single-Handed",
+      "Lowest–Normal",
+      "Slot 1",
+      "Slot 2",
+      "Standard Perk"
+    ],
+    "actionHref": "/games/lost-castle-2/wiki/weapons?group=Single-Handed",
+    "actionLabel": "Browse Single-Handed Weapons"
+  },
+  {
+    "slug": "impact-barrage",
+    "name": "Impact Barrage",
+    "badge": "Single-Handed",
+    "emblem": {
+      "top": "SI",
+      "bottom": "PERK"
+    },
+    "subtitle": "Slot 1/Slot 2/Slot 3/Slot 4 · Rare",
+    "summary": "All Shield Bash deals [Dynamic Value] additional attack checks.",
+    "filterGroup": "Single-Handed",
+    "sources": [
+      "Unique Perk"
+    ],
+    "tags": [
+      "Single-Handed",
+      "Rare",
+      "Slot 1",
+      "Slot 2",
+      "Unique Perk"
+    ],
+    "actionHref": "/games/lost-castle-2/wiki/weapons?group=Single-Handed",
+    "actionLabel": "Browse Single-Handed Weapons"
+  },
+  {
+    "slug": "assault-shield",
+    "name": "Assault Shield",
+    "badge": "Single-Handed",
+    "emblem": {
+      "top": "SI",
+      "bottom": "PERK"
+    },
+    "subtitle": "Slot 1/Slot 2/Slot 3/Slot 4 · Rare",
+    "summary": "Precise Defense has a wider counter range and higher damage.",
+    "filterGroup": "Single-Handed",
+    "sources": [
+      "Unique Perk"
+    ],
+    "tags": [
+      "Single-Handed",
+      "Rare",
+      "Slot 1",
+      "Slot 2",
+      "Unique Perk"
+    ],
+    "actionHref": "/games/lost-castle-2/wiki/weapons?group=Single-Handed",
+    "actionLabel": "Browse Single-Handed Weapons"
+  },
+  {
+    "slug": "parasite",
+    "name": "Parasite",
+    "badge": "Staff",
+    "emblem": {
+      "top": "ST",
+      "bottom": "PERK"
+    },
+    "subtitle": "Slot 1/Slot 2/Slot 3/Slot 4 · Normal",
+    "summary": "Summoned Creature gains ATK SPD and SPD, but continuously loses HP. Spawns a parasite on death/retreat.",
+    "filterGroup": "Staff",
+    "sources": [
+      "Unique Perk",
+      "Exclusive Weapon Perk"
+    ],
+    "tags": [
+      "Staff",
+      "Normal",
+      "Slot 1",
+      "Slot 2",
+      "Unique Perk"
+    ],
+    "actionHref": "/games/lost-castle-2/wiki/weapons?group=Staff",
+    "actionLabel": "Browse Staff Weapons"
+  },
+  {
+    "slug": "umbilical-cord",
+    "name": "Umbilical Cord",
+    "badge": "Staff",
+    "emblem": {
+      "top": "ST",
+      "bottom": "PERK"
+    },
+    "subtitle": "Slot 1/Slot 2/Slot 3/Slot 4 · Normal",
+    "summary": "Links to Summoned Creature and damages enemies along the path.",
+    "filterGroup": "Staff",
+    "sources": [
+      "Unique Perk",
+      "Exclusive Weapon Perk"
+    ],
+    "tags": [
+      "Staff",
+      "Normal",
+      "Slot 1",
+      "Slot 2",
+      "Unique Perk"
+    ],
+    "actionHref": "/games/lost-castle-2/wiki/weapons?group=Staff",
+    "actionLabel": "Browse Staff Weapons"
+  },
+  {
+    "slug": "multicast",
+    "name": "Multicast",
+    "badge": "Staff",
+    "emblem": {
+      "top": "ST",
+      "bottom": "PERK"
+    },
+    "subtitle": "Slot 1/Slot 2/Slot 3/Slot 4 · Lowest–Below Normal",
+    "summary": "Weapon Skill can summon more Bobos!",
+    "filterGroup": "Staff",
+    "sources": [
+      "Exclusive Weapon Perk"
+    ],
+    "tags": [
+      "Staff",
+      "Lowest–Below Normal",
+      "Slot 1",
+      "Slot 2",
+      "Exclusive Weapon Perk"
+    ],
+    "actionHref": "/games/lost-castle-2/wiki/weapons?group=Staff",
+    "actionLabel": "Browse Staff Weapons"
+  },
+  {
+    "slug": "troll-blood",
+    "name": "Troll Blood",
+    "badge": "Staff",
+    "emblem": {
+      "top": "ST",
+      "bottom": "PERK"
+    },
+    "subtitle": "Slot 1/Slot 2/Slot 3/Slot 4 · Normal",
+    "summary": "Summoned Creature gains ATK, continuously regenerates HP, and grows larger.",
+    "filterGroup": "Staff",
+    "sources": [
+      "Unique Perk",
+      "Exclusive Weapon Perk"
+    ],
+    "tags": [
+      "Staff",
+      "Normal",
+      "Slot 1",
+      "Slot 2",
+      "Unique Perk"
+    ],
+    "actionHref": "/games/lost-castle-2/wiki/weapons?group=Staff",
+    "actionLabel": "Browse Staff Weapons"
+  },
+  {
+    "slug": "enhanced-satellite",
+    "name": "Enhanced Satellite",
+    "badge": "Staff",
+    "emblem": {
+      "top": "ST",
+      "bottom": "PERK"
+    },
+    "subtitle": "Slot 1/Slot 2/Slot 3/Slot 4 · Lowest–Rare",
+    "summary": "Satellite inflicts damage on enemies it touches. Considered Magic Bullet attacks.",
+    "filterGroup": "Staff",
+    "sources": [
+      "Unique Perk"
+    ],
+    "tags": [
+      "Staff",
+      "Lowest–Rare",
+      "Slot 1",
+      "Slot 2",
+      "Unique Perk"
+    ],
+    "actionHref": "/games/lost-castle-2/wiki/weapons?group=Staff",
+    "actionLabel": "Browse Staff Weapons"
+  },
+  {
+    "slug": "magic-reflux",
+    "name": "Magic Reflux",
+    "badge": "Staff",
+    "emblem": {
+      "top": "ST",
+      "bottom": "PERK"
+    },
+    "subtitle": "Slot 1/Slot 2/Slot 3/Slot 4 · Lowest–Rare",
+    "summary": "The amount of MP recovered by spending Magic Point +[Dynamic Value].",
+    "filterGroup": "Staff",
+    "sources": [
+      "Standard Perk"
+    ],
+    "tags": [
+      "Staff",
+      "Lowest–Rare",
+      "Slot 1",
+      "Slot 2",
+      "Standard Perk"
+    ],
+    "actionHref": "/games/lost-castle-2/wiki/weapons?group=Staff",
+    "actionLabel": "Browse Staff Weapons"
+  },
+  {
+    "slug": "edict-of-annihilation",
+    "name": "Edict of Annihilation",
+    "badge": "Staff",
+    "emblem": {
+      "top": "ST",
+      "bottom": "PERK"
+    },
+    "subtitle": "Slot 1 · Rare",
+    "summary": "When Summoned Creature hits an enemy affected by Monarch's Edict, it has a chance to trigger Powered Elemental Swing.",
+    "filterGroup": "Staff",
+    "sources": [
+      "Unique Perk",
+      "Exclusive Weapon Perk"
+    ],
+    "tags": [
+      "Staff",
+      "Rare",
+      "Slot 1",
+      "Unique Perk"
+    ],
+    "actionHref": "/games/lost-castle-2/wiki/weapons?group=Staff",
+    "actionLabel": "Browse Staff Weapons"
+  },
+  {
+    "slug": "magic-laser",
+    "name": "Magic Laser",
+    "badge": "Staff",
+    "emblem": {
+      "top": "ST",
+      "bottom": "PERK"
+    },
+    "subtitle": "Slot 1/Slot 2/Slot 3/Slot 4 · Normal",
+    "summary": "The shooting mode of Satellite is changed to a beam attack.",
+    "filterGroup": "Staff",
+    "sources": [
+      "Unique Perk"
+    ],
+    "tags": [
+      "Staff",
+      "Normal",
+      "Slot 1",
+      "Slot 2",
+      "Unique Perk"
+    ],
+    "actionHref": "/games/lost-castle-2/wiki/weapons?group=Staff",
+    "actionLabel": "Browse Staff Weapons"
+  },
+  {
+    "slug": "enchanted-shot",
+    "name": "Enchanted Shot",
+    "badge": "Staff",
+    "emblem": {
+      "top": "ST",
+      "bottom": "PERK"
+    },
+    "subtitle": "Slot 1/Slot 2/Slot 3/Slot 4 · Lowest–Normal",
+    "summary": "Magic Bullet has a [Dynamic Value] chance to trigger Element Swing upon hit.",
+    "filterGroup": "Staff",
+    "sources": [
+      "Standard Perk"
+    ],
+    "tags": [
+      "Staff",
+      "Lowest–Normal",
+      "Slot 1",
+      "Slot 2",
+      "Standard Perk"
+    ],
+    "actionHref": "/games/lost-castle-2/wiki/weapons?group=Staff",
+    "actionLabel": "Browse Staff Weapons"
+  },
+  {
+    "slug": "magic-flow",
+    "name": "Magic Flow",
+    "badge": "Staff",
+    "emblem": {
+      "top": "ST",
+      "bottom": "PERK"
+    },
+    "subtitle": "Slot 1/Slot 2/Slot 3/Slot 4 · Lowest–Rare",
+    "summary": "Spend MP to gain [Dynamic Value] more Magic Energy.",
+    "filterGroup": "Staff",
+    "sources": [
+      "Standard Perk"
+    ],
+    "tags": [
+      "Staff",
+      "Lowest–Rare",
+      "Slot 1",
+      "Slot 2",
+      "Standard Perk"
+    ],
+    "actionHref": "/games/lost-castle-2/wiki/weapons?group=Staff",
+    "actionLabel": "Browse Staff Weapons"
+  },
+  {
+    "slug": "elemental-enhance",
+    "name": "Elemental Enhance",
+    "badge": "Staff",
+    "emblem": {
+      "top": "ST",
+      "bottom": "PERK"
+    },
+    "subtitle": "Slot 1/Slot 2/Slot 3/Slot 4 · Lowest–Normal",
+    "summary": "Element Swing damage +[Dynamic Value] and gain [Dynamic Value] additional Magic Energy on hit.",
+    "filterGroup": "Staff",
+    "sources": [
+      "Standard Perk"
+    ],
+    "tags": [
+      "Staff",
+      "Lowest–Normal",
+      "Slot 1",
+      "Slot 2",
+      "Standard Perk"
+    ],
+    "actionHref": "/games/lost-castle-2/wiki/weapons?group=Staff",
+    "actionLabel": "Browse Staff Weapons"
+  },
+  {
+    "slug": "mana-boost",
+    "name": "Mana Boost",
+    "badge": "Staff",
+    "emblem": {
+      "top": "ST",
+      "bottom": "PERK"
+    },
+    "subtitle": "Slot 1/Slot 2/Slot 3/Slot 4 · Lowest–Rare",
+    "summary": "Max MP +[Dynamic Value].",
+    "filterGroup": "Staff",
+    "sources": [
+      "Standard Perk"
+    ],
+    "tags": [
+      "Staff",
+      "Lowest–Rare",
+      "Slot 1",
+      "Slot 2",
+      "Standard Perk"
+    ],
+    "actionHref": "/games/lost-castle-2/wiki/weapons?group=Staff",
+    "actionLabel": "Browse Staff Weapons"
+  },
+  {
+    "slug": "automatic-navigate",
+    "name": "Automatic Navigate",
+    "badge": "Staff",
+    "emblem": {
+      "top": "ST",
+      "bottom": "PERK"
+    },
+    "subtitle": "Slot 1/Slot 2/Slot 3/Slot 4 · Normal",
+    "summary": "Rainbow magic bullets automatically track enemies.",
+    "filterGroup": "Staff",
+    "sources": [
+      "Unique Perk",
+      "Exclusive Weapon Perk"
+    ],
+    "tags": [
+      "Staff",
+      "Normal",
+      "Slot 1",
+      "Slot 2",
+      "Unique Perk"
+    ],
+    "actionHref": "/games/lost-castle-2/wiki/weapons?group=Staff",
+    "actionLabel": "Browse Staff Weapons"
+  },
+  {
+    "slug": "volley",
+    "name": "Volley",
+    "badge": "Staff",
+    "emblem": {
+      "top": "ST",
+      "bottom": "PERK"
+    },
+    "subtitle": "Slot 1/Slot 2/Slot 3/Slot 4 · Normal",
+    "summary": "Increases the number of rainbow magic bullets cast.",
+    "filterGroup": "Staff",
+    "sources": [
+      "Unique Perk",
+      "Exclusive Weapon Perk"
+    ],
+    "tags": [
+      "Staff",
+      "Normal",
+      "Slot 1",
+      "Slot 2",
+      "Unique Perk"
+    ],
+    "actionHref": "/games/lost-castle-2/wiki/weapons?group=Staff",
+    "actionLabel": "Browse Staff Weapons"
+  },
+  {
+    "slug": "orbit",
+    "name": "Orbit",
+    "badge": "Staff",
+    "emblem": {
+      "top": "ST",
+      "bottom": "PERK"
+    },
+    "subtitle": "Slot 1/Slot 2/Slot 3/Slot 4 · Normal",
+    "summary": "Rainbow magic bullets orbit and do not disappear on hit.",
+    "filterGroup": "Staff",
+    "sources": [
+      "Unique Perk",
+      "Exclusive Weapon Perk"
+    ],
+    "tags": [
+      "Staff",
+      "Normal",
+      "Slot 1",
+      "Slot 2",
+      "Unique Perk"
+    ],
+    "actionHref": "/games/lost-castle-2/wiki/weapons?group=Staff",
+    "actionLabel": "Browse Staff Weapons"
+  },
+  {
+    "slug": "split",
+    "name": "Split",
+    "badge": "Staff",
+    "emblem": {
+      "top": "ST",
+      "bottom": "PERK"
+    },
+    "subtitle": "Slot 1/Slot 2/Slot 3/Slot 4 · Lowest–Below Normal",
+    "summary": "Rainbow magic bullets fired by the skill split when they disappear.",
+    "filterGroup": "Staff",
+    "sources": [
+      "Exclusive Weapon Perk"
+    ],
+    "tags": [
+      "Staff",
+      "Lowest–Below Normal",
+      "Slot 1",
+      "Slot 2",
+      "Exclusive Weapon Perk"
+    ],
+    "actionHref": "/games/lost-castle-2/wiki/weapons?group=Staff",
+    "actionLabel": "Browse Staff Weapons"
+  },
+  {
+    "slug": "agile-magic-bullet",
+    "name": "Agile Magic Bullet",
+    "badge": "Staff",
+    "emblem": {
+      "top": "ST",
+      "bottom": "PERK"
+    },
+    "subtitle": "Slot 1/Slot 2/Slot 3/Slot 4 · Below Normal–Rare",
+    "summary": "Magic Bullet will track enemies.",
+    "filterGroup": "Staff",
+    "sources": [
+      "Unique Perk"
+    ],
+    "tags": [
+      "Staff",
+      "Below Normal–Rare",
+      "Slot 1",
+      "Slot 2",
+      "Unique Perk"
+    ],
+    "actionHref": "/games/lost-castle-2/wiki/weapons?group=Staff",
+    "actionLabel": "Browse Staff Weapons"
+  },
+  {
+    "slug": "magic-aura",
+    "name": "Magic Aura",
+    "badge": "Staff",
+    "emblem": {
+      "top": "ST",
+      "bottom": "PERK"
+    },
+    "subtitle": "Slot 1/Slot 2/Slot 3/Slot 4 · Below Normal–Rare",
+    "summary": "When consuming Magic Point, it releases [Dynamic Value] Satellite that continuously targets and shoots enemies for [Dynamic Value]s.",
+    "filterGroup": "Staff",
+    "sources": [
+      "Standard Perk"
+    ],
+    "tags": [
+      "Staff",
+      "Below Normal–Rare",
+      "Slot 1",
+      "Slot 2",
+      "Standard Perk"
+    ],
+    "actionHref": "/games/lost-castle-2/wiki/weapons?group=Staff",
+    "actionLabel": "Browse Staff Weapons"
+  },
+  {
+    "slug": "satellite-master",
+    "name": "Satellite Master",
+    "badge": "Staff",
+    "emblem": {
+      "top": "ST",
+      "bottom": "PERK"
+    },
+    "subtitle": "Slot 1/Slot 2/Slot 3/Slot 4 · Below Normal–Rare",
+    "summary": "The max of Magic Point increases by [Dynamic Value].",
+    "filterGroup": "Staff",
+    "sources": [
+      "Standard Perk"
+    ],
+    "tags": [
+      "Staff",
+      "Below Normal–Rare",
+      "Slot 1",
+      "Slot 2",
+      "Standard Perk"
+    ],
+    "actionHref": "/games/lost-castle-2/wiki/weapons?group=Staff",
+    "actionLabel": "Browse Staff Weapons"
+  },
+  {
+    "slug": "potent-spellcasting",
+    "name": "Potent Spellcasting",
+    "badge": "Staff",
+    "emblem": {
+      "top": "ST",
+      "bottom": "PERK"
+    },
+    "subtitle": "Slot 1/Slot 2/Slot 3/Slot 4 · Below Normal–Legend",
+    "summary": "At full Magic Point, consuming [Dynamic Value] MP auto-consumes 1 Magic Point.",
+    "filterGroup": "Staff",
+    "sources": [
+      "Unique Perk"
+    ],
+    "tags": [
+      "Staff",
+      "Below Normal–Legend",
+      "Slot 1",
+      "Slot 2",
+      "Unique Perk"
+    ],
+    "actionHref": "/games/lost-castle-2/wiki/weapons?group=Staff",
+    "actionLabel": "Browse Staff Weapons"
+  },
+  {
+    "slug": "overload",
+    "name": "Overload",
+    "badge": "Staff",
+    "emblem": {
+      "top": "ST",
+      "bottom": "PERK"
+    },
+    "subtitle": "Slot 1/Slot 2/Slot 3/Slot 4 · Below Normal–Normal",
+    "summary": "Skill PWR +[Dynamic Value]; all MP consumption +[Dynamic Value].",
+    "filterGroup": "Staff",
+    "sources": [
+      "Exclusive Weapon Perk"
+    ],
+    "tags": [
+      "Staff",
+      "Below Normal–Normal",
+      "Slot 1",
+      "Slot 2",
+      "Exclusive Weapon Perk"
+    ],
+    "actionHref": "/games/lost-castle-2/wiki/weapons?group=Staff",
+    "actionLabel": "Browse Staff Weapons"
+  },
+  {
+    "slug": "cadaver-explosion",
+    "name": "Cadaver Explosion",
+    "badge": "Staff",
+    "emblem": {
+      "top": "ST",
+      "bottom": "PERK"
+    },
+    "subtitle": "Slot 1/Slot 2/Slot 3/Slot 4 · Normal",
+    "summary": "Summoned Creature has reduced Max HP and damages nearby enemies on death/retreat.",
+    "filterGroup": "Staff",
+    "sources": [
+      "Unique Perk",
+      "Exclusive Weapon Perk"
+    ],
+    "tags": [
+      "Staff",
+      "Normal",
+      "Slot 1",
+      "Slot 2",
+      "Unique Perk"
+    ],
+    "actionHref": "/games/lost-castle-2/wiki/weapons?group=Staff",
+    "actionLabel": "Browse Staff Weapons"
+  },
+  {
+    "slug": "life-stream",
+    "name": "Life Stream",
+    "badge": "Two-Handed",
+    "emblem": {
+      "top": "TW",
+      "bottom": "PERK"
+    },
+    "subtitle": "Slot 1/Slot 2/Slot 3/Slot 4 · Lowest",
+    "summary": "Negates all effects that lock Max HP.",
+    "filterGroup": "Two-Handed",
+    "sources": [
+      "Unique Perk",
+      "Exclusive Weapon Perk"
+    ],
+    "tags": [
+      "Two-Handed",
+      "Lowest",
+      "Slot 1",
+      "Slot 2",
+      "Unique Perk"
+    ],
+    "actionHref": "/games/lost-castle-2/wiki/weapons?group=Two-Handed",
+    "actionLabel": "Browse Two-Handed Weapons"
+  },
+  {
+    "slug": "charged-slash",
+    "name": "Charged Slash",
+    "badge": "Two-Handed",
+    "emblem": {
+      "top": "TW",
+      "bottom": "PERK"
+    },
+    "subtitle": "Slot 1/Slot 2/Slot 3/Slot 4 · Lowest–Rare",
+    "summary": "Each hit with Swing/ Slash gains a small amount of Charge Value.",
+    "filterGroup": "Two-Handed",
+    "sources": [
+      "Standard Perk"
+    ],
+    "tags": [
+      "Two-Handed",
+      "Lowest–Rare",
+      "Slot 1",
+      "Slot 2",
+      "Standard Perk"
+    ],
+    "actionHref": "/games/lost-castle-2/wiki/weapons?group=Two-Handed",
+    "actionLabel": "Browse Two-Handed Weapons"
+  },
+  {
+    "slug": "quick-slash",
+    "name": "Quick Slash",
+    "badge": "Two-Handed",
+    "emblem": {
+      "top": "TW",
+      "bottom": "PERK"
+    },
+    "subtitle": "Slot 1/Slot 2/Slot 3/Slot 4 · Lowest–Rare",
+    "summary": "Swing/ Slash attack speed +[Dynamic Value].",
+    "filterGroup": "Two-Handed",
+    "sources": [
+      "Standard Perk"
+    ],
+    "tags": [
+      "Two-Handed",
+      "Lowest–Rare",
+      "Slot 1",
+      "Slot 2",
+      "Standard Perk"
+    ],
+    "actionHref": "/games/lost-castle-2/wiki/weapons?group=Two-Handed",
+    "actionLabel": "Browse Two-Handed Weapons"
+  },
+  {
+    "slug": "solid-strike",
+    "name": "Solid Strike",
+    "badge": "Two-Handed",
+    "emblem": {
+      "top": "TW",
+      "bottom": "PERK"
+    },
+    "subtitle": "Slot 1/Slot 2/Slot 3/Slot 4 · Lowest–Rare",
+    "summary": "Hitting with Charged Attack grants Shield, up to [Dynamic Value] Max HP +[Dynamic Value] max.",
+    "filterGroup": "Two-Handed",
+    "sources": [
+      "Standard Perk"
+    ],
+    "tags": [
+      "Two-Handed",
+      "Lowest–Rare",
+      "Slot 1",
+      "Slot 2",
+      "Standard Perk"
+    ],
+    "actionHref": "/games/lost-castle-2/wiki/weapons?group=Two-Handed",
+    "actionLabel": "Browse Two-Handed Weapons"
+  },
+  {
+    "slug": "great-blade-whirlwind",
+    "name": "Great Blade Whirlwind",
+    "badge": "Two-Handed",
+    "emblem": {
+      "top": "TW",
+      "bottom": "PERK"
+    },
+    "subtitle": "Slot 1/Slot 2/Slot 3/Slot 4 · Below Normal–Rare",
+    "summary": "Whirlwind damage +[Dynamic Value], range are increased, and drags enemies around.",
+    "filterGroup": "Two-Handed",
+    "sources": [
+      "Standard Perk"
+    ],
+    "tags": [
+      "Two-Handed",
+      "Below Normal–Rare",
+      "Slot 1",
+      "Slot 2",
+      "Standard Perk"
+    ],
+    "actionHref": "/games/lost-castle-2/wiki/weapons?group=Two-Handed",
+    "actionLabel": "Browse Two-Handed Weapons"
+  },
+  {
+    "slug": "earthshaking-heavy-slash",
+    "name": "Earthshaking Heavy Slash",
+    "badge": "Two-Handed",
+    "emblem": {
+      "top": "TW",
+      "bottom": "PERK"
+    },
+    "subtitle": "Slot 1/Slot 2/Slot 3/Slot 4 · Lowest–Rare",
+    "summary": "Charged Attack / + Power Charge creates a shock wave at the target location.",
+    "filterGroup": "Two-Handed",
+    "sources": [
+      "Unique Perk"
+    ],
+    "tags": [
+      "Two-Handed",
+      "Lowest–Rare",
+      "Slot 1",
+      "Slot 2",
+      "Unique Perk"
+    ],
+    "actionHref": "/games/lost-castle-2/wiki/weapons?group=Two-Handed",
+    "actionLabel": "Browse Two-Handed Weapons"
+  },
+  {
+    "slug": "inertia-spin",
+    "name": "Inertia Spin",
+    "badge": "Two-Handed",
+    "emblem": {
+      "top": "TW",
+      "bottom": "PERK"
+    },
+    "subtitle": "Slot 1/Slot 2/Slot 3/Slot 4 · Lowest–Normal",
+    "summary": "Each Whirlwind / + Power Charge hit temporarily increases Charged Attack damage by [Dynamic Value], up to [Dynamic Value] times.",
+    "filterGroup": "Two-Handed",
+    "sources": [
+      "Standard Perk"
+    ],
+    "tags": [
+      "Two-Handed",
+      "Lowest–Normal",
+      "Slot 1",
+      "Slot 2",
+      "Standard Perk"
+    ],
+    "actionHref": "/games/lost-castle-2/wiki/weapons?group=Two-Handed",
+    "actionLabel": "Browse Two-Handed Weapons"
+  },
+  {
+    "slug": "heroic-charge",
+    "name": "Heroic Charge",
+    "badge": "Two-Handed",
+    "emblem": {
+      "top": "TW",
+      "bottom": "PERK"
+    },
+    "subtitle": "Slot 1/Slot 2/Slot 3/Slot 4 · Below Normal–Normal",
+    "summary": "If you are hit during the + Power Charge process, obtains extra Charge Value, and the Charged Attack damage increases by [Dynamic Value] times.",
+    "filterGroup": "Two-Handed",
+    "sources": [
+      "Standard Perk"
+    ],
+    "tags": [
+      "Two-Handed",
+      "Below Normal–Normal",
+      "Slot 1",
+      "Slot 2",
+      "Standard Perk"
+    ],
+    "actionHref": "/games/lost-castle-2/wiki/weapons?group=Two-Handed",
+    "actionLabel": "Browse Two-Handed Weapons"
+  },
+  {
+    "slug": "resilient-cleave",
+    "name": "Resilient Cleave",
+    "badge": "Two-Handed",
+    "emblem": {
+      "top": "TW",
+      "bottom": "PERK"
+    },
+    "subtitle": "Slot 1/Slot 2/Slot 3/Slot 4 · Below Normal–Rare",
+    "summary": "Charged Attack / + Power Charge damage +[Dynamic Value], uninterruptible, and reduces damage.",
+    "filterGroup": "Two-Handed",
+    "sources": [
+      "Standard Perk"
+    ],
+    "tags": [
+      "Two-Handed",
+      "Below Normal–Rare",
+      "Slot 1",
+      "Slot 2",
+      "Standard Perk"
+    ],
+    "actionHref": "/games/lost-castle-2/wiki/weapons?group=Two-Handed",
+    "actionLabel": "Browse Two-Handed Weapons"
+  },
+  {
+    "slug": "focused-charge",
+    "name": "Focused Charge",
+    "badge": "Two-Handed",
+    "emblem": {
+      "top": "TW",
+      "bottom": "PERK"
+    },
+    "subtitle": "Slot 1/Slot 2/Slot 3/Slot 4 · Lowest–Normal",
+    "summary": "Charge speed +[Dynamic Value] and Charged Attack damage +[Dynamic Value].",
+    "filterGroup": "Two-Handed",
+    "sources": [
+      "Standard Perk"
+    ],
+    "tags": [
+      "Two-Handed",
+      "Lowest–Normal",
+      "Slot 1",
+      "Slot 2",
+      "Standard Perk"
+    ],
+    "actionHref": "/games/lost-castle-2/wiki/weapons?group=Two-Handed",
+    "actionLabel": "Browse Two-Handed Weapons"
+  },
+  {
+    "slug": "combo-charge",
+    "name": "Combo Charge",
+    "badge": "Two-Handed",
+    "emblem": {
+      "top": "TW",
+      "bottom": "PERK"
+    },
+    "subtitle": "Slot 1/Slot 2 · Below Normal–Legend",
+    "summary": "Whirlwind can be followed with a Charged Attack of the same level.",
+    "filterGroup": "Two-Handed",
+    "sources": [
+      "Unique Perk"
+    ],
+    "tags": [
+      "Two-Handed",
+      "Below Normal–Legend",
+      "Slot 1",
+      "Slot 2",
+      "Unique Perk"
+    ],
+    "actionHref": "/games/lost-castle-2/wiki/weapons?group=Two-Handed",
+    "actionLabel": "Browse Two-Handed Weapons"
+  },
+  {
+    "slug": "charging-technique",
+    "name": "Charging Technique",
+    "badge": "Two-Handed",
+    "emblem": {
+      "top": "TW",
+      "bottom": "PERK"
+    },
+    "subtitle": "Slot 1/Slot 2 · Below Normal–Legend",
+    "summary": "Move faster during Charge actions. When Charge begins, gain a small amount of Charge Value.",
+    "filterGroup": "Two-Handed",
+    "sources": [
+      "Unique Perk"
+    ],
+    "tags": [
+      "Two-Handed",
+      "Below Normal–Legend",
+      "Slot 1",
+      "Slot 2",
+      "Unique Perk"
+    ],
+    "actionHref": "/games/lost-castle-2/wiki/weapons?group=Two-Handed",
+    "actionLabel": "Browse Two-Handed Weapons"
+  },
+  {
+    "slug": "finale",
+    "name": "Finale",
+    "badge": "Two-Handed",
+    "emblem": {
+      "top": "TW",
+      "bottom": "PERK"
+    },
+    "subtitle": "Slot 1/Slot 2/Slot 3/Slot 4 · Rare",
+    "summary": "The final strike of + Power Charge has a chance to increase [Dynamic Value] damage.",
+    "filterGroup": "Two-Handed",
+    "sources": [
+      "Unique Perk"
+    ],
+    "tags": [
+      "Two-Handed",
+      "Rare",
+      "Slot 1",
+      "Slot 2",
+      "Unique Perk"
+    ],
+    "actionHref": "/games/lost-castle-2/wiki/weapons?group=Two-Handed",
+    "actionLabel": "Browse Two-Handed Weapons"
+  }
+]

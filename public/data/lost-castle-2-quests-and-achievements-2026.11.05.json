@@ -1,0 +1,2278 @@
+[
+  {
+    "slug": "caged-beast",
+    "name": "Caged Beast",
+    "badge": "Achievement",
+    "emblem": {
+      "top": "AC",
+      "bottom": "TASK"
+    },
+    "subtitle": "Achievement",
+    "summary": "First enter the Castle Dungeon.",
+    "filterGroup": "Achievement",
+    "tags": [
+      "Achievement"
+    ],
+    "icon": "Caged_Beast_AchievementIcon"
+  },
+  {
+    "slug": "castle-biologist",
+    "name": "Castle Biologist",
+    "badge": "Achievement",
+    "emblem": {
+      "top": "AC",
+      "bottom": "TASK"
+    },
+    "subtitle": "Achievement",
+    "summary": "Collect and record all monsters during your adventure.",
+    "filterGroup": "Achievement",
+    "tags": [
+      "Achievement"
+    ],
+    "icon": "Castle_Biologist_AchievementIcon"
+  },
+  {
+    "slug": "cold-mage",
+    "name": "Cold Mage",
+    "badge": "Achievement",
+    "emblem": {
+      "top": "AC",
+      "bottom": "TASK"
+    },
+    "subtitle": "Achievement",
+    "summary": "Recruit Raven as a companion and complete a successful adventure.",
+    "filterGroup": "Achievement",
+    "tags": [
+      "Achievement"
+    ],
+    "icon": "Cold_Mage_AchievementIcon"
+  },
+  {
+    "slug": "senior-treasure-collector",
+    "name": "Senior Treasure Collector",
+    "badge": "Achievement",
+    "emblem": {
+      "top": "AC",
+      "bottom": "TASK"
+    },
+    "subtitle": "Achievement",
+    "summary": "Collect and record 100 different treasures during your adventure.",
+    "filterGroup": "Achievement",
+    "tags": [
+      "Achievement"
+    ],
+    "icon": "CollectCount_PassiveProps_100_AchievementIcon"
+  },
+  {
+    "slug": "junior-treasure-collector",
+    "name": "Junior Treasure Collector",
+    "badge": "Achievement",
+    "emblem": {
+      "top": "AC",
+      "bottom": "TASK"
+    },
+    "subtitle": "Achievement",
+    "summary": "Collect and record 20 different treasures during your adventure.",
+    "filterGroup": "Achievement",
+    "tags": [
+      "Achievement"
+    ],
+    "icon": "CollectCount_PassiveProps_20_AchievementIcon"
+  },
+  {
+    "slug": "top-treasure-collector",
+    "name": "Top Treasure Collector",
+    "badge": "Achievement",
+    "emblem": {
+      "top": "AC",
+      "bottom": "TASK"
+    },
+    "subtitle": "Achievement",
+    "summary": "Collect and record 200 different treasures during your adventure.",
+    "filterGroup": "Achievement",
+    "tags": [
+      "Achievement"
+    ],
+    "icon": "CollectCount_PassiveProps_200_AchievementIcon"
+  },
+  {
+    "slug": "super-treasure-collector",
+    "name": "Super Treasure Collector",
+    "badge": "Achievement",
+    "emblem": {
+      "top": "AC",
+      "bottom": "TASK"
+    },
+    "subtitle": "Achievement",
+    "summary": "Collect and record 285 different treasures during your adventure.",
+    "filterGroup": "Achievement",
+    "tags": [
+      "Achievement"
+    ],
+    "icon": "CollectCount_PassiveProps_285_AchievementIcon"
+  },
+  {
+    "slug": "intermediate-treasure-collector",
+    "name": "Intermediate Treasure Collector",
+    "badge": "Achievement",
+    "emblem": {
+      "top": "AC",
+      "bottom": "TASK"
+    },
+    "subtitle": "Achievement",
+    "summary": "Collect and record 50 different treasures during your adventure.",
+    "filterGroup": "Achievement",
+    "tags": [
+      "Achievement"
+    ],
+    "icon": "CollectCount_PassiveProps_50_AchievementIcon"
+  },
+  {
+    "slug": "senior-weapon-collector",
+    "name": "Senior Weapon Collector",
+    "badge": "Achievement",
+    "emblem": {
+      "top": "AC",
+      "bottom": "TASK"
+    },
+    "subtitle": "Achievement",
+    "summary": "Collect and record 100 different weapons during your adventure.",
+    "filterGroup": "Achievement",
+    "tags": [
+      "Achievement"
+    ],
+    "icon": "CollectCount_Weapon_100_AchievementIcon"
+  },
+  {
+    "slug": "junior-weapon-collector",
+    "name": "Junior Weapon Collector",
+    "badge": "Achievement",
+    "emblem": {
+      "top": "AC",
+      "bottom": "TASK"
+    },
+    "subtitle": "Achievement",
+    "summary": "Collect and record 20 different weapons during your adventure.",
+    "filterGroup": "Achievement",
+    "tags": [
+      "Achievement"
+    ],
+    "icon": "CollectCount_Weapon_20_AchievementIcon"
+  },
+  {
+    "slug": "top-weapon-collector",
+    "name": "Top Weapon Collector",
+    "badge": "Achievement",
+    "emblem": {
+      "top": "AC",
+      "bottom": "TASK"
+    },
+    "subtitle": "Achievement",
+    "summary": "Collect and record 200 different weapons during your adventure.",
+    "filterGroup": "Achievement",
+    "tags": [
+      "Achievement"
+    ],
+    "icon": "CollectCount_Weapon_200_AchievementIcon"
+  },
+  {
+    "slug": "intermediate-weapon-collector",
+    "name": "Intermediate Weapon Collector",
+    "badge": "Achievement",
+    "emblem": {
+      "top": "AC",
+      "bottom": "TASK"
+    },
+    "subtitle": "Achievement",
+    "summary": "Collect and record 50 different weapons during your adventure.",
+    "filterGroup": "Achievement",
+    "tags": [
+      "Achievement"
+    ],
+    "icon": "CollectCount_Weapon_50_AchievementIcon"
+  },
+  {
+    "slug": "consumerism",
+    "name": "Consumerism",
+    "badge": "Achievement",
+    "emblem": {
+      "top": "AC",
+      "bottom": "TASK"
+    },
+    "subtitle": "Achievement",
+    "summary": "Purchase a total of 50 ornaments from the black market merchant in the camp.",
+    "filterGroup": "Achievement",
+    "tags": [
+      "Achievement"
+    ],
+    "icon": "Consumerism_AchievementIcon"
+  },
+  {
+    "slug": "high-cost-effectiveness",
+    "name": "High Cost-Effectiveness",
+    "badge": "Achievement",
+    "emblem": {
+      "top": "AC",
+      "bottom": "TASK"
+    },
+    "subtitle": "Achievement",
+    "summary": "Purchase all KO treasures from the goblin merchant in the camp.",
+    "filterGroup": "Achievement",
+    "tags": [
+      "Achievement"
+    ],
+    "icon": "Cost_Effective_AchievementIcon"
+  },
+  {
+    "slug": "twin-fiends-of-the-ruined-village",
+    "name": "Twin Fiends of the Ruined Village",
+    "badge": "Achievement",
+    "emblem": {
+      "top": "AC",
+      "bottom": "TASK"
+    },
+    "subtitle": "Achievement",
+    "summary": "Defeat “Alchemist” Eugene and “Mad Dog” Bobby in the Abandoned Cemetery.",
+    "filterGroup": "Achievement",
+    "tags": [
+      "Achievement"
+    ],
+    "icon": "DefeatMonster_Alchemist_AchievementIcon"
+  },
+  {
+    "slug": "diet-control",
+    "name": "Diet Control",
+    "badge": "Achievement",
+    "emblem": {
+      "top": "AC",
+      "bottom": "TASK"
+    },
+    "subtitle": "Achievement",
+    "summary": "Defeat the Treasure Anglerfish in the Saltpeter Desert.",
+    "filterGroup": "Achievement",
+    "tags": [
+      "Achievement"
+    ],
+    "icon": "DefeatMonster_Anglerfish_AchievementIcon"
+  },
+  {
+    "slug": "dreadful-mutation",
+    "name": "Dreadful Mutation",
+    "badge": "Achievement",
+    "emblem": {
+      "top": "AC",
+      "bottom": "TASK"
+    },
+    "subtitle": "Achievement",
+    "summary": "Defeat the Mutated Priest in the Ruined Cemetery.",
+    "filterGroup": "Achievement",
+    "tags": [
+      "Achievement"
+    ],
+    "icon": "DefeatMonster_Archbishop_AchievementIcon"
+  },
+  {
+    "slug": "sweet-dreams",
+    "name": "Sweet Dreams",
+    "badge": "Achievement",
+    "emblem": {
+      "top": "AC",
+      "bottom": "TASK"
+    },
+    "subtitle": "Achievement",
+    "summary": "Defeat the Source of the Nightmare in the Mage Tower.",
+    "filterGroup": "Achievement",
+    "tags": [
+      "Achievement"
+    ],
+    "icon": "DefeatMonster_BrainOfEthreal_AchievementIcon"
+  },
+  {
+    "slug": "dragon-s-lair",
+    "name": "Dragon's Lair",
+    "badge": "Achievement",
+    "emblem": {
+      "top": "AC",
+      "bottom": "TASK"
+    },
+    "subtitle": "Achievement",
+    "summary": "Defeat the Crystal Devourer in the Crystal Mountain.",
+    "filterGroup": "Achievement",
+    "tags": [
+      "Achievement"
+    ],
+    "icon": "DefeatMonster_CrystalDragon_AchievementIcon"
+  },
+  {
+    "slug": "duel",
+    "name": "Duel",
+    "badge": "Achievement",
+    "emblem": {
+      "top": "AC",
+      "bottom": "TASK"
+    },
+    "subtitle": "Achievement",
+    "summary": "Defeat the Last Guardian in the Ruined Cemetery.",
+    "filterGroup": "Achievement",
+    "tags": [
+      "Achievement"
+    ],
+    "icon": "DefeatMonster_DarkKnight_AchievementIcon"
+  },
+  {
+    "slug": "mastermind",
+    "name": "Mastermind",
+    "badge": "Achievement",
+    "emblem": {
+      "top": "AC",
+      "bottom": "TASK"
+    },
+    "subtitle": "Achievement",
+    "summary": "Defeat Lord Alfred in the Mage Tower.",
+    "filterGroup": "Achievement",
+    "tags": [
+      "Achievement"
+    ],
+    "icon": "DefeatMonster_EvilSpirit_AchievementIcon"
+  },
+  {
+    "slug": "united-blades-against-chaos",
+    "name": "United Blades Against Chaos",
+    "badge": "Achievement",
+    "emblem": {
+      "top": "AC",
+      "bottom": "TASK"
+    },
+    "subtitle": "Achievement",
+    "summary": "Defeat The Deceitful Chaos God in the Mage Tower. - Forge a sharp edge with the will of many, and cut through falsehoods with an oath of unity.",
+    "filterGroup": "Achievement",
+    "tags": [
+      "Achievement"
+    ],
+    "icon": "DefeatMonster_EvilSpiritP4Final_AchievementIcon"
+  },
+  {
+    "slug": "courtyard-cleansing",
+    "name": "Courtyard Cleansing",
+    "badge": "Achievement",
+    "emblem": {
+      "top": "AC",
+      "bottom": "TASK"
+    },
+    "subtitle": "Achievement",
+    "summary": "Defeat the Mad Gardener in the Black Forest.",
+    "filterGroup": "Achievement",
+    "tags": [
+      "Achievement"
+    ],
+    "icon": "DefeatMonster_Gardener_AchievementIcon"
+  },
+  {
+    "slug": "brother-hold-on",
+    "name": "Brother, Hold On",
+    "badge": "Achievement",
+    "emblem": {
+      "top": "AC",
+      "bottom": "TASK"
+    },
+    "subtitle": "Achievement",
+    "summary": "Defeat the Goblin Champion in the Black Forest.",
+    "filterGroup": "Achievement",
+    "tags": [
+      "Achievement"
+    ],
+    "icon": "DefeatMonster_GiantGoblin_AchievementIcon"
+  },
+  {
+    "slug": "behold-my-iron-muscles",
+    "name": "Behold My Iron Muscles",
+    "badge": "Achievement",
+    "emblem": {
+      "top": "AC",
+      "bottom": "TASK"
+    },
+    "subtitle": "Achievement",
+    "summary": "Defeat the Behemoth in the Crystal Mountain.",
+    "filterGroup": "Achievement",
+    "tags": [
+      "Achievement"
+    ],
+    "icon": "DefeatMonster_GiantStoneGolem_AchievementIcon"
+  },
+  {
+    "slug": "bushido-duel",
+    "name": "Bushido Duel",
+    "badge": "Achievement",
+    "emblem": {
+      "top": "AC",
+      "bottom": "TASK"
+    },
+    "subtitle": "Achievement",
+    "summary": "Defeat the Phantom of the Lost Swordsman in the Frozen Cave.",
+    "filterGroup": "Achievement",
+    "tags": [
+      "Achievement"
+    ],
+    "icon": "DefeatMonster_Hideyoshi_AchievementIcon"
+  },
+  {
+    "slug": "vigil-ends",
+    "name": "Vigil Ends",
+    "badge": "Achievement",
+    "emblem": {
+      "top": "AC",
+      "bottom": "TASK"
+    },
+    "subtitle": "Achievement",
+    "summary": "Defeat the Frost Colossus in the Frozen Cave.",
+    "filterGroup": "Achievement",
+    "tags": [
+      "Achievement"
+    ],
+    "icon": "DefeatMonster_IceIronMan_AchievementIcon"
+  },
+  {
+    "slug": "death-duel-on-the-bridge",
+    "name": "Death Duel on the Bridge",
+    "badge": "Achievement",
+    "emblem": {
+      "top": "AC",
+      "bottom": "TASK"
+    },
+    "subtitle": "Achievement",
+    "summary": "Defeat the Wandering Knight at the Castle Bridge.",
+    "filterGroup": "Achievement",
+    "tags": [
+      "Achievement"
+    ],
+    "icon": "DefeatMonster_KnightMaster_AchievementIcon"
+  },
+  {
+    "slug": "boat-on-dry-land",
+    "name": "Boat on Dry Land",
+    "badge": "Achievement",
+    "emblem": {
+      "top": "AC",
+      "bottom": "TASK"
+    },
+    "subtitle": "Achievement",
+    "summary": "Defeat the “Captain” in the Saltpeter Desert.",
+    "filterGroup": "Achievement",
+    "tags": [
+      "Achievement"
+    ],
+    "icon": "DefeatMonster_LizardManCaptain_AchievementIcon"
+  },
+  {
+    "slug": "dungeon-phantom",
+    "name": "Dungeon Phantom",
+    "badge": "Achievement",
+    "emblem": {
+      "top": "AC",
+      "bottom": "TASK"
+    },
+    "subtitle": "Achievement",
+    "summary": "Defeat A Mysterious Shadow in the Castle Dungeon.",
+    "filterGroup": "Achievement",
+    "tags": [
+      "Achievement"
+    ],
+    "icon": "DefeatMonster_MageShadow_AchievementIcon"
+  },
+  {
+    "slug": "toy-uprising",
+    "name": "Toy Uprising",
+    "badge": "Achievement",
+    "emblem": {
+      "top": "AC",
+      "bottom": "TASK"
+    },
+    "subtitle": "Achievement",
+    "summary": "Defeat the Nightmare Maid at the Castle Bridge.",
+    "filterGroup": "Achievement",
+    "tags": [
+      "Achievement"
+    ],
+    "icon": "DefeatMonster_Maid_Main_AchievementIcon"
+  },
+  {
+    "slug": "party-s-over",
+    "name": "Party's Over",
+    "badge": "Achievement",
+    "emblem": {
+      "top": "AC",
+      "bottom": "TASK"
+    },
+    "subtitle": "Achievement",
+    "summary": "Defeat the Frenzy Fishiod Shaman in the Mudfish Swamp.",
+    "filterGroup": "Achievement",
+    "tags": [
+      "Achievement"
+    ],
+    "icon": "DefeatMonster_MurlocShaman_AchievementIcon"
+  },
+  {
+    "slug": "friendly-neighborhood-spider",
+    "name": "Friendly Neighborhood Spider",
+    "badge": "Achievement",
+    "emblem": {
+      "top": "AC",
+      "bottom": "TASK"
+    },
+    "subtitle": "Achievement",
+    "summary": "Defeat the Giant Hunterspider Queen in the Mudfish Swamp.",
+    "filterGroup": "Achievement",
+    "tags": [
+      "Achievement"
+    ],
+    "icon": "DefeatMonster_QueenSpider_AchievementIcon"
+  },
+  {
+    "slug": "demon-shadow",
+    "name": "Demon Shadow",
+    "badge": "Achievement",
+    "emblem": {
+      "top": "AC",
+      "bottom": "TASK"
+    },
+    "subtitle": "Achievement",
+    "summary": "Defeat Steward the Demon Sealer in the Black Castle.",
+    "filterGroup": "Achievement",
+    "tags": [
+      "Achievement"
+    ],
+    "icon": "DefeatMonster_Sebastian_P2_AchievementIcon"
+  },
+  {
+    "slug": "saw-madness",
+    "name": "Saw Madness",
+    "badge": "Achievement",
+    "emblem": {
+      "top": "AC",
+      "bottom": "TASK"
+    },
+    "subtitle": "Achievement",
+    "summary": "Defeat the Warden in the Castle Dungeon.",
+    "filterGroup": "Achievement",
+    "tags": [
+      "Achievement"
+    ],
+    "icon": "DefeatMonster_SewerWarden_AchievementIcon"
+  },
+  {
+    "slug": "calming-the-rage",
+    "name": "Calming the Rage",
+    "badge": "Achievement",
+    "emblem": {
+      "top": "AC",
+      "bottom": "TASK"
+    },
+    "subtitle": "Achievement",
+    "summary": "Defeat the Angry Thunder Spirit in the Crystal Mountain.",
+    "filterGroup": "Achievement",
+    "tags": [
+      "Achievement"
+    ],
+    "icon": "DefeatMonster_Sprit_Thunder_AchievementIcon"
+  },
+  {
+    "slug": "wrath-of-the-black-forest",
+    "name": "Wrath of the Black Forest",
+    "badge": "Achievement",
+    "emblem": {
+      "top": "AC",
+      "bottom": "TASK"
+    },
+    "subtitle": "Achievement",
+    "summary": "Defeat the Forest Guardian in the Black Forest.",
+    "filterGroup": "Achievement",
+    "tags": [
+      "Achievement"
+    ],
+    "icon": "DefeatMonster_WoodKnight_AchievementIcon"
+  },
+  {
+    "slug": "dragon-bones-unite",
+    "name": "Dragon Bones Unite",
+    "badge": "Achievement",
+    "emblem": {
+      "top": "AC",
+      "bottom": "TASK"
+    },
+    "subtitle": "Achievement",
+    "summary": "Collect all 6 Fire Dragon Souls in one successful adventure. - That was a really long detour.",
+    "filterGroup": "Achievement",
+    "tags": [
+      "Achievement"
+    ],
+    "icon": "Dragon_Bone_Unity_AchievementIcon"
+  },
+  {
+    "slug": "equal-exchange",
+    "name": "Equal Exchange",
+    "badge": "Achievement",
+    "emblem": {
+      "top": "AC",
+      "bottom": "TASK"
+    },
+    "subtitle": "Achievement",
+    "summary": "Upgrade the Alchemist's Hut in the camp to the maximum level.",
+    "filterGroup": "Achievement",
+    "tags": [
+      "Achievement"
+    ],
+    "icon": "Equivalent_Exchange_AchievementIcon"
+  },
+  {
+    "slug": "exquisite-craftsmanship",
+    "name": "Exquisite Craftsmanship",
+    "badge": "Achievement",
+    "emblem": {
+      "top": "AC",
+      "bottom": "TASK"
+    },
+    "subtitle": "Achievement",
+    "summary": "Upgrade the Blacksmith in the camp to the maximum level.",
+    "filterGroup": "Achievement",
+    "tags": [
+      "Achievement"
+    ],
+    "icon": "Exquisite_Craft_AchievementIcon"
+  },
+  {
+    "slug": "fiery-passion",
+    "name": "Fiery Passion",
+    "badge": "Achievement",
+    "emblem": {
+      "top": "AC",
+      "bottom": "TASK"
+    },
+    "subtitle": "Achievement",
+    "summary": "Recruit Blazeley as a companion and complete a successful adventure.",
+    "filterGroup": "Achievement",
+    "tags": [
+      "Achievement"
+    ],
+    "icon": "Fiery_Passion_AchievementIcon"
+  },
+  {
+    "slug": "adventure-begins",
+    "name": "Adventure Begins",
+    "badge": "Achievement",
+    "emblem": {
+      "top": "AC",
+      "bottom": "TASK"
+    },
+    "subtitle": "Achievement",
+    "summary": "Enter the camp for the first time.",
+    "filterGroup": "Achievement",
+    "tags": [
+      "Achievement"
+    ],
+    "icon": "FirstEnterCamp_AchievementIcon"
+  },
+  {
+    "slug": "peak-showdown",
+    "name": "Peak Showdown",
+    "badge": "Achievement",
+    "emblem": {
+      "top": "AC",
+      "bottom": "TASK"
+    },
+    "subtitle": "Achievement",
+    "summary": "Enter the Mage Tower.",
+    "filterGroup": "Achievement",
+    "tags": [
+      "Achievement"
+    ],
+    "icon": "FirstEnterMageTower_AchievementIcon"
+  },
+  {
+    "slug": "open-the-gate",
+    "name": "Open the Gate",
+    "badge": "Achievement",
+    "emblem": {
+      "top": "AC",
+      "bottom": "TASK"
+    },
+    "subtitle": "Achievement",
+    "summary": "Successfully open the gate of the Black Castle.",
+    "filterGroup": "Achievement",
+    "tags": [
+      "Achievement"
+    ],
+    "icon": "FirstEnterMainCastle_AchievementIcon"
+  },
+  {
+    "slug": "grant-me-power",
+    "name": "Grant Me Power",
+    "badge": "Achievement",
+    "emblem": {
+      "top": "AC",
+      "bottom": "TASK"
+    },
+    "subtitle": "Achievement",
+    "summary": "Collect your first Soul Inscription.",
+    "filterGroup": "Achievement",
+    "tags": [
+      "Achievement"
+    ],
+    "icon": "FirstGetInscription_AchievementIcon"
+  },
+  {
+    "slug": "party-adventure",
+    "name": "Party Adventure",
+    "badge": "Achievement",
+    "emblem": {
+      "top": "AC",
+      "bottom": "TASK"
+    },
+    "subtitle": "Achievement",
+    "summary": "Start an adventure in online multiplayer mode.",
+    "filterGroup": "Achievement",
+    "tags": [
+      "Achievement"
+    ],
+    "icon": "FirstOnlineGameEnterForest_AchievementIcon"
+  },
+  {
+    "slug": "flames-and-sand",
+    "name": "Flames and Sand",
+    "badge": "Achievement",
+    "emblem": {
+      "top": "AC",
+      "bottom": "TASK"
+    },
+    "subtitle": "Achievement",
+    "summary": "First enter the Saltpeter Desert.",
+    "filterGroup": "Achievement",
+    "tags": [
+      "Achievement"
+    ],
+    "icon": "Flame_Sand_AchievementIcon"
+  },
+  {
+    "slug": "forest-ranger",
+    "name": "Forest Ranger",
+    "badge": "Achievement",
+    "emblem": {
+      "top": "AC",
+      "bottom": "TASK"
+    },
+    "subtitle": "Achievement",
+    "summary": "Recruit Seren as a companion and complete a successful adventure.",
+    "filterGroup": "Achievement",
+    "tags": [
+      "Achievement"
+    ],
+    "icon": "Forest_Ranger_AchievementIcon"
+  },
+  {
+    "slug": "everything-available",
+    "name": "Everything Available",
+    "badge": "Achievement",
+    "emblem": {
+      "top": "AC",
+      "bottom": "TASK"
+    },
+    "subtitle": "Achievement",
+    "summary": "Equip 3 Alchemy Charms at the same time and complete a successful adventure.",
+    "filterGroup": "Achievement",
+    "tags": [
+      "Achievement"
+    ],
+    "icon": "Full_Inventory_AchievementIcon"
+  },
+  {
+    "slug": "brilliant-soulstone",
+    "name": "Brilliant Soulstone",
+    "badge": "Achievement",
+    "emblem": {
+      "top": "AC",
+      "bottom": "TASK"
+    },
+    "subtitle": "Achievement",
+    "summary": "Obtained a dual-affix Soulstone.",
+    "filterGroup": "Achievement",
+    "tags": [
+      "Achievement"
+    ],
+    "icon": "Glorious_Soulstone_AchievementIcon"
+  },
+  {
+    "slug": "ice-maiden",
+    "name": "Ice Maiden",
+    "badge": "Achievement",
+    "emblem": {
+      "top": "AC",
+      "bottom": "TASK"
+    },
+    "subtitle": "Achievement",
+    "summary": "First enter the Frozen Cave.",
+    "filterGroup": "Achievement",
+    "tags": [
+      "Achievement"
+    ],
+    "icon": "Ice_Phantom_AchievementIcon"
+  },
+  {
+    "slug": "imperial-swordsman",
+    "name": "Imperial Swordsman",
+    "badge": "Achievement",
+    "emblem": {
+      "top": "AC",
+      "bottom": "TASK"
+    },
+    "subtitle": "Achievement",
+    "summary": "Recruit Shadow as a companion and complete a successful adventure.",
+    "filterGroup": "Achievement",
+    "tags": [
+      "Achievement"
+    ],
+    "icon": "Imperial_Warrior_AchievementIcon"
+  },
+  {
+    "slug": "constant-improvement",
+    "name": "Constant Improvement",
+    "badge": "Achievement",
+    "emblem": {
+      "top": "AC",
+      "bottom": "TASK"
+    },
+    "subtitle": "Achievement",
+    "summary": "Perform soulstone smelting for the first time at Nia's.",
+    "filterGroup": "Achievement",
+    "tags": [
+      "Achievement"
+    ],
+    "icon": "Improve_Constantly_AchievementIcon"
+  },
+  {
+    "slug": "master-of-all-arts",
+    "name": "Master of All Arts",
+    "badge": "Achievement",
+    "emblem": {
+      "top": "AC",
+      "bottom": "TASK"
+    },
+    "subtitle": "Achievement",
+    "summary": "Unlock 18 Soul Seals.",
+    "filterGroup": "Achievement",
+    "tags": [
+      "Achievement"
+    ],
+    "icon": "Many_Skills_AchievementIcon"
+  },
+  {
+    "slug": "peak-warrior",
+    "name": "Peak Warrior",
+    "badge": "Achievement",
+    "emblem": {
+      "top": "AC",
+      "bottom": "TASK"
+    },
+    "subtitle": "Achievement",
+    "summary": "Activate the resonance of all Soul Seals.",
+    "filterGroup": "Achievement",
+    "tags": [
+      "Achievement"
+    ],
+    "icon": "Martial_God_AchievementIcon"
+  },
+  {
+    "slug": "misty-swamp",
+    "name": "Misty Swamp",
+    "badge": "Achievement",
+    "emblem": {
+      "top": "AC",
+      "bottom": "TASK"
+    },
+    "subtitle": "Achievement",
+    "summary": "First enter the Mudfish Swamp.",
+    "filterGroup": "Achievement",
+    "tags": [
+      "Achievement"
+    ],
+    "icon": "Mist_Swamp_AchievementIcon"
+  },
+  {
+    "slug": "northern-pale-rider",
+    "name": "Northern Pale Rider",
+    "badge": "Achievement",
+    "emblem": {
+      "top": "AC",
+      "bottom": "TASK"
+    },
+    "subtitle": "Achievement",
+    "summary": "Recruit Navarre as a companion and complete a successful adventure.",
+    "filterGroup": "Achievement",
+    "tags": [
+      "Achievement"
+    ],
+    "icon": "North_Pale_Rider_AchievementIcon"
+  },
+  {
+    "slug": "perfect-soulstone",
+    "name": "Perfect Soulstone",
+    "badge": "Achievement",
+    "emblem": {
+      "top": "AC",
+      "bottom": "TASK"
+    },
+    "subtitle": "Achievement",
+    "summary": "Obtain a Level 5 Soulstone.",
+    "filterGroup": "Achievement",
+    "tags": [
+      "Achievement"
+    ],
+    "icon": "Perfect_Soulstone_AchievementIcon"
+  },
+  {
+    "slug": "plagued-body",
+    "name": "Plagued Body",
+    "badge": "Achievement",
+    "emblem": {
+      "top": "AC",
+      "bottom": "TASK"
+    },
+    "subtitle": "Achievement",
+    "summary": "Carry 5 curses and complete a successful adventure.",
+    "filterGroup": "Achievement",
+    "tags": [
+      "Achievement"
+    ],
+    "icon": "Plagued_AchievementIcon"
+  },
+  {
+    "slug": "striving-for-excellence",
+    "name": "Striving for Excellence",
+    "badge": "Achievement",
+    "emblem": {
+      "top": "AC",
+      "bottom": "TASK"
+    },
+    "subtitle": "Achievement",
+    "summary": "Perform soulstone fusion for the first time at Nia's.",
+    "filterGroup": "Achievement",
+    "tags": [
+      "Achievement"
+    ],
+    "icon": "Pursue_Excellence_AchievementIcon"
+  },
+  {
+    "slug": "amnesiac-girl",
+    "name": "Amnesiac Girl",
+    "badge": "Achievement",
+    "emblem": {
+      "top": "AC",
+      "bottom": "TASK"
+    },
+    "subtitle": "Achievement",
+    "summary": "Nia arrives at the Treasure Hunter's camp.",
+    "filterGroup": "Achievement",
+    "tags": [
+      "Achievement"
+    ],
+    "icon": "SaveNPC_FacilityNpc_Daughter_AchievementIcon"
+  },
+  {
+    "slug": "seek-the-truth",
+    "name": "Seek the Truth",
+    "badge": "Achievement",
+    "emblem": {
+      "top": "AC",
+      "bottom": "TASK"
+    },
+    "subtitle": "Achievement",
+    "summary": "Collect all memory fragments.",
+    "filterGroup": "Achievement",
+    "tags": [
+      "Achievement"
+    ],
+    "icon": "Seek_Truth_AchievementIcon"
+  },
+  {
+    "slug": "i-am-legend",
+    "name": "I Am Legend",
+    "badge": "Achievement",
+    "emblem": {
+      "top": "AC",
+      "bottom": "TASK"
+    },
+    "subtitle": "Achievement",
+    "summary": "Synthesize a legendary treasure in one successful adventure.",
+    "filterGroup": "Achievement",
+    "tags": [
+      "Achievement"
+    ],
+    "icon": "Self_Made_Legend_AchievementIcon"
+  },
+  {
+    "slug": "soul-burst",
+    "name": "Soul Burst",
+    "badge": "Achievement",
+    "emblem": {
+      "top": "AC",
+      "bottom": "TASK"
+    },
+    "subtitle": "Achievement",
+    "summary": "Achieve your first great success during soulstone fusion.",
+    "filterGroup": "Achievement",
+    "tags": [
+      "Achievement"
+    ],
+    "icon": "Soul_Burst_AchievementIcon"
+  },
+  {
+    "slug": "war-soul-recast",
+    "name": "War Soul Recast",
+    "badge": "Achievement",
+    "emblem": {
+      "top": "AC",
+      "bottom": "TASK"
+    },
+    "subtitle": "Achievement",
+    "summary": "Activate the full resonance of one Soul Seal.",
+    "filterGroup": "Achievement",
+    "tags": [
+      "Achievement"
+    ],
+    "icon": "Soul_Recast_AchievementIcon"
+  },
+  {
+    "slug": "supreme-soulstone",
+    "name": "Supreme Soulstone",
+    "badge": "Achievement",
+    "emblem": {
+      "top": "AC",
+      "bottom": "TASK"
+    },
+    "subtitle": "Achievement",
+    "summary": "Obtained a special Soulstone.",
+    "filterGroup": "Achievement",
+    "tags": [
+      "Achievement"
+    ],
+    "icon": "Supreme_Soulstone_AchievementIcon"
+  },
+  {
+    "slug": "unity-of-purpose",
+    "name": "Unity of Purpose",
+    "badge": "Achievement",
+    "emblem": {
+      "top": "AC",
+      "bottom": "TASK"
+    },
+    "subtitle": "Achievement",
+    "summary": "Upgrade the Expedition Camp to the maximum level at Armstrong's.",
+    "filterGroup": "Achievement",
+    "tags": [
+      "Achievement"
+    ],
+    "icon": "Unity_AchievementIcon"
+  },
+  {
+    "slug": "unknown-realm",
+    "name": "Unknown Realm",
+    "badge": "Achievement",
+    "emblem": {
+      "top": "AC",
+      "bottom": "TASK"
+    },
+    "subtitle": "Achievement",
+    "summary": "First enter the hidden area of the Mage Tower.",
+    "filterGroup": "Achievement",
+    "tags": [
+      "Achievement"
+    ],
+    "icon": "Unknown_Realm_AchievementIcon"
+  },
+  {
+    "slug": "riverboat-swordsman",
+    "name": "Riverboat Swordsman",
+    "badge": "Achievement",
+    "emblem": {
+      "top": "AC",
+      "bottom": "TASK"
+    },
+    "subtitle": "Achievement",
+    "summary": "Recruit Kasumi as a companion and complete a successful adventure.",
+    "filterGroup": "Achievement",
+    "tags": [
+      "Achievement"
+    ],
+    "icon": "Warship_Swordsman_AchievementIcon"
+  },
+  {
+    "slug": "weapon-master",
+    "name": "Weapon Master",
+    "badge": "Achievement",
+    "emblem": {
+      "top": "AC",
+      "bottom": "TASK"
+    },
+    "subtitle": "Achievement",
+    "summary": "Unlock 27 Soul Seals.",
+    "filterGroup": "Achievement",
+    "tags": [
+      "Achievement"
+    ],
+    "icon": "Weapon_Master_AchievementIcon"
+  },
+  {
+    "slug": "novice",
+    "name": "Novice",
+    "badge": "Achievement",
+    "emblem": {
+      "top": "AC",
+      "bottom": "TASK"
+    },
+    "subtitle": "Achievement",
+    "summary": "Complete a successful adventure on Nightmare difficulty 1.",
+    "filterGroup": "Achievement",
+    "tags": [
+      "Achievement"
+    ],
+    "icon": "WinGameDifficult_ExDifficulty_1_AchievementIcon"
+  },
+  {
+    "slug": "upcoming-talent",
+    "name": "Upcoming Talent",
+    "badge": "Achievement",
+    "emblem": {
+      "top": "AC",
+      "bottom": "TASK"
+    },
+    "subtitle": "Achievement",
+    "summary": "Complete a successful adventure on Nightmare difficulty 2.",
+    "filterGroup": "Achievement",
+    "tags": [
+      "Achievement"
+    ],
+    "icon": "WinGameDifficult_ExDifficulty_2_AchievementIcon"
+  },
+  {
+    "slug": "unrivaled-master",
+    "name": "Unrivaled Master",
+    "badge": "Achievement",
+    "emblem": {
+      "top": "AC",
+      "bottom": "TASK"
+    },
+    "subtitle": "Achievement",
+    "summary": "Complete a successful adventure on Nightmare difficulty 3.",
+    "filterGroup": "Achievement",
+    "tags": [
+      "Achievement"
+    ],
+    "icon": "WinGameDifficult_ExDifficulty_3_AchievementIcon"
+  },
+  {
+    "slug": "supreme-being",
+    "name": "Supreme Being",
+    "badge": "Achievement",
+    "emblem": {
+      "top": "AC",
+      "bottom": "TASK"
+    },
+    "subtitle": "Achievement",
+    "summary": "Complete a successful adventure on Nightmare difficulty 4.",
+    "filterGroup": "Achievement",
+    "tags": [
+      "Achievement"
+    ],
+    "icon": "WinGameDifficult_ExDifficulty_4_AchievementIcon"
+  },
+  {
+    "slug": "transcendent-saint",
+    "name": "Transcendent Saint",
+    "badge": "Achievement",
+    "emblem": {
+      "top": "AC",
+      "bottom": "TASK"
+    },
+    "subtitle": "Achievement",
+    "summary": "Complete a successful adventure on Nightmare difficulty 5.",
+    "filterGroup": "Achievement",
+    "tags": [
+      "Achievement"
+    ],
+    "icon": "WinGameDifficult_ExDifficulty_5_AchievementIcon"
+  },
+  {
+    "slug": "castle-bus",
+    "name": "Castle Bus",
+    "badge": "Achievement",
+    "emblem": {
+      "top": "AC",
+      "bottom": "TASK"
+    },
+    "subtitle": "Achievement",
+    "summary": "Complete a successful adventure on Normal difficulty.",
+    "filterGroup": "Achievement",
+    "tags": [
+      "Achievement"
+    ],
+    "icon": "WinGameDifficult_Normal_AchievementIcon"
+  },
+  {
+    "slug": "ranger-hunter",
+    "name": "Ranger Hunter",
+    "badge": "Achievement",
+    "emblem": {
+      "top": "AC",
+      "bottom": "TASK"
+    },
+    "subtitle": "Achievement",
+    "summary": "Complete a successful adventure using Bow.",
+    "filterGroup": "Achievement",
+    "tags": [
+      "Achievement"
+    ],
+    "icon": "WinWeapon_Bow_AchievementIcon"
+  },
+  {
+    "slug": "agile-slayer",
+    "name": "Agile Slayer",
+    "badge": "Achievement",
+    "emblem": {
+      "top": "AC",
+      "bottom": "TASK"
+    },
+    "subtitle": "Achievement",
+    "summary": "Complete a successful adventure using Dual-Blades.",
+    "filterGroup": "Achievement",
+    "tags": [
+      "Achievement"
+    ],
+    "icon": "WinWeapon_Dual_Blades_AchievementIcon"
+  },
+  {
+    "slug": "steam-demolitionist",
+    "name": "Steam Demolitionist",
+    "badge": "Achievement",
+    "emblem": {
+      "top": "AC",
+      "bottom": "TASK"
+    },
+    "subtitle": "Achievement",
+    "summary": "Complete a successful adventure using Turbo Lance.",
+    "filterGroup": "Achievement",
+    "tags": [
+      "Achievement"
+    ],
+    "icon": "WinWeapon_FistDrill_AchievementIcon"
+  },
+  {
+    "slug": "musketeer",
+    "name": "Musketeer",
+    "badge": "Achievement",
+    "emblem": {
+      "top": "AC",
+      "bottom": "TASK"
+    },
+    "subtitle": "Achievement",
+    "summary": "Complete a successful adventure using Musket.",
+    "filterGroup": "Achievement",
+    "tags": [
+      "Achievement"
+    ],
+    "icon": "WinWeapon_Gun_AchievementIcon"
+  },
+  {
+    "slug": "blademaster",
+    "name": "Blademaster",
+    "badge": "Achievement",
+    "emblem": {
+      "top": "AC",
+      "bottom": "TASK"
+    },
+    "subtitle": "Achievement",
+    "summary": "Complete a successful adventure using Katana.",
+    "filterGroup": "Achievement",
+    "tags": [
+      "Achievement"
+    ],
+    "icon": "WinWeapon_Katana_AchievementIcon"
+  },
+  {
+    "slug": "shadow-master",
+    "name": "Shadow Master",
+    "badge": "Achievement",
+    "emblem": {
+      "top": "AC",
+      "bottom": "TASK"
+    },
+    "subtitle": "Achievement",
+    "summary": "Complete a successful adventure using Phantom Lantern.",
+    "filterGroup": "Achievement",
+    "tags": [
+      "Achievement"
+    ],
+    "icon": "WinWeapon_PhantomLantern_AchievementIcon"
+  },
+  {
+    "slug": "shield-hero",
+    "name": "Shield Hero",
+    "badge": "Achievement",
+    "emblem": {
+      "top": "AC",
+      "bottom": "TASK"
+    },
+    "subtitle": "Achievement",
+    "summary": "Complete a successful adventure using Single-handed weapon.",
+    "filterGroup": "Achievement",
+    "tags": [
+      "Achievement"
+    ],
+    "icon": "WinWeapon_Single_Handed_Melee_AchievementIcon"
+  },
+  {
+    "slug": "archmage",
+    "name": "Archmage",
+    "badge": "Achievement",
+    "emblem": {
+      "top": "AC",
+      "bottom": "TASK"
+    },
+    "subtitle": "Achievement",
+    "summary": "Complete a successful adventure using Staff.",
+    "filterGroup": "Achievement",
+    "tags": [
+      "Achievement"
+    ],
+    "icon": "WinWeapon_Staff_AchievementIcon"
+  },
+  {
+    "slug": "heavy-sword-warrior",
+    "name": "Heavy Sword Warrior",
+    "badge": "Achievement",
+    "emblem": {
+      "top": "AC",
+      "bottom": "TASK"
+    },
+    "subtitle": "Achievement",
+    "summary": "Complete a successful adventure using Two-handed Weapons.",
+    "filterGroup": "Achievement",
+    "tags": [
+      "Achievement"
+    ],
+    "icon": "WinWeapon_Two_Handed_Melee_AchievementIcon"
+  },
+  {
+    "slug": "champion-statue",
+    "name": "Champion Statue",
+    "badge": "Free Quest / Bounty",
+    "emblem": {
+      "top": "FR",
+      "bottom": "TASK"
+    },
+    "subtitle": "Free Quest / Bounty",
+    "summary": "Armstrong hopes that the Treasure Hunters can help record the battle stance of the boss Goblin Champion to provide him with new inspiration for sculpting.",
+    "filterGroup": "Free Quest / Bounty",
+    "tags": [
+      "Free Quest / Bounty"
+    ]
+  },
+  {
+    "slug": "wood-spirit-statue",
+    "name": "Wood Spirit Statue",
+    "badge": "Free Quest / Bounty",
+    "emblem": {
+      "top": "FR",
+      "bottom": "TASK"
+    },
+    "subtitle": "Free Quest / Bounty",
+    "summary": "Armstrong hopes that the Treasure Hunters can help record the battle stance of the boss Forest Guardian to provide him with new inspiration for sculpting.",
+    "filterGroup": "Free Quest / Bounty",
+    "tags": [
+      "Free Quest / Bounty"
+    ]
+  },
+  {
+    "slug": "evil-flower-statue",
+    "name": "Evil Flower Statue",
+    "badge": "Free Quest / Bounty",
+    "emblem": {
+      "top": "FR",
+      "bottom": "TASK"
+    },
+    "subtitle": "Free Quest / Bounty",
+    "summary": "Armstrong hopes that the Treasure Hunters can help record the battle stance of the boss Mad Gardener to provide him with new inspiration for sculpting.",
+    "filterGroup": "Free Quest / Bounty",
+    "tags": [
+      "Free Quest / Bounty"
+    ]
+  },
+  {
+    "slug": "priest-statue",
+    "name": "Priest Statue",
+    "badge": "Free Quest / Bounty",
+    "emblem": {
+      "top": "FR",
+      "bottom": "TASK"
+    },
+    "subtitle": "Free Quest / Bounty",
+    "summary": "Armstrong hopes that the Treasure Hunters can help record the battle stance of the boss Mutated Priest to provide him with new inspiration for sculpting.",
+    "filterGroup": "Free Quest / Bounty",
+    "tags": [
+      "Free Quest / Bounty"
+    ]
+  },
+  {
+    "slug": "alchemy-statue",
+    "name": "Alchemy Statue",
+    "badge": "Free Quest / Bounty",
+    "emblem": {
+      "top": "FR",
+      "bottom": "TASK"
+    },
+    "subtitle": "Free Quest / Bounty",
+    "summary": "Armstrong hopes that the Treasure Hunters can help record the battle stance of the boss Alchemist Eugene to provide him with new inspiration for sculpting.",
+    "filterGroup": "Free Quest / Bounty",
+    "tags": [
+      "Free Quest / Bounty"
+    ]
+  },
+  {
+    "slug": "evil-sword-statue",
+    "name": "Evil Sword Statue",
+    "badge": "Free Quest / Bounty",
+    "emblem": {
+      "top": "FR",
+      "bottom": "TASK"
+    },
+    "subtitle": "Free Quest / Bounty",
+    "summary": "Armstrong hopes that the Treasure Hunters can help record the battle stance of the boss The Last Guardian to provide him with new inspiration for sculpting.",
+    "filterGroup": "Free Quest / Bounty",
+    "tags": [
+      "Free Quest / Bounty"
+    ]
+  },
+  {
+    "slug": "spider-nest-statue",
+    "name": "Spider Nest Statue",
+    "badge": "Free Quest / Bounty",
+    "emblem": {
+      "top": "FR",
+      "bottom": "TASK"
+    },
+    "subtitle": "Free Quest / Bounty",
+    "summary": "Armstrong hopes that the Treasure Hunters can help record the battle stance of the boss Giant Huntspider Queen to provide him with new inspiration for sculpting.",
+    "filterGroup": "Free Quest / Bounty",
+    "tags": [
+      "Free Quest / Bounty"
+    ]
+  },
+  {
+    "slug": "totem-statue",
+    "name": "Totem Statue",
+    "badge": "Free Quest / Bounty",
+    "emblem": {
+      "top": "FR",
+      "bottom": "TASK"
+    },
+    "subtitle": "Free Quest / Bounty",
+    "summary": "Armstrong hopes that the Treasure Hunters can help record the battle stance of the boss Frenzy Fishoid Shaman to provide him with new inspiration for sculpting.",
+    "filterGroup": "Free Quest / Bounty",
+    "tags": [
+      "Free Quest / Bounty"
+    ]
+  },
+  {
+    "slug": "desert-battleship-statue",
+    "name": "Desert Battleship Statue",
+    "badge": "Free Quest / Bounty",
+    "emblem": {
+      "top": "FR",
+      "bottom": "TASK"
+    },
+    "subtitle": "Free Quest / Bounty",
+    "summary": "Armstrong hopes that the Treasure Hunters can help record the battle stance of the boss The Captain to provide him with new inspiration for sculpting.",
+    "filterGroup": "Free Quest / Bounty",
+    "tags": [
+      "Free Quest / Bounty"
+    ]
+  },
+  {
+    "slug": "angler-statue",
+    "name": "Angler Statue",
+    "badge": "Free Quest / Bounty",
+    "emblem": {
+      "top": "FR",
+      "bottom": "TASK"
+    },
+    "subtitle": "Free Quest / Bounty",
+    "summary": "Armstrong hopes that the Treasure Hunters can help record the battle stance of the boss Treasure Anglerfish to provide him with new inspiration for sculpting.",
+    "filterGroup": "Free Quest / Bounty",
+    "tags": [
+      "Free Quest / Bounty"
+    ]
+  },
+  {
+    "slug": "thunder-spirit-statue",
+    "name": "Thunder Spirit Statue",
+    "badge": "Free Quest / Bounty",
+    "emblem": {
+      "top": "FR",
+      "bottom": "TASK"
+    },
+    "subtitle": "Free Quest / Bounty",
+    "summary": "Armstrong hopes that the Treasure Hunters can help record the battle stance of the boss Angry Thunder Spirit to provide him with new inspiration for sculpting.",
+    "filterGroup": "Free Quest / Bounty",
+    "tags": [
+      "Free Quest / Bounty"
+    ]
+  },
+  {
+    "slug": "boulder-statue",
+    "name": "Boulder Statue",
+    "badge": "Free Quest / Bounty",
+    "emblem": {
+      "top": "FR",
+      "bottom": "TASK"
+    },
+    "subtitle": "Free Quest / Bounty",
+    "summary": "Armstrong hopes that the Treasure Hunters can help record the battle stance of the boss Behemoth to provide him with new inspiration for sculpting.",
+    "filterGroup": "Free Quest / Bounty",
+    "tags": [
+      "Free Quest / Bounty"
+    ]
+  },
+  {
+    "slug": "dragon-claw-statue",
+    "name": "Dragon Claw Statue",
+    "badge": "Free Quest / Bounty",
+    "emblem": {
+      "top": "FR",
+      "bottom": "TASK"
+    },
+    "subtitle": "Free Quest / Bounty",
+    "summary": "Armstrong hopes that the Treasure Hunters can help record the battle stance of the boss Crystal Devourer to provide him with new inspiration for sculpting.",
+    "filterGroup": "Free Quest / Bounty",
+    "tags": [
+      "Free Quest / Bounty"
+    ]
+  },
+  {
+    "slug": "katana-statue",
+    "name": "Katana Statue",
+    "badge": "Free Quest / Bounty",
+    "emblem": {
+      "top": "FR",
+      "bottom": "TASK"
+    },
+    "subtitle": "Free Quest / Bounty",
+    "summary": "Armstrong hopes that the Treasure Hunters can help record the battle stance of the boss Phantom of the Lost Swordsman to provide him with new inspiration for sculpting.",
+    "filterGroup": "Free Quest / Bounty",
+    "tags": [
+      "Free Quest / Bounty"
+    ]
+  },
+  {
+    "slug": "castle-armour-statue",
+    "name": "Castle Armour Statue",
+    "badge": "Free Quest / Bounty",
+    "emblem": {
+      "top": "FR",
+      "bottom": "TASK"
+    },
+    "subtitle": "Free Quest / Bounty",
+    "summary": "Armstrong hopes that the Treasure Hunters can help record the battle stance of the boss Wandering Knight to provide him with new inspiration for sculpting.",
+    "filterGroup": "Free Quest / Bounty",
+    "tags": [
+      "Free Quest / Bounty"
+    ]
+  },
+  {
+    "slug": "bear-lord-statue",
+    "name": "Bear Lord Statue",
+    "badge": "Free Quest / Bounty",
+    "emblem": {
+      "top": "FR",
+      "bottom": "TASK"
+    },
+    "subtitle": "Free Quest / Bounty",
+    "summary": "Armstrong hopes that the Treasure Hunters can help record the battle stance of the boss Nightmare Maid to provide him with new inspiration for sculpting.",
+    "filterGroup": "Free Quest / Bounty",
+    "tags": [
+      "Free Quest / Bounty"
+    ]
+  },
+  {
+    "slug": "warden-statue",
+    "name": "Warden Statue",
+    "badge": "Free Quest / Bounty",
+    "emblem": {
+      "top": "FR",
+      "bottom": "TASK"
+    },
+    "subtitle": "Free Quest / Bounty",
+    "summary": "Armstrong hopes that the Treasure Hunters can help record the battle stance of the boss Warden to provide him with new inspiration for sculpting.",
+    "filterGroup": "Free Quest / Bounty",
+    "tags": [
+      "Free Quest / Bounty"
+    ]
+  },
+  {
+    "slug": "mage-lord-statue",
+    "name": "Mage Lord Statue",
+    "badge": "Free Quest / Bounty",
+    "emblem": {
+      "top": "FR",
+      "bottom": "TASK"
+    },
+    "subtitle": "Free Quest / Bounty",
+    "summary": "Armstrong hopes that the Treasure Hunters can help record the battle stance of the boss A Mysterious Shadow to provide him with new inspiration for sculpting.",
+    "filterGroup": "Free Quest / Bounty",
+    "tags": [
+      "Free Quest / Bounty"
+    ]
+  },
+  {
+    "slug": "demon-horn-statue",
+    "name": "Demon Horn Statue",
+    "badge": "Free Quest / Bounty",
+    "emblem": {
+      "top": "FR",
+      "bottom": "TASK"
+    },
+    "subtitle": "Free Quest / Bounty",
+    "summary": "Armstrong hopes that the Treasure Hunters can help record the battle stance of the boss Steward the Demon Sealer to provide him with new inspiration for sculpting.",
+    "filterGroup": "Free Quest / Bounty",
+    "tags": [
+      "Free Quest / Bounty"
+    ]
+  },
+  {
+    "slug": "ethereal-nightmare-statue",
+    "name": "Ethereal Nightmare Statue",
+    "badge": "Free Quest / Bounty",
+    "emblem": {
+      "top": "FR",
+      "bottom": "TASK"
+    },
+    "subtitle": "Free Quest / Bounty",
+    "summary": "Armstrong hopes that the Treasure Hunters can help record the battle stance of the boss Source of the Nightmare to provide him with new inspiration for sculpting.",
+    "filterGroup": "Free Quest / Bounty",
+    "tags": [
+      "Free Quest / Bounty"
+    ]
+  },
+  {
+    "slug": "black-castle-lord-statue",
+    "name": "Black Castle Lord Statue",
+    "badge": "Free Quest / Bounty",
+    "emblem": {
+      "top": "FR",
+      "bottom": "TASK"
+    },
+    "subtitle": "Free Quest / Bounty",
+    "summary": "Armstrong hopes that the Treasure Hunters can help record the battle stance of the boss Lord Alfred to provide him with new inspiration for sculpting.",
+    "filterGroup": "Free Quest / Bounty",
+    "tags": [
+      "Free Quest / Bounty"
+    ]
+  },
+  {
+    "slug": "spirit-tree-statue",
+    "name": "Spirit Tree Statue",
+    "badge": "Free Quest / Bounty",
+    "emblem": {
+      "top": "FR",
+      "bottom": "TASK"
+    },
+    "subtitle": "Free Quest / Bounty",
+    "summary": "Armstrong hopes that the Treasure Hunters can help record the battle stance of the boss Frost Colossus to provide him with new inspiration for sculpting.",
+    "filterGroup": "Free Quest / Bounty",
+    "tags": [
+      "Free Quest / Bounty"
+    ]
+  },
+  {
+    "slug": "the-tailor-s-path",
+    "name": "The Tailor's Path",
+    "badge": "Free Quest / Bounty",
+    "emblem": {
+      "top": "FR",
+      "bottom": "TASK"
+    },
+    "subtitle": "Free Quest / Bounty",
+    "summary": "Stylist Dazzle wants to pursue the art of tailoring. Unlock at least 60 pieces of equipment in the Adventure Records for Dazzle to study.",
+    "filterGroup": "Free Quest / Bounty",
+    "tags": [
+      "Free Quest / Bounty"
+    ]
+  },
+  {
+    "slug": "warrior-s-trial",
+    "name": "Warrior's Trial",
+    "badge": "Free Quest / Bounty",
+    "emblem": {
+      "top": "FR",
+      "bottom": "TASK"
+    },
+    "subtitle": "Free Quest / Bounty",
+    "summary": "Old Hunter Reif's Challenge Hmph! Young hunter! Fend off the Ethereal wielding massive weapons in the Mage Tower, and prove you have the strength to become a warrior.",
+    "filterGroup": "Free Quest / Bounty",
+    "tags": [
+      "Free Quest / Bounty"
+    ]
+  },
+  {
+    "slug": "ranger-s-trial",
+    "name": "Ranger's Trial",
+    "badge": "Free Quest / Bounty",
+    "emblem": {
+      "top": "FR",
+      "bottom": "TASK"
+    },
+    "subtitle": "Free Quest / Bounty",
+    "summary": "Old Hunter Reif's Challenge Hmph! Young hunter! Weave through the ballista fire on the city bridge with agile movements, then strike with precise attacks to pass the ranger’s initiation trial.",
+    "filterGroup": "Free Quest / Bounty",
+    "tags": [
+      "Free Quest / Bounty"
+    ]
+  },
+  {
+    "slug": "lancer-s-honor",
+    "name": "Lancer's Honor",
+    "badge": "Free Quest / Bounty",
+    "emblem": {
+      "top": "FR",
+      "bottom": "TASK"
+    },
+    "subtitle": "Free Quest / Bounty",
+    "summary": "Old Hunter Reif's Challenge Hmph! Young hunter! Stand before the great hammer spewing endless unholy fire, protect your allies, charge into battle, and show the glory of a knight through your actions.",
+    "filterGroup": "Free Quest / Bounty",
+    "tags": [
+      "Free Quest / Bounty"
+    ]
+  },
+  {
+    "slug": "musketeer-s-art",
+    "name": "Musketeer's Art",
+    "badge": "Free Quest / Bounty",
+    "emblem": {
+      "top": "FR",
+      "bottom": "TASK"
+    },
+    "subtitle": "Free Quest / Bounty",
+    "summary": "Old Hunter Reif's Challenge Hmph! Young hunter! Aim true with throws and shots, and paint elegant yet deadly fireworks amid chaos—this is the art of explosions.",
+    "filterGroup": "Free Quest / Bounty",
+    "tags": [
+      "Free Quest / Bounty"
+    ]
+  },
+  {
+    "slug": "hero-s-guard",
+    "name": "Hero's Guard",
+    "badge": "Free Quest / Bounty",
+    "emblem": {
+      "top": "FR",
+      "bottom": "TASK"
+    },
+    "subtitle": "Free Quest / Bounty",
+    "summary": "Old Hunter Reif's Challenge Hmph! Young hunter! Step forward when your allies are in danger, shield the weak with body and might, and compose a hymn to courage!",
+    "filterGroup": "Free Quest / Bounty",
+    "tags": [
+      "Free Quest / Bounty"
+    ]
+  },
+  {
+    "slug": "archmage-s-dominion",
+    "name": "Archmage's Dominion",
+    "badge": "Free Quest / Bounty",
+    "emblem": {
+      "top": "FR",
+      "bottom": "TASK"
+    },
+    "subtitle": "Free Quest / Bounty",
+    "summary": "Old Hunter Reif's Challenge Hmph! Young hunter! Masterfully command various elemental spells, balancing crowd control and damage output, showcasing a Mage’s absolute dominion over magic.",
+    "filterGroup": "Free Quest / Bounty",
+    "tags": [
+      "Free Quest / Bounty"
+    ]
+  },
+  {
+    "slug": "extreme-rescue",
+    "name": "Extreme Rescue",
+    "badge": "Free Quest / Bounty",
+    "emblem": {
+      "top": "FR",
+      "bottom": "TASK"
+    },
+    "subtitle": "Free Quest / Bounty",
+    "summary": "Old Hunter Reif's Challenge Hmph! Young hunter! In the peril of monster siege, rescue your dying teammates in time, and become the Herald of Rain that nourishes the drought-stricken earth.",
+    "filterGroup": "Free Quest / Bounty",
+    "tags": [
+      "Free Quest / Bounty"
+    ]
+  },
+  {
+    "slug": "fortitude",
+    "name": "Fortitude",
+    "badge": "Free Quest / Bounty",
+    "emblem": {
+      "top": "FR",
+      "bottom": "TASK"
+    },
+    "subtitle": "Free Quest / Bounty",
+    "summary": "Old Hunter Reif's Challenge Hmph! Young hunter! Endure heavy blows without falling, and drink boldly against the relentless onslaught of enemies.",
+    "filterGroup": "Free Quest / Bounty",
+    "tags": [
+      "Free Quest / Bounty"
+    ]
+  },
+  {
+    "slug": "battle-medic",
+    "name": "Battle Medic",
+    "badge": "Free Quest / Bounty",
+    "emblem": {
+      "top": "FR",
+      "bottom": "TASK"
+    },
+    "subtitle": "Free Quest / Bounty",
+    "summary": "Old Hunter Reif's Challenge Hmph! Young hunter! Continuously restore health to allies in fierce combat, becoming the reliable backbone of the team.",
+    "filterGroup": "Free Quest / Bounty",
+    "tags": [
+      "Free Quest / Bounty"
+    ]
+  },
+  {
+    "slug": "hero-s-legend",
+    "name": "Hero's Legend",
+    "badge": "Free Quest / Bounty",
+    "emblem": {
+      "top": "FR",
+      "bottom": "TASK"
+    },
+    "subtitle": "Free Quest / Bounty",
+    "summary": "Old Hunter Reif's Challenge Hmph! Young hunter! It is said that the Hero’s Shield burns with the will of vengeance, capable of shattering even icebergs.",
+    "filterGroup": "Free Quest / Bounty",
+    "tags": [
+      "Free Quest / Bounty"
+    ]
+  },
+  {
+    "slug": "warrior-s-valor",
+    "name": "Warrior's Valor",
+    "badge": "Free Quest / Bounty",
+    "emblem": {
+      "top": "FR",
+      "bottom": "TASK"
+    },
+    "subtitle": "Free Quest / Bounty",
+    "summary": "Old Hunter Reif's Challenge Hmph! Young hunter! Confront powerful foes head-on, overpowering them with pure strength and courage, embodying the true spirit of a Warrior.",
+    "filterGroup": "Free Quest / Bounty",
+    "tags": [
+      "Free Quest / Bounty"
+    ]
+  },
+  {
+    "slug": "unmoving-mountain",
+    "name": "Unmoving Mountain",
+    "badge": "Free Quest / Bounty",
+    "emblem": {
+      "top": "FR",
+      "bottom": "TASK"
+    },
+    "subtitle": "Free Quest / Bounty",
+    "summary": "Old Hunter Reif's Challenge Hmph! Young hunter! Hold your ground like an unyielding boulder, never retreating even when surrounded by hordes of monsters.",
+    "filterGroup": "Free Quest / Bounty",
+    "tags": [
+      "Free Quest / Bounty"
+    ]
+  },
+  {
+    "slug": "slayer-s-cunning",
+    "name": "Slayer's Cunning",
+    "badge": "Free Quest / Bounty",
+    "emblem": {
+      "top": "FR",
+      "bottom": "TASK"
+    },
+    "subtitle": "Free Quest / Bounty",
+    "summary": "Old Hunter Reif's Challenge Hmph! Young hunter! Use the environment and ambushes to defeat enemies by surprise, showing the cunning and precision of a hunter.",
+    "filterGroup": "Free Quest / Bounty",
+    "tags": [
+      "Free Quest / Bounty"
+    ]
+  },
+  {
+    "slug": "musketeer-s-potential",
+    "name": "Musketeer's Potential",
+    "badge": "Free Quest / Bounty",
+    "emblem": {
+      "top": "FR",
+      "bottom": "TASK"
+    },
+    "subtitle": "Free Quest / Bounty",
+    "summary": "Old Hunter Reif's Challenge Hmph! Young hunter! Land consecutive critical hits under extreme conditions, unleashing the Musketeer’s hidden combat potential.",
+    "filterGroup": "Free Quest / Bounty",
+    "tags": [
+      "Free Quest / Bounty"
+    ]
+  },
+  {
+    "slug": "omniscient-magic",
+    "name": "Omniscient Magic",
+    "badge": "Free Quest / Bounty",
+    "emblem": {
+      "top": "FR",
+      "bottom": "TASK"
+    },
+    "subtitle": "Free Quest / Bounty",
+    "summary": "Old Hunter Reif's Challenge Hmph! Young hunter! Skillfully wield a variety of weapon techniques, drawing strength from all disciplines to become a versatile all-round hunter.",
+    "filterGroup": "Free Quest / Bounty",
+    "tags": [
+      "Free Quest / Bounty"
+    ]
+  },
+  {
+    "slug": "ranger-s-intuition",
+    "name": "Ranger's Intuition",
+    "badge": "Free Quest / Bounty",
+    "emblem": {
+      "top": "FR",
+      "bottom": "TASK"
+    },
+    "subtitle": "Free Quest / Bounty",
+    "summary": "Old Hunter Reif's Challenge Hmph! Young hunter! Avoid traps and detect ambushes early with keen intuition, turning danger into safety.",
+    "filterGroup": "Free Quest / Bounty",
+    "tags": [
+      "Free Quest / Bounty"
+    ]
+  },
+  {
+    "slug": "lancer-s-bravery",
+    "name": "Lancer's Bravery",
+    "badge": "Free Quest / Bounty",
+    "emblem": {
+      "top": "FR",
+      "bottom": "TASK"
+    },
+    "subtitle": "Free Quest / Bounty",
+    "summary": "Old Hunter Reif's Challenge Hmph! Young hunter! Fearlessly charge against pouring firepower, leading the vanguard and clearing a path for the team.",
+    "filterGroup": "Free Quest / Bounty",
+    "tags": [
+      "Free Quest / Bounty"
+    ]
+  },
+  {
+    "slug": "shadow-master-s-will",
+    "name": "Shadow Master's Will",
+    "badge": "Free Quest / Bounty",
+    "emblem": {
+      "top": "FR",
+      "bottom": "TASK"
+    },
+    "subtitle": "Free Quest / Bounty",
+    "summary": "Old Hunter Reif's Challenge Hmph! Young hunter! Manipulate shadows with immense willpower to steadily cast secret arts.",
+    "filterGroup": "Free Quest / Bounty",
+    "tags": [
+      "Free Quest / Bounty"
+    ]
+  },
+  {
+    "slug": "archmage-s-wisdom",
+    "name": "Archmage's Wisdom",
+    "badge": "Free Quest / Bounty",
+    "emblem": {
+      "top": "FR",
+      "bottom": "TASK"
+    },
+    "subtitle": "Free Quest / Bounty",
+    "summary": "Old Hunter Reif's Challenge Hmph! Young hunter! Skillfully combine magic and environmental mechanics to outwit foes, prevailing through wit rather than brute force.",
+    "filterGroup": "Free Quest / Bounty",
+    "tags": [
+      "Free Quest / Bounty"
+    ]
+  },
+  {
+    "slug": "blademaster-s-delight",
+    "name": "Blademaster's Delight",
+    "badge": "Free Quest / Bounty",
+    "emblem": {
+      "top": "FR",
+      "bottom": "TASK"
+    },
+    "subtitle": "Free Quest / Bounty",
+    "summary": "Old Hunter Reif's Challenge Hmph! Young hunter! Wield your blade like the wind, cutting down foes without mercy, and experience the unique freedom and thrill of a Blademaster in combat.",
+    "filterGroup": "Free Quest / Bounty",
+    "tags": [
+      "Free Quest / Bounty"
+    ]
+  },
+  {
+    "slug": "weapon-research",
+    "name": "Weapon Research",
+    "badge": "Free Quest / Bounty",
+    "emblem": {
+      "top": "FR",
+      "bottom": "TASK"
+    },
+    "subtitle": "Free Quest / Bounty",
+    "summary": "Nadia has discovered a possible method to imbue weapons with elemental enchantments. She requires the Treasure Hunter to collect more weapons to aid her research.",
+    "filterGroup": "Free Quest / Bounty",
+    "tags": [
+      "Free Quest / Bounty"
+    ]
+  },
+  {
+    "slug": "biology-research",
+    "name": "Biology Research",
+    "badge": "Free Quest / Bounty",
+    "emblem": {
+      "top": "FR",
+      "bottom": "TASK"
+    },
+    "subtitle": "Free Quest / Bounty",
+    "summary": "Old Hunter Reif's Challenge Hmph! Young hunter! Veteran hunters excel at summarizing combat experience. By studying the traits of various monsters, they improve their efficiency in battle.",
+    "filterGroup": "Free Quest / Bounty",
+    "tags": [
+      "Free Quest / Bounty"
+    ]
+  },
+  {
+    "slug": "ethereal-s-message",
+    "name": "Ethereal's Message",
+    "badge": "Free Quest / Bounty",
+    "emblem": {
+      "top": "FR",
+      "bottom": "TASK"
+    },
+    "subtitle": "Free Quest / Bounty",
+    "summary": "Nasir asks the treasure hunters to deliver a message to his fellow Ethereals. Bring the crystal holding the sealed information to the Mage Tower where Ethereal links still remain, and they will receive it.",
+    "filterGroup": "Free Quest / Bounty",
+    "tags": [
+      "Free Quest / Bounty"
+    ]
+  },
+  {
+    "slug": "merry-christmas-2025",
+    "name": "Merry Christmas 2025!",
+    "badge": "Free Quest / Bounty",
+    "emblem": {
+      "top": "FR",
+      "bottom": "TASK"
+    },
+    "subtitle": "Free Quest / Bounty",
+    "summary": "Let's have a wonderful Christmas together!",
+    "filterGroup": "Free Quest / Bounty",
+    "tags": [
+      "Free Quest / Bounty"
+    ]
+  },
+  {
+    "slug": "art-is-explosion",
+    "name": "Art is EXPLOSION",
+    "badge": "Free Quest / Bounty",
+    "emblem": {
+      "top": "FR",
+      "bottom": "TASK"
+    },
+    "subtitle": "Free Quest / Bounty",
+    "summary": "Stylist Dazzle wants a record of the Afro hairstyle produced after drinking a certain mysterious potion. Find and drink another bottle of this mysterious potion during an adventure.",
+    "filterGroup": "Free Quest / Bounty",
+    "tags": [
+      "Free Quest / Bounty"
+    ]
+  },
+  {
+    "slug": "collect-weapon-codex-entries",
+    "name": "Collect Weapon Codex Entries",
+    "badge": "Free Quest / Bounty",
+    "emblem": {
+      "top": "FR",
+      "bottom": "TASK"
+    },
+    "subtitle": "Free Quest / Bounty",
+    "summary": "Nadia needs a large number of Weapon Codex Entries for reference to help her upgrade the camp's armory.",
+    "filterGroup": "Free Quest / Bounty",
+    "tags": [
+      "Free Quest / Bounty"
+    ],
+    "icon": "Weapon_Codex_Complete_AchievementIcon"
+  },
+  {
+    "slug": "lost-castle",
+    "name": "Lost Castle",
+    "badge": "Main Quest",
+    "emblem": {
+      "top": "MA",
+      "bottom": "TASK"
+    },
+    "subtitle": "Main Quest",
+    "summary": "The Treasure Hunter begins their investigation in the Black Forest, seeking the legendary Lost Castle. Countless treasures await discovery along the way.",
+    "filterGroup": "Main Quest",
+    "tags": [
+      "Main Quest"
+    ]
+  },
+  {
+    "slug": "mysterious-maiden",
+    "name": "Mysterious Maiden",
+    "badge": "Main Quest",
+    "emblem": {
+      "top": "MA",
+      "bottom": "TASK"
+    },
+    "subtitle": "Main Quest",
+    "summary": "An amnesiac maiden arrives at the camp. Beneath her cute and innocent exterior, a mysterious magic occasionally emanates from her. Speak to her at the Ethereal Statue.",
+    "filterGroup": "Main Quest",
+    "tags": [
+      "Main Quest"
+    ]
+  },
+  {
+    "slug": "castle-depths",
+    "name": "Castle Depths",
+    "badge": "Main Quest",
+    "emblem": {
+      "top": "MA",
+      "bottom": "TASK"
+    },
+    "subtitle": "Main Quest",
+    "summary": "Investigate the depths of Black Castle on behalf of Nia, to discover the source of the voice calling out to her.",
+    "filterGroup": "Main Quest",
+    "tags": [
+      "Main Quest"
+    ]
+  },
+  {
+    "slug": "suspicious-seal",
+    "name": "Suspicious Seal",
+    "badge": "Main Quest",
+    "emblem": {
+      "top": "MA",
+      "bottom": "TASK"
+    },
+    "subtitle": "Main Quest",
+    "summary": "The Treasure Hunter's path is blocked by a seal deep within the castle. Perhaps Nia knows some information about this seal.",
+    "filterGroup": "Main Quest",
+    "tags": [
+      "Main Quest"
+    ]
+  },
+  {
+    "slug": "explore-ethereal-nightmare",
+    "name": "Explore Ethereal Nightmare",
+    "badge": "Main Quest",
+    "emblem": {
+      "top": "MA",
+      "bottom": "TASK"
+    },
+    "subtitle": "Main Quest",
+    "summary": "Via the massive Ethereal Device at the camp, we enter a parallel realm formed by the collective dreams of Ethereals. The Treasure Hunter decides to delve deeper into the Ethereal Nightmare to explore Black Castle for more clues.",
+    "filterGroup": "Main Quest",
+    "tags": [
+      "Main Quest"
+    ]
+  },
+  {
+    "slug": "memory-shards",
+    "name": "Memory Shards",
+    "badge": "Main Quest",
+    "emblem": {
+      "top": "MA",
+      "bottom": "TASK"
+    },
+    "subtitle": "Main Quest",
+    "summary": "The Treasure Hunter finds strange energy remnants within the Ethereal Nightmare. There seems to be hidden information contained within them. This might be one of the clues Nia is looking for.",
+    "filterGroup": "Main Quest",
+    "tags": [
+      "Main Quest"
+    ]
+  },
+  {
+    "slug": "search-for-memory-shards",
+    "name": "Search for Memory Shards",
+    "badge": "Main Quest",
+    "emblem": {
+      "top": "MA",
+      "bottom": "TASK"
+    },
+    "subtitle": "Main Quest",
+    "summary": "What happened in the memory shards actually took place fifty years ago. Gather more shards and analyze their contents with Nia to piece together the truth of the past.",
+    "filterGroup": "Main Quest",
+    "tags": [
+      "Main Quest"
+    ]
+  },
+  {
+    "slug": "depths-of-the-frozen-cave",
+    "name": "Depths of the Frozen Cave",
+    "badge": "Main Quest",
+    "emblem": {
+      "top": "MA",
+      "bottom": "TASK"
+    },
+    "subtitle": "Main Quest",
+    "summary": "As the memory shards are collected, Nia senses that the source of the voice calling her seems to lie deep within the Frozen Cave.",
+    "filterGroup": "Main Quest",
+    "tags": [
+      "Main Quest"
+    ]
+  },
+  {
+    "slug": "break-the-seal",
+    "name": "Break the Seal",
+    "badge": "Main Quest",
+    "emblem": {
+      "top": "MA",
+      "bottom": "TASK"
+    },
+    "subtitle": "Main Quest",
+    "summary": "Combining the powers of Nia and Nina, they have gained the strength to break the seal. Meet her deep within Black Castle at Nightmare Depth 3.",
+    "filterGroup": "Main Quest",
+    "tags": [
+      "Main Quest"
+    ]
+  },
+  {
+    "slug": "repel-the-chaos-god",
+    "name": "Repel the Chaos God",
+    "badge": "Main Quest",
+    "emblem": {
+      "top": "MA",
+      "bottom": "TASK"
+    },
+    "subtitle": "Main Quest",
+    "summary": "Enter the Wizard's Tower and defeat and seal the Chaos God alongside Nia.",
+    "filterGroup": "Main Quest",
+    "tags": [
+      "Main Quest"
+    ]
+  },
+  {
+    "slug": "wait-for-device-modification",
+    "name": "Wait for Device Modification",
+    "badge": "Main Quest",
+    "emblem": {
+      "top": "MA",
+      "bottom": "TASK"
+    },
+    "subtitle": "Main Quest",
+    "summary": "We've finally found a way to locate the Chaos God's true form. Everyone immediately sets to work, each hoping to contribute their part. For now, the Treasure Hunter must remain calm and resolute, freely explore the surrounding areas, and wait for the renovations to be completed.",
+    "filterGroup": "Main Quest",
+    "tags": [
+      "Main Quest"
+    ]
+  },
+  {
+    "slug": "seal-the-chaos-god",
+    "name": "Seal the Chaos God",
+    "badge": "Main Quest",
+    "emblem": {
+      "top": "MA",
+      "bottom": "TASK"
+    },
+    "subtitle": "Main Quest",
+    "summary": "Through everyone's combined efforts, the modification of the Ethereal Device is finally complete. Now, with the power of all people behind them, the Treasure Hunter shall teach the arrogant Chaos God a lesson!",
+    "filterGroup": "Main Quest",
+    "tags": [
+      "Main Quest"
+    ]
+  }
+]

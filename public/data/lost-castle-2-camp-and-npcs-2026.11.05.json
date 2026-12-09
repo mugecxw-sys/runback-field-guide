@@ -1,0 +1,2560 @@
+[
+  {
+    "slug": "marquion",
+    "name": "Marquion",
+    "badge": "NPC",
+    "emblem": {
+      "top": "NP",
+      "bottom": "CAMP"
+    },
+    "subtitle": "Camp / World Character",
+    "summary": "The famous “Mad Alchemist.”",
+    "filterGroup": "NPC",
+    "tags": [
+      "NPC"
+    ],
+    "icon": "UI_CharacterPaints_Alch_MainArt_V2"
+  },
+  {
+    "slug": "armstrong",
+    "name": "Armstrong",
+    "badge": "NPC",
+    "emblem": {
+      "top": "NP",
+      "bottom": "CAMP"
+    },
+    "subtitle": "Camp / World Character",
+    "summary": "The famed builder, in charge of the construction in the camp.",
+    "filterGroup": "NPC",
+    "tags": [
+      "NPC"
+    ],
+    "icon": "UI_CharacterPaints_Daddy_MainArt_V2"
+  },
+  {
+    "slug": "nia",
+    "name": "Nia",
+    "badge": "NPC",
+    "emblem": {
+      "top": "NP",
+      "bottom": "CAMP"
+    },
+    "subtitle": "Camp / World Character",
+    "summary": "The mysterious Sorceress Girl.",
+    "filterGroup": "NPC",
+    "tags": [
+      "NPC"
+    ],
+    "icon": "UI_CharacterPaints_Daughter"
+  },
+  {
+    "slug": "eliana",
+    "name": "Eliana",
+    "badge": "NPC",
+    "emblem": {
+      "top": "NP",
+      "bottom": "CAMP"
+    },
+    "subtitle": "Camp / World Character",
+    "summary": "The famous wandering fortune-teller.",
+    "filterGroup": "NPC",
+    "tags": [
+      "NPC"
+    ]
+  },
+  {
+    "slug": "greedrick",
+    "name": "Greedrick",
+    "badge": "NPC",
+    "emblem": {
+      "top": "NP",
+      "bottom": "CAMP"
+    },
+    "subtitle": "Camp / World Character",
+    "summary": "The Goblin merchant. Watch your wallet.",
+    "filterGroup": "NPC",
+    "tags": [
+      "NPC"
+    ],
+    "icon": "UI_CharacterPaints_GoblinMerchant"
+  },
+  {
+    "slug": "dazzle",
+    "name": "Dazzle",
+    "badge": "NPC",
+    "emblem": {
+      "top": "NP",
+      "bottom": "CAMP"
+    },
+    "subtitle": "Camp / World Character",
+    "summary": "The Goblin stylist. Do you really trust a Goblin with your head?",
+    "filterGroup": "NPC",
+    "tags": [
+      "NPC"
+    ],
+    "icon": "UI_CharacterPaints_GoblinSty_tmp"
+  },
+  {
+    "slug": "kiwi",
+    "name": "Kiwi",
+    "badge": "NPC",
+    "emblem": {
+      "top": "NP",
+      "bottom": "CAMP"
+    },
+    "subtitle": "Camp / World Character",
+    "summary": "*A Treasure Hunter from the player community. A learned Elf scholar and recorder for the Treasure Hunters Guild.",
+    "filterGroup": "NPC",
+    "tags": [
+      "NPC"
+    ],
+    "icon": "UI_CharacterPaints_AdminE_MainArt_V2"
+  },
+  {
+    "slug": "ravia",
+    "name": "Ravia",
+    "badge": "NPC",
+    "emblem": {
+      "top": "NP",
+      "bottom": "CAMP"
+    },
+    "subtitle": "Camp / World Character",
+    "summary": "The camp and billboard manager.",
+    "filterGroup": "NPC",
+    "tags": [
+      "NPC"
+    ],
+    "icon": "UI_CharacterPaints_AdminE_MainArt_V2"
+  },
+  {
+    "slug": "nadia",
+    "name": "Nadia",
+    "badge": "NPC",
+    "emblem": {
+      "top": "NP",
+      "bottom": "CAMP"
+    },
+    "subtitle": "Camp / World Character",
+    "summary": "An enthusiastic half-Elven blacksmith. Selena’s sister.",
+    "filterGroup": "NPC",
+    "tags": [
+      "NPC"
+    ],
+    "icon": "UI_CharacterPaints_Smiths_MainArt_V2"
+  },
+  {
+    "slug": "selena",
+    "name": "Selena",
+    "badge": "NPC",
+    "emblem": {
+      "top": "NP",
+      "bottom": "CAMP"
+    },
+    "subtitle": "Camp / World Character",
+    "summary": "An introverted half-Elven blacksmith. Nadia’s sister.",
+    "filterGroup": "NPC",
+    "tags": [
+      "NPC"
+    ],
+    "icon": "UI_CharacterPaints_SmithsYounger_tmp"
+  },
+  {
+    "slug": "weapon-master",
+    "name": "Weapon Master",
+    "badge": "NPC",
+    "emblem": {
+      "top": "NP",
+      "bottom": "CAMP"
+    },
+    "subtitle": "Camp / World Character",
+    "summary": "A legendary Treasure Hunter who excels with all weapons.",
+    "filterGroup": "NPC",
+    "tags": [
+      "NPC"
+    ],
+    "icon": "UI_CharacterPaints_Dog"
+  },
+  {
+    "slug": "nasir",
+    "name": "Nasir",
+    "badge": "NPC",
+    "emblem": {
+      "top": "NP",
+      "bottom": "CAMP"
+    },
+    "subtitle": "Camp / World Character",
+    "summary": "The Ethereal in the cage.",
+    "filterGroup": "NPC",
+    "tags": [
+      "NPC"
+    ],
+    "icon": "UI_CharacterPaints_Ethreal2_tmp"
+  },
+  {
+    "slug": "marquion-2",
+    "name": "Marquion",
+    "badge": "NPC",
+    "emblem": {
+      "top": "NP",
+      "bottom": "CAMP"
+    },
+    "subtitle": "Camp / World Character",
+    "summary": "The famous “Mad Alchemist.”",
+    "filterGroup": "NPC",
+    "tags": [
+      "NPC"
+    ],
+    "icon": "UI_CharacterPaints_Alch_MainArt_V2"
+  },
+  {
+    "slug": "mud-frog-prince",
+    "name": "Mud Frog Prince",
+    "badge": "NPC",
+    "emblem": {
+      "top": "NP",
+      "bottom": "CAMP"
+    },
+    "subtitle": "Camp / World Character",
+    "summary": "An unlucky guy cursed into a mud frog by a Fishoid shaman's black magic.",
+    "filterGroup": "NPC",
+    "tags": [
+      "NPC"
+    ],
+    "icon": "UI_CharacterPaintsPNPC_Bruno"
+  },
+  {
+    "slug": "wanderer-elder-fishiod",
+    "name": "Wanderer Elder Fishiod",
+    "badge": "NPC",
+    "emblem": {
+      "top": "NP",
+      "bottom": "CAMP"
+    },
+    "subtitle": "Camp / World Character",
+    "summary": "The elder fishiod that escaped from Mudfish Swamp seems able to communicate with us.",
+    "filterGroup": "NPC",
+    "tags": [
+      "NPC"
+    ]
+  },
+  {
+    "slug": "naughty-young-fishoid",
+    "name": "Naughty Young Fishoid",
+    "badge": "NPC",
+    "emblem": {
+      "top": "NP",
+      "bottom": "CAMP"
+    },
+    "subtitle": "Camp / World Character",
+    "summary": "A young Fishoid who fled home with his grandpa.",
+    "filterGroup": "NPC",
+    "tags": [
+      "NPC"
+    ]
+  },
+  {
+    "slug": "cowardly-young-fishoid",
+    "name": "Cowardly Young Fishoid",
+    "badge": "NPC",
+    "emblem": {
+      "top": "NP",
+      "bottom": "CAMP"
+    },
+    "subtitle": "Camp / World Character",
+    "summary": "A young Fishoid who fled home with his grandpa.",
+    "filterGroup": "NPC",
+    "tags": [
+      "NPC"
+    ]
+  },
+  {
+    "slug": "lord-alfred",
+    "name": "Lord Alfred",
+    "badge": "NPC",
+    "emblem": {
+      "top": "NP",
+      "bottom": "CAMP"
+    },
+    "subtitle": "Camp / World Character",
+    "summary": "Lord of the Black Castle and the descendant of the forefathers of Riyado.",
+    "filterGroup": "NPC",
+    "tags": [
+      "NPC"
+    ]
+  },
+  {
+    "slug": "nia-2",
+    "name": "Nia",
+    "badge": "NPC",
+    "emblem": {
+      "top": "NP",
+      "bottom": "CAMP"
+    },
+    "subtitle": "Camp / World Character",
+    "summary": "The mysterious Sorceress Girl.",
+    "filterGroup": "NPC",
+    "tags": [
+      "NPC"
+    ],
+    "icon": "UI_CharacterPaints_Daughter"
+  },
+  {
+    "slug": "nina",
+    "name": "Nina",
+    "badge": "NPC",
+    "emblem": {
+      "top": "NP",
+      "bottom": "CAMP"
+    },
+    "subtitle": "Camp / World Character",
+    "summary": "The mysterious maiden. She is the key to sealing the Chaos God.",
+    "filterGroup": "NPC",
+    "tags": [
+      "NPC"
+    ],
+    "icon": "UI_CharacterPaints_NinaReal_MainArt"
+  },
+  {
+    "slug": "old-hunter-tuck",
+    "name": "Old Hunter Tuck",
+    "badge": "NPC",
+    "emblem": {
+      "top": "NP",
+      "bottom": "CAMP"
+    },
+    "subtitle": "Camp / World Character",
+    "summary": "The self-proclaimed “First Hunter.”",
+    "filterGroup": "NPC",
+    "tags": [
+      "NPC"
+    ],
+    "icon": "UI_CharacterPaints_Trainer"
+  },
+  {
+    "slug": "old-hunter-tuck-2",
+    "name": "Old Hunter Tuck",
+    "badge": "NPC",
+    "emblem": {
+      "top": "NP",
+      "bottom": "CAMP"
+    },
+    "subtitle": "Camp / World Character",
+    "summary": "The self-proclaimed “First Hunter.”",
+    "filterGroup": "NPC",
+    "tags": [
+      "NPC"
+    ],
+    "icon": "UI_CharacterPaints_Trainer"
+  },
+  {
+    "slug": "cautious-ethereal-scavenger",
+    "name": "Cautious Ethereal Scavenger",
+    "badge": "NPC",
+    "emblem": {
+      "top": "NP",
+      "bottom": "CAMP"
+    },
+    "subtitle": "Camp / World Character",
+    "summary": "This Ethereal wants to exchange the treasure he’s collected for your Soul Crystals, but he will only grant them at random once you pay him.",
+    "filterGroup": "NPC",
+    "tags": [
+      "NPC"
+    ],
+    "icon": "UI_CharacterPaints_Ethreal_tmp"
+  },
+  {
+    "slug": "ethereal-tutor",
+    "name": "Ethereal Tutor",
+    "badge": "NPC",
+    "emblem": {
+      "top": "NP",
+      "bottom": "CAMP"
+    },
+    "subtitle": "Camp / World Character",
+    "summary": "Weapon tutorial instructor.",
+    "filterGroup": "NPC",
+    "tags": [
+      "NPC"
+    ],
+    "icon": "UI_CharacterPaints_Ethreal2_tmp"
+  },
+  {
+    "slug": "nadia-2",
+    "name": "Nadia",
+    "badge": "NPC",
+    "emblem": {
+      "top": "NP",
+      "bottom": "CAMP"
+    },
+    "subtitle": "Camp / World Character",
+    "summary": "An enthusiastic half-Elven blacksmith. Selena’s sister.",
+    "filterGroup": "NPC",
+    "tags": [
+      "NPC"
+    ],
+    "icon": "UI_CharacterPaints_Smiths_MainArt_V2"
+  },
+  {
+    "slug": "selena-2",
+    "name": "Selena",
+    "badge": "NPC",
+    "emblem": {
+      "top": "NP",
+      "bottom": "CAMP"
+    },
+    "subtitle": "Camp / World Character",
+    "summary": "An introverted half-Elven blacksmith. Nadia’s sister.",
+    "filterGroup": "NPC",
+    "tags": [
+      "NPC"
+    ],
+    "icon": "UI_CharacterPaints_SmithsYounger_tmp"
+  },
+  {
+    "slug": "wandering-ethereal",
+    "name": "Wandering Ethereal",
+    "badge": "NPC",
+    "emblem": {
+      "top": "NP",
+      "bottom": "CAMP"
+    },
+    "subtitle": "Camp / World Character",
+    "summary": "The Wandering Ethereals are collecting Soul Crystals. You can exchange Soul Crystals for their treasures.",
+    "filterGroup": "NPC",
+    "tags": [
+      "NPC"
+    ],
+    "icon": "UI_CharacterPaints_Ethreal2_tmp"
+  },
+  {
+    "slug": "chu-xianzi",
+    "name": "Chu Xianzi",
+    "badge": "NPC",
+    "emblem": {
+      "top": "NP",
+      "bottom": "CAMP"
+    },
+    "subtitle": "Camp / World Character",
+    "summary": "*A Treasure Hunter from the player community. A mighty Falcon warrior and renowned Treasure Hunter.",
+    "filterGroup": "NPC",
+    "tags": [
+      "NPC"
+    ],
+    "icon": "UI_CharacterPaintsPNPC_Chu"
+  },
+  {
+    "slug": "delta",
+    "name": "Delta",
+    "badge": "NPC",
+    "emblem": {
+      "top": "NP",
+      "bottom": "CAMP"
+    },
+    "subtitle": "Camp / World Character",
+    "summary": "*A Treasure Hunter from the player community. Guild mechanist, weapon enthusiast, friendly, and talkative.",
+    "filterGroup": "NPC",
+    "tags": [
+      "NPC"
+    ],
+    "icon": "UI_CharacterPaintsPNPC_Delta"
+  },
+  {
+    "slug": "fuchia",
+    "name": "Fuchia",
+    "badge": "NPC",
+    "emblem": {
+      "top": "NP",
+      "bottom": "CAMP"
+    },
+    "subtitle": "Camp / World Character",
+    "summary": "*A Treasure Hunter from the player community. A mysterious masked huntress.",
+    "filterGroup": "NPC",
+    "tags": [
+      "NPC"
+    ],
+    "icon": "UI_CharacterPaintsPNPC_Fuchia"
+  },
+  {
+    "slug": "hasta",
+    "name": "Hasta",
+    "badge": "NPC",
+    "emblem": {
+      "top": "NP",
+      "bottom": "CAMP"
+    },
+    "subtitle": "Camp / World Character",
+    "summary": "*A Treasure Hunter from the player community. A Treasure Hunter burdened by a curse.",
+    "filterGroup": "NPC",
+    "tags": [
+      "NPC"
+    ],
+    "icon": "UI_CharacterPaintsPNPC_Haste"
+  },
+  {
+    "slug": "kiwi-2",
+    "name": "Kiwi",
+    "badge": "NPC",
+    "emblem": {
+      "top": "NP",
+      "bottom": "CAMP"
+    },
+    "subtitle": "Camp / World Character",
+    "summary": "*A Treasure Hunter from the player community. A learned Elf scholar and recorder for the Treasure Hunters Guild.",
+    "filterGroup": "NPC",
+    "tags": [
+      "NPC"
+    ],
+    "icon": "UI_CharacterPaintsPNPC_Kiwi"
+  },
+  {
+    "slug": "luegong",
+    "name": "Luegong",
+    "badge": "NPC",
+    "emblem": {
+      "top": "NP",
+      "bottom": "CAMP"
+    },
+    "subtitle": "Camp / World Character",
+    "summary": "*A Treasure Hunter from the player community. A round-faced tiger-headed Treasure Hunter, and oh so experienced.",
+    "filterGroup": "NPC",
+    "tags": [
+      "NPC"
+    ],
+    "icon": "UI_CharacterPaintsPNPC_Luegong"
+  },
+  {
+    "slug": "star-knows",
+    "name": "Star Knows",
+    "badge": "NPC",
+    "emblem": {
+      "top": "NP",
+      "bottom": "CAMP"
+    },
+    "subtitle": "Camp / World Character",
+    "summary": "*A Treasure Hunter from the player community. A mysterious traveling Treasure Hunter.",
+    "filterGroup": "NPC",
+    "tags": [
+      "NPC"
+    ],
+    "icon": "UI_CharacterPaintsPNPC_Starknows"
+  },
+  {
+    "slug": "yeloong",
+    "name": "Yeloong",
+    "badge": "NPC",
+    "emblem": {
+      "top": "NP",
+      "bottom": "CAMP"
+    },
+    "subtitle": "Camp / World Character",
+    "summary": "*A Treasure Hunter from the player community. A seasoned Treasure Hunter.",
+    "filterGroup": "NPC",
+    "tags": [
+      "NPC"
+    ],
+    "icon": "UI_CharacterPaintsPNPC_Yeloong"
+  },
+  {
+    "slug": "nadia-3",
+    "name": "Nadia",
+    "badge": "NPC",
+    "emblem": {
+      "top": "NP",
+      "bottom": "CAMP"
+    },
+    "subtitle": "Camp / World Character",
+    "summary": "An enthusiastic half-Elven blacksmith. Selena’s sister.",
+    "filterGroup": "NPC",
+    "tags": [
+      "NPC"
+    ],
+    "icon": "UI_CharacterPaints_Smiths_MainArt_V2"
+  },
+  {
+    "slug": "nia-3",
+    "name": "Nia",
+    "badge": "NPC",
+    "emblem": {
+      "top": "NP",
+      "bottom": "CAMP"
+    },
+    "subtitle": "Camp / World Character",
+    "summary": "The mysterious Sorceress Girl.",
+    "filterGroup": "NPC",
+    "tags": [
+      "NPC"
+    ],
+    "icon": "UI_CharacterPaints_Daughter"
+  },
+  {
+    "slug": "weapon-master-2",
+    "name": "Weapon Master",
+    "badge": "NPC",
+    "emblem": {
+      "top": "NP",
+      "bottom": "CAMP"
+    },
+    "subtitle": "Camp / World Character",
+    "summary": "A legendary Treasure Hunter who excels with all weapons.",
+    "filterGroup": "NPC",
+    "tags": [
+      "NPC"
+    ],
+    "icon": "UI_CharacterPaints_Daughter"
+  },
+  {
+    "slug": "weapon-master-3",
+    "name": "Weapon Master",
+    "badge": "NPC",
+    "emblem": {
+      "top": "NP",
+      "bottom": "CAMP"
+    },
+    "subtitle": "Camp / World Character",
+    "summary": "The legendary Treasure Hunter who excels with all weapons.",
+    "filterGroup": "NPC",
+    "tags": [
+      "NPC"
+    ],
+    "icon": "UI_CharacterPaints_Dog"
+  },
+  {
+    "slug": "weapon-master-4",
+    "name": "Weapon Master",
+    "badge": "NPC",
+    "emblem": {
+      "top": "NP",
+      "bottom": "CAMP"
+    },
+    "subtitle": "Camp / World Character",
+    "summary": "The legendary Treasure Hunter who excels with all weapons.",
+    "filterGroup": "NPC",
+    "tags": [
+      "NPC"
+    ],
+    "icon": "UI_CharacterPaints_Dog"
+  },
+  {
+    "slug": "seren",
+    "name": "Seren",
+    "badge": "NPC",
+    "emblem": {
+      "top": "NP",
+      "bottom": "CAMP"
+    },
+    "subtitle": "Camp / World Character",
+    "summary": "The Elven ranger from the border forest.",
+    "filterGroup": "NPC",
+    "tags": [
+      "NPC"
+    ],
+    "icon": "UI_CharacterPaints_BowBoy"
+  },
+  {
+    "slug": "shadow",
+    "name": "Shadow",
+    "badge": "NPC",
+    "emblem": {
+      "top": "NP",
+      "bottom": "CAMP"
+    },
+    "subtitle": "Camp / World Character",
+    "summary": "The mysterious warrior from the Eastern Red-jade Empire.",
+    "filterGroup": "NPC",
+    "tags": [
+      "NPC"
+    ],
+    "icon": "UI_CharacterPaints_DBGirl"
+  },
+  {
+    "slug": "kasumi",
+    "name": "Kasumi",
+    "badge": "NPC",
+    "emblem": {
+      "top": "NP",
+      "bottom": "CAMP"
+    },
+    "subtitle": "Camp / World Character",
+    "summary": "The swordsman from the island nation of Ryosen.",
+    "filterGroup": "NPC",
+    "tags": [
+      "NPC"
+    ],
+    "icon": "UI_CharacterPaints_TachiLady"
+  },
+  {
+    "slug": "blazeley",
+    "name": "Blazeley",
+    "badge": "NPC",
+    "emblem": {
+      "top": "NP",
+      "bottom": "CAMP"
+    },
+    "subtitle": "Camp / World Character",
+    "summary": "“My heart is burning like a furnace!”",
+    "filterGroup": "NPC",
+    "tags": [
+      "NPC"
+    ],
+    "icon": "UI_CharacterPaints_FurnaceMan"
+  },
+  {
+    "slug": "elena",
+    "name": "Elena",
+    "badge": "NPC",
+    "emblem": {
+      "top": "NP",
+      "bottom": "CAMP"
+    },
+    "subtitle": "Camp / World Character",
+    "summary": "A budding Treasure Hunter.",
+    "filterGroup": "NPC",
+    "tags": [
+      "NPC"
+    ],
+    "icon": "UI_CharacterPaints_SheildGirl"
+  },
+  {
+    "slug": "raven",
+    "name": "Raven",
+    "badge": "NPC",
+    "emblem": {
+      "top": "NP",
+      "bottom": "CAMP"
+    },
+    "subtitle": "Camp / World Character",
+    "summary": "The young mage from Riyado.",
+    "filterGroup": "NPC",
+    "tags": [
+      "NPC"
+    ],
+    "icon": "UI_CharacterPaints_StaffMan"
+  },
+  {
+    "slug": "otherworld-hero",
+    "name": "Otherworld Hero",
+    "badge": "NPC",
+    "emblem": {
+      "top": "NP",
+      "bottom": "CAMP"
+    },
+    "subtitle": "Camp / World Character",
+    "summary": "A hero unexpectedly transported here, skilled in magic.",
+    "filterGroup": "NPC",
+    "tags": [
+      "NPC"
+    ],
+    "icon": "UI_CrossCharacterPaints_Magicraft"
+  },
+  {
+    "slug": "navarre",
+    "name": "Navarre",
+    "badge": "NPC",
+    "emblem": {
+      "top": "NP",
+      "bottom": "CAMP"
+    },
+    "subtitle": "Camp / World Character",
+    "summary": "A knight from the northern border of the Empire.",
+    "filterGroup": "NPC",
+    "tags": [
+      "NPC"
+    ],
+    "icon": "UI_CharacterPaints_BigSwordMan"
+  },
+  {
+    "slug": "fix-alchemist-s-hut",
+    "name": "Fix Alchemist's Hut",
+    "badge": "Camp Facility",
+    "emblem": {
+      "top": "CF",
+      "bottom": "UPG"
+    },
+    "subtitle": "Camp Upgrade",
+    "summary": "Help Marquion repair his Mobile Alchemy Hut. Marquion can then upgrade your Elixir Vial.",
+    "filterGroup": "Camp Facility",
+    "tags": [
+      "Camp Facility"
+    ]
+  },
+  {
+    "slug": "physique-potion",
+    "name": "Physique Potion",
+    "badge": "Camp Facility",
+    "emblem": {
+      "top": "CF",
+      "bottom": "UPG"
+    },
+    "subtitle": "Camp Upgrade",
+    "summary": "Help Marquion upgrade his equipment for refining Physique Potions. *Injury health is the portion of health lost after being injured that can naturally recover.",
+    "filterGroup": "Camp Facility",
+    "tags": [
+      "Camp Facility"
+    ]
+  },
+  {
+    "slug": "magic-potion",
+    "name": "Magic Potion",
+    "badge": "Camp Facility",
+    "emblem": {
+      "top": "CF",
+      "bottom": "UPG"
+    },
+    "subtitle": "Camp Upgrade",
+    "summary": "Help Marquion optimize his equipment for refining Magic Potions.",
+    "filterGroup": "Camp Facility",
+    "tags": [
+      "Camp Facility"
+    ]
+  },
+  {
+    "slug": "expanded-elixir-vial",
+    "name": "Expanded Elixir Vial",
+    "badge": "Camp Facility",
+    "emblem": {
+      "top": "CF",
+      "bottom": "UPG"
+    },
+    "subtitle": "Camp Upgrade",
+    "summary": "Provide coins for purchasing materials so Marquion can upgrade your Elixir Vial.",
+    "filterGroup": "Camp Facility",
+    "tags": [
+      "Camp Facility"
+    ]
+  },
+  {
+    "slug": "restoration-potion",
+    "name": "Restoration Potion",
+    "badge": "Camp Facility",
+    "emblem": {
+      "top": "CF",
+      "bottom": "UPG"
+    },
+    "subtitle": "Camp Upgrade",
+    "summary": "Marquion wants to research a new potion that will help treasure hunters better survive extremely dangerous situations.",
+    "filterGroup": "Camp Facility",
+    "tags": [
+      "Camp Facility"
+    ]
+  },
+  {
+    "slug": "expanded-amulet",
+    "name": "Expanded Amulet",
+    "badge": "Camp Facility",
+    "emblem": {
+      "top": "CF",
+      "bottom": "UPG"
+    },
+    "subtitle": "Camp Upgrade",
+    "summary": "Marquion thinks that the capacity of the Alchemical Amulet can be optimized.",
+    "filterGroup": "Camp Facility",
+    "tags": [
+      "Camp Facility"
+    ]
+  },
+  {
+    "slug": "fountain-of-life-research",
+    "name": "Fountain of Life Research",
+    "badge": "Camp Facility",
+    "emblem": {
+      "top": "CF",
+      "bottom": "UPG"
+    },
+    "subtitle": "Camp Upgrade",
+    "summary": "Help Marquion study the Ethereal’s Fountain of Life devices, from which we can harvest more life energy.",
+    "filterGroup": "Camp Facility",
+    "tags": [
+      "Camp Facility"
+    ]
+  },
+  {
+    "slug": "expanded-amulet-2",
+    "name": "Expanded Amulet",
+    "badge": "Camp Facility",
+    "emblem": {
+      "top": "CF",
+      "bottom": "UPG"
+    },
+    "subtitle": "Camp Upgrade",
+    "summary": "Marquion thinks that the capacity of the Alchemical Amulet can be optimized.",
+    "filterGroup": "Camp Facility",
+    "tags": [
+      "Camp Facility"
+    ]
+  },
+  {
+    "slug": "rune-extraction-device",
+    "name": "Rune Extraction Device",
+    "badge": "Camp Facility",
+    "emblem": {
+      "top": "CF",
+      "bottom": "UPG"
+    },
+    "subtitle": "Camp Upgrade",
+    "summary": "Through research, we can also extract Ethereal rune power from the Fountain of Life.",
+    "filterGroup": "Camp Facility",
+    "tags": [
+      "Camp Facility"
+    ]
+  },
+  {
+    "slug": "emergency-mechanism",
+    "name": "Emergency Mechanism",
+    "badge": "Camp Facility",
+    "emblem": {
+      "top": "CF",
+      "bottom": "UPG"
+    },
+    "subtitle": "Camp Upgrade",
+    "summary": "Help Marquion prepare more alchemy equipment, and he will design an emergency delivery mechanism for our Elixir Vial.",
+    "filterGroup": "Camp Facility",
+    "tags": [
+      "Camp Facility"
+    ]
+  },
+  {
+    "slug": "build-the-blacksmith-s-shop",
+    "name": "Build the Blacksmith's Shop",
+    "badge": "Camp Facility",
+    "emblem": {
+      "top": "CF",
+      "bottom": "UPG"
+    },
+    "subtitle": "Camp Upgrade",
+    "summary": "Build the Blacksmith's Shop for the half-Elf sisters.",
+    "filterGroup": "Camp Facility",
+    "tags": [
+      "Camp Facility"
+    ]
+  },
+  {
+    "slug": "armor-proficiency",
+    "name": "Armor Proficiency",
+    "badge": "Camp Facility",
+    "emblem": {
+      "top": "CF",
+      "bottom": "UPG"
+    },
+    "subtitle": "Camp Upgrade",
+    "summary": "Expand the equipment-building room to help the blacksmiths study Armor materials that provide different bonus effects based on the material.",
+    "filterGroup": "Camp Facility",
+    "tags": [
+      "Camp Facility"
+    ]
+  },
+  {
+    "slug": "advanced-anvil",
+    "name": "Advanced Anvil",
+    "badge": "Camp Facility",
+    "emblem": {
+      "top": "CF",
+      "bottom": "UPG"
+    },
+    "subtitle": "Camp Upgrade",
+    "summary": "Prepare a higher-quality anvil for the Blacksmith’s Shop.",
+    "filterGroup": "Camp Facility",
+    "tags": [
+      "Camp Facility"
+    ]
+  },
+  {
+    "slug": "high-quality-insoles",
+    "name": "High-Quality Insoles",
+    "badge": "Camp Facility",
+    "emblem": {
+      "top": "CF",
+      "bottom": "UPG"
+    },
+    "subtitle": "Camp Upgrade",
+    "summary": "Help the Blacksmiths optimize their leather-making techniques so they can provide more comfortable leather insoles.",
+    "filterGroup": "Camp Facility",
+    "tags": [
+      "Camp Facility"
+    ]
+  },
+  {
+    "slug": "high-efficiency-furnace",
+    "name": "High-Efficiency Furnace",
+    "badge": "Camp Facility",
+    "emblem": {
+      "top": "CF",
+      "bottom": "UPG"
+    },
+    "subtitle": "Camp Upgrade",
+    "summary": "Prepare a better furnace for the Blacksmith’s Shop.",
+    "filterGroup": "Camp Facility",
+    "tags": [
+      "Camp Facility"
+    ]
+  },
+  {
+    "slug": "high-precision-grinding-wheel",
+    "name": "High-Precision Grinding Wheel",
+    "badge": "Camp Facility",
+    "emblem": {
+      "top": "CF",
+      "bottom": "UPG"
+    },
+    "subtitle": "Camp Upgrade",
+    "summary": "Build higher-quality grinding wheels for the Blacksmith’s Shop.",
+    "filterGroup": "Camp Facility",
+    "tags": [
+      "Camp Facility"
+    ]
+  },
+  {
+    "slug": "repair-the-forge-room",
+    "name": "Repair the Forge Room",
+    "badge": "Camp Facility",
+    "emblem": {
+      "top": "CF",
+      "bottom": "UPG"
+    },
+    "subtitle": "Camp Upgrade",
+    "summary": "Help the half-Elf Blacksmiths repair their forge so they can provide more weapons for the Treasure Hunters.",
+    "filterGroup": "Camp Facility",
+    "tags": [
+      "Camp Facility"
+    ]
+  },
+  {
+    "slug": "enchantment-research",
+    "name": "Enchantment Research",
+    "badge": "Camp Facility",
+    "emblem": {
+      "top": "CF",
+      "bottom": "UPG"
+    },
+    "subtitle": "Camp Upgrade",
+    "summary": "Help the Blacksmiths study Ethereal devices so they can provide additional support for Treasure Hunters.",
+    "filterGroup": "Camp Facility",
+    "tags": [
+      "Camp Facility"
+    ]
+  },
+  {
+    "slug": "ethereal-hammer",
+    "name": "Ethereal Hammer",
+    "badge": "Camp Facility",
+    "emblem": {
+      "top": "CF",
+      "bottom": "UPG"
+    },
+    "subtitle": "Camp Upgrade",
+    "summary": "We have found an Ethereal Hammer, and the Blacksmiths need equipment and consumables learn how to use it.",
+    "filterGroup": "Camp Facility",
+    "tags": [
+      "Camp Facility"
+    ]
+  },
+  {
+    "slug": "ethereal-armory-interference",
+    "name": "Ethereal Armory Interference",
+    "badge": "Camp Facility",
+    "emblem": {
+      "top": "CF",
+      "bottom": "UPG"
+    },
+    "subtitle": "Camp Upgrade",
+    "summary": "Through the study of the Ethereal Statue, we may be able to manipulate the Ethereal Armory in the area, giving the chance to find weapons with more powerful enchantments.",
+    "filterGroup": "Camp Facility",
+    "tags": [
+      "Camp Facility"
+    ]
+  },
+  {
+    "slug": "ethereal-runed-hammer",
+    "name": "Ethereal Runed Hammer",
+    "badge": "Camp Facility",
+    "emblem": {
+      "top": "CF",
+      "bottom": "UPG"
+    },
+    "subtitle": "Camp Upgrade",
+    "summary": "We have discovered a mysterious runed hammer that will definitely be helpful for future adventures, but we need to expand and invest in the Blacksmith’s Shop to support their research.",
+    "filterGroup": "Camp Facility",
+    "tags": [
+      "Camp Facility"
+    ]
+  },
+  {
+    "slug": "repair-the-statue",
+    "name": "Repair the Statue",
+    "badge": "Camp Facility",
+    "emblem": {
+      "top": "CF",
+      "bottom": "UPG"
+    },
+    "subtitle": "Camp Upgrade",
+    "summary": "Repairing the damaged Ethereal Statue will help us further study Ethereal and Soul Magic.",
+    "filterGroup": "Camp Facility",
+    "tags": [
+      "Camp Facility"
+    ]
+  },
+  {
+    "slug": "treasury-refresh",
+    "name": "Treasury Refresh",
+    "badge": "Camp Facility",
+    "emblem": {
+      "top": "CF",
+      "bottom": "UPG"
+    },
+    "subtitle": "Camp Upgrade",
+    "summary": "Attempt to repair a damaged Ethereal device, through which we may be able to interfere with the Ethereal Treasury.",
+    "filterGroup": "Camp Facility",
+    "tags": [
+      "Camp Facility"
+    ]
+  },
+  {
+    "slug": "ethereal-compression-tech",
+    "name": "Ethereal Compression Tech",
+    "badge": "Camp Facility",
+    "emblem": {
+      "top": "CF",
+      "bottom": "UPG"
+    },
+    "subtitle": "Camp Upgrade",
+    "summary": "By researching Ethereal technology, it seems we can allow treasure hunters to carry more Ethereal treasures in their backpacks.",
+    "filterGroup": "Camp Facility",
+    "tags": [
+      "Camp Facility"
+    ]
+  },
+  {
+    "slug": "ethereal-discount-permission",
+    "name": "Ethereal Discount Permission",
+    "badge": "Camp Facility",
+    "emblem": {
+      "top": "CF",
+      "bottom": "UPG"
+    },
+    "subtitle": "Camp Upgrade",
+    "summary": "Attempt to further repair and study this Ethereal Statue so that we may be able to interfere with other devices.",
+    "filterGroup": "Camp Facility",
+    "tags": [
+      "Camp Facility"
+    ]
+  },
+  {
+    "slug": "activate-the-ethereal-exchange-device",
+    "name": "Activate the Ethereal Exchange Device",
+    "badge": "Camp Facility",
+    "emblem": {
+      "top": "CF",
+      "bottom": "UPG"
+    },
+    "subtitle": "Camp Upgrade",
+    "summary": "Through research, we can attempt to remotely activate the Ethereal Treasure Exchange Device in this area.",
+    "filterGroup": "Camp Facility",
+    "tags": [
+      "Camp Facility"
+    ]
+  },
+  {
+    "slug": "soul-crystal-flask",
+    "name": "Soul Crystal Flask",
+    "badge": "Camp Facility",
+    "emblem": {
+      "top": "CF",
+      "bottom": "UPG"
+    },
+    "subtitle": "Camp Upgrade",
+    "summary": "Through the study of Ethereal Soul Crystals , we can create a small device that can condense the ambient soul power into Soul Crystals.",
+    "filterGroup": "Camp Facility",
+    "tags": [
+      "Camp Facility"
+    ]
+  },
+  {
+    "slug": "ethereal-rune-research",
+    "name": "Ethereal Rune Research",
+    "badge": "Camp Facility",
+    "emblem": {
+      "top": "CF",
+      "bottom": "UPG"
+    },
+    "subtitle": "Camp Upgrade",
+    "summary": "Through the study of Ethereal rune, we can attempt to extract greater potential from this mysterious power.",
+    "filterGroup": "Camp Facility",
+    "tags": [
+      "Camp Facility"
+    ]
+  },
+  {
+    "slug": "ethereal-compression-tech-2",
+    "name": "Ethereal Compression Tech",
+    "badge": "Camp Facility",
+    "emblem": {
+      "top": "CF",
+      "bottom": "UPG"
+    },
+    "subtitle": "Camp Upgrade",
+    "summary": "By researching Ethereal technology, it seems we can allow Treasure Hunters to carry more Ethereal treasures in their backpacks.",
+    "filterGroup": "Camp Facility",
+    "tags": [
+      "Camp Facility"
+    ]
+  },
+  {
+    "slug": "alchemy-statue",
+    "name": "Alchemy Statue",
+    "badge": "Camp Decoration",
+    "emblem": {
+      "top": "CD",
+      "bottom": "ITEM"
+    },
+    "subtitle": "Camp Decoration",
+    "summary": "A decorative item for the camp.",
+    "filterGroup": "Camp Decoration",
+    "tags": [
+      "Camp Decoration"
+    ],
+    "icon": "sc_cp_AlchemistStatue_Icon"
+  },
+  {
+    "slug": "blue-flower",
+    "name": "Blue Flower",
+    "badge": "Camp Decoration",
+    "emblem": {
+      "top": "CD",
+      "bottom": "ITEM"
+    },
+    "subtitle": "Camp Decoration",
+    "summary": "A decorative item for the camp.",
+    "filterGroup": "Camp Decoration",
+    "tags": [
+      "Camp Decoration"
+    ],
+    "icon": "sc_cp_BallFlower_Blue_Icon"
+  },
+  {
+    "slug": "rubber-ball",
+    "name": "Rubber Ball",
+    "badge": "Camp Decoration",
+    "emblem": {
+      "top": "CD",
+      "bottom": "ITEM"
+    },
+    "subtitle": "Camp Decoration",
+    "summary": "A decorative item for the camp.",
+    "filterGroup": "Camp Decoration",
+    "tags": [
+      "Camp Decoration"
+    ],
+    "icon": "sc_cp_Ball_a01_Icon"
+  },
+  {
+    "slug": "pink-flower",
+    "name": "Pink Flower",
+    "badge": "Camp Decoration",
+    "emblem": {
+      "top": "CD",
+      "bottom": "ITEM"
+    },
+    "subtitle": "Camp Decoration",
+    "summary": "A decorative item for the camp.",
+    "filterGroup": "Camp Decoration",
+    "tags": [
+      "Camp Decoration"
+    ],
+    "icon": "sc_cp_BarrelFlower_Pink_Icon"
+  },
+  {
+    "slug": "big-clock",
+    "name": "Big Clock",
+    "badge": "Camp Decoration",
+    "emblem": {
+      "top": "CD",
+      "bottom": "ITEM"
+    },
+    "subtitle": "Camp Decoration",
+    "summary": "A decorative item for the camp.",
+    "filterGroup": "Camp Decoration",
+    "tags": [
+      "Camp Decoration"
+    ],
+    "icon": "sc_cp_Bell_Icon"
+  },
+  {
+    "slug": "ethereal-nightmare-statue",
+    "name": "Ethereal Nightmare Statue",
+    "badge": "Camp Decoration",
+    "emblem": {
+      "top": "CD",
+      "bottom": "ITEM"
+    },
+    "subtitle": "Camp Decoration",
+    "summary": "A decorative item for the camp.",
+    "filterGroup": "Camp Decoration",
+    "tags": [
+      "Camp Decoration"
+    ],
+    "icon": "sc_cp_BrainOfEthreal_Icon"
+  },
+  {
+    "slug": "small-brazier",
+    "name": "Small Brazier",
+    "badge": "Camp Decoration",
+    "emblem": {
+      "top": "CD",
+      "bottom": "ITEM"
+    },
+    "subtitle": "Camp Decoration",
+    "summary": "A decorative item for the camp.",
+    "filterGroup": "Camp Decoration",
+    "tags": [
+      "Camp Decoration"
+    ],
+    "icon": "sc_cp_Brazier_a01_Icon"
+  },
+  {
+    "slug": "random-cannon",
+    "name": "Random Cannon",
+    "badge": "Camp Decoration",
+    "emblem": {
+      "top": "CD",
+      "bottom": "ITEM"
+    },
+    "subtitle": "Camp Decoration",
+    "summary": "A decorative item for the camp.",
+    "filterGroup": "Camp Decoration",
+    "tags": [
+      "Camp Decoration"
+    ],
+    "icon": "sc_cp_CampCannon_Icon"
+  },
+  {
+    "slug": "desert-battleship-statue",
+    "name": "Desert Battleship Statue",
+    "badge": "Camp Decoration",
+    "emblem": {
+      "top": "CD",
+      "bottom": "ITEM"
+    },
+    "subtitle": "Camp Decoration",
+    "summary": "A decorative item for the camp.",
+    "filterGroup": "Camp Decoration",
+    "tags": [
+      "Camp Decoration"
+    ],
+    "icon": "sc_cp_Captain_Icon"
+  },
+  {
+    "slug": "velvet-chair",
+    "name": "Velvet Chair",
+    "badge": "Camp Decoration",
+    "emblem": {
+      "top": "CD",
+      "bottom": "ITEM"
+    },
+    "subtitle": "Camp Decoration",
+    "summary": "A decorative item for the camp.",
+    "filterGroup": "Camp Decoration",
+    "tags": [
+      "Camp Decoration"
+    ],
+    "icon": "sc_cp_Chair_c01_Icon"
+  },
+  {
+    "slug": "ornate-bench",
+    "name": "Ornate Bench",
+    "badge": "Camp Decoration",
+    "emblem": {
+      "top": "CD",
+      "bottom": "ITEM"
+    },
+    "subtitle": "Camp Decoration",
+    "summary": "A decorative item for the camp.",
+    "filterGroup": "Camp Decoration",
+    "tags": [
+      "Camp Decoration"
+    ],
+    "icon": "sc_cp_Chair_c02_Icon"
+  },
+  {
+    "slug": "wooden-bench",
+    "name": "Wooden Bench",
+    "badge": "Camp Decoration",
+    "emblem": {
+      "top": "CD",
+      "bottom": "ITEM"
+    },
+    "subtitle": "Camp Decoration",
+    "summary": "A decorative item for the camp.",
+    "filterGroup": "Camp Decoration",
+    "tags": [
+      "Camp Decoration"
+    ],
+    "icon": "sc_cp_Chair_c03_Icon"
+  },
+  {
+    "slug": "priest-statue",
+    "name": "Priest Statue",
+    "badge": "Camp Decoration",
+    "emblem": {
+      "top": "CD",
+      "bottom": "ITEM"
+    },
+    "subtitle": "Camp Decoration",
+    "summary": "A decorative item for the camp.",
+    "filterGroup": "Camp Decoration",
+    "tags": [
+      "Camp Decoration"
+    ],
+    "icon": "sc_cp_CultLeader_a01_Icon"
+  },
+  {
+    "slug": "evil-sword-statue",
+    "name": "Evil Sword Statue",
+    "badge": "Camp Decoration",
+    "emblem": {
+      "top": "CD",
+      "bottom": "ITEM"
+    },
+    "subtitle": "Camp Decoration",
+    "summary": "A decorative item for the camp.",
+    "filterGroup": "Camp Decoration",
+    "tags": [
+      "Camp Decoration"
+    ],
+    "icon": "sc_cp_DarkKnightSword_Icon"
+  },
+  {
+    "slug": "dog-tent",
+    "name": "Dog Tent",
+    "badge": "Camp Decoration",
+    "emblem": {
+      "top": "CD",
+      "bottom": "ITEM"
+    },
+    "subtitle": "Camp Decoration",
+    "summary": "A decorative item for the camp.",
+    "filterGroup": "Camp Decoration",
+    "tags": [
+      "Camp Decoration"
+    ],
+    "icon": "sc_cp_DogShapedTent_Icon"
+  },
+  {
+    "slug": "black-castle-lord-statue",
+    "name": "Black Castle Lord Statue",
+    "badge": "Camp Decoration",
+    "emblem": {
+      "top": "CD",
+      "bottom": "ITEM"
+    },
+    "subtitle": "Camp Decoration",
+    "summary": "A decorative item for the camp.",
+    "filterGroup": "Camp Decoration",
+    "tags": [
+      "Camp Decoration"
+    ],
+    "icon": "sc_cp_EvilSpirit_Icon"
+  },
+  {
+    "slug": "oak-stool",
+    "name": "Oak Stool",
+    "badge": "Camp Decoration",
+    "emblem": {
+      "top": "CD",
+      "bottom": "ITEM"
+    },
+    "subtitle": "Camp Decoration",
+    "summary": "A decorative item for the camp.",
+    "filterGroup": "Camp Decoration",
+    "tags": [
+      "Camp Decoration"
+    ],
+    "icon": "sc_cp_FourcorneredChair_a01_Icon"
+  },
+  {
+    "slug": "ironwood-stool",
+    "name": "Ironwood Stool",
+    "badge": "Camp Decoration",
+    "emblem": {
+      "top": "CD",
+      "bottom": "ITEM"
+    },
+    "subtitle": "Camp Decoration",
+    "summary": "A decorative item for the camp.",
+    "filterGroup": "Camp Decoration",
+    "tags": [
+      "Camp Decoration"
+    ],
+    "icon": "sc_cp_FourcorneredChair_a02_Icon"
+  },
+  {
+    "slug": "hardwood-stool",
+    "name": "Hardwood Stool",
+    "badge": "Camp Decoration",
+    "emblem": {
+      "top": "CD",
+      "bottom": "ITEM"
+    },
+    "subtitle": "Camp Decoration",
+    "summary": "A decorative item for the camp.",
+    "filterGroup": "Camp Decoration",
+    "tags": [
+      "Camp Decoration"
+    ],
+    "icon": "sc_cp_FourcorneredChair_a03_Icon"
+  },
+  {
+    "slug": "evil-flower-statue",
+    "name": "Evil Flower Statue",
+    "badge": "Camp Decoration",
+    "emblem": {
+      "top": "CD",
+      "bottom": "ITEM"
+    },
+    "subtitle": "Camp Decoration",
+    "summary": "A decorative item for the camp.",
+    "filterGroup": "Camp Decoration",
+    "tags": [
+      "Camp Decoration"
+    ],
+    "icon": "sc_cp_GardenerFlower_a01_Icon"
+  },
+  {
+    "slug": "pumpkin-kitty",
+    "name": "Pumpkin Kitty",
+    "badge": "Camp Decoration",
+    "emblem": {
+      "top": "CD",
+      "bottom": "ITEM"
+    },
+    "subtitle": "Camp Decoration",
+    "summary": "A Halloween decoration for your camp.",
+    "filterGroup": "Camp Decoration",
+    "tags": [
+      "Camp Decoration"
+    ],
+    "icon": "sc_cp_Halloween_Cat_Icon"
+  },
+  {
+    "slug": "ghost-stool",
+    "name": "Ghost Stool",
+    "badge": "Camp Decoration",
+    "emblem": {
+      "top": "CD",
+      "bottom": "ITEM"
+    },
+    "subtitle": "Camp Decoration",
+    "summary": "A Halloween decoration for your camp.",
+    "filterGroup": "Camp Decoration",
+    "tags": [
+      "Camp Decoration"
+    ],
+    "icon": "sc_cp_Halloween_Chair_a01_Icon"
+  },
+  {
+    "slug": "pumpkin-stool",
+    "name": "Pumpkin Stool",
+    "badge": "Camp Decoration",
+    "emblem": {
+      "top": "CD",
+      "bottom": "ITEM"
+    },
+    "subtitle": "Camp Decoration",
+    "summary": "A Halloween decoration for your camp.",
+    "filterGroup": "Camp Decoration",
+    "tags": [
+      "Camp Decoration"
+    ],
+    "icon": "sc_cp_Halloween_PumpkinChair_Icon"
+  },
+  {
+    "slug": "pumpkin-scarecrow",
+    "name": "Pumpkin Scarecrow",
+    "badge": "Camp Decoration",
+    "emblem": {
+      "top": "CD",
+      "bottom": "ITEM"
+    },
+    "subtitle": "Camp Decoration",
+    "summary": "A Halloween decoration for your camp.",
+    "filterGroup": "Camp Decoration",
+    "tags": [
+      "Camp Decoration"
+    ],
+    "icon": "sc_cp_Halloween_PumpkinStrawMan_Icon"
+  },
+  {
+    "slug": "grand-harp",
+    "name": "Grand Harp",
+    "badge": "Camp Decoration",
+    "emblem": {
+      "top": "CD",
+      "bottom": "ITEM"
+    },
+    "subtitle": "Camp Decoration",
+    "summary": "A decorative item for the camp.",
+    "filterGroup": "Camp Decoration",
+    "tags": [
+      "Camp Decoration"
+    ],
+    "icon": "sc_cp_Harp_Icon"
+  },
+  {
+    "slug": "katana-statue",
+    "name": "Katana Statue",
+    "badge": "Camp Decoration",
+    "emblem": {
+      "top": "CD",
+      "bottom": "ITEM"
+    },
+    "subtitle": "Camp Decoration",
+    "summary": "A decorative item for the camp.",
+    "filterGroup": "Camp Decoration",
+    "tags": [
+      "Camp Decoration"
+    ],
+    "icon": "sc_cp_Hideyoshi_Icon"
+  },
+  {
+    "slug": "demon-horn-statue",
+    "name": "Demon Horn Statue",
+    "badge": "Camp Decoration",
+    "emblem": {
+      "top": "CD",
+      "bottom": "ITEM"
+    },
+    "subtitle": "Camp Decoration",
+    "summary": "A decorative item for the camp.",
+    "filterGroup": "Camp Decoration",
+    "tags": [
+      "Camp Decoration"
+    ],
+    "icon": "sc_cp_Housekeeper_Icon"
+  },
+  {
+    "slug": "ancestral-hunter-icon",
+    "name": "Ancestral Hunter Icon",
+    "badge": "Camp Decoration",
+    "emblem": {
+      "top": "CD",
+      "bottom": "ITEM"
+    },
+    "subtitle": "Camp Decoration",
+    "summary": "A decorative item for the camp.",
+    "filterGroup": "Camp Decoration",
+    "tags": [
+      "Camp Decoration"
+    ],
+    "icon": "sc_cp_HunterStatue_a01_Icon"
+  },
+  {
+    "slug": "mosscrown-hunter-icon",
+    "name": "Mosscrown Hunter Icon",
+    "badge": "Camp Decoration",
+    "emblem": {
+      "top": "CD",
+      "bottom": "ITEM"
+    },
+    "subtitle": "Camp Decoration",
+    "summary": "A decorative item for the camp.",
+    "filterGroup": "Camp Decoration",
+    "tags": [
+      "Camp Decoration"
+    ],
+    "icon": "sc_cp_HunterStatue_a02_Icon"
+  },
+  {
+    "slug": "gilded-hunter-icon",
+    "name": "Gilded Hunter Icon",
+    "badge": "Camp Decoration",
+    "emblem": {
+      "top": "CD",
+      "bottom": "ITEM"
+    },
+    "subtitle": "Camp Decoration",
+    "summary": "A decorative item for the camp.",
+    "filterGroup": "Camp Decoration",
+    "tags": [
+      "Camp Decoration"
+    ],
+    "icon": "sc_cp_HunterStatue_a03_Icon"
+  },
+  {
+    "slug": "spirit-tree-statue",
+    "name": "Spirit Tree Statue",
+    "badge": "Camp Decoration",
+    "emblem": {
+      "top": "CD",
+      "bottom": "ITEM"
+    },
+    "subtitle": "Camp Decoration",
+    "summary": "A decorative item for the camp.",
+    "filterGroup": "Camp Decoration",
+    "tags": [
+      "Camp Decoration"
+    ],
+    "icon": "sc_cp_IceGuardian_Icon"
+  },
+  {
+    "slug": "camping-lantern-a",
+    "name": "Camping Lantern A",
+    "badge": "Camp Decoration",
+    "emblem": {
+      "top": "CD",
+      "bottom": "ITEM"
+    },
+    "subtitle": "Camp Decoration",
+    "summary": "A decorative item for the camp.",
+    "filterGroup": "Camp Decoration",
+    "tags": [
+      "Camp Decoration"
+    ],
+    "icon": "sc_cp_Lamp_a01_Icon"
+  },
+  {
+    "slug": "camping-lantern-b",
+    "name": "Camping Lantern B",
+    "badge": "Camp Decoration",
+    "emblem": {
+      "top": "CD",
+      "bottom": "ITEM"
+    },
+    "subtitle": "Camp Decoration",
+    "summary": "A decorative item for the camp.",
+    "filterGroup": "Camp Decoration",
+    "tags": [
+      "Camp Decoration"
+    ],
+    "icon": "sc_cp_Lamp_a02_Icon"
+  },
+  {
+    "slug": "camping-lantern-e",
+    "name": "Camping Lantern E",
+    "badge": "Camp Decoration",
+    "emblem": {
+      "top": "CD",
+      "bottom": "ITEM"
+    },
+    "subtitle": "Camp Decoration",
+    "summary": "A decorative item for the camp.",
+    "filterGroup": "Camp Decoration",
+    "tags": [
+      "Camp Decoration"
+    ],
+    "icon": "sc_cp_Lamp_a05_Icon"
+  },
+  {
+    "slug": "mage-lord-statue",
+    "name": "Mage Lord Statue",
+    "badge": "Camp Decoration",
+    "emblem": {
+      "top": "CD",
+      "bottom": "ITEM"
+    },
+    "subtitle": "Camp Decoration",
+    "summary": "A decorative item for the camp.",
+    "filterGroup": "Camp Decoration",
+    "tags": [
+      "Camp Decoration"
+    ],
+    "icon": "sc_cp_MageShadow_Icon"
+  },
+  {
+    "slug": "bear-lord-statue",
+    "name": "Bear Lord Statue",
+    "badge": "Camp Decoration",
+    "emblem": {
+      "top": "CD",
+      "bottom": "ITEM"
+    },
+    "subtitle": "Camp Decoration",
+    "summary": "A decorative item for the camp.",
+    "filterGroup": "Camp Decoration",
+    "tags": [
+      "Camp Decoration"
+    ],
+    "icon": "sc_cp_MaidStatue_Icon"
+  },
+  {
+    "slug": "angler-statue",
+    "name": "Angler Statue",
+    "badge": "Camp Decoration",
+    "emblem": {
+      "top": "CD",
+      "bottom": "ITEM"
+    },
+    "subtitle": "Camp Decoration",
+    "summary": "A decorative item for the camp.",
+    "filterGroup": "Camp Decoration",
+    "tags": [
+      "Camp Decoration"
+    ],
+    "icon": "sc_cp_Monkfish_Icon"
+  },
+  {
+    "slug": "totem-statue",
+    "name": "Totem Statue",
+    "badge": "Camp Decoration",
+    "emblem": {
+      "top": "CD",
+      "bottom": "ITEM"
+    },
+    "subtitle": "Camp Decoration",
+    "summary": "A decorative item for the camp.",
+    "filterGroup": "Camp Decoration",
+    "tags": [
+      "Camp Decoration"
+    ],
+    "icon": "sc_cp_MurlocStatue_Icon"
+  },
+  {
+    "slug": "brass-chanting-machine",
+    "name": "Brass Chanting Machine",
+    "badge": "Camp Decoration",
+    "emblem": {
+      "top": "CD",
+      "bottom": "ITEM"
+    },
+    "subtitle": "Camp Decoration",
+    "summary": "A decorative item for the camp.",
+    "filterGroup": "Camp Decoration",
+    "tags": [
+      "Camp Decoration"
+    ],
+    "icon": "sc_cp_Phonograph_a01_Icon"
+  },
+  {
+    "slug": "mutant-plant-beep-board",
+    "name": "Mutant Plant Beep Board",
+    "badge": "Camp Decoration",
+    "emblem": {
+      "top": "CD",
+      "bottom": "ITEM"
+    },
+    "subtitle": "Camp Decoration",
+    "summary": "A decorative item for the camp.",
+    "filterGroup": "Camp Decoration",
+    "tags": [
+      "Camp Decoration"
+    ],
+    "icon": "sc_cp_PhotoBoard_a01_Icon"
+  },
+  {
+    "slug": "mutant-boar-beep-board",
+    "name": "Mutant Boar Beep Board",
+    "badge": "Camp Decoration",
+    "emblem": {
+      "top": "CD",
+      "bottom": "ITEM"
+    },
+    "subtitle": "Camp Decoration",
+    "summary": "A decorative item for the camp.",
+    "filterGroup": "Camp Decoration",
+    "tags": [
+      "Camp Decoration"
+    ],
+    "icon": "sc_cp_PhotoBoard_a02_Icon"
+  },
+  {
+    "slug": "ruined-guardian-beep-board",
+    "name": "Ruined Guardian Beep Board",
+    "badge": "Camp Decoration",
+    "emblem": {
+      "top": "CD",
+      "bottom": "ITEM"
+    },
+    "subtitle": "Camp Decoration",
+    "summary": "A decorative item for the camp.",
+    "filterGroup": "Camp Decoration",
+    "tags": [
+      "Camp Decoration"
+    ],
+    "icon": "sc_cp_PhotoBoard_a03_Icon"
+  },
+  {
+    "slug": "arcane-mech-beep-board",
+    "name": "Arcane Mech Beep Board",
+    "badge": "Camp Decoration",
+    "emblem": {
+      "top": "CD",
+      "bottom": "ITEM"
+    },
+    "subtitle": "Camp Decoration",
+    "summary": "A decorative item for the camp.",
+    "filterGroup": "Camp Decoration",
+    "tags": [
+      "Camp Decoration"
+    ],
+    "icon": "sc_cp_PhotoBoard_a04_Icon"
+  },
+  {
+    "slug": "white-succulent",
+    "name": "White Succulent",
+    "badge": "Camp Decoration",
+    "emblem": {
+      "top": "CD",
+      "bottom": "ITEM"
+    },
+    "subtitle": "Camp Decoration",
+    "summary": "A decorative item for the camp.",
+    "filterGroup": "Camp Decoration",
+    "tags": [
+      "Camp Decoration"
+    ],
+    "icon": "sc_cp_PottedFlower_White_Icon"
+  },
+  {
+    "slug": "pottery-a",
+    "name": "Pottery A",
+    "badge": "Camp Decoration",
+    "emblem": {
+      "top": "CD",
+      "bottom": "ITEM"
+    },
+    "subtitle": "Camp Decoration",
+    "summary": "A decorative item for the camp.",
+    "filterGroup": "Camp Decoration",
+    "tags": [
+      "Camp Decoration"
+    ],
+    "icon": "sc_cp_Pottery_a01_Icon"
+  },
+  {
+    "slug": "pottery-b",
+    "name": "Pottery B",
+    "badge": "Camp Decoration",
+    "emblem": {
+      "top": "CD",
+      "bottom": "ITEM"
+    },
+    "subtitle": "Camp Decoration",
+    "summary": "A decorative item for the camp.",
+    "filterGroup": "Camp Decoration",
+    "tags": [
+      "Camp Decoration"
+    ],
+    "icon": "sc_cp_Pottery_a02_Icon"
+  },
+  {
+    "slug": "pottery-c",
+    "name": "Pottery C",
+    "badge": "Camp Decoration",
+    "emblem": {
+      "top": "CD",
+      "bottom": "ITEM"
+    },
+    "subtitle": "Camp Decoration",
+    "summary": "A decorative item for the camp.",
+    "filterGroup": "Camp Decoration",
+    "tags": [
+      "Camp Decoration"
+    ],
+    "icon": "sc_cp_Pottery_a03_Icon"
+  },
+  {
+    "slug": "pottery-a-2",
+    "name": "Pottery A",
+    "badge": "Camp Decoration",
+    "emblem": {
+      "top": "CD",
+      "bottom": "ITEM"
+    },
+    "subtitle": "Camp Decoration",
+    "summary": "A decorative item for the camp.",
+    "filterGroup": "Camp Decoration",
+    "tags": [
+      "Camp Decoration"
+    ],
+    "icon": "sc_cp_Pottery_a04_Icon"
+  },
+  {
+    "slug": "pottery-b-2",
+    "name": "Pottery B",
+    "badge": "Camp Decoration",
+    "emblem": {
+      "top": "CD",
+      "bottom": "ITEM"
+    },
+    "subtitle": "Camp Decoration",
+    "summary": "A decorative item for the camp.",
+    "filterGroup": "Camp Decoration",
+    "tags": [
+      "Camp Decoration"
+    ],
+    "icon": "sc_cp_Pottery_a05_Icon"
+  },
+  {
+    "slug": "cactus-bathtub",
+    "name": "Cactus Bathtub",
+    "badge": "Camp Decoration",
+    "emblem": {
+      "top": "CD",
+      "bottom": "ITEM"
+    },
+    "subtitle": "Camp Decoration",
+    "summary": "A decorative item for the camp.",
+    "filterGroup": "Camp Decoration",
+    "tags": [
+      "Camp Decoration"
+    ],
+    "icon": "sc_cp_PumpkinBathtub_a01_Icon"
+  },
+  {
+    "slug": "pumpkin-bathtub",
+    "name": "Pumpkin Bathtub",
+    "badge": "Camp Decoration",
+    "emblem": {
+      "top": "CD",
+      "bottom": "ITEM"
+    },
+    "subtitle": "Camp Decoration",
+    "summary": "A decorative item for the camp.",
+    "filterGroup": "Camp Decoration",
+    "tags": [
+      "Camp Decoration"
+    ],
+    "icon": "sc_cp_PumpkinBathtub_a02_Icon"
+  },
+  {
+    "slug": "mutant-pumpkin-bathtub",
+    "name": "Mutant Pumpkin Bathtub",
+    "badge": "Camp Decoration",
+    "emblem": {
+      "top": "CD",
+      "bottom": "ITEM"
+    },
+    "subtitle": "Camp Decoration",
+    "summary": "A decorative item for the camp.",
+    "filterGroup": "Camp Decoration",
+    "tags": [
+      "Camp Decoration"
+    ],
+    "icon": "sc_cp_PumpkinBathtub_a03_Icon"
+  },
+  {
+    "slug": "warden-statue",
+    "name": "Warden Statue",
+    "badge": "Camp Decoration",
+    "emblem": {
+      "top": "CD",
+      "bottom": "ITEM"
+    },
+    "subtitle": "Camp Decoration",
+    "summary": "A decorative item for the camp.",
+    "filterGroup": "Camp Decoration",
+    "tags": [
+      "Camp Decoration"
+    ],
+    "icon": "sc_cp_SewerWarden_Icon"
+  },
+  {
+    "slug": "excalibur",
+    "name": "Excalibur",
+    "badge": "Camp Decoration",
+    "emblem": {
+      "top": "CD",
+      "bottom": "ITEM"
+    },
+    "subtitle": "Camp Decoration",
+    "summary": "A decorative item for the camp.",
+    "filterGroup": "Camp Decoration",
+    "tags": [
+      "Camp Decoration"
+    ],
+    "icon": "sc_cp_Special_a01_Icon"
+  },
+  {
+    "slug": "legendary-treasure-hunter",
+    "name": "Legendary Treasure Hunter",
+    "badge": "Camp Decoration",
+    "emblem": {
+      "top": "CD",
+      "bottom": "ITEM"
+    },
+    "subtitle": "Camp Decoration",
+    "summary": "A decorative item for the camp.",
+    "filterGroup": "Camp Decoration",
+    "tags": [
+      "Camp Decoration"
+    ],
+    "icon": "sc_cp_Special_a02_Icon"
+  },
+  {
+    "slug": "spider-nest-statue",
+    "name": "Spider Nest Statue",
+    "badge": "Camp Decoration",
+    "emblem": {
+      "top": "CD",
+      "bottom": "ITEM"
+    },
+    "subtitle": "Camp Decoration",
+    "summary": "A decorative item for the camp.",
+    "filterGroup": "Camp Decoration",
+    "tags": [
+      "Camp Decoration"
+    ],
+    "icon": "sc_cp_SpiderQueenStatue_Icon"
+  },
+  {
+    "slug": "castle-armor-statue",
+    "name": "Castle Armor Statue",
+    "badge": "Camp Decoration",
+    "emblem": {
+      "top": "CD",
+      "bottom": "ITEM"
+    },
+    "subtitle": "Camp Decoration",
+    "summary": "A decorative item for the camp.",
+    "filterGroup": "Camp Decoration",
+    "tags": [
+      "Camp Decoration"
+    ],
+    "icon": "sc_cp_Statue_01a_Icon"
+  },
+  {
+    "slug": "boulder-statue",
+    "name": "Boulder Statue",
+    "badge": "Camp Decoration",
+    "emblem": {
+      "top": "CD",
+      "bottom": "ITEM"
+    },
+    "subtitle": "Camp Decoration",
+    "summary": "A decorative item for the camp.",
+    "filterGroup": "Camp Decoration",
+    "tags": [
+      "Camp Decoration"
+    ],
+    "icon": "sc_cp_StoneGolem_Icon"
+  },
+  {
+    "slug": "water-well",
+    "name": "Water Well",
+    "badge": "Camp Decoration",
+    "emblem": {
+      "top": "CD",
+      "bottom": "ITEM"
+    },
+    "subtitle": "Camp Decoration",
+    "summary": "A decorative item for the camp.",
+    "filterGroup": "Camp Decoration",
+    "tags": [
+      "Camp Decoration"
+    ],
+    "icon": "sc_cp_Stonework_a01_Icon"
+  },
+  {
+    "slug": "stone-thorn-potted-plant",
+    "name": "Stone Thorn Potted Plant",
+    "badge": "Camp Decoration",
+    "emblem": {
+      "top": "CD",
+      "bottom": "ITEM"
+    },
+    "subtitle": "Camp Decoration",
+    "summary": "A decorative item for the camp.",
+    "filterGroup": "Camp Decoration",
+    "tags": [
+      "Camp Decoration"
+    ],
+    "icon": "sc_cp_Stonework_a02_Icon"
+  },
+  {
+    "slug": "basic-tent-a",
+    "name": "Basic Tent A",
+    "badge": "Camp Decoration",
+    "emblem": {
+      "top": "CD",
+      "bottom": "ITEM"
+    },
+    "subtitle": "Camp Decoration",
+    "summary": "A decorative item for the camp.",
+    "filterGroup": "Camp Decoration",
+    "tags": [
+      "Camp Decoration"
+    ],
+    "icon": "sc_cp_Tent_01_Icon"
+  },
+  {
+    "slug": "basic-tent-b",
+    "name": "Basic Tent B",
+    "badge": "Camp Decoration",
+    "emblem": {
+      "top": "CD",
+      "bottom": "ITEM"
+    },
+    "subtitle": "Camp Decoration",
+    "summary": "A decorative item for the camp.",
+    "filterGroup": "Camp Decoration",
+    "tags": [
+      "Camp Decoration"
+    ],
+    "icon": "sc_cp_Tent_02_Icon"
+  },
+  {
+    "slug": "basic-tent-c",
+    "name": "Basic Tent C",
+    "badge": "Camp Decoration",
+    "emblem": {
+      "top": "CD",
+      "bottom": "ITEM"
+    },
+    "subtitle": "Camp Decoration",
+    "summary": "A decorative item for the camp.",
+    "filterGroup": "Camp Decoration",
+    "tags": [
+      "Camp Decoration"
+    ],
+    "icon": "sc_cp_Tent_03_Icon"
+  },
+  {
+    "slug": "dragon-claw-statue",
+    "name": "Dragon Claw Statue",
+    "badge": "Camp Decoration",
+    "emblem": {
+      "top": "CD",
+      "bottom": "ITEM"
+    },
+    "subtitle": "Camp Decoration",
+    "summary": "A decorative item for the camp.",
+    "filterGroup": "Camp Decoration",
+    "tags": [
+      "Camp Decoration"
+    ],
+    "icon": "sc_cp_ThunderDragonStatue_Icon"
+  },
+  {
+    "slug": "thunder-spirit-statue",
+    "name": "Thunder Spirit Statue",
+    "badge": "Camp Decoration",
+    "emblem": {
+      "top": "CD",
+      "bottom": "ITEM"
+    },
+    "subtitle": "Camp Decoration",
+    "summary": "A decorative item for the camp.",
+    "filterGroup": "Camp Decoration",
+    "tags": [
+      "Camp Decoration"
+    ],
+    "icon": "sc_cp_ThunderWoman_Icon"
+  },
+  {
+    "slug": "tombstone-a",
+    "name": "Tombstone A",
+    "badge": "Camp Decoration",
+    "emblem": {
+      "top": "CD",
+      "bottom": "ITEM"
+    },
+    "subtitle": "Camp Decoration",
+    "summary": "A decorative item for the camp.",
+    "filterGroup": "Camp Decoration",
+    "tags": [
+      "Camp Decoration"
+    ],
+    "icon": "sc_cp_Tombstone_a01_Icon"
+  },
+  {
+    "slug": "tombstone-b",
+    "name": "Tombstone B",
+    "badge": "Camp Decoration",
+    "emblem": {
+      "top": "CD",
+      "bottom": "ITEM"
+    },
+    "subtitle": "Camp Decoration",
+    "summary": "A decorative item for the camp.",
+    "filterGroup": "Camp Decoration",
+    "tags": [
+      "Camp Decoration"
+    ],
+    "icon": "sc_cp_Tombstone_a02_Icon"
+  },
+  {
+    "slug": "tombstone-c",
+    "name": "Tombstone C",
+    "badge": "Camp Decoration",
+    "emblem": {
+      "top": "CD",
+      "bottom": "ITEM"
+    },
+    "subtitle": "Camp Decoration",
+    "summary": "A decorative item for the camp.",
+    "filterGroup": "Camp Decoration",
+    "tags": [
+      "Camp Decoration"
+    ],
+    "icon": "sc_cp_Tombstone_a03_Icon"
+  },
+  {
+    "slug": "tombstone-d",
+    "name": "Tombstone D",
+    "badge": "Camp Decoration",
+    "emblem": {
+      "top": "CD",
+      "bottom": "ITEM"
+    },
+    "subtitle": "Camp Decoration",
+    "summary": "A decorative item for the camp.",
+    "filterGroup": "Camp Decoration",
+    "tags": [
+      "Camp Decoration"
+    ],
+    "icon": "sc_cp_Tombstone_a04_Icon"
+  },
+  {
+    "slug": "oak-tripod-stool",
+    "name": "Oak Tripod Stool",
+    "badge": "Camp Decoration",
+    "emblem": {
+      "top": "CD",
+      "bottom": "ITEM"
+    },
+    "subtitle": "Camp Decoration",
+    "summary": "A decorative item for the camp.",
+    "filterGroup": "Camp Decoration",
+    "tags": [
+      "Camp Decoration"
+    ],
+    "icon": "sc_cp_TriangleChair_a01_Icon"
+  },
+  {
+    "slug": "birch-tripod-stool",
+    "name": "Birch Tripod Stool",
+    "badge": "Camp Decoration",
+    "emblem": {
+      "top": "CD",
+      "bottom": "ITEM"
+    },
+    "subtitle": "Camp Decoration",
+    "summary": "A decorative item for the camp.",
+    "filterGroup": "Camp Decoration",
+    "tags": [
+      "Camp Decoration"
+    ],
+    "icon": "sc_cp_TriangleChair_a02_Icon"
+  },
+  {
+    "slug": "ironwood-tripod-stool",
+    "name": "Ironwood Tripod Stool",
+    "badge": "Camp Decoration",
+    "emblem": {
+      "top": "CD",
+      "bottom": "ITEM"
+    },
+    "subtitle": "Camp Decoration",
+    "summary": "A decorative item for the camp.",
+    "filterGroup": "Camp Decoration",
+    "tags": [
+      "Camp Decoration"
+    ],
+    "icon": "sc_cp_TriangleChair_a03_Icon"
+  },
+  {
+    "slug": "ironwood-camera",
+    "name": "Ironwood Camera",
+    "badge": "Camp Decoration",
+    "emblem": {
+      "top": "CD",
+      "bottom": "ITEM"
+    },
+    "subtitle": "Camp Decoration",
+    "summary": "A decorative item for the camp.",
+    "filterGroup": "Camp Decoration",
+    "tags": [
+      "Camp Decoration"
+    ],
+    "icon": "sc_cp_Watchtower_a01_Icon"
+  },
+  {
+    "slug": "oak-camera",
+    "name": "Oak Camera",
+    "badge": "Camp Decoration",
+    "emblem": {
+      "top": "CD",
+      "bottom": "ITEM"
+    },
+    "subtitle": "Camp Decoration",
+    "summary": "A decorative item for the camp.",
+    "filterGroup": "Camp Decoration",
+    "tags": [
+      "Camp Decoration"
+    ],
+    "icon": "sc_cp_Watchtower_a02_Icon"
+  },
+  {
+    "slug": "wood-spirit-statue",
+    "name": "Wood Spirit Statue",
+    "badge": "Camp Decoration",
+    "emblem": {
+      "top": "CD",
+      "bottom": "ITEM"
+    },
+    "subtitle": "Camp Decoration",
+    "summary": "A decorative item for the camp.",
+    "filterGroup": "Camp Decoration",
+    "tags": [
+      "Camp Decoration"
+    ],
+    "icon": "sc_cp_WoodKnightHammer_Icon"
+  },
+  {
+    "slug": "camping-table",
+    "name": "Camping Table",
+    "badge": "Camp Decoration",
+    "emblem": {
+      "top": "CD",
+      "bottom": "ITEM"
+    },
+    "subtitle": "Camp Decoration",
+    "summary": "A decorative item for the camp.",
+    "filterGroup": "Camp Decoration",
+    "tags": [
+      "Camp Decoration"
+    ],
+    "icon": "sc_cp_WoodTable_01_Icon"
+  },
+  {
+    "slug": "building-material-crate",
+    "name": "Building Material Crate",
+    "badge": "Camp Decoration",
+    "emblem": {
+      "top": "CD",
+      "bottom": "ITEM"
+    },
+    "subtitle": "Camp Decoration",
+    "summary": "A decorative item for the camp.",
+    "filterGroup": "Camp Decoration",
+    "tags": [
+      "Camp Decoration"
+    ],
+    "icon": "sc_cp_Woodwork_a01_Icon"
+  },
+  {
+    "slug": "large-wooden-bucket",
+    "name": "Large Wooden Bucket",
+    "badge": "Camp Decoration",
+    "emblem": {
+      "top": "CD",
+      "bottom": "ITEM"
+    },
+    "subtitle": "Camp Decoration",
+    "summary": "A decorative item for the camp.",
+    "filterGroup": "Camp Decoration",
+    "tags": [
+      "Camp Decoration"
+    ],
+    "icon": "sc_cp_Woodwork_a02_Icon"
+  },
+  {
+    "slug": "wooden-guild-crate",
+    "name": "Wooden Guild Crate",
+    "badge": "Camp Decoration",
+    "emblem": {
+      "top": "CD",
+      "bottom": "ITEM"
+    },
+    "subtitle": "Camp Decoration",
+    "summary": "A decorative item for the camp.",
+    "filterGroup": "Camp Decoration",
+    "tags": [
+      "Camp Decoration"
+    ],
+    "icon": "sc_cp_Woodwork_a03_Icon"
+  },
+  {
+    "slug": "sand-basket",
+    "name": "Sand Basket",
+    "badge": "Camp Decoration",
+    "emblem": {
+      "top": "CD",
+      "bottom": "ITEM"
+    },
+    "subtitle": "Camp Decoration",
+    "summary": "A decorative item for the camp.",
+    "filterGroup": "Camp Decoration",
+    "tags": [
+      "Camp Decoration"
+    ],
+    "icon": "sc_cp_Woodwork_a04_Icon"
+  },
+  {
+    "slug": "soil-crate",
+    "name": "Soil Crate",
+    "badge": "Camp Decoration",
+    "emblem": {
+      "top": "CD",
+      "bottom": "ITEM"
+    },
+    "subtitle": "Camp Decoration",
+    "summary": "A decorative item for the camp.",
+    "filterGroup": "Camp Decoration",
+    "tags": [
+      "Camp Decoration"
+    ],
+    "icon": "sc_cp_Woodwork_a05_Icon"
+  },
+  {
+    "slug": "weather-vane",
+    "name": "Weather Vane",
+    "badge": "Camp Decoration",
+    "emblem": {
+      "top": "CD",
+      "bottom": "ITEM"
+    },
+    "subtitle": "Camp Decoration",
+    "summary": "A decorative item for the camp.",
+    "filterGroup": "Camp Decoration",
+    "tags": [
+      "Camp Decoration"
+    ],
+    "icon": "sc_cp_Woodwork_a06_Icon"
+  },
+  {
+    "slug": "castle-chair",
+    "name": "Castle Chair",
+    "badge": "Camp Decoration",
+    "emblem": {
+      "top": "CD",
+      "bottom": "ITEM"
+    },
+    "subtitle": "Camp Decoration",
+    "summary": "A decorative item for the camp.",
+    "filterGroup": "Camp Decoration",
+    "tags": [
+      "Camp Decoration"
+    ],
+    "icon": "sc_cp_Woodwork_a07_Icon"
+  },
+  {
+    "slug": "castle-dining-table",
+    "name": "Castle Dining Table",
+    "badge": "Camp Decoration",
+    "emblem": {
+      "top": "CD",
+      "bottom": "ITEM"
+    },
+    "subtitle": "Camp Decoration",
+    "summary": "A decorative item for the camp.",
+    "filterGroup": "Camp Decoration",
+    "tags": [
+      "Camp Decoration"
+    ],
+    "icon": "sc_cp_Woodwork_a08_Icon"
+  },
+  {
+    "slug": "wooden-dining-table",
+    "name": "Wooden Dining Table",
+    "badge": "Camp Decoration",
+    "emblem": {
+      "top": "CD",
+      "bottom": "ITEM"
+    },
+    "subtitle": "Camp Decoration",
+    "summary": "A decorative item for the camp.",
+    "filterGroup": "Camp Decoration",
+    "tags": [
+      "Camp Decoration"
+    ],
+    "icon": "sc_cp_Woodwork_a09_Icon"
+  }
+]

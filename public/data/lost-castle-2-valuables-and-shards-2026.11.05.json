@@ -1,0 +1,378 @@
+[
+  {
+    "slug": "expansion-pouch",
+    "name": "Expansion Pouch",
+    "badge": "Valuable",
+    "subtitle": "Value 1",
+    "summary": "The maximum weight capacity of your backpack is increased by 1 for this adventure.",
+    "filterGroup": "Valuable / Utility",
+    "tags": [
+      "Valuable",
+      "Value 1"
+    ],
+    "icon": "Icon_PassiveProps_BagExpansion"
+  },
+  {
+    "slug": "black-iron-ore",
+    "name": "Black Iron Ore",
+    "badge": "Valuable",
+    "subtitle": "Value 1",
+    "summary": "These rare ore chunks are obtained after defeating powerful creatures and can be given to the Blacksmiths in exchange for Hunter Gear.",
+    "filterGroup": "Valuable / Utility",
+    "tags": [
+      "Valuable",
+      "Value 1"
+    ],
+    "icon": "Icon_PassiveProps_BlackIronStone"
+  },
+  {
+    "slug": "copper-coin",
+    "name": "Copper Coin",
+    "badge": "Valuable",
+    "subtitle": "Value 1",
+    "summary": "Coin made of copper. Worthy.",
+    "filterGroup": "Valuable / Utility",
+    "tags": [
+      "Valuable",
+      "Value 1"
+    ],
+    "icon": "Icon_CoinBronze_a01"
+  },
+  {
+    "slug": "silver-coin",
+    "name": "Silver Coin",
+    "badge": "Valuable",
+    "subtitle": "Value 5",
+    "summary": "Coin made of silver. Most common.",
+    "filterGroup": "Valuable / Utility",
+    "tags": [
+      "Valuable",
+      "Value 5"
+    ],
+    "icon": "Icon_CoinSilver_a01"
+  },
+  {
+    "slug": "gold-coin",
+    "name": "Gold Coin",
+    "badge": "Valuable",
+    "subtitle": "Value 10",
+    "summary": "Coin made of gold. Most expensive.",
+    "filterGroup": "Valuable / Utility",
+    "tags": [
+      "Valuable",
+      "Value 10"
+    ],
+    "icon": "Icon_CoinGold_a01"
+  },
+  {
+    "slug": "soul-crystal-fragment",
+    "name": "Soul Crystal Fragment",
+    "badge": "Valuable",
+    "subtitle": "Value 1",
+    "summary": "A fragment of Soul Crystal. Can be exchanged with the Ethereal Merchant.",
+    "filterGroup": "Valuable / Utility",
+    "tags": [
+      "Valuable",
+      "Value 1"
+    ],
+    "icon": "Icon_ItemGem_a03"
+  },
+  {
+    "slug": "soul-crystal-cluster",
+    "name": "Soul Crystal Cluster",
+    "badge": "Valuable",
+    "subtitle": "Value 5",
+    "summary": "A cluster of Soul Crystals. Can be exchanged with the Ethereal Merchant.",
+    "filterGroup": "Valuable / Utility",
+    "tags": [
+      "Valuable",
+      "Value 5"
+    ],
+    "icon": "Icon_ItemGem_a03"
+  },
+  {
+    "slug": "soul-crystal-chunk",
+    "name": "Soul Crystal Chunk",
+    "badge": "Valuable",
+    "subtitle": "Value 10",
+    "summary": "A chunk of Soul Crystal. Can be exchanged with the Ethereal Merchant.",
+    "filterGroup": "Valuable / Utility",
+    "tags": [
+      "Valuable",
+      "Value 10"
+    ],
+    "icon": "Icon_ItemGem_a03"
+  },
+  {
+    "slug": "life-crystal-fragment",
+    "name": "Life Crystal Fragment",
+    "badge": "Valuable",
+    "subtitle": "Value 1",
+    "summary": "A small piece of Life Crystal. Can be converted to a small amount of Life Energy.",
+    "filterGroup": "Valuable / Utility",
+    "tags": [
+      "Valuable",
+      "Value 1"
+    ],
+    "icon": "Icon_ItemLifeGem_a01"
+  },
+  {
+    "slug": "life-crystal-cluster",
+    "name": "Life Crystal Cluster",
+    "badge": "Valuable",
+    "subtitle": "Value 5",
+    "summary": "A cluster of Life Crystal. Can be converted to Life Energy.",
+    "filterGroup": "Valuable / Utility",
+    "tags": [
+      "Valuable",
+      "Value 5"
+    ],
+    "icon": "Icon_ItemLifeGem_a02"
+  },
+  {
+    "slug": "life-crystal",
+    "name": "Life Crystal",
+    "badge": "Valuable",
+    "subtitle": "Value 10",
+    "summary": "A whole Life Crystal. Can be converted to Life Energy.",
+    "filterGroup": "Valuable / Utility",
+    "tags": [
+      "Valuable",
+      "Value 10"
+    ],
+    "icon": "Icon_ItemLifeGem_a03"
+  },
+  {
+    "slug": "life-crystal-pile",
+    "name": "Life Crystal Pile",
+    "badge": "Valuable",
+    "subtitle": "Value 15",
+    "summary": "A pile of Life Crystal. Can be converted to a large amount of Life Energy.",
+    "filterGroup": "Valuable / Utility",
+    "tags": [
+      "Valuable",
+      "Value 15"
+    ],
+    "icon": "Icon_ItemLifeGem_a03"
+  },
+  {
+    "slug": "iron-ingot",
+    "name": "Iron Ingot",
+    "badge": "Valuable",
+    "subtitle": "Value 1",
+    "summary": "A single Iron Ingot. Can be used to upgrade weapons and armor.",
+    "filterGroup": "Valuable / Utility",
+    "tags": [
+      "Valuable",
+      "Value 1"
+    ],
+    "icon": "Icon_IronPowder_a01"
+  },
+  {
+    "slug": "small-pile-of-iron-ingots",
+    "name": "Small Pile of Iron Ingots",
+    "badge": "Valuable",
+    "subtitle": "Value 5",
+    "summary": "A small pile of Iron Ingot. Can be used to upgrade weapons and armor.",
+    "filterGroup": "Valuable / Utility",
+    "tags": [
+      "Valuable",
+      "Value 5"
+    ],
+    "icon": "Icon_IronPowder_a02"
+  },
+  {
+    "slug": "big-pile-of-iron-ingots",
+    "name": "Big Pile of Iron Ingots",
+    "badge": "Valuable",
+    "subtitle": "Value 15",
+    "summary": "A big pile of Iron Ingot. Can be used to upgrade weapons and armor.",
+    "filterGroup": "Valuable / Utility",
+    "tags": [
+      "Valuable",
+      "Value 15"
+    ],
+    "icon": "Icon_IronPowder_a03"
+  },
+  {
+    "slug": "ethereal-s-coin",
+    "name": "Ethereal's Coin",
+    "badge": "Valuable",
+    "subtitle": "Value 1",
+    "summary": "Refresh the available treasures when choosing an Ethereal treasure.",
+    "filterGroup": "Valuable / Utility",
+    "tags": [
+      "Valuable",
+      "Value 1"
+    ],
+    "icon": "Icon_PassiveProps_VoidSpiritCoin"
+  },
+  {
+    "slug": "ethereal-s-coin-2",
+    "name": "Ethereal's Coin",
+    "badge": "Valuable",
+    "subtitle": "Value 1",
+    "summary": "Refresh the available equipment when choosing a piece of Ethereal equipment.",
+    "filterGroup": "Valuable / Utility",
+    "tags": [
+      "Valuable",
+      "Value 1"
+    ]
+  },
+  {
+    "slug": "fragrant-memory-shard",
+    "name": "Fragrant Memory Shard",
+    "badge": "Memory Shard",
+    "subtitle": "Main Story Lore",
+    "summary": "The young gardener placed a wreath woven from medicinal herbs and flowers on the cursed girl, hoping to ease the agony inflicted upon her.",
+    "filterGroup": "Memory Shard",
+    "tags": [
+      "Memory Shard",
+      "Main Story"
+    ],
+    "icon": "Icon_Plot_Gardener_A"
+  },
+  {
+    "slug": "luminous-memory-shard",
+    "name": "Luminous Memory Shard",
+    "badge": "Memory Shard",
+    "subtitle": "Main Story Lore",
+    "summary": "Borrowing the power the Chaos God had implanted in her for its resurrection, the girl struck the Chaos God a fierce blow. The Mage Lord, whose mind had been ensnared by the Chaos God, struggled and managed to break free from its control.",
+    "filterGroup": "Memory Shard",
+    "tags": [
+      "Memory Shard",
+      "Main Story"
+    ],
+    "icon": "Icon_Plot_Nia_A"
+  },
+  {
+    "slug": "dark-icy-memory-shard",
+    "name": "Dark Icy Memory Shard",
+    "badge": "Memory Shard",
+    "subtitle": "Main Story Lore",
+    "summary": "Having been liberated from the Chaos God's control, the Mage Lord sealed his frail daughter within an Ice Tree. The Chaos God scoffed, claiming there was no other way to halt his resurrection but to slay his own daughter. Yet the Mage Lord seemed to have other plans.",
+    "filterGroup": "Memory Shard",
+    "tags": [
+      "Memory Shard",
+      "Main Story"
+    ],
+    "icon": "Icon_Plot_Nia_B"
+  },
+  {
+    "slug": "fortitude-memory-shard",
+    "name": "Fortitude Memory Shard",
+    "badge": "Memory Shard",
+    "subtitle": "Main Story Lore",
+    "summary": "The resolute Knight stood guard at the gates of the castle where the Chaos God was sealed. As long as he remained, the gates would never open, and the Chaos God would be sealed away for all time.",
+    "filterGroup": "Memory Shard",
+    "tags": [
+      "Memory Shard",
+      "Main Story"
+    ],
+    "icon": "Icon_Plot_Knight_A"
+  },
+  {
+    "slug": "conviction-memory-shard",
+    "name": "Conviction Memory Shard",
+    "badge": "Memory Shard",
+    "subtitle": "Main Story Lore",
+    "summary": "The dependable Knight told the girl that no matter what peril lay ahead, he would stand by her side and they would overcome it together. His words filled her with a profound sense of peace.",
+    "filterGroup": "Memory Shard",
+    "tags": [
+      "Memory Shard",
+      "Main Story"
+    ],
+    "icon": "Icon_Plot_Knight_B"
+  },
+  {
+    "slug": "fallen-memory-shard",
+    "name": "Fallen Memory Shard",
+    "badge": "Memory Shard",
+    "subtitle": "Main Story Lore",
+    "summary": "Heeding the whispers of evil, the Mage Lord unknowingly strayed further and further down a dark and dangerous path..",
+    "filterGroup": "Memory Shard",
+    "tags": [
+      "Memory Shard",
+      "Main Story"
+    ],
+    "icon": "Icon_Plot_Mage_A"
+  },
+  {
+    "slug": "umbral-light-memory-shard",
+    "name": "Umbral Light Memory Shard",
+    "badge": "Memory Shard",
+    "subtitle": "Side Story Lore",
+    "summary": "For the sake of his daughter, the Mage Lord resolved to seal the Chaos God in the depths of the Ethereal Dream with his very soul and will. As long as his will remained unbroken, the Chaos God would break free from the seal.",
+    "filterGroup": "Memory Shard",
+    "tags": [
+      "Memory Shard",
+      "Side Lore"
+    ],
+    "icon": "Icon_Plot_Mage_B"
+  },
+  {
+    "slug": "warmth-memory-shard",
+    "name": "Warmth Memory Shard",
+    "badge": "Memory Shard",
+    "subtitle": "Main Story Lore",
+    "summary": "Amid the girl’s sobs, the usually stern Maid softened her heart. In this memory, the Maid called the girl by the name Nina.",
+    "filterGroup": "Memory Shard",
+    "tags": [
+      "Memory Shard",
+      "Main Story"
+    ],
+    "icon": "Icon_Plot_Maid_A"
+  },
+  {
+    "slug": "malice-memory-shard",
+    "name": "Malice Memory Shard",
+    "badge": "Memory Shard",
+    "subtitle": "Main Story Lore",
+    "summary": "The Chaos God was temporarily defeated through the heroes’ sacrifices. But the vile Chaos God stretched its claws toward the remains of these fallen warriors, seeking to twist those who had vanquished it into puppets that would help stage its eventual return.",
+    "filterGroup": "Memory Shard",
+    "tags": [
+      "Memory Shard",
+      "Main Story"
+    ],
+    "icon": "Icon_Plot_Maid_B"
+  },
+  {
+    "slug": "obsession-memory-shard",
+    "name": "Obsession Memory Shard",
+    "badge": "Memory Shard",
+    "subtitle": "Main Story Lore",
+    "summary": "The castle’s Steward, who was also the Mage Lord’s apprentice, realized the mortal danger of his master’s experiments and tried to dissuade him. Yet the Mage Lord’s ears were already clouded by the Chaos God’s evil whispers, and he turned a deaf ear to all persuasion.",
+    "filterGroup": "Memory Shard",
+    "tags": [
+      "Memory Shard",
+      "Main Story"
+    ],
+    "icon": "Icon_Plot_Butler_A"
+  },
+  {
+    "slug": "fearless-memory-shard",
+    "name": "Fearless Memory Shard",
+    "badge": "Memory Shard",
+    "subtitle": "Main Story Lore",
+    "summary": "Faced with the soon-to-be-resurrected Chaos God and its horde of demonic minions, the Steward did not flinch. He led a band of brave servants and faced the terrifying evil force head-on.",
+    "filterGroup": "Memory Shard",
+    "tags": [
+      "Memory Shard",
+      "Main Story"
+    ],
+    "icon": "Icon_Plot_Butler_B"
+  },
+  {
+    "slug": "despair-memory-shard",
+    "name": "Despair Memory Shard",
+    "badge": "Memory Shard",
+    "subtitle": "Main Story Lore",
+    "summary": "After a fierce battle, the Steward sacrificed himself to seal the Chaos God’s demonic minions, but the remaining defenders were on their last legs. The treacherous Chaos God made no attempt to hide its vile and despicable nature, taunting the brave warriors who had dared to challenge it.",
+    "filterGroup": "Memory Shard",
+    "tags": [
+      "Memory Shard",
+      "Main Story"
+    ],
+    "icon": "Icon_Plot_Butler_C"
+  }
+]

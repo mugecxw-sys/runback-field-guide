@@ -1,0 +1,2026 @@
+[
+  {
+    "slug": "mutated-goblin-beast",
+    "name": "Mutated Goblin Beast",
+    "badge": "Corruption",
+    "subtitle": "HP 720 · ATK 42 · DEF 0",
+    "summary": "These Goblins, subjected to Eugene's dangerous alchemical experiments, transform into monstrous forms upon drinking the potions they carry. If you wish to avoid facing hordes of mutated creatures, ensure that the Goblins do not consume their potions.",
+    "filterGroup": "Corruption",
+    "tags": [
+      "Corruption",
+      "SPD 2.5",
+      "Poise 40"
+    ],
+    "icon": "MonB020_MutatedGoblinP2"
+  },
+  {
+    "slug": "armed-villager",
+    "name": "Armed Villager",
+    "badge": "Corruption",
+    "subtitle": "HP 300 · ATK 32 · DEF 0",
+    "summary": "The village's former guards. Their armor and weapons, now rusty and broken from time, still pose a threat to any intruders.",
+    "filterGroup": "Corruption",
+    "tags": [
+      "Corruption",
+      "SPD 1.7",
+      "Poise 30"
+    ],
+    "icon": "MonB004_ArmorFarmer"
+  },
+  {
+    "slug": "corrupted-boar",
+    "name": "Corrupted Boar",
+    "badge": "Corruption",
+    "subtitle": "HP 427 · ATK 32 · DEF 0",
+    "summary": "Under the influence of necromantic magic, the already cantankerous forest boars have been transformed into unpredictable and ferocious monsters. They attempt to crush and gore everything they encounter into pulp with their tusks.",
+    "filterGroup": "Corruption",
+    "tags": [
+      "Corruption",
+      "SPD 2",
+      "Poise 20"
+    ],
+    "icon": "MonB002_CorruptedBoar"
+  },
+  {
+    "slug": "ghost-fire-boar",
+    "name": "Ghost Fire Boar",
+    "badge": "Corruption",
+    "subtitle": "HP 680 · ATK 32 · DEF 0",
+    "summary": "These forest beasts have been further corrupted by demonic power. These dangerous creatures have grown larger and attack all living beings indiscriminately. They leave a burning phosphorus in their wake. Eventually, they will be consumed and incinerated by the corrupting power.",
+    "filterGroup": "Corruption",
+    "tags": [
+      "Corruption",
+      "SPD 2",
+      "Poise 40"
+    ],
+    "icon": "MonB009_FireBoar"
+  },
+  {
+    "slug": "evil-butcher",
+    "name": "Evil Butcher",
+    "badge": "Corruption",
+    "subtitle": "HP 427 · ATK 32 · DEF 0",
+    "summary": "A group of Pigmen once integrated into society in this abandoned border village. Pigmen are a species of Orcs in the Riyado Borderlands, mostly dwelling in the forests, and most of their tribes coexist harmoniously with humans. They are skilled hunters, trading their game for goods in villages. Although they are called Pigmen due to their porcine features, they share little genetic similarities. It would be considered impolite to offer them pork, but they wouldn’t mind too much.",
+    "filterGroup": "Corruption",
+    "tags": [
+      "Corruption",
+      "SPD 1.4",
+      "Poise 30"
+    ],
+    "icon": "MonB003_CorruptedButcher"
+  },
+  {
+    "slug": "drunkard",
+    "name": "Drunkard",
+    "badge": "Corruption",
+    "subtitle": "HP 148 · ATK 32 · DEF 0",
+    "summary": "Some of the villagers, driven by their obsession with alcohol, continue to instinctively pursue any fermented beverage even after being transformed into undead creatures. Once consumed, these beverages turn into highly corrosive acid in their stomachs.",
+    "filterGroup": "Corruption",
+    "tags": [
+      "Corruption",
+      "SPD 1.5",
+      "Poise 10"
+    ],
+    "icon": "MonB006_CorruptedDrunkard"
+  },
+  {
+    "slug": "mutated-villager",
+    "name": "Mutated Villager",
+    "badge": "Corruption",
+    "subtitle": "HP 148 · ATK 32 · DEF 0",
+    "summary": "In the foothills of the Border Mountains lies an abandoned village where the inhabitants have all turned into terrifying undead creatures. They usually lurk in the shadows, but when any living being enters their village, they pick up their farming tools and attack in unison.",
+    "filterGroup": "Corruption",
+    "tags": [
+      "Corruption",
+      "SPD 1.7",
+      "Poise 2"
+    ],
+    "icon": "MonB001_CorruptedFarmerAxe"
+  },
+  {
+    "slug": "mutated-giant",
+    "name": "Mutated Giant",
+    "badge": "Corruption",
+    "subtitle": "HP 755 · ATK 42 · DEF 0",
+    "summary": "Aberrations are terrifying creatures born when beings are affected by certain malevolent magic. Among the most common aberrations are various undead creatures born under the influence of necromantic magic. In some rare cases, individuals undergoing necromantic transformation may experience mutations, including growing larger and more violent.",
+    "filterGroup": "Corruption",
+    "tags": [
+      "Corruption",
+      "SPD 1",
+      "Poise 50"
+    ],
+    "icon": "MonB007_CorruptedGiant"
+  },
+  {
+    "slug": "goblin-follower",
+    "name": "Goblin Follower",
+    "badge": "Corruption",
+    "subtitle": "HP 117 · ATK 32 · DEF 0",
+    "summary": "Used by Eugene for his dangerous alchemical experiments before being abandoned in the testing grounds, these Goblins have been instructed to drink the potion they carry whenever they encounter any possible threats to their master. (Marquion: I wonder if there are any Treasure Hunters who can test the potions Eugene gave them?)",
+    "filterGroup": "Corruption",
+    "tags": [
+      "Corruption",
+      "SPD 1.3",
+      "Poise 2"
+    ],
+    "icon": "MonB021_MutatedGoblinRogue"
+  },
+  {
+    "slug": "villager-subject",
+    "name": "Villager Subject",
+    "badge": "Corruption",
+    "subtitle": "HP 300 · ATK 32 · DEF 0",
+    "summary": "Used by Eugene for his dangerous alchemical experiments before being abandoned in the testing grounds, these mutants were subjected to relatively simple biological modification tests. As a result, they do not seem to differ much from typical mutants.",
+    "filterGroup": "Corruption",
+    "tags": [
+      "Corruption",
+      "SPD 1.7",
+      "Poise 2"
+    ],
+    "icon": "MonB005_MutationsFamer"
+  },
+  {
+    "slug": "corrupted-pastor",
+    "name": "Corrupted Pastor",
+    "badge": "Corruption",
+    "subtitle": "HP 263 · ATK 32 · DEF 0",
+    "summary": "Due to their original faith, priests often undergo painful desecration when transformed by necromancy and become a unique type of abomination. The more devout their faith, the more horrific their corrupted power.",
+    "filterGroup": "Corruption",
+    "tags": [
+      "Corruption",
+      "SPD 1.5",
+      "Poise 20"
+    ],
+    "icon": "MonB008_CorruptedPriest"
+  },
+  {
+    "slug": "juvenile-dragon",
+    "name": "Juvenile Dragon",
+    "badge": "Crystal Mountain",
+    "subtitle": "HP 1200 · ATK 32 · DEF 0",
+    "summary": "Dragons are among the oldest and most powerful native species on the continent. Besides their place at the top of the food chain and their indiscriminate appetite, they also have a fondness for absorbing magical energy. Even young Dragons, whose magical powers are still developing, are extremely deadly. Adventurers who encounter them should proceed with utmost caution.",
+    "filterGroup": "Crystal Mountain",
+    "tags": [
+      "Crystal Mountain",
+      "SPD 1.8",
+      "Poise 80"
+    ],
+    "icon": "MonC008_BabyDragonA"
+  },
+  {
+    "slug": "torch-rider",
+    "name": "Torch Rider",
+    "badge": "Crystal Mountain",
+    "subtitle": "HP 256 · ATK 32 · DEF 0",
+    "summary": "These high-performance magic guardians are powered by small magic crystals. They are typically displayed in the form of torches and, upon activation, drive the lower part's rolling stones to continuously attack enemies with high-speed maneuvers. The ingenious and practical design of the Torch Riders may have been cutting edge in their time.",
+    "filterGroup": "Crystal Mountain",
+    "tags": [
+      "Crystal Mountain",
+      "SPD 4",
+      "Poise 10"
+    ],
+    "icon": "MonC002_DemonStone"
+  },
+  {
+    "slug": "crystal-shooter",
+    "name": "Crystal Shooter",
+    "badge": "Crystal Mountain",
+    "subtitle": "HP 150 · ATK 32 · DEF 0",
+    "summary": "At the foot of the Border Mountains, Treasure Hunters discovered an ancient ruin. The portal within the ruin appeared to have been repaired in the past, for it remains functional to this day. Once activated, it transports those who step through it into a series of ruined teleportation arrays situated deep within the mountains. These ruins are believed to date back to the era of Ancient Riyado, and they remain guarded by numerous Golems powered by magical crystal cores, which automatically activate and launch attacks whenever they detect the presence of dangerous intruders. The crystal cores of some of the smaller Golems have long since lost the power to sustain their original physical forms; consequently, they are now capable of attacking invading enemies only in their raw crystalline state.",
+    "filterGroup": "Crystal Mountain",
+    "tags": [
+      "Crystal Mountain",
+      "SPD 1.5",
+      "Poise 2"
+    ],
+    "icon": "MonC020_EnergyStone"
+  },
+  {
+    "slug": "crystal-shooter-2",
+    "name": "Crystal Shooter",
+    "badge": "Crystal Mountain",
+    "subtitle": "HP 150 · ATK 32 · DEF 0",
+    "summary": "At the foot of the Border Mountains, Treasure Hunters discovered an ancient ruin. The portal within the ruin appeared to have been repaired in the past, for it remains functional to this day. Once activated, it transports those who step through it into a series of ruined teleportation arrays situated deep within the mountains. These ruins are believed to date back to the era of Ancient Riyado, and they remain guarded by numerous Golems powered by magical crystal cores, which automatically activate and launch attacks whenever they detect the presence of dangerous intruders. The crystal cores of some of the smaller Golems have long since lost the power to sustain their original physical forms; consequently, they are now capable of attacking invading enemies only in their raw crystalline state.",
+    "filterGroup": "Crystal Mountain",
+    "tags": [
+      "Crystal Mountain",
+      "SPD 1.5",
+      "Poise 2"
+    ],
+    "icon": "MonC020_EnergyStone"
+  },
+  {
+    "slug": "relic-guardian-half-body",
+    "name": "Relic Guardian (Half-body)",
+    "badge": "Crystal Mountain",
+    "subtitle": "HP 561 · ATK 32 · DEF 0",
+    "summary": "Originally crafted by Mages of the past to guard the teleportation array leading to the Black Castle, these magical constructs have decayed over time. Much of the power from the Golem’s crystals has long since dissipated, and their original bodies have eroded into rubble. Some Relic Guardians are able to reconstruct complete bodies from nearby debris, while others cannot even manage that.",
+    "filterGroup": "Crystal Mountain",
+    "tags": [
+      "Crystal Mountain",
+      "SPD 4",
+      "Poise 50"
+    ],
+    "icon": "MonC004_HalfStoneGolemP1A"
+  },
+  {
+    "slug": "relic-guardian-half-body-2",
+    "name": "Relic Guardian (Half-body)",
+    "badge": "Crystal Mountain",
+    "subtitle": "HP 225 · ATK 32 · DEF 0",
+    "summary": "Originally crafted by Mages of the past to guard the teleportation array leading to the Black Castle, these magical constructs have decayed over time. Much of the power from the Golem’s crystals has long since dissipated, and their original bodies have eroded into rubble. Some Relic Guardians are able to reconstruct complete bodies from nearby debris, while others cannot even manage that.",
+    "filterGroup": "Crystal Mountain",
+    "tags": [
+      "Crystal Mountain",
+      "SPD 0",
+      "Poise 100"
+    ],
+    "icon": "MonC004_HalfStoneGolemP1C"
+  },
+  {
+    "slug": "stone-soldier",
+    "name": "Stone Soldier",
+    "badge": "Crystal Mountain",
+    "subtitle": "HP 150 · ATK 32 · DEF 0",
+    "summary": "In the volatile magical atmosphere of the Border Mountains, some shattered crystals give rise to lesser Golems. They are smaller than Relic Guardians, but more agile. Like their counterparts, they fiercely attack any perceived invaders they deem dangerous.",
+    "filterGroup": "Crystal Mountain",
+    "tags": [
+      "Crystal Mountain",
+      "SPD 1.3",
+      "Poise 2"
+    ],
+    "icon": "MonC006_SmallStoneMan"
+  },
+  {
+    "slug": "relic-guardian",
+    "name": "Relic Guardian",
+    "badge": "Crystal Mountain",
+    "subtitle": "HP 561 · ATK 32 · DEF 0",
+    "summary": "The Relic Guardians are among the most common dangers found within this array of teleportation.ruins. Powered by magical crystals, they possess bodies of stone and crush anything deemed an enemy with their sheer force.",
+    "filterGroup": "Crystal Mountain",
+    "tags": [
+      "Crystal Mountain",
+      "SPD 1.8",
+      "Poise 50"
+    ],
+    "icon": "MonC005_StoneGolemP1"
+  },
+  {
+    "slug": "activated-ruins-guardian",
+    "name": "Activated Ruins Guardian",
+    "badge": "Crystal Mountain",
+    "subtitle": "HP 1120 · ATK 32 · DEF 0",
+    "summary": "The golem core of the Ruins Guardian has absorbed an excessive amount of frenzied magical energy, forcing it into an abnormal state. It then emerges as a highly dangerous variant of the Ruins Guardian. This creature is much larger than normal, and all its attacks generate powerful surges of lightning.",
+    "filterGroup": "Crystal Mountain",
+    "tags": [
+      "Crystal Mountain",
+      "SPD 1.8",
+      "Poise 80"
+    ],
+    "icon": "MonC003_GolemeElite"
+  },
+  {
+    "slug": "relic-guardian-2",
+    "name": "Relic Guardian",
+    "badge": "Crystal Mountain",
+    "subtitle": "HP 225 · ATK 32 · DEF 0",
+    "summary": "The Relic Guardians are among the most common dangers found within this array of teleportation.ruins. Powered by magical crystals, they possess bodies of stone and crush anything deemed an enemy with their sheer force.",
+    "filterGroup": "Crystal Mountain",
+    "tags": [
+      "Crystal Mountain",
+      "SPD 0",
+      "Poise 100"
+    ],
+    "icon": "MonC004_HalfStoneGolemP1C"
+  },
+  {
+    "slug": "activated-ruins-guardian-2",
+    "name": "Activated Ruins Guardian",
+    "badge": "Crystal Mountain",
+    "subtitle": "HP 550 · ATK 32 · DEF 0",
+    "summary": "The golem core of the Ruins Guardian has absorbed an excessive amount of frenzied magical energy, forcing it into an abnormal state. It then emerges as a highly dangerous variant of the Ruins Guardian. This creature is much larger than normal, and all its attacks generate powerful surges of lightning.",
+    "filterGroup": "Crystal Mountain",
+    "tags": [
+      "Crystal Mountain",
+      "SPD 0",
+      "Poise 100"
+    ],
+    "icon": "MonC004_HalfStoneGolemP1C"
+  },
+  {
+    "slug": "crystal-eater",
+    "name": "Crystal Eater",
+    "badge": "Crystal Mountain",
+    "subtitle": "HP 318 · ATK 32 · DEF 0",
+    "summary": "Crystal Eaters are unique indigenous creatures found exclusively in the Border Mountains. They have a voracious appetite for crystal ore, particularly those infused with magic. Many Relic Guardians in the ruins have had their crystals slowly gnawed at and swallowed by these Crystal Eaters, yet the Guardians never seem to regard them as a threat.",
+    "filterGroup": "Crystal Mountain",
+    "tags": [
+      "Crystal Mountain",
+      "SPD 1.2",
+      "Poise 10"
+    ],
+    "icon": "MonC001_Rollingmon"
+  },
+  {
+    "slug": "stone-worm",
+    "name": "Stone Worm",
+    "badge": "Crystal Mountain",
+    "subtitle": "HP 1 · ATK 32 · DEF 0",
+    "summary": "The Relic Guardians are no match for the erosion of time. Many have already crumbled into irreparable pieces. Some shattered crystals have even given rise to secondary magical Golem creatures through the chaotic energy within the Border Mountains. Under the magical influence of the guardian's core crystal, some rocks seem to gain a semblance of life, but they remain quite fragile.",
+    "filterGroup": "Crystal Mountain",
+    "tags": [
+      "Crystal Mountain",
+      "SPD 4",
+      "Poise 2"
+    ],
+    "icon": "MonC007_StoneWorm"
+  },
+  {
+    "slug": "flesh-shredder",
+    "name": "Flesh Shredder",
+    "badge": "Demons",
+    "subtitle": "HP 468 · ATK 32 · DEF 0",
+    "summary": "Born from a powerful Demon's tentacles, these monsters possess extraordinarily acute senses. Once they detect prey, they unleash precise and devastating dark crystal arrows. Any creature killed by these arrows will have their soul devoured.",
+    "filterGroup": "Demons",
+    "tags": [
+      "Demons",
+      "SPD 1.5",
+      "Poise 40"
+    ],
+    "icon": "MonD003_DemonArcher"
+  },
+  {
+    "slug": "claw-of-brokenness",
+    "name": "Claw of Brokenness",
+    "badge": "Demons",
+    "subtitle": "HP 450 · ATK 32 · DEF 0",
+    "summary": "The creatures born from the claws and teeth of powerful Demons can burrow underground, moving with agility to launch attacks from beneath unsuspecting prey.",
+    "filterGroup": "Demons",
+    "tags": [
+      "Demons",
+      "SPD 0.8",
+      "Poise 20"
+    ],
+    "icon": "MonD005_DemonAssassin"
+  },
+  {
+    "slug": "carrion",
+    "name": "Carrion",
+    "badge": "Demons",
+    "subtitle": "HP 561 · ATK 32 · DEF 0",
+    "summary": "Certain Demons exhibit remarkable vitality. Even if shattered into countless shards, their remaining flesh will mutate into various broken creatures and attempt to reassemble. It is more effective to seal such demons away than to kill them outright. These entities roaming the Black Citadel clearly belong to such a powerful Demon; even its putrefied fragments continue to writhe, emitting deadly demonic tumors.",
+    "filterGroup": "Demons",
+    "tags": [
+      "Demons",
+      "SPD 0",
+      "Poise 30"
+    ],
+    "icon": "MonD006_DemonCarrion"
+  },
+  {
+    "slug": "gargoyle",
+    "name": "Gargoyle",
+    "badge": "Demons",
+    "subtitle": "HP 590 · ATK 32 · DEF 0",
+    "summary": "These stone Gargoyles were originally magical guardians on the walls of ancient castles. Unfortunately, they were corrupted by the powerful forces of Demons and transformed into ferocious beasts.",
+    "filterGroup": "Demons",
+    "tags": [
+      "Demons",
+      "SPD 3.5",
+      "Poise 100"
+    ],
+    "icon": "MonD018_Gargoyle"
+  },
+  {
+    "slug": "shell-fiend",
+    "name": "Shell Fiend",
+    "badge": "Demons",
+    "subtitle": "HP 164 · ATK 19 · DEF 0",
+    "summary": "These beasts originate from shards of armor plating from a powerful Demon. They possess no intelligence and enter a mindless frenzy when seeing any living creature, slaying and devouring them completely.",
+    "filterGroup": "Demons",
+    "tags": [
+      "Demons",
+      "SPD 3.7",
+      "Poise 2"
+    ],
+    "icon": "MonD012_DemonHound"
+  },
+  {
+    "slug": "demon-crusher",
+    "name": "Demon Crusher",
+    "badge": "Demons",
+    "subtitle": "HP 750 · ATK 32 · DEF 0",
+    "summary": "These Demons appear to be mutated tendons from a more powerful Demon's body. They possess immense strength and delight in smashing their prey into a pulp with their large hammers before greedily consuming their victims’ flesh and souls.",
+    "filterGroup": "Demons",
+    "tags": [
+      "Demons",
+      "SPD 2",
+      "Poise 20"
+    ],
+    "icon": "MonD007_DemonCrusher"
+  },
+  {
+    "slug": "evil-fire-crusher",
+    "name": "Evil Fire Crusher",
+    "badge": "Demons",
+    "subtitle": "HP 1350 · ATK 35 · DEF 0",
+    "summary": "A mutated Demon Crusher capable of manipulating green demonic fire. The Corrupted Demon Crusher can continuously release a stream of flames from its body during attacks, smashing and incinerating enemies simultaneously.",
+    "filterGroup": "Demons",
+    "tags": [
+      "Demons",
+      "SPD 2",
+      "Poise 40"
+    ],
+    "icon": "MonD008_DemonCrusherSP"
+  },
+  {
+    "slug": "demon-crusher-2",
+    "name": "Demon Crusher",
+    "badge": "Demons",
+    "subtitle": "HP 650 · ATK 32 · DEF 0",
+    "summary": "These Demons appear to be mutated tendons from a more powerful Demon's body. They possess immense strength and delight in smashing their prey into a pulp with their large hammers before greedily consuming their victims’ flesh and souls.",
+    "filterGroup": "Demons",
+    "tags": [
+      "Demons",
+      "SPD 2",
+      "Poise 20"
+    ],
+    "icon": "MonD007_DemonCrusher"
+  },
+  {
+    "slug": "eye-of-the-demon",
+    "name": "Eye of the Demon",
+    "badge": "Demons",
+    "subtitle": "HP 500 · ATK 32 · DEF 0",
+    "summary": "Demons themselves wield incredibly potent chaotic magical energy. In fact, many powerful warlocks draw their dark magic directly from Demons, who serve as wellsprings for their power. The essence of dark magic lies in establishing connections or contracts with certain Demons, becoming conduits in this realm. The Eye of the Demon is a monstrous entity formed from the eyeballs of powerful Demons. Endowed with formidable magical energy, it is capable of unleashing a diverse array of perilous magical attacks upon its prey.",
+    "filterGroup": "Demons",
+    "tags": [
+      "Demons",
+      "SPD 1",
+      "Poise 30"
+    ],
+    "icon": "MonD009_DemonEye"
+  },
+  {
+    "slug": "broken-ascetic",
+    "name": "Broken Ascetic",
+    "badge": "Demons",
+    "subtitle": "HP 350 · ATK 32 · DEF 0",
+    "summary": "Creatures formed from small pieces of Demon brains enjoy ambushing prey from the shadows with various dangerous magic spells.",
+    "filterGroup": "Demons",
+    "tags": [
+      "Demons",
+      "SPD 2.5",
+      "Poise 20"
+    ],
+    "icon": "MonD014_DemonMaster"
+  },
+  {
+    "slug": "bat-of-brokenness",
+    "name": "Bat of Brokenness",
+    "badge": "Demons",
+    "subtitle": "HP 80 · ATK 32 · DEF 0",
+    "summary": "Creatures born from the membranes of a Demon wings, they can fly in the air and are filled with highly explosive pus. Their attack methods are exceptionally violent, as they hurl explosive barrels at their prey and then crash into them, intending to perish together.",
+    "filterGroup": "Demons",
+    "tags": [
+      "Demons",
+      "SPD 6",
+      "Poise 100"
+    ],
+    "icon": "MonD015_DemonMoth"
+  },
+  {
+    "slug": "broken-soldier",
+    "name": "Broken Soldier",
+    "badge": "Demons",
+    "subtitle": "HP 270 · ATK 28 · DEF 0",
+    "summary": "Demon is a collective term for a powerful and belligerent extra-planar race originating from the Demon Realm. Those discovered around the Black Castle seem particularly peculiar. The Mages responsible for reconnaissance in the Treasure Hunters Guild assert through magical analysis that they are undoubtedly Demons. However, unlike the cunning and deceitful Demons known to people on the mainland, they seem to be nothing more than mindless undead wandering around the Black Castle.",
+    "filterGroup": "Demons",
+    "tags": [
+      "Demons",
+      "SPD 1.3",
+      "Poise 2"
+    ],
+    "icon": "MonD013_Demonkid"
+  },
+  {
+    "slug": "tumor-of-the-demon",
+    "name": "Tumor of the Demon",
+    "badge": "Demons",
+    "subtitle": "HP 164 · ATK 32 · DEF 0",
+    "summary": "The bizarre creatures constantly produced from the twisted visceral fragments of Demons are filled with volatile pus, ready to explode at any moment.",
+    "filterGroup": "Demons",
+    "tags": [
+      "Demons",
+      "SPD 3",
+      "Poise 2"
+    ],
+    "icon": "MonD016_DemonSpider"
+  },
+  {
+    "slug": "fist-of-the-demon",
+    "name": "Fist of the Demon",
+    "badge": "Demons",
+    "subtitle": "HP 1100 · ATK 32 · DEF 0",
+    "summary": "Demons inherently desire to destroy everything, plunging the world into chaos and feeding on negative soul energy. Several powerful legions traverse various worlds through dimensional rifts, invading and ravaging as they go. Demon Fists are creatures composed of pieces of those marauding Demons’ hands, instinctively seeking to destroy and crush anything they can grasp.",
+    "filterGroup": "Demons",
+    "tags": [
+      "Demons",
+      "SPD 2",
+      "Poise 50"
+    ],
+    "icon": "MonD017_DemonWarrior"
+  },
+  {
+    "slug": "cactibug",
+    "name": "Cactibug",
+    "badge": "Lizardmen",
+    "subtitle": "HP 180 · ATK 32 · DEF 0",
+    "summary": "A peculiar creature of the border desert, they mimic the appearance of desert cacti and survive by absorbing sap. Once the nearby cacti are drained, they uproot themselves and search for the next cluster. It is said that their bodies produce a sap with healing properties, but one must be cautious; when they sense danger, they often attempt to ambush potential threats before scurrying away.",
+    "filterGroup": "Lizardmen",
+    "tags": [
+      "Lizardmen",
+      "SPD 0"
+    ],
+    "icon": "MonB024_SmallCactus"
+  },
+  {
+    "slug": "fishoid-monk",
+    "name": "Fishoid Monk",
+    "badge": "Swamp",
+    "subtitle": "HP 357 · ATK 32 · DEF 0",
+    "summary": "These naturally strong individuals within the Fishoid race will follow the tribe's traditions to pursue the path of martial arts. They are skilled at using their strong bodies and exquisite combat techniques to engage with enemies that invade their territory.",
+    "filterGroup": "Swamp",
+    "tags": [
+      "Swamp",
+      "SPD 2.5",
+      "Poise 10"
+    ],
+    "icon": "MonB012_FishHunk"
+  },
+  {
+    "slug": "mudfish-javelin-thrower",
+    "name": "Mudfish Javelin Thrower",
+    "badge": "Swamp",
+    "subtitle": "HP 140 · ATK 32 · DEF 0",
+    "summary": "The Fishoid race generally has a large number of small-sized Fishoid soldiers. They are skilled in using various bone weapons and are known for their proficiency with throwing them.",
+    "filterGroup": "Swamp",
+    "tags": [
+      "Swamp",
+      "SPD 1.55"
+    ],
+    "icon": "MonB015_FishoidShooter"
+  },
+  {
+    "slug": "deceitful-aspect-blades",
+    "name": "Deceitful Aspect - Blades",
+    "badge": "Evil Warriors",
+    "subtitle": "HP 5000 · ATK 36 · DEF 0",
+    "summary": "An incarnation of the power of the Deceitful Chaos God. It takes the form of its foe and crushes them with overwhelming force—the cowardly tactic this vile Chaos God employs in direct confrontation.",
+    "filterGroup": "Evil Warriors",
+    "tags": [
+      "Evil Warriors",
+      "SPD 6",
+      "Poise 100"
+    ],
+    "icon": "BossF004_ESpiritEW_DB"
+  },
+  {
+    "slug": "deceitful-aspect-guard",
+    "name": "Deceitful Aspect - Guard",
+    "badge": "Evil Warriors",
+    "subtitle": "HP 5000 · ATK 36 · DEF 0",
+    "summary": "An incarnation of the power of the Deceitful Chaos God. It takes the form of its foe and crushes them with overwhelming force—the cowardly tactic this vile Chaos God employs in direct confrontation.",
+    "filterGroup": "Evil Warriors",
+    "tags": [
+      "Evil Warriors",
+      "SPD 6",
+      "Poise 100"
+    ],
+    "icon": "BossF004_ESpiritEW_SHW"
+  },
+  {
+    "slug": "deceitful-aspect-arcane",
+    "name": "Deceitful Aspect - Arcane",
+    "badge": "Evil Warriors",
+    "subtitle": "HP 5000 · ATK 36 · DEF 0",
+    "summary": "An incarnation of the power of the Deceitful Chaos God. It takes the form of its foe and crushes them with overwhelming force—the cowardly tactic this vile Chaos God employs in direct confrontation.",
+    "filterGroup": "Evil Warriors",
+    "tags": [
+      "Evil Warriors",
+      "SPD 6",
+      "Poise 100"
+    ],
+    "icon": "BossF004_ESpiritEW_STAFF"
+  },
+  {
+    "slug": "deceitful-aspect-great-sword",
+    "name": "Deceitful Aspect - Great Sword",
+    "badge": "Evil Warriors",
+    "subtitle": "HP 5000 · ATK 36 · DEF 0",
+    "summary": "An incarnation of the power of the Deceitful Chaos God. It takes the form of its foe and crushes them with overwhelming force—the cowardly tactic this vile Chaos God employs in direct confrontation.",
+    "filterGroup": "Evil Warriors",
+    "tags": [
+      "Evil Warriors",
+      "SPD 6",
+      "Poise 100"
+    ],
+    "icon": "BossF004_ESpiritEW_THW"
+  },
+  {
+    "slug": "corrupted-boar-2",
+    "name": "Corrupted Boar",
+    "badge": "Corruption",
+    "subtitle": "HP 512 · ATK 32 · DEF 0",
+    "summary": "Under the influence of necromantic magic, the already cantankerous forest boars have been transformed into unpredictable and ferocious monsters. They attempt to crush and gore everything they encounter into pulp with their tusks.",
+    "filterGroup": "Corruption",
+    "tags": [
+      "Corruption",
+      "SPD 2",
+      "Poise 20"
+    ],
+    "icon": "MonB002_CorruptedBoar"
+  },
+  {
+    "slug": "ghost-fire-boar-2",
+    "name": "Ghost Fire Boar",
+    "badge": "Corruption",
+    "subtitle": "HP 816 · ATK 32 · DEF 0",
+    "summary": "These forest beasts have been further corrupted by demonic power. These dangerous creatures have grown larger and attack all living beings indiscriminately. They leave a burning phosphorus in their wake. Eventually, they will be consumed and incinerated by the corrupting power.",
+    "filterGroup": "Corruption",
+    "tags": [
+      "Corruption",
+      "SPD 2",
+      "Poise 40"
+    ],
+    "icon": "MonB009_FireBoar"
+  },
+  {
+    "slug": "evil-butcher-2",
+    "name": "Evil Butcher",
+    "badge": "Corruption",
+    "subtitle": "HP 512 · ATK 32 · DEF 0",
+    "summary": "A group of Pigmen once integrated into society in this abandoned border village. Pigmen are a species of Orcs in the Riyado Borderlands, mostly dwelling in the forests, and most of their tribes coexist harmoniously with humans. They are skilled hunters, trading their game for goods in villages. Although they are called Pigmen due to their porcine features, they share little genetic similarities. It would be considered impolite to offer them pork, but they wouldn’t mind too much.",
+    "filterGroup": "Corruption",
+    "tags": [
+      "Corruption",
+      "SPD 1.4",
+      "Poise 30"
+    ],
+    "icon": "MonB003_CorruptedButcher"
+  },
+  {
+    "slug": "drunkard-2",
+    "name": "Drunkard",
+    "badge": "Corruption",
+    "subtitle": "HP 177 · ATK 32 · DEF 0",
+    "summary": "Some of the villagers, driven by their obsession with alcohol, continue to instinctively pursue any fermented beverage even after being transformed into undead creatures. Once consumed, these beverages turn into highly corrosive acid in their stomachs.",
+    "filterGroup": "Corruption",
+    "tags": [
+      "Corruption",
+      "SPD 1.5",
+      "Poise 10"
+    ],
+    "icon": "MonB006_CorruptedDrunkard"
+  },
+  {
+    "slug": "mutated-villager-2",
+    "name": "Mutated Villager",
+    "badge": "Corruption",
+    "subtitle": "HP 177 · ATK 32 · DEF 0",
+    "summary": "In the foothills of the Border Mountains lies an abandoned village where the inhabitants have all turned into terrifying undead creatures. They usually lurk in the shadows, but when any living being enters their village, they pick up their farming tools and attack in unison.",
+    "filterGroup": "Corruption",
+    "tags": [
+      "Corruption",
+      "SPD 1.7",
+      "Poise 2"
+    ],
+    "icon": "MonB001_CorruptedFarmerAxe"
+  },
+  {
+    "slug": "mutated-giant-2",
+    "name": "Mutated Giant",
+    "badge": "Corruption",
+    "subtitle": "HP 906 · ATK 42 · DEF 0",
+    "summary": "Aberrations are terrifying creatures born when beings are affected by certain malevolent magic. Among the most common aberrations are various undead creatures born under the influence of necromantic magic. In some rare cases, individuals undergoing necromantic transformation may experience mutations, including growing larger and more violent.",
+    "filterGroup": "Corruption",
+    "tags": [
+      "Corruption",
+      "SPD 1",
+      "Poise 50"
+    ],
+    "icon": "MonB007_CorruptedGiant"
+  },
+  {
+    "slug": "corrupted-pastor-2",
+    "name": "Corrupted Pastor",
+    "badge": "Corruption",
+    "subtitle": "HP 315 · ATK 32 · DEF 0",
+    "summary": "Due to their original faith, priests often undergo painful desecration when transformed by necromancy and become a unique type of abomination. The more devout their faith, the more horrific their corrupted power.",
+    "filterGroup": "Corruption",
+    "tags": [
+      "Corruption",
+      "SPD 1.5",
+      "Poise 20"
+    ],
+    "icon": "MonB008_CorruptedPriest"
+  },
+  {
+    "slug": "torch-rider-2",
+    "name": "Torch Rider",
+    "badge": "Crystal Mountain",
+    "subtitle": "HP 307 · ATK 32 · DEF 0",
+    "summary": "These high-performance magic guardians are powered by small magic crystals. They are typically displayed in the form of torches and, upon activation, drive the lower part's rolling stones to continuously attack enemies with high-speed maneuvers. The ingenious and practical design of the Torch Riders may have been cutting edge in their time.",
+    "filterGroup": "Crystal Mountain",
+    "tags": [
+      "Crystal Mountain",
+      "SPD 4",
+      "Poise 10"
+    ],
+    "icon": "MonC002_DemonStone"
+  },
+  {
+    "slug": "relic-guardian-half-body-3",
+    "name": "Relic Guardian (Half-body)",
+    "badge": "Crystal Mountain",
+    "subtitle": "HP 673 · ATK 32 · DEF 0",
+    "summary": "Originally crafted by Mages of the past to guard the teleportation array leading to the Black Castle, these magical constructs have decayed over time. Much of the power from the Golem’s crystals has long since dissipated, and their original bodies have eroded into rubble. Some Relic Guardians are able to reconstruct complete bodies from nearby debris, while others cannot even manage that.",
+    "filterGroup": "Crystal Mountain",
+    "tags": [
+      "Crystal Mountain",
+      "SPD 4",
+      "Poise 50"
+    ],
+    "icon": "MonC004_HalfStoneGolemP1A"
+  },
+  {
+    "slug": "stone-soldier-2",
+    "name": "Stone Soldier",
+    "badge": "Crystal Mountain",
+    "subtitle": "HP 180 · ATK 32 · DEF 0",
+    "summary": "In the volatile magical atmosphere of the Border Mountains, some shattered crystals give rise to lesser Golems. They are smaller than Relic Guardians, but more agile. Like their counterparts, they fiercely attack any perceived invaders they deem dangerous.",
+    "filterGroup": "Crystal Mountain",
+    "tags": [
+      "Crystal Mountain",
+      "SPD 1.3",
+      "Poise 2"
+    ],
+    "icon": "MonC006_SmallStoneMan"
+  },
+  {
+    "slug": "relic-guardian-3",
+    "name": "Relic Guardian",
+    "badge": "Crystal Mountain",
+    "subtitle": "HP 673 · ATK 32 · DEF 0",
+    "summary": "The Relic Guardians are among the most common dangers found within this array of teleportation.ruins. Powered by magical crystals, they possess bodies of stone and crush anything deemed an enemy with their sheer force.",
+    "filterGroup": "Crystal Mountain",
+    "tags": [
+      "Crystal Mountain",
+      "SPD 1.8",
+      "Poise 50"
+    ],
+    "icon": "MonC005_StoneGolemP1"
+  },
+  {
+    "slug": "activated-ruins-guardian-3",
+    "name": "Activated Ruins Guardian",
+    "badge": "Crystal Mountain",
+    "subtitle": "HP 1344 · ATK 32 · DEF 0",
+    "summary": "The golem core of the Ruins Guardian has absorbed an excessive amount of frenzied magical energy, forcing it into an abnormal state. It then emerges as a highly dangerous variant of the Ruins Guardian. This creature is much larger than normal, and all its attacks generate powerful surges of lightning.",
+    "filterGroup": "Crystal Mountain",
+    "tags": [
+      "Crystal Mountain",
+      "SPD 1.8",
+      "Poise 80"
+    ],
+    "icon": "MonC003_GolemeElite"
+  },
+  {
+    "slug": "crystal-eater-2",
+    "name": "Crystal Eater",
+    "badge": "Crystal Mountain",
+    "subtitle": "HP 381 · ATK 32 · DEF 0",
+    "summary": "Crystal Eaters are unique indigenous creatures found exclusively in the Border Mountains. They have a voracious appetite for crystal ore, particularly those infused with magic. Many Relic Guardians in the ruins have had their crystals slowly gnawed at and swallowed by these Crystal Eaters, yet the Guardians never seem to regard them as a threat.",
+    "filterGroup": "Crystal Mountain",
+    "tags": [
+      "Crystal Mountain",
+      "SPD 1.2",
+      "Poise 10"
+    ],
+    "icon": "MonC001_Rollingmon"
+  },
+  {
+    "slug": "claw-of-brokenness-2",
+    "name": "Claw of Brokenness",
+    "badge": "Demons",
+    "subtitle": "HP 540 · ATK 32 · DEF 0",
+    "summary": "The creatures born from the claws and teeth of powerful Demons can burrow underground, moving with agility to launch attacks from beneath unsuspecting prey.",
+    "filterGroup": "Demons",
+    "tags": [
+      "Demons",
+      "SPD 0.8",
+      "Poise 20"
+    ],
+    "icon": "MonD005_DemonAssassin"
+  },
+  {
+    "slug": "gargoyle-2",
+    "name": "Gargoyle",
+    "badge": "Demons",
+    "subtitle": "HP 708 · ATK 32 · DEF 0",
+    "summary": "These stone Gargoyles were originally magical guardians on the walls of ancient castles. Unfortunately, they were corrupted by the powerful forces of Demons and transformed into ferocious beasts.",
+    "filterGroup": "Demons",
+    "tags": [
+      "Demons",
+      "SPD 3.5",
+      "Poise 100"
+    ],
+    "icon": "MonD018_Gargoyle"
+  },
+  {
+    "slug": "demon-crusher-3",
+    "name": "Demon Crusher",
+    "badge": "Demons",
+    "subtitle": "HP 1080 · ATK 32 · DEF 0",
+    "summary": "These Demons appear to be mutated tendons from a more powerful Demon's body. They possess immense strength and delight in smashing their prey into a pulp with their large hammers before greedily consuming their victims’ flesh and souls.",
+    "filterGroup": "Demons",
+    "tags": [
+      "Demons",
+      "SPD 2",
+      "Poise 20"
+    ],
+    "icon": "MonD007_DemonCrusher"
+  },
+  {
+    "slug": "evil-fire-crusher-2",
+    "name": "Evil Fire Crusher",
+    "badge": "Demons",
+    "subtitle": "HP 1620 · ATK 35 · DEF 0",
+    "summary": "A mutated Demon Crusher capable of manipulating green demonic fire. The Corrupted Demon Crusher can continuously release a stream of flames from its body during attacks, smashing and incinerating enemies simultaneously.",
+    "filterGroup": "Demons",
+    "tags": [
+      "Demons",
+      "SPD 2",
+      "Poise 40"
+    ],
+    "icon": "MonD008_DemonCrusherSP"
+  },
+  {
+    "slug": "broken-ascetic-2",
+    "name": "Broken Ascetic",
+    "badge": "Demons",
+    "subtitle": "HP 420 · ATK 32 · DEF 0",
+    "summary": "Creatures formed from small pieces of Demon brains enjoy ambushing prey from the shadows with various dangerous magic spells.",
+    "filterGroup": "Demons",
+    "tags": [
+      "Demons",
+      "SPD 2.5",
+      "Poise 20"
+    ],
+    "icon": "MonD014_DemonMaster"
+  },
+  {
+    "slug": "broken-soldier-2",
+    "name": "Broken Soldier",
+    "badge": "Demons",
+    "subtitle": "HP 324 · ATK 28 · DEF 0",
+    "summary": "Demon is a collective term for a powerful and belligerent extra-planar race originating from the Demon Realm. Those discovered around the Black Castle seem particularly peculiar. The Mages responsible for reconnaissance in the Treasure Hunters Guild assert through magical analysis that they are undoubtedly Demons. However, unlike the cunning and deceitful Demons known to people on the mainland, they seem to be nothing more than mindless undead wandering around the Black Castle.",
+    "filterGroup": "Demons",
+    "tags": [
+      "Demons",
+      "SPD 1.3",
+      "Poise 2"
+    ],
+    "icon": "MonD013_Demonkid"
+  },
+  {
+    "slug": "fist-of-the-demon-2",
+    "name": "Fist of the Demon",
+    "badge": "Demons",
+    "subtitle": "HP 1900 · ATK 32 · DEF 0",
+    "summary": "Demons inherently desire to destroy everything, plunging the world into chaos and feeding on negative soul energy. Several powerful legions traverse various worlds through dimensional rifts, invading and ravaging as they go. Demon Fists are creatures composed of pieces of those marauding Demons’ hands, instinctively seeking to destroy and crush anything they can grasp.",
+    "filterGroup": "Demons",
+    "tags": [
+      "Demons",
+      "SPD 2",
+      "Poise 50"
+    ],
+    "icon": "MonD017_DemonWarrior"
+  },
+  {
+    "slug": "goblin-archer",
+    "name": "Goblin Archer",
+    "badge": "Goblins",
+    "subtitle": "HP 140 · ATK 16 · DEF 0",
+    "summary": "Goblins are generally small in size, with skin ranging from brown to sandy yellow, but some regional subtypes display more shades. Among all these variations, the green-skinned evil Goblins are the most famous. They were once a normal tribe in the Imperial border forests. However, during the Demon Invasion, they became deranged due to the corrupting influence of demonic power, and their skin turned green. Afterward, this group of green-skinned Goblins began to grow in number, forming the dangerous Goblin Legion. Goblin Archers are often veteran members of the Legion, skilled in using simple wooden bows to attack enemies from a distance.",
+    "filterGroup": "Goblins",
+    "tags": [
+      "Goblins",
+      "SPD 1.3",
+      "Poise 2"
+    ],
+    "icon": "MonA002_GoblinArcher"
+  },
+  {
+    "slug": "goblin-poisoner",
+    "name": "Goblin Poisoner",
+    "badge": "Goblins",
+    "subtitle": "HP 211 · ATK 32 · DEF 0",
+    "summary": "Goblins are a widespread and intelligent species across the continent, often characterized by their cunning and cleverness. Through long-term interactions with other intelligent races, some Goblins have integrated into human-dominated societies, often pursuing careers such as traveling merchants. In the dark forests, some particularly cunning Goblins seem to have found a way to coexist with dangerous plant monsters. They collaborate effectively with Acid Spitters, supplementing the evil Goblin Legion with the artillery support they lack due to the absence of cannons. However, keeping these hazardous plant monsters on their backs may not be the wisest decision…",
+    "filterGroup": "Goblins",
+    "tags": [
+      "Goblins",
+      "SPD 1.3",
+      "Poise 2"
+    ],
+    "icon": "MonA003_GoblinBomber"
+  },
+  {
+    "slug": "goblin-drummer",
+    "name": "Goblin Drummer",
+    "badge": "Goblins",
+    "subtitle": "HP 280 · ATK 32 · DEF 0",
+    "summary": "The Goblin Drummers of the past Goblin tribes, after being corrupted over time, have undergone unique mutations. Their bodies have grown larger and they seem to have developed many new unique insights into music, those these facts are trivial. What matters is that they beat their drums to command the other evil Goblins in battle, which is extremely dangerous!",
+    "filterGroup": "Goblins",
+    "tags": [
+      "Goblins",
+      "SPD 1.8",
+      "Poise 10"
+    ],
+    "icon": "MonA004_GoblinDrummer"
+  },
+  {
+    "slug": "goblin-thug",
+    "name": "Goblin Thug",
+    "badge": "Goblins",
+    "subtitle": "HP 450 · ATK 32 · DEF 0",
+    "summary": "After being corrupted, some of the strongest Goblin Warriors gradually undergo muscular and skeletal expansion. This process results in larger bodies that pose a greater danger compared to ordinary evil Goblins. Within the evil Goblin Legion, they often assume leadership roles in combat, being the first to charge at enemies while wielding a pair of axes.",
+    "filterGroup": "Goblins",
+    "tags": [
+      "Goblins",
+      "SPD 2",
+      "Poise 20"
+    ],
+    "icon": "MonA005_GoblinHunk"
+  },
+  {
+    "slug": "goblin-scout",
+    "name": "Goblin Scout",
+    "badge": "Goblins",
+    "subtitle": "HP 140 · ATK 32 · DEF 0",
+    "summary": "Goblin Scouts are the fresh recruits of the evil Goblin Legion, often tasked with menial chores and serving as cannon fodder in battles. However, the corrupted evil Goblins seem to lack complex emotions, so even when performing the most strenuous tasks, they always appear carefree.",
+    "filterGroup": "Goblins",
+    "tags": [
+      "Goblins",
+      "SPD 1.3",
+      "Poise 2"
+    ],
+    "icon": "MonA006_GoblinRogue"
+  },
+  {
+    "slug": "spray-automaton",
+    "name": "Spray Automaton",
+    "badge": "Sewer",
+    "subtitle": "HP 420 · ATK 32 · DEF 0",
+    "summary": "These are reconstructed autonomous alchemical injector constructs can be controlled with mana to spray and inject potions. However, those residing in the dungeons of the Black Castle have gone haywire, relentlessly dousing intruders with hazardous solutions in indiscriminate attacks.",
+    "filterGroup": "Sewer",
+    "tags": [
+      "Sewer",
+      "SPD 2.5",
+      "Poise 2"
+    ],
+    "icon": "MonD019_Boomer"
+  },
+  {
+    "slug": "horrific-test-subjects",
+    "name": "Horrific Test Subjects",
+    "badge": "Sewer",
+    "subtitle": "HP 270 · ATK 28 · DEF 0",
+    "summary": "These appear to be humans used in terrifying experiments. Judging from the tattered clothing clinging to their bodies, they might have once been residents of the Abandoned Village. As test subjects in some form of soul magic experiment, their souls can be seen bursting from their bodies in the form of filthy Soul Crystal clusters.",
+    "filterGroup": "Sewer",
+    "tags": [
+      "Sewer",
+      "SPD 1.3",
+      "Poise 2"
+    ],
+    "icon": "MonD020_CrystalMutant"
+  },
+  {
+    "slug": "stitched-abomination",
+    "name": "Stitched Abomination",
+    "badge": "Sewer",
+    "subtitle": "HP 750 · ATK 32 · DEF 0",
+    "summary": "These grotesque surgically stitched-together creatures bear limbs harvested from a variety of beings native to the Black Castle region, including Goblins, Lizardmen, Fishoids, and Pigmen. Like the other test subjects, they appear to be the products of some dangerous experiment involving soul magic.",
+    "filterGroup": "Sewer",
+    "tags": [
+      "Sewer",
+      "SPD 2",
+      "Poise 50"
+    ],
+    "icon": "MonD022_FrankensteinA"
+  },
+  {
+    "slug": "jailer",
+    "name": "Jailer",
+    "badge": "Sewer",
+    "subtitle": "HP 270 · ATK 32 · DEF 0",
+    "summary": "Deep within the dungeons of the Black Castle, there are numerous small retrofitted Arcane Automatons. These soldiers patrol every corner of the dungeon as faithful jailers.",
+    "filterGroup": "Sewer",
+    "tags": [
+      "Sewer",
+      "SPD 1.3",
+      "Poise 2"
+    ],
+    "icon": "MonD025_RobotSoldior"
+  },
+  {
+    "slug": "the-corrupted",
+    "name": "The Corrupted",
+    "badge": "Sewer",
+    "subtitle": "HP 1660 · ATK 32 · DEF 0",
+    "summary": "The ravaged remnants of obsolete Riyado Arcane Automatons, now twisted by demonic corruption. These war machines hail from a decades-old model line. Their inexplicable presence here is a mystery begging further investigation.",
+    "filterGroup": "Sewer",
+    "tags": [
+      "Sewer",
+      "SPD 2.8",
+      "Poise 40"
+    ],
+    "icon": "MonD001_MechaDemonEX"
+  },
+  {
+    "slug": "watcher",
+    "name": "Watcher",
+    "badge": "Sewer",
+    "subtitle": "HP 1650 · ATK 32 · DEF 0",
+    "summary": "These older Riyado Arcane Automatons have been retrofitted and equipped with capture gear. Based on some remaining documents in the dungeon, these mechanical soldiers likely served as assistants in dangerous experiments.",
+    "filterGroup": "Sewer",
+    "tags": [
+      "Sewer",
+      "SPD 2.8",
+      "Poise 100"
+    ],
+    "icon": "MonD001_MechaDemon"
+  },
+  {
+    "slug": "goblin-archer-2",
+    "name": "Goblin Archer",
+    "badge": "Goblins",
+    "subtitle": "HP 117 · ATK 28 · DEF 0",
+    "summary": "Goblins are generally small in size, with skin ranging from brown to sandy yellow, but some regional subtypes display more shades. Among all these variations, the green-skinned evil Goblins are the most famous. They were once a normal tribe in the Imperial border forests. However, during the Demon Invasion, they became deranged due to the corrupting influence of demonic power, and their skin turned green. Afterward, this group of green-skinned Goblins began to grow in number, forming the dangerous Goblin Legion. Goblin Archers are often veteran members of the Legion, skilled in using simple wooden bows to attack enemies from a distance.",
+    "filterGroup": "Goblins",
+    "tags": [
+      "Goblins",
+      "SPD 1.3",
+      "Poise 2"
+    ],
+    "icon": "MonA002_GoblinArcher"
+  },
+  {
+    "slug": "goblin-poisoner-2",
+    "name": "Goblin Poisoner",
+    "badge": "Goblins",
+    "subtitle": "HP 176 · ATK 32 · DEF 0",
+    "summary": "Goblins are a widespread and intelligent species across the continent, often characterized by their cunning and cleverness. Through long-term interactions with other intelligent races, some Goblins have integrated into human-dominated societies, often pursuing careers such as traveling merchants. In the dark forests, some particularly cunning Goblins seem to have found a way to coexist with dangerous plant monsters. They collaborate effectively with Acid Spitters, supplementing the evil Goblin Legion with the artillery support they lack due to the absence of cannons. However, keeping these hazardous plant monsters on their backs may not be the wisest decision…",
+    "filterGroup": "Goblins",
+    "tags": [
+      "Goblins",
+      "SPD 1.3",
+      "Poise 2"
+    ],
+    "icon": "MonA003_GoblinBomber"
+  },
+  {
+    "slug": "goblin-drummer-2",
+    "name": "Goblin Drummer",
+    "badge": "Goblins",
+    "subtitle": "HP 234 · ATK 32 · DEF 0",
+    "summary": "The Goblin Drummers of the past Goblin tribes, after being corrupted over time, have undergone unique mutations. Their bodies have grown larger and they seem to have developed many new unique insights into music, those these facts are trivial. What matters is that they beat their drums to command the other evil Goblins in battle, which is extremely dangerous!",
+    "filterGroup": "Goblins",
+    "tags": [
+      "Goblins",
+      "SPD 1.8",
+      "Poise 10"
+    ],
+    "icon": "MonA004_GoblinDrummer"
+  },
+  {
+    "slug": "goblin-thug-2",
+    "name": "Goblin Thug",
+    "badge": "Goblins",
+    "subtitle": "HP 351 · ATK 32 · DEF 0",
+    "summary": "After being corrupted, some of the strongest Goblin Warriors gradually undergo muscular and skeletal expansion. This process results in larger bodies that pose a greater danger compared to ordinary evil Goblins. Within the evil Goblin Legion, they often assume leadership roles in combat, being the first to charge at enemies while wielding a pair of axes.",
+    "filterGroup": "Goblins",
+    "tags": [
+      "Goblins",
+      "SPD 2",
+      "Poise 20"
+    ],
+    "icon": "MonA005_GoblinHunk"
+  },
+  {
+    "slug": "goblin-scout-2",
+    "name": "Goblin Scout",
+    "badge": "Goblins",
+    "subtitle": "HP 117 · ATK 32 · DEF 0",
+    "summary": "Goblin Scouts are the fresh recruits of the evil Goblin Legion, often tasked with menial chores and serving as cannon fodder in battles. However, the corrupted evil Goblins seem to lack complex emotions, so even when performing the most strenuous tasks, they always appear carefree.",
+    "filterGroup": "Goblins",
+    "tags": [
+      "Goblins",
+      "SPD 1.3",
+      "Poise 2"
+    ],
+    "icon": "MonA006_GoblinRogue"
+  },
+  {
+    "slug": "parasitic-archer",
+    "name": "Parasitic Archer",
+    "badge": "Goblins",
+    "subtitle": "HP 117 · ATK 16 · DEF 0",
+    "summary": "Goblin Archers parasitized and possessed by the dangerous plant monsters of the forest. Their bodies are wrapped in vines, making them stronger and tougher.",
+    "filterGroup": "Goblins",
+    "tags": [
+      "Goblins",
+      "SPD 1.3",
+      "Poise 2"
+    ],
+    "icon": "MonA008_PlantGoblin"
+  },
+  {
+    "slug": "parasitic-poisoner",
+    "name": "Parasitic Poisoner",
+    "badge": "Goblins",
+    "subtitle": "HP 176 · ATK 32 · DEF 0",
+    "summary": "Goblin Poisoners parasitized and possessed by the dangerous plant monsters of the forest. The Acid Spitter uses its host for nutrients and becomes more aggressive. In the end, keeping these dangerous plants on their backs was indeed not a wise decision.",
+    "filterGroup": "Goblins",
+    "tags": [
+      "Goblins",
+      "SPD 1.3",
+      "Poise 2"
+    ],
+    "icon": "MonA007_PlantGobin"
+  },
+  {
+    "slug": "parasitic-thug",
+    "name": "Parasitic Thug",
+    "badge": "Goblins",
+    "subtitle": "HP 351 · ATK 32 · DEF 0",
+    "summary": "Goblin Thugs parasitized and possessed by the dangerous plant monsters of the forest. Serving as hosts for these deadly plants has made these already dangerous brutes even more terrifying. These Goblin Thugs not only gain increased size and strength, but the spores on their weapons cause each powerful swing to splatter hazardous poisonous liquid.",
+    "filterGroup": "Goblins",
+    "tags": [
+      "Goblins",
+      "SPD 2",
+      "Poise 20"
+    ],
+    "icon": "MonA009_PlantGoblinHunk"
+  },
+  {
+    "slug": "parasitic-scout",
+    "name": "Parasitic Scout",
+    "badge": "Goblins",
+    "subtitle": "HP 117 · ATK 32 · DEF 0",
+    "summary": "Goblin Scouts parasitized and possessed by the dangerous plant monsters of the forest. Although the Goblins tried to tame the dangerous creatures to assist them, it seems that it was not as easy as they thought.",
+    "filterGroup": "Goblins",
+    "tags": [
+      "Goblins",
+      "SPD 1.3",
+      "Poise 2"
+    ],
+    "icon": "MonA010_PlantGoblinRogue"
+  },
+  {
+    "slug": "goblin-treasure-hunter",
+    "name": "Goblin Treasure Hunter",
+    "badge": "Goblins",
+    "subtitle": "HP 450 · ATK 10 · DEF 0",
+    "summary": "These greedy Goblin thieves secretly followed the bands of Treasure Hunters to the Black Castle area in search of treasure. In this dangerous region, one can't help but wonder how far their adventure will take them.",
+    "filterGroup": "Goblins",
+    "tags": [
+      "Goblins",
+      "SPD 4.3"
+    ],
+    "icon": "MonA011_TreasureGoblin"
+  },
+  {
+    "slug": "frostland-beetle",
+    "name": "Frostland Beetle",
+    "badge": "Ice Cave",
+    "subtitle": "HP 150 · ATK 32 · DEF 0",
+    "summary": "A carnivorous beetle that thrives in cold regions. In the wild, they trap their prey by rolling them into massive snowballs and waiting for their prey to freeze to death before feasting.",
+    "filterGroup": "Ice Cave",
+    "tags": [
+      "Ice Cave",
+      "SPD 4",
+      "Poise 2"
+    ],
+    "icon": "MonC012_IceCave_DungBeetle"
+  },
+  {
+    "slug": "frostland-beetle-2",
+    "name": "Frostland Beetle",
+    "badge": "Ice Cave",
+    "subtitle": "HP 150 · ATK 32 · DEF 0",
+    "summary": "A carnivorous beetle that thrives in cold regions. In the wild, they trap their prey by rolling them into massive snowballs and waiting for their prey to freeze to death before feasting.",
+    "filterGroup": "Ice Cave",
+    "tags": [
+      "Ice Cave",
+      "SPD 4",
+      "Poise 2"
+    ],
+    "icon": "MonC012_IceCave_DungBeetle"
+  },
+  {
+    "slug": "lizardman-puppet",
+    "name": "Lizardman Puppet",
+    "badge": "Ice Cave",
+    "subtitle": "HP 150 · ATK 32 · DEF 0",
+    "summary": "Ice Spirits have the ability to control other creatures. When exploring, it is common to encounter small Lizardmen possessed by Ice Spirits, which attack those who dare intrude the Ice Spirits’ home.",
+    "filterGroup": "Ice Cave",
+    "tags": [
+      "Ice Cave",
+      "SPD 1.3",
+      "Poise 2"
+    ],
+    "icon": "MonC013_FreezeLizard"
+  },
+  {
+    "slug": "mage-puppet",
+    "name": "Mage Puppet",
+    "badge": "Ice Cave",
+    "subtitle": "HP 130 · ATK 32 · DEF 0",
+    "summary": "Mages controlled by Ice Spirits. In reality, their bodies and powers originate from the Ice Spirits that have taken control of their minds.",
+    "filterGroup": "Ice Cave",
+    "tags": [
+      "Ice Cave",
+      "SPD 1.3",
+      "Poise 2"
+    ],
+    "icon": "MonC019_FreezeMage"
+  },
+  {
+    "slug": "warrior-puppet",
+    "name": "Warrior Puppet",
+    "badge": "Ice Cave",
+    "subtitle": "HP 165 · ATK 32 · DEF 0",
+    "summary": "Ice Spirits have the ability to control other creatures. In the Frozen Cave, one can often find these eerie creatures possessed by Ice Spirits, which attack adventuring Treasure Hunters with grotesque movements.",
+    "filterGroup": "Ice Cave",
+    "tags": [
+      "Ice Cave",
+      "SPD 1.35",
+      "Poise 2"
+    ],
+    "icon": "MonC009_FreezeWarrior"
+  },
+  {
+    "slug": "warrior-puppet-2",
+    "name": "Warrior Puppet",
+    "badge": "Ice Cave",
+    "subtitle": "HP 200 · ATK 32 · DEF 0",
+    "summary": "Ice Spirits have the ability to control other creatures. In the Frozen Cave, one can often find these eerie creatures possessed by Ice Spirits, which attack adventuring Treasure Hunters with grotesque movements.",
+    "filterGroup": "Ice Cave",
+    "tags": [
+      "Ice Cave",
+      "SPD 1.15",
+      "Poise 2"
+    ],
+    "icon": "MonC009_FreezeWarrior"
+  },
+  {
+    "slug": "swordman-puppet",
+    "name": "Swordman Puppet",
+    "badge": "Ice Cave",
+    "subtitle": "HP 165 · ATK 32 · DEF 0",
+    "summary": "Originally from the Abandoned Village, mutated Swordsman Puppets can no longer use the sword techniques they were familiar with in life. Instead, they stab randomly while under the control of the Ice Spirits.",
+    "filterGroup": "Ice Cave",
+    "tags": [
+      "Ice Cave",
+      "SPD 1.35",
+      "Poise 2"
+    ],
+    "icon": "MonC010_FreezeWarriorSword"
+  },
+  {
+    "slug": "swordman-puppet-2",
+    "name": "Swordman Puppet",
+    "badge": "Ice Cave",
+    "subtitle": "HP 200 · ATK 32 · DEF 0",
+    "summary": "Originally from the Abandoned Village, mutated Swordsman Puppets can no longer use the sword techniques they were familiar with in life. Instead, they stab randomly while under the control of the Ice Spirits.",
+    "filterGroup": "Ice Cave",
+    "tags": [
+      "Ice Cave",
+      "SPD 1.15",
+      "Poise 2"
+    ],
+    "icon": "MonC010_FreezeWarriorSword"
+  },
+  {
+    "slug": "cryovore-cub",
+    "name": "Cryovore Cub",
+    "badge": "Ice Cave",
+    "subtitle": "HP 427 · ATK 32 · DEF 0",
+    "summary": "A creature that typically lives in extremely cold regions. Despite its large size, it is actually very timid. It is odd that these arctic dwellers would take up residence in the caverns beneath Castle Hill.",
+    "filterGroup": "Ice Cave",
+    "tags": [
+      "Ice Cave",
+      "SPD 2",
+      "Poise 30"
+    ],
+    "icon": "MonC014_IceBeast"
+  },
+  {
+    "slug": "ice-spirit",
+    "name": "Ice Spirit",
+    "badge": "Ice Cave",
+    "subtitle": "HP 100 · ATK 10 · DEF 0",
+    "summary": "An Ice Spirit is an amorphous magical creature born from ice elemental magic. It can control the power of ice and quickly freeze the surrounding water vapor to shape its \"body.\"",
+    "filterGroup": "Ice Cave",
+    "tags": [
+      "Ice Cave",
+      "SPD 4",
+      "Poise 2"
+    ],
+    "icon": "MonC011_IceCave_IceElf"
+  },
+  {
+    "slug": "ice-spirit-guardian",
+    "name": "Ice Spirit Guardian",
+    "badge": "Ice Cave",
+    "subtitle": "HP 580 · ATK 32 · DEF 0",
+    "summary": "In the Frozen Cave, the Ice Spirits seem to have been influenced by magical forces and become extremely ferocious and actively attack anything that enters the cave. The Ice Spirit Guardian is actually an Ice Spirit that has shaped itself into a strong body by freezing water vapor. It is rare for the usually timid Ice Spirits to take on such an aggressive physical form.",
+    "filterGroup": "Ice Cave",
+    "tags": [
+      "Ice Cave",
+      "SPD 3",
+      "Poise 10"
+    ],
+    "icon": "MonC016_IceHunk"
+  },
+  {
+    "slug": "ice-spirit-caster",
+    "name": "Ice Spirit Caster",
+    "badge": "Ice Cave",
+    "subtitle": "HP 256 · ATK 32 · DEF 0",
+    "summary": "Ice Spirits in the wild usually take the shape of a plant-like creature to avoid conflicts with other monsters. However, these \"plants\" in the Frozen Cave prefer to go on the offensive instead.",
+    "filterGroup": "Ice Cave",
+    "tags": [
+      "Ice Cave",
+      "SPD 1.8",
+      "Poise 10"
+    ],
+    "icon": "MonC018_Mage"
+  },
+  {
+    "slug": "giant-puppet",
+    "name": "Giant Puppet",
+    "badge": "Ice Cave",
+    "subtitle": "HP 820 · ATK 32 · DEF 0",
+    "summary": "Mutated Giants from the Abandoned Village controlled by Ice Spirits. These giants wield massive frozen swords created by the Ice Spirits using ice elemental magic, making them more dangerous than ordinary Mutated Giants.",
+    "filterGroup": "Ice Cave",
+    "tags": [
+      "Ice Cave",
+      "SPD 1",
+      "Poise 2"
+    ]
+  },
+  {
+    "slug": "lizardman-puppet-2",
+    "name": "Lizardman Puppet",
+    "badge": "Ice Cave",
+    "subtitle": "HP 150 · ATK 32 · DEF 0",
+    "summary": "Ice Spirits have the ability to control other creatures. When exploring, it is common to encounter small Lizardmen possessed by Ice Spirits, which attack those who dare intrude the Ice Spirits’ home.",
+    "filterGroup": "Ice Cave",
+    "tags": [
+      "Ice Cave",
+      "SPD 1.3",
+      "Poise 2"
+    ],
+    "icon": "MonC013_FreezeLizard"
+  },
+  {
+    "slug": "mage-puppet-2",
+    "name": "Mage Puppet",
+    "badge": "Ice Cave",
+    "subtitle": "HP 130 · ATK 32 · DEF 0",
+    "summary": "Mages controlled by Ice Spirits. In reality, their bodies and powers originate from the Ice Spirits that have taken control of their minds.",
+    "filterGroup": "Ice Cave",
+    "tags": [
+      "Ice Cave",
+      "SPD 1.3",
+      "Poise 2"
+    ],
+    "icon": "MonC019_FreezeMage"
+  },
+  {
+    "slug": "warrior-puppet-3",
+    "name": "Warrior Puppet",
+    "badge": "Ice Cave",
+    "subtitle": "HP 165 · ATK 32 · DEF 0",
+    "summary": "Ice Spirits have the ability to control other creatures. In the Frozen Cave, one can often find these eerie creatures possessed by Ice Spirits, which attack adventuring Treasure Hunters with grotesque movements.",
+    "filterGroup": "Ice Cave",
+    "tags": [
+      "Ice Cave",
+      "SPD 1.35",
+      "Poise 2"
+    ],
+    "icon": "MonC009_FreezeWarrior"
+  },
+  {
+    "slug": "warrior-puppet-4",
+    "name": "Warrior Puppet",
+    "badge": "Ice Cave",
+    "subtitle": "HP 200 · ATK 32 · DEF 0",
+    "summary": "Ice Spirits have the ability to control other creatures. In the Frozen Cave, one can often find these eerie creatures possessed by Ice Spirits, which attack adventuring Treasure Hunters with grotesque movements.",
+    "filterGroup": "Ice Cave",
+    "tags": [
+      "Ice Cave",
+      "SPD 1.15",
+      "Poise 2"
+    ],
+    "icon": "MonC009_FreezeWarrior"
+  },
+  {
+    "slug": "swordman-puppet-3",
+    "name": "Swordman Puppet",
+    "badge": "Ice Cave",
+    "subtitle": "HP 165 · ATK 32 · DEF 0",
+    "summary": "Originally from the Abandoned Village, mutated Swordsman Puppets can no longer use the sword techniques they were familiar with in life. Instead, they stab randomly while under the control of the Ice Spirits.",
+    "filterGroup": "Ice Cave",
+    "tags": [
+      "Ice Cave",
+      "SPD 1.35",
+      "Poise 2"
+    ],
+    "icon": "MonC010_FreezeWarriorSword"
+  },
+  {
+    "slug": "swordman-puppet-4",
+    "name": "Swordman Puppet",
+    "badge": "Ice Cave",
+    "subtitle": "HP 200 · ATK 32 · DEF 0",
+    "summary": "Originally from the Abandoned Village, mutated Swordsman Puppets can no longer use the sword techniques they were familiar with in life. Instead, they stab randomly while under the control of the Ice Spirits.",
+    "filterGroup": "Ice Cave",
+    "tags": [
+      "Ice Cave",
+      "SPD 1.15",
+      "Poise 2"
+    ],
+    "icon": "MonC010_FreezeWarriorSword"
+  },
+  {
+    "slug": "cryovore-cub-2",
+    "name": "Cryovore Cub",
+    "badge": "Ice Cave",
+    "subtitle": "HP 427 · ATK 32 · DEF 0",
+    "summary": "A creature that typically lives in extremely cold regions. Despite its large size, it is actually very timid. It is odd that these arctic dwellers would take up residence in the caverns beneath Castle Hill.",
+    "filterGroup": "Ice Cave",
+    "tags": [
+      "Ice Cave",
+      "SPD 1.5",
+      "Poise 30"
+    ],
+    "icon": "MonC014_IceBeast"
+  },
+  {
+    "slug": "cryovore",
+    "name": "Cryovore",
+    "badge": "Ice Cave",
+    "subtitle": "HP 2500 · ATK 32 · DEF 0",
+    "summary": "In the Frozen Cave, numerous magically modified adult Cryovores have been discovered. These mutated beasts have become extremely aggressive and will actively attack intruders along with other Ice Spirits in the cave.",
+    "filterGroup": "Ice Cave",
+    "tags": [
+      "Ice Cave",
+      "SPD 2.7",
+      "Poise 70"
+    ],
+    "icon": "MonC015_IceBeastG"
+  },
+  {
+    "slug": "ice-spirit-2",
+    "name": "Ice Spirit",
+    "badge": "Ice Cave",
+    "subtitle": "HP 100 · ATK 10 · DEF 0",
+    "summary": "An Ice Spirit is an amorphous magical creature born from ice elemental magic. It can control the power of ice and quickly freeze the surrounding water vapor to shape its \"body.\"",
+    "filterGroup": "Ice Cave",
+    "tags": [
+      "Ice Cave",
+      "SPD 4",
+      "Poise 2"
+    ],
+    "icon": "MonC011_IceCave_IceElf"
+  },
+  {
+    "slug": "ice-spirit-guardian-2",
+    "name": "Ice Spirit Guardian",
+    "badge": "Ice Cave",
+    "subtitle": "HP 672 · ATK 32 · DEF 0",
+    "summary": "In the Frozen Cave, the Ice Spirits seem to have been influenced by magical forces and become extremely ferocious and actively attack anything that enters the cave. The Ice Spirit Guardian is actually an Ice Spirit that has shaped itself into a strong body by freezing water vapor. It is rare for the usually timid Ice Spirits to take on such an aggressive physical form.",
+    "filterGroup": "Ice Cave",
+    "tags": [
+      "Ice Cave",
+      "SPD 3",
+      "Poise 10"
+    ],
+    "icon": "MonC016_IceHunk"
+  },
+  {
+    "slug": "frostbound-guardian",
+    "name": "Frostbound Guardian",
+    "badge": "Ice Cave",
+    "subtitle": "HP 1460 · ATK 32 · DEF 0",
+    "summary": "An Ice Spirit that has been enhanced by magical forces. Its strong body is wrapped in solid ice, making it a heavily armored foe.",
+    "filterGroup": "Ice Cave",
+    "tags": [
+      "Ice Cave",
+      "SPD 3",
+      "Poise 70"
+    ],
+    "icon": "MonC017_IceElite"
+  },
+  {
+    "slug": "ice-spirit-caster-2",
+    "name": "Ice Spirit Caster",
+    "badge": "Ice Cave",
+    "subtitle": "HP 256 · ATK 32 · DEF 0",
+    "summary": "Ice Spirits in the wild usually take the shape of a plant-like creature to avoid conflicts with other monsters. However, these \"plants\" in the Frozen Cave prefer to go on the offensive instead.",
+    "filterGroup": "Ice Cave",
+    "tags": [
+      "Ice Cave",
+      "SPD 1.8",
+      "Poise 10"
+    ],
+    "icon": "MonC018_Mage"
+  },
+  {
+    "slug": "cactibug-2",
+    "name": "Cactibug",
+    "badge": "Lizardmen",
+    "subtitle": "HP 150 · ATK 32 · DEF 0",
+    "summary": "A peculiar creature of the border desert, they mimic the appearance of desert cacti and survive by absorbing sap. Once the nearby cacti are drained, they uproot themselves and search for the next cluster. It is said that their bodies produce a sap with healing properties, but one must be cautious; when they sense danger, they often attempt to ambush potential threats before scurrying away.",
+    "filterGroup": "Lizardmen",
+    "tags": [
+      "Lizardmen",
+      "SPD 0"
+    ],
+    "icon": "MonB024_SmallCactus"
+  },
+  {
+    "slug": "ethereal-mage",
+    "name": "Ethereal Mage",
+    "badge": "Mage Tower",
+    "subtitle": "HP 1040 · ATK 32 · DEF 0",
+    "summary": "Forged to fend off invaders who seek to breach the Mage Tower, these guardians bear the Ethereals' likeness and wield their mysterious arcane power to drive away interlopers.",
+    "filterGroup": "Mage Tower",
+    "tags": [
+      "Mage Tower",
+      "SPD 1.8",
+      "Poise 70"
+    ],
+    "icon": "MonF003_EtherealMage"
+  },
+  {
+    "slug": "the-ethereals-eye",
+    "name": "The Ethereals’ Eye",
+    "badge": "Mage Tower",
+    "subtitle": "HP 140 · ATK 45 · DEF 0",
+    "summary": "The Ethereals use these familiars to observe the various material planes. Beyond their primary role as observers, they also serve as sentinels for the Ethereal Construct Horde.",
+    "filterGroup": "Mage Tower",
+    "tags": [
+      "Mage Tower",
+      "SPD 2",
+      "Poise 100"
+    ],
+    "icon": "MonF001_EtherealFly"
+  },
+  {
+    "slug": "ethereal-guardian",
+    "name": "Ethereal Guardian",
+    "badge": "Mage Tower",
+    "subtitle": "HP 1940 · ATK 32 · DEF 0",
+    "summary": "Special arcane constructs forged by the Ethereals. Their forms are encased in sturdy mana-forged armor, and their great swords brim with the Ethereals' arcane might.",
+    "filterGroup": "Mage Tower",
+    "tags": [
+      "Mage Tower",
+      "SPD 3",
+      "Poise 70"
+    ],
+    "icon": "MonF002_EtherealGuard"
+  },
+  {
+    "slug": "ethereal-soldier",
+    "name": "Ethereal Soldier",
+    "badge": "Mage Tower",
+    "subtitle": "HP 380 · ATK 28 · DEF 0",
+    "summary": "The Ethereal race does not partake in conflicts and battles themselves. When necessity truly arises, however, they craft all manner of Ethereal Warriors with their mysterious arcane power to meet the challenges head on.",
+    "filterGroup": "Mage Tower",
+    "tags": [
+      "Mage Tower",
+      "SPD 1.3",
+      "Poise 2"
+    ],
+    "icon": "MonF004_EtherealSoldier"
+  },
+  {
+    "slug": "nightmare-blaze-wheel",
+    "name": "Nightmare Blaze Wheel",
+    "badge": "Nightmare Chaos",
+    "subtitle": "HP 620 · ATK 32 · DEF 0",
+    "summary": "An evil creature created by the Chaos God deep within the Ethereal Dream, capable of manipulating fire with bizarre power.",
+    "filterGroup": "Nightmare Chaos",
+    "tags": [
+      "Nightmare Chaos",
+      "SPD 1.3",
+      "Poise 4"
+    ],
+    "icon": "MonF005_FireChaosMon"
+  },
+  {
+    "slug": "nightmare-frost-ring",
+    "name": "Nightmare Frost Ring",
+    "badge": "Nightmare Chaos",
+    "subtitle": "HP 620 · ATK 32 · DEF 0",
+    "summary": "An evil creature created by the Chaos God deep within the Ethereal Dream, able to unleash freezing magic to immobilize nearby prey.",
+    "filterGroup": "Nightmare Chaos",
+    "tags": [
+      "Nightmare Chaos",
+      "SPD 1.3",
+      "Poise 4"
+    ],
+    "icon": "MonF008_FreezingChaosMon"
+  },
+  {
+    "slug": "nightmare-venom-swarm",
+    "name": "Nightmare Venom Swarm",
+    "badge": "Nightmare Chaos",
+    "subtitle": "HP 620 · ATK 32 · DEF 0",
+    "summary": "An evil creature created by the Chaos God deep within the Ethereal Dream, able to spit deadly poison to slay other creatures.",
+    "filterGroup": "Nightmare Chaos",
+    "tags": [
+      "Nightmare Chaos",
+      "SPD 1.3",
+      "Poise 4"
+    ],
+    "icon": "MonF007_ToxicChaosMon"
+  },
+  {
+    "slug": "nightmare-thunder-wedge",
+    "name": "Nightmare Thunder Wedge",
+    "badge": "Nightmare Chaos",
+    "subtitle": "HP 620 · ATK 32 · DEF 0",
+    "summary": "An evil creature created by the Chaos God deep within the Ethereal Dream, capable of channeling vicious thunder to bombard the earth.",
+    "filterGroup": "Nightmare Chaos",
+    "tags": [
+      "Nightmare Chaos",
+      "SPD 1.3",
+      "Poise 4"
+    ],
+    "icon": "MonF006_ThunderChaosMon"
+  },
+  {
+    "slug": "demon-crusher-4",
+    "name": "Demon Crusher",
+    "badge": "Other",
+    "subtitle": "HP 750 · ATK 32 · DEF 0",
+    "summary": "These Demons appear to be mutated tendons from a more powerful Demon's body. They possess immense strength and delight in smashing their prey into a pulp with their large hammers before greedily consuming their victims’ flesh and souls.",
+    "filterGroup": "Other",
+    "tags": [
+      "Other",
+      "SPD 2",
+      "Poise 20"
+    ],
+    "icon": "MonD007_DemonCrusher"
+  },
+  {
+    "slug": "bat-of-brokenness-2",
+    "name": "Bat of Brokenness",
+    "badge": "Other",
+    "subtitle": "HP 80 · ATK 32 · DEF 0",
+    "summary": "Creatures born from the membranes of a Demon wings, they can fly in the air and are filled with highly explosive pus. Their attack methods are exceptionally violent, as they hurl explosive barrels at their prey and then crash into them, intending to perish together.",
+    "filterGroup": "Other",
+    "tags": [
+      "Other",
+      "SPD 6",
+      "Poise 100"
+    ],
+    "icon": "MonD015_DemonMoth"
+  },
+  {
+    "slug": "acid-spitter",
+    "name": "Acid Spitter",
+    "badge": "Flora / Plants",
+    "subtitle": "HP 94 · ATK 32 · DEF 0",
+    "summary": "Many monsters lurk in the forested border regions, including numerous species of mutated plants. Certain plants are highly sensitive to the flow of magical energy in the earth. Therefore, when corrupting magical energy spreads and is absorbed by their roots or vines, they are often the first to undergo mutation. Acid Spitters are among the most common types of plant creatures on the continent. They have various subspecies in different regions, all originating from mutated carnivorous plants. They are often used by experienced adventurers and Treasure Hunters as indicators of whether an area has been affected by evil forces.",
+    "filterGroup": "Flora / Plants",
+    "tags": [
+      "Flora / Plants",
+      "SPD 1.2",
+      "Poise 2"
+    ],
+    "icon": "MonA001_PlantShooter"
+  },
+  {
+    "slug": "spray-automaton-2",
+    "name": "Spray Automaton",
+    "badge": "Sewer",
+    "subtitle": "HP 350 · ATK 32 · DEF 0",
+    "summary": "These are reconstructed autonomous alchemical injector constructs can be controlled with mana to spray and inject potions. However, those residing in the dungeons of the Black Castle have gone haywire, relentlessly dousing intruders with hazardous solutions in indiscriminate attacks.",
+    "filterGroup": "Sewer",
+    "tags": [
+      "Sewer",
+      "SPD 2.5",
+      "Poise 2"
+    ],
+    "icon": "MonD019_Boomer"
+  },
+  {
+    "slug": "nightmare-armor",
+    "name": "Nightmare Armor",
+    "badge": "Sewer",
+    "subtitle": "HP 3200 · ATK 35 · DEF 0",
+    "summary": "A terrifying armored monstrosity lurks within the Black Castle. Distinct from those infested by demonic flesh, these suits appear to be possessed by something far more sinister and unfathomable.",
+    "filterGroup": "Sewer",
+    "tags": [
+      "Sewer",
+      "SPD 2",
+      "Poise 50"
+    ],
+    "icon": "MonD002_NightmareArmor"
+  },
+  {
+    "slug": "horrific-test-subjects-2",
+    "name": "Horrific Test Subjects",
+    "badge": "Sewer",
+    "subtitle": "HP 270 · ATK 28 · DEF 0",
+    "summary": "These appear to be humans used in terrifying experiments. Judging from the tattered clothing clinging to their bodies, they might have once been residents of the Abandoned Village. As test subjects in some form of soul magic experiment, their souls can be seen bursting from their bodies in the form of filthy Soul Crystal clusters.",
+    "filterGroup": "Sewer",
+    "tags": [
+      "Sewer",
+      "SPD 1.3",
+      "Poise 2"
+    ],
+    "icon": "MonD020_CrystalMutant"
+  },
+  {
+    "slug": "stitched-abomination-2",
+    "name": "Stitched Abomination",
+    "badge": "Sewer",
+    "subtitle": "HP 750 · ATK 32 · DEF 0",
+    "summary": "These grotesque surgically stitched-together creatures bear limbs harvested from a variety of beings native to the Black Castle region, including Goblins, Lizardmen, Fishoids, and Pigmen. Like the other test subjects, they appear to be the products of some dangerous experiment involving soul magic.",
+    "filterGroup": "Sewer",
+    "tags": [
+      "Sewer",
+      "SPD 2",
+      "Poise 50"
+    ],
+    "icon": "MonD022_FrankensteinA"
+  },
+  {
+    "slug": "crystal-mount",
+    "name": "Crystal Mount",
+    "badge": "Sewer",
+    "subtitle": "HP 2880 · ATK 35 · DEF 0",
+    "summary": "This horrific test subject monster is covered with copious filthy Soul Crystals. These corrupted crystalline formations are believed to have originated from the creature's soul, crystallizing and erupting out of its body under the influence of dark magic.",
+    "filterGroup": "Sewer",
+    "tags": [
+      "Sewer",
+      "SPD 2",
+      "Poise 100"
+    ],
+    "icon": "MonD023_MutantMount"
+  },
+  {
+    "slug": "horrific-test-subjects-3",
+    "name": "Horrific Test Subjects",
+    "badge": "Sewer",
+    "subtitle": "HP 270 · ATK 28 · DEF 0",
+    "summary": "These appear to be humans used in terrifying experiments. Judging from the tattered clothing clinging to their bodies, they might have once been residents of the Abandoned Village. As test subjects in some form of soul magic experiment, their souls can be seen bursting from their bodies in the form of filthy Soul Crystal clusters.",
+    "filterGroup": "Sewer",
+    "tags": [
+      "Sewer",
+      "SPD 1.3",
+      "Poise 2"
+    ],
+    "icon": "MonD020_CrystalMutant"
+  },
+  {
+    "slug": "executioner",
+    "name": "Executioner",
+    "badge": "Sewer",
+    "subtitle": "HP 4275 · ATK 35 · DEF 0",
+    "summary": "This reconstructed ancient Riyado Arcane Automaton was repurposed for eliminating discarded experimental subjects. Based on residual lore, it is speculated to have hunted down and crushed its targets with a massive brass war hammer. However, the rampaging Executioner now engages in indiscriminate destruction of all living beings it encounters.",
+    "filterGroup": "Sewer",
+    "tags": [
+      "Sewer",
+      "SPD 2",
+      "Poise 100"
+    ],
+    "icon": "MonD024_Reaper"
+  },
+  {
+    "slug": "scavenging-slime",
+    "name": "Scavenging Slime",
+    "badge": "Sewer",
+    "subtitle": "HP 270 · ATK 28 · DEF 0",
+    "summary": "These Slimes typically inhabit underground areas or deep dungeons and feed on decaying corpses. Having devoured numerous dangerous test subjects from the Black Castle’s dungeon, they have become exceptionally ferocious… and hungry.",
+    "filterGroup": "Sewer",
+    "tags": [
+      "Sewer",
+      "SPD 2",
+      "Poise 2"
+    ],
+    "icon": "MonD021_DeathSlime"
+  },
+  {
+    "slug": "scavenging-slime-2",
+    "name": "Scavenging Slime",
+    "badge": "Sewer",
+    "subtitle": "HP 270 · ATK 28 · DEF 0",
+    "summary": "These Slimes typically inhabit underground areas or deep dungeons and feed on decaying corpses. Having devoured numerous dangerous test subjects from the Black Castle’s dungeon, they have become exceptionally ferocious… and hungry.",
+    "filterGroup": "Sewer",
+    "tags": [
+      "Sewer",
+      "SPD 2",
+      "Poise 2"
+    ],
+    "icon": "MonD021_DeathSlime"
+  },
+  {
+    "slug": "jailer-2",
+    "name": "Jailer",
+    "badge": "Sewer",
+    "subtitle": "HP 270 · ATK 28 · DEF 0",
+    "summary": "Deep within the dungeons of the Black Castle, there are numerous small retrofitted Arcane Automatons. These soldiers patrol every corner of the dungeon as faithful jailers.",
+    "filterGroup": "Sewer",
+    "tags": [
+      "Sewer",
+      "SPD 1.3",
+      "Poise 2"
+    ],
+    "icon": "MonD025_RobotSoldior"
+  },
+  {
+    "slug": "the-corrupted-2",
+    "name": "The Corrupted",
+    "badge": "Sewer",
+    "subtitle": "HP 1320 · ATK 32 · DEF 0",
+    "summary": "The ravaged remnants of obsolete Riyado Arcane Automatons, now twisted by demonic corruption. These war machines hail from a decades-old model line. Their inexplicable presence here is a mystery begging further investigation.",
+    "filterGroup": "Sewer",
+    "tags": [
+      "Sewer",
+      "SPD 2.8",
+      "Poise 60"
+    ],
+    "icon": "MonD001_MechaDemon"
+  },
+  {
+    "slug": "watcher-2",
+    "name": "Watcher",
+    "badge": "Sewer",
+    "subtitle": "HP 1650 · ATK 32 · DEF 0",
+    "summary": "These older Riyado Arcane Automatons have been retrofitted and equipped with capture gear. Based on some remaining documents in the dungeon, these mechanical soldiers likely served as assistants in dangerous experiments.",
+    "filterGroup": "Sewer",
+    "tags": [
+      "Sewer",
+      "SPD 2.8",
+      "Poise 100"
+    ],
+    "icon": "MonD026_Watcher"
+  },
+  {
+    "slug": "mire-catfish",
+    "name": "Mire Catfish",
+    "badge": "Swamp",
+    "subtitle": "HP 1200 · ATK 32 · DEF 0",
+    "summary": "A group of greedy giant mutant catfish inhabit the marshlands of the Riyado Borderlands. They are nearly blind, but can ambush prey using their excellent sense of smell. Although these huge fish cannot be tamed, the Fishoids still utilize them and their natural habits as a powerful force in combat.",
+    "filterGroup": "Swamp",
+    "tags": [
+      "Swamp",
+      "SPD 1.5",
+      "Poise 20"
+    ],
+    "icon": "MonB010_Catfish"
+  },
+  {
+    "slug": "gargantuan-mud-frog",
+    "name": "Gargantuan Mud Frog",
+    "badge": "Swamp",
+    "subtitle": "HP 1050 · ATK 32 · DEF 0",
+    "summary": "An abnormally large Mud Frog mutated from absorbing excessive amounts of elemental magic. The culprit behind the mutations in Mudfish Swamp seems to be the wastewater flowing from the lower levels of the Black Castle.",
+    "filterGroup": "Swamp",
+    "tags": [
+      "Swamp",
+      "SPD 1.7",
+      "Poise 10"
+    ],
+    "icon": "MonB017_FrogBig"
+  },
+  {
+    "slug": "giant-catfish-knight",
+    "name": "Giant Catfish Knight",
+    "badge": "Swamp",
+    "subtitle": "HP 1200 · ATK 32 · DEF 0",
+    "summary": "The most dangerous and fanatical warriors among the Fishoid tribes of Mudfish Swamp. They seem to have completely lost their sanity, riding the most fearsome Mire Catfish and hurling unstable Mud Frog Bombs at any intruders.",
+    "filterGroup": "Swamp",
+    "tags": [
+      "Swamp",
+      "SPD 1.7",
+      "Poise 50"
+    ],
+    "icon": "MonB011_CatfishKnight"
+  },
+  {
+    "slug": "fishoid-monk-2",
+    "name": "Fishoid Monk",
+    "badge": "Swamp",
+    "subtitle": "HP 427 · ATK 32 · DEF 0",
+    "summary": "These naturally strong individuals within the Fishoid race will follow the tribe's traditions to pursue the path of martial arts. They are skilled at using their strong bodies and exquisite combat techniques to engage with enemies that invade their territory.",
+    "filterGroup": "Swamp",
+    "tags": [
+      "Swamp",
+      "SPD 2.8",
+      "Poise 10"
+    ],
+    "icon": "MonB012_FishHunk"
+  },
+  {
+    "slug": "mudfish-warrior",
+    "name": "Mudfish Warrior",
+    "badge": "Swamp",
+    "subtitle": "HP 148 · ATK 32 · DEF 0",
+    "summary": "The Fishoid race typically lives in tribes in swampy areas far from human settlements. They have a high degree of social organization and division of labor. Each tribe usually reveres its Matriarch as its leader, while the oldest and wisest Shaman runs things on a day-to-day basis. Warriors are near the bottom of the hierarchy.",
+    "filterGroup": "Swamp",
+    "tags": [
+      "Swamp",
+      "SPD 1",
+      "Poise 2"
+    ],
+    "icon": "MonB013_FishoidScout"
+  },
+  {
+    "slug": "mudfish-lancer",
+    "name": "Mudfish Lancer",
+    "badge": "Swamp",
+    "subtitle": "HP 148 · ATK 32 · DEF 0",
+    "summary": "Mudfish Swamp is the habitat of a Fishoid tribe on the Riyado Borderlands. However, for some reason, this tribe seems to be trapped in a strange frenzy.",
+    "filterGroup": "Swamp",
+    "tags": [
+      "Swamp",
+      "SPD 1",
+      "Poise 2"
+    ],
+    "icon": "MonB014_FishoidSpearScout"
+  },
+  {
+    "slug": "mudfish-javelin-thrower-2",
+    "name": "Mudfish Javelin Thrower",
+    "badge": "Swamp",
+    "subtitle": "HP 120 · ATK 16 · DEF 0",
+    "summary": "The Fishoid race generally has a large number of small-sized Fishoid soldiers. They are skilled in using various bone weapons and are known for their proficiency with throwing them.",
+    "filterGroup": "Swamp",
+    "tags": [
+      "Swamp",
+      "SPD 1",
+      "Poise 10"
+    ],
+    "icon": "MonB015_FishoidShooter"
+  },
+  {
+    "slug": "swamp-slime",
+    "name": "Swamp Slime",
+    "badge": "Swamp",
+    "subtitle": "HP 148 · ATK 32 · DEF 0",
+    "summary": "Small sentient Slimes that appear in the swamp seem to originate from the wastewater flowing from the lower levels of the Black Castle.",
+    "filterGroup": "Swamp",
+    "tags": [
+      "Swamp",
+      "SPD 2",
+      "Poise 2"
+    ],
+    "icon": "MonB019_SwampSlime"
+  },
+  {
+    "slug": "elemental-mud-frog",
+    "name": "Elemental Mud Frog",
+    "badge": "Swamp",
+    "subtitle": "HP 150 · ATK 32 · DEF 0",
+    "summary": "Mud Frogs are native creatures commonly found in swamps. However, those in Mudfish Swamp seem to have undergone various elemental mutations, affected by the unstable elemental power in the water.",
+    "filterGroup": "Swamp",
+    "tags": [
+      "Swamp",
+      "SPD 1.8"
+    ],
+    "icon": "MonB016_Frog"
+  },
+  {
+    "slug": "swamp-spiderling",
+    "name": "Swamp Spiderling",
+    "badge": "Swamp",
+    "subtitle": "HP 214 · ATK 32 · DEF 0",
+    "summary": "These terrifying creatures are the larvae of Giant Huntspiders. When you spot these larvae, a dangerous Huntspider Matriarch might be watching you from a nearby tree...",
+    "filterGroup": "Swamp",
+    "tags": [
+      "Swamp",
+      "SPD 2.5",
+      "Poise 10"
+    ],
+    "icon": "MonB018_SmallSpider"
+  }
+]
