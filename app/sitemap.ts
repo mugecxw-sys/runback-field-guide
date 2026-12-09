@@ -46,6 +46,8 @@ import {
   slotboundWikiCategories,
   slotboundWikiMeta,
 } from '@/components/game-wiki/slotbound-wiki-config';
+import { slotboundAllGuideEntries } from '@/lib/slotbound-guides-data';
+import { slotboundStageGuides } from '@/lib/slotbound-stages-data';
 import {
   evaluateEntityIndexability,
   evaluateGameHubIndexability,
@@ -294,7 +296,7 @@ const brotatoWikiSitemapPages = [
     })),
 ];
 
-const slotboundLastModified = '2026-12-08T00:00:00.000Z';
+const slotboundLastModified = '2026-12-09T00:00:00.000Z';
 const slotboundHubSeo = evaluateGameHubIndexability({
   status: slotbound.status,
   entityCount: slotboundWikiMeta.totalEntries,
@@ -308,6 +310,36 @@ const slotboundSitemapPages = slotboundHubSeo.indexable
         changeFrequency: 'monthly' as const,
         priority: 0.9,
       },
+      {
+        url: `${siteUrl}${slotboundPaths.guides}`,
+        lastModified: slotboundLastModified,
+        changeFrequency: 'monthly' as const,
+        priority: 0.85,
+      },
+      ...slotboundAllGuideEntries.map((g) => ({
+        url: `${siteUrl}${g.href}`,
+        lastModified: g.publishedAt,
+        changeFrequency: 'monthly' as const,
+        priority: 0.85,
+      })),
+      {
+        url: `${siteUrl}${slotboundPaths.builds}`,
+        lastModified: slotboundLastModified,
+        changeFrequency: 'monthly' as const,
+        priority: 0.9,
+      },
+      {
+        url: `${siteUrl}${slotboundPaths.stages}`,
+        lastModified: slotboundLastModified,
+        changeFrequency: 'monthly' as const,
+        priority: 0.85,
+      },
+      ...slotboundStageGuides.map((s) => ({
+        url: `${siteUrl}${slotboundPaths.stages}/${s.slug}`,
+        lastModified: slotboundLastModified,
+        changeFrequency: 'monthly' as const,
+        priority: 0.8,
+      })),
       {
         url: `${siteUrl}${slotboundPaths.wiki}`,
         lastModified: slotboundLastModified,

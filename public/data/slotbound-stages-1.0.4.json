@@ -1,0 +1,2113 @@
+{
+  "version": "1.0.4-hotfix2",
+  "steamBuild": "27012123",
+  "totalStages": 6,
+  "stages": [
+    {
+      "id": 1,
+      "slug": "open-forest",
+      "name": "Open Forest",
+      "endlessWeight": "1.7",
+      "threatSummary": "Grimwolf Orc infinite wolf summons, Howl Orc permanent ASPD stacking, and Orc Arch Shaman 50%-HP enrage bombardment.",
+      "bosses": [
+        {
+          "wave": "Wave 10 Boss (Easy/Normal/Hard)",
+          "name": "Grimwolf Orc",
+          "icon": "/images/games/slotbound/icons/png-5da98c35c950a37b780ebfb2.webp",
+          "stats": "HP 1,900 · ATK 20 · 0.95s",
+          "counter": "Summons 2 Wolves (60 HP / 7 ATK; summoned wolves do not damage the base) every 5s. Never run a zero-DPS pure-tank roster—bring AoE clear so the fight doesn’t snow-ball."
+        },
+        {
+          "wave": "Wave 20 Boss (Normal/Hard)",
+          "name": "Howl Orc",
+          "icon": "/images/games/slotbound/icons/png-a10d96dfd18971635d37a9aa.webp",
+          "stats": "HP 5,900 · ATK 28 · 0.91s",
+          "counter": "Roar deals 200% damage + knockback to up to 3 nearby allies and permanently boosts its own ASPD on every cast. Anchor your frontline with Healer/Ent so repeated knockbacks don’t expose your backline."
+        },
+        {
+          "wave": "Wave 30 Boss (Hard)",
+          "name": "Orc Arch Shaman",
+          "icon": "/images/games/slotbound/icons/png-a1841ae4b7f26b45b0cdc4ee.webp",
+          "stats": "HP 14,000 · ATK 34 · 0.91s",
+          "counter": "Triggers a one-time 5s enrage below 50% HP (empowered bolts + faster 140% curse drops), followed by a brief vulnerability window. Save shields/heals to survive the 5s storm, then burst it down."
+        }
+      ],
+      "threats": [
+        {
+          "name": "Goblin / Goblin Thief",
+          "stats": "HP 45 / 55 · ATK 6 / 10 · 0.85s / 0.62s",
+          "counter": "High swarm count and fast attack speed on Thieves; a basic Soldier/Knight frontline with Block clears them cleanly."
+        },
+        {
+          "name": "Orc / Charge Orc",
+          "stats": "HP 220 / 360 · ATK 13 / 18 · 0.95s / 0.82s",
+          "counter": "Sturdy frontline bruisers—pair your tank with at least 1 Archer or piercing Spear to melt them quickly."
+        },
+        {
+          "name": "Orc Axe Raider",
+          "stats": "HP 130 · ATK 12 · 0.92s",
+          "counter": "Range-120 backline axe thrower that chips frontliners for free; counter with Cavalry dives or ranged fire."
+        },
+        {
+          "name": "Goblin Rider / Warg Orc",
+          "stats": "HP 260 / 360 · ATK 21 / 30 · 0.78s / 0.80s",
+          "counter": "High-speed (72–78) rushers—keep your frontline sealed so fast riders don’t slip past."
+        },
+        {
+          "name": "Orc War Chief / Orc Berserker / Orc Veteran",
+          "stats": "HP 1,250 / 1,200 / 3,300 · ATK 30 · 0.85s / 0.75s / 0.88s",
+          "counter": "Hard Waves 21–29 elites: War Chief chains 160% heavy blows, Berserker scatters formations with knockback, and Veteran (3,300 HP) carries a 10% stun—bring strong single-target burst."
+        }
+      ],
+      "waves": {
+        "easy": [
+          {
+            "wave": "1",
+            "type": "normal",
+            "roster": "Goblin ×1"
+          },
+          {
+            "wave": "2",
+            "type": "normal",
+            "roster": "Goblin ×2"
+          },
+          {
+            "wave": "3",
+            "type": "normal",
+            "roster": "1/3 Goblin ×3 | 1/3 Goblin ×1 · Goblin Thief ×1 | 1/3 Goblin ×2 · Goblin Thief ×1"
+          },
+          {
+            "wave": "4",
+            "type": "normal",
+            "roster": "1/3 Goblin ×4 | 1/3 Goblin ×2 · Goblin Thief ×1 | 1/3 Goblin ×1 · Goblin Thief ×2"
+          },
+          {
+            "wave": "5",
+            "type": "normal",
+            "roster": "1/3 Goblin ×2 · Orc ×1 | 1/3 Goblin Thief ×1 · Orc ×1 | 1/3 Goblin ×1 · Goblin Thief ×1 · Orc ×1"
+          },
+          {
+            "wave": "6",
+            "type": "normal",
+            "roster": "1/3 Orc ×2 | 1/3 Goblin Thief ×2 · Orc ×1 | 1/3 Goblin ×1 · Orc ×1 · Orc Axe Raider ×1"
+          },
+          {
+            "wave": "7",
+            "type": "normal",
+            "roster": "1/3 Goblin Thief ×1 · Orc ×2 | 1/3 Orc ×1 · Orc Axe Raider ×2 | 1/3 Goblin Thief ×2 · Orc ×1 · Orc Axe Raider ×1"
+          },
+          {
+            "wave": "8",
+            "type": "normal",
+            "roster": "1/3 Orc ×2 · Orc Axe Raider ×1 | 1/3 Goblin Thief ×1 · Orc ×1 · Orc Axe Raider ×2 | 1/3 Goblin Thief ×2 · Orc ×2"
+          },
+          {
+            "wave": "9",
+            "type": "normal",
+            "roster": "1/3 Orc ×2 · Orc Axe Raider ×2 | 1/3 Orc ×1 · Orc Axe Raider ×3 | 1/3 Goblin Thief ×1 · Orc ×2 · Orc Axe Raider ×1"
+          },
+          {
+            "wave": "10",
+            "type": "boss",
+            "roster": "Grimwolf Orc ×1"
+          }
+        ],
+        "normal": [
+          {
+            "wave": "1–3",
+            "type": "normal",
+            "roster": "Same as Easy Waves 1–3"
+          },
+          {
+            "wave": "4",
+            "type": "normal",
+            "roster": "1/3 Goblin ×2 · Goblin Thief ×1 | 1/3 Goblin ×1 · Orc ×1 | 1/3 Goblin ×3 · Goblin Thief ×1"
+          },
+          {
+            "wave": "5",
+            "type": "judgement",
+            "roster": "Goblin Thief ×2 · Orc ×1"
+          },
+          {
+            "wave": "6",
+            "type": "normal",
+            "roster": "1/3 Goblin Thief ×1 · Orc ×2 | 1/3 Goblin ×1 · Orc ×1 · Orc Axe Raider ×2 | 1/3 Goblin Thief ×3 · Orc ×1"
+          },
+          {
+            "wave": "7",
+            "type": "normal",
+            "roster": "1/3 Orc ×2 · Orc Axe Raider ×1 | 1/3 Goblin Thief ×1 · Orc ×1 · Orc Axe Raider ×2 | 1/3 Goblin Thief ×2 · Orc ×2"
+          },
+          {
+            "wave": "8",
+            "type": "normal",
+            "roster": "1/3 Orc ×2 · Orc Axe Raider ×2 | 1/3 Goblin Thief ×1 · Orc ×1 · Orc Axe Raider ×3 | 1/3 Goblin Thief ×2 · Orc ×2 · Orc Axe Raider ×1"
+          },
+          {
+            "wave": "9",
+            "type": "normal",
+            "roster": "1/3 Goblin Thief ×1 · Orc ×2 · Orc Axe Raider ×2 | 1/3 Orc ×1 · Orc Axe Raider ×4 | 1/3 Goblin Thief ×1 · Orc ×3 · Orc Axe Raider ×1"
+          },
+          {
+            "wave": "10",
+            "type": "boss",
+            "roster": "Grimwolf Orc ×1"
+          },
+          {
+            "wave": "11",
+            "type": "normal",
+            "roster": "1/3 Charge Orc ×2 · Orc ×1 · Orc Axe Raider ×1 | 1/3 Charge Orc ×1 · Orc ×2 · Orc Axe Raider ×2 | 1/3 Charge Orc ×2 · Goblin Thief ×2 · Orc Axe Raider ×1"
+          },
+          {
+            "wave": "12",
+            "type": "normal",
+            "roster": "1/3 Charge Orc ×2 · Orc ×2 · Orc Axe Raider ×1 | 1/3 Charge Orc ×2 · Orc ×1 · Orc Axe Raider ×2 | 1/3 Charge Orc ×2 · Goblin Rider ×1 · Goblin Thief ×1 · Orc Axe Raider ×1"
+          },
+          {
+            "wave": "13",
+            "type": "normal",
+            "roster": "1/3 Charge Orc ×2 · Goblin Rider ×1 · Goblin Thief ×1 · Orc Axe Raider ×2 | 1/3 Charge Orc ×2 · Goblin Rider ×1 · Orc ×1 · Orc Axe Raider ×2 | 1/3 Charge Orc ×1 · Goblin Rider ×2 · Goblin Thief ×1 · Orc Axe Raider ×2"
+          },
+          {
+            "wave": "14",
+            "type": "normal",
+            "roster": "1/3 Charge Orc ×2 · Goblin Rider ×2 · Orc Axe Raider ×2 | 1/3 Charge Orc ×2 · Goblin Rider ×1 · Orc Axe Raider ×1 · Warg Orc ×1 | 1/3 Charge Orc ×2 · Goblin Rider ×2 · Orc ×1 · Orc Axe Raider ×1"
+          },
+          {
+            "wave": "15",
+            "type": "judgement",
+            "roster": "Charge Orc ×2 · Goblin Rider ×1 · Orc Axe Raider ×2 · Warg Orc ×1"
+          },
+          {
+            "wave": "16",
+            "type": "normal",
+            "roster": "1/3 Charge Orc ×2 · Goblin Rider ×2 · Orc Axe Raider ×1 · Warg Orc ×1 | 1/3 Charge Orc ×1 · Goblin Rider ×1 · Orc Axe Raider ×2 · Warg Orc ×2 | 1/3 Charge Orc ×2 · Goblin Rider ×1 · Orc ×2 · Orc Axe Raider ×1 · Warg Orc ×1"
+          },
+          {
+            "wave": "17",
+            "type": "normal",
+            "roster": "1/3 Charge Orc ×2 · Goblin Rider ×1 · Orc Axe Raider ×1 · Warg Orc ×2 | 1/3 Charge Orc ×2 · Goblin Rider ×2 · Orc Axe Raider ×2 · Warg Orc ×1 | 1/3 Charge Orc ×1 · Goblin Rider ×2 · Orc ×1 · Warg Orc ×2"
+          },
+          {
+            "wave": "18",
+            "type": "normal",
+            "roster": "1/3 Charge Orc ×2 · Goblin Rider ×2 · Orc Axe Raider ×1 · Warg Orc ×2 | 1/3 Charge Orc ×1 · Goblin Rider ×1 · Orc Axe Raider ×1 · Warg Orc ×3 | 1/3 Charge Orc ×2 · Goblin Rider ×1 · Orc ×1 · Orc Axe Raider ×1 · Warg Orc ×2"
+          },
+          {
+            "wave": "19",
+            "type": "normal",
+            "roster": "1/3 Charge Orc ×2 · Goblin Rider ×1 · Orc Axe Raider ×1 · Warg Orc ×3 | 1/3 Charge Orc ×3 · Goblin Rider ×1 · Orc Axe Raider ×1 · Warg Orc ×2 | 1/3 Charge Orc ×1 · Goblin Rider ×2 · Orc Axe Raider ×1 · Warg Orc ×3"
+          },
+          {
+            "wave": "20",
+            "type": "boss",
+            "roster": "Howl Orc ×1"
+          }
+        ],
+        "hard": [
+          {
+            "wave": "1–4",
+            "type": "normal",
+            "roster": "Same as Normal Waves 1–4"
+          },
+          {
+            "wave": "5",
+            "type": "judgement",
+            "roster": "Goblin ×1 · Orc ×2"
+          },
+          {
+            "wave": "6",
+            "type": "normal",
+            "roster": "1/3 Goblin ×1 · Goblin Thief ×1 · Orc ×2 | 1/3 Goblin ×1 · Orc ×1 · Orc Axe Raider ×2 | 1/3 Goblin ×1 · Orc ×2 · Orc Axe Raider ×1"
+          },
+          {
+            "wave": "7",
+            "type": "normal",
+            "roster": "1/3 Goblin Thief ×1 · Orc ×2 · Orc Axe Raider ×1 | 1/3 Orc ×2 · Orc Axe Raider ×2 | 1/3 Orc ×1 · Orc Axe Raider ×3"
+          },
+          {
+            "wave": "8",
+            "type": "normal",
+            "roster": "1/3 Orc ×2 · Orc Axe Raider ×3 | 1/3 Goblin Thief ×1 · Orc ×1 · Orc Axe Raider ×3 | 1/3 Orc ×3 · Orc Axe Raider ×1"
+          },
+          {
+            "wave": "9",
+            "type": "normal",
+            "roster": "1/3 Orc ×2 · Orc Axe Raider ×3 | 1/3 Orc ×1 · Orc Axe Raider ×4 | 1/3 Orc ×3 · Orc Axe Raider ×2"
+          },
+          {
+            "wave": "10",
+            "type": "boss",
+            "roster": "Grimwolf Orc ×1"
+          },
+          {
+            "wave": "11",
+            "type": "normal",
+            "roster": "1/3 Charge Orc ×2 · Orc ×2 · Orc Axe Raider ×1 | 1/3 Charge Orc ×2 · Orc ×1 · Orc Axe Raider ×2 | 1/3 Charge Orc ×3 · Orc ×1"
+          },
+          {
+            "wave": "12",
+            "type": "normal",
+            "roster": "1/3 Charge Orc ×2 · Goblin Rider ×1 · Orc Axe Raider ×2 | 1/3 Charge Orc ×2 · Orc ×2 · Orc Axe Raider ×2 | 1/3 Charge Orc ×1 · Goblin Rider ×2 · Goblin Thief ×1 · Orc Axe Raider ×2"
+          },
+          {
+            "wave": "13",
+            "type": "normal",
+            "roster": "1/3 Charge Orc ×2 · Goblin Rider ×2 · Orc Axe Raider ×1 | 1/3 Charge Orc ×1 · Goblin Rider ×3 · Orc Axe Raider ×1 | 1/3 Charge Orc ×2 · Goblin Rider ×2 · Orc ×1 · Orc Axe Raider ×1"
+          },
+          {
+            "wave": "14",
+            "type": "normal",
+            "roster": "1/3 Charge Orc ×2 · Goblin Rider ×1 · Orc Axe Raider ×2 · Warg Orc ×1 | 1/3 Charge Orc ×1 · Goblin Rider ×1 · Orc Axe Raider ×1 · Warg Orc ×2 | 1/3 Charge Orc ×2 · Goblin Rider ×1 · Goblin Thief ×1 · Orc Axe Raider ×1 · Warg Orc ×1"
+          },
+          {
+            "wave": "15",
+            "type": "judgement",
+            "roster": "Charge Orc ×2 · Goblin Rider ×2 · Orc Axe Raider ×1 · Warg Orc ×1"
+          },
+          {
+            "wave": "16",
+            "type": "normal",
+            "roster": "1/3 Charge Orc ×2 · Goblin Rider ×1 · Orc Axe Raider ×1 · Warg Orc ×2 | 1/3 Charge Orc ×2 · Goblin Rider ×2 · Orc Axe Raider ×2 · Warg Orc ×1 | 1/3 Charge Orc ×1 · Goblin Rider ×2 · Orc ×1 · Warg Orc ×2"
+          },
+          {
+            "wave": "17",
+            "type": "normal",
+            "roster": "1/3 Charge Orc ×2 · Goblin Rider ×2 · Orc Axe Raider ×1 · Warg Orc ×2 | 1/3 Charge Orc ×1 · Goblin Rider ×1 · Orc Axe Raider ×1 · Warg Orc ×3 | 1/3 Charge Orc ×2 · Goblin Rider ×1 · Orc ×1 · Orc Axe Raider ×1 · Warg Orc ×2"
+          },
+          {
+            "wave": "18",
+            "type": "normal",
+            "roster": "1/3 Charge Orc ×2 · Goblin Rider ×1 · Orc Axe Raider ×1 · Warg Orc ×3 | 1/3 Charge Orc ×3 · Goblin Rider ×1 · Orc Axe Raider ×1 · Warg Orc ×2 | 1/3 Charge Orc ×1 · Goblin Rider ×2 · Orc Axe Raider ×1 · Warg Orc ×3"
+          },
+          {
+            "wave": "19",
+            "type": "normal",
+            "roster": "1/3 Charge Orc ×2 · Goblin Rider ×1 · Goblin Thief ×1 · Orc Axe Raider ×1 · Warg Orc ×3 | 1/3 Charge Orc ×3 · Goblin Rider ×1 · Orc Axe Raider ×1 · Warg Orc ×3 | 1/3 Charge Orc ×2 · Goblin Rider ×2 · Orc Axe Raider ×1 · Warg Orc ×3"
+          },
+          {
+            "wave": "20",
+            "type": "boss",
+            "roster": "Howl Orc ×1"
+          },
+          {
+            "wave": "21",
+            "type": "normal",
+            "roster": "1/3 Charge Orc ×1 · Goblin Rider ×1 · Orc War Chief ×1 · Warg Orc ×2 | 1/3 Charge Orc ×3 · Goblin Rider ×1 · Orc Axe Raider ×1 · Orc War Chief ×1 | 1/3 Charge Orc ×1 · Orc Axe Raider ×2 · Orc War Chief ×2"
+          },
+          {
+            "wave": "22",
+            "type": "normal",
+            "roster": "1/3 Charge Orc ×1 · Orc Axe Raider ×1 · Orc War Chief ×2 · Warg Orc ×1 | 1/3 Charge Orc ×2 · Goblin Rider ×1 · Orc War Chief ×1 · Warg Orc ×2 | 1/3 Goblin Rider ×2 · Orc Axe Raider ×1 · Orc War Chief ×2"
+          },
+          {
+            "wave": "23",
+            "type": "normal",
+            "roster": "1/3 Charge Orc ×1 · Goblin Rider ×1 · Orc Axe Raider ×1 · Orc War Chief ×2 · Warg Orc ×1 | 1/3 Charge Orc ×2 · Goblin Rider ×2 · Orc Axe Raider ×1 · Orc War Chief ×1 · Warg Orc ×2 | 1/3 Charge Orc ×2 · Goblin Rider ×1 · Goblin Thief ×1 · Orc Axe Raider ×1 · Orc War Chief ×2"
+          },
+          {
+            "wave": "24",
+            "type": "normal",
+            "roster": "1/3 Orc Berserker ×1 · Orc War Chief ×2 · Warg Orc ×1 | 1/3 Charge Orc ×3 · Goblin Rider ×1 · Orc Axe Raider ×1 · Orc Berserker ×1 · Orc War Chief ×1 | 1/3 Charge Orc ×1 · Orc Axe Raider ×1 · Orc Berserker ×1 · Orc War Chief ×1 · Warg Orc ×2"
+          },
+          {
+            "wave": "25",
+            "type": "judgement",
+            "roster": "Charge Orc ×1 · Orc Berserker ×1 · Orc War Chief ×2 · Warg Orc ×2"
+          },
+          {
+            "wave": "26",
+            "type": "normal",
+            "roster": "1/3 Orc Axe Raider ×1 · Orc Berserker ×2 · Orc War Chief ×2 · Warg Orc ×1 | 1/3 Charge Orc ×1 · Orc Axe Raider ×1 · Orc Berserker ×1 · Orc War Chief ×3 | 1/3 Charge Orc ×1 · Orc Axe Raider ×1 · Orc Berserker ×2 · Orc War Chief ×1 · Warg Orc ×2"
+          },
+          {
+            "wave": "27",
+            "type": "normal",
+            "roster": "1/3 Charge Orc ×1 · Orc Berserker ×1 · Orc Veteran ×1 · Orc War Chief ×1 · Warg Orc ×1 | 1/3 Charge Orc ×1 · Orc Axe Raider ×1 · Orc Veteran ×1 · Orc War Chief ×2 · Warg Orc ×1 | 1/3 Goblin Rider ×1 · Orc Berserker ×1 · Orc Veteran ×1 · Orc War Chief ×1"
+          },
+          {
+            "wave": "28",
+            "type": "normal",
+            "roster": "1/3 Orc Berserker ×1 · Orc Veteran ×1 · Orc War Chief ×2 · Warg Orc ×1 | 1/3 Orc Berserker ×2 · Orc Veteran ×1 · Orc War Chief ×1 · Warg Orc ×1 | 1/3 Orc Axe Raider ×1 · Orc Berserker ×1 · Orc Veteran ×1 · Orc War Chief ×2 · Warg Orc ×1"
+          },
+          {
+            "wave": "29",
+            "type": "normal",
+            "roster": "1/3 Orc Berserker ×2 · Orc Veteran ×1 · Orc War Chief ×2 | 1/3 Orc Berserker ×1 · Orc Veteran ×1 · Orc War Chief ×3 | 1/3 Goblin Rider ×1 · Orc Axe Raider ×1 · Orc Berserker ×1 · Orc Veteran ×1 · Orc War Chief ×2 · Warg Orc ×1"
+          },
+          {
+            "wave": "30",
+            "type": "boss",
+            "roster": "Orc Arch Shaman ×1"
+          }
+        ]
+      }
+    },
+    {
+      "id": 2,
+      "slug": "deep-cave",
+      "name": "Deep Cave",
+      "endlessWeight": "1.5",
+      "threatSummary": "Eye Bat & Stinger Bat base-rushing bypass, Observer backline sniping, and Cave Basilisk AoE petrification.",
+      "bosses": [
+        {
+          "wave": "Wave 10 Boss (Easy/Normal/Hard)",
+          "name": "Beholder",
+          "icon": "/images/games/slotbound/icons/png-c826a612079e29ae7f76f58c.webp",
+          "stats": "HP 3,600 · ATK 21 · 0.95s",
+          "counter": "Fires a piercing slowing beam at your furthest ally. Stagger your healer and ranged carry vertically so one beam cannot hit both."
+        },
+        {
+          "wave": "Wave 20 Boss (Normal/Hard)",
+          "name": "Venom Maw",
+          "icon": "/images/games/slotbound/icons/png-b80c51fa5d8963d00400fc42.webp",
+          "stats": "HP 11,300 · ATK 33 · 0.95s",
+          "counter": "Spits DoT poison pools and swallows/throws nearby allies for AoE stun while taking reduced damage. Bring Antidote Fruit or Undine to cleanse poison and run 2+ frontliners to rotate tanking."
+        },
+        {
+          "wave": "Wave 30 Boss (Hard)",
+          "name": "Cave Basilisk",
+          "icon": "/images/games/slotbound/icons/png-d9e759280dba2f81e0d58d1c.webp",
+          "stats": "HP 16,700 · ATK 36 · 0.91s",
+          "counter": "Temporarily petrifies nearby allies (immobilized + extra damage taken); rapid hits on Basilisk break petrify early. Stack fast-hitting Archers/Spears like High Elf to shatter petrify quickly."
+        }
+      ],
+      "threats": [
+        {
+          "name": "Eye Bat / Stinger Bat",
+          "stats": "HP 55 / 55 · ATK 0 / 9 · 1.00s / 0.67s",
+          "counter": "Ignores frontliners and flies straight to your base (Move Speed 90 / 82); Stinger Bat also poisons. Appears as early as Wave 3—deploy ranged DPS early or buy Pursuit Wedge / Gate Net."
+        },
+        {
+          "name": "Observer / Gazer",
+          "stats": "HP 120 / 480 · ATK 14 / 13 · 0.83s / 1.11s",
+          "counter": "Observer (Range 180) snipes and slows your longest-range backliner (counter with Dust Cloak or High Priest); Gazer debuffs your highest-ATK ally."
+        },
+        {
+          "name": "Deceiver / Bat Matron",
+          "stats": "HP 260 / 650 · ATK 23 / 14 · 0.59s / 1.00s",
+          "counter": "Deceiver evades early then transforms into a heavy hitter; Bat Matron spawns endless Eye Bats—focus her down fast."
+        },
+        {
+          "name": "Cave Brute / Eye Warlock / Cave Devourer",
+          "stats": "HP 2,200 / 1,600 / 3,600 · ATK 22 / 28 / 29 · 1.18s / 1.11s / 1.00s",
+          "counter": "Cave Devourer eats its weakest nearby ally once at low HP to heal—burst it down before it stabilizes."
+        }
+      ],
+      "waves": {
+        "easy": [
+          {
+            "wave": "1",
+            "type": "normal",
+            "roster": "Eye Crawler ×1"
+          },
+          {
+            "wave": "2",
+            "type": "normal",
+            "roster": "Eye Crawler ×2"
+          },
+          {
+            "wave": "3",
+            "type": "normal",
+            "roster": "Eye Bat ×1 · Eye Crawler ×2"
+          },
+          {
+            "wave": "4",
+            "type": "normal",
+            "roster": "1/2 Eye Bat ×1 · Eye Crawler ×4 | 1/2 Eye Bat ×1 · Eye Crawler ×3"
+          },
+          {
+            "wave": "5",
+            "type": "normal",
+            "roster": "Eye Crawler ×5"
+          },
+          {
+            "wave": "6",
+            "type": "normal",
+            "roster": "1/3 Eye Crawler ×4 · Observer ×1 | 1/3 Eye Bat ×1 · Eye Crawler ×3 · Observer ×1 | 1/3 Eye Bat ×1 · Eye Crawler ×2 · Observer ×1"
+          },
+          {
+            "wave": "7",
+            "type": "normal",
+            "roster": "1/3 Eye Bat ×1 · Eye Crawler ×2 · Observer ×2 | 1/3 Eye Bat ×1 · Eye Crawler ×4 · Observer ×1 | 1/3 Eye Crawler ×2 · Observer ×2"
+          },
+          {
+            "wave": "8",
+            "type": "normal",
+            "roster": "1/3 Eye Bat ×1 · Eye Crawler ×3 · Observer ×2 | 1/3 Eye Crawler ×3 · Observer ×2 | 1/3 Eye Bat ×2 · Eye Crawler ×4 · Observer ×1"
+          },
+          {
+            "wave": "9",
+            "type": "normal",
+            "roster": "1/3 Eye Bat ×1 · Eye Crawler ×3 · Observer ×2 | 1/3 Eye Bat ×2 · Eye Crawler ×3 · Observer ×2 | 1/3 Eye Crawler ×5 · Observer ×2"
+          },
+          {
+            "wave": "10",
+            "type": "boss",
+            "roster": "Beholder ×1"
+          }
+        ],
+        "normal": [
+          {
+            "wave": "1–2",
+            "type": "normal",
+            "roster": "Eye Crawler ×1 / Eye Crawler ×2"
+          },
+          {
+            "wave": "3",
+            "type": "normal",
+            "roster": "1/3 Eye Crawler ×3 | 1/3 Eye Bat ×1 · Eye Crawler ×2 | 1/3 Eye Crawler ×1 · Observer ×1"
+          },
+          {
+            "wave": "4",
+            "type": "normal",
+            "roster": "1/3 Eye Bat ×1 · Eye Crawler ×4 | 1/3 Eye Crawler ×2 · Observer ×1 | 1/3 Eye Bat ×1 · Eye Crawler ×3"
+          },
+          {
+            "wave": "5",
+            "type": "judgement",
+            "roster": "Eye Crawler ×4 · Observer ×1"
+          },
+          {
+            "wave": "6",
+            "type": "normal",
+            "roster": "1/3 Eye Bat ×1 · Eye Crawler ×5 · Observer ×1 | 1/3 Eye Crawler ×4 · Observer ×2 | 1/3 Eye Bat ×1 · Eye Crawler ×4 · Observer ×1"
+          },
+          {
+            "wave": "7",
+            "type": "normal",
+            "roster": "1/3 Eye Bat ×1 · Eye Crawler ×5 · Observer ×1 | 1/3 Eye Crawler ×3 · Observer ×2 | 1/3 Eye Bat ×2 · Eye Crawler ×3 · Observer ×2"
+          },
+          {
+            "wave": "8",
+            "type": "normal",
+            "roster": "1/3 Eye Bat ×1 · Eye Crawler ×5 · Observer ×2 | 1/3 Eye Crawler ×4 · Observer ×3 | 1/3 Eye Bat ×2 · Eye Crawler ×5 · Observer ×2"
+          },
+          {
+            "wave": "9",
+            "type": "normal",
+            "roster": "1/3 Eye Bat ×1 · Eye Crawler ×7 · Observer ×2 | 1/3 Eye Crawler ×4 · Observer ×3 | 1/3 Eye Bat ×2 · Eye Crawler ×5 · Observer ×2"
+          },
+          {
+            "wave": "10",
+            "type": "boss",
+            "roster": "Beholder ×1"
+          },
+          {
+            "wave": "11",
+            "type": "normal",
+            "roster": "1/3 Eye Crawler ×4 · Gazer ×1 · Observer ×2 | 1/3 Eye Crawler ×2 · Gazer ×2 · Observer ×2 | 1/3 Eye Bat ×2 · Eye Crawler ×3 · Gazer ×1 · Observer ×2"
+          },
+          {
+            "wave": "12",
+            "type": "normal",
+            "roster": "1/3 Eye Crawler ×4 · Gazer ×3 · Observer ×2 | 1/3 Eye Crawler ×2 · Gazer ×2 · Observer ×2 | 1/3 Eye Bat ×2 · Eye Crawler ×2 · Gazer ×2 · Observer ×2"
+          },
+          {
+            "wave": "13",
+            "type": "normal",
+            "roster": "1/3 Eye Crawler ×2 · Gazer ×3 · Observer ×2 · Stinger Bat ×2 | 1/3 Gazer ×3 · Observer ×3 · Stinger Bat ×2 | 1/3 Eye Bat ×1 · Gazer ×3 · Observer ×1 · Stinger Bat ×2"
+          },
+          {
+            "wave": "14",
+            "type": "normal",
+            "roster": "1/3 Deceiver ×2 · Gazer ×3 · Observer ×1 | 1/3 Deceiver ×1 · Eye Crawler ×2 · Gazer ×3 · Observer ×2 | 1/3 Deceiver ×1 · Eye Crawler ×2 · Gazer ×3 · Observer ×1 · Stinger Bat ×2"
+          },
+          {
+            "wave": "15",
+            "type": "judgement",
+            "roster": "Deceiver ×2 · Eye Crawler ×1 · Gazer ×3 · Observer ×1"
+          },
+          {
+            "wave": "16",
+            "type": "normal",
+            "roster": "1/3 Deceiver ×3 · Gazer ×2 · Observer ×1 | 1/3 Deceiver ×2 · Gazer ×4 · Observer ×2 | 1/3 Deceiver ×2 · Eye Crawler ×1 · Gazer ×3 · Observer ×1 · Stinger Bat ×2"
+          },
+          {
+            "wave": "17",
+            "type": "normal",
+            "roster": "1/3 Deceiver ×3 · Gazer ×3 · Observer ×1 | 1/3 Deceiver ×2 · Eye Crawler ×1 · Gazer ×4 · Observer ×2 | 1/3 Deceiver ×3 · Gazer ×2 · Observer ×1 · Stinger Bat ×2"
+          },
+          {
+            "wave": "18",
+            "type": "normal",
+            "roster": "1/3 Deceiver ×4 · Gazer ×2 · Observer ×1 | 1/3 Deceiver ×3 · Eye Crawler ×1 · Gazer ×4 · Observer ×1 | 1/3 Deceiver ×3 · Gazer ×3 · Observer ×1 · Stinger Bat ×2"
+          },
+          {
+            "wave": "19",
+            "type": "normal",
+            "roster": "1/3 Deceiver ×4 · Gazer ×3 · Observer ×1 | 1/3 Deceiver ×3 · Gazer ×4 · Observer ×2 | 1/3 Deceiver ×4 · Gazer ×2 · Observer ×1 · Stinger Bat ×2"
+          },
+          {
+            "wave": "20",
+            "type": "boss",
+            "roster": "Venom Maw ×1"
+          }
+        ],
+        "hard": [
+          {
+            "wave": "1–3",
+            "type": "normal",
+            "roster": "Same as Normal Waves 1–3"
+          },
+          {
+            "wave": "4",
+            "type": "normal",
+            "roster": "1/3 Eye Bat ×1 · Eye Crawler ×4 | 1/3 Eye Crawler ×3 · Observer ×1 | 1/3 Eye Bat ×1 · Eye Crawler ×2 · Observer ×1"
+          },
+          {
+            "wave": "5",
+            "type": "judgement",
+            "roster": "Eye Crawler ×5 · Observer ×1"
+          },
+          {
+            "wave": "6",
+            "type": "normal",
+            "roster": "1/3 Eye Bat ×1 · Eye Crawler ×6 · Observer ×1 | 1/3 Eye Crawler ×4 · Observer ×2 | 1/3 Eye Bat ×1 · Eye Crawler ×5 · Observer ×1"
+          },
+          {
+            "wave": "7",
+            "type": "normal",
+            "roster": "1/3 Eye Crawler ×6 · Observer ×2 | 1/3 Eye Crawler ×4 · Observer ×2 | 1/3 Eye Bat ×1 · Eye Crawler ×6 · Observer ×1"
+          },
+          {
+            "wave": "8",
+            "type": "normal",
+            "roster": "1/3 Eye Bat ×1 · Eye Crawler ×6 · Observer ×2 | 1/3 Eye Crawler ×3 · Observer ×4 | 1/3 Eye Bat ×2 · Eye Crawler ×5 · Observer ×2"
+          },
+          {
+            "wave": "9",
+            "type": "normal",
+            "roster": "1/3 Eye Crawler ×6 · Observer ×3 | 1/3 Eye Crawler ×3 · Observer ×4 | 1/3 Eye Bat ×2 · Eye Crawler ×6 · Observer ×2"
+          },
+          {
+            "wave": "10",
+            "type": "boss",
+            "roster": "Beholder ×1"
+          },
+          {
+            "wave": "11",
+            "type": "normal",
+            "roster": "1/3 Eye Crawler ×3 · Gazer ×2 · Observer ×2 | 1/3 Eye Crawler ×2 · Gazer ×2 · Observer ×3 | 1/3 Eye Bat ×2 · Eye Crawler ×4 · Gazer ×1 · Observer ×2"
+          },
+          {
+            "wave": "12",
+            "type": "normal",
+            "roster": "1/3 Eye Crawler ×3 · Gazer ×3 · Observer ×2 | 1/3 Eye Crawler ×1 · Gazer ×3 · Observer ×3 | 1/3 Eye Bat ×2 · Eye Crawler ×3 · Gazer ×3 · Observer ×1"
+          },
+          {
+            "wave": "13",
+            "type": "normal",
+            "roster": "1/3 Eye Crawler ×3 · Gazer ×4 · Observer ×2 · Stinger Bat ×2 | 1/3 Gazer ×3 · Observer ×3 · Stinger Bat ×3 | 1/3 Eye Bat ×1 · Gazer ×4 · Observer ×1 · Stinger Bat ×3"
+          },
+          {
+            "wave": "14",
+            "type": "normal",
+            "roster": "1/3 Deceiver ×2 · Gazer ×3 · Observer ×2 | 1/3 Deceiver ×1 · Eye Crawler ×2 · Gazer ×4 · Observer ×2 | 1/3 Deceiver ×1 · Eye Crawler ×1 · Gazer ×4 · Observer ×1 · Stinger Bat ×2"
+          },
+          {
+            "wave": "15",
+            "type": "judgement",
+            "roster": "Deceiver ×3 · Eye Crawler ×1 · Gazer ×2 · Observer ×1"
+          },
+          {
+            "wave": "16",
+            "type": "normal",
+            "roster": "1/3 Deceiver ×3 · Gazer ×3 · Observer ×1 | 1/3 Deceiver ×2 · Eye Crawler ×1 · Gazer ×4 · Observer ×2 | 1/3 Deceiver ×3 · Gazer ×2 · Observer ×1 · Stinger Bat ×2"
+          },
+          {
+            "wave": "17",
+            "type": "normal",
+            "roster": "1/3 Deceiver ×4 · Gazer ×2 · Observer ×1 | 1/3 Deceiver ×3 · Gazer ×3 · Observer ×1 | 1/3 Deceiver ×3 · Eye Crawler ×2 · Gazer ×2 · Observer ×1 · Stinger Bat ×2"
+          },
+          {
+            "wave": "18",
+            "type": "normal",
+            "roster": "1/3 Deceiver ×4 · Gazer ×3 · Observer ×1 | 1/3 Deceiver ×3 · Gazer ×4 · Observer ×1 | 1/3 Deceiver ×4 · Gazer ×2 · Observer ×1 · Stinger Bat ×2"
+          },
+          {
+            "wave": "19",
+            "type": "normal",
+            "roster": "1/3 Deceiver ×5 · Gazer ×2 · Observer ×1 | 1/3 Deceiver ×4 · Gazer ×3 · Observer ×1 | 1/3 Deceiver ×4 · Eye Crawler ×2 · Gazer ×2 · Observer ×1 · Stinger Bat ×2"
+          },
+          {
+            "wave": "20",
+            "type": "boss",
+            "roster": "Venom Maw ×1"
+          },
+          {
+            "wave": "21",
+            "type": "normal",
+            "roster": "1/3 Deceiver ×4 · Eye Crawler ×1 · Gazer ×2 · Observer ×1 | 1/3 Deceiver ×3 · Gazer ×3 · Observer ×2 | 1/3 Bat Matron ×1 · Deceiver ×3 · Gazer ×3 · Observer ×1"
+          },
+          {
+            "wave": "22",
+            "type": "normal",
+            "roster": "1/3 Deceiver ×5 · Gazer ×2 · Observer ×1 | 1/3 Cave Brute ×1 · Deceiver ×2 · Gazer ×3 | 1/3 Bat Matron ×1 · Deceiver ×4 · Gazer ×2 · Observer ×1"
+          },
+          {
+            "wave": "23",
+            "type": "normal",
+            "roster": "1/3 Cave Brute ×1 · Deceiver ×3 · Eye Crawler ×1 · Gazer ×2 · Observer ×1 | 1/3 Cave Brute ×1 · Deceiver ×2 · Gazer ×4 · Observer ×1 | 1/3 Bat Matron ×1 · Cave Brute ×1 · Deceiver ×3 · Gazer ×1 · Observer ×1"
+          },
+          {
+            "wave": "24",
+            "type": "normal",
+            "roster": "1/3 Cave Brute ×1 · Deceiver ×3 · Eye Crawler ×1 · Gazer ×2 · Observer ×1 | 1/3 Cave Brute ×1 · Deceiver ×3 · Gazer ×3 · Observer ×1 | 1/3 Bat Matron ×1 · Cave Brute ×1 · Deceiver ×2 · Eye Crawler ×1 · Gazer ×2 · Observer ×1"
+          },
+          {
+            "wave": "25",
+            "type": "judgement",
+            "roster": "Cave Brute ×2 · Deceiver ×3 · Gazer ×2 · Observer ×1"
+          },
+          {
+            "wave": "26",
+            "type": "normal",
+            "roster": "1/3 Cave Brute ×2 · Deceiver ×3 · Eye Warlock ×1 · Gazer ×1 | 1/3 Cave Brute ×1 · Deceiver ×4 · Eye Warlock ×1 · Gazer ×3 | 1/3 Bat Matron ×1 · Cave Brute ×1 · Deceiver ×3 · Eye Crawler ×1 · Eye Warlock ×1 · Gazer ×2"
+          },
+          {
+            "wave": "27",
+            "type": "normal",
+            "roster": "1/3 Cave Brute ×2 · Deceiver ×4 · Eye Warlock ×1 · Gazer ×1 | 1/3 Cave Brute ×1 · Deceiver ×3 · Eye Crawler ×1 · Eye Warlock ×2 · Gazer ×2 | 1/3 Bat Matron ×1 · Cave Brute ×2 · Deceiver ×3 · Eye Warlock ×1 · Gazer ×1"
+          },
+          {
+            "wave": "28",
+            "type": "normal",
+            "roster": "1/3 Cave Brute ×2 · Cave Devourer ×1 · Deceiver ×1 · Eye Crawler ×1 · Eye Warlock ×1 · Gazer ×1 · Observer ×1 | 1/3 Cave Brute ×1 · Cave Devourer ×1 · Deceiver ×1 · Eye Crawler ×1 · Eye Warlock ×2 · Gazer ×1 · Observer ×1 | 1/3 Bat Matron ×1 · Cave Brute ×1 · Cave Devourer ×1 · Deceiver ×2 · Eye Crawler ×1 · Eye Warlock ×1 · Gazer ×1"
+          },
+          {
+            "wave": "29",
+            "type": "normal",
+            "roster": "1/3 Cave Brute ×2 · Cave Devourer ×1 · Deceiver ×2 · Eye Crawler ×1 · Eye Warlock ×1 · Gazer ×1 · Observer ×1 | 1/3 Cave Brute ×1 · Cave Devourer ×1 · Deceiver ×2 · Eye Crawler ×1 · Eye Warlock ×2 · Gazer ×2 · Observer ×1 | 1/3 Bat Matron ×1 · Cave Brute ×2 · Cave Devourer ×1 · Deceiver ×1 · Eye Crawler ×1 · Eye Warlock ×1 · Gazer ×2"
+          },
+          {
+            "wave": "30",
+            "type": "boss",
+            "roster": "Cave Basilisk ×1"
+          }
+        ]
+      }
+    },
+    {
+      "id": 3,
+      "slug": "wasteland",
+      "name": "Wasteland",
+      "endlessWeight": "1.3",
+      "threatSummary": "Blood Assassin low-HP dives, Cackle Shaman blind bombs, and Wasteland Piper charming your strongest hypercarry.",
+      "bosses": [
+        {
+          "wave": "Wave 10 Boss (Easy/Normal/Hard)",
+          "name": "Dunefang",
+          "icon": "/images/games/slotbound/icons/png-046d0ea415435b7b57663852.webp",
+          "stats": "HP 3,800 · ATK 24 · 0.91s (+3 Dust Hyenas)",
+          "counter": "Launches a linear piercing slash that cuts through into your backline. Offset squishies from your main tank’s horizontal line."
+        },
+        {
+          "wave": "Wave 20 Boss (Normal/Hard)",
+          "name": "Bloodtail",
+          "icon": "/images/games/slotbound/icons/png-2209a850c84039cefcc8de83.webp",
+          "stats": "HP 14,500 · ATK 36 · 0.91s (+6 Dust Hyenas)",
+          "counter": "Heavy tail slam heals itself based on damage dealt. Avoid feeding squishy melee units into its cleave—use a single high-mitigation tank, ranged focus fire, or Spiked Buckler (-30% healing)."
+        },
+        {
+          "wave": "Wave 30 Boss (Hard)",
+          "name": "Wasteland Piper",
+          "icon": "/images/games/slotbound/icons/png-d8862d9bf27cab7a252e9261.webp",
+          "stats": "HP 9,700 · ATK 25 · 1.00s",
+          "counter": "Hard-counters hypercarry comps by charming your highest-Power ally! Buy Broken Piper Mask (negates first charm/fear/petrify) or push a tank’s Power above your carry to soak the charm."
+        }
+      ],
+      "threats": [
+        {
+          "name": "Dust Hyena / Gnoll Archer",
+          "stats": "HP 40 / 60 · ATK 7 / 12 · 0.83s / 0.83s",
+          "counter": "Massive swarms (10–17 Hyenas per wave) that freely fuel Kill Recovery, Overdrive, and Undead ATK stacks."
+        },
+        {
+          "name": "Shield Gnoll",
+          "stats": "HP 420 · ATK 14 · 0.91s",
+          "counter": "Heavy shield mitigates the first several hits—strip it rapidly with high-ASPD multi-hit units."
+        },
+        {
+          "name": "Blood Assassin / Gnoll Berserker",
+          "stats": "HP 420 / 1,100 · ATK 36 / 34 · 0.62s / 0.74s",
+          "counter": "Blood Assassin leaps straight onto low-HP allies with bonus damage; Gnoll Berserker knocks back at low HP. Protect backliners with First Aid / Escape Cloak."
+        },
+        {
+          "name": "Cackle Shaman / Pack Chief",
+          "stats": "HP 1,300 / 2,600 · ATK 24 / 30 · 0.95s / 0.95s",
+          "counter": "Cackle Shaman tags your highest-Power ally with an exploding blind doll; Pack Chief empowers the whole pack’s next basic attack."
+        }
+      ],
+      "waves": {
+        "easy": [
+          {
+            "wave": "1",
+            "type": "normal",
+            "roster": "Dust Hyena ×1"
+          },
+          {
+            "wave": "2",
+            "type": "normal",
+            "roster": "Dust Hyena ×2"
+          },
+          {
+            "wave": "3",
+            "type": "normal",
+            "roster": "1/2 Dust Hyena ×4 | 1/2 Dust Hyena ×3"
+          },
+          {
+            "wave": "4",
+            "type": "normal",
+            "roster": "1/2 Dust Hyena ×2 · Shield Gnoll ×1 | 1/2 Dust Hyena ×6"
+          },
+          {
+            "wave": "5",
+            "type": "normal",
+            "roster": "Dust Hyena ×8"
+          },
+          {
+            "wave": "6",
+            "type": "normal",
+            "roster": "1/2 Dust Hyena ×3 · Wasteland Warrior ×1 | 1/2 Dust Hyena ×3 · Gnoll Archer ×1 · Shield Gnoll ×1"
+          },
+          {
+            "wave": "7",
+            "type": "normal",
+            "roster": "1/2 Dust Hyena ×5 · Wasteland Warrior ×1 | 1/2 Dust Hyena ×4 · Gnoll Archer ×1 · Shield Gnoll ×1"
+          },
+          {
+            "wave": "8",
+            "type": "normal",
+            "roster": "1/2 Dust Hyena ×4 · Wasteland Warrior ×1 | 1/2 Dust Hyena ×3 · Gnoll Archer ×2 · Shield Gnoll ×1"
+          },
+          {
+            "wave": "9",
+            "type": "normal",
+            "roster": "1/2 Dust Hyena ×4 · Wasteland Warrior ×1 | 1/2 Dust Hyena ×8 · Gnoll Archer ×1"
+          },
+          {
+            "wave": "10",
+            "type": "boss",
+            "roster": "Dunefang ×1 · Dust Hyena ×3"
+          }
+        ],
+        "normal": [
+          {
+            "wave": "1–2",
+            "type": "normal",
+            "roster": "Dust Hyena ×1 / Dust Hyena ×2"
+          },
+          {
+            "wave": "3",
+            "type": "normal",
+            "roster": "1/2 Dust Hyena ×4 · Gnoll Archer ×1 | 1/2 Dust Hyena ×3 · Gnoll Archer ×1"
+          },
+          {
+            "wave": "4",
+            "type": "normal",
+            "roster": "1/2 Dust Hyena ×3 · Shield Gnoll ×1 | 1/2 Dust Hyena ×8"
+          },
+          {
+            "wave": "5",
+            "type": "judgement",
+            "roster": "Dust Hyena ×9 · Gnoll Archer ×1"
+          },
+          {
+            "wave": "6",
+            "type": "normal",
+            "roster": "1/3 Dust Hyena ×6 · Wasteland Warrior ×1 | 1/3 Dust Hyena ×4 · Gnoll Archer ×1 · Shield Gnoll ×1 | 1/3 Dust Hyena ×4 · Wasteland Warrior ×1"
+          },
+          {
+            "wave": "7",
+            "type": "normal",
+            "roster": "1/3 Dust Hyena ×4 · Wasteland Warrior ×1 | 1/3 Dust Hyena ×3 · Gnoll Archer ×1 · Shield Gnoll ×1 | 1/3 Dust Hyena ×8 · Gnoll Archer ×2"
+          },
+          {
+            "wave": "8",
+            "type": "normal",
+            "roster": "1/3 Dust Hyena ×7 · Wasteland Warrior ×1 | 1/3 Dust Hyena ×5 · Gnoll Archer ×2 · Shield Gnoll ×1 | 1/3 Dust Hyena ×3 · Gnoll Archer ×2 · Wasteland Warrior ×1"
+          },
+          {
+            "wave": "9",
+            "type": "normal",
+            "roster": "1/3 Dust Hyena ×5 · Gnoll Archer ×2 · Shield Gnoll ×1 · Wasteland Warrior ×1 | 1/3 Dust Hyena ×12 · Gnoll Archer ×3 | 1/3 Dust Hyena ×4 · Gnoll Archer ×1 · Shield Gnoll ×1 · Wasteland Warrior ×1"
+          },
+          {
+            "wave": "10",
+            "type": "boss",
+            "roster": "Dunefang ×1 · Dust Hyena ×3"
+          },
+          {
+            "wave": "11",
+            "type": "normal",
+            "roster": "1/3 Blood Assassin ×1 · Dust Hyena ×10 · Gnoll Archer ×2 | 1/3 Blood Assassin ×1 · Dust Hyena ×4 · Gnoll Archer ×3 | 1/3 Dust Hyena ×8 · Shield Gnoll ×1 · Wasteland Warrior ×1"
+          },
+          {
+            "wave": "12",
+            "type": "normal",
+            "roster": "1/3 Blood Assassin ×1 · Dust Hyena ×9 · Gnoll Archer ×2 · Wasteland Warrior ×1 | 1/3 Blood Assassin ×1 · Dust Hyena ×3 · Gnoll Archer ×2 · Shield Gnoll ×1 | 1/3 Dust Hyena ×5 · Gnoll Archer ×3 · Wasteland Warrior ×2"
+          },
+          {
+            "wave": "13",
+            "type": "normal",
+            "roster": "1/3 Dust Hyena ×12 · Gnoll Archer ×3 · Gnoll Berserker ×1 | 1/3 Gnoll Archer ×4 · Gnoll Berserker ×1 · Shield Gnoll ×2 | 1/3 Dust Hyena ×4 · Gnoll Archer ×3 · Gnoll Berserker ×1"
+          },
+          {
+            "wave": "14",
+            "type": "normal",
+            "roster": "1/3 Blood Assassin ×1 · Dust Hyena ×11 · Gnoll Berserker ×1 | 1/3 Dust Hyena ×4 · Gnoll Archer ×3 · Gnoll Berserker ×1 · Wasteland Warrior ×1 | 1/3 Blood Assassin ×1 · Dust Hyena ×4 · Gnoll Archer ×3 · Shield Gnoll ×2"
+          },
+          {
+            "wave": "15",
+            "type": "judgement",
+            "roster": "Dust Hyena ×10 · Gnoll Archer ×4 · Pack Chief ×1"
+          },
+          {
+            "wave": "16",
+            "type": "normal",
+            "roster": "1/3 Cackle Shaman ×1 · Dust Hyena ×8 · Shield Gnoll ×2 | 1/3 Cackle Shaman ×1 · Dust Hyena ×6 · Gnoll Berserker ×1 | 1/3 Blood Assassin ×1 · Dust Hyena ×4 · Gnoll Archer ×3 · Wasteland Warrior ×1"
+          },
+          {
+            "wave": "17",
+            "type": "normal",
+            "roster": "1/3 Dust Hyena ×14 · Gnoll Archer ×4 · Pack Chief ×1 | 1/3 Cackle Shaman ×1 · Dust Hyena ×5 · Gnoll Archer ×3 · Gnoll Berserker ×1 | 1/3 Blood Assassin ×1 · Cackle Shaman ×1 · Dust Hyena ×9 · Gnoll Archer ×2 · Wasteland Warrior ×1"
+          },
+          {
+            "wave": "18",
+            "type": "normal",
+            "roster": "1/3 Dust Hyena ×11 · Gnoll Berserker ×1 · Pack Chief ×1 | 1/3 Cackle Shaman ×1 · Dust Hyena ×4 · Gnoll Archer ×4 · Shield Gnoll ×2 | 1/3 Blood Assassin ×1 · Dust Hyena ×6 · Gnoll Berserker ×2"
+          },
+          {
+            "wave": "19",
+            "type": "normal",
+            "roster": "1/3 Dust Hyena ×10 · Gnoll Archer ×3 · Gnoll Berserker ×1 · Pack Chief ×1 | 1/3 Cackle Shaman ×1 · Dust Hyena ×8 · Pack Chief ×1 · Shield Gnoll ×2 | 1/3 Blood Assassin ×1 · Dust Hyena ×6 · Gnoll Archer ×3 · Gnoll Berserker ×1 · Wasteland Warrior ×1"
+          },
+          {
+            "wave": "20",
+            "type": "boss",
+            "roster": "Bloodtail ×1 · Dust Hyena ×6"
+          }
+        ],
+        "hard": [
+          {
+            "wave": "1–4",
+            "type": "normal",
+            "roster": "Same as Normal Waves 1–4"
+          },
+          {
+            "wave": "5",
+            "type": "judgement",
+            "roster": "Dust Hyena ×11 · Gnoll Archer ×1"
+          },
+          {
+            "wave": "6",
+            "type": "normal",
+            "roster": "1/3 Dust Hyena ×8 · Wasteland Warrior ×1 | 1/3 Dust Hyena ×6 · Gnoll Archer ×1 · Shield Gnoll ×1 | 1/3 Dust Hyena ×6 · Wasteland Warrior ×1"
+          },
+          {
+            "wave": "7",
+            "type": "normal",
+            "roster": "1/3 Dust Hyena ×6 · Shield Gnoll ×1 · Wasteland Warrior ×1 | 1/3 Dust Hyena ×5 · Gnoll Archer ×2 · Shield Gnoll ×1 | 1/3 Dust Hyena ×12 · Gnoll Archer ×2"
+          },
+          {
+            "wave": "8",
+            "type": "normal",
+            "roster": "1/3 Dust Hyena ×9 · Wasteland Warrior ×1 | 1/3 Dust Hyena ×7 · Gnoll Archer ×2 · Shield Gnoll ×1 | 1/3 Dust Hyena ×5 · Gnoll Archer ×2 · Wasteland Warrior ×1"
+          },
+          {
+            "wave": "9",
+            "type": "normal",
+            "roster": "1/3 Dust Hyena ×7 · Gnoll Archer ×2 · Shield Gnoll ×1 · Wasteland Warrior ×1 | 1/3 Dust Hyena ×14 · Gnoll Archer ×3 | 1/3 Dust Hyena ×6 · Gnoll Archer ×1 · Shield Gnoll ×1 · Wasteland Warrior ×1"
+          },
+          {
+            "wave": "10",
+            "type": "boss",
+            "roster": "Dunefang ×1 · Dust Hyena ×3"
+          },
+          {
+            "wave": "11",
+            "type": "normal",
+            "roster": "1/3 Blood Assassin ×1 · Dust Hyena ×13 · Gnoll Archer ×2 | 1/3 Blood Assassin ×1 · Dust Hyena ×7 · Gnoll Archer ×3 | 1/3 Dust Hyena ×11 · Shield Gnoll ×1 · Wasteland Warrior ×1"
+          },
+          {
+            "wave": "12",
+            "type": "normal",
+            "roster": "1/3 Blood Assassin ×1 · Dust Hyena ×12 · Gnoll Archer ×2 · Wasteland Warrior ×1 | 1/3 Blood Assassin ×1 · Dust Hyena ×6 · Gnoll Archer ×2 · Shield Gnoll ×1 | 1/3 Dust Hyena ×8 · Gnoll Archer ×3 · Wasteland Warrior ×2"
+          },
+          {
+            "wave": "13",
+            "type": "normal",
+            "roster": "1/3 Dust Hyena ×15 · Gnoll Archer ×3 · Gnoll Berserker ×1 | 1/3 Dust Hyena ×3 · Gnoll Archer ×4 · Gnoll Berserker ×1 · Shield Gnoll ×2 | 1/3 Dust Hyena ×7 · Gnoll Archer ×3 · Gnoll Berserker ×1"
+          },
+          {
+            "wave": "14",
+            "type": "normal",
+            "roster": "1/3 Blood Assassin ×1 · Dust Hyena ×14 · Gnoll Berserker ×1 | 1/3 Dust Hyena ×7 · Gnoll Archer ×3 · Gnoll Berserker ×1 · Wasteland Warrior ×1 | 1/3 Blood Assassin ×1 · Dust Hyena ×7 · Gnoll Archer ×3 · Shield Gnoll ×2"
+          },
+          {
+            "wave": "15",
+            "type": "judgement",
+            "roster": "Dust Hyena ×13 · Gnoll Archer ×4 · Pack Chief ×1"
+          },
+          {
+            "wave": "16",
+            "type": "normal",
+            "roster": "Cackle Shaman ×1 · Dust Hyena ×11 · Gnoll Archer ×2 · Shield Gnoll ×2"
+          },
+          {
+            "wave": "17",
+            "type": "normal",
+            "roster": "1/3 Dust Hyena ×17 · Gnoll Archer ×4 · Pack Chief ×1 | 1/3 Cackle Shaman ×1 · Dust Hyena ×8 · Gnoll Archer ×3 · Gnoll Berserker ×1 | 1/3 Blood Assassin ×1 · Cackle Shaman ×1 · Dust Hyena ×12 · Gnoll Archer ×2 · Wasteland Warrior ×1"
+          },
+          {
+            "wave": "18",
+            "type": "normal",
+            "roster": "Dust Hyena ×15 · Gnoll Archer ×3 · Gnoll Berserker ×1 · Pack Chief ×1"
+          },
+          {
+            "wave": "19",
+            "type": "normal",
+            "roster": "1/3 Dust Hyena ×13 · Gnoll Archer ×3 · Gnoll Berserker ×1 · Pack Chief ×1 | 1/3 Cackle Shaman ×1 · Dust Hyena ×11 · Pack Chief ×1 · Shield Gnoll ×2 | 1/3 Blood Assassin ×1 · Dust Hyena ×9 · Gnoll Archer ×3 · Gnoll Berserker ×1 · Wasteland Warrior ×1"
+          },
+          {
+            "wave": "20",
+            "type": "boss",
+            "roster": "Bloodtail ×1 · Dust Hyena ×6"
+          },
+          {
+            "wave": "21",
+            "type": "normal",
+            "roster": "1/2 Dust Hyena ×14 · Gnoll Archer ×5 · Pack Chief ×1 | 1/2 Dust Hyena ×10 · Gnoll Archer ×2 · Gnoll Berserker ×1 · Pack Chief ×1"
+          },
+          {
+            "wave": "22",
+            "type": "normal",
+            "roster": "1/2 Cackle Shaman ×1 · Dust Hyena ×10 · Pack Chief ×1 · Shield Gnoll ×2 | 1/2 Blood Assassin ×1 · Dust Hyena ×10 · Gnoll Archer ×2 · Gnoll Berserker ×2"
+          },
+          {
+            "wave": "23",
+            "type": "normal",
+            "roster": "1/2 Blood Assassin ×1 · Dust Hyena ×10 · Gnoll Archer ×3 · Gnoll Berserker ×1 · Pack Chief ×1 | 1/2 Cackle Shaman ×2 · Dust Hyena ×6 · Gnoll Archer ×4 · Shield Gnoll ×2"
+          },
+          {
+            "wave": "24",
+            "type": "normal",
+            "roster": "1/2 Dust Hyena ×14 · Pack Chief ×2 | 1/2 Cackle Shaman ×1 · Dust Hyena ×10 · Gnoll Berserker ×2"
+          },
+          {
+            "wave": "25",
+            "type": "judgement",
+            "roster": "Dust Hyena ×14 · Gnoll Archer ×4 · Gnoll Berserker ×2 · Pack Chief ×1"
+          },
+          {
+            "wave": "26",
+            "type": "normal",
+            "roster": "1/2 Cackle Shaman ×1 · Dust Hyena ×12 · Gnoll Berserker ×1 · Pack Chief ×2 | 1/2 Blood Assassin ×2 · Dust Hyena ×10 · Gnoll Archer ×3 · Gnoll Berserker ×2 · Pack Chief ×1"
+          },
+          {
+            "wave": "27",
+            "type": "normal",
+            "roster": "1/2 Dust Hyena ×12 · Gnoll Archer ×3 · Gnoll Berserker ×2 · Pack Chief ×2 | 1/2 Blood Assassin ×2 · Cackle Shaman ×2 · Dust Hyena ×10 · Pack Chief ×1 · Shield Gnoll ×2"
+          },
+          {
+            "wave": "28",
+            "type": "normal",
+            "roster": "1/2 Cackle Shaman ×1 · Dust Hyena ×12 · Gnoll Archer ×1 · Gnoll Berserker ×2 · Pack Chief ×2 | 1/2 Blood Assassin ×2 · Dust Hyena ×13 · Gnoll Archer ×4 · Pack Chief ×2 · Wasteland Warrior ×2"
+          },
+          {
+            "wave": "29",
+            "type": "normal",
+            "roster": "1/2 Cackle Shaman ×1 · Dust Hyena ×12 · Gnoll Archer ×3 · Gnoll Berserker ×2 · Pack Chief ×2 | 1/2 Dust Hyena ×14 · Gnoll Archer ×4 · Gnoll Berserker ×2 · Pack Chief ×3"
+          },
+          {
+            "wave": "30",
+            "type": "boss",
+            "roster": "Wasteland Piper ×1"
+          }
+        ]
+      }
+    },
+    {
+      "id": 4,
+      "slug": "lost-ruins",
+      "name": "Lost Ruins",
+      "endlessWeight": "1.2",
+      "threatSummary": "Marsh Move Speed/ASPD slows, Greatsword Rider dismounting into Crimson Raptor, and Spine Tyrant projectile reflection.",
+      "bosses": [
+        {
+          "wave": "Wave 10 Boss (Easy/Normal/Hard)",
+          "name": "Dragonkin Shaman",
+          "icon": "/images/games/slotbound/icons/png-761c0af9a6cdea5be8c61c97.webp",
+          "stats": "HP 3,250 · ATK 22 · 1.00s",
+          "counter": "Boils marshes to apply stacking burn (empty boiling marshes lob fiery mud at allies). Park a tank in the marsh or use Hardening Powder, plus Undine to cleanse burns."
+        },
+        {
+          "wave": "Wave 20 Boss (Normal/Hard)",
+          "name": "Spine Tyrant",
+          "icon": "/images/games/slotbound/icons/png-a019262b445b35bfd6960628.webp",
+          "stats": "HP 20,000 · ATK 40 · 0.91s",
+          "counter": "Periodically activates a reflective shell that bounces ranged projectiles back at the shooter (while still taking damage). Ensure backline Archers/Mages have High Priest/Healing Spring or Lifesteal so they don’t kill themselves."
+        },
+        {
+          "wave": "Wave 30 Boss (Hard)",
+          "name": "Razorscale Elder",
+          "icon": "/images/games/slotbound/icons/png-8847a1d13634a347ca3fbb9b.webp",
+          "stats": "HP 13,900 · ATK 29 · 0.95s",
+          "counter": "Rains blade scales across your formation that deal damage both descending and returning. High team-wide chip pressure demands AoE healing (High Priest + Overflowing Chalice) or shields."
+        }
+      ],
+      "threats": [
+        {
+          "name": "Canyon Raptor / Lizard Guard / Lizard Brute",
+          "stats": "HP 90 / 600 / 1,300 · ATK 4 / 16 / 26 · 0.74s / 0.95s / 1.00s",
+          "counter": "Raptors ignore marsh slow; Guards take reduced damage in marshes; Brutes shove frontliners into mud. Grab Hardening Powder and Mud Armor to turn marshes into your damage-reduction zone."
+        },
+        {
+          "name": "Greatsword Rider → Crimson Raptor",
+          "stats": "HP 1,800 → 300 · ATK 30 → 14 · 0.87s → 0.71s",
+          "counter": "Leaps forward off marshes and drops a fast Crimson Raptor (Move Speed 72) upon death—save cleanup DPS so mounts don’t slip past."
+        },
+        {
+          "name": "Lizard Shaman / Lizard Warlord",
+          "stats": "HP 1,600 / 4,200 · ATK 22 / 36 · 1.05s / 1.00s",
+          "counter": "Shaman spawns marshes; Warlord darkens them so allies standing in dark marshes cannot cast new skills. Keep key carries and healers on clean ground."
+        }
+      ],
+      "waves": {
+        "easy": [
+          {
+            "wave": "1",
+            "type": "normal",
+            "roster": "Canyon Raptor ×1"
+          },
+          {
+            "wave": "2",
+            "type": "normal",
+            "roster": "Canyon Raptor ×2"
+          },
+          {
+            "wave": "3",
+            "type": "normal",
+            "roster": "1/3 Canyon Raptor ×3 | 1/3 Axe Lizard ×1 · Canyon Raptor ×2 | 1/3 Axe Lizard ×2 · Canyon Raptor ×1"
+          },
+          {
+            "wave": "4",
+            "type": "normal",
+            "roster": "1/3 Canyon Raptor ×1 · Lizard Hunter ×1 | 1/3 Axe Lizard ×1 · Lizard Hunter ×1 | 1/3 Axe Lizard ×1 · Canyon Raptor ×3"
+          },
+          {
+            "wave": "5",
+            "type": "normal",
+            "roster": "Canyon Raptor ×5 · Lizard Hunter ×1"
+          },
+          {
+            "wave": "6",
+            "type": "normal",
+            "roster": "1/2 Canyon Raptor ×4 · Lizard Guard ×1 · Lizard Hunter ×1 | 1/2 Axe Lizard ×2 · Canyon Raptor ×3 · Firebreather ×1"
+          },
+          {
+            "wave": "7",
+            "type": "normal",
+            "roster": "1/2 Axe Lizard ×1 · Canyon Raptor ×4 · Firebreather ×1 · Lizard Guard ×1 | 1/2 Axe Lizard ×2 · Canyon Raptor ×3 · Lizard Hunter ×1"
+          },
+          {
+            "wave": "8",
+            "type": "normal",
+            "roster": "1/2 Axe Lizard ×1 · Canyon Raptor ×4 · Firebreather ×1 · Lizard Guard ×1 | 1/2 Axe Lizard ×2 · Canyon Raptor ×2 · Firebreather ×2"
+          },
+          {
+            "wave": "9",
+            "type": "normal",
+            "roster": "1/2 Canyon Raptor ×4 · Lizard Brute ×1 · Lizard Hunter ×1 | 1/2 Canyon Raptor ×4 · Firebreather ×2 · Lizard Guard ×1"
+          },
+          {
+            "wave": "10",
+            "type": "boss",
+            "roster": "Dragonkin Shaman ×1"
+          }
+        ],
+        "normal": [
+          {
+            "wave": "1–2",
+            "type": "normal",
+            "roster": "Canyon Raptor ×1 / Canyon Raptor ×2"
+          },
+          {
+            "wave": "3",
+            "type": "normal",
+            "roster": "1/3 Canyon Raptor ×4 | 1/3 Axe Lizard ×1 · Canyon Raptor ×3 | 1/3 Axe Lizard ×2 · Canyon Raptor ×1"
+          },
+          {
+            "wave": "4",
+            "type": "normal",
+            "roster": "1/3 Canyon Raptor ×2 · Lizard Hunter ×1 | 1/3 Axe Lizard ×2 · Lizard Hunter ×1 | 1/3 Axe Lizard ×1 · Canyon Raptor ×4"
+          },
+          {
+            "wave": "5",
+            "type": "judgement",
+            "roster": "Axe Lizard ×1 · Canyon Raptor ×6 · Lizard Hunter ×1"
+          },
+          {
+            "wave": "6",
+            "type": "normal",
+            "roster": "1/3 Canyon Raptor ×4 · Lizard Guard ×1 · Lizard Hunter ×1 | 1/3 Axe Lizard ×3 · Canyon Raptor ×4 · Firebreather ×1 | 1/3 Axe Lizard ×2 · Canyon Raptor ×4 · Lizard Hunter ×1"
+          },
+          {
+            "wave": "7",
+            "type": "normal",
+            "roster": "1/3 Canyon Raptor ×5 · Firebreather ×2 · Lizard Guard ×1 | 1/3 Axe Lizard ×2 · Canyon Raptor ×2 · Lizard Guard ×1 · Lizard Hunter ×1 | 1/3 Axe Lizard ×1 · Canyon Raptor ×5 · Firebreather ×2"
+          },
+          {
+            "wave": "8",
+            "type": "normal",
+            "roster": "1/3 Canyon Raptor ×4 · Firebreather ×1 · Lizard Guard ×1 · Lizard Hunter ×1 | 1/3 Axe Lizard ×3 · Canyon Raptor ×4 · Lizard Guard ×1 · Lizard Hunter ×1 | 1/3 Axe Lizard ×3 · Canyon Raptor ×2 · Firebreather ×2"
+          },
+          {
+            "wave": "9",
+            "type": "normal",
+            "roster": "1/3 Canyon Raptor ×3 · Lizard Brute ×1 · Lizard Hunter ×2 | 1/3 Canyon Raptor ×5 · Firebreather ×3 · Lizard Guard ×2 | 1/3 Canyon Raptor ×3 · Greatsword Rider ×1 · Lizard Guard ×1"
+          },
+          {
+            "wave": "10",
+            "type": "boss",
+            "roster": "Dragonkin Shaman ×1"
+          },
+          {
+            "wave": "11",
+            "type": "normal",
+            "roster": "1/3 Axe Lizard ×2 · Canyon Raptor ×6 · Lizard Brute ×1 · Lizard Hunter ×1 | 1/3 Axe Lizard ×3 · Lizard Guard ×1 · Lizard Shaman ×1 | 1/3 Canyon Raptor ×3 · Firebreather ×1 · Greatsword Rider ×1"
+          },
+          {
+            "wave": "12",
+            "type": "normal",
+            "roster": "1/3 Canyon Raptor ×2 · Lizard Brute ×1 · Lizard Guard ×1 · Lizard Hunter ×2 | 1/3 Canyon Raptor ×3 · Firebreather ×2 · Lizard Shaman ×1 | 1/3 Axe Lizard ×3 · Canyon Raptor ×3 · Greatsword Rider ×1"
+          },
+          {
+            "wave": "13",
+            "type": "normal",
+            "roster": "1/3 Canyon Raptor ×6 · Lizard Brute ×1 · Lizard Shaman ×1 | 1/3 Canyon Raptor ×2 · Firebreather ×1 · Lizard Guard ×2 · Lizard Hunter ×3 | 1/3 Axe Lizard ×3 · Canyon Raptor ×4 · Greatsword Rider ×1 · Lizard Brute ×1 · Lizard Hunter ×1"
+          },
+          {
+            "wave": "14",
+            "type": "normal",
+            "roster": "1/3 Canyon Raptor ×2 · Lizard Guard ×2 · Lizard Hunter ×2 · Lizard Shaman ×1 | 1/3 Canyon Raptor ×7 · Lizard Brute ×2 · Lizard Hunter ×2 | 1/3 Firebreather ×2 · Greatsword Rider ×1 · Lizard Hunter ×2"
+          },
+          {
+            "wave": "15",
+            "type": "judgement",
+            "roster": "Canyon Raptor ×6 · Greatsword Rider ×2 · Lizard Guard ×1"
+          },
+          {
+            "wave": "16",
+            "type": "normal",
+            "roster": "1/3 Canyon Raptor ×5 · Greatsword Rider ×1 · Lizard Hunter ×1 · Lizard Shaman ×1 | 1/3 Lizard Brute ×1 · Lizard Guard ×1 · Lizard Hunter ×2 · Lizard Shaman ×1 | 1/3 Axe Lizard ×2 · Greatsword Rider ×2"
+          },
+          {
+            "wave": "17",
+            "type": "normal",
+            "roster": "1/3 Axe Lizard ×3 · Canyon Raptor ×8 · Lizard Hunter ×3 · Lizard Warlord ×1 | 1/3 Firebreather ×1 · Lizard Brute ×1 · Lizard Hunter ×2 · Lizard Shaman ×1 | 1/3 Canyon Raptor ×5 · Firebreather ×1 · Greatsword Rider ×1 · Lizard Brute ×1 · Lizard Guard ×1 · Lizard Hunter ×1"
+          },
+          {
+            "wave": "18",
+            "type": "normal",
+            "roster": "1/3 Lizard Guard ×1 · Lizard Hunter ×3 · Lizard Warlord ×1 | 1/3 Canyon Raptor ×3 · Lizard Guard ×2 · Lizard Shaman ×2 | 1/3 Canyon Raptor ×2 · Greatsword Rider ×2 · Lizard Brute ×1"
+          },
+          {
+            "wave": "19",
+            "type": "normal",
+            "roster": "1/3 Canyon Raptor ×4 · Lizard Hunter ×2 · Lizard Shaman ×1 · Lizard Warlord ×1 | 1/3 Firebreather ×1 · Greatsword Rider ×2 · Lizard Brute ×1 · Lizard Hunter ×1 | 1/3 Canyon Raptor ×2 · Lizard Brute ×2 · Lizard Guard ×1 · Lizard Shaman ×1"
+          },
+          {
+            "wave": "20",
+            "type": "boss",
+            "roster": "Spine Tyrant ×1"
+          }
+        ],
+        "hard": [
+          {
+            "wave": "1–3",
+            "type": "normal",
+            "roster": "Same as Normal Waves 1–3"
+          },
+          {
+            "wave": "4",
+            "type": "normal",
+            "roster": "1/3 Canyon Raptor ×2 · Lizard Hunter ×1 | 1/3 Axe Lizard ×2 · Canyon Raptor ×4 | 1/3 Axe Lizard ×1 · Canyon Raptor ×1 · Lizard Hunter ×1"
+          },
+          {
+            "wave": "5",
+            "type": "judgement",
+            "roster": "Axe Lizard ×1 · Canyon Raptor ×7 · Lizard Hunter ×1"
+          },
+          {
+            "wave": "6",
+            "type": "normal",
+            "roster": "1/3 Canyon Raptor ×5 · Lizard Guard ×1 · Lizard Hunter ×1 | 1/3 Axe Lizard ×3 · Canyon Raptor ×5 · Firebreather ×1 | 1/3 Axe Lizard ×2 · Canyon Raptor ×5 · Lizard Hunter ×1"
+          },
+          {
+            "wave": "7",
+            "type": "normal",
+            "roster": "Canyon Raptor ×3 · Firebreather ×2 · Lizard Guard ×1 · Lizard Hunter ×1"
+          },
+          {
+            "wave": "8",
+            "type": "normal",
+            "roster": "1/3 Canyon Raptor ×5 · Firebreather ×1 · Lizard Guard ×1 · Lizard Hunter ×1 | 1/3 Axe Lizard ×3 · Canyon Raptor ×5 · Lizard Guard ×1 · Lizard Hunter ×1 | 1/3 Axe Lizard ×3 · Canyon Raptor ×3 · Firebreather ×2"
+          },
+          {
+            "wave": "9",
+            "type": "normal",
+            "roster": "1/3 Canyon Raptor ×4 · Lizard Brute ×1 · Lizard Hunter ×2 | 1/3 Canyon Raptor ×6 · Firebreather ×3 · Lizard Guard ×2 | 1/3 Canyon Raptor ×4 · Greatsword Rider ×1 · Lizard Guard ×1"
+          },
+          {
+            "wave": "10",
+            "type": "boss",
+            "roster": "Dragonkin Shaman ×1"
+          },
+          {
+            "wave": "11",
+            "type": "normal",
+            "roster": "1/3 Axe Lizard ×2 · Canyon Raptor ×8 · Lizard Brute ×1 · Lizard Hunter ×2 | 1/3 Axe Lizard ×3 · Canyon Raptor ×2 · Lizard Guard ×1 · Lizard Hunter ×1 · Lizard Shaman ×1 | 1/3 Canyon Raptor ×5 · Firebreather ×1 · Greatsword Rider ×1 · Lizard Hunter ×1"
+          },
+          {
+            "wave": "12",
+            "type": "normal",
+            "roster": "1/3 Canyon Raptor ×4 · Lizard Brute ×1 · Lizard Guard ×1 · Lizard Hunter ×3 | 1/3 Canyon Raptor ×5 · Firebreather ×2 · Lizard Hunter ×1 · Lizard Shaman ×1 | 1/3 Axe Lizard ×3 · Canyon Raptor ×5 · Greatsword Rider ×1 · Lizard Hunter ×1"
+          },
+          {
+            "wave": "13",
+            "type": "normal",
+            "roster": "1/3 Canyon Raptor ×8 · Lizard Brute ×1 · Lizard Hunter ×1 · Lizard Shaman ×1 | 1/3 Canyon Raptor ×4 · Firebreather ×1 · Lizard Guard ×2 · Lizard Hunter ×4 | 1/3 Axe Lizard ×3 · Canyon Raptor ×6 · Greatsword Rider ×1 · Lizard Brute ×1 · Lizard Hunter ×2"
+          },
+          {
+            "wave": "14",
+            "type": "normal",
+            "roster": "1/3 Canyon Raptor ×2 · Lizard Guard ×2 · Lizard Hunter ×3 · Lizard Shaman ×1 | 1/3 Canyon Raptor ×9 · Lizard Brute ×2 · Lizard Hunter ×3 | 1/3 Canyon Raptor ×2 · Firebreather ×2 · Greatsword Rider ×1 · Lizard Hunter ×2"
+          },
+          {
+            "wave": "15",
+            "type": "judgement",
+            "roster": "Canyon Raptor ×8 · Greatsword Rider ×2 · Lizard Guard ×1"
+          },
+          {
+            "wave": "16",
+            "type": "normal",
+            "roster": "1/3 Canyon Raptor ×6 · Greatsword Rider ×1 · Lizard Hunter ×2 · Lizard Shaman ×1 | 1/3 Canyon Raptor ×2 · Lizard Brute ×1 · Lizard Hunter ×3 · Lizard Shaman ×1 | 1/3 Axe Lizard ×1 · Canyon Raptor ×2 · Greatsword Rider ×2 · Lizard Hunter ×1"
+          },
+          {
+            "wave": "17",
+            "type": "normal",
+            "roster": "1/3 Axe Lizard ×3 · Canyon Raptor ×10 · Lizard Hunter ×4 · Lizard Warlord ×1 | 1/3 Canyon Raptor ×2 · Firebreather ×1 · Lizard Brute ×1 · Lizard Hunter ×3 · Lizard Shaman ×1 | 1/3 Canyon Raptor ×7 · Firebreather ×1 · Greatsword Rider ×1 · Lizard Brute ×1 · Lizard Guard ×1 · Lizard Hunter ×2"
+          },
+          {
+            "wave": "18",
+            "type": "normal",
+            "roster": "1/3 Canyon Raptor ×2 · Lizard Guard ×1 · Lizard Hunter ×4 · Lizard Warlord ×1 | 1/3 Canyon Raptor ×5 · Lizard Guard ×2 · Lizard Hunter ×1 · Lizard Shaman ×2 | 1/3 Canyon Raptor ×4 · Greatsword Rider ×2 · Lizard Brute ×1 · Lizard Hunter ×1"
+          },
+          {
+            "wave": "19",
+            "type": "normal",
+            "roster": "1/3 Canyon Raptor ×6 · Lizard Hunter ×3 · Lizard Shaman ×1 · Lizard Warlord ×1 | 1/3 Canyon Raptor ×2 · Firebreather ×1 · Greatsword Rider ×2 · Lizard Hunter ×2 | 1/3 Canyon Raptor ×4 · Lizard Brute ×2 · Lizard Guard ×1 · Lizard Hunter ×1 · Lizard Shaman ×1"
+          },
+          {
+            "wave": "20",
+            "type": "boss",
+            "roster": "Spine Tyrant ×1"
+          },
+          {
+            "wave": "21",
+            "type": "normal",
+            "roster": "1/2 Axe Lizard ×2 · Canyon Raptor ×8 · Lizard Guard ×1 · Lizard Hunter ×3 · Lizard Warlord ×1 | 1/2 Axe Lizard ×2 · Canyon Raptor ×6 · Lizard Guard ×1 · Lizard Hunter ×3 · Lizard Warlord ×1"
+          },
+          {
+            "wave": "22",
+            "type": "normal",
+            "roster": "1/2 Canyon Raptor ×4 · Lizard Brute ×1 · Lizard Shaman ×1 · Lizard Warlord ×1 | 1/2 Firebreather ×1 · Greatsword Rider ×1 · Lizard Hunter ×2 · Lizard Warlord ×1"
+          },
+          {
+            "wave": "23",
+            "type": "normal",
+            "roster": "1/2 Canyon Raptor ×4 · Greatsword Rider ×1 · Lizard Brute ×1 · Lizard Guard ×1 · Lizard Warlord ×1 | 1/2 Lizard Guard ×2 · Lizard Hunter ×2 · Lizard Shaman ×1 · Lizard Warlord ×1"
+          },
+          {
+            "wave": "24",
+            "type": "normal",
+            "roster": "1/2 Canyon Raptor ×4 · Lizard Guard ×2 · Lizard Shaman ×1 · Lizard Warlord ×1 | 1/2 Canyon Raptor ×3 · Greatsword Rider ×2 · Lizard Brute ×1 · Lizard Warlord ×1"
+          },
+          {
+            "wave": "25",
+            "type": "judgement",
+            "roster": "Lizard Guard ×2 · Lizard Hunter ×1 · Lizard Warlord ×2"
+          },
+          {
+            "wave": "26",
+            "type": "normal",
+            "roster": "1/2 Canyon Raptor ×6 · Greatsword Rider ×1 · Lizard Brute ×1 · Lizard Hunter ×2 · Lizard Shaman ×1 · Lizard Warlord ×2 | 1/2 Lizard Brute ×2 · Lizard Guard ×1 · Lizard Hunter ×2 · Lizard Shaman ×2 · Lizard Warlord ×1"
+          },
+          {
+            "wave": "27",
+            "type": "normal",
+            "roster": "1/2 Greatsword Rider ×1 · Lizard Guard ×2 · Lizard Hunter ×2 · Lizard Shaman ×1 · Lizard Warlord ×2 | 1/2 Canyon Raptor ×4 · Firebreather ×2 · Greatsword Rider ×2 · Lizard Brute ×2 · Lizard Warlord ×2"
+          },
+          {
+            "wave": "28",
+            "type": "normal",
+            "roster": "1/2 Canyon Raptor ×4 · Greatsword Rider ×2 · Lizard Brute ×1 · Lizard Shaman ×1 · Lizard Warlord ×2 | 1/2 Lizard Guard ×2 · Lizard Hunter ×3 · Lizard Shaman ×2 · Lizard Warlord ×2"
+          },
+          {
+            "wave": "29",
+            "type": "normal",
+            "roster": "1/2 Greatsword Rider ×2 · Lizard Brute ×2 · Lizard Hunter ×2 · Lizard Shaman ×1 · Lizard Warlord ×2 | 1/2 Canyon Raptor ×6 · Lizard Guard ×2 · Lizard Shaman ×1 · Lizard Warlord ×3"
+          },
+          {
+            "wave": "30",
+            "type": "boss",
+            "roster": "Razorscale Elder ×1"
+          }
+        ]
+      }
+    },
+    {
+      "id": 5,
+      "slug": "crimson-hell",
+      "name": "Crimson Hell",
+      "endlessWeight": "1.1",
+      "threatSummary": "Universal Imp self-destructs, Hell Warden disarm + base bypass, Demon Lord death-stacking, and Skeleton Dragon basic-attack reversal.",
+      "bosses": [
+        {
+          "wave": "Wave 10 Boss (Easy/Normal/Hard)",
+          "name": "Dark Lord",
+          "icon": "/images/games/slotbound/icons/png-9da3be0098dad1d60434f55c.webp",
+          "stats": "HP 4,500 · ATK 26 · 1.00s",
+          "counter": "Screen-wide slam fears any ally left at ≤50% HP. Enter healthy and stack Empire battle-start shields or Templar group shields to stay above 50% HP."
+        },
+        {
+          "wave": "Wave 20 Boss (Normal/Hard)",
+          "name": "Skeleton Dragon",
+          "icon": "/images/games/slotbound/icons/png-22b40c0e31e8fb2a850a21d8.webp",
+          "stats": "HP 24,000 · ATK 40 · 1.05s",
+          "counter": "Strikes your highest-ATK ally and converts its BASIC ATTACKS into healing the dragon for 2.5s (skills & Imprints still deal normal damage!). Avoid pure basic-attack hypercarries here—rely on skill carries or deploy a slow high-ATK bait unit."
+        },
+        {
+          "wave": "Wave 30 Boss (Hard)",
+          "name": "Doom Dragon",
+          "icon": "/images/games/slotbound/icons/png-e818182e6f3245114ea5205b.webp",
+          "stats": "HP 25,000 · ATK 34 · 1.00s",
+          "counter": "Fire breath deals 140% damage and applies heavy burn—casting any active skill cleanses burn from that unit. Stack fast 4–5s cooldown casters to self-cleanse continuously."
+        }
+      ],
+      "threats": [
+        {
+          "name": "Imp / Ember Imp / Rascal Imp / Clawed Demon",
+          "stats": "HP 80–800 · ATK 2–30 · 0.69s–0.83s",
+          "counter": "Every demon explodes on death for AoE damage (Rascal Imp also pierces 2 targets). Blast Shield (Legendary item: -25%/35% damage to allies, +25%/35% to enemies) turns this entire stage into free chain-kills."
+        },
+        {
+          "name": "Succubus / Hell Enforcer",
+          "stats": "HP 450 / 3,600 · ATK 22 / 40 · 0.74s / 0.83s",
+          "counter": "Succubus pulls and locks your strongest ally; Hell Enforcer hooks and roots your furthest backliner. Counter with Broken Piper Mask, Escape Cloak, and Guardian Blades."
+        },
+        {
+          "name": "Hell Warden / Hell Witch / Demon Lord",
+          "stats": "HP 1,800 / 2,500 / 5,500 · ATK 0 / 32 / 52 · 1.00s / 0.95s / 1.11s",
+          "counter": "Hell Warden temporarily seals attacks/skills and walks straight to your base; Hell Witch spawns Imps where allies die; Demon Lord absorbs fallen demons up to 5 stacks—focus Demon Lord first."
+        }
+      ],
+      "waves": {
+        "easy": [
+          {
+            "wave": "1",
+            "type": "normal",
+            "roster": "Imp ×1"
+          },
+          {
+            "wave": "2",
+            "type": "normal",
+            "roster": "Imp ×2"
+          },
+          {
+            "wave": "3",
+            "type": "normal",
+            "roster": "1/3 Imp ×3 | 1/3 Ember Imp ×1 · Imp ×2 | 1/3 Ember Imp ×2"
+          },
+          {
+            "wave": "4",
+            "type": "normal",
+            "roster": "1/2 Ember Imp ×1 · Imp ×2 | 1/2 Ember Imp ×1 · Imp ×3"
+          },
+          {
+            "wave": "5",
+            "type": "normal",
+            "roster": "Ember Imp ×1 · Imp ×4"
+          },
+          {
+            "wave": "6",
+            "type": "normal",
+            "roster": "1/2 Imp ×2 · Succubus ×1 | 1/2 Ember Imp ×2 · Imp ×3"
+          },
+          {
+            "wave": "7",
+            "type": "normal",
+            "roster": "1/2 Imp ×3 · Succubus ×1 | 1/2 Ember Imp ×2 · Imp ×3"
+          },
+          {
+            "wave": "8",
+            "type": "normal",
+            "roster": "1/2 Ember Imp ×2 · Imp ×3 | 1/2 Imp ×3 · Succubus ×1"
+          },
+          {
+            "wave": "9",
+            "type": "normal",
+            "roster": "1/2 Imp ×3 · Succubus ×1 | 1/2 Ember Imp ×2 · Imp ×3"
+          },
+          {
+            "wave": "10",
+            "type": "boss",
+            "roster": "Dark Lord ×1"
+          }
+        ],
+        "normal": [
+          {
+            "wave": "1–2",
+            "type": "normal",
+            "roster": "Imp ×1 / Imp ×2"
+          },
+          {
+            "wave": "3",
+            "type": "normal",
+            "roster": "1/3 Imp ×4 | 1/3 Ember Imp ×1 · Imp ×2 | 1/3 Ember Imp ×2"
+          },
+          {
+            "wave": "4",
+            "type": "normal",
+            "roster": "1/3 Ember Imp ×2 | 1/3 Ember Imp ×1 · Imp ×3 | 1/3 Ember Imp ×1 · Imp ×2"
+          },
+          {
+            "wave": "5",
+            "type": "judgement",
+            "roster": "Ember Imp ×2 · Imp ×4"
+          },
+          {
+            "wave": "6",
+            "type": "normal",
+            "roster": "1/2 Imp ×4 · Succubus ×1 | 1/2 Imp ×2 · Rascal Imp ×1"
+          },
+          {
+            "wave": "7",
+            "type": "normal",
+            "roster": "1/3 Imp ×4 · Succubus ×1 | 1/3 Clawed Demon ×1 · Imp ×2 | 1/3 Imp ×3 · Succubus ×1"
+          },
+          {
+            "wave": "8",
+            "type": "normal",
+            "roster": "1/3 Clawed Demon ×1 · Ember Imp ×1 · Imp ×2 | 1/3 Imp ×3 · Succubus ×2 | 1/3 Clawed Demon ×1 · Imp ×3"
+          },
+          {
+            "wave": "9",
+            "type": "normal",
+            "roster": "1/3 Clawed Demon ×1 · Imp ×1 · Succubus ×1 | 1/3 High Demon ×1 · Imp ×4 | 1/3 Clawed Demon ×1 · Ember Imp ×2 · Imp ×1"
+          },
+          {
+            "wave": "10",
+            "type": "boss",
+            "roster": "Dark Lord ×1"
+          },
+          {
+            "wave": "11",
+            "type": "normal",
+            "roster": "1/3 Clawed Demon ×1 · High Demon ×1 · Imp ×3 | 1/3 Ember Imp ×2 · High Demon ×1 · Succubus ×1 | 1/3 Clawed Demon ×1 · Imp ×3 · Succubus ×1"
+          },
+          {
+            "wave": "12",
+            "type": "normal",
+            "roster": "1/3 Clawed Demon ×1 · High Demon ×1 · Imp ×2 · Rascal Imp ×1 | 1/3 High Demon ×2 · Imp ×3 | 1/3 Clawed Demon ×1 · Ember Imp ×1 · Succubus ×2"
+          },
+          {
+            "wave": "13",
+            "type": "normal",
+            "roster": "1/3 Clawed Demon ×1 · Hell Warden ×1 · High Demon ×1 · Imp ×3 | 1/3 Clawed Demon ×1 · Ember Imp ×1 · Hell Warden ×1 · Imp ×2 | 1/3 High Demon ×2 · Imp ×2 · Succubus ×1"
+          },
+          {
+            "wave": "14",
+            "type": "normal",
+            "roster": "1/3 Hell Warden ×1 · High Demon ×1 · Imp ×3 · Succubus ×1 | 1/3 Clawed Demon ×1 · High Demon ×2 · Rascal Imp ×1 | 1/3 Clawed Demon ×1 · Hell Warden ×1 · Imp ×4"
+          },
+          {
+            "wave": "15",
+            "type": "judgement",
+            "roster": "Ember Imp ×2 · High Demon ×2 · Imp ×5"
+          },
+          {
+            "wave": "16",
+            "type": "normal",
+            "roster": "1/3 Clawed Demon ×1 · Hell Witch ×1 · Imp ×3 | 1/3 Ember Imp ×2 · Hell Witch ×1 · High Demon ×1 | 1/3 Hell Warden ×1 · High Demon ×1 · Rascal Imp ×1 · Succubus ×1"
+          },
+          {
+            "wave": "17",
+            "type": "normal",
+            "roster": "1/3 Clawed Demon ×1 · Hell Witch ×1 · High Demon ×1 · Imp ×2 | 1/3 Hell Warden ×1 · High Demon ×2 · Succubus ×1 | 1/3 Clawed Demon ×2 · Ember Imp ×1 · Hell Witch ×1 · Rascal Imp ×1"
+          },
+          {
+            "wave": "18",
+            "type": "normal",
+            "roster": "1/3 Clawed Demon ×1 · Hell Enforcer ×1 · Imp ×3 | 1/3 Ember Imp ×2 · Hell Enforcer ×1 · High Demon ×1 | 1/3 Hell Witch ×1 · High Demon ×2 · Rascal Imp ×1"
+          },
+          {
+            "wave": "19",
+            "type": "normal",
+            "roster": "1/3 Hell Enforcer ×1 · Hell Witch ×1 · Imp ×3 | 1/3 Hell Enforcer ×1 · High Demon ×1 · Imp ×2 · Succubus ×1 | 1/3 Clawed Demon ×1 · Hell Warden ×1 · Hell Witch ×1 · High Demon ×1 · Imp ×2"
+          },
+          {
+            "wave": "20",
+            "type": "boss",
+            "roster": "Skeleton Dragon ×1"
+          }
+        ],
+        "hard": [
+          {
+            "wave": "1–3",
+            "type": "normal",
+            "roster": "Same as Normal Waves 1–3"
+          },
+          {
+            "wave": "4",
+            "type": "normal",
+            "roster": "1/3 Ember Imp ×2 | 1/3 Ember Imp ×1 · Imp ×3 | 1/3 Rascal Imp ×1"
+          },
+          {
+            "wave": "5",
+            "type": "judgement",
+            "roster": "Ember Imp ×2 · Imp ×5"
+          },
+          {
+            "wave": "6",
+            "type": "normal",
+            "roster": "1/2 Imp ×5 · Succubus ×1 | 1/2 Imp ×3 · Rascal Imp ×1"
+          },
+          {
+            "wave": "7",
+            "type": "normal",
+            "roster": "1/3 Imp ×5 · Succubus ×1 | 1/3 Clawed Demon ×1 · Imp ×3 | 1/3 Imp ×4 · Succubus ×1"
+          },
+          {
+            "wave": "8",
+            "type": "normal",
+            "roster": "Clawed Demon ×1 · Ember Imp ×1 · Imp ×2"
+          },
+          {
+            "wave": "9",
+            "type": "normal",
+            "roster": "1/3 Clawed Demon ×1 · Imp ×4 · Succubus ×1 | 1/3 High Demon ×1 · Imp ×5 | 1/3 Clawed Demon ×1 · Ember Imp ×2 · Imp ×3"
+          },
+          {
+            "wave": "10",
+            "type": "boss",
+            "roster": "Dark Lord ×1"
+          },
+          {
+            "wave": "11",
+            "type": "normal",
+            "roster": "1/3 Clawed Demon ×1 · High Demon ×1 · Imp ×5 | 1/3 Ember Imp ×2 · High Demon ×1 · Imp ×2 · Succubus ×1 | 1/3 Clawed Demon ×1 · Imp ×5 · Succubus ×1"
+          },
+          {
+            "wave": "12",
+            "type": "normal",
+            "roster": "1/3 Clawed Demon ×1 · High Demon ×1 · Imp ×4 · Rascal Imp ×1 | 1/3 High Demon ×2 · Imp ×5 | 1/3 Clawed Demon ×1 · Ember Imp ×1 · Imp ×2 · Succubus ×2"
+          },
+          {
+            "wave": "13",
+            "type": "normal",
+            "roster": "Clawed Demon ×1 · Hell Warden ×1 · High Demon ×1 · Imp ×3"
+          },
+          {
+            "wave": "14",
+            "type": "normal",
+            "roster": "1/3 Hell Warden ×1 · High Demon ×1 · Imp ×5 · Succubus ×1 | 1/3 Clawed Demon ×1 · High Demon ×2 · Imp ×2 · Rascal Imp ×1 | 1/3 Clawed Demon ×1 · Hell Warden ×1 · Imp ×6"
+          },
+          {
+            "wave": "15",
+            "type": "judgement",
+            "roster": "Ember Imp ×2 · High Demon ×2 · Imp ×7"
+          },
+          {
+            "wave": "16",
+            "type": "normal",
+            "roster": "Clawed Demon ×1 · Ember Imp ×2 · Hell Witch ×1 · Imp ×5"
+          },
+          {
+            "wave": "17",
+            "type": "normal",
+            "roster": "1/3 Clawed Demon ×1 · Hell Witch ×1 · High Demon ×1 · Imp ×4 | 1/3 Hell Warden ×1 · High Demon ×2 · Imp ×2 · Succubus ×1 | 1/3 Clawed Demon ×2 · Ember Imp ×1 · Hell Witch ×1 · Imp ×2 · Rascal Imp ×1"
+          },
+          {
+            "wave": "18",
+            "type": "normal",
+            "roster": "1/3 Clawed Demon ×1 · Hell Enforcer ×1 · Imp ×5 | 1/3 Ember Imp ×2 · Hell Enforcer ×1 · High Demon ×1 · Imp ×2 | 1/3 Hell Witch ×1 · High Demon ×2 · Imp ×2 · Rascal Imp ×1"
+          },
+          {
+            "wave": "19",
+            "type": "normal",
+            "roster": "1/3 Hell Enforcer ×1 · Hell Witch ×1 · Imp ×5 | 1/3 Hell Enforcer ×1 · High Demon ×1 · Imp ×4 · Succubus ×1 | 1/3 Clawed Demon ×1 · Hell Warden ×1 · Hell Witch ×1 · High Demon ×1 · Imp ×4"
+          },
+          {
+            "wave": "20",
+            "type": "boss",
+            "roster": "Skeleton Dragon ×1"
+          },
+          {
+            "wave": "21",
+            "type": "normal",
+            "roster": "1/2 Demon Lord ×1 · Ember Imp ×1 · Imp ×3 | 1/2 Demon Lord ×1 · Imp ×3 · Succubus ×1"
+          },
+          {
+            "wave": "22",
+            "type": "normal",
+            "roster": "1/2 Demon Lord ×1 · High Demon ×1 · Imp ×3 | 1/2 Demon Lord ×1 · Ember Imp ×2 · Hell Witch ×1"
+          },
+          {
+            "wave": "23",
+            "type": "normal",
+            "roster": "1/2 Demon Lord ×1 · High Demon ×1 · Imp ×3 | 1/2 Demon Lord ×1 · Hell Warden ×1 · High Demon ×1"
+          },
+          {
+            "wave": "24",
+            "type": "normal",
+            "roster": "1/2 Demon Lord ×1 · Hell Enforcer ×1 · Imp ×1 | 1/2 Demon Lord ×1 · Hell Witch ×1 · Imp ×3"
+          },
+          {
+            "wave": "25",
+            "type": "judgement",
+            "roster": "Demon Lord ×1 · Ember Imp ×2 · High Demon ×2 · Imp ×4"
+          },
+          {
+            "wave": "26",
+            "type": "normal",
+            "roster": "1/2 Demon Lord ×1 · Hell Enforcer ×1 · High Demon ×1 · Imp ×3 | 1/2 Clawed Demon ×1 · Demon Lord ×1 · Hell Warden ×1 · Hell Witch ×1 · High Demon ×1"
+          },
+          {
+            "wave": "27",
+            "type": "normal",
+            "roster": "1/2 Demon Lord ×1 · Hell Enforcer ×1 · Hell Witch ×1 · Imp ×3 | 1/2 Clawed Demon ×2 · Demon Lord ×1 · High Demon ×2 · Succubus ×1"
+          },
+          {
+            "wave": "28",
+            "type": "normal",
+            "roster": "1/2 Demon Lord ×1 · Hell Enforcer ×2 · High Demon ×1 · Imp ×3 | 1/2 Demon Lord ×1 · Ember Imp ×2 · Hell Enforcer ×1 · Hell Witch ×1"
+          },
+          {
+            "wave": "29",
+            "type": "normal",
+            "roster": "1/2 Demon Lord ×1 · Hell Enforcer ×2 · Hell Witch ×1 · High Demon ×1 · Imp ×3 | 1/2 Clawed Demon ×2 · Demon Lord ×1 · Hell Enforcer ×1 · High Demon ×2 · Imp ×2 · Succubus ×1"
+          },
+          {
+            "wave": "30",
+            "type": "boss",
+            "roster": "Doom Dragon ×1"
+          }
+        ]
+      }
+    },
+    {
+      "id": 6,
+      "slug": "split-space",
+      "name": "Split Space",
+      "endlessWeight": "1.0",
+      "threatSummary": "Dual-lane rift (Top / Bottom, Boss in Center), Waves 1–4 lane-baiting spawns, Star Judge lane-count vulnerability, and Cosmic Sovereign 3s freeze.",
+      "bosses": [
+        {
+          "wave": "Wave 10 Boss (Easy/Normal/Hard)",
+          "name": "Twin Star Lords",
+          "icon": "/images/games/slotbound/icons/png-d19a0748309e8482aa1a828a.webp",
+          "stats": "HP 7,200 (Shared) · ATK 18 · 1.00s · Top & Bottom",
+          "counter": "One lord per lane sharing a single HP bar while alternating heavy damage-reduction shields. Deploy strong DPS in BOTH lanes so you always punish whichever lord drops its shield."
+        },
+        {
+          "wave": "Wave 20 Boss (Normal/Hard)",
+          "name": "Star Judge",
+          "icon": "/images/games/slotbound/icons/png-05ee5e997486078e92f54f7d.webp",
+          "stats": "HP 28,000 · ATK 32 · 1.05s · Center Lane",
+          "counter": "Punishes the more crowded lane (up to 3 allies), but becomes VULNERABLE whenever Top and Bottom have the EXACT same unit count (airborne phase takes ranged hits only). Always deploy symmetric counts (e.g., 3 Top / 3 Bottom)!"
+        },
+        {
+          "wave": "Wave 30 Boss (Hard)",
+          "name": "Cosmic Sovereign",
+          "icon": "/images/games/slotbound/icons/png-505515a8ee871fc07989a6e7.webp",
+          "stats": "HP 34,500 · ATK 33 · 1.00s · Center Lane",
+          "counter": "Periodically freezes every ally EXCEPT your single furthest-forward unit for 3s (no move, attack, or skills). Place your tankiest lifesteal/shield bruiser solo at the very front and pair with Rift Star for cross-lane mitigation."
+        }
+      ],
+      "threats": [
+        {
+          "name": "Space Assassin / Space Cavalry",
+          "stats": "HP 55 / 900 · ATK 8 / 27 · 0.69s / 0.83s",
+          "counter": "Assassin throws shurikens across the rift into the opposite lane; Cavalry leaps once per battle into whichever lane has fewer allies. Keep interceptors on both lanes."
+        },
+        {
+          "name": "Space Guardian / Crescent Raider",
+          "stats": "HP 260 / 2,300 · ATK 9 / 36 · 0.95s / 0.77s",
+          "counter": "Guardian blocks cross-lane ranged fire; Crescent Raider blocks melee basics and reflects ranged basics into the opposite lane (does NOT block skills—break it with skill casters)."
+        },
+        {
+          "name": "Space Knight / Space Wizard",
+          "stats": "HP 650 / 1,600 · ATK 22 / 31 · 0.95s / 1.00s",
+          "counter": "Knight knocks frontliners to the back of the lane (counter with Magnet Boots); Wizard randomly swaps 1 Top and 1 Bottom ally. Dark Hood sends up to 2 melee units across once a lane clears."
+        },
+        {
+          "name": "Starlight Paladin / Star Priestess",
+          "stats": "HP 4,500 / 4,200 · ATK 42 / 38 · 1.00s / 1.00s",
+          "counter": "Starlight Paladin steals 1 star from your highest-star promoted unit (temporary demotion); Star Priestess rains hammers across both lanes."
+        }
+      ],
+      "laneBaiting": [
+        {
+          "diff": "Easy / Normal / Hard",
+          "wave": "Wave 1",
+          "condition": "1 unit Top OR ≥2 units with Top majority",
+          "result": "100% Top: Space Assassin ×1",
+          "tip": "Place your strongest solo unit in Top Lane to guarantee zero lane-guessing leaks."
+        },
+        {
+          "diff": "Easy / Normal / Hard",
+          "wave": "Wave 2",
+          "condition": "1 unit Top OR ≥2 units with Top majority",
+          "result": "100% Top: Space Assassin ×2",
+          "tip": "Keep solo-Top funneling to secure clean early XP and Gold."
+        },
+        {
+          "diff": "Easy",
+          "wave": "Wave 3",
+          "condition": "1 unit Top only",
+          "result": "100% Top: Space Guardian ×1",
+          "tip": "Solo carry in Top Lane still sweeps Wave 3 cleanly on Easy."
+        },
+        {
+          "diff": "Normal",
+          "wave": "Wave 3",
+          "condition": "1 unit Top only",
+          "result": "100% Top: Space Assassin ×1 · Top: Space Guardian ×1",
+          "tip": "Holding off your 2nd lane unit keeps 100% of enemies concentrated in Top Lane."
+        },
+        {
+          "diff": "Normal",
+          "wave": "Wave 3",
+          "condition": "≥2 units deployed (majority or tie)",
+          "result": "1/2 Top Guardian + Bottom Assassin | 1/2 Top Assassin + Bottom Guardian",
+          "tip": "Adding a 2nd unit forces a split spawn—immediately deploy 1 unit per lane."
+        },
+        {
+          "diff": "Hard",
+          "wave": "Wave 3",
+          "condition": "1 unit Top only",
+          "result": "100% Top: Space Assassin ×2 · Top: Space Guardian ×1",
+          "tip": "Heavy solo pressure on Hard—splitting 1 strong unit per lane is safer."
+        },
+        {
+          "diff": "Easy / Normal / Hard",
+          "wave": "Wave 4",
+          "condition": "1 unit Top only",
+          "result": "100% of Wave 4 spawns in Top Lane (Hard: 2/3 4 Assassins + 1 Guardian | 1/3 5 Assassins + 1 Guardian)",
+          "tip": "A tanky high-Absorb carry with Lifesteal/shield can solo-bait all of Waves 1–4; otherwise balance both lanes from Wave 3–4."
+        }
+      ],
+      "waves": {
+        "easy": [
+          {
+            "wave": "1",
+            "type": "normal",
+            "roster": "1/2 Top: Space Assassin ×1 | 1/2 Bottom: Space Assassin ×1"
+          },
+          {
+            "wave": "2",
+            "type": "normal",
+            "roster": "1/2 Bottom: Space Assassin ×2 | 1/2 Top: Space Assassin ×2"
+          },
+          {
+            "wave": "3",
+            "type": "normal",
+            "roster": "1/2 Top: Space Guardian ×1 | 1/2 Bottom: Space Guardian ×1"
+          },
+          {
+            "wave": "4",
+            "type": "normal",
+            "roster": "1/4 Top: Space Assassin ×1 · Top: Space Guardian ×1 · Bottom: Space Assassin ×1 | 1/4 Top: Space Assassin ×2 · Bottom: Space Guardian ×1 | 1/4 Top: Space Assassin ×1 · Bottom: Space Assassin ×1 · Bottom: Space Guardian ×1 | 1/4 Top: Space Guardian ×1 · Bottom: Space Assassin ×2"
+          },
+          {
+            "wave": "5",
+            "type": "normal",
+            "roster": "Top: Space Assassin ×2 · Top: Space Guardian ×1 · Bottom: Space Assassin ×2 · Bottom: Space Guardian ×1"
+          },
+          {
+            "wave": "6",
+            "type": "normal",
+            "roster": "1/4 Top: Space Assassin ×2 · Top: Space Hunter ×1 · Bottom: Space Assassin ×3 · Bottom: Space Guardian ×1 | 1/4 Top: Space Assassin ×2 · Top: Space Hunter ×1 · Bottom: Space Assassin ×2 · Bottom: Space Guardian ×1 · Bottom: Space Hunter ×1 | 1/4 Top: Space Assassin ×3 · Top: Space Guardian ×1 · Bottom: Space Assassin ×2 · Bottom: Space Hunter ×1 | 1/4 Top: Space Assassin ×2 · Top: Space Guardian ×1 · Top: Space Hunter ×1 · Bottom: Space Assassin ×2 · Bottom: Space Hunter ×1"
+          },
+          {
+            "wave": "7",
+            "type": "normal",
+            "roster": "1/4 Top: Space Assassin ×3 · Top: Space Hunter ×1 · Bottom: Space Assassin ×3 · Bottom: Space Guardian ×1 | 1/4 Top: Space Assassin ×2 · Top: Space Guardian ×1 · Top: Space Hunter ×1 · Bottom: Space Assassin ×3 · Bottom: Space Hunter ×1 | 1/4 Top: Space Assassin ×3 · Top: Space Guardian ×1 · Bottom: Space Assassin ×3 · Bottom: Space Hunter ×1 | 1/4 Top: Space Assassin ×3 · Top: Space Hunter ×1 · Bottom: Space Assassin ×2 · Bottom: Space Guardian ×1 · Bottom: Space Hunter ×1"
+          },
+          {
+            "wave": "8",
+            "type": "normal",
+            "roster": "1/4 Top: Space Assassin ×2 · Top: Space Knight ×1 · Bottom: Space Assassin ×3 · Bottom: Space Hunter ×1 | 1/4 Top: Space Assassin ×3 · Top: Space Guardian ×2 · Bottom: Space Assassin ×2 · Bottom: Space Knight ×1 | 1/4 Top: Space Assassin ×3 · Top: Space Hunter ×1 · Bottom: Space Assassin ×2 · Bottom: Space Knight ×1 | 1/4 Top: Space Assassin ×2 · Top: Space Knight ×1 · Bottom: Space Assassin ×3 · Bottom: Space Guardian ×2"
+          },
+          {
+            "wave": "9",
+            "type": "normal",
+            "roster": "1/4 Top: Space Assassin ×2 · Top: Space Guardian ×1 · Top: Space Knight ×1 · Bottom: Space Assassin ×3 · Bottom: Space Hunter ×1 | 1/4 Top: Space Assassin ×2 · Top: Space Knight ×1 · Bottom: Space Assassin ×3 · Bottom: Space Hunter ×1 | 1/4 Top: Space Assassin ×3 · Top: Space Hunter ×1 · Bottom: Space Assassin ×2 · Bottom: Space Guardian ×1 · Bottom: Space Knight ×1 | 1/4 Top: Space Assassin ×3 · Top: Space Hunter ×1 · Bottom: Space Assassin ×2 · Bottom: Space Knight ×1"
+          },
+          {
+            "wave": "10",
+            "type": "boss",
+            "roster": "Top: Twin Star Lords ×1 · Bottom: Twin Star Lords ×1"
+          }
+        ],
+        "normal": [
+          {
+            "wave": "1–2",
+            "type": "normal",
+            "roster": "Same as Easy Waves 1–2"
+          },
+          {
+            "wave": "3",
+            "type": "normal",
+            "roster": "1/2 Top: Space Assassin ×1 · Top: Space Guardian ×1 | 1/2 Bottom: Space Assassin ×1 · Bottom: Space Guardian ×1"
+          },
+          {
+            "wave": "4",
+            "type": "normal",
+            "roster": "1/6 Top: Space Assassin ×1 · Top: Space Guardian ×1 · Bottom: Space Assassin ×2 | 1/6 Top: Space Assassin ×3 · Bottom: Space Guardian ×1 | 1/6 Top: Space Assassin ×2 · Top: Space Guardian ×1 · Bottom: Space Assassin ×1 | 1/6 Top: Space Assassin ×2 · Bottom: Space Assassin ×1 · Bottom: Space Guardian ×1 | 1/6 Top: Space Guardian ×1 · Bottom: Space Assassin ×3 | 1/6 Top: Space Assassin ×1 · Bottom: Space Assassin ×2 · Bottom: Space Guardian ×1"
+          },
+          {
+            "wave": "5",
+            "type": "judgement",
+            "roster": "1/2 Top: Space Assassin ×2 · Top: Space Guardian ×1 · Bottom: Space Assassin ×3 | 1/2 Top: Space Assassin ×3 · Bottom: Space Assassin ×2 · Bottom: Space Guardian ×1"
+          },
+          {
+            "wave": "6",
+            "type": "normal",
+            "roster": "1/4 Top: Space Assassin ×3 · Top: Space Hunter ×1 · Bottom: Space Assassin ×4 · Bottom: Space Guardian ×1 | 1/4 Top: Space Assassin ×2 · Top: Space Hunter ×2 · Bottom: Space Assassin ×2 · Bottom: Space Guardian ×2 | 1/4 Top: Space Assassin ×4 · Top: Space Guardian ×1 · Bottom: Space Assassin ×3 · Bottom: Space Hunter ×1 | 1/4 Top: Space Assassin ×2 · Top: Space Guardian ×2 · Bottom: Space Assassin ×2 · Bottom: Space Hunter ×2"
+          },
+          {
+            "wave": "7",
+            "type": "normal",
+            "roster": "1/4 Top: Space Assassin ×3 · Top: Space Hunter ×2 · Bottom: Space Assassin ×3 · Bottom: Space Guardian ×1 | 1/4 Top: Space Assassin ×3 · Top: Space Guardian ×1 · Top: Space Hunter ×1 · Bottom: Space Assassin ×4 · Bottom: Space Hunter ×1 | 1/4 Top: Space Assassin ×3 · Top: Space Guardian ×1 · Bottom: Space Assassin ×3 · Bottom: Space Hunter ×2 | 1/4 Top: Space Assassin ×4 · Top: Space Hunter ×1 · Bottom: Space Assassin ×3 · Bottom: Space Guardian ×1 · Bottom: Space Hunter ×1"
+          },
+          {
+            "wave": "8",
+            "type": "normal",
+            "roster": "1/4 Top: Space Assassin ×3 · Top: Space Knight ×1 · Bottom: Space Assassin ×3 · Bottom: Space Hunter ×2 | 1/4 Top: Space Assassin ×4 · Top: Space Guardian ×2 · Bottom: Space Assassin ×3 · Bottom: Space Hunter ×2 · Bottom: Space Knight ×1 | 1/4 Top: Space Assassin ×3 · Top: Space Hunter ×2 · Bottom: Space Assassin ×3 · Bottom: Space Knight ×1 | 1/4 Top: Space Assassin ×3 · Top: Space Hunter ×2 · Top: Space Knight ×1 · Bottom: Space Assassin ×4 · Bottom: Space Guardian ×2"
+          },
+          {
+            "wave": "9",
+            "type": "normal",
+            "roster": "1/4 Top: Space Assassin ×3 · Top: Space Guardian ×1 · Top: Space Knight ×1 · Bottom: Space Assassin ×4 · Bottom: Space Hunter ×2 | 1/4 Top: Space Assassin ×2 · Top: Space Knight ×2 · Bottom: Space Assassin ×3 · Bottom: Space Guardian ×1 · Bottom: Space Hunter ×2 | 1/4 Top: Space Assassin ×4 · Top: Space Hunter ×2 · Bottom: Space Assassin ×3 · Bottom: Space Guardian ×1 · Bottom: Space Knight ×1 | 1/4 Top: Space Assassin ×3 · Top: Space Guardian ×1 · Top: Space Hunter ×2 · Bottom: Space Assassin ×2 · Bottom: Space Knight ×2"
+          },
+          {
+            "wave": "10",
+            "type": "boss",
+            "roster": "Top: Twin Star Lords ×1 · Bottom: Twin Star Lords ×1"
+          },
+          {
+            "wave": "11",
+            "type": "normal",
+            "roster": "1/4 Top: Space Assassin ×2 · Top: Space Cavalry ×1 · Bottom: Space Assassin ×2 · Bottom: Space Hunter ×1 · Bottom: Space Knight ×1 | 1/4 Top: Space Assassin ×2 · Top: Space Cavalry ×1 · Top: Space Guardian ×1 · Bottom: Space Assassin ×3 · Bottom: Space Hunter ×2 | 1/4 Top: Space Assassin ×2 · Top: Space Hunter ×1 · Top: Space Knight ×1 · Bottom: Space Assassin ×2 · Bottom: Space Cavalry ×1 | 1/4 Top: Space Assassin ×3 · Top: Space Hunter ×2 · Bottom: Space Assassin ×2 · Bottom: Space Cavalry ×1 · Bottom: Space Guardian ×1"
+          },
+          {
+            "wave": "12",
+            "type": "normal",
+            "roster": "1/4 Top: Space Assassin ×2 · Top: Space Cavalry ×1 · Top: Space Knight ×1 · Bottom: Space Assassin ×2 · Bottom: Space Guardian ×1 · Bottom: Space Hunter ×2 | 1/4 Top: Space Assassin ×3 · Top: Space Cavalry ×1 · Top: Space Guardian ×1 · Bottom: Space Assassin ×2 · Bottom: Space Hunter ×2 · Bottom: Space Knight ×1 | 1/4 Top: Space Assassin ×2 · Top: Space Guardian ×1 · Top: Space Hunter ×2 · Bottom: Space Assassin ×2 · Bottom: Space Cavalry ×1 · Bottom: Space Knight ×1 | 1/4 Top: Space Assassin ×2 · Top: Space Hunter ×2 · Top: Space Knight ×1 · Bottom: Space Assassin ×3 · Bottom: Space Cavalry ×1 · Bottom: Space Guardian ×1"
+          },
+          {
+            "wave": "13",
+            "type": "normal",
+            "roster": "1/4 Top: Space Assassin ×3 · Top: Space Guardian ×1 · Top: Space Hunter ×1 · Top: Space Wizard ×1 · Bottom: Space Assassin ×4 · Bottom: Space Hunter ×2 · Bottom: Space Knight ×1 | 1/4 Top: Space Assassin ×2 · Top: Space Hunter ×2 · Top: Space Wizard ×1 · Bottom: Space Assassin ×3 · Bottom: Space Cavalry ×1 · Bottom: Space Guardian ×1 · Bottom: Space Knight ×1 | 1/4 Top: Space Assassin ×4 · Top: Space Hunter ×2 · Top: Space Knight ×1 · Bottom: Space Assassin ×3 · Bottom: Space Guardian ×1 · Bottom: Space Hunter ×1 · Bottom: Space Wizard ×1 | 1/4 Top: Space Assassin ×3 · Top: Space Cavalry ×1 · Top: Space Guardian ×1 · Top: Space Knight ×1 · Bottom: Space Assassin ×2 · Bottom: Space Hunter ×2 · Bottom: Space Wizard ×1"
+          },
+          {
+            "wave": "14",
+            "type": "normal",
+            "roster": "1/4 Top: Space Assassin ×3 · Top: Space Guardian ×1 · Top: Space Wizard ×1 · Bottom: Space Cavalry ×1 · Bottom: Space Hunter ×2 | 1/4 Top: Space Assassin ×3 · Top: Space Hunter ×2 · Top: Space Wizard ×1 · Bottom: Space Assassin ×4 · Bottom: Space Cavalry ×1 · Bottom: Space Guardian ×1 · Bottom: Space Knight ×1 | 1/4 Top: Space Cavalry ×1 · Top: Space Hunter ×2 · Bottom: Space Assassin ×3 · Bottom: Space Guardian ×1 · Bottom: Space Wizard ×1 | 1/4 Top: Space Assassin ×4 · Top: Space Cavalry ×1 · Top: Space Guardian ×1 · Top: Space Knight ×1 · Bottom: Space Assassin ×3 · Bottom: Space Hunter ×2 · Bottom: Space Wizard ×1"
+          },
+          {
+            "wave": "15",
+            "type": "judgement",
+            "roster": "1/2 Top: Space Assassin ×2 · Top: Space Guardian ×1 · Top: Space Hunter ×1 · Bottom: Space Assassin ×2 · Bottom: Space Cavalry ×1 · Bottom: Space Guardian ×1 | 1/2 Top: Space Assassin ×2 · Top: Space Cavalry ×1 · Top: Space Guardian ×1 · Bottom: Space Assassin ×2 · Bottom: Space Guardian ×1 · Bottom: Space Hunter ×1"
+          },
+          {
+            "wave": "16",
+            "type": "normal",
+            "roster": "1/4 Top: Crescent Raider ×1 · Top: Space Assassin ×3 · Bottom: Space Assassin ×4 · Bottom: Space Guardian ×1 · Bottom: Space Hunter ×2 · Bottom: Space Knight ×1 | 1/4 Top: Crescent Raider ×1 · Top: Space Guardian ×1 · Bottom: Space Assassin ×3 · Bottom: Space Hunter ×1 · Bottom: Space Wizard ×1 | 1/4 Top: Space Assassin ×4 · Top: Space Guardian ×1 · Top: Space Hunter ×2 · Top: Space Knight ×1 · Bottom: Crescent Raider ×1 · Bottom: Space Assassin ×3 | 1/4 Top: Space Assassin ×3 · Top: Space Hunter ×1 · Top: Space Wizard ×1 · Bottom: Crescent Raider ×1 · Bottom: Space Guardian ×1"
+          },
+          {
+            "wave": "17",
+            "type": "normal",
+            "roster": "1/4 Top: Crescent Raider ×1 · Top: Space Assassin ×2 · Top: Space Guardian ×1 · Bottom: Space Hunter ×2 · Bottom: Space Wizard ×1 | 1/4 Top: Crescent Raider ×1 · Top: Space Assassin ×2 · Top: Space Hunter ×2 · Bottom: Space Assassin ×3 · Bottom: Space Cavalry ×1 · Bottom: Space Guardian ×1 · Bottom: Space Hunter ×1 · Bottom: Space Knight ×1 | 1/4 Top: Space Hunter ×2 · Top: Space Wizard ×1 · Bottom: Crescent Raider ×1 · Bottom: Space Assassin ×2 · Bottom: Space Guardian ×1 | 1/4 Top: Space Assassin ×3 · Top: Space Cavalry ×1 · Top: Space Guardian ×1 · Top: Space Hunter ×1 · Top: Space Knight ×1 · Bottom: Crescent Raider ×1 · Bottom: Space Assassin ×2 · Bottom: Space Hunter ×2"
+          },
+          {
+            "wave": "18",
+            "type": "normal",
+            "roster": "1/4 Top: Crystal Guard ×1 · Top: Space Assassin ×4 · Top: Space Hunter ×1 · Bottom: Space Guardian ×1 · Bottom: Space Hunter ×2 · Bottom: Space Wizard ×1 | 1/4 Top: Crystal Guard ×1 · Top: Space Hunter ×2 · Bottom: Crescent Raider ×1 · Bottom: Space Assassin ×2 · Bottom: Space Knight ×1 | 1/4 Top: Space Guardian ×1 · Top: Space Hunter ×2 · Top: Space Wizard ×1 · Bottom: Crystal Guard ×1 · Bottom: Space Assassin ×4 · Bottom: Space Hunter ×1 | 1/4 Top: Crescent Raider ×1 · Top: Space Assassin ×2 · Top: Space Knight ×1 · Bottom: Crystal Guard ×1 · Bottom: Space Hunter ×2"
+          },
+          {
+            "wave": "19",
+            "type": "normal",
+            "roster": "1/4 Top: Crystal Guard ×1 · Top: Space Assassin ×2 · Top: Space Wizard ×1 · Bottom: Crescent Raider ×1 · Bottom: Space Guardian ×1 · Bottom: Space Hunter ×1 | 1/4 Top: Crystal Guard ×1 · Top: Space Assassin ×2 · Top: Space Cavalry ×1 · Bottom: Space Hunter ×1 · Bottom: Space Knight ×1 · Bottom: Space Wizard ×1 | 1/4 Top: Crescent Raider ×1 · Top: Space Guardian ×1 · Top: Space Hunter ×1 · Bottom: Crystal Guard ×1 · Bottom: Space Assassin ×2 · Bottom: Space Wizard ×1 | 1/4 Top: Space Hunter ×1 · Top: Space Knight ×1 · Top: Space Wizard ×1 · Bottom: Crystal Guard ×1 · Bottom: Space Assassin ×2 · Bottom: Space Cavalry ×1"
+          },
+          {
+            "wave": "20",
+            "type": "boss",
+            "roster": "Center: Star Judge ×1"
+          }
+        ],
+        "hard": [
+          {
+            "wave": "1–2",
+            "type": "normal",
+            "roster": "Same as Easy Waves 1–2"
+          },
+          {
+            "wave": "3",
+            "type": "normal",
+            "roster": "1/2 Top: Space Assassin ×2 · Top: Space Guardian ×1 | 1/2 Bottom: Space Assassin ×2 · Bottom: Space Guardian ×1"
+          },
+          {
+            "wave": "4",
+            "type": "normal",
+            "roster": "1/6 Top: Space Assassin ×2 · Top: Space Guardian ×1 · Bottom: Space Assassin ×2 | 1/6 Top: Space Assassin ×4 · Bottom: Space Assassin ×1 · Bottom: Space Guardian ×1 | 1/6 Top: Space Guardian ×1 · Bottom: Space Assassin ×4 | 1/6 Top: Space Assassin ×2 · Bottom: Space Assassin ×2 · Bottom: Space Guardian ×1 | 1/6 Top: Space Assassin ×1 · Top: Space Guardian ×1 · Bottom: Space Assassin ×4 | 1/6 Top: Space Assassin ×4 · Bottom: Space Guardian ×1"
+          },
+          {
+            "wave": "5",
+            "type": "judgement",
+            "roster": "1/2 Top: Space Assassin ×3 · Top: Space Guardian ×1 · Bottom: Space Assassin ×4 | 1/2 Top: Space Assassin ×4 · Bottom: Space Assassin ×3 · Bottom: Space Guardian ×1"
+          },
+          {
+            "wave": "6",
+            "type": "normal",
+            "roster": "1/4 Top: Space Assassin ×4 · Top: Space Hunter ×1 · Bottom: Space Assassin ×5 · Bottom: Space Guardian ×1 | 1/4 Top: Space Assassin ×3 · Top: Space Hunter ×2 · Bottom: Space Assassin ×3 · Bottom: Space Guardian ×2 | 1/4 Top: Space Assassin ×5 · Top: Space Guardian ×1 · Bottom: Space Assassin ×4 · Bottom: Space Hunter ×1 | 1/4 Top: Space Assassin ×3 · Top: Space Guardian ×2 · Bottom: Space Assassin ×3 · Bottom: Space Hunter ×2"
+          },
+          {
+            "wave": "7",
+            "type": "normal",
+            "roster": "1/4 Top: Space Assassin ×4 · Top: Space Hunter ×2 · Bottom: Space Assassin ×5 · Bottom: Space Guardian ×1 | 1/4 Top: Space Assassin ×4 · Top: Space Guardian ×1 · Top: Space Hunter ×1 · Bottom: Space Assassin ×5 · Bottom: Space Hunter ×1 | 1/4 Top: Space Assassin ×5 · Top: Space Guardian ×1 · Bottom: Space Assassin ×4 · Bottom: Space Hunter ×2 | 1/4 Top: Space Assassin ×5 · Top: Space Hunter ×1 · Bottom: Space Assassin ×4 · Bottom: Space Guardian ×1 · Bottom: Space Hunter ×1"
+          },
+          {
+            "wave": "8",
+            "type": "normal",
+            "roster": "1/4 Top: Space Assassin ×4 · Top: Space Knight ×1 · Bottom: Space Assassin ×4 · Bottom: Space Hunter ×2 | 1/4 Top: Space Assassin ×5 · Top: Space Guardian ×2 · Bottom: Space Assassin ×4 · Bottom: Space Hunter ×2 · Bottom: Space Knight ×1 | 1/4 Top: Space Assassin ×4 · Top: Space Hunter ×2 · Bottom: Space Assassin ×4 · Bottom: Space Knight ×1 | 1/4 Top: Space Assassin ×4 · Top: Space Hunter ×2 · Top: Space Knight ×1 · Bottom: Space Assassin ×5 · Bottom: Space Guardian ×2"
+          },
+          {
+            "wave": "9",
+            "type": "normal",
+            "roster": "1/4 Top: Space Assassin ×4 · Top: Space Guardian ×1 · Top: Space Knight ×1 · Bottom: Space Assassin ×5 · Bottom: Space Hunter ×2 | 1/4 Top: Space Assassin ×3 · Top: Space Knight ×2 · Bottom: Space Assassin ×4 · Bottom: Space Guardian ×1 · Bottom: Space Hunter ×2 | 1/4 Top: Space Assassin ×5 · Top: Space Hunter ×2 · Bottom: Space Assassin ×4 · Bottom: Space Guardian ×1 · Bottom: Space Knight ×1 | 1/4 Top: Space Assassin ×4 · Top: Space Guardian ×1 · Top: Space Hunter ×2 · Bottom: Space Assassin ×3 · Bottom: Space Knight ×2"
+          },
+          {
+            "wave": "10",
+            "type": "boss",
+            "roster": "Top: Twin Star Lords ×1 · Bottom: Twin Star Lords ×1"
+          },
+          {
+            "wave": "11",
+            "type": "normal",
+            "roster": "1/4 Top: Space Assassin ×3 · Top: Space Cavalry ×1 · Bottom: Space Assassin ×3 · Bottom: Space Hunter ×1 · Bottom: Space Knight ×1 | 1/4 Top: Space Assassin ×3 · Top: Space Cavalry ×1 · Top: Space Guardian ×1 · Bottom: Space Assassin ×4 · Bottom: Space Hunter ×2 | 1/4 Top: Space Assassin ×3 · Top: Space Hunter ×1 · Top: Space Knight ×1 · Bottom: Space Assassin ×3 · Bottom: Space Cavalry ×1 | 1/4 Top: Space Assassin ×4 · Top: Space Hunter ×2 · Bottom: Space Assassin ×3 · Bottom: Space Cavalry ×1 · Bottom: Space Guardian ×1"
+          },
+          {
+            "wave": "12",
+            "type": "normal",
+            "roster": "1/4 Top: Space Assassin ×3 · Top: Space Cavalry ×1 · Top: Space Knight ×1 · Bottom: Space Assassin ×3 · Bottom: Space Guardian ×1 · Bottom: Space Hunter ×2 | 1/4 Top: Space Assassin ×4 · Top: Space Cavalry ×1 · Top: Space Guardian ×1 · Bottom: Space Assassin ×3 · Bottom: Space Hunter ×2 · Bottom: Space Knight ×1 | 1/4 Top: Space Assassin ×3 · Top: Space Guardian ×1 · Top: Space Hunter ×2 · Bottom: Space Assassin ×3 · Bottom: Space Cavalry ×1 · Bottom: Space Knight ×1 | 1/4 Top: Space Assassin ×3 · Top: Space Hunter ×2 · Top: Space Knight ×1 · Bottom: Space Assassin ×4 · Bottom: Space Cavalry ×1 · Bottom: Space Guardian ×1"
+          },
+          {
+            "wave": "13",
+            "type": "normal",
+            "roster": "1/4 Top: Space Assassin ×4 · Top: Space Guardian ×1 · Top: Space Hunter ×1 · Top: Space Wizard ×1 · Bottom: Space Assassin ×5 · Bottom: Space Hunter ×2 · Bottom: Space Knight ×1 | 1/4 Top: Space Assassin ×3 · Top: Space Hunter ×2 · Top: Space Wizard ×1 · Bottom: Space Assassin ×4 · Bottom: Space Cavalry ×1 · Bottom: Space Guardian ×1 · Bottom: Space Knight ×1 | 1/4 Top: Space Assassin ×5 · Top: Space Hunter ×2 · Top: Space Knight ×1 · Bottom: Space Assassin ×4 · Bottom: Space Guardian ×1 · Bottom: Space Hunter ×1 · Bottom: Space Wizard ×1 | 1/4 Top: Space Assassin ×4 · Top: Space Cavalry ×1 · Top: Space Guardian ×1 · Top: Space Knight ×1 · Bottom: Space Assassin ×3 · Bottom: Space Hunter ×2 · Bottom: Space Wizard ×1"
+          },
+          {
+            "wave": "14",
+            "type": "normal",
+            "roster": "1/2 Top: Space Assassin ×4 · Top: Space Guardian ×1 · Top: Space Hunter ×1 · Top: Space Wizard ×1 · Bottom: Space Assassin ×1 · Bottom: Space Cavalry ×1 · Bottom: Space Hunter ×3 | 1/2 Top: Space Assassin ×1 · Top: Space Cavalry ×1 · Top: Space Hunter ×3 · Bottom: Space Assassin ×4 · Bottom: Space Guardian ×1 · Bottom: Space Hunter ×1 · Bottom: Space Wizard ×1"
+          },
+          {
+            "wave": "15",
+            "type": "judgement",
+            "roster": "1/2 Top: Space Assassin ×4 · Top: Space Guardian ×1 · Top: Space Hunter ×1 · Bottom: Space Assassin ×3 · Bottom: Space Cavalry ×1 · Bottom: Space Guardian ×1 | 1/2 Top: Space Assassin ×3 · Top: Space Cavalry ×1 · Top: Space Guardian ×1 · Bottom: Space Assassin ×4 · Bottom: Space Guardian ×1 · Bottom: Space Hunter ×1"
+          },
+          {
+            "wave": "16",
+            "type": "normal",
+            "roster": "1/4 Top: Crescent Raider ×1 · Top: Space Assassin ×4 · Bottom: Space Assassin ×5 · Bottom: Space Guardian ×1 · Bottom: Space Hunter ×2 · Bottom: Space Knight ×1 | 1/4 Top: Crescent Raider ×1 · Top: Space Assassin ×1 · Top: Space Guardian ×1 · Bottom: Space Assassin ×4 · Bottom: Space Hunter ×1 · Bottom: Space Wizard ×1 | 1/4 Top: Space Assassin ×5 · Top: Space Guardian ×1 · Top: Space Hunter ×2 · Top: Space Knight ×1 · Bottom: Crescent Raider ×1 · Bottom: Space Assassin ×4 | 1/4 Top: Space Assassin ×4 · Top: Space Hunter ×1 · Top: Space Wizard ×1 · Bottom: Crescent Raider ×1 · Bottom: Space Assassin ×1 · Bottom: Space Guardian ×1"
+          },
+          {
+            "wave": "17",
+            "type": "normal",
+            "roster": "1/4 Top: Crescent Raider ×1 · Top: Space Assassin ×3 · Top: Space Guardian ×1 · Bottom: Space Assassin ×1 · Bottom: Space Hunter ×2 · Bottom: Space Wizard ×1 | 1/4 Top: Crescent Raider ×1 · Top: Space Assassin ×3 · Top: Space Hunter ×2 · Bottom: Space Assassin ×4 · Bottom: Space Cavalry ×1 · Bottom: Space Guardian ×1 · Bottom: Space Hunter ×1 · Bottom: Space Knight ×1 | 1/4 Top: Space Assassin ×1 · Top: Space Hunter ×2 · Top: Space Wizard ×1 · Bottom: Crescent Raider ×1 · Bottom: Space Assassin ×3 · Bottom: Space Guardian ×1 | 1/4 Top: Space Assassin ×4 · Top: Space Cavalry ×1 · Top: Space Guardian ×1 · Top: Space Hunter ×1 · Top: Space Knight ×1 · Bottom: Crescent Raider ×1 · Bottom: Space Assassin ×3 · Bottom: Space Hunter ×2"
+          },
+          {
+            "wave": "18",
+            "type": "normal",
+            "roster": "1/2 Top: Crystal Guard ×1 · Top: Space Assassin ×5 · Top: Space Hunter ×2 · Bottom: Space Assassin ×1 · Bottom: Space Guardian ×1 · Bottom: Space Hunter ×3 · Bottom: Space Wizard ×1 | 1/2 Top: Space Assassin ×1 · Top: Space Guardian ×1 · Top: Space Hunter ×3 · Top: Space Wizard ×1 · Bottom: Crystal Guard ×1 · Bottom: Space Assassin ×5 · Bottom: Space Hunter ×2"
+          },
+          {
+            "wave": "19",
+            "type": "normal",
+            "roster": "1/4 Top: Crystal Guard ×1 · Top: Space Assassin ×3 · Top: Space Wizard ×1 · Bottom: Crescent Raider ×1 · Bottom: Space Assassin ×1 · Bottom: Space Guardian ×1 · Bottom: Space Hunter ×1 | 1/4 Top: Crystal Guard ×1 · Top: Space Assassin ×3 · Top: Space Cavalry ×1 · Bottom: Space Assassin ×1 · Bottom: Space Hunter ×1 · Bottom: Space Knight ×1 · Bottom: Space Wizard ×1 | 1/4 Top: Crescent Raider ×1 · Top: Space Assassin ×1 · Top: Space Guardian ×1 · Top: Space Hunter ×1 · Bottom: Crystal Guard ×1 · Bottom: Space Assassin ×3 · Bottom: Space Wizard ×1 | 1/4 Top: Space Assassin ×1 · Top: Space Hunter ×1 · Top: Space Knight ×1 · Top: Space Wizard ×1 · Bottom: Crystal Guard ×1 · Bottom: Space Assassin ×3 · Bottom: Space Cavalry ×1"
+          },
+          {
+            "wave": "20",
+            "type": "boss",
+            "roster": "Center: Star Judge ×1"
+          },
+          {
+            "wave": "21",
+            "type": "normal",
+            "roster": "1/4 Top: Space Knight ×1 · Top: Starlight Paladin ×1 · Bottom: Space Assassin ×2 · Bottom: Space Hunter ×2 · Bottom: Space Wizard ×1 | 1/4 Top: Space Assassin ×3 · Top: Starlight Paladin ×1 · Bottom: Crescent Raider ×1 · Bottom: Space Hunter ×2 | 1/4 Top: Space Assassin ×2 · Top: Space Hunter ×2 · Top: Space Wizard ×1 · Bottom: Space Knight ×1 · Bottom: Starlight Paladin ×1 | 1/4 Top: Crescent Raider ×1 · Top: Space Hunter ×2 · Bottom: Space Assassin ×3 · Bottom: Starlight Paladin ×1"
+          },
+          {
+            "wave": "22",
+            "type": "normal",
+            "roster": "1/4 Top: Space Assassin ×2 · Top: Space Guardian ×1 · Top: Starlight Paladin ×1 · Bottom: Crystal Guard ×1 · Bottom: Space Hunter ×2 | 1/4 Top: Space Hunter ×2 · Top: Starlight Paladin ×1 · Bottom: Space Assassin ×2 · Bottom: Space Cavalry ×1 · Bottom: Space Wizard ×1 | 1/4 Top: Crystal Guard ×1 · Top: Space Hunter ×2 · Bottom: Space Assassin ×2 · Bottom: Space Guardian ×1 · Bottom: Starlight Paladin ×1 | 1/4 Top: Space Assassin ×2 · Top: Space Cavalry ×1 · Top: Space Wizard ×1 · Bottom: Space Hunter ×2 · Bottom: Starlight Paladin ×1"
+          },
+          {
+            "wave": "23",
+            "type": "normal",
+            "roster": "1/4 Top: Crescent Raider ×1 · Top: Starlight Paladin ×1 · Bottom: Space Assassin ×3 · Bottom: Space Hunter ×2 · Bottom: Space Wizard ×1 | 1/4 Top: Crystal Guard ×1 · Top: Starlight Paladin ×1 · Bottom: Crescent Raider ×1 · Bottom: Space Assassin ×3 · Bottom: Space Hunter ×1 | 1/4 Top: Space Assassin ×3 · Top: Space Hunter ×2 · Top: Space Wizard ×1 · Bottom: Crescent Raider ×1 · Bottom: Starlight Paladin ×1 | 1/4 Top: Crescent Raider ×1 · Top: Space Assassin ×3 · Top: Space Hunter ×1 · Bottom: Crystal Guard ×1 · Bottom: Starlight Paladin ×1"
+          },
+          {
+            "wave": "24",
+            "type": "normal",
+            "roster": "1/4 Top: Space Assassin ×2 · Top: Space Guardian ×1 · Top: Space Hunter ×1 · Top: Space Knight ×1 · Top: Star Priestess ×1 · Bottom: Space Assassin ×2 · Bottom: Space Hunter ×1 · Bottom: Space Wizard ×1 · Bottom: Starlight Paladin ×1 | 1/4 Top: Space Assassin ×3 · Top: Space Cavalry ×1 · Top: Space Hunter ×1 · Top: Star Priestess ×1 · Bottom: Space Assassin ×3 · Bottom: Space Guardian ×1 · Bottom: Space Hunter ×2 · Bottom: Starlight Paladin ×1 | 1/4 Top: Space Assassin ×2 · Top: Space Hunter ×1 · Top: Space Wizard ×1 · Top: Starlight Paladin ×1 · Bottom: Space Assassin ×2 · Bottom: Space Guardian ×1 · Bottom: Space Hunter ×1 · Bottom: Space Knight ×1 · Bottom: Star Priestess ×1 | 1/4 Top: Space Assassin ×3 · Top: Space Guardian ×1 · Top: Space Hunter ×2 · Top: Starlight Paladin ×1 · Bottom: Space Assassin ×3 · Bottom: Space Cavalry ×1 · Bottom: Space Hunter ×1 · Bottom: Star Priestess ×1"
+          },
+          {
+            "wave": "25",
+            "type": "judgement",
+            "roster": "1/4 Top: Space Hunter ×1 · Top: Star Priestess ×1 · Bottom: Space Assassin ×3 · Bottom: Space Guardian ×1 · Bottom: Starlight Paladin ×1 | 1/4 Top: Crystal Guard ×1 · Top: Star Priestess ×1 · Bottom: Space Assassin ×3 · Bottom: Starlight Paladin ×1 | 1/4 Top: Space Assassin ×3 · Top: Space Guardian ×1 · Top: Starlight Paladin ×1 · Bottom: Space Hunter ×1 · Bottom: Star Priestess ×1 | 1/4 Top: Space Assassin ×3 · Top: Starlight Paladin ×1 · Bottom: Crystal Guard ×1 · Bottom: Star Priestess ×1"
+          },
+          {
+            "wave": "26",
+            "type": "normal",
+            "roster": "1/4 Top: Crescent Raider ×1 · Top: Space Assassin ×2 · Top: Space Cavalry ×1 · Top: Space Hunter ×2 · Top: Star Priestess ×1 · Bottom: Crystal Guard ×1 · Bottom: Space Assassin ×2 · Bottom: Space Hunter ×1 · Bottom: Space Knight ×1 · Bottom: Starlight Paladin ×1 | 1/4 Top: Space Assassin ×2 · Top: Space Hunter ×2 · Top: Space Knight ×1 · Top: Space Wizard ×1 · Top: Star Priestess ×1 · Bottom: Crescent Raider ×1 · Bottom: Space Assassin ×3 · Bottom: Space Cavalry ×1 · Bottom: Space Hunter ×1 · Bottom: Starlight Paladin ×1 | 1/4 Top: Crystal Guard ×1 · Top: Space Assassin ×2 · Top: Space Hunter ×1 · Top: Space Knight ×1 · Top: Starlight Paladin ×1 · Bottom: Crescent Raider ×1 · Bottom: Space Assassin ×2 · Bottom: Space Cavalry ×1 · Bottom: Space Hunter ×2 · Bottom: Star Priestess ×1 | 1/4 Top: Crescent Raider ×1 · Top: Space Assassin ×3 · Top: Space Cavalry ×1 · Top: Space Hunter ×1 · Top: Starlight Paladin ×1 · Bottom: Space Assassin ×2 · Bottom: Space Hunter ×2 · Bottom: Space Knight ×1 · Bottom: Space Wizard ×1 · Bottom: Star Priestess ×1"
+          },
+          {
+            "wave": "27",
+            "type": "normal",
+            "roster": "1/4 Top: Crystal Guard ×1 · Top: Space Assassin ×3 · Top: Space Hunter ×2 · Top: Star Priestess ×1 · Bottom: Crescent Raider ×1 · Bottom: Space Assassin ×2 · Bottom: Space Cavalry ×1 · Bottom: Space Wizard ×1 · Bottom: Starlight Paladin ×1 | 1/4 Top: Crescent Raider ×1 · Top: Space Assassin ×2 · Top: Space Hunter ×2 · Top: Space Wizard ×1 · Top: Star Priestess ×1 · Bottom: Crystal Guard ×1 · Bottom: Space Assassin ×2 · Bottom: Space Cavalry ×1 · Bottom: Space Hunter ×1 · Bottom: Starlight Paladin ×1 | 1/4 Top: Crescent Raider ×1 · Top: Space Assassin ×2 · Top: Space Cavalry ×1 · Top: Space Wizard ×1 · Top: Starlight Paladin ×1 · Bottom: Crystal Guard ×1 · Bottom: Space Assassin ×3 · Bottom: Space Hunter ×2 · Bottom: Star Priestess ×1 | 1/4 Top: Crystal Guard ×1 · Top: Space Assassin ×2 · Top: Space Cavalry ×1 · Top: Space Hunter ×1 · Top: Starlight Paladin ×1 · Bottom: Crescent Raider ×1 · Bottom: Space Assassin ×2 · Bottom: Space Hunter ×2 · Bottom: Space Wizard ×1 · Bottom: Star Priestess ×1"
+          },
+          {
+            "wave": "28",
+            "type": "normal",
+            "roster": "1/4 Top: Crescent Raider ×1 · Top: Crystal Guard ×1 · Top: Space Assassin ×2 · Top: Star Priestess ×1 · Bottom: Space Hunter ×2 · Bottom: Space Knight ×1 · Bottom: Space Wizard ×1 · Bottom: Starlight Paladin ×1 | 1/4 Top: Space Assassin ×3 · Top: Space Cavalry ×1 · Top: Space Hunter ×2 · Top: Space Wizard ×1 · Top: Star Priestess ×1 · Bottom: Crescent Raider ×1 · Bottom: Crystal Guard ×1 · Bottom: Space Assassin ×2 · Bottom: Space Knight ×1 · Bottom: Starlight Paladin ×1 | 1/4 Top: Space Hunter ×2 · Top: Space Knight ×1 · Top: Space Wizard ×1 · Top: Starlight Paladin ×1 · Bottom: Crescent Raider ×1 · Bottom: Crystal Guard ×1 · Bottom: Space Assassin ×2 · Bottom: Star Priestess ×1 | 1/4 Top: Crescent Raider ×1 · Top: Crystal Guard ×1 · Top: Space Assassin ×2 · Top: Space Knight ×1 · Top: Starlight Paladin ×1 · Bottom: Space Assassin ×3 · Bottom: Space Cavalry ×1 · Bottom: Space Hunter ×2 · Bottom: Space Wizard ×1 · Bottom: Star Priestess ×1"
+          },
+          {
+            "wave": "29",
+            "type": "normal",
+            "roster": "1/4 Top: Crescent Raider ×1 · Top: Crystal Guard ×1 · Top: Space Assassin ×2 · Top: Space Hunter ×1 · Top: Star Priestess ×1 · Bottom: Space Assassin ×2 · Bottom: Space Cavalry ×1 · Bottom: Space Hunter ×1 · Bottom: Space Wizard ×1 · Bottom: Starlight Paladin ×1 | 1/4 Top: Space Hunter ×2 · Top: Star Priestess ×1 · Top: Starlight Paladin ×1 · Bottom: Crescent Raider ×1 · Bottom: Crystal Guard ×1 · Bottom: Space Assassin ×2 · Bottom: Space Wizard ×1 | 1/4 Top: Space Assassin ×2 · Top: Space Cavalry ×1 · Top: Space Hunter ×1 · Top: Space Wizard ×1 · Top: Starlight Paladin ×1 · Bottom: Crescent Raider ×1 · Bottom: Crystal Guard ×1 · Bottom: Space Assassin ×2 · Bottom: Space Hunter ×1 · Bottom: Star Priestess ×1 | 1/4 Top: Crescent Raider ×1 · Top: Crystal Guard ×1 · Top: Space Assassin ×2 · Top: Space Wizard ×1 · Bottom: Space Hunter ×2 · Bottom: Star Priestess ×1 · Bottom: Starlight Paladin ×1"
+          },
+          {
+            "wave": "30",
+            "type": "boss",
+            "roster": "Center: Cosmic Sovereign ×1"
+          }
+        ]
+      }
+    }
+  ]
+}

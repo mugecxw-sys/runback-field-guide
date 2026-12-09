@@ -1,0 +1,685 @@
+.builds {
+  --ink: #e2ddd2;
+  --soft: #a8a397;
+  --accent: #d6a84a;
+  --title: #f2dfae;
+  --good: #6ec98b;
+  --warn: #e56b55;
+  --rec: #b392eb;
+  --stroke: #3a3b3a;
+  --edge-strong: #6b5a35;
+  --surface: #181b20;
+  --inset: #111316;
+  --over: #1f232a;
+  --display: 'Bahnschrift', 'Arial Narrow', 'Roboto Condensed', system-ui, sans-serif;
+  display: grid;
+  gap: 16px;
+  min-width: 0;
+  color: var(--ink);
+  container: slotbound-builds / inline-size;
+}
+
+:global(html[data-theme='day']) .builds,
+:global([data-theme='day']) .builds {
+  --ink: #2b2924;
+  --soft: #5f5a4e;
+  --accent: #7d5a12;
+  --title: #33260f;
+  --good: #1f6e3f;
+  --warn: #b33724;
+  --rec: #5f3ca3;
+  --stroke: #cfc5b0;
+  --edge-strong: #a88b4e;
+  --surface: #faf7f0;
+  --inset: #f1ebdd;
+  --over: #e8e0ce;
+}
+
+.builds a:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+.panel {
+  min-width: 0;
+  border: 1px solid var(--stroke);
+  background: var(--surface);
+  padding: 18px 20px 24px;
+}
+
+/* Header */
+.header {
+  padding-bottom: 16px;
+  border-bottom: 1px solid var(--stroke);
+}
+
+.eyebrowRow {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 10px;
+}
+
+.eyebrow {
+  margin: 0;
+  color: var(--accent);
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+.backLink {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  color: var(--accent);
+  font-size: 0.78rem;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.backLink:hover {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.header h1 {
+  margin: 0;
+  color: var(--title);
+  font: 700 clamp(1.6rem, 3.1vw, 2.2rem)/1.14 var(--display);
+}
+
+.published {
+  margin: 6px 0 0;
+  color: var(--soft);
+  font-size: 0.75rem;
+}
+
+.tldr {
+  margin-top: 14px;
+  border: 1px solid var(--edge-strong);
+  border-left: 4px solid var(--accent);
+  background: color-mix(in srgb, var(--accent) 8%, var(--inset));
+  padding: 12px 15px;
+  color: var(--ink);
+  font-size: 0.87rem;
+  line-height: 1.58;
+}
+
+.tldr strong {
+  color: var(--title);
+}
+
+.tocStrip {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+  margin-top: 14px;
+}
+
+.tocPill {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  border: 1px solid var(--stroke);
+  background: var(--inset);
+  padding: 5px 10px;
+  color: var(--ink);
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-decoration: none;
+  transition: border-color 120ms ease, background-color 120ms ease, color 120ms ease;
+}
+
+.tocPill:hover {
+  border-color: var(--accent);
+  background: var(--over);
+  color: var(--title);
+}
+
+.tocNum {
+  color: var(--accent);
+  font-weight: 700;
+}
+
+/* Section */
+.section {
+  margin-top: 26px;
+  padding-top: 18px;
+  border-top: 1px solid var(--stroke);
+  scroll-margin-top: 76px;
+}
+
+.sectionTitle {
+  margin: 0 0 12px;
+  color: var(--title);
+  font: 700 1.28rem/1.2 var(--display);
+}
+
+.sectionLead {
+  margin: -4px 0 14px;
+  color: var(--soft);
+  font-size: 0.85rem;
+  line-height: 1.55;
+}
+
+/* Triangle Pillars */
+.pillarGrid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 10px;
+}
+
+.pillarCard {
+  border: 1px solid var(--stroke);
+  background: var(--inset);
+  padding: 13px 14px;
+}
+
+.pillarTag {
+  display: inline-block;
+  color: var(--accent);
+  font-size: 0.66rem;
+  font-weight: 700;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+}
+
+.pillarCard h3 {
+  margin: 4px 0 0;
+  color: var(--ink);
+  font: 700 1rem/1.2 var(--display);
+}
+
+.pillarCard p {
+  margin: 6px 0 0;
+  color: var(--soft);
+  font-size: 0.79rem;
+  line-height: 1.5;
+}
+
+/* Archetype Build Panel */
+.archetypePanel {
+  border: 1px solid var(--edge-strong);
+  background: var(--inset);
+  padding: 16px 18px 20px;
+  scroll-margin-top: 76px;
+}
+
+.archetypePanel + .archetypePanel {
+  margin-top: 18px;
+}
+
+.archetypeTop {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid var(--stroke);
+}
+
+.tierPill {
+  display: inline-block;
+  border: 1px solid var(--edge-strong);
+  background: color-mix(in srgb, var(--accent) 14%, var(--surface));
+  color: var(--accent);
+  padding: 2px 8px;
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.archetypeTop h3 {
+  margin: 6px 0 0;
+  color: var(--title);
+  font: 700 1.32rem/1.18 var(--display);
+}
+
+.archetypeSubtitle {
+  margin: 4px 0 0;
+  color: var(--soft);
+  font-size: 0.82rem;
+}
+
+.factionChips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.factionChip {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  border: 1px solid var(--stroke);
+  background: var(--surface);
+  padding: 4px 9px;
+  color: var(--ink);
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.factionChip:hover {
+  border-color: var(--accent);
+}
+
+.factionChip img {
+  width: 18px;
+  height: 18px;
+  object-fit: contain;
+}
+
+.loopBox {
+  margin-top: 12px;
+  border-left: 3px solid var(--accent);
+  background: var(--surface);
+  padding: 10px 13px;
+  font-size: 0.84rem;
+  line-height: 1.54;
+  color: var(--ink);
+}
+
+.loopBox strong {
+  color: var(--title);
+}
+
+.subLabel {
+  margin: 16px 0 8px;
+  color: var(--accent);
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+/* Unit Roster Grid */
+.rosterGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 8px;
+}
+
+.unitRow {
+  display: grid;
+  grid-template-columns: 44px minmax(0, 1fr);
+  gap: 10px;
+  align-items: start;
+  border: 1px solid var(--stroke);
+  background: var(--surface);
+  padding: 10px 12px;
+  text-decoration: none;
+  color: inherit;
+  transition: border-color 120ms ease, background-color 120ms ease;
+}
+
+.unitRow:hover {
+  border-color: var(--accent);
+  background: var(--over);
+}
+
+.iconBox {
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  border: 1px solid var(--stroke);
+  background: var(--inset);
+}
+
+.iconBox img {
+  width: 36px;
+  height: 36px;
+  object-fit: contain;
+}
+
+.unitMeta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.66rem;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+}
+
+.unitRole {
+  color: var(--accent);
+}
+
+.unitGrade {
+  color: var(--soft);
+}
+
+.unitRow h4 {
+  margin: 3px 0 0;
+  color: var(--ink);
+  font: 700 0.92rem/1.22 var(--display);
+}
+
+.unitRow p {
+  margin: 4px 0 0;
+  color: var(--soft);
+  font-size: 0.76rem;
+  line-height: 1.44;
+}
+
+/* Core & Item Grid */
+.gearGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 8px;
+}
+
+.gearCard {
+  display: grid;
+  grid-template-columns: 40px minmax(0, 1fr);
+  gap: 10px;
+  align-items: start;
+  border: 1px solid var(--stroke);
+  background: var(--surface);
+  padding: 9px 11px;
+  text-decoration: none;
+  color: inherit;
+  transition: border-color 120ms ease, background-color 120ms ease;
+}
+
+.gearCard:hover {
+  border-color: var(--accent);
+  background: var(--over);
+}
+
+.gearIcon {
+  display: grid;
+  place-items: center;
+  width: 40px;
+  height: 40px;
+  border: 1px solid var(--stroke);
+  background: var(--inset);
+}
+
+.gearIcon img {
+  width: 32px;
+  height: 32px;
+  object-fit: contain;
+}
+
+.gearTag {
+  color: var(--rec);
+  font-size: 0.64rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.gearCard h4 {
+  margin: 2px 0 0;
+  color: var(--ink);
+  font: 700 0.88rem/1.2 var(--display);
+}
+
+.gearCard p {
+  margin: 3px 0 0;
+  color: var(--soft);
+  font-size: 0.74rem;
+  line-height: 1.42;
+}
+
+/* Imprint / Trait Strip */
+.priorityGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 8px;
+}
+
+.priorityBox {
+  border: 1px solid var(--stroke);
+  background: var(--surface);
+  padding: 10px 12px;
+}
+
+.priorityBox strong {
+  display: block;
+  color: var(--title);
+  font-size: 0.78rem;
+  font-weight: 700;
+}
+
+.priorityBox p {
+  margin: 4px 0 0;
+  color: var(--soft);
+  font-size: 0.77rem;
+  line-height: 1.48;
+}
+
+/* Tempo & Counterplay */
+.calloutGrid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+  margin-top: 14px;
+}
+
+.calloutGood {
+  border: 1px solid var(--stroke);
+  border-left: 4px solid var(--good);
+  background: color-mix(in srgb, var(--good) 8%, var(--surface));
+  padding: 11px 13px;
+  font-size: 0.8rem;
+  line-height: 1.5;
+  color: var(--ink);
+}
+
+.calloutGood strong {
+  color: var(--good);
+}
+
+.calloutWarn {
+  border: 1px solid var(--stroke);
+  border-left: 4px solid var(--warn);
+  background: color-mix(in srgb, var(--warn) 8%, var(--surface));
+  padding: 11px 13px;
+  font-size: 0.8rem;
+  line-height: 1.5;
+  color: var(--ink);
+}
+
+.calloutWarn strong {
+  color: var(--warn);
+}
+
+/* Variant Comps */
+.variantGrid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+}
+
+.variantCard {
+  border: 1px solid var(--stroke);
+  background: var(--inset);
+  padding: 14px 15px;
+}
+
+.variantCard h3 {
+  margin: 4px 0 0;
+  color: var(--title);
+  font: 700 1.06rem/1.22 var(--display);
+}
+
+.variantSkeleton {
+  margin: 6px 0 0;
+  color: var(--accent);
+  font-size: 0.78rem;
+  font-weight: 600;
+  line-height: 1.44;
+}
+
+.variantCard p:last-child {
+  margin: 6px 0 0;
+  color: var(--soft);
+  font-size: 0.8rem;
+  line-height: 1.5;
+}
+
+/* Factions Table */
+.tableWrap {
+  overflow-x: auto;
+  border: 1px solid var(--stroke);
+  background: var(--inset);
+}
+
+.tableWrap table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.8rem;
+  font-variant-numeric: tabular-nums;
+}
+
+.tableWrap th,
+.tableWrap td {
+  padding: 9px 11px;
+  text-align: left;
+  border-bottom: 1px solid var(--stroke);
+  line-height: 1.42;
+}
+
+.tableWrap tr:last-child td {
+  border-bottom: 0;
+}
+
+.tableWrap th {
+  background: var(--over);
+  color: var(--soft);
+  font-size: 0.71rem;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+}
+
+.factionCell {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: 700;
+  color: var(--ink);
+  text-decoration: none;
+}
+
+.factionCell:hover {
+  color: var(--title);
+}
+
+.factionCell img {
+  width: 22px;
+  height: 22px;
+  object-fit: contain;
+}
+
+.tierT0 {
+  color: var(--accent);
+  font-weight: 700;
+}
+
+.tierT1 {
+  color: var(--good);
+  font-weight: 700;
+}
+
+.tierT2 {
+  color: var(--soft);
+  font-weight: 700;
+}
+
+/* Imprint Tiers */
+.imprintGrid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+}
+
+.imprintCard {
+  border: 1px solid var(--stroke);
+  background: var(--inset);
+  padding: 13px 14px;
+}
+
+.imprintCard h3 {
+  margin: 0;
+  color: var(--title);
+  font: 700 0.98rem/1.2 var(--display);
+}
+
+.imprintCard p {
+  margin: 6px 0 0;
+  color: var(--soft);
+  font-size: 0.79rem;
+  line-height: 1.52;
+}
+
+/* Related Links */
+.relatedStrip {
+  margin-top: 24px;
+  padding-top: 14px;
+  border-top: 1px solid var(--stroke);
+}
+
+.relatedStrip h2 {
+  margin: 0 0 10px;
+  color: var(--soft);
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.relatedLinks {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.relatedLinks a {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  border: 1px solid var(--stroke);
+  background: var(--inset);
+  padding: 6px 10px;
+  color: var(--ink);
+  font-size: 0.78rem;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.relatedLinks a:hover {
+  border-color: var(--accent);
+  background: var(--over);
+  color: var(--title);
+}
+
+@container slotbound-builds (max-width: 760px) {
+  .pillarGrid,
+  .calloutGrid,
+  .variantGrid,
+  .imprintGrid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+@container slotbound-builds (max-width: 520px) {
+  .panel {
+    padding: 14px 13px 18px;
+  }
+
+  .archetypePanel {
+    padding: 13px 12px 16px;
+  }
+}

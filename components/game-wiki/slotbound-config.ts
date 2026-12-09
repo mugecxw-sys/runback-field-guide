@@ -17,6 +17,7 @@ const hubHref = `/games/${slotbound.slug}`;
 export const slotboundPaths = {
   overview: hubHref,
   guides: `${hubHref}/guides`,
+  builds: `${hubHref}/builds`,
   wiki: `${hubHref}/wiki`,
   stages: `${hubHref}/stages`,
 };
@@ -44,10 +45,31 @@ export const slotboundWikiCategories = slotboundIndex.categories.map(
 );
 
 export const slotboundGuides = [
-  { slug: 'odds-and-pity', label: 'Real Odds & Pity' },
-  { slug: 'combat-formulas', label: 'Combat Formulas' },
-  { slug: 'endless-mode', label: 'Endless Mode Rules' },
+  { slug: 'beginner-guide', label: 'Beginner & Tech Tree Guide' },
+  { slug: 'odds-and-pity', label: 'Odds, Pity & Resource Plan' },
+  { slug: 'units-and-awakenings', label: '155 Units & Awakenings' },
+  { slug: 'tier-list', label: 'Items, Cores & Imprints Tier List' },
+  { slug: 'quests-and-achievements', label: '68 Quests & 64 Achievements' },
 ].map((guide) => ({ ...guide, href: `${slotboundPaths.guides}/${guide.slug}` }));
+
+const guideSubLinks = slotboundGuides.map(({ label, href }) => ({
+  label,
+  href,
+}));
+
+const buildSubLinks = [
+  { label: 'Holy + Forest Sustain', href: `${slotboundPaths.builds}#holy-forest-sustain` },
+  { label: 'Undead Summon Swarm', href: `${slotboundPaths.builds}#undead-summon-swarm` },
+  { label: 'Symbol-Lock Hypercarry', href: `${slotboundPaths.builds}#symbol-lock-hypercarry` },
+  { label: 'Variant Comps', href: `${slotboundPaths.builds}#variant-comps` },
+  { label: '10 Factions Tier List', href: `${slotboundPaths.builds}#faction-tier-list` },
+  { label: '33 Imprints Priority', href: `${slotboundPaths.builds}#imprint-priority` },
+];
+
+const stageSubLinks = slotboundStages.map(({ id, slug, name }) => ({
+  label: `${id}. ${name}`,
+  href: `${slotboundPaths.stages}/${slug}`,
+}));
 
 export const slotboundConfig: GameWikiConfig = {
   gameName: slotbound.title,
@@ -62,6 +84,21 @@ export const slotboundConfig: GameWikiConfig = {
       label: '',
       links: [
         { label: 'Overview', href: slotboundPaths.overview },
+        {
+          label: 'Guides',
+          href: slotboundPaths.guides,
+          subLinks: guideSubLinks,
+        },
+        {
+          label: 'Builds',
+          href: slotboundPaths.builds,
+          subLinks: buildSubLinks,
+        },
+        {
+          label: 'Stages',
+          href: slotboundPaths.stages,
+          subLinks: stageSubLinks,
+        },
         {
           label: 'Wiki',
           href: slotboundPaths.wiki,

@@ -235,11 +235,17 @@ export function SlotboundHub() {
               Endless.
             </p>
             <div className={styles.actions}>
-              <a className={styles.primary} href={slotboundPaths.wiki}>
-                Explore Wiki <ChevronRight aria-hidden="true" size={15} />
+              <a className={styles.primary} href={`${slotboundPaths.guides}/beginner-guide`}>
+                Beginner Guide <ChevronRight aria-hidden="true" size={15} />
               </a>
-              <a href={wikiHref('units')}>
-                Browse Units <ChevronRight aria-hidden="true" size={15} />
+              <a href={`${slotboundPaths.guides}/tier-list`}>
+                Tier List <ChevronRight aria-hidden="true" size={15} />
+              </a>
+              <a href={slotboundPaths.builds}>
+                Meta Builds <ChevronRight aria-hidden="true" size={15} />
+              </a>
+              <a href={slotboundPaths.guides}>
+                All Guides <ChevronRight aria-hidden="true" size={15} />
               </a>
             </div>
             <dl className={styles.facts}>
@@ -364,10 +370,13 @@ export function SlotboundHub() {
                   {slotboundStages.map((stage) => (
                     <tr key={stage.id}>
                       <th scope="row">
-                        <span className={styles.stageLabel}>
+                        <a
+                          href={`${slotboundPaths.stages}/${stage.slug}`}
+                          className={styles.stageLabel}
+                        >
                           <span className={styles.num}>{stage.id}</span>
                           {stage.name}
-                        </span>
+                        </a>
                       </th>
                       {stageBosses[stage.id].map((boss) => (
                         <td key={boss.name}>

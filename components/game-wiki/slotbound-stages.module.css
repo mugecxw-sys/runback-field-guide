@@ -1,0 +1,492 @@
+.stages {
+  --ink: #e2ddd2;
+  --soft: #a8a397;
+  --accent: #d6a84a;
+  --title: #f2dfae;
+  --good: #6ec98b;
+  --warn: #e56b55;
+  --boss: #c98cf0;
+  --stroke: #3a3b3a;
+  --edge-strong: #6b5a35;
+  --surface: #181b20;
+  --inset: #111316;
+  --over: #1f232a;
+  --display: 'Bahnschrift', 'Arial Narrow', 'Roboto Condensed', system-ui, sans-serif;
+  display: grid;
+  gap: 16px;
+  min-width: 0;
+  color: var(--ink);
+  container: slotbound-stages / inline-size;
+}
+
+:global(html[data-theme='day']) .stages,
+:global([data-theme='day']) .stages {
+  --ink: #2b2924;
+  --soft: #5f5a4e;
+  --accent: #7d5a12;
+  --title: #33260f;
+  --good: #1f6e3f;
+  --warn: #b33724;
+  --boss: #6e35a3;
+  --stroke: #cfc5b0;
+  --edge-strong: #a88b4e;
+  --surface: #faf7f0;
+  --inset: #f1ebdd;
+  --over: #e8e0ce;
+}
+
+.stages a:focus-visible,
+.stages button:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+.panel {
+  min-width: 0;
+  border: 1px solid var(--stroke);
+  background: var(--surface);
+  padding: 18px 20px 24px;
+}
+
+/* Header */
+.header {
+  padding-bottom: 16px;
+  border-bottom: 1px solid var(--stroke);
+}
+
+.eyebrowRow {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 10px;
+}
+
+.eyebrow {
+  margin: 0;
+  color: var(--accent);
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+.backLink {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  color: var(--accent);
+  font-size: 0.78rem;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.backLink:hover {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.header h1 {
+  margin: 0;
+  color: var(--title);
+  font: 700 clamp(1.6rem, 3.1vw, 2.2rem)/1.14 var(--display);
+}
+
+.published {
+  margin: 6px 0 0;
+  color: var(--soft);
+  font-size: 0.75rem;
+}
+
+.tldr {
+  margin-top: 14px;
+  border: 1px solid var(--edge-strong);
+  border-left: 4px solid var(--accent);
+  background: color-mix(in srgb, var(--accent) 8%, var(--inset));
+  padding: 12px 15px;
+  color: var(--ink);
+  font-size: 0.87rem;
+  line-height: 1.56;
+}
+
+.tldr strong {
+  color: var(--title);
+}
+
+.stageSwitcher {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: 14px;
+}
+
+.stagePill {
+  border: 1px solid var(--stroke);
+  background: var(--inset);
+  padding: 5px 10px;
+  color: var(--ink);
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.stagePill:hover {
+  border-color: var(--accent);
+  background: var(--over);
+}
+
+.stagePillActive {
+  border-color: var(--accent);
+  background: color-mix(in srgb, var(--accent) 16%, var(--inset));
+  color: var(--title);
+}
+
+/* Sections */
+.section {
+  margin-top: 24px;
+  padding-top: 16px;
+  border-top: 1px solid var(--stroke);
+}
+
+.section h2 {
+  margin: 0 0 12px;
+  color: var(--title);
+  font: 700 1.24rem/1.2 var(--display);
+}
+
+.sectionLead {
+  margin: -4px 0 12px;
+  color: var(--soft);
+  font-size: 0.84rem;
+  line-height: 1.52;
+}
+
+/* Rules Strip */
+.ruleGrid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 10px;
+}
+
+.ruleCard {
+  border: 1px solid var(--stroke);
+  background: var(--inset);
+  padding: 12px 14px;
+}
+
+.ruleCard h3 {
+  margin: 0;
+  color: var(--title);
+  font: 700 0.96rem/1.2 var(--display);
+}
+
+.ruleCard p {
+  margin: 6px 0 0;
+  color: var(--soft);
+  font-size: 0.79rem;
+  line-height: 1.5;
+}
+
+/* Stages Directory Grid */
+.stageGrid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.stageCard {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  border: 1px solid var(--stroke);
+  background: var(--inset);
+  padding: 14px 15px;
+  text-decoration: none;
+  color: inherit;
+  transition: border-color 120ms ease, background-color 120ms ease;
+}
+
+.stageCard:hover {
+  border-color: var(--accent);
+  background: var(--over);
+}
+
+.stageCardTop {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.stageCardTop h3 {
+  margin: 0;
+  color: var(--title);
+  font: 700 1.1rem/1.2 var(--display);
+}
+
+.weightTag {
+  color: var(--accent);
+  font-size: 0.7rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  font-variant-numeric: tabular-nums;
+}
+
+.stageCard p {
+  margin: 0;
+  color: var(--soft);
+  font-size: 0.79rem;
+  line-height: 1.48;
+}
+
+.bossStrip {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.bossMini {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  border: 1px solid var(--stroke);
+  background: var(--surface);
+  padding: 4px 8px;
+  font-size: 0.73rem;
+  color: var(--ink);
+}
+
+.bossMini img {
+  width: 22px;
+  height: 22px;
+  object-fit: contain;
+}
+
+.stageFoot {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  color: var(--accent);
+  font-size: 0.76rem;
+  font-weight: 600;
+}
+
+/* Boss Cards on Stage Detail */
+.bossGrid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 10px;
+}
+
+.bossCard {
+  border: 1px solid color-mix(in srgb, var(--boss) 45%, var(--stroke));
+  background: color-mix(in srgb, var(--boss) 6%, var(--inset));
+  padding: 13px 14px;
+}
+
+.bossHead {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.bossIcon {
+  display: grid;
+  place-items: center;
+  width: 48px;
+  height: 48px;
+  flex: none;
+  border: 1px solid var(--stroke);
+  background: var(--surface);
+}
+
+.bossIcon img {
+  width: 40px;
+  height: 40px;
+  object-fit: contain;
+}
+
+.bossWave {
+  display: block;
+  color: var(--boss);
+  font-size: 0.66rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.bossHead h3 {
+  margin: 2px 0 0;
+  color: var(--title);
+  font: 700 1.02rem/1.2 var(--display);
+}
+
+.bossStats {
+  display: block;
+  margin-top: 2px;
+  color: var(--accent);
+  font-size: 0.72rem;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+}
+
+.bossCard p {
+  margin: 9px 0 0;
+  color: var(--ink);
+  font-size: 0.79rem;
+  line-height: 1.5;
+}
+
+/* Threat List */
+.threatGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 8px;
+}
+
+.threatCard {
+  border: 1px solid var(--stroke);
+  background: var(--inset);
+  padding: 11px 13px;
+}
+
+.threatCard h3 {
+  margin: 0;
+  color: var(--ink);
+  font: 700 0.94rem/1.22 var(--display);
+}
+
+.threatStats {
+  display: block;
+  margin-top: 3px;
+  color: var(--accent);
+  font-size: 0.72rem;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+}
+
+.threatCard p {
+  margin: 5px 0 0;
+  color: var(--soft);
+  font-size: 0.78rem;
+  line-height: 1.48;
+}
+
+/* Difficulty Tabs */
+.tabBar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 12px;
+}
+
+.tabBtn {
+  border: 1px solid var(--stroke);
+  background: var(--inset);
+  color: var(--soft);
+  padding: 7px 14px;
+  font-size: 0.78rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: border-color 120ms ease, color 120ms ease, background-color 120ms ease;
+}
+
+.tabBtn:hover {
+  border-color: var(--accent);
+  color: var(--ink);
+}
+
+.tabBtnActive {
+  border-color: var(--accent);
+  background: color-mix(in srgb, var(--accent) 18%, var(--inset));
+  color: var(--title);
+}
+
+/* Wave & Lane Tables */
+.tableWrap {
+  overflow-x: auto;
+  border: 1px solid var(--stroke);
+  background: var(--inset);
+}
+
+.tableWrap table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.8rem;
+  font-variant-numeric: tabular-nums;
+}
+
+.tableWrap th,
+.tableWrap td {
+  padding: 8px 11px;
+  text-align: left;
+  border-bottom: 1px solid var(--stroke);
+  line-height: 1.46;
+}
+
+.tableWrap tr:last-child td {
+  border-bottom: 0;
+}
+
+.tableWrap th {
+  background: var(--over);
+  color: var(--soft);
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+}
+
+.waveNum {
+  white-space: nowrap;
+  font-weight: 700;
+  color: var(--title);
+}
+
+.rowJudgement td {
+  background: color-mix(in srgb, var(--warn) 10%, var(--inset));
+}
+
+.rowBoss td {
+  background: color-mix(in srgb, var(--boss) 11%, var(--inset));
+  font-weight: 600;
+}
+
+.badgeJudgement {
+  display: inline-block;
+  margin-left: 6px;
+  border: 1px solid color-mix(in srgb, var(--warn) 55%, transparent);
+  background: color-mix(in srgb, var(--warn) 16%, transparent);
+  color: var(--warn);
+  padding: 0 5px;
+  font-size: 0.62rem;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+.badgeBoss {
+  display: inline-block;
+  margin-left: 6px;
+  border: 1px solid color-mix(in srgb, var(--boss) 55%, transparent);
+  background: color-mix(in srgb, var(--boss) 16%, transparent);
+  color: var(--boss);
+  padding: 0 5px;
+  font-size: 0.62rem;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+@container slotbound-stages (max-width: 780px) {
+  .ruleGrid,
+  .stageGrid,
+  .bossGrid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+@container slotbound-stages (max-width: 520px) {
+  .panel {
+    padding: 14px 13px 18px;
+  }
+}
