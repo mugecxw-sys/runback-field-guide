@@ -1,5 +1,6 @@
 import { findLibrary } from '@/lib/game-articles';
 import { gameLibraries } from '@/lib/game-catalog';
+import { lostCastle2DeepGuides } from '@/lib/lost-castle-2-guides-data';
 import lc2Index from '@/public/data/lost-castle-2-index-2026.11.05.json';
 import type { GameWikiConfig } from './game-wiki';
 
@@ -128,8 +129,8 @@ export const lostCastle2Config: GameWikiConfig = {
         {
           label: 'Guides',
           href: lostCastle2Paths.guides,
-          subLinks: lostCastle2Guides.map(({ label, href }) => ({
-            label,
+          subLinks: lostCastle2DeepGuides.map(({ shortTitle, href }) => ({
+            label: shortTitle,
             href,
           })),
         },

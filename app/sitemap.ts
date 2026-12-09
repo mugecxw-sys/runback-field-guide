@@ -53,6 +53,7 @@ import {
   lostCastle2WikiCategories,
   lostCastle2WikiMeta,
 } from '@/components/game-wiki/lost-castle-2-config';
+import { lostCastle2DeepGuides } from '@/lib/lost-castle-2-guides-data';
 import {
   evaluateEntityIndexability,
   evaluateGameHubIndexability,
@@ -373,6 +374,12 @@ const lostCastle2WikiSitemapPages = [
     changeFrequency: 'monthly' as const,
     priority: 0.85,
   },
+  ...lostCastle2DeepGuides.map((guide) => ({
+    url: `${siteUrl}${guide.href}`,
+    lastModified: guide.publishedAt,
+    changeFrequency: 'monthly' as const,
+    priority: 0.85,
+  })),
   {
     url: `${siteUrl}${lostCastle2Paths.wiki}`,
     lastModified: lostCastle2LastModified,
@@ -422,6 +429,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
       ...game.articles
         .filter(
           (article) =>
+            game.slug !== 'lost-castle-2' &&
             !(
               game.slug === 'brotato' &&
               (article.slug === 'wiki' ||

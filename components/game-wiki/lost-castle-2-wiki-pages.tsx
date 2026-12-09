@@ -1,8 +1,8 @@
 import { ArrowLeft, ArrowRight } from 'lucide-react';
+import { lostCastle2DeepGuides } from '@/lib/lost-castle-2-guides-data';
 import { GameBreadcrumb, GameWikiShell } from './game-wiki';
 import {
   lostCastle2Config,
-  lostCastle2Guides,
   lostCastle2Paths,
   lostCastle2WikiGroups,
   lostCastle2WikiMeta,
@@ -195,27 +195,33 @@ export function LostCastle2GuidesPage() {
             </div>
             <h1>Lost Castle 2 Guides</h1>
             <p className={styles.lead}>
-              Source-backed progression, rune resonance, weapon skills, boss
-              preparation, Nightmare 5, and co-op guides.
+              All {lostCastle2DeepGuides.length} data-verified deep guides built
+              from DefaultPackage 2026-11-05-1433 and Il2Cpp code verification:
+              mechanics, build tags, story, all 9 weapons, bosses, achievements,
+              Nightmare 1–5, camp progression, and co-op.
             </p>
           </header>
 
           <div className={styles.categoryGrid} style={{ marginTop: 16 }}>
-            {lostCastle2Guides.map((guide) => (
+            {lostCastle2DeepGuides.map((guide) => (
               <a
                 key={guide.slug}
                 href={guide.href}
                 className={styles.categoryCard}
               >
                 <div className={styles.categoryCardTop}>
-                  <h3 className={styles.categoryCardTitle}>{guide.label}</h3>
+                  <h3 className={styles.categoryCardTitle}>
+                    {guide.shortTitle}
+                  </h3>
                   <span className={styles.categoryCardCount}>
                     {guide.category}
                   </span>
                 </div>
-                <p className={styles.categoryCardDesc}>{guide.answer}</p>
+                <p className={styles.categoryCardDesc}>
+                  {guide.description}
+                </p>
                 <div className={styles.categoryCardFoot}>
-                  <span>Read guide</span>
+                  <span>{guide.chapters.length} chapters</span>
                   <ArrowRight size={13} aria-hidden="true" />
                 </div>
               </a>

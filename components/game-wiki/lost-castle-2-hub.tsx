@@ -1,6 +1,7 @@
 import Image from 'next/image';
 import { ArrowRight, BookOpen, Shield, Skull, Swords } from 'lucide-react';
 import type { ArticleLibrary } from '@/lib/game-articles';
+import { lostCastle2DeepGuides } from '@/lib/lost-castle-2-guides-data';
 import { siteUrl } from '@/lib/repo-guide-pages';
 import { GameBreadcrumb, GameWikiShell } from './game-wiki';
 import {
@@ -306,22 +307,24 @@ export function LostCastle2Hub({ library }: { library?: ArticleLibrary }) {
 
         <section className={styles.panel} aria-labelledby="lc2-guides">
           <div className={styles.sectionHeader}>
-            <h2 id="lc2-guides">Source-Backed Guides</h2>
+            <h2 id="lc2-guides">
+              Deep Guides (01–{String(lostCastle2DeepGuides.length).padStart(2, '0')} · Data-Verified)
+            </h2>
             <a className={styles.sectionLink} href={lostCastle2Paths.guides}>
-              All {guides.length} guides{' '}
+              All {lostCastle2DeepGuides.length} deep guides{' '}
               <ArrowRight size={14} aria-hidden="true" />
             </a>
           </div>
           <div className={styles.guideGrid}>
-            {guides.slice(0, 6).map((guide) => (
+            {lostCastle2DeepGuides.map((guide) => (
               <a
                 key={guide.slug}
                 href={guide.href}
                 className={styles.guideCard}
               >
                 <span className={styles.guideCat}>{guide.category}</span>
-                <h3 className={styles.guideTitle}>{guide.label}</h3>
-                <p className={styles.guideDesc}>{guide.answer}</p>
+                <h3 className={styles.guideTitle}>{guide.shortTitle}</h3>
+                <p className={styles.guideDesc}>{guide.description}</p>
               </a>
             ))}
           </div>
