@@ -1,4 +1,5 @@
 'use client';
+import Image from 'next/image';
 import { useState } from 'react';
 import { repoEnemies, type RepoEnemy } from '@/lib/repo-enemies';
 
@@ -10,11 +11,15 @@ function Dossier({ enemy }: { enemy: RepoEnemy }) {
           <div>
             <h2 className="text-2xl font-semibold">{enemy.name}</h2>
             {enemy.alias !== enemy.name && (
-              <p className="mt-1 text-xs text-[var(--muted)]">Also called: {enemy.alias}</p>
+              <p className="mt-1 text-xs text-[var(--muted)]">
+                Also called: {enemy.alias}
+              </p>
             )}
           </div>
           <div className="flex items-center gap-2 font-mono text-xs">
-            <span className="rounded border border-[var(--neutral-edge)]/20 px-2 py-0.5">{enemy.tier}</span>
+            <span className="rounded border border-[var(--neutral-edge)]/20 px-2 py-0.5">
+              {enemy.tier}
+            </span>
             <span className="rounded border border-[var(--orange)]/30 bg-[var(--orange)]/[0.08] px-2 py-0.5 text-[var(--orange-hover)]">
               Threat {enemy.threat}/5
             </span>
@@ -33,7 +38,9 @@ function Dossier({ enemy }: { enemy: RepoEnemy }) {
             ],
           ].map(([label, value]) => (
             <div key={label}>
-              <dt className="text-sm font-semibold text-[var(--success-text)]">{label}</dt>
+              <dt className="text-sm font-semibold text-[var(--success-text)]">
+                {label}
+              </dt>
               <dd className="mt-1 leading-7">{value}</dd>
             </div>
           ))}
@@ -103,26 +110,40 @@ export function EnemyIndex() {
       </output>
       <div className="mt-8 grid gap-4 md:grid-cols-2 md:gap-6">
         {enemies.map((enemy) => (
-          <details
+          <article
             id={enemy.id}
             key={enemy.id}
-            className="group scroll-mt-6 overflow-hidden rounded-xl border border-[var(--neutral-edge)]/10 bg-[var(--surface-raised)]"
+            className="scroll-mt-6 overflow-hidden rounded-xl border border-[var(--neutral-edge)]/10 bg-[var(--surface-raised)]"
           >
-            <summary className="cursor-pointer list-none p-5 md:hidden">
-              <span className="flex items-center justify-between gap-4">
-                <span>
-                  <strong className="block text-lg">{enemy.name}</strong>
-                  <span className="mt-1 block text-sm text-[var(--muted)]">
-                    {enemy.trigger}
+            <Image
+              src={`/images/games/repo/enemies/${enemy.id}.webp`}
+              alt={`${enemy.name} fan illustration`}
+              width={576}
+              height={384}
+              loading="lazy"
+              sizes="(min-width: 1024px) 480px, (min-width: 768px) 50vw, 100vw"
+              className="aspect-[3/2] w-full border-b border-[var(--neutral-edge)]/10 object-contain"
+            />
+            <details className="group md:[&::details-content]:[content-visibility:visible]">
+              <summary
+                aria-label={`${enemy.name} dossier`}
+                className="cursor-pointer list-none p-5 md:hidden"
+              >
+                <span className="flex items-center justify-between gap-4">
+                  <span>
+                    <strong className="block text-lg">{enemy.name}</strong>
+                    <span className="mt-1 block text-sm text-[var(--muted)]">
+                      {enemy.trigger}
+                    </span>
+                  </span>
+                  <span className="shrink-0 text-sm text-[var(--orange-hover)]">
+                    Open dossier
                   </span>
                 </span>
-                <span className="shrink-0 text-sm text-[var(--orange-hover)]">
-                  Open dossier
-                </span>
-              </span>
-            </summary>
-            <Dossier enemy={enemy} />
-          </details>
+              </summary>
+              <Dossier enemy={enemy} />
+            </details>
+          </article>
         ))}
       </div>
       {!enemies.length && (

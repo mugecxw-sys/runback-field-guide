@@ -1,146 +1,360 @@
+import Image from 'next/image';
+import type { Metadata } from 'next';
 import {
-  GameWikiCategoryCard,
-  type GameWikiLink,
+  ArrowRight,
+  ArrowUpRight,
+  BookOpen,
+  Boxes,
+  Gem,
+  Map,
+  ScanFace,
+  SlidersHorizontal,
+  Terminal,
+  Wrench,
+} from 'lucide-react';
+import {
+  GameBreadcrumb,
+  GameShell,
+  AdSlot,
 } from '@/components/game-wiki/game-wiki';
-import { repoGuidePages, siteUrl } from '@/lib/repo-guide-pages';
 import { GameDisclosure } from '@/components/game-disclosure';
+import { siteUrl } from '@/lib/repo-guide-pages';
+import {
+  about,
+  bestiary,
+  crew,
+  designs,
+  enemyCount,
+  featured,
+  headman,
+  existingHub,
+  official,
+  previewPath,
+  quickStart,
+  sections,
+  subjects,
+  type Version,
+} from './repo-hub/content';
+import { Scene } from './repo-hub/scene';
+import './repo-hub/styles.css';
 
-function guideLink(
-  id: string,
-  label: string,
-  description: string,
-): GameWikiLink {
-  const guide = repoGuidePages.find((page) => page.id === id && !page.noindex);
-  if (!guide) throw new Error(`Missing public R.E.P.O. Hub guide: ${id}`);
-  return { href: '/guides/' + guide.slug, label, description };
-}
-
-// Curated pillars: new long-tail articles do not automatically become Hub cards.
-// Add dedicated, published solo guides here as they become available.
-const soloGuides: GameWikiLink[] = [];
-
-const referenceCategories: GameWikiLink[] = [
-  {
-    href: '/games/repo/enemies',
-    label: 'Enemies',
+export function previewMetadata(version: Version): Metadata {
+  return {
+    title: 'R.E.P.O. — ' + designs[version] + ' | RUNBACK Design Preview',
     description:
-      'Open the Enemy Index for recognition cues, first responses and individual dossiers.',
-  },
-  guideLink(
-    'P1-11',
-    'Items & Tools',
-    'Look up the documented Zero Gravity, Roll and Void Staff effects.',
-  ),
-  guideLink(
-    'P1-20',
-    'Maps & Routes',
-    'Open the Headman Manor guide for route risks and extraction planning.',
-  ),
-];
+      'A R.E.P.O. field guide to first runs, monster encounters and safe extraction.',
+    robots: { index: false, follow: false },
+    alternates: { canonical: '/games/repo' },
+  };
+}
+const icons = [ScanFace, Gem, Wrench, Map, SlidersHorizontal];
+const intro =
+  'Find the valuables. Keep them intact. Get the crew back to the truck.';
 
-const essentialGuides = [
-  guideLink(
-    'P0-1',
-    'First Run Guide',
-    'Start with the controls, core loop and first-run checklist.',
-  ),
-  guideLink(
-    'P0-2',
-    'Meet Quota',
-    'Understand the quota display and plan what to carry out.',
-  ),
-  guideLink(
-    'P0-3',
-    'Extraction Guide',
-    'What to do after reaching quota, through to leaving in the truck.',
-  ),
-  guideLink(
-    'P0-4',
-    'Upgrade & Shop Priority',
-    'Decide what to buy and what to save for the next run.',
-  ),
-  guideLink(
-    'CART',
-    'C.A.R.T. Guide',
-    'Load, move and protect valuables along your route.',
-  ),
-  guideLink(
-    'P2-26',
-    'Upgrade Planner',
-    'Choose a role and a run problem to compare upgrade priorities.',
-  ),
-];
+function Hero({ version }: { version: Version }) {
+  if (version === 'v3')
+    return (
+      <header className="rp-hero case-hero" id="overview">
+        <div className="case-title">
+          <p className="rp-kicker">R.E.P.O. / Field archive</p>
+          <h1>
+            <span className="sr-only">R.E.P.O. </span>Horror
+            <br />
+            <i>Case Files</i>
+          </h1>
+          <p className="rp-intro">
+            Field notes on haunted rooms, fragile cargo and the things that
+            follow you home.
+          </p>
+          <a className="rp-action" href="#monsters">
+            Inspect the sighting <ArrowRight />
+          </a>
+        </div>
+        <figure className="rp-print">
+          <Scene name="headman" eager />
+          <figcaption>
+            Doorway encounter <span>Headman</span>
+          </figcaption>
+        </figure>
+      </header>
+    );
 
-const multiplayerGuides = [
-  guideLink(
-    'P1-17',
-    'Player Count & Team Roles',
-    'Check the co-op player limit and plan roles for your group.',
-  ),
-  guideLink(
-    'P2-30',
-    'Console & Crossplay Status',
-    'Read the console availability and crossplay status guide.',
-  ),
-];
+  if (version === 'v2')
+    return (
+      <header className="rp-hero depot-hero" id="overview">
+        <div className="depot-sign">
+          <p className="rp-kicker">
+            <Boxes /> Crew field manual
+          </p>
+          <h1>R.E.P.O.</h1>
+          <p className="depot-title">Salvage Depot</p>
+          <p className="rp-intro">{intro}</p>
+          <a className="rp-action" href="#quick-start">
+            Plan your first haul <ArrowRight />
+          </a>
+        </div>
+        <figure>
+          <Scene name="cargo" eager />
+          <figcaption>
+            Valuable handling <span>Co-op recovery</span>
+          </figcaption>
+        </figure>
+      </header>
+    );
 
-const patchNotes = repoGuidePages.find(
-  (page) => page.id === 'P2-24' && !page.noindex,
-);
-
-function GuideCard({
-  item,
-  compact = false,
-}: {
-  item: GameWikiLink;
-  compact?: boolean;
-}) {
   return (
-    <a
-      href={item.href}
-      className={`flex min-w-0 flex-col border border-[var(--gold-border)]/25 bg-[var(--surface)] hover:border-[var(--orange-text)]/70 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--orange-text)] ${compact ? 'p-4' : 'p-5 sm:p-6'}`}
-    >
-      <h3
-        className={`font-serif font-semibold leading-snug text-[var(--heading)] ${compact ? 'text-lg' : 'text-2xl'}`}
-      >
-        {item.label}
-      </h3>
-      <p
-        className={`text-sm leading-6 text-[var(--body-soft)] ${compact ? 'mb-4 mt-2' : 'mb-6 mt-3'}`}
-      >
-        {item.description}
-      </p>
-      <span className="mt-auto text-sm text-[var(--gold-label)]">
-        Read guide <span aria-hidden="true">→</span>
-      </span>
-    </a>
+    <header id="overview" className="rp-hero terminal-hero">
+      <div className="terminal-bar">
+        <span>
+          <Terminal /> Extraction Terminal
+        </span>
+        <span className="signal">Field reference</span>
+      </div>
+      <div className="terminal-body">
+        <Scene name="crew" eager />
+        <div className="terminal-copy">
+          <p className="rp-kicker">Co-op horror / Field guide</p>
+          <h1>R.E.P.O.</h1>
+          <p className="rp-intro">{intro}</p>
+          <a className="rp-action" href="#wiki">
+            Open Wiki Index <ArrowRight />
+          </a>
+        </div>
+      </div>
+    </header>
   );
 }
 
-function SectionHeading({
-  id,
-  title,
-  description,
-}: {
-  id: string;
-  title: string;
-  description?: string;
-}) {
+function QuickStart() {
   return (
-    <div className="border-b border-[var(--gold-border)]/25 pb-4">
-      <h2 id={id} className="font-serif text-3xl font-semibold text-[var(--heading)]">
-        {title}
+    <section id="quick-start" className="rp-quick">
+      <h2>Quick Start</h2>
+      <ol>
+        {quickStart.map((entry, i) => (
+          <li key={entry.href}>
+            <a href={entry.href}>
+              <span className="rp-num">0{i + 1}</span>
+              {entry.title}
+              <ArrowRight />
+            </a>
+          </li>
+        ))}
+      </ol>
+    </section>
+  );
+}
+
+function WikiIndex() {
+  return (
+    <section id="wiki" className="rp-section rp-wiki">
+      <h2>Wiki Index</h2>
+      <div className="rp-directory">
+        {subjects.map((item, i) => {
+          const Icon = icons[i];
+          return (
+            <a key={item.title} href={item.href}>
+              <Icon className="rp-symbol" />
+              <span>
+                <strong>{item.title}</strong>
+                <small>{item.detail}</small>
+              </span>
+              <ArrowUpRight className="rp-arrow" />
+            </a>
+          );
+        })}
+      </div>
+    </section>
+  );
+}
+
+function Guides({
+  version,
+  preserveAnchor = false,
+}: {
+  version: Version;
+  preserveAnchor?: boolean;
+}) {
+  const [first, ...others] = featured;
+  return (
+    <section id="guides" className="rp-section rp-guides">
+      <h2 id={preserveAnchor ? 'essential-guides' : undefined}>
+        {version === 'v3' ? 'Survival Manual' : 'Featured Guides'}
       </h2>
-      {description && (
-        <p className="mt-2 max-w-2xl text-sm leading-6 text-[var(--muted)]">
-          {description}
+      <div className="rp-guides-inner">
+        <a href={first.href} className="rp-feature">
+          <Image
+            sizes="(max-width: 700px) 100vw, 480px"
+            src="/images/repo/extraction-guide/REPO-QUOTA-01.webp"
+            width={1920}
+            height={1080}
+            loading="lazy"
+            alt="Valuables beneath the quota display at an extraction point."
+          />
+          <div>
+            <span className="rp-kicker">Extraction guide</span>
+            <h3>{first.title}</h3>
+            <p>{first.detail}</p>
+            <ArrowRight className="rp-arrow" />
+          </div>
+        </a>
+        <ul className="rp-guide-list">
+          {others.map((entry) => (
+            <li key={entry.href}>
+              <a href={entry.href}>
+                <BookOpen />
+                <span>
+                  <small>{entry.detail}</small>
+                  <strong>{entry.title}</strong>
+                </span>
+                <ArrowUpRight className="rp-arrow" />
+              </a>
+            </li>
+          ))}
+        </ul>
+      </div>
+    </section>
+  );
+}
+
+function Monsters({ illustrated = false }: { illustrated?: boolean }) {
+  return (
+    <section id="monsters" className="rp-section rp-monsters">
+      <div className="rp-section-head">
+        <h2>Monsters</h2>
+        <a href={bestiary}>
+          All {enemyCount} dossiers <ArrowRight />
+        </a>
+      </div>
+      <div className="rp-record">
+        <figure>
+          {illustrated ? (
+            <Image
+              src="/images/games/repo/enemies/headman.webp"
+              alt="Headman fan illustration"
+              width={576}
+              height={384}
+              sizes="(max-width: 700px) 100vw, 380px"
+              loading="lazy"
+              className="rp-monster-illustration"
+            />
+          ) : (
+            <Scene name="headman" />
+          )}
+          <figcaption>
+            {illustrated ? 'Fan illustration' : 'Identification detail'} /{' '}
+            {headman.alias}
+          </figcaption>
+        </figure>
+        <div className="rp-record-text">
+          <p className="rp-kicker">Sighting record</p>
+          <h3>{headman.name}</h3>
+          <dl>
+            <div>
+              <dt>Recognition</dt>
+              <dd>{headman.tell}</dd>
+            </div>
+            <div>
+              <dt>Response</dt>
+              <dd>
+                Break line of sight around a corner. Keep your escape route
+                clear.
+              </dd>
+            </div>
+          </dl>
+          <a href={bestiary + '#' + headman.id}>
+            Open dossier <ArrowRight />
+          </a>
+        </div>
+      </div>
+    </section>
+  );
+}
+function Planning() {
+  return (
+    <div className="rp-planning">
+      <section id="builds">
+        <h2>Builds</h2>
+        <p>
+          Plan crew roles and upgrade priorities. Dedicated build presets are
+          not published.
         </p>
+        <a href={crew.roles}>
+          Compare team roles <ArrowRight />
+        </a>
+      </section>
+      <section id="tools">
+        <h2>Tools</h2>
+        <p>
+          Choose a role and the problem your crew faced to compare your next
+          upgrades.
+        </p>
+        <a href={crew.planner}>
+          Open upgrade planner <ArrowRight />
+        </a>
+      </section>
+    </div>
+  );
+}
+
+function DesignLinks({ version }: { version: Version }) {
+  return (
+    <nav className="rp-compare" aria-label="Design previews">
+      <p className="rp-kicker">Compare previews</p>
+      {(Object.keys(designs) as Version[]).map((key) => (
+        <a
+          key={key}
+          href={previewPath(key)}
+          aria-current={key === version ? 'page' : undefined}
+        >
+          <b>{key.toUpperCase()}</b>
+          {designs[key]}
+        </a>
+      ))}
+    </nav>
+  );
+}
+
+function RelatedGuides() {
+  return (
+    <div className="rp-related">
+      <section id="solo-guides">
+        <h2>Solo Guides</h2>
+        <p>
+          Dedicated solo guides are in development. For your first run, start
+          with the controls and extraction checklist.
+        </p>
+        <a href={quickStart[0].href}>
+          Read the first run guide <ArrowRight />
+        </a>
+      </section>
+      <section id="multiplayer">
+        <h2>Multiplayer</h2>
+        <a href={crew.roles}>
+          Player count &amp; team roles <ArrowRight />
+        </a>
+        <a href={existingHub.crossplay}>
+          Console &amp; crossplay status <ArrowRight />
+        </a>
+      </section>
+      {existingHub.patchNotes && (
+        <section id="updates">
+          <h2>Updates</h2>
+          <a href={existingHub.patchNotes}>
+            Read the covered patch notes <ArrowRight />
+          </a>
+        </section>
       )}
     </div>
   );
 }
 
-export function RepoHub() {
+export function RepoHub({ preview }: { preview?: Version } = {}) {
+  const version = preview ?? 'v2';
+  const breadcrumb = [
+    { label: 'Home', href: '/' },
+    { label: 'Games', href: '/#game-library' },
+    { label: 'R.E.P.O.', href: preview ? '/games/repo' : undefined },
+  ];
   const schema = {
     '@context': 'https://schema.org',
     '@type': 'BreadcrumbList',
@@ -154,157 +368,115 @@ export function RepoHub() {
       },
     ],
   };
-
+  const config = {
+    gameName: 'R.E.P.O.',
+    hubHref: '/games/repo',
+    version: 'Wiki & field guides',
+    officialHref: official,
+    showAboutLink: false,
+    navigationSections: [
+      {
+        label: 'GAME HUB',
+        links: sections.map((label) => ({
+          label,
+          href: '#' + label.toLowerCase(),
+        })),
+      },
+      {
+        label: 'FIELD REFERENCE',
+        links: subjects.map((item) => ({ label: item.title, href: item.href })),
+      },
+    ],
+  };
   return (
-    <main className="min-h-screen bg-[var(--wiki-page-bg)] px-5 py-8 text-[var(--text)] sm:py-10">
-      <div className="mx-auto max-w-6xl">
-        <script
-          type="application/ld+json"
-          dangerouslySetInnerHTML={{
-            __html: JSON.stringify(schema).replace(/</g, '\\u003c'),
-          }}
-        />
-        <nav
-          aria-label="Breadcrumb"
-          className="flex gap-2 text-sm text-[var(--muted)]"
-        >
-          <a href="/" className="hover:text-[var(--orange-hover)]">
-            Home
-          </a>
-          <span aria-hidden="true">›</span>
-          <span aria-current="page">R.E.P.O.</span>
-        </nav>
-
-        <header className="border-b border-[var(--gold-border)]/25 pb-9 pt-10 sm:pb-12">
-          <p className="text-xs font-bold uppercase tracking-[0.18em] text-[var(--gold-label)]">
-            RUNBACK FIELD GUIDE
-          </p>
-          <h1 className="mt-3 font-serif text-4xl font-semibold leading-tight tracking-tight text-[var(--heading)] sm:text-5xl">
-            R.E.P.O. Wiki & Guides
-          </h1>
-          <p className="mt-5 max-w-2xl text-lg leading-8 text-[var(--body-soft)]">
-            Use the Wiki for enemies, equipment and game mechanics. Dedicated
-            Solo Guides are in development for surviving and progressing alone.
-          </p>
-          <div className="mt-5 flex flex-wrap gap-x-6 gap-y-3 text-sm">
-            <a
-              href="#solo-guides"
-              className="text-[var(--gold-label)] hover:text-[var(--orange-hover)] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--orange-text)]"
-            >
-              Solo Guides <span aria-hidden="true">→</span>
-            </a>
-            <a
-              href="#wiki"
-              className="text-[var(--gold-label)] hover:text-[var(--orange-hover)] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--orange-text)]"
-            >
-              Browse Wiki <span aria-hidden="true">→</span>
-            </a>
-          </div>
-          <p className="mt-5 text-xs leading-6 text-[var(--muted)] sm:text-sm">
-            Current coverage: v0.4.4 · 4 levels · 29 enemies
-          </p>
-        </header>
-        <GameDisclosure gameHref="/games/repo" position="hub" className="mt-3 max-w-3xl" />
-
-        <section aria-labelledby="solo-guides" className="mt-10 sm:mt-12">
-          <SectionHeading id="solo-guides" title="Solo Guides" />
-          {soloGuides.length > 0 ? (
-            <div className="mt-5 grid gap-4 md:grid-cols-3">
-              {soloGuides.map((item) => (
-                <GuideCard key={item.href} item={item} />
-              ))}
+    <div className={'rp rp-' + version}>
+      <GameShell
+        config={config}
+        activeHref="#overview"
+        breadcrumb={
+          <GameBreadcrumb
+            items={
+              preview
+                ? [...breadcrumb, { label: designs[version] }]
+                : breadcrumb
+            }
+          />
+        }
+        rightRail={
+          <>
+            {preview && <DesignLinks version={version} />}
+            <div className="rp-facts">
+              <p className="rp-kicker">Game info</p>
+              <dl>
+                <dt>Developer</dt>
+                <dd>semiwork</dd>
+                <dt>Players</dt>
+                <dd>1–6 players</dd>
+                <dt>Genre</dt>
+                <dd>Co-op horror</dd>
+              </dl>
             </div>
-          ) : (
-            <div className="mt-4 max-w-2xl text-sm leading-6">
-              <p className="text-[var(--body-soft)]">
-                Playing R.E.P.O. alone? Dedicated solo guides are being built
-                around survival, upgrades, equipment, enemies and long-run
-                progression.
-              </p>
-              <a
-                href="#essential-guides"
-                className="mt-3 inline-block text-[var(--gold-label)] hover:text-[var(--orange-hover)] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--orange-text)]"
-              >
-                New to the game? Start with Essential Guides{' '}
-                <span aria-hidden="true">→</span>
-              </a>
+            <div className="rp-ad-box">
+              <AdSlot variant="box" />
+            </div>
+          </>
+        }
+      >
+        <article className="rp-article">
+          {!preview && (
+            <script
+              type="application/ld+json"
+              dangerouslySetInnerHTML={{
+                __html: JSON.stringify(schema).replace(/</g, '\\u003c'),
+              }}
+            />
+          )}
+          <Hero version={version} />
+          {version === 'v1' && (
+            <>
+              <div className="terminal-grid">
+                <WikiIndex />
+                <QuickStart />
+              </div>
+              <Guides version={version} />
+              <Monsters />
+            </>
+          )}
+          {version === 'v2' && (
+            <>
+              <QuickStart />
+              <Guides version={version} preserveAnchor={!preview} />
+              <WikiIndex />
+              <Monsters illustrated />
+            </>
+          )}
+          {version === 'v3' && (
+            <>
+              <div className="case-grid">
+                <Monsters />
+                <WikiIndex />
+              </div>
+              <QuickStart />
+              <Guides version={version} />
+            </>
+          )}
+          <Planning />
+          {!preview && <RelatedGuides />}
+          <div className="rp-ad-inline">
+            <AdSlot variant="inline" />
+          </div>
+          <section className="rp-about">
+            <h2>About R.E.P.O.</h2>
+            <p>{about}</p>
+            <GameDisclosure gameHref="/games/repo" position="footer" />
+          </section>
+          {preview && (
+            <div className="rp-mobile-compare">
+              <DesignLinks version={version} />
             </div>
           )}
-        </section>
-
-        <section
-          id="wiki"
-          aria-labelledby="wiki-reference"
-          className="mt-10 sm:mt-12"
-        >
-          <SectionHeading
-            id="wiki-reference"
-            title="Wiki & Reference"
-            description="Choose a subject to find the index or reference you need."
-          />
-          <div className="mt-5 grid gap-4 md:grid-cols-3">
-            {referenceCategories.map((item) => (
-              <GameWikiCategoryCard key={item.href} item={item} />
-            ))}
-          </div>
-        </section>
-
-        <section aria-labelledby="essential-guides" className="mt-10 sm:mt-12">
-          <SectionHeading
-            id="essential-guides"
-            title="Essential Guides"
-            description="Practical help with carrying, purchases and upgrade decisions."
-          />
-          <div className="mt-5 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-            {essentialGuides.map((item) => (
-              <GuideCard key={item.href} item={item} compact />
-            ))}
-          </div>
-        </section>
-
-        <section aria-labelledby="multiplayer" className="mt-10 sm:mt-12">
-          <SectionHeading
-            id="multiplayer"
-            title="Multiplayer"
-            description="Plan for your group and check where you can play."
-          />
-          <div className="mt-5 grid gap-4 sm:grid-cols-2">
-            {multiplayerGuides.map((item) => (
-              <GuideCard key={item.href} item={item} compact />
-            ))}
-          </div>
-        </section>
-
-        {patchNotes && (
-          <section
-            aria-labelledby="updates"
-            className="mt-10 flex flex-wrap items-center justify-between gap-x-6 gap-y-3 border-y border-[var(--gold-border)]/25 py-5 sm:mt-12"
-          >
-            <div>
-              <h2 id="updates" className="text-sm font-semibold text-[var(--heading)]">
-                Updates
-              </h2>
-              <p className="mt-1 text-sm text-[var(--muted)]">
-                Latest covered update: v0.4.4
-              </p>
-            </div>
-            <a
-              href={'/guides/' + patchNotes.slug}
-              className="text-sm text-[var(--gold-label)] hover:text-[var(--orange-hover)] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--orange-text)]"
-            >
-              Read patch notes <span aria-hidden="true">→</span>
-            </a>
-          </section>
-        )}
-
-        <footer className="mt-10 flex flex-wrap gap-5 py-6 text-sm text-[var(--muted)]">
-          <a href="/about">About</a>
-          <a href="/editorial">Editorial policy</a>
-          <a href="/contact">Contact</a>
-          <a href="/privacy">Privacy</a>
-          <a href="/terms">Terms</a>
-        </footer>
-      </div>
-    </main>
+        </article>
+      </GameShell>
+    </div>
   );
 }

@@ -6,7 +6,7 @@ import { SiteFooterLinks } from '@/components/site-footer-links';
 export const metadata: Metadata = {
   title: 'R.E.P.O. Enemy Field Index | RUNBACK',
   description:
-    '29 existing R.E.P.O. enemy dossiers with recognition, first responses and sources.',
+    '29 illustrated R.E.P.O. enemy dossiers with recognition cues, first responses and sources.',
   alternates: { canonical: '/games/repo/enemies' },
 };
 export default function Enemies() {
@@ -44,8 +44,9 @@ export default function Enemies() {
         R.E.P.O. enemy field index
       </h1>
       <p className="mt-4 leading-7 text-[var(--muted)]">
-        29 existing dossiers. Recognition and counters are community-sourced;
-        this is not a claim that the roster matches every future patch.
+        Browse {repoEnemies.length} enemy dossiers with fan illustrations.
+        Recognition and counters draw on community sources and can vary by game
+        version.
       </p>
       <section className="mt-6 rounded-xl border border-[var(--neutral-edge)]/10 p-5">
         <h2 className="text-xl font-semibold">Global first response</h2>
@@ -83,7 +84,11 @@ export default function Enemies() {
         </summary>
         <nav className="mt-4 flex flex-wrap gap-3">
           {repoEnemies.map((e) => (
-            <a key={e.id} href={'#' + e.id} className="text-[var(--orange-hover)]">
+            <a
+              key={e.id}
+              href={'#' + e.id}
+              className="text-[var(--orange-hover)]"
+            >
               {e.name}
             </a>
           ))}
