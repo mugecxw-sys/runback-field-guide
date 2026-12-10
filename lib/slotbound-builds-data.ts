@@ -388,7 +388,7 @@ export const slotboundBuildsData = {
       desc: 'Oracle copies up to 2 allied attack spells at 80% power. Stack Magic Circle (-40% Mage CD), Demon Pact, Branching Bloom (+1 target on multi-target skills), and Amplify / Ruin / Earthquake Imprints. Melts dense waves and Endless hordes; protect squishy casters with Frost Empress freezes and Guardian Blades.',
     },
     {
-      tag: 'Variant 02 · Boss Shredder',
+      tag: 'Variant 02 · Single-Target Boss Killer',
       title: 'Outlaw + Engineer Execute',
       skeleton:
         '4/6 Outlaw (+35% / +60% DMG vs. ≤40% HP) + 2/3 Engineer (+1 level to all items & manuals) · Pirate King + Cannoneer + Deadeye + Demolitionist + Eclipse',

@@ -4,16 +4,16 @@
   "count": 24,
   "faq": [
     {
-      "question": "Which of these 6 builds is easiest for clearing High Fear (32+ Fear) runs?",
-      "answer": "Aspect of Charon (Moonstone Axe) and Aspect of Pan (Sister Blades) are the safest and most consistent at 32+ Fear. Both allow you to deal massive AoE and single-target damage from mid-to-long range while keeping enemies crowd-controlled inside your Cast."
+      "question": "Which of these builds are easiest for clearing High Fear (32+ Fear) runs?",
+      "answer": "Aspect of Charon (Moonstone Axe) and Aspect of Pan (Sister Blades) are the most forgiving at 32+ Fear. Both deal high AoE and single-target damage from mid-to-long range while holding enemies inside your Cast."
     },
     {
       "question": "Should I use Death or Strength Arcana for these builds?",
-      "answer": "Use Death (4 Grasp) if you are learning Guardian attack patterns or running Aspect of Momus / Aspect of Pan, where a single stray hit during an Omega channel can cost a life. Switch to Strength (4 Grasp) on melee-oriented setups like Aspect of Medea and Black Coat, where stacking 40% damage reduction with Aphrodite's Weak makes your effective HP far higher than having three Death Defiances."
+      "answer": "Take Death (4 Grasp) when learning Guardian patterns or running Aspect of Momus / Aspect of Pan, where getting clipped mid-channel can end a life. Swap to Strength (4 Grasp) on melee setups like Aspect of Medea and Black Coat—combining 40% damage reduction with Aphrodite's Weak stretches your effective HP further than three Death Defiances."
     },
     {
-      "question": "Why do most of these builds rely on Hera's Born Gain for Magick?",
-      "answer": "In Hades II, Born Gain has zero downtime and works while channeling, unlike Lucid Gain (which requires Cast expiration) or Ionic Gain (which requires picking up orbs). Priming 14–20 Magick per refill lets you spam Omega moves nonstop throughout normal encounters and Guardian phases alike."
+      "question": "Why do so many of these builds use Hera's Born Gain for Magick?",
+      "answer": "Born Gain refills Magick with zero downtime and even works mid-channel, whereas Lucid Gain waits for your Cast to expire and Ionic Gain forces you to chase orbs. Priming 14–20 Magick per refill lets you chain Omega moves through both regular rooms and long Guardian phases."
     }
   ],
   "builds": [
@@ -32,7 +32,7 @@
       ],
       "signatureDuo": "Glorious Disaster",
       "title": "Hades 2 Aspect of Melinoë (Witch's Staff) Build Guide: Aetheric Moonburst",
-      "description": "Best Hades 2 V1.143476 Witch's Staff Aspect of Melinoë build using Nova Flourish, Solar Ring, and Glorious Disaster to melt bosses from range.",
+      "description": "Witch's Staff Aspect of Melinoë build for Hades 2 V1.143476 using Nova Flourish, Solar Ring, and Glorious Disaster for safe long-range boss damage.",
       "keywords": [
         "Hades 2 Witch's Staff build",
         "Aspect of Melinoë staff build",
@@ -42,7 +42,7 @@
       "verifiedStatus": "static_data_verified",
       "publishedAt": "2026-12-08T00:00:00.000Z",
       "tldrLabel": "Core Idea",
-      "tldr": "Safe long-range Omega Special artillery and room-wide AoE burst; ideal for learning boss patterns and steady Fear climbing. Boosts Max Magick and Special Base Damage (+0 / +10 / +20 / +30 / +40 / +50 across ranks), turning Omega Special into a fast-charging long-range nuke.",
+      "tldr": "Safe long-range Omega Special artillery that works well for learning boss patterns and climbing Fear. Rank bonuses add Max Magick and flat Special Base Damage (+0 / +10 / +20 / +30 / +40 / +50), turning Omega Special into a fast-charging ranged nuke.",
       "meta": [
         {
           "label": "Nocturnal Arm",
@@ -72,7 +72,7 @@
               "slot": "Special · Apollo",
               "icon": "/images/games/hades-ii/icons/Boon_Apollo_30.webp",
               "name": "Nova Flourish",
-              "desc": "Adds +60% / +114% / +167% / +220% Special damage and +60% AoE size so every Omega Special blankets the arena.",
+              "desc": "Adds +60% / +114% / +167% / +220% Special damage and +60% AoE size so every Omega Special covers most of the arena.",
               "href": "/games/hades-ii/wiki/boons"
             },
             {
@@ -117,7 +117,7 @@
               "slot": "Duo · Apollo + Zeus",
               "icon": "/images/games/hades-ii/icons/Boon_Zeus_41.webp",
               "name": "Glorious Disaster",
-              "desc": "Channels 30 extra Magick into your Omega Cast to call down relentless lightning bolts on trapped Guardians.",
+              "desc": "Channels 30 extra Magick into your Omega Cast to call down continuous lightning bolts on trapped Guardians.",
               "href": "/games/hades-ii/wiki/boons"
             },
             {
@@ -320,19 +320,19 @@
           "heading": "Combat Rotation",
           "items": [
             {
-              "title": "1. Open & Apply Curse",
+              "title": "1. Drop Solar Ring",
               "desc": "Drop Solar Ring on priority targets to apply Daze and lock them down."
             },
             {
-              "title": "2. Trigger Core Loop",
+              "title": "2. Tag Blitz with Attack",
               "desc": "Tap Attack once with Heaven Strike to apply Blitz (activating Origination's 2-Curse bonus)."
             },
             {
-              "title": "3. Sustain & Burst",
+              "title": "3. Kite & Spam Omega Special",
               "desc": "Dash to max range and channel Omega Special repeatedly; step into your expiring Cast to refill Magick via Lucid Gain."
             },
             {
-              "title": "4. Finish & Reset",
+              "title": "4. Drop Total Eclipse on Openings",
               "desc": "Drop Total Eclipse whenever Guardians enter stationary phases."
             }
           ]
@@ -342,7 +342,7 @@
           "heading": "High-Fear Oath Warning",
           "style": "danger",
           "label": "High-Fear Warning",
-          "text": "Avoid Vow of Hubris (BoonManaReserveShrineUpgrade), which primes Magick for every Rare+ Boon and can choke Glorious Disaster's +30 Magick channel cost. Watch out for Vow of Frenzy rushing your charge wind-up."
+          "text": "Avoid Vow of Hubris, which primes Magick for every Rare+ Boon and can choke Glorious Disaster's +30 Magick channel cost. Watch out for Vow of Frenzy rushing your charge wind-up."
         },
         {
           "type": "table",
@@ -358,7 +358,7 @@
               "Special (Core)",
               "Nova Flourish",
               "Apollo",
-              "Adds +60% / +114% / +167% / +220% Special damage and +60% AoE size so every Omega Special blankets the arena."
+              "Adds +60% / +114% / +167% / +220% Special damage and +60% AoE size so every Omega Special covers most of the arena."
             ],
             [
               "Cast (Core)",
@@ -388,7 +388,7 @@
               "Duo (Win Con)",
               "Glorious Disaster",
               "Apollo + Zeus",
-              "Channels 30 extra Magick into your Omega Cast to call down relentless lightning bolts on trapped Guardians."
+              "Channels 30 extra Magick into your Omega Cast to call down continuous lightning bolts on trapped Guardians."
             ],
             [
               "Optional Luxury",
@@ -419,7 +419,7 @@
       ],
       "signatureDuo": "Killer Current",
       "title": "Hades 2 Aspect of Circe (Witch's Staff) Build Guide: Twin-Cast Storm",
-      "description": "Dominate Hades 2 V1.143476 with Witch's Staff Aspect of Circe using Storm Ring, Geyser Spout, and Killer Current for overlapping double Casts.",
+      "description": "Witch's Staff Aspect of Circe build for Hades 2 V1.143476 using Storm Ring, Geyser Spout, and Killer Current for overlapping double Casts.",
       "keywords": [
         "Hades 2 Aspect of Circe build",
         "Circe staff build Hades 2",
@@ -429,7 +429,7 @@
       "verifiedStatus": "static_data_verified",
       "publishedAt": "2026-12-08T00:00:00.000Z",
       "tldrLabel": "Core Idea",
-      "tldr": "High-coverage double-Cast control and electric AoE shredder; melts crowded rooms and large multi-hitbox Guardians. Manifests a second simultaneous Cast around your Animal Familiar whenever you drop your Cast, while empowering Familiar attacks.",
+      "tldr": "Double-Cast zone control built for crowded rooms and wide-hitbox Guardians. Dropping your Cast spawns a second Cast around your Animal Familiar while boosting Familiar attacks.",
       "meta": [
         {
           "label": "Nocturnal Arm",
@@ -698,19 +698,19 @@
           "heading": "Combat Rotation",
           "items": [
             {
-              "title": "1. Open & Apply Curse",
+              "title": "1. Line Up Twin Casts",
               "desc": "Dash near an enemy cluster so your Familiar positions onto a second group, then channel Omega Cast to drop twin Storm Ring + Geyser Spout explosions."
             },
             {
-              "title": "2. Trigger Core Loop",
+              "title": "2. Tag Blitz with Heaven Strike",
               "desc": "Tap Attack (Heaven Strike) to apply Blitz, activating Origination alongside Froth."
             },
             {
-              "title": "3. Sustain & Burst",
+              "title": "3. Poke with Omega Special",
               "desc": "Fire Omega Special from safety while both Storm Rings tick every 0.35s."
             },
             {
-              "title": "4. Finish & Reset",
+              "title": "4. Phase Shift to Reposition",
               "desc": "Trigger Phase Shift during dense projectile phases to reposition and overlap twin Casts."
             }
           ]
@@ -720,7 +720,7 @@
           "heading": "High-Fear Oath Warning",
           "style": "danger",
           "label": "High-Fear Warning",
-          "text": "Vow of Wards (EnemyShieldShrineUpgrade) eats your initial Geyser Spout burst; strip blue armor hearts with Storm Ring ticks first before committing Omega Casts."
+          "text": "Vow of Wards eats your initial Geyser Spout burst; strip blue armor hearts with Storm Ring ticks first before committing Omega Casts."
         },
         {
           "type": "table",
@@ -797,7 +797,7 @@
       ],
       "signatureDuo": "Beach Ball",
       "title": "Hades 2 Best Witch's Staff Build: Aspect of Momus Omega Guide",
-      "description": "Dominate high Fear runs in Hades 2 V1.143476 with the Aspect of Momus Witch's Staff build. Full Poseidon and Apollo Boon priority, Hammers, and 30-Grasp Arcana.",
+      "description": "High-Fear Witch's Staff Aspect of Momus build for Hades 2 V1.143476 with Poseidon and Apollo Boon priority, Daedalus Hammers, and 30-Grasp Arcana.",
       "keywords": [
         "Hades 2 Witch's Staff build",
         "Aspect of Momus build",
@@ -806,7 +806,7 @@
       "verifiedStatus": "static_data_verified",
       "publishedAt": "2026-12-08T00:00:00.000Z",
       "tldrLabel": "Core Idea",
-      "tldr": "The Aspect of Momus transforms the Witch's Staff into an automated artillery engine. Whenever you fire an Omega Attack, Omega Special, or Omega Cast, the aspect leaves behind a station that repeats that exact Omega move up to 3 times in a row. Pairing this automatic repetition with Poseidon's flat Splash damage and Apollo's massive area-of-effect scaling turns every room into a screen-wide detonation zone.",
+      "tldr": "Aspect of Momus turns your Omega moves into stationary turrets: each Omega Attack, Omega Special, or Omega Cast leaves a node that repeats that move up to 3 times. Pairing those repeats with Poseidon's Splash damage and Apollo's wider AoE covers most of the room while you focus on dodging.",
       "meta": [
         {
           "label": "Nocturnal Arm",
@@ -923,7 +923,7 @@
               "slot": "Attack Upgrade",
               "icon": "/images/games/hades-ii/icons/Hammer_Staff_35.webp",
               "name": "Mirrored Thrasher",
-              "desc": "Your Attack hits twice (+5 Magick cost on Omega Attack), turning Nova Strike repeats into devastating close-mid range nukes.",
+              "desc": "Your Attack hits twice (+5 Magick cost on Omega Attack), turning Nova Strike repeats into heavy close-to-mid range bursts.",
               "href": "/games/hades-ii/wiki/hammer-upgrades"
             },
             {
@@ -1168,7 +1168,7 @@
       ],
       "signatureDuo": "Incandescent Aura",
       "title": "Hades 2 Aspect of Anubis (Witch's Staff) Build Guide: Risen Legion",
-      "description": "Complete Hades 2 V1.143476 Hidden Aspect of Anubis build guide. Combine Soul Fields, Shade summons, Flame Strike, and Hera's Hitch for relentless AoE.",
+      "description": "Hidden Aspect of Anubis (Witch's Staff) build for Hades 2 V1.143476 pairing Soul Fields, Shade summons, Flame Strike, and Hera's Hitch for room-wide AoE.",
       "keywords": [
         "Hades 2 Aspect of Anubis build",
         "hidden staff aspect Hades 2",
@@ -1178,7 +1178,7 @@
       "verifiedStatus": "static_data_verified",
       "publishedAt": "2026-12-08T00:00:00.000Z",
       "tldrLabel": "Core Idea",
-      "tldr": "Zone-control necromancer; blankets rooms in ticking Soul Fields and resurrects slain enemies as allied Shades. Replaces standard Staff strikes with lingering damaging Soul Fields, pulls foes with Specials, raises slain foes as Shades, and scales Omega Move Speed/Damage (+10% to +230%, +395% at Perfect).",
+      "tldr": "Zone-control necromancer that covers rooms in ticking Soul Fields and raises slain foes as allied Shades. Replaces normal Staff strikes with lingering Soul Fields, pulls mobs with Specials, and scales Omega Move Speed/Damage (+10% to +230%, +395% at Perfect).",
       "meta": [
         {
           "label": "Nocturnal Arm",
@@ -1244,7 +1244,7 @@
               "slot": "Core Support · Hestia",
               "icon": "/images/games/hades-ii/icons/Boon_Hestia_40.webp",
               "name": "Pyro Technique",
-              "desc": "Accelerates Scorch tick speed by +50% / +125% / +200% / +275%, melting Guardians standing in your Soul Field.",
+              "desc": "Accelerates Scorch tick speed by +50% / +125% / +200% / +275%, burning down Guardians standing in your Soul Field.",
               "href": "/games/hades-ii/wiki/boons"
             },
             {
@@ -1271,7 +1271,7 @@
           "type": "callout",
           "style": "good",
           "label": "Early-Game & Pool Pivot",
-          "text": "If you encounter Apollo alongside Hera, grab Sun Worshiper Duo (+200% Servant damage) to turn your raised Anubis Shades into boss-shredding minions."
+          "text": "If you encounter Apollo alongside Hera, grab Sun Worshiper Duo (+200% Servant damage) to turn your raised Anubis Shades into hard-hitting minions."
         },
         {
           "type": "cards",
@@ -1456,19 +1456,19 @@
           "heading": "Combat Rotation",
           "items": [
             {
-              "title": "1. Open & Apply Curse",
+              "title": "1. Pull & Link with Hitch",
               "desc": "Drop Engagement Ring (Hera) and use Special (Sworn Flourish) to yank enemies together and link them with Hitch."
             },
             {
-              "title": "2. Trigger Core Loop",
+              "title": "2. Stack Soul Fields with Flame Strike",
               "desc": "Tap Attack (Flame Strike) to lay down overlapping Soul Fields that rapidly stack Scorch on every linked target."
             },
             {
-              "title": "3. Sustain & Burst",
+              "title": "3. Detonate with Omega Attack",
               "desc": "Channel Omega Attack when Magick is high to detonate the field and trigger Born Gain -> Incandescent Aura."
             },
             {
-              "title": "4. Finish & Reset",
+              "title": "4. Grab Scarab Etchings for Bosses",
               "desc": "Prioritize Scarab Etchings Hammer before Tartarus/Summit so Shades spawn during Guardian phases."
             }
           ]
@@ -1478,7 +1478,7 @@
           "heading": "High-Fear Oath Warning",
           "style": "danger",
           "label": "High-Fear Warning",
-          "text": "Vow of Hordes (EnemyCountShrineUpgrade) actually helps Anubis by giving you more fodder to raise as Shades, whereas Vow of Rivals (BossDifficultyShrineUpgrade) requires Scarab Etchings so you don't run out of Shade spawns."
+          "text": "Vow of Hordes actually helps Anubis by giving you more fodder to raise as Shades, whereas Vow of Rivals requires Scarab Etchings so you don't run out of Shade spawns."
         },
         {
           "type": "table",
@@ -1518,7 +1518,7 @@
               "Core Support",
               "Pyro Technique",
               "Hestia",
-              "Accelerates Scorch tick speed by +50% / +125% / +200% / +275%, melting Guardians standing in your Soul Field."
+              "Accelerates Scorch tick speed by +50% / +125% / +200% / +275%, burning down Guardians standing in your Soul Field."
             ],
             [
               "Duo (Win Con)",
@@ -1554,7 +1554,7 @@
       ],
       "signatureDuo": "Glamour Gain",
       "title": "Hades 2 Aspect of Melinoë (Sister Blades) Build Guide: Shadow Backstab",
-      "description": "Melt Guardians from behind with Sister Blades Aspect of Melinoë using Flutter Strike, Back Burner, and Sweet Surrender.",
+      "description": "Sister Blades Aspect of Melinoë backstab build for Hades 2 V1.143476 using Flutter Strike, Back Burner, and Sweet Surrender.",
       "keywords": [
         "Hades 2 Sister Blades build",
         "Aspect of Melinoë daggers",
@@ -1564,7 +1564,7 @@
       "verifiedStatus": "static_data_verified",
       "publishedAt": "2026-12-08T00:00:00.000Z",
       "tldrLabel": "Core Idea",
-      "tldr": "High-mobility melee assassin; shreds single-target Guardians in seconds by stacking Backstab, Weak, and Daze multipliers. Grants massive bonus Backstab Damage (+40% at Rank II up to +250% at Rank V, +600% at Perfect) to all Attacks and Specials.",
+      "tldr": "Fast melee backstab setup that stacks Backstab, Weak, and Daze multipliers against Guardians. Adds +40% Backstab Damage at Rank II up to +250% at Rank V (+600% at Perfect) on all Attacks and Specials.",
       "meta": [
         {
           "label": "Nocturnal Arm",
@@ -1849,19 +1849,19 @@
           "heading": "Combat Rotation",
           "items": [
             {
-              "title": "1. Open & Apply Curse",
+              "title": "1. Sprint Through for Daze",
               "desc": "Sprint through the enemy with Blinding Rush to apply Daze (9.0s) and position directly behind them."
             },
             {
-              "title": "2. Trigger Core Loop",
+              "title": "2. Drop Rapture Ring",
               "desc": "Drop Rapture Ring (Weak) to trigger Origination and Sweet Surrender simultaneously."
             },
             {
-              "title": "3. Sustain & Burst",
+              "title": "3. Blink & Backstab Combo",
               "desc": "Hold Omega Attack to blink behind the target, then spam your rapid Attack combo (Flutter Strike) into their back."
             },
             {
-              "title": "4. Finish & Reset",
+              "title": "4. Reposition When Boss Turns",
               "desc": "Repeat Dash-through -> Backstab combo whenever the boss turns to face you."
             }
           ]
@@ -1871,7 +1871,7 @@
           "heading": "High-Fear Oath Warning",
           "style": "danger",
           "label": "High-Fear Warning",
-          "text": "Vow of Pain (EnemyDamageShrineUpgrade) and Vow of Scars (HealingReductionShrineUpgrade) threaten your 80% HP threshold for Shameless Attitude—prioritize The Lovers Arcana and Broken Resolve (10%–16% Weak damage reduction)."
+          "text": "Vow of Pain and Vow of Scars threaten your 80% HP threshold for Shameless Attitude—prioritize The Lovers Arcana and Broken Resolve (10%–16% Weak damage reduction)."
         },
         {
           "type": "table",
@@ -1948,7 +1948,7 @@
       ],
       "signatureDuo": "Scalding Vapor",
       "title": "Hades 2 Best Sister Blades Build: Aspect of Pan Poseidon Hestia Guide",
-      "description": "Melt bosses effortlessly with the Aspect of Pan Sister Blades build in Hades 2 V1.143476. Complete Wave Flourish, Smolder Ring, and Scalding Vapor setup.",
+      "description": "Sister Blades Aspect of Pan build for Hades 2 V1.143476 using Wave Flourish, Smolder Ring, and Scalding Vapor for homing dagger bursts.",
       "keywords": [
         "Hades 2 Sister Blades build",
         "Aspect of Pan build",
@@ -1957,7 +1957,7 @@
       "verifiedStatus": "static_data_verified",
       "publishedAt": "2026-12-08T00:00:00.000Z",
       "tldrLabel": "Core Idea",
-      "tldr": "The Aspect of Pan turns the Sister Blades into a mid-range homing missile launcher. Every dagger fired by your Omega Special automatically curves into enemies trapped inside your Cast (+5 max shots at Rank V). Because you fire a high volume of low-base-damage daggers, stacking flat on-hit damage via Poseidon's Wave Flourish and triggering Scalding Vapor with Hestia produces unmatched single-target DPS.",
+      "tldr": "Aspect of Pan turns your Omega Special into homing daggers that curve straight into enemies standing inside your Cast (+5 max shots at Rank V). Because you fire a high volume of low-base-damage hits, flat on-hit damage from Poseidon's Wave Flourish plus Hestia's Scalding Vapor scales single-target DPS fast.",
       "meta": [
         {
           "label": "Nocturnal Arm",
@@ -2230,7 +2230,7 @@
             },
             {
               "title": "3. Full Omega Special",
-              "desc": "Hold Special to unleash a full homing volley of Wave Flourish daggers, triggering Froth and Scalding Vapor."
+              "desc": "Hold Special to fire a full homing volley of Wave Flourish daggers, triggering Froth and Scalding Vapor."
             },
             {
               "title": "4. Refresh Cast First",
@@ -2319,7 +2319,7 @@
       ],
       "signatureDuo": "Romantic Spark",
       "title": "Hades 2 Aspect of Artemis (Sister Blades) Build Guide: Parry & Blitz",
-      "description": "Master the parry counter-attack playstyle of Sister Blades Aspect of Artemis using Heaven Strike, Passion Rush, and Romantic Spark.",
+      "description": "Sister Blades Aspect of Artemis parry build for Hades 2 V1.143476 using Heaven Strike, Passion Rush, and Romantic Spark.",
       "keywords": [
         "Hades 2 Aspect of Artemis build",
         "Artemis daggers build",
@@ -2329,7 +2329,7 @@
       "verifiedStatus": "static_data_verified",
       "publishedAt": "2026-12-08T00:00:00.000Z",
       "tldrLabel": "Core Idea",
-      "tldr": "High-skill counter-attack duelist; rewards well-timed Parries with invulnerability, massive Crit chance, and rapid Blitz detonations. Allows you to Parry incoming hits while channeling Omega Attack (1.0s Invulnerability, 9.0s buff duration, 10.0s cooldown), accelerating Omega Attack speed and boosting Crit chance.",
+      "tldr": "Counter-attack duelist built around timing Omega Attack Parries for invulnerability, Crit chance, and quick Blitz pops. Channeling Omega Attack lets you Parry incoming hits (1.0s invulnerability, 9.0s buff, 10.0s cooldown) while speeding up Omega Attack and boosting Crit chance.",
       "meta": [
         {
           "label": "Nocturnal Arm",
@@ -2598,20 +2598,20 @@
           "heading": "Combat Rotation",
           "items": [
             {
-              "title": "1. Open & Apply Curse",
+              "title": "1. Time the Omega Attack Parry",
               "desc": "Hold Omega Attack just as a Guardian telegraphs an attack to trigger Aspect of Artemis's Parry (1.0s invulnerability + 9.0s Crit/speed buff)."
             },
             {
-              "title": "2. Trigger Core Loop",
+              "title": "2. Release Behind Boss for Blitz",
               "desc": "Release Omega Attack (Heaven Strike + Arc Flash) behind the boss to apply and instantly pop Blitz."
             },
             {
-              "title": "3. Sustain & Burst",
+              "title": "3. Sprint Through for Romantic Spark",
               "desc": "Sprint through the boss with Passion Rush (Weak) to trigger Romantic Spark (+80% Blitz explosion)."
             },
             {
-              "title": "4. Finish & Reset",
-              "desc": "Unleash rapid Attack combos for the remaining 9.0s buff window before resetting."
+              "title": "4. Spend the 9s Crit Window",
+              "desc": "Chain rapid Attack combos for the remaining 9.0s buff window before resetting."
             }
           ]
         },
@@ -2620,7 +2620,7 @@
           "heading": "High-Fear Oath Warning",
           "style": "danger",
           "label": "High-Fear Warning",
-          "text": "Vow of Frenzy (EnemySpeedShrineUpgrade) alters enemy attack timings—practice adjusted Parry windows on early rooms before committing to aggressive blocks."
+          "text": "Vow of Frenzy alters enemy attack timings—practice adjusted Parry windows on early rooms before committing to aggressive blocks."
         },
         {
           "type": "table",
@@ -2696,17 +2696,17 @@
       ],
       "signatureDuo": "Carnal Pleasure",
       "title": "Hades 2 Aspect of the Morrigan (Sister Blades) Build Guide: Blood Triad",
-      "description": "Master Sister Blades Hidden Aspect of the Morrigan in Hades 2 V1.143476. Weave Attack, Special, and Omega marks to trigger massive Blood Triad bursts.",
+      "description": "Sister Blades Hidden Aspect of the Morrigan build for Hades 2 V1.143476 weaving Attack, Special, and Omega hits for Blood Triad bursts.",
       "keywords": [
         "Hades 2 Aspect of the Morrigan build",
         "hidden dagger aspect Hades 2",
-        "DaggerTripleAspect build",
+        "Hidden Aspect of the Morrigan build",
         "Blood Triad Hades 2"
       ],
       "verifiedStatus": "static_data_verified",
       "publishedAt": "2026-12-08T00:00:00.000Z",
       "tldrLabel": "Core Idea",
-      "tldr": "Rhythmic 3-step combo assassin; weaves Attack, Special, and Omega hits to detonate huge fixed-burst Blood Triad marks. Hidden Aspect of Sister Blades (DaggerTripleAspect). Applying all three distinct marks (Attack, Special, and Omega) to a foe triggers the Blood Triad detonation.",
+      "tldr": "Rhythmic 3-hit combo setup built around proccing Blood Triad bursts. Hidden Aspect of Sister Blades: landing Attack, Special, and an Omega move on the same enemy triggers a heavy fixed-damage Blood Triad detonation.",
       "meta": [
         {
           "label": "Nocturnal Arm",
@@ -2975,15 +2975,15 @@
           "heading": "Combat Rotation",
           "items": [
             {
-              "title": "1. Open & Apply Curse",
+              "title": "1. Group Foes with Rapture Ring",
               "desc": "Dash in and drop Rapture Ring (Weak) to group foes and activate Origination."
             },
             {
-              "title": "2. Trigger Core Loop",
+              "title": "2. Run the 3-Hit Triad Loop",
               "desc": "Execute the 3-step Triad rhythm: Attack (Vicious Strike -> Mark 1 + Wounds) -> Special (Flutter Flourish -> Mark 2) -> Omega Attack / Omega Special (Mark 3 -> Blood Triad detonation!)."
             },
             {
-              "title": "3. Sustain & Burst",
+              "title": "3. Grab Plasma & Repeat",
               "desc": "Collect dropped Plasma orbs to accelerate your animation speed and repeat the 3-hit loop."
             }
           ]
@@ -2993,7 +2993,7 @@
           "heading": "High-Fear Oath Warning",
           "style": "danger",
           "label": "High-Fear Warning",
-          "text": "Vow of Wards (EnemyShieldShrineUpgrade) blocks mark application until shield hearts are stripped—use a quick fan of Specials first to clear Wards before starting your Triad combo."
+          "text": "Vow of Wards blocks mark application until shield hearts are stripped—use a quick fan of Specials first to clear Wards before starting your Triad combo."
         },
         {
           "type": "table",
@@ -3069,7 +3069,7 @@
       ],
       "signatureDuo": "Sunny Disposition",
       "title": "Hades 2 Aspect of Melinoë (Umbral Flames) Build Guide: Infernal Orbit",
-      "description": "Shred bosses in close-to-mid range with Umbral Flames Aspect of Melinoë using Flutter Flourish, Heart Breaker, and Sunny Disposition.",
+      "description": "Umbral Flames Aspect of Melinoë build for Hades 2 V1.143476 using Flutter Flourish, Heart Breaker, and Sunny Disposition for close-to-mid range Crits.",
       "keywords": [
         "Hades 2 Umbral Flames build",
         "Aspect of Melinoë torch build",
@@ -3079,7 +3079,7 @@
       "verifiedStatus": "static_data_verified",
       "publishedAt": "2026-12-08T00:00:00.000Z",
       "tldrLabel": "Core Idea",
-      "tldr": "High-crit orbiting blender; surrounds Melinoë with long-lasting critical Special flames that spawn nonstop Heartthrob explosions. Grants bonus Critical Strike chance to Specials and extends the duration of your orbiting Omega Special flames.",
+      "tldr": "Orbiting Crit setup that wraps Melinoë in long-lasting Special flames and triggers steady Heartthrob blasts. Adds Critical Strike chance to Specials and extends how long your orbiting Omega Special flames stay active.",
       "meta": [
         {
           "label": "Nocturnal Arm",
@@ -3357,19 +3357,19 @@
           "heading": "Combat Rotation",
           "items": [
             {
-              "title": "1. Open & Apply Curse",
+              "title": "1. Apply Daze & Weak",
               "desc": "Drop Solar Ring (Daze) on enemies and dash through them with Passion Rush (Weak) to activate Origination."
             },
             {
-              "title": "2. Trigger Core Loop",
+              "title": "2. Double-Channel Omega Special",
               "desc": "Channel Omega Special (Flutter Flourish) twice to wrap yourself in overlapping critical flame rings and spawn Sunny Disposition Heartthrobs."
             },
             {
-              "title": "3. Sustain & Burst",
+              "title": "3. Circle Bosses at Close Range",
               "desc": "Circle bosses at close-to-mid range so every orbiting flame hits repeatedly while Heartthrobs detonate on contact."
             },
             {
-              "title": "4. Finish & Reset",
+              "title": "4. Refill in Solar Ring",
               "desc": "Step inside your expiring Solar Ring to refill Magick via Lucid Gain and refresh your orbits."
             }
           ]
@@ -3379,7 +3379,7 @@
           "heading": "High-Fear Oath Warning",
           "style": "danger",
           "label": "High-Fear Warning",
-          "text": "Vow of Pain (EnemyDamageShrineUpgrade) punishes sloppy close-range circling—keep Weak (30% enemy damage reduction) and Broken Resolve active on Guardians at all times."
+          "text": "Vow of Pain punishes sloppy close-range circling—keep Weak (30% enemy damage reduction) and Broken Resolve active on Guardians at all times."
         },
         {
           "type": "table",
@@ -3455,7 +3455,7 @@
       ],
       "signatureDuo": "Killer Current",
       "title": "Hades 2 Aspect of Eos (Umbral Flames) Build Guide: Daybreaker Pulse",
-      "description": "Control the arena with Umbral Flames Aspect of Eos using Heaven Strike, Wave Flourish, Killer Current, and Air Quality.",
+      "description": "Umbral Flames Aspect of Eos build for Hades 2 V1.143476 using Heaven Strike, Wave Flourish, Killer Current, and Air Quality.",
       "keywords": [
         "Hades 2 Aspect of Eos build",
         "Eos torch build Hades 2",
@@ -3465,7 +3465,7 @@
       "verifiedStatus": "static_data_verified",
       "publishedAt": "2026-12-08T00:00:00.000Z",
       "tldrLabel": "Core Idea",
-      "tldr": "Tactical projectile controller; launches a slow-moving pulsing Daybreaker orb that copies your Specials and snaps back when you Sprint. Omega Attack launches a slow-moving Daybreaker orb that emits periodic blasts (2.0s fuse/interval), copies your Special projectiles, and recalls toward you whenever you Sprint.",
+      "tldr": "Projectile-control setup built around the slow-moving Daybreaker orb. Omega Attack launches Daybreaker, which pulses every 2.0s, copies your Special shots, and snaps back toward you whenever you Sprint.",
       "meta": [
         {
           "label": "Nocturnal Arm",
@@ -3734,19 +3734,19 @@
           "heading": "Combat Rotation",
           "items": [
             {
-              "title": "1. Open & Apply Curse",
+              "title": "1. Launch Daybreaker into Mid-Room",
               "desc": "Channel Omega Attack (Heaven Strike) to launch Daybreaker into the center of the room."
             },
             {
-              "title": "2. Trigger Core Loop",
+              "title": "2. Tap Special to Copy Splash Shots",
               "desc": "Tap Special (Wave Flourish) so Daybreaker spawns orbiting Splash projectiles that apply Froth."
             },
             {
-              "title": "3. Sustain & Burst",
+              "title": "3. Sprint to Drag Daybreaker Back",
               "desc": "Dash/Sprint across the arena to pull Daybreaker back through the boss (Blitz + Froth = Origination + Killer Current)."
             },
             {
-              "title": "4. Finish & Reset",
+              "title": "4. Relaunch When Orb Expires",
               "desc": "Re-launch Daybreaker whenever the previous orb expires."
             }
           ]
@@ -3756,7 +3756,7 @@
           "heading": "High-Fear Oath Warning",
           "style": "danger",
           "label": "High-Fear Warning",
-          "text": "Vow of Time (BiomeSpeedShrineUpgrade) is easily handled if you keep Sprinting to drag Daybreaker across multiple enemy waves instead of waiting for its slow travel speed."
+          "text": "Vow of Time is easily handled if you keep Sprinting to drag Daybreaker across multiple enemy waves instead of waiting for its slow travel speed."
         },
         {
           "type": "table",
@@ -3833,7 +3833,7 @@
       ],
       "signatureDuo": "Hail Storm / King's Ransom",
       "title": "Hades 2 Best Umbral Flames Build: Aspect of Moros Detonation Guide",
-      "description": "Clear rooms in seconds with the Aspect of Moros Umbral Flames build in Hades 2 V1.143476. Best Hera, Zeus, and Demeter Boons, Hammers, and Arcana setup.",
+      "description": "Umbral Flames Aspect of Moros build for Hades 2 V1.143476 with Hera, Zeus, and Demeter Boons, Daedalus Hammers, and 30-Grasp Arcana.",
       "keywords": [
         "Hades 2 Umbral Flames build",
         "Aspect of Moros build",
@@ -3842,7 +3842,7 @@
       "verifiedStatus": "static_data_verified",
       "publishedAt": "2026-12-08T00:00:00.000Z",
       "tldrLabel": "Core Idea",
-      "tldr": "The Aspect of Moros rewrites how the Umbral Flames deal damage. Your Attacks linger in place for up to 6.0s, and whenever one of your Specials strikes a lingering Attack orb, it detonates in a huge explosion (dealing up to +60% bonus blast damage at Rank V). Surrounding yourself with orbiting Omega Specials while firing continuous Attacks creates an unstoppable rolling wall of explosions.",
+      "tldr": "Aspect of Moros changes how Umbral Flames deal damage: Attacks linger in place for up to 6.0s, and whenever a Special hits a lingering Attack orb, it explodes for up to +60% bonus blast damage at Rank V. Keeping orbiting Omega Specials up while holding Attack turns every room into a chain of blasts.",
       "meta": [
         {
           "label": "Nocturnal Arm",
@@ -3917,7 +3917,7 @@
               "slot": "Duo · Zeus + Demeter",
               "icon": "/images/games/hades-ii/icons/Boon_Zeus_42.webp",
               "name": "Hail Storm",
-              "desc": "Enemies afflicted with Freeze are struck by lightning bolts every 0.25s, melting frozen packs effortlessly.",
+              "desc": "Enemies afflicted with Freeze are struck by lightning bolts every 0.25s, burning down frozen packs effortlessly.",
               "href": "/games/hades-ii/wiki/boons"
             },
             {
@@ -4205,17 +4205,17 @@
       ],
       "signatureDuo": "Romantic Spark",
       "title": "Hades 2 Aspect of Supay (Umbral Flames) Build Guide: Phantom Autopilot",
-      "description": "Dominate Hades 2 V1.143476 with Umbral Flames Hidden Aspect of Supay. Automate Attacks and Specials while supercharging Sprint Boons with Romantic Spark.",
+      "description": "Umbral Flames Hidden Aspect of Supay build for Hades 2 V1.143476 automating Attacks and Specials while scaling Sprint damage with Romantic Spark.",
       "keywords": [
         "Hades 2 Aspect of Supay build",
         "hidden torch aspect Hades 2",
-        "TorchAutofireAspect build",
+        "Hidden Aspect of Supay build",
         "Thunder Rush build"
       ],
       "verifiedStatus": "static_data_verified",
       "publishedAt": "2026-12-08T00:00:00.000Z",
       "tldrLabel": "Core Idea",
-      "tldr": "Hands-free kiting and Sprint-damage specialist; fires Attacks and Specials automatically while turning your Rush Boon into a primary nuke. Hidden Aspect of Umbral Flames (TorchAutofireAspect). Attacks and Specials fire automatically without manual input, while boosting Sprint/Rush Boon damage (+10% to +230% across ranks, +395% at Perfect; 4.0s autofire surge).",
+      "tldr": "Hands-free kiting setup that fires Attacks and Specials automatically while turning your Rush Boon into your main burst. Hidden Aspect of Umbral Flames: fires Attacks and Specials on autopilot and scales Rush Boon damage (+10% to +230% across ranks, +395% at Perfect; 4.0s autofire surge).",
       "meta": [
         {
           "label": "Nocturnal Arm",
@@ -4491,19 +4491,19 @@
           "heading": "Combat Rotation",
           "items": [
             {
-              "title": "1. Open & Apply Curse",
+              "title": "1. Hold Sprint & Let Autofire Work",
               "desc": "Enter the room and hold Sprint (Thunder Rush)—your Attacks (Heaven Strike) and Specials fire automatically while you dodge."
             },
             {
-              "title": "2. Trigger Core Loop",
+              "title": "2. Drop Rapture Ring as You Pass",
               "desc": "Tap Cast (Rapture Ring) as you pass enemies to apply Weak and activate Origination."
             },
             {
-              "title": "3. Sustain & Burst",
+              "title": "3. Sprint Through for Romantic Spark",
               "desc": "Sprint directly through Weak + Blitz enemies to trigger Romantic Spark (+80% Blitz explosion) on cooldown."
             },
             {
-              "title": "4. Finish & Reset",
+              "title": "4. Refresh Surge Every 4s",
               "desc": "Tap Omega Special every 4.0s to refresh Supay's rapid-fire surge."
             }
           ]
@@ -4513,7 +4513,7 @@
           "heading": "High-Fear Oath Warning",
           "style": "danger",
           "label": "High-Fear Warning",
-          "text": "Vow of Frenzy (EnemySpeedShrineUpgrade) is easily countered because you never have to stand still to attack—just keep Sprinting in wide figure-eights around the arena."
+          "text": "Vow of Frenzy is easily countered because you never have to stand still to attack—just keep Sprinting in wide figure-eights around the arena."
         },
         {
           "type": "table",
@@ -4589,7 +4589,7 @@
       ],
       "signatureDuo": "Hearty Appetite",
       "title": "Hades 2 Aspect of Melinoë (Moonstone Axe) Build Guide: Juggernaut Cleave",
-      "description": "Smash Guardians for massive single-hit numbers with Moonstone Axe Aspect of Melinoë using Flutter Strike, Weed Killer, and Hearty Appetite.",
+      "description": "Moonstone Axe Aspect of Melinoë build for Hades 2 V1.143476 using Flutter Strike, Weed Killer, and Hearty Appetite for heavy single-hit cleaves.",
       "keywords": [
         "Hades 2 Moonstone Axe build",
         "Aspect of Melinoë axe build",
@@ -4599,7 +4599,7 @@
       "verifiedStatus": "static_data_verified",
       "publishedAt": "2026-12-08T00:00:00.000Z",
       "tldrLabel": "Core Idea",
-      "tldr": "High-HP frontline bruiser; converts huge flat Attack base damage and stacked Max Life into devastating cleaves. Grants flat Attack Base Damage (+0 / +30 / +35 / +40 / +50 across ranks, +60 at Perfect) and bonus Max Life.",
+      "tldr": "High-HP frontline bruiser built around huge flat Attack base damage and stacked Max Life. Grants flat Attack Base Damage (+0 / +30 / +35 / +40 / +50 across ranks, +60 at Perfect) plus bonus Max Life.",
       "meta": [
         {
           "label": "Nocturnal Arm",
@@ -4877,15 +4877,15 @@
           "heading": "Combat Rotation",
           "items": [
             {
-              "title": "1. Open & Apply Curse",
+              "title": "1. Freeze & Tag Weak First",
               "desc": "Dash in, drop Arctic Ring (Freeze + Chill), and brush enemies with Passion Rush (Weak) to trigger Origination."
             },
             {
-              "title": "2. Trigger Core Loop",
+              "title": "2. Land the 3-Hit Combo Safely",
               "desc": "Execute your 3-hit Attack combo (Dash-Strike -> Attack 2 -> Finisher) while the target is Frozen."
             },
             {
-              "title": "3. Sustain & Burst",
+              "title": "3. Spin Clear with Omega Attack",
               "desc": "When surrounded by mobs, channel Omega Attack (Weed Killer) to spin through the pack and wipe the wave."
             }
           ]
@@ -4895,7 +4895,7 @@
           "heading": "High-Fear Oath Warning",
           "style": "danger",
           "label": "High-Fear Warning",
-          "text": "Vow of Frenzy (EnemySpeedShrineUpgrade) punishes greedy 3rd-hit finishers—never commit to the slow overhead slam unless the enemy is Frozen by Arctic Ring or recovering from an attack."
+          "text": "Vow of Frenzy punishes greedy 3rd-hit finishers—never commit to the slow overhead slam unless the enemy is Frozen by Arctic Ring or recovering from an attack."
         },
         {
           "type": "table",
@@ -4972,7 +4972,7 @@
       ],
       "signatureDuo": "Local Climate + Prominence Flare",
       "title": "Hades 2 Best Moonstone Axe Build: Aspect of Charon Cast Nuke Guide",
-      "description": "Master the safest Moonstone Axe build in Hades 2 V1.143476 with Aspect of Charon. Full Apollo and Demeter Cast detonation setup, Hammers, and Arcana.",
+      "description": "Safe ranged Moonstone Axe Aspect of Charon build for Hades 2 V1.143476 with Apollo and Demeter Cast detonations, Hammers, and Arcana.",
       "keywords": [
         "Hades 2 Moonstone Axe build",
         "Aspect of Charon build",
@@ -4981,7 +4981,7 @@
       "verifiedStatus": "static_data_verified",
       "publishedAt": "2026-12-08T00:00:00.000Z",
       "tldrLabel": "Core Idea",
-      "tldr": "While the Moonstone Axe is normally a slow melee weapon, the Aspect of Charon completely transforms it into a long-range tactical bomber. Striking your own Cast with your Special detonates the Cast immediately as an Omega Cast, dealing massive AoE burst damage (+30% Omega Cast size and damage at Rank V) without ever forcing you into melee range.",
+      "tldr": "Moonstone Axe is normally a slow melee weapon, but Aspect of Charon turns it into a long-range Cast detonator. Hitting your own Cast with Special blows it up immediately as an Omega Cast (+30% size and damage at Rank V), letting you deal heavy AoE without stepping into melee.",
       "meta": [
         {
           "label": "Nocturnal Arm",
@@ -5343,7 +5343,7 @@
       ],
       "signatureDuo": "Cutting Edge",
       "title": "Hades 2 Aspect of Thanatos (Moonstone Axe) Build Guide: Reaper's Whirlwind",
-      "description": "Spin through arenas with massive stacked Crit chance using Moonstone Axe Aspect of Thanatos, Vicious Strike, and Psychic Whirlwind.",
+      "description": "Moonstone Axe Aspect of Thanatos Crit build for Hades 2 V1.143476 using Vicious Strike and Psychic Whirlwind.",
       "keywords": [
         "Hades 2 Aspect of Thanatos build",
         "Thanatos axe build Hades 2",
@@ -5353,7 +5353,7 @@
       "verifiedStatus": "static_data_verified",
       "publishedAt": "2026-12-08T00:00:00.000Z",
       "tldrLabel": "Core Idea",
-      "tldr": "High-speed spinning Crit blender; stacks Mortality Critical chance on every hit and shreds bosses when paired with Psychic Whirlwind. Increases Attack Speed (+2% per rank scaling) and grants stacking Mortality Critical chance whenever you strike foes until you take damage.",
+      "tldr": "Fast-spinning Crit setup that stacks Mortality Critical chance on every hit and pairs cleanly with Psychic Whirlwind. Increases Attack Speed (+2% per rank) and builds stacking Mortality Crit chance until you take damage.",
       "meta": [
         {
           "label": "Nocturnal Arm",
@@ -5622,15 +5622,15 @@
           "heading": "Combat Rotation",
           "items": [
             {
-              "title": "1. Open & Apply Curse",
+              "title": "1. Blind Foes with Solar Ring",
               "desc": "Drop Solar Ring (Daze) to blind enemies and activate Origination alongside Wounds."
             },
             {
-              "title": "2. Trigger Core Loop",
-              "desc": "Channel Omega Attack (Vicious Strike) to unleash your spinning Whirlwind—if you have Psychic Whirlwind, continue attacking while the spin runs independently!"
+              "title": "2. Channel Omega Attack Whirlwind",
+              "desc": "Channel Omega Attack (Vicious Strike) to start your spinning Whirlwind—if you have Psychic Whirlwind, continue attacking while the spin runs independently!"
             },
             {
-              "title": "3. Sustain & Burst",
+              "title": "3. Kite Cleanly to Keep Mortality",
               "desc": "Collect Plasma orbs and kite cleanly around bosses so your Mortality Crit gauge stays maxed at 13%+."
             }
           ]
@@ -5640,7 +5640,7 @@
           "heading": "High-Fear Oath Warning",
           "style": "danger",
           "label": "High-Fear Warning",
-          "text": "Vow of Frenzy (EnemySpeedShrineUpgrade) and Vow of Hordes (EnemyCountShrineUpgrade) increase the risk of stray chip damage resetting your Mortality stacks—use The Lovers Arcana and Daze religiously."
+          "text": "Vow of Frenzy and Vow of Hordes increase the risk of stray chip damage resetting your Mortality stacks—use The Lovers Arcana and Daze religiously."
         },
         {
           "type": "table",
@@ -5717,17 +5717,17 @@
       ],
       "signatureDuo": "Coffin Nail / Hostile Environment",
       "title": "Hades 2 Aspect of Nergal (Moonstone Axe) Build Guide: Berserker Tank",
-      "description": "Out-heal and out-brawl Guardians with Moonstone Axe Hidden Aspect of Nergal using Berserk lifesteal, Vicious Strike, and Tough Gain.",
+      "description": "Moonstone Axe Hidden Aspect of Nergal sustain build for Hades 2 V1.143476 using Berserk lifesteal, Vicious Strike, and Tough Gain.",
       "keywords": [
         "Hades 2 Aspect of Nergal build",
         "hidden axe aspect Hades 2",
-        "AxeRallyAspect build",
+        "Hidden Aspect of Nergal build",
         "Nergal lifesteal build"
       ],
       "verifiedStatus": "static_data_verified",
       "publishedAt": "2026-12-08T00:00:00.000Z",
       "tldrLabel": "Core Idea",
-      "tldr": "Self-healing frontline juggernaut; enters Berserk frenzy after landing a few heavy slams, gaining +65% speed and lifesteal on every hit. Hidden Aspect of Moonstone Axe (AxeRallyAspect). Replaces standard combo with heavy slams; landing 21 hits (9 at Rank V, 4 at Perfect) triggers Berserk (8.0s duration, +65% Attack/Move Speed, and 1 Life restored per hit).",
+      "tldr": "Self-healing melee brawler that triggers Berserk after a handful of heavy slams for +65% speed and lifesteal. Hidden Aspect of Moonstone Axe: replaces the standard combo with heavy slams; landing 21 hits (9 at Rank V, 4 at Perfect) triggers Berserk (8.0s, +65% Attack/Move Speed, 1 Life restored per hit).",
       "meta": [
         {
           "label": "Nocturnal Arm",
@@ -5996,15 +5996,15 @@
           "heading": "Combat Rotation",
           "items": [
             {
-              "title": "1. Open & Apply Curse",
+              "title": "1. Dash-Strike into Slams for Berserk",
               "desc": "Open with Dash-Strike (Dashing Heave counts as 2 hits!) into Attack slams (Vicious Strike) to trigger Berserk within 2–3 seconds."
             },
             {
-              "title": "2. Trigger Core Loop",
+              "title": "2. Freeze Boss & Mash Slams",
               "desc": "Drop Arctic Ring (Freeze) on the boss once Berserk (+65% speed + lifesteal) activates so you can mash slams nonstop and heal back any chip damage."
             },
             {
-              "title": "3. Sustain & Burst",
+              "title": "3. Spend Tough Gain on Omega Attack",
               "desc": "Use Omega Attack when Magick refills via Tough Gain to cleave entire rooms."
             }
           ]
@@ -6014,7 +6014,7 @@
           "heading": "High-Fear Oath Warning",
           "style": "danger",
           "label": "High-Fear Warning",
-          "text": "Vow of Scars (HealingReductionShrineUpgrade) directly nerfs Nergal's Berserk lifesteal and Blood Spree—never run Lv3 Vow of Scars (0% healing) with Aspect of Nergal."
+          "text": "Vow of Scars directly nerfs Nergal's Berserk lifesteal and Blood Spree—never run Lv3 Vow of Scars (0% healing) with Aspect of Nergal."
         },
         {
           "type": "table",
@@ -6090,7 +6090,7 @@
       ],
       "signatureDuo": "Ripple Effect",
       "title": "Hades 2 Aspect of Melinoë (Argent Skull) Build Guide: Last-Shell Barrage",
-      "description": "Maximize Argent Skull Aspect of Melinoë damage by keeping spent Shells on the ground with Wave Strike, Slippery Slope, and Born Gain.",
+      "description": "Argent Skull Aspect of Melinoë build for Hades 2 V1.143476 using Wave Strike, Slippery Slope, and Born Gain to buff your final Shell.",
       "keywords": [
         "Hades 2 Argent Skull build",
         "Aspect of Melinoë skull build",
@@ -6100,7 +6100,7 @@
       "verifiedStatus": "static_data_verified",
       "publishedAt": "2026-12-08T00:00:00.000Z",
       "tldrLabel": "Core Idea",
-      "tldr": "High-tempo explosive artillery; maintains spent Shells on the ground to supercharge your final Shell into a rapid-fire cannon. Increases Attack Base Damage (+0 / +3 / +6 / +9 / +12 across ranks, +21 at Perfect) for every spent Shell currently lying on the ground.",
+      "tldr": "Explosive artillery setup that leaves spent Shells on the ground to supercharge your last Shell. Adds flat Attack Base Damage (+0 / +3 / +6 / +9 / +12 across ranks, +21 at Perfect) for every spent Shell lying on the floor.",
       "meta": [
         {
           "label": "Nocturnal Arm",
@@ -6223,7 +6223,7 @@
               "slot": "Argent Skull Hammer",
               "icon": "/images/games/hades-ii/icons/Hammer_Lob_10.webp",
               "name": "Wide Grin",
-              "desc": "Fires all remaining Shells at once in a wide spread—devastating at close range.",
+              "desc": "Fires all remaining Shells at once in a wide spread—hits hard at close range.",
               "href": "/games/hades-ii/wiki/hammer-upgrades"
             },
             {
@@ -6369,16 +6369,16 @@
           "heading": "Combat Rotation",
           "items": [
             {
-              "title": "1. Open & Apply Curse",
+              "title": "1. Park 2–4 Shells on the Floor",
               "desc": "Fire all Shells except 1 away from your feet so 2–4 spent Shells sit on the ground, maxing out Aspect of Melinoë's base damage bonus."
             },
             {
-              "title": "2. Trigger Core Loop",
+              "title": "2. Spam Your Boosted Final Shell",
               "desc": "Spam your final boosted Shell (Wave Strike) into enemies, using Special (Sworn Flourish) to dash through, apply Hitch, and scoop up only 1–2 Shells at a time."
             },
             {
-              "title": "3. Sustain & Burst",
-              "desc": "When surrounded, channel Omega Special (Ocean Swell) to collect all Shells at once and unleash a massive AoE wave."
+              "title": "3. Sweep Shells with Omega Special",
+              "desc": "When surrounded, channel Omega Special (Ocean Swell) to collect all Shells at once and fire a wide AoE wave."
             }
           ]
         },
@@ -6387,7 +6387,7 @@
           "heading": "High-Fear Oath Warning",
           "style": "danger",
           "label": "High-Fear Warning",
-          "text": "Vow of Frenzy (EnemySpeedShrineUpgrade) makes manual Shell retrieval risky—prioritize Fetching Array Hammer so Shells return to you automatically."
+          "text": "Vow of Frenzy makes manual Shell retrieval risky—prioritize Fetching Array Hammer so Shells return to you automatically."
         },
         {
           "type": "table",
@@ -6464,7 +6464,7 @@
       ],
       "signatureDuo": "Romantic Spark",
       "title": "Hades 2 Best Argent Skull Build: Aspect of Medea Aphrodite Zeus Guide",
-      "description": "One-shot encounters with the Aspect of Medea Argent Skull build in Hades 2 V1.143476. Full Aphrodite, Zeus, and Hera Boon priority, Hammers, and Arcana.",
+      "description": "High-burst Argent Skull Aspect of Medea build for Hades 2 V1.143476 with Aphrodite, Zeus, and Hera Boons, Hammers, and Arcana.",
       "keywords": [
         "Hades 2 Argent Skull build",
         "Aspect of Medea build",
@@ -6473,7 +6473,7 @@
       "verifiedStatus": "static_data_verified",
       "publishedAt": "2026-12-08T00:00:00.000Z",
       "tldrLabel": "Core Idea",
-      "tldr": "The Aspect of Medea is widely considered the highest burst-damage aspect in Hades II. Instead of firing your Argent Skull shells forward, your Attacks load shells directly into Melinoë (+30% Attack and Special damage at Rank V). When you dash through enemies with your Special, every loaded shell explodes simultaneously at point-blank range—making Aphrodite and Zeus an absurdly lethal combination.",
+      "tldr": "Aspect of Medea is one of the highest burst-damage Aspects in Hades II. Instead of lobbing Shells forward, Attack loads them directly into Melinoë (+30% Attack and Special damage at Rank V). Dashing through enemies with Special blows up every loaded Shell at point-blank range, making Aphrodite and Zeus hit hard.",
       "meta": [
         {
           "label": "Nocturnal Arm",
@@ -6836,7 +6836,7 @@
       ],
       "signatureDuo": "Seismic Servo",
       "title": "Hades 2 Aspect of Persephone (Argent Skull) Build Guide: Pom-Stacked Valkyrie",
-      "description": "Abuse free Pom levels on Argent Skull Aspect of Persephone with Volcanic Flourish, Grand Caldera, and Seismic Servo for 2-second Hephaestus blasts.",
+      "description": "Argent Skull Aspect of Persephone build for Hades 2 V1.143476 using Volcanic Flourish, Grand Caldera, and Seismic Servo for 2-second Hephaestus blasts.",
       "keywords": [
         "Hades 2 Aspect of Persephone build",
         "Persephone skull build Hades 2",
@@ -6846,7 +6846,7 @@
       "verifiedStatus": "static_data_verified",
       "publishedAt": "2026-12-08T00:00:00.000Z",
       "tldrLabel": "Core Idea",
-      "tldr": "Snowballing Omega-Special dive bomber; uses Persephone's free bonus Pom ranks to crush Hephaestus blast cooldowns down to 2–3 seconds. Picked-up Boons gain up to +2 / +3 / +4 / +5 / +6 random bonus Pom levels (+9 at Perfect), and dealing Cast/Omega damage extends your Omega Special flight duration (+2.0s base).",
+      "tldr": "Omega-Special dive-bomber that uses Persephone's free Pom levels to push Hephaestus blast cooldowns down to 2–3 seconds. Picked-up Boons gain up to +2 / +3 / +4 / +5 / +6 random Pom levels (+9 at Perfect), and Cast/Omega damage extends Omega Special flight duration (+2.0s base).",
       "meta": [
         {
           "label": "Nocturnal Arm",
@@ -7115,15 +7115,15 @@
           "heading": "Combat Rotation",
           "items": [
             {
-              "title": "1. Open & Apply Curse",
+              "title": "1. Drop Tidal Ring & Charge Flight",
               "desc": "Drop Tidal Ring (Froth) and fire 2–3 Shells (Attack) into enemies to charge Aspect of Persephone's extended flight gauge."
             },
             {
-              "title": "2. Trigger Core Loop",
+              "title": "2. Surf Arena with Omega Special",
               "desc": "Hold Omega Special (Volcanic Flourish + Grand Caldera) to surf across the arena for 4–5 full seconds, triggering multiple 2s-cooldown Hephaestus blasts and Furnace Blast (Vent)."
             },
             {
-              "title": "3. Sustain & Burst",
+              "title": "3. Scoop Shells & Repeat",
               "desc": "Scoop up your Shells at the end of the flight and immediately repeat."
             }
           ]
@@ -7133,7 +7133,7 @@
           "heading": "High-Fear Oath Warning",
           "style": "danger",
           "label": "High-Fear Warning",
-          "text": "Vow of Denial (BanUnpickedBoonsShrineUpgrade) can banish key Hephaestus support Boons like Grand Caldera—use The Champions rerolls early to lock in your core Hephaestus pieces."
+          "text": "Vow of Denial can banish key Hephaestus support Boons like Grand Caldera—use The Champions rerolls early to lock in your core Hephaestus pieces."
         },
         {
           "type": "table",
@@ -7209,17 +7209,17 @@
       ],
       "signatureDuo": "Killer Current",
       "title": "Hades 2 Aspect of Hel (Argent Skull) Build Guide: Valkyrie Gatling",
-      "description": "Turn Argent Skull Hidden Aspect of Hel into a rapid-fire machine gun using Wave Strike, Static Shock, Killer Current, and Air Quality.",
+      "description": "Argent Skull Hidden Aspect of Hel rapid-fire build for Hades 2 V1.143476 using Wave Strike, Static Shock, Killer Current, and Air Quality.",
       "keywords": [
         "Hades 2 Aspect of Hel build",
         "hidden skull aspect Hades 2",
-        "LobGunAspect build",
+        "Hidden Aspect of Hel build",
         "Hel Air Quality build"
       ],
       "verifiedStatus": "static_data_verified",
       "publishedAt": "2026-12-08T00:00:00.000Z",
       "tldrLabel": "Core Idea",
-      "tldr": "Infinite-ammo rapid-fire machine gun; eliminates Shell retrieval entirely and melts targets with on-hit Splash and Chain Lightning. Hidden Aspect of Argent Skull (LobGunAspect). Replaces limited Shells with infinite-ammo rapid-fire shots; using Omega Special triggers Overheat (3.0s duration) for hyper-accelerated Attack fire rate.",
+      "tldr": "Infinite-ammo rapid-fire setup that skips Shell pickup completely and stacks on-hit Splash and Chain Lightning. Hidden Aspect of Argent Skull: replaces limited Shells with infinite-ammo shots; tapping Omega Special triggers Overheat (3.0s) for faster Attack fire rate.",
       "meta": [
         {
           "label": "Nocturnal Arm",
@@ -7495,15 +7495,15 @@
           "heading": "Combat Rotation",
           "items": [
             {
-              "title": "1. Open & Apply Curse",
+              "title": "1. Drop Storm Ring & Trigger Overheat",
               "desc": "Drop Storm Ring (Zeus) and tap Omega Special (Heaven Flourish) to apply Blitz and activate Overheat (3.0s–7.0s)."
             },
             {
-              "title": "2. Trigger Core Loop",
+              "title": "2. Hold Attack & Kite Backward",
               "desc": "Hold Attack (Wave Strike + Static Shock) and kite backward while firing an unbroken stream of Splash + Chain Lightning bullets."
             },
             {
-              "title": "3. Sustain & Burst",
+              "title": "3. Refresh Overheat Immediately",
               "desc": "As soon as Overheat ends, tap Omega Special again to refresh the buff immediately."
             }
           ]
@@ -7513,7 +7513,7 @@
           "heading": "High-Fear Oath Warning",
           "style": "danger",
           "label": "High-Fear Warning",
-          "text": "Avoid Vow of Hubris (BoonManaReserveShrineUpgrade) stacking too high alongside Static Shock (50 Primed Magick), so you always keep enough Magick to tap Omega Special and refresh Overheat."
+          "text": "Avoid Vow of Hubris stacking too high alongside Static Shock (50 Primed Magick), so you always keep enough Magick to tap Omega Special and refresh Overheat."
         },
         {
           "type": "table",
@@ -7590,7 +7590,7 @@
       ],
       "signatureDuo": "Romantic Spark / Killer Current",
       "title": "Hades 2 Best Black Coat Build: Aspect of Melinoë Zeus Aphrodite Guide",
-      "description": "Unleash relentless speed with the Aspect of Melinoë Black Coat build in Hades 2 V1.143476. Full Zeus, Aphrodite, and Poseidon Boons, Hammers, and Arcana.",
+      "description": "Fast melee Black Coat Aspect of Melinoë build for Hades 2 V1.143476 with Zeus, Aphrodite, and Poseidon Boons, Hammers, and Arcana.",
       "keywords": [
         "Hades 2 Black Coat build",
         "Aspect of Melinoë Black Coat",
@@ -7599,7 +7599,7 @@
       "verifiedStatus": "static_data_verified",
       "publishedAt": "2026-12-08T00:00:00.000Z",
       "tldrLabel": "Core Idea",
-      "tldr": "The Black Coat (Xinth) rewards aggressive, non-stop movement, and its base Aspect of Melinoë boosts both your Attack Speed and Move Speed by up to +20% at Rank V. By pairing rapid punches with Zeus's Blitz and Aphrodite's close-range damage multipliers, you can cycle Attacks, Specials, and Omega blocks seamlessly without ever losing momentum.",
+      "tldr": "Black Coat (Xinth) rewards aggressive movement, and its base Aspect of Melinoë boosts both Attack Speed and Move Speed by up to +20% at Rank V. Pairing fast punches with Zeus's Blitz and Aphrodite's close-range multipliers lets you cycle Attacks, Specials, and Omega blocks without losing tempo.",
       "meta": [
         {
           "label": "Nocturnal Arm",
@@ -7734,7 +7734,7 @@
           "type": "arcana",
           "heading": "Arcana Card Loadout (30 Grasp)",
           "totalGrasp": 30,
-          "note": "Strength (4 Grasp) pairs seamlessly with Black Coat's frontal Omega Attack block and Aphrodite's Weak for huge effective HP.",
+          "note": "Strength (4 Grasp) works well with Black Coat's frontal Omega Attack block and Aphrodite's Weak for huge effective HP.",
           "items": [
             {
               "name": "The Sorceress",
@@ -7868,7 +7868,7 @@
             },
             {
               "title": "2. Dash-Strike & Punch",
-              "desc": "Dash-Strike in and unleash a full Attack combo to apply Heaven Strike Blitz and Static Shock."
+              "desc": "Dash-Strike in and land a full Attack combo to apply Heaven Strike Blitz and Static Shock."
             },
             {
               "title": "3. Rocket Cancel / Block",
@@ -7962,7 +7962,7 @@
       ],
       "signatureDuo": "Scalding Vapor",
       "title": "Hades 2 Aspect of Nyx (Black Coat) Build Guide: Nightspawn Overdrive",
-      "description": "Triple your on-hit Splash and Steam procs with Black Coat Aspect of Nyx using Wave Strike, Smolder Ring, and Scalding Vapor.",
+      "description": "Black Coat Aspect of Nyx build for Hades 2 V1.143476 using Wave Strike, Smolder Ring, and Scalding Vapor to triple your on-hit Splash and Steam procs.",
       "keywords": [
         "Hades 2 Aspect of Nyx build",
         "Nyx black coat build Hades 2",
@@ -7972,7 +7972,7 @@
       "verifiedStatus": "static_data_verified",
       "publishedAt": "2026-12-08T00:00:00.000Z",
       "tldrLabel": "Core Idea",
-      "tldr": "Hyper-burst melee splitter; rams enemies with Omega Sprint to apply Nightspawn, splitting every punch and missile into 3 simultaneous projectiles. Charging Omega Sprint (1.0s charge, 30 Magick cost) and colliding with foes applies Nightspawn (5.0s duration), splitting your Attacks and Specials into +2 extra projectiles (15 / 30 / 45 / 60 / 75 split damage across ranks, +105 at Perfect).",
+      "tldr": "Melee splitter setup that rams enemies with Omega Sprint to apply Nightspawn, splitting every punch and missile into 3 projectiles. Charging Omega Sprint (1.0s, 30 Magick) and colliding applies Nightspawn (5.0s), adding +2 extra projectiles (15 / 30 / 45 / 60 / 75 split damage across ranks, +105 at Perfect).",
       "meta": [
         {
           "label": "Nocturnal Arm",
@@ -8038,7 +8038,7 @@
               "slot": "Duo · Poseidon + Hestia",
               "icon": "/images/games/hades-ii/icons/Boon_Hestia_46.webp",
               "name": "Scalding Vapor",
-              "desc": "Turns your triple-split Splash hits + Smolder Ring into relentless Steam damage on Froth targets.",
+              "desc": "Turns your triple-split Splash hits + Smolder Ring into steady Steam damage on Froth targets.",
               "href": "/games/hades-ii/wiki/boons"
             },
             {
@@ -8193,7 +8193,7 @@
           "name": "Phase Shift",
           "icon": "/images/games/hades-ii/icons/Boon_Selene_27.webp",
           "href": "/games/hades-ii/wiki/hexes",
-          "summary": "Lets you safely line up your 1.0s Nightspawn Omega Sprint collision and unleash the full 5.0s split-punch barrage.",
+          "summary": "Lets you safely line up your 1.0s Nightspawn Omega Sprint collision and land the full 5.0s split-punch barrage.",
           "pathNodes": [
             "Recommended Familiar: Frinos (extra Max Life for aggressive Omega Sprint collisions) or Raki (bonus Crits across 3x projectiles)."
           ]
@@ -8241,15 +8241,15 @@
           "heading": "Combat Rotation",
           "items": [
             {
-              "title": "1. Open & Apply Curse",
+              "title": "1. Drop Smolder Ring & Ram for Nightspawn",
               "desc": "Drop Smolder Ring (Scorch) on your target, then hold Sprint (1.0s charge, 30 Magick) and ram directly into the enemy to apply Nightspawn (5.0s)."
             },
             {
-              "title": "2. Trigger Core Loop",
+              "title": "2. Mash Triple-Split Attacks for 5s",
               "desc": "Immediately mash Attack (Wave Strike) and Special (Launcher Frame if found) for 5.0s—every swing fires 3 Splash-proccing projectiles, triggering Origination and Scalding Vapor."
             },
             {
-              "title": "3. Sustain & Burst",
+              "title": "3. Refresh Nightspawn on Cooldown",
               "desc": "Every 5.0s, perform another Nightspawn Omega Sprint collision to refresh the buff."
             }
           ]
@@ -8259,7 +8259,7 @@
           "heading": "High-Fear Oath Warning",
           "style": "danger",
           "label": "High-Fear Warning",
-          "text": "Vow of Frenzy (EnemySpeedShrineUpgrade) can cause fast bosses to sidestep your 1.0s Omega Sprint wind-up—wait for a boss recovery animation before charging Nightspawn."
+          "text": "Vow of Frenzy can cause fast bosses to sidestep your 1.0s Omega Sprint wind-up—wait for a boss recovery animation before charging Nightspawn."
         },
         {
           "type": "table",
@@ -8299,7 +8299,7 @@
               "Duo (Win Con)",
               "Scalding Vapor",
               "Poseidon + Hestia",
-              "Turns your triple-split Splash hits + Smolder Ring into relentless Steam damage on Froth targets."
+              "Turns your triple-split Splash hits + Smolder Ring into steady Steam damage on Froth targets."
             ],
             [
               "Legendary (Luxury)",
@@ -8336,7 +8336,7 @@
       ],
       "signatureDuo": "Exceptional Talent",
       "title": "Hades 2 Aspect of Selene (Black Coat) Build Guide: Sky Fall Hex",
-      "description": "Spam the exclusive Sky Fall Hex every few seconds with Black Coat Aspect of Selene using Born Gain, Fine Line, and Lance of Ares.",
+      "description": "Black Coat Aspect of Selene Hex-spam build for Hades 2 V1.143476 using Born Gain, Fine Line, and Lance of Ares to cycle Sky Fall.",
       "keywords": [
         "Hades 2 Aspect of Selene build",
         "Selene black coat build Hades 2",
@@ -8346,7 +8346,7 @@
       "verifiedStatus": "static_data_verified",
       "publishedAt": "2026-12-08T00:00:00.000Z",
       "tldrLabel": "Core Idea",
-      "tldr": "Relentless Hex-spamming orbital artillery; burns Magick rapidly with Born Gain to call down Sky Fall beams almost continuously. Grants the exclusive Hex Sky Fall (SpellMoonBeamTrait), inflicting Shine (+50% Omega damage taken for 8.0s) and upgrading via a dedicated Path of Stars (Omen, Sting, Brilliance, Prism, Ferocity, Lance of Ares).",
+      "tldr": "Hex-spamming orbital artillery that burns Magick rapidly with Born Gain to drop Sky Fall beams every few seconds. Grants the exclusive Sky Fall Hex, inflicting Shine (+50% Omega damage taken for 8.0s) and upgrading via its own Path of Stars (Omen, Sting, Brilliance, Prism, Ferocity, Lance of Ares).",
       "meta": [
         {
           "label": "Nocturnal Arm",
@@ -8615,19 +8615,19 @@
           "heading": "Combat Rotation",
           "items": [
             {
-              "title": "1. Open & Apply Curse",
+              "title": "1. Charge Sky Fall with Magick Spend",
               "desc": "Open every encounter by firing Sky Fall immediately (if pre-charged) or channeling Omega Special + Fine Line to burn Magick and charge Sky Fall in 2 seconds."
             },
             {
-              "title": "2. Trigger Core Loop",
-              "desc": "Trigger Sky Fall (SpellMoonBeamTrait) to bombard the arena and inflict Shine (+50% Omega damage taken for 8.0s)."
+              "title": "2. Drop Sky Fall to Inflict Shine",
+              "desc": "Trigger Sky Fall to bombard the arena and inflict Shine (+50% Omega damage taken for 8.0s)."
             },
             {
-              "title": "3. Sustain & Burst",
+              "title": "3. Dump Omega Moves into Shine",
               "desc": "While Shine is active and Origination (Wounds + Daze/Hitch) is up, dump Omega Specials and Omega Attacks into the boss."
             },
             {
-              "title": "4. Finish & Reset",
+              "title": "4. Refill via Born Gain & Repeat",
               "desc": "Repeat Sky Fall -> Omega Dump -> Born Gain Refill nonstop."
             }
           ]
@@ -8713,17 +8713,17 @@
       ],
       "signatureDuo": "Sunny Disposition",
       "title": "Hades 2 Aspect of Shiva (Black Coat) Build Guide: Destructive Enlightenment",
-      "description": "Stack Destructive ranks up to 6x and unleash screen-clearing Omega Attacks with Black Coat Hidden Aspect of Shiva.",
+      "description": "Black Coat Hidden Aspect of Shiva build for Hades 2 V1.143476 stacking Destructive up to 6x for huge Omega Attack punches.",
       "keywords": [
         "Hades 2 Aspect of Shiva build",
         "hidden black coat aspect Hades 2",
-        "SuitComboAspect build",
+        "Hidden Aspect of Shiva build",
         "Shiva Omega Attack"
       ],
       "verifiedStatus": "static_data_verified",
       "publishedAt": "2026-12-08T00:00:00.000Z",
       "tldrLabel": "Core Idea",
-      "tldr": "Maximum-burst Omega Attack nuker; absorbs your own Omega Special blasts to stack Destructive ranks and obliterate bosses in one punch. Hidden Aspect of Black Coat (SuitComboAspect). Absorbing your own Omega Special blasts grants stacking Destructive ranks (2 / 3 / 4 / 5 / 6 max stacks across ranks, 8 at Perfect), massively empowering your Omega Attack (+50% execute/combo scaling).",
+      "tldr": "Heavy-burst Omega Attack setup that absorbs your own Omega Special blasts to stack Destructive for massive punches. Hidden Aspect of Black Coat: absorbing Omega Special blasts grants stacking Destructive ranks (2 / 3 / 4 / 5 / 6 max stacks across ranks, 8 at Perfect), scaling Omega Attack (+50% execute/combo scaling).",
       "meta": [
         {
           "label": "Nocturnal Arm",
@@ -8992,19 +8992,19 @@
           "heading": "Combat Rotation",
           "items": [
             {
-              "title": "1. Open & Apply Curse",
+              "title": "1. Drop Solar Ring & Absorb Rockets",
               "desc": "Drop Solar Ring (Daze) and tap/channel Omega Special (Awakened Rockets) onto the ring, then step into the landing zone to absorb the blasts and stack Destructive (6 ranks)."
             },
             {
-              "title": "2. Trigger Core Loop",
+              "title": "2. Dash In with Passion Rush",
               "desc": "Dash into close range with Passion Rush (Weak) to activate Origination and Sweet Surrender."
             },
             {
-              "title": "3. Sustain & Burst",
-              "desc": "Hold Omega Attack (Flutter Strike + World Collider / Chakra Collider) to unleash your max-stack Destructive nuke."
+              "title": "3. Release Max-Stack Omega Attack",
+              "desc": "Hold Omega Attack (Flutter Strike + World Collider / Chakra Collider) to land your max-stack Destructive punch."
             },
             {
-              "title": "4. Finish & Reset",
+              "title": "4. Refill Magick in Solar Ring",
               "desc": "Stand inside your expiring Solar Ring to refill Magick via Lucid Gain and repeat."
             }
           ]
@@ -9014,7 +9014,7 @@
           "heading": "High-Fear Oath Warning",
           "style": "danger",
           "label": "High-Fear Warning",
-          "text": "Vow of Frenzy (EnemySpeedShrineUpgrade) can interrupt long World Collider charges—always run Eternity (3 Grasp) + The Sorceress (1 Grasp) so time slows down while you charge your punch."
+          "text": "Vow of Frenzy can interrupt long World Collider charges—always run Eternity (3 Grasp) + The Sorceress (1 Grasp) so time slows down while you charge your punch."
         },
         {
           "type": "table",

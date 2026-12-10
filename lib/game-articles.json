@@ -19,7 +19,12 @@
         ],
         "mistakes": "Copying a universal tier list without checking the character, mode, DLC, platform, or patch.",
         "versionNote": "This draft is limited to the PC Steam scope recorded upstream. Where the audited evidence does not confirm a current number, threshold, ranking, or UI label, this draft leaves it out.",
-        "sources": [{"href": "https://store.steampowered.com/app/1942280/Brotato/", "label": "Steam — Brotato"}]
+        "sources": [
+          {
+            "href": "https://store.steampowered.com/app/1942280/Brotato/",
+            "label": "Steam — Brotato"
+          }
+        ]
       },
       {
         "id": "PUBLISH-2",
@@ -37,7 +42,12 @@
         ],
         "mistakes": "Treating a reference page as an official database or assuming it exactly matches every platform, DLC, or patch.",
         "versionNote": "This draft is limited to the PC Steam scope recorded upstream. Unverified current numbers, conditions, and in-game names are intentionally omitted.",
-        "sources": [{"href": "https://store.steampowered.com/app/1942280/Brotato/", "label": "Steam — Brotato"}]
+        "sources": [
+          {
+            "href": "https://store.steampowered.com/app/1942280/Brotato/",
+            "label": "Steam — Brotato"
+          }
+        ]
       },
       {
         "id": "PUBLISH-3",
@@ -55,7 +65,12 @@
         ],
         "mistakes": "Turning a few lucky crates or a community preference into a universal purchase rule or exact probability claim.",
         "versionNote": "This draft is limited to the PC Steam scope recorded upstream. Exact probability claims are omitted unless supported by version-matched evidence.",
-        "sources": [{"href": "https://store.steampowered.com/app/1942280/Brotato/", "label": "Steam — Brotato"}]
+        "sources": [
+          {
+            "href": "https://store.steampowered.com/app/1942280/Brotato/",
+            "label": "Steam — Brotato"
+          }
+        ]
       },
       {
         "id": "PUBLISH-4",
@@ -73,7 +88,12 @@
         ],
         "mistakes": "Calling one enemy type universally most dangerous without stating the difficulty, mode, build, version, and DLC context.",
         "versionNote": "This draft is limited to the PC Steam scope recorded upstream. Current enemy-by-enemy values and appearances are omitted where unverified.",
-        "sources": [{"href": "https://store.steampowered.com/app/1942280/Brotato/", "label": "Steam — Brotato"}]
+        "sources": [
+          {
+            "href": "https://store.steampowered.com/app/1942280/Brotato/",
+            "label": "Steam — Brotato"
+          }
+        ]
       },
       {
         "id": "PUBLISH-5",
@@ -84,14 +104,19 @@
         "answer": "Endless continues the run beyond the standard Wave 20 endpoint. It can be enabled when choosing Danger or before the Wave 20 boss, then continues until the run ends.",
         "steps": [
           "Use the current in-game menu as the authority for the exact Endless presentation on your version.",
-          "Understand the core scope change: the run continues past Wave 20 rather than ending there.",
+          "Understand the core scope change: the run keeps going past Wave 20.",
           "Plan for durable coverage, survival, and options that remain useful as the run extends.",
           "Account for character, difficulty, current patch, item pool, and player execution when evaluating a route.",
           "Treat community setups as test candidates, not proof of the best high-wave build."
         ],
         "mistakes": "Presenting unverified late-wave formulas, scaling thresholds, special-character exceptions, or a single best high-wave route as settled fact.",
         "versionNote": "This draft is limited to the PC Steam scope recorded upstream. Exact late-wave formulas and current best routes require version-matched testing.",
-        "sources": [{"href": "https://store.steampowered.com/app/1942280/Brotato/", "label": "Steam — Brotato"}]
+        "sources": [
+          {
+            "href": "https://store.steampowered.com/app/1942280/Brotato/",
+            "label": "Steam — Brotato"
+          }
+        ]
       },
       {
         "id": "PUBLISH-6",
@@ -103,12 +128,17 @@
         "steps": [
           "Start with Taser and use Elemental Damage as the main offensive direction.",
           "Add Tasers when reasonable shop opportunities appear, without treating six as mandatory.",
-          "As enemy pressure rises, accept useful survivability options instead of investing only in damage.",
+          "As enemy pressure rises, take practical survivability stats—pure damage will get you two-shot.",
           "Keep moving and create space when Wave 8–9 pressure increases."
         ],
         "mistakes": "Treating a partial Danger 0 test as proof of a full clear, boss performance, or Mage's strongest possible setup.",
         "versionNote": "MANUAL_VERIFIED: Danger 0, Taser, Wave 9, 5 × Taser II plus 1 × Taser I, Elemental Damage 23, Attack Speed -7%, Max HP 23, and Armor 0. SOURCE_VERIFIED mechanics are kept distinct in the published Markdown.",
-        "sources": [{"href": "https://store.steampowered.com/app/1942280/Brotato/", "label": "Steam — Brotato"}]
+        "sources": [
+          {
+            "href": "https://store.steampowered.com/app/1942280/Brotato/",
+            "label": "Steam — Brotato"
+          }
+        ]
       },
       {
         "id": "PUBLISH-7",
@@ -126,10 +156,22 @@
         "mistakes": "Treating a melee-leaning Danger 0 partial test as a clear, a proven best build, or proof that a fixed number of weapons is always enough or required.",
         "versionNote": "MANUAL_VERIFIED: Danger 0, Starting Weapon Pistol, reached and failed around Wave 12, first-shop Pistol destroyed, first-shop weapons 0/6, locked Cacti Club bought first, and additional melee options appeared after rerolling. BRT-ARMS-03 and BRT-ARMS-04 are Wave 5 and Wave 8 snapshots, not Wave 12 final stats.",
         "sources": [
-          {"href": "https://brotato.wiki.spellsandguns.com/Arms_Dealer", "label": "Brotato Wiki — Arms Dealer"},
-          {"href": "https://brotato.wiki.spellsandguns.com/Dangerous_Bunny", "label": "Brotato Wiki — Dangerous Bunny"},
-          {"href": "https://brotato.wiki.spellsandguns.com/Shop", "label": "Brotato Wiki — Shop"},
-          {"href": "https://store.steampowered.com/app/1942280/Brotato/", "label": "Steam — Brotato"}
+          {
+            "href": "https://brotato.wiki.spellsandguns.com/Arms_Dealer",
+            "label": "Brotato Wiki — Arms Dealer"
+          },
+          {
+            "href": "https://brotato.wiki.spellsandguns.com/Dangerous_Bunny",
+            "label": "Brotato Wiki — Dangerous Bunny"
+          },
+          {
+            "href": "https://brotato.wiki.spellsandguns.com/Shop",
+            "label": "Brotato Wiki — Shop"
+          },
+          {
+            "href": "https://store.steampowered.com/app/1942280/Brotato/",
+            "label": "Steam — Brotato"
+          }
         ]
       },
       {
@@ -143,15 +185,27 @@
           "Use a Rock-start defensive melee direction, then keep a functional mixed loadout if the shop does not keep offering Rocks.",
           "Prioritize Max HP and Armor while preserving enough offense and movement for the enemy pressure in front of you.",
           "Treat the below-50%-HP bonus as a naturally triggered comeback effect, not a reason to seek damage during a wave.",
-          "Read the Wave 3 and Wave 8 values as recorded snapshots rather than final Wave 12 stats or universal targets."
+          "Treat the Wave 3 and Wave 8 numbers as recorded snapshots, not final Wave 12 stats or rigid targets."
         ],
         "mistakes": "Treating a limited Danger 0 test as a clear, a proof that Rock is best, or evidence that a pure Rock loadout forms reliably.",
         "versionNote": "MANUAL_VERIFIED: Golem, Danger 0, Rock, reached Wave 12 without a clear, and became noticeably harder after Wave 8. GOL-02 is a Wave 3 Rock ×3 snapshot; GOL-03 is a Wave 8 6/6 mixed-loadout snapshot with only two Rocks, Rock II ×1, and Rock I ×1. The below-50%-HP passive triggered naturally and felt slight in this test.",
         "sources": [
-          {"href": "https://brotato.wiki.spellsandguns.com/Golem", "label": "Brotato Wiki — Golem"},
-          {"href": "https://brotato.wiki.spellsandguns.com/Rock", "label": "Brotato Wiki — Rock"},
-          {"href": "https://brotato.wiki.spellsandguns.com/Spiky_Shield", "label": "Brotato Wiki — Spiky Shield"},
-          {"href": "https://store.steampowered.com/news/app/1942280", "label": "Official Brotato Steam patch notes"}
+          {
+            "href": "https://brotato.wiki.spellsandguns.com/Golem",
+            "label": "Brotato Wiki — Golem"
+          },
+          {
+            "href": "https://brotato.wiki.spellsandguns.com/Rock",
+            "label": "Brotato Wiki — Rock"
+          },
+          {
+            "href": "https://brotato.wiki.spellsandguns.com/Spiky_Shield",
+            "label": "Brotato Wiki — Spiky Shield"
+          },
+          {
+            "href": "https://store.steampowered.com/news/app/1942280",
+            "label": "Official Brotato Steam patch notes"
+          }
         ]
       },
       {
@@ -170,9 +224,18 @@
         "mistakes": "Treating a Wave 8 Danger 0 snapshot as a full clear, calling Medical Gun best, forcing pure Medical Gun, or making intentional damage a required loop.",
         "versionNote": "MANUAL_VERIFIED: Lich, Danger 0, Medical Gun start, and a healing-trigger hybrid verified through the Wave 8 shop. LCH-02, LCH-03, and LCH-04 are Wave 3, Wave 6, and Wave 8 snapshots only. No exact final stopping wave, Wave 9/10, Danger 0 clear, Boss, or full-run claim is made. HP Regeneration and Life Steal both contributed; the passive was noticeable and useful, while direct weapon damage felt weak without a single-cause attribution.",
         "sources": [
-          {"href": "https://brotato.wiki.spellsandguns.com/Lich", "label": "Brotato Wiki — Lich"},
-          {"href": "https://brotato.wiki.spellsandguns.com/Medical_Gun", "label": "Brotato Wiki — Medical Gun"},
-          {"href": "https://brotato.wiki.spellsandguns.com/Life_Steal", "label": "Brotato Wiki — Life Steal"}
+          {
+            "href": "https://brotato.wiki.spellsandguns.com/Lich",
+            "label": "Brotato Wiki — Lich"
+          },
+          {
+            "href": "https://brotato.wiki.spellsandguns.com/Medical_Gun",
+            "label": "Brotato Wiki — Medical Gun"
+          },
+          {
+            "href": "https://brotato.wiki.spellsandguns.com/Life_Steal",
+            "label": "Brotato Wiki — Life Steal"
+          }
         ]
       },
       {
@@ -185,14 +248,20 @@
         "steps": [
           "Use the automatic Minigun and other guns for the first half of a wave while Ranged Damage is active.",
           "Let the temporary Ranged Damage-to-Engineering conversion support Wrench structures and other Engineering sources in the second half.",
-          "Keep the Minigun + Wrench setup flexible instead of forcing a pure gun, pure Engineering, or six-Wrench build.",
+          "Keep the Minigun + Wrench split flexible; do not force pure guns, pure Engineering, or six Wrenches.",
           "Treat Wave 8 as the verified final snapshot from this Danger 0 manual test, not a full-clear result."
         ],
         "mistakes": "Treating the temporary conversion as permanent, assuming three or six Wrenches are required, or reading a Wave 8 Danger 0 snapshot as a full clear.",
         "versionNote": "MANUAL_VERIFIED: Cyborg, Danger 0, Wrench selected weapon, automatic Minigun, and a Minigun + Wrench / Ranged-to-Engineering hybrid through Wave 8. CYB-02 is a Wave 4 snapshot; CYB-03-1 and CYB-03-2 are paired, separate Wave 5 mechanic captures proving 12 Ranged Damage / 0 Engineering becomes 0 Ranged Damage / 24 Engineering; CYB-04 is a Wave 8 shop snapshot after the temporary conversion ended. No full clear, Danger 5, best/meta, or complete DPS attribution claim is made.",
         "sources": [
-          {"href": "https://brotato.wiki.spellsandguns.com/Cyborg", "label": "Brotato Wiki — Cyborg"},
-          {"href": "https://brotato.wiki.spellsandguns.com/Engineering", "label": "Brotato Wiki — Engineering"}
+          {
+            "href": "https://brotato.wiki.spellsandguns.com/Cyborg",
+            "label": "Brotato Wiki — Cyborg"
+          },
+          {
+            "href": "https://brotato.wiki.spellsandguns.com/Engineering",
+            "label": "Brotato Wiki — Engineering"
+          }
         ]
       }
     ]
@@ -218,10 +287,22 @@
         "mistakes": "Treating source-capture, approximate, community-tested, or version-specific values as permanent universal rules.",
         "versionNote": "Early Access / current community-tested data checked against official hotfixes through 0.9.10 as of 2026-09-16. Values marked as source-capture or needing verification remain version-scoped.",
         "sources": [
-          {"href": "https://wanderburggame.wiki/guides/getting-started/", "label": "Wanderburg Wiki — Getting Started"},
-          {"href": "https://wanderburggame.wiki/guides/progression/", "label": "Wanderburg Wiki — Progression Guide"},
-          {"href": "https://wanderburggame.wiki/players/enemies/", "label": "Wanderburg Wiki — Enemy Database"},
-          {"href": "https://steamcommunity.com/app/3624140/allnews/", "label": "Steam announcements — Wanderburg"}
+          {
+            "href": "https://wanderburggame.wiki/guides/getting-started/",
+            "label": "Wanderburg Wiki — Getting Started"
+          },
+          {
+            "href": "https://wanderburggame.wiki/guides/progression/",
+            "label": "Wanderburg Wiki — Progression Guide"
+          },
+          {
+            "href": "https://wanderburggame.wiki/players/enemies/",
+            "label": "Wanderburg Wiki — Enemy Database"
+          },
+          {
+            "href": "https://steamcommunity.com/app/3624140/allnews/",
+            "label": "Steam announcements — Wanderburg"
+          }
         ]
       },
       {
@@ -260,7 +341,7 @@
           "Inspect hunger, faith and sickness at the base. Cook enough meals for the followers you already have before recruiting more; food shortages become harder to fix when population keeps growing.",
           "Give sick followers bed rest, remove waste and deal with bodies. Repair collapsed shelters so a combat run does not begin with several unresolved base problems.",
           "Collect shrine devotion and choose practical Divine Inspiration unlocks. Farming and resource production reduce how often you must interrupt dungeon progress to gather basic supplies.",
-          "On the crusade map, choose food or material rooms when those supplies are the reason your base is struggling. During combat, take a short attack window and roll clear instead of finishing every combo.",
+          "On the Crusade map, pick food or material nodes whenever your base is running short. In combat, take short swings and roll clear—do not greed for the end of every combo.",
           "After the boss or your planned objective, return and repeat the base check. Add a new building or follower only when you can maintain the extra daily demand."
         ],
         "mistakes": "Recruiting faster than your kitchen and farm can support.",
@@ -284,7 +365,7 @@
         "publishedAt": "2026-09-09T00:00:00.000Z",
         "answer": "Use Industrious followers for production, Faithful followers for devotion, and Gullible followers when you want faster loyalty growth. Check negative traits before moving a follower into a permanent role.",
         "steps": [
-          "Inspect the complete trait list during recruitment or through follower interaction. Two followers with the same appearance can behave differently, so assign by effects rather than follower form.",
+          "Check the full trait list during recruitment or Follower interaction. Two Followers with the same form can have completely different traits, so assign jobs by traits alone.",
           "Keep productive followers on jobs you currently need: farming, lumber or stone. Avoid constant reassignment when the job is already supplying enough resources.",
           "Assign devotion-oriented followers to worship. Collect the shrine regularly; extra production is less useful when the storage is already full.",
           "Use daily loyalty interactions on followers you want to develop. Gullible is useful for this goal, but it does not by itself fix hunger or low cult faith.",
@@ -314,7 +395,7 @@
           "Prepare heating and winter resources before adding more winter-dependent followers. A recruit increases the number of bodies your base needs to support immediately.",
           "For a Snowlamb, check whether its displayed traits or necklace protect it outside winter. Community reports distinguish ordinary Snowlambs from protected variants; appearance alone is not proof.",
           "Keep a protected Snowlamb separate in your mental roster from temporary seasonal followers. Do not assign a critical production job to a follower whose survival condition you cannot maintain.",
-          "When choosing parents, inspect the child-trait selection instead of assuming a seasonal protection or story effect will inherit. Keep the parent available until the offspring's condition is clear.",
+          "When breeding, inspect the offered child traits—never assume a seasonal protection or story effect will pass down. Keep the parent around until the offspring is settled.",
           "For ranch work, use the relevant animal-affection trait only for its stated interaction. Petting and friendship benefits should not be treated as a blanket production multiplier."
         ],
         "mistakes": "Assuming every Snowlamb survives the same seasonal conditions.",
@@ -389,10 +470,10 @@
         "answer": "Choose a ritual for the problem in front of you. Feasting or fasting can address food pressure, while resurrection is for recovering a specific follower; availability depends on your chosen doctrines.",
         "steps": [
           "Open the ritual menu and read both the effect and cost. Check which doctrines your cult actually has; a recommended ritual may be unavailable because you selected the alternative.",
-          "For a hungry cult, compare immediate feeding with a fasting window. Use the breathing room to restore farming and meal production instead of immediately expanding the population.",
+          "When the cult is starving, choose between an immediate Feast and a 3-day Fast. Use that breathing room to fix farms and meals before recruiting more mouths.",
           "For faith pressure, choose an available faith-restoring action and clear the underlying problem, such as poor living conditions or sickness. A temporary faith boost does not repair the base.",
           "Reserve resurrection for a follower you want back and check the ritual's current restrictions. Do not assume every sacrificed or story-removed character can be recovered in the same way.",
-          "Before a long crusade, check cooldowns and material reserves. Keep enough resources for the next important ritual rather than spending everything on optional effects while the base is unstable."
+          "Before starting a long Crusade, check ritual cooldowns and Bone reserves. Save materials for emergency Faith or food rituals while the base is still stabilizing."
         ],
         "mistakes": "Choosing a ritual you did not unlock through your doctrines.",
         "versionNote": "Woolhaven requires the DLC and relevant story progress. Follow the quest requirements displayed in your save.",
@@ -441,7 +522,7 @@
           "Place the farm station first and use its coverage display to position farm plots. Keep seeds and fertilizer supplied; moving plots around will not fix an empty input storage.",
           "Group the food workflow so you can inspect crops, storage and cooking quickly on each return. Leave enough space to interact with every station without awkward camera overlap.",
           "Keep shelters, sanitation and healing facilities easy to find. When a follower is sick or a bed breaks, you should be able to fix it without searching through decorations.",
-          "Put production buildings where their jobs remain visible. Leave small gaps around facilities that you frequently collect from, rather than packing the whole base edge to edge.",
+          "Place production stations where you can clearly see who is working. Leave small walking gaps around buildings you collect from daily so the layout stays easy to navigate.",
           "When Woolhaven expansion becomes available, move optional decorations into the added space first. Add ranching and winter facilities gradually, checking coverage and fuel before recruiting more mouths."
         ],
         "mistakes": "Putting farm plots outside the station's working area.",
@@ -489,8 +570,8 @@
         "answer": "Memories of Haven is a Woolhaven post-story quest involving Forget-Me-Nots. Finish the DLC story, follow Yngya's requests, and plant the flowers in Woolhaven to earn Yngya's Fleece.",
         "steps": [
           "Complete Woolhaven's main story before pursuing this quest. This is post-story content, so collecting miscellaneous lore tablets early does not substitute for the quest's prerequisite.",
-          "Return to Yngya and finish her available dialogue and preceding requests. Check the quest log for Memories of Haven rather than searching for a map collectible called a memory.",
-          "Read the flower requirement and gather the requested Forget-Me-Nots. Keep quest supplies available instead of spending them before returning to the village.",
+          "Return to Yngya and finish her dialogue and earlier requests. Track Memories of Haven in your quest log—you are not hunting for a random map item called a memory.",
+          "Check the exact flower count and gather the requested Forget-Me-Nots. Hold onto them until you hand them in at the village.",
           "Follow the quest to Woolhaven and plant the flowers at the indicated places. Use the quest's progress feedback to identify what remains; ordinary decorative placement may not advance it.",
           "Return to the quest giver and claim the reward once the objective is complete. Check your fleece collection for Yngya's Fleece; lore tablets, weapon fragments and this fleece are separate completion goals."
         ],
@@ -556,7 +637,7 @@
           "Pair Sacrifice of the Flesh with Belief in Sacrifice Trait: by default, Sacrifice of the Flesh (1 Follower and 75 Bone, 7-day cooldown) costs -10 Faith, but Afterlife Tier I Belief in Sacrifice Trait flips it into +20 Faith while advancing Crown weapon and curse upgrades.",
           "Stack passive Faith Doctrines: take Law & Order Tier IV Belief in Absolution Trait (+10 Faith at the start of every day as long as Prison is empty), Possessions Tier II Sacral Architecture Trait (+5 Faith whenever a new building finishes construction, easily triggered with cheap Farm Plots, Body Pits, or Graves), and Afterlife Tier III Respect Your Elders Trait (+5 Faith per elderly Follower).",
           "Maintain 10–15 Followers and clean base conditions: keep Hunger full, clean up waste promptly, cure sick Followers, and give daily Blessings or Inspires so higher Loyalty boosts Devotion and Sacrifice/Missionary returns without straining food production.",
-          "Clear problematic Followers without blocking dawn Faith and stockpile Bones: remove Dissenters or low-Loyalty Followers with Ascend Follower Ritual or Sacrifice of the Flesh rather than leaving them in Prison overnight when relying on Belief in Absolution, and prioritize Bone rooms in Crusades (plus Missionary runs later) so your ritual rotation never stalls."
+          "Remove Dissenters or low-Loyalty Followers with Ascend Follower Ritual or Sacrifice of the Flesh—keeping someone in Prison overnight cancels Belief in Absolution at dawn. Prioritize Bone rooms in Crusades (and Missionary Bone runs later) so your ritual loop never stalls."
         ],
         "mistakes": "Letting Cult Faith stay low until Followers turn into Dissenters who drain more Faith and steal Coins when leaving, leaving a Follower in Prison overnight while relying on Belief in Absolution Trait, triggering all Faith rituals at once instead of staggering cooldowns, or running out of Bone and Lumber reserves.",
         "versionNote": "Aligned with Cult of the Lamb game version 1.5.26.1059 in RUNBACK's verified database (public/data/cult-of-the-lamb-rituals-1.0.0.json and cult-of-the-lamb-doctrines-1.0.0.json). Bonfire Ritual II's warmth lock applies to the Woolhaven DLC.",
@@ -589,7 +670,7 @@
         "steps": [
           "Why do players stall mid-game in Cult of the Lamb? Crusades and Cult management feed each other directly. Staying at base stalls Bone, seed, Commandment Stone, and recruit progression, while chaining Crusades without tending base Faith causes Followers to become Dissenters and leaves you under-upgraded for Bishop fights.",
           "How do I farm Devotion steadily without losing Followers? Build Sleeping Bags and a Cooking Fire before recruiting aggressively, then construct your Temple after your first Crusade for daily Sermons (+10 Faith and Crown progress). Unlock Shrine capacity, Tabernacle, and Offering Statue early via Divine Inspiration, pair Faithful Followers (or Work & Worship Tier III Faithful Trait) with Ritual of Enlightenment (Work & Worship Tier II) for faster Devotion, and resolve Dissenters via Prison re-education, Ascend Follower Ritual, or Sacrifice of the Flesh.",
-          "Stuck on Crusade bosses? Build around randomized Weapons, Curses, and Tarot Cards rather than forcing one setup. For melee sustain, look for Vampiric weapons (Vampiric Sword, Vampiric Axe) and healing Tarot Cards like Soul Snatcher (10% healing chance on kill) and Fortune's Blessing (double healing) alongside Master of the Art (1.2x weapon damage) and Divine Strength (1.25x attack rate). For ranged or Curse play, pair Ambrosia (1.25x Curse damage), Fervour's Harvest (2x Fervour drops), and Fervour's Host (full Fervour per combat room), or unlock Blunderbuss variants. Watch for The Deal Tarot Card or unlock the Resurrection Crown Ability at the Temple Altar with Heart of a Heretic, and dodge through Heket and Shamura combos instead of over-committing.",
+          "Stuck on Crusade bosses? Adapt to the Weapons, Curses, and Tarot Cards you actually roll. For melee sustain, look for Vampiric weapons (Vampiric Sword, Vampiric Axe) and healing Tarot Cards like Soul Snatcher (10% healing chance on kill) and Fortune's Blessing (double healing) alongside Master of the Art (1.2x weapon damage) and Divine Strength (1.25x attack rate). For ranged or Curse play, pair Ambrosia (1.25x Curse damage), Fervour's Harvest (2x Fervour drops), and Fervour's Host (full Fervour per combat room), or unlock Blunderbuss variants. Watch for The Deal Tarot Card or unlock the Resurrection Crown Ability at the Temple Altar with Heart of a Heretic, and dodge cleanly through Heket and Shamura combos.",
           "Always short on Lumber and Stone? Stop relying solely on manual chopping and mining. Prioritize Lumber and Stone rooms on Crusade branches when a base upgrade is blocked, unlock Lumberyard, Stone Mine, and multiple Offering Statues via Divine Inspiration for passive deliveries, and send high-level Followers on Missionary expeditions for Lumber, Stone, or Bones. Note that Return to the Earth (Natural Burial) converts corpses into Fertiliser for Farm Plots—not Lumber or Stone."
         ],
         "mistakes": "Recruiting Followers faster than Sleeping Bags and the Cooking Fire can support, staying at base without pushing Crusades for Bones and Commandment Stones, mistaking Devotee Trait (bonus Faith on Sermons) for a Devotion speed trait, or expecting Natural Burial to produce Lumber or Stone instead of Fertiliser.",
@@ -628,7 +709,7 @@
         "answer": "Read the mission objective, mine Nitra for resupplies, and keep a route back through the cave. In co-op, announce major objective triggers and take only your agreed share of a resupply.",
         "steps": [
           "On the Space Rig, choose the assignment mission and a comfortable hazard level. Bring both weapons and your traversal tool; the tool often solves a problem that ammunition cannot.",
-          "In the cave, light the room and use the laser pointer to mark minerals and threats. Start working on the primary objective instead of clearing every corner first.",
+          "Light up the cave and ping minerals and threats with your laser pointer. Push the primary objective right away—do not waste ten minutes combing every side pocket first.",
           "Deposit Nitra until the team can afford a resupply: the usual cost is 80. Call it on reachable, defensible ground before ammunition runs out, not in the middle of a retreat.",
           "A pod has four resupply portions. In a four-player team, take one unless somebody explicitly gives up theirs; use both weapons and utility so ammunition refills are not wasted.",
           "When the objective is ready, check that the team is prepared before calling the Drop Pod. Follow its marker and the available return route, using platforms, drills or ziplines where terrain blocks the team."
@@ -685,7 +766,7 @@
           "Complete the available weekly Core Hunt and eligible Deep Dives. Repeating an already claimed weekly reward does not create an unlimited supply of new rewards.",
           "Carry blank Matrix Cores into missions and finish Machine Events. At the infuser, choose a weapon reward for your target class when it is offered.",
           "Forge useful infused cores and collect Forge Mastery rewards as they become available. Cosmetics and weapon Overclocks are different reward categories, so read the selection before confirming.",
-          "Adapt around an Overclock you already own. If a build guide depends on one unstable Overclock, use a normal or clean setup until it drops instead of copying incompatible modification choices."
+          "Build around the Overclocks you actually own. If a guide relies on an Unstable Overclock you have not unlocked yet, run a Clean or base setup until it drops."
         ],
         "mistakes": "Expecting a class choice to guarantee one specific Overclock.",
         "versionNote": "Covers the original co-op FPS, not Deep Rock Galactic: Survivor. Modification values may change with updates.",
@@ -788,7 +869,7 @@
           "Keep the starter CRSPR and Subata while learning enemy spacing. Pick ammunition or control upgrades that let you finish rooms comfortably before pursuing specialized damage combinations.",
           "Use short flame applications on groups, then move while damage continues. Avoid holding the trigger on a single enemy that is already dying.",
           "Use the Subata when a ceiling threat or distant weak point is outside the flamethrower's efficient reach. This also helps balance the ammunition you recover from resupplies.",
-          "Before drilling a shortcut, check the terrain scanner and the intended destination. Make a readable tunnel with enough room for teammates rather than a steep pit only you can navigate.",
+          "Check the terrain scanner before drilling a shortcut. Cut a wide, gradual tunnel teammates can actually walk through—not a steep drop only you can navigate.",
           "For a defensive fight, remove pillars or uneven ground that hide threats. Warn the team before using Satchel Charges and do not detonate a charge on a revive or shared escape route."
         ],
         "mistakes": "Using explosives on teammates or drilling without checking the scanner.",
@@ -814,7 +895,7 @@
         "steps": [
           "Choose the starter Warthog and Deepcore 40mm PGL while learning the class. A useful pair covers both a single approaching enemy and a clustered wave.",
           "Place the sentry where terrain will not block its firing lane, then finish construction. A placed but unbuilt sentry contributes nothing when the swarm reaches you.",
-          "Make platforms for high mineral deposits when Scout marks them. For your own movement, create a reachable step rather than one isolated platform above a dangerous drop.",
+          "Place platforms under high mineral veins when Scout pings them. For your own climbs, build a reachable staircase of platforms so one missed jump does not drop you to your death.",
           "Fire explosive rounds into groups with space around teammates. Use the shotgun for individual threats so a few small enemies do not drain all your launcher ammunition.",
           "Reload the sentry between waves and relocate it when the objective moves. During extraction, prioritize keeping a path open over rebuilding a perfect defensive position in every room."
         ],
@@ -836,10 +917,10 @@
         "answer": "Use the Minigun for sustained pressure, the Bulldog for accurate priority shots, and the shield to create a recovery window. Deploy a shield while there is still time to revive or resupply.",
         "steps": [
           "Start with the Lead Storm Minigun and Bulldog. Learn the Minigun's heat and wind-up, and stop firing before overheating removes your main weapon during a push.",
-          "Aim at exposed weak points when possible. Switch to the Bulldog for a distant priority target rather than spending a long burst trying to track it.",
+          "Aim for exposed weak points whenever possible. Swap to the Bulldog for distant priority targets to save primary ammo.",
           "Place a shield around the area the team must use: a downed dwarf, a resupply or a crowded defense point. Call it so teammates can benefit immediately.",
           "Use ziplines across pits and difficult slopes, checking the landing point before committing. Avoid treating a zipline as invulnerability; ranged enemies can make an exposed crossing dangerous.",
-          "During extraction, cover the teammates who need time to climb or interact. Move before the shield expires so its protection leads into a safe position rather than another stationary fight."
+          "During extraction, drop your shield to cover teammates who are climbing or reviving. Move out before the shield fades so you transition into safe ground."
         ],
         "mistakes": "Waiting until everyone is down before using a shield.",
         "versionNote": "Covers the original co-op FPS, not Deep Rock Galactic: Survivor. Modification values may change with updates.",
@@ -919,7 +1000,7 @@
         "answer": "Protect the quota with a shared stop call. Subtract money already committed to bets before deciding you are safe, and stop every table when the group reaches its target.",
         "steps": [
           "Read the actual quota for this day. Compare it with the settled shared balance, not the potential payout currently flashing on a table.",
-          "Assign a caller and agree on a maximum amount the group can lose before switching plans. With several players, use one coordinated betting window instead of several untracked all-ins.",
+          "Pick one shot-caller and set a hard loss limit before switching plans. With a full squad, stick to one coordinated betting window so nobody burns the bankroll on side all-ins.",
           "Recheck the balance after each meaningful win or loss. If the gap is small, reduce bet size; you do not need to chase a huge multiplier to cover a small remaining amount.",
           "If time is nearly over, compare available items and recovery options with the shortfall. Do not spend the last reserve on a table nobody understands simply because the countdown feels urgent.",
           "After reaching quota, call a full stop and let outstanding results settle. If you continue for a challenge, agree on a surplus-only budget and stop as soon as that allowance is spent."
@@ -945,7 +1026,7 @@
           "Choose challenges you can attempt at a table somebody already knows. A ticket reward is poor value if the attempt consumes the bank needed to survive the day.",
           "Check whether a teammate needs body-part recovery before buying optional items. Discuss this before one player spends a shared opportunity on a cosmetic.",
           "Buy one item with a named carrier and a named use. If nobody can explain where and when it will activate, save the tickets until there is a workable plan.",
-          "After the next day, compare what the purchase actually helped accomplish. Keep buying the tool that solves your team's recurring problem instead of automatically rerolling for a favorite."
+          "After each day, check whether the last purchase actually solved a bottleneck. Keep buying the tool that fixes your group's recurring problem—do not burn cash rerolling for a pet item."
         ],
         "mistakes": "Spending recovery tickets on cosmetics during an unstable run.",
         "versionNote": "Uses launch-era community references. Follow current shop descriptions and Steam achievement conditions when they differ.",
@@ -1011,9 +1092,9 @@
         "answer": "Treat body-part trades as a costed recovery option. Check how much they solve, what function the player loses, and how the group will restore that player afterward.",
         "steps": [
           "Compare the remaining quota with the available normal betting budget. If ordinary play can finish the day comfortably, keep the group's body parts and recovery tickets.",
-          "Read the specific offer or held tool. A body-part sale and Quota Gun use are different interactions; verify the displayed benefit instead of assuming all exchanges pay identically.",
+          "Read the exact offer or held tool before clicking. Body-part sales and Quota Gun plays follow different rules, so verify the displayed payout every time.",
           "Choose the affected teammate deliberately. Tell them which part will be lost and ask them to confirm before aiming or activating the interaction.",
-          "Use only the trade needed for the present shortfall. Recheck the balance after each result rather than applying several trades while the first reward is still resolving.",
+          "Only make the trade you need to cover the current gap. Wait for the balance to update before stacking a second trade.",
           "At the next recovery opportunity, inspect restoration options and reserve tickets as a group. A teammate unable to perform their table role can make the following day harder even if this day was saved."
         ],
         "mistakes": "Surprising a teammate with a body-part trade.",
@@ -1081,7 +1162,7 @@
         "steps": [
           "For Risky Move, distinguish the achievement's low-hand requirement from a looser daily challenge. Do not count a challenge completion as evidence that Steam's stricter requirement was met.",
           "For Poker Face, leave card locking untouched during the attempt. Winning a normal hand after using locks does not satisfy the special restriction described by the achievement guide.",
-          "For Safe Exit on Floor 4, prioritize repeated small Crash cash-outs instead of a single huge multiplier. A large win does not replace the requested consecutive wins.",
+          "For Safe Exit on Floor 4, chain small Crash cash-outs to hit the consecutive-win requirement. One giant multiplier will not satisfy the streak.",
           "For Step Into Fire or another deliberate-loss objective, use a group-approved attempt with a fixed budget. Reset your mental count after any outcome that breaks the requested chain.",
           "For endings, separate debt repayment from the all-in coin flip. Winning and losing that flip are different outcomes. Older bug reports are dated reports, so check current patch notes before deciding an unlock is still broken."
         ],
@@ -1106,7 +1187,7 @@
           "Begin with a small wager. Read the opening dice total and resolve an immediate win or loss before starting another round.",
           "If a point is established, have the caller repeat it. Keep using that target until the point phase finishes; a 7 now has a different meaning than on the opening roll.",
           "Before an item-supported attempt, prepare the keypad and the item holder. A bigger possible bet does not change the underlying dice odds.",
-          "After settlement, check the shared balance and stop if quota is covered. Use a dedicated attempt for Lucky 7 or a floor-specific point-phase achievement instead of mixing it into every normal wager."
+          "Check the shared balance after settlement and stop once quota is safe. Save Lucky 7 or floor-specific point achievements for a dedicated attempt."
         ],
         "mistakes": "Applying opening-roll rules during the point phase.",
         "versionNote": "Uses launch-era community references. Follow current shop descriptions and Steam achievement conditions when they differ.",
@@ -1129,16 +1210,16 @@
         "title": "Beginner guide: Cast, Magick, Arcana and permanent progress",
         "category": "Start",
         "publishedAt": "2026-09-09T00:00:00.000Z",
-        "answer": "Use Cast to make space, choose a boon for the move you use most, and return resources to the Crossroads for lasting upgrades. A failed night can still advance incantations, Arcana and relationships.",
+        "answer": "Drop your Cast whenever enemies crowd you, put your first damage Boon on the button you actually press most, and spend every Crossroads return on Cauldron incantations and Arcana. Even a failed night pays for permanent upgrades.",
         "steps": [
-          "At the Crossroads, equip a weapon you understand and inspect your active Arcana. Spend within your Grasp capacity and check that the cards you expect to use are actually active.",
-          "In combat, drop Cast when ordinary enemies crowd you. Move out of the group and attack from the clear side rather than repeatedly dashing into the center.",
-          "Try Attack, Special and their Omega versions separately. Omega moves consume Magick; choose a usable recovery effect before building the entire run around repeated charged attacks.",
-          "Take a boon for your main damage move first. Add survival or control next, then improve the established attack with Poms and compatible Hammer choices instead of dividing upgrades evenly.",
-          "After returning, talk to characters and inspect the cauldron. Gather missing materials on the next night. Surface access is a separate progression step and later needs protection against Melinoe's curse."
+          "Before leaving the Crossroads, check your Altar of Ashes. Fill your Grasp cap with practical early cards like Death or Persistence, and make sure the cards you unlocked are actually toggled on.",
+          "Treat Cast as crowd control first, damage second. Drop it on rushing enemies, step outside the ring, and hit them safely from the edge.",
+          "Test your weapon's normal Attack, Special, and their charged Omega versions in the first room. Omega moves burn Magick fast, so grab a reliable Gain Boon (like Hera's Born Gain or Apollo's Lucid Gain) before committing to an Omega-heavy rotation.",
+          "Build around one main damage button. Put your first core Boon there, grab a second Curse or defensive tool next, and stack Poms and Daedalus Hammers onto that same move.",
+          "Back at the Crossroads, talk to everyone with an exclamation mark and check the Cauldron. Surface access comes later through its own incantation chain, followed by a separate spell to stop the Surface health drain."
         ],
-        "mistakes": "Building around repeated Omega moves without a way to restore Magick.",
-        "versionNote": "Boons are random: these are selection and route guides, not guaranteed rolls. Follow current Book of Shadows and Oath descriptions.",
+        "mistakes": "Trying to spam Omega attacks without taking a Magick Gain Boon first.",
+        "versionNote": "Boon offers are random; check your in-game Book of Shadows for current prerequisites and Oath values.",
         "sources": [
           {
             "href": "https://www.supergiantgames.com/games/hades-ii/",
@@ -1156,16 +1237,16 @@
         "title": "Choosing boons: match the effect to your attack",
         "category": "Boons",
         "publishedAt": "2026-09-09T00:00:00.000Z",
-        "answer": "Choose a core boon for the move that lands reliably. Fast attacks suit repeatable hit effects; slower heavy attacks benefit from stronger individual hits. Add control and Magick support around that choice.",
+        "answer": "Match percentage Boons to slow, hard-hitting moves and flat on-hit Boons to fast multi-hit moves. Always fill your main attack slot first, then solve Magick and crowd control before chasing rare synergies.",
         "steps": [
-          "Spend the opening room learning which move is doing the work. Put your first damage boon on that slot instead of choosing a rare boon for a move you barely use.",
-          "For a rapid-hit weapon, consider effects you can apply repeatedly. For a heavy attack, compare the damage per opening rather than assuming a faster-hit build transfers unchanged.",
-          "Use a control effect or Cast support when the problem is being surrounded. Extra damage cannot help if you have no safe opportunity to attack.",
-          "If you repeatedly run out of Magick, add a Gain effect with a condition you can meet during combat. Read any drawbacks or priming costs before selecting more Omega-dependent upgrades.",
-          "At the next choice, improve the established plan unless a missing defensive tool is causing losses. A Duo is a bonus; the basic build should still clear ordinary rooms without it."
+          "Play the first couple of rooms to see which button carries your damage, then put your first core Boon on that exact slot. A Common Boon on your main move beats an Epic Boon on a button you barely touch.",
+          "Fast attacks (Sister Blades Attack, Umbral Flames, Argent Skull Aspect of Hel) scale best with flat on-hit effects like Poseidon's Wave Strike, Zeus's Heaven Strike, or Hestia's Flame Strike. Slow heavy swings (Moonstone Axe, Witch's Staff Omega Special) want big percentage multipliers like Aphrodite's Flutter Strike or Apollo's Nova Flourish.",
+          "If rooms feel chaotic, grab a Cast with crowd control—Demeter's Arctic Ring (Freeze) or Apollo's Solar Ring (Daze)—so you actually have time to deal damage.",
+          "Running dry on Magick? Take a Gain Boon whose trigger fits how you move. Born Gain works with almost any build, while Lucid Gain fits builds that already stand inside their Cast.",
+          "Once your main button and Magick work, pick up a second Curse to activate the Origination Arcana (+50% damage). Treat Duos as upside; your core setup should clear rooms without them."
         ],
-        "mistakes": "Choosing a boon for an attack you rarely use.",
-        "versionNote": "Boons are random: these are selection and route guides, not guaranteed rolls. Follow current Book of Shadows and Oath descriptions.",
+        "mistakes": "Taking a high-rarity Boon on a secondary slot while leaving your main attack empty.",
+        "versionNote": "Boon offers are random; check your in-game Book of Shadows for current prerequisites and Oath values.",
         "sources": [
           {
             "href": "https://www.leereamsnyder.com/hades-2-build-guide",
@@ -1179,16 +1260,16 @@
         "title": "Duo boons: prerequisites, eligible choices and failed rolls",
         "category": "Boons",
         "publishedAt": "2026-09-09T00:00:00.000Z",
-        "answer": "A Duo needs qualifying boons from both gods. Meeting the prerequisites makes it eligible, not guaranteed. Use the Book of Shadows to check the exact current list before spending rerolls.",
+        "answer": "Every Duo requires at least one qualifying Boon from each of its two gods, and meeting those prerequisites only unlocks the roll—it never guarantees it. Open the Book of Shadows to verify the exact list before burning rerolls.",
         "steps": [
-          "Choose the Duo you want before collecting unrelated boons. Open its requirement entry in the Book of Shadows when that information is unlocked; identify which choices count on each side.",
-          "Take an eligible prerequisite from the first god. A different boon from that god may not count, even if it improves the same build.",
-          "Seek the second god and take one of the listed qualifying options. Read AND and alternative groups carefully so you do not confuse several required groups with one optional choice.",
-          "Keep the qualifying boons when offered a replacement or exchange. Before rerolling another reward, recheck that the complete prerequisite combination is still present.",
-          "Continue taking eligible encounters, but keep buying ordinary damage and defense. If the Duo never appears, finish with the base build; Vow of Denial is not a guarantee that it will roll."
+          "Pick your target Duo early (for example, Apollo + Zeus for Glorious Disaster, or Poseidon + Hestia for Scalding Vapor) and check its Book of Shadows entry so you know which specific Boons qualify on each side.",
+          "Lock in a qualifying Boon from the first god. Having that god in your pool is not enough if you picked a utility Boon that isn't on the Duo's prerequisite list.",
+          "Use a Keepsake in Region 2 to force the second god if needed, and double-check whether the requirement lists multiple mandatory groups or just one of several options.",
+          "Watch out for Swap offers. Replacing a qualifying core Boon with a higher-rarity Boon from a third god will silently break your Duo eligibility.",
+          "Keep buying normal damage, Poms, and health along the way. Even with rerolls or Vow of Denial, a Duo can simply refuse to show up—your base build still needs to beat the final Guardian."
         ],
-        "mistakes": "Having the right gods but the wrong prerequisite boons.",
-        "versionNote": "Boons are random: these are selection and route guides, not guaranteed rolls. Follow current Book of Shadows and Oath descriptions.",
+        "mistakes": "Having both gods in your pool but missing a qualifying prerequisite Boon, or accidentally swapping one away.",
+        "versionNote": "Boon offers are random; check your in-game Book of Shadows for current prerequisites and Oath values.",
         "sources": [
           {
             "href": "https://www.reddit.com/r/Hades2/comments/1sggw1m/prerequisites_for_legendary_boons/",
@@ -1206,16 +1287,15 @@
         "title": "Legendary boons: unlock the prerequisite chain first",
         "category": "Boons",
         "publishedAt": "2026-09-09T00:00:00.000Z",
-        "answer": "Legendary boons can require several specific prerequisite groups from one god. Check the in-game requirement list, complete missing branches, then spend rerolls only on an eligible reward.",
+        "answer": "Legendary Boons require you to hold specific prerequisite Boons from that same god first. Finish every required branch in the Book of Shadows before spending a single reroll looking for one.",
         "steps": [
-          "Open the desired Legendary entry rather than starting from a rarity tier list. Look at its prerequisite groups and decide whether the current build can use those boons even without the final reward.",
-          "Collect the first qualifying effect. If the entry permits alternatives, choose the option that helps your current attack or resource plan instead of an unrelated option with better rarity.",
-          "Add the other required group or groups. Watch the game's boon-list indicators when available; they can point toward relevant prerequisite choices.",
-          "Before paying for another encounter or spending a reroll, check whether you removed a required boon during an exchange. An incomplete chain will not be repaired by repeatedly rerolling.",
-          "If the Legendary remains absent late in the route, take a useful immediate upgrade. Preserve the clear attempt instead of giving up healing and core damage for a reward that is still random."
+          "Check the Legendary's Book of Shadows page before committing to it. Make sure its prerequisite Boons actually help your weapon so you aren't bricking your build just to chase a gold border.",
+          "Take one qualifying Boon from each required group. When a group gives you several choices, pick the one that fits your attack rotation and Magick budget.",
+          "Before rerolling a god's offering, verify you didn't sell or swap away one of the required prerequisites earlier in the night. Rerolls cannot fix a broken chain.",
+          "If the Legendary still hasn't appeared by the final region, stop forcing it. Grab reliable damage, Poms, or healing so you don't throw a winning run at the last Guardian."
         ],
-        "mistakes": "Spending rerolls before completing the required groups.",
-        "versionNote": "Boons are random: these are selection and route guides, not guaranteed rolls. Follow current Book of Shadows and Oath descriptions.",
+        "mistakes": "Burning rerolls on a god before completing all required prerequisite groups.",
+        "versionNote": "Boon offers are random; check your in-game Book of Shadows for current prerequisites and Oath values.",
         "sources": [
           {
             "href": "https://www.reddit.com/r/Hades2/comments/1sggw1m/prerequisites_for_legendary_boons/",
@@ -1229,16 +1309,16 @@
         "title": "Weapon builds: three practical starting plans",
         "category": "Weapons",
         "publishedAt": "2026-09-09T00:00:00.000Z",
-        "answer": "For a learning run, use the Staff to control distance, the Sister Blades for short aggressive openings, or the Axe for deliberate heavy hits. Build the move you can land safely before chasing a rare combo.",
+        "answer": "Start with Witch's Staff for safe range, Sister Blades for quick hit-and-run bursts, or Moonstone Axe for heavy cleaves. Build around the move you land cleanly every room before worrying about rare Duos.",
         "steps": [
-          "Staff: use Cast to separate a crowd, then strike or use Special from open ground. Select a core boon for whichever move you are landing most often and add Magick recovery if you favor Omega attacks.",
-          "Sister Blades: approach after an enemy commits, deliver a short attack sequence, then leave. Hestia's attack Scorch is one option for repeatedly applying damage during brief openings.",
-          "Axe: make space before beginning a slow attack. Take safe swings and leave before the next enemy attack; do not assume completing the full combo is always the highest useful damage.",
-          "At a Hammer choice, read what changes about your main move. Avoid an upgrade that rewards an attack pattern you have not been using unless you are prepared to change the rotation.",
-          "Spend later rewards on the missing piece: boss damage, room control, Magick or survival. Keep a functioning ordinary build even if the ideal aspect, Duo or Hammer is unavailable."
+          "Witch's Staff: drop Cast to hold melee mobs in place, then fire Specials or Omega Specials from safe distance. Apollo's Nova Flourish + Solar Ring is one of the easiest ways to learn boss patterns.",
+          "Sister Blades: wait for an enemy to swing, dash in for a quick combo, and dash out. Fast on-hit Boons like Hestia's Flame Strike (Scorch) or Poseidon's Wave Flourish (on Aspect of Pan) give steady damage during short openings.",
+          "Moonstone Axe: space yourself before starting a swing. You rarely need to finish the slow third slam—land one or two safe hits with a big percentage Boon like Aphrodite's Flutter Strike, then dash away.",
+          "At Daedalus Hammers, pick upgrades that improve the button you already use. Don't grab an Attack-only Hammer if your entire build is built around Omega Special.",
+          "Use Region 3 and 4 shops to patch whatever is weakest—usually single-target Guardian damage, Magick recovery, or Max Life."
         ],
-        "mistakes": "Following an aspect build with a different Hammer interaction.",
-        "versionNote": "Boons are random: these are selection and route guides, not guaranteed rolls. Follow current Book of Shadows and Oath descriptions.",
+        "mistakes": "Picking a Daedalus Hammer that buffs a move your Boons aren't built around.",
+        "versionNote": "Boon offers are random; check your in-game Book of Shadows for current prerequisites and Oath values.",
         "sources": [
           {
             "href": "https://www.leereamsnyder.com/hades-2-build-guide",
@@ -1252,16 +1332,16 @@
         "title": "32 Fear preparation: build, Vows and a repeatable route",
         "category": "Fear",
         "publishedAt": "2026-09-09T00:00:00.000Z",
-        "answer": "Start with a weapon and route you already clear reliably, keep the build functional without a rare boon, and choose Vows that do not all punish the same weakness. Confirm the total on the Oath screen.",
+        "answer": "Bring your most comfortable weapon and Aspect, make sure the build works without high-rolling a Duo, and avoid stacking Vows that punish the exact same weakness. Double-check the Fear total in your current client.",
         "steps": [
-          "Before raising Fear, complete the intended route with the same weapon. Upgrade the aspect and Arcana you depend on, and practice the bosses that usually consume your Death Defiances.",
-          "Use a familiar baseline such as Staff with an established core damage boon. Decide how you will handle crowds and restore Magick before choosing restrictions that affect those systems.",
-          "Add Vows by reading their current effects. Avoid simultaneously extending fights, restricting healing and tightening the timer if ordinary rooms already take too long.",
-          "Set the total to 32 in the current client. Older guides use different names and point values, so copy neither an Early Access screenshot nor a numeric preset blindly.",
-          "After a failed attempt, change the restriction responsible for the loss or practice that encounter at lower Fear. If a rare boon never appeared, improve the baseline build rather than treating the whole run as invalid."
+          "Clear your target route cleanly at lower Fear first with the same weapon. Max out your Aspect rank and 30-Grasp Arcana setup, and practice whichever Guardian still eats your Death Defiances.",
+          "Stick to a consistent baseline—Aspect of Charon (Axe), Aspect of Pan (Blades), or Aspect of Momus (Staff) all stay safe from mid-to-long range and don't collapse if one Boon misses.",
+          "Spread your Vows out. Don't stack extra enemy HP, Vow of Time, and healing restrictions all at once if ordinary rooms already feel slow, and skip Vow of Hubris on heavy Magick builds.",
+          "Verify every Vow's point value on the current Oath of the Unseen screen. Older Early Access presets used different names and Fear totals.",
+          "After a wipe, swap out the specific Vow that killed you—usually Vow of Frenzy or a tight timer—and test that Guardian again at lower Fear."
         ],
-        "mistakes": "Stacking several restrictions that all prolong the same difficult fights.",
-        "versionNote": "Boons are random: these are selection and route guides, not guaranteed rolls. Follow current Book of Shadows and Oath descriptions.",
+        "mistakes": "Stacking enemy HP, timer pressure, and healing cuts at the same time.",
+        "versionNote": "Boon offers are random; check your in-game Book of Shadows for current prerequisites and Oath values.",
         "sources": [
           {
             "href": "https://steamcommunity.com/app/1145350/discussions/0/591766512413505007/",
@@ -1279,16 +1359,16 @@
         "title": "Surface 32 Fear: route planning and survival priorities",
         "category": "Fear",
         "publishedAt": "2026-09-09T00:00:00.000Z",
-        "answer": "Prepare for the full Surface route through Polyphemus, Eris, Prometheus and Typhon. Choose a build that damages safely while you move, and preserve enough recovery for the final two fights.",
+        "answer": "Plan specifically for Polyphemus, Eris, Prometheus, and Typhon. Bring a build that deals damage while moving, and keep enough healing or Death Defiances in reserve for the last two fights.",
         "steps": [
-          "Finish Surface unlocks and remove the curse first. Learn each Guardian on lower Fear so an unfamiliar pattern is not competing with a strict time limit.",
-          "Pick a build with reliable range, persistent damage or short melee openings. For a Blades Scorch plan, apply the effect in brief attacks and reposition while damage continues.",
-          "Read economy restrictions before accepting them. Keep purchases that fix missing damage or defense available; a cheap extra Fear point can be costly if it prevents a crucial shop upgrade.",
-          "In each region, choose useful rewards promptly and avoid unnecessary backtracking. Pause to compare menus when needed instead of wasting the movement portion of a timed run hesitating at doors.",
-          "Before Prometheus and the Summit, check remaining Death Defiances, healing and Magick recovery. If you consistently arrive depleted, adjust the earlier Vows rather than assuming a stronger final-room boon will solve it."
+          "Remove the Surface curse and learn all four Surface Guardians at low Fear first. You don't want to figure out Prometheus's flame lanes while a Vow of Time clock is ticking.",
+          "Favor ranged or hit-and-run damage (Cast nukes, Scorch, or homing Specials) so you can keep chipping bosses down while dodging wide AoEs.",
+          "Be careful with shop and economy Vows. Giving up key shop upgrades for a cheap Fear point often costs you the run once you reach Mount Olympus and the Summit.",
+          "Move decisively in Ephyra and the Rift of Thessaly. Pause if you need to check Boons or map routes so you aren't bleeding timer seconds standing still.",
+          "Check your Life, Magick sustain, and Death Defiances before Prometheus and Typhon. If you keep arriving half-dead, ease off early-run Vows like Vow of Frenzy or Vow of Menace."
         ],
-        "mistakes": "Using an Underworld route plan without learning the Surface Guardians.",
-        "versionNote": "Boons are random: these are selection and route guides, not guaranteed rolls. Follow current Book of Shadows and Oath descriptions.",
+        "mistakes": "Bringing an Underworld Vow preset straight to the Surface without practicing Eris, Prometheus, and Typhon.",
+        "versionNote": "Boon offers are random; check your in-game Book of Shadows for current prerequisites and Oath values.",
         "sources": [
           {
             "href": "https://www.reddit.com/r/HadesTheGame/comments/1jwyoyi/hades_2_32_fear_dodgebuild_guide_warsong_update/",
@@ -1306,16 +1386,16 @@
         "title": "Unlock the Surface and remove its health-draining curse",
         "category": "Surface",
         "publishedAt": "2026-09-09T00:00:00.000Z",
-        "answer": "There are two gates: Permeation of Witching-Wards opens the route, and Unraveling a Fateful Bond removes the Surface curse. Opening the staircase alone does not make Melinoe safe there.",
+        "answer": "Opening the Surface takes two separate Cauldron incantations: Permeation of Witching-Wards breaks the barrier, and Unraveling a Fateful Bond stops the health-draining curse. Breaking the ward alone won't let you survive up top.",
         "steps": [
-          "Progress through the Underworld and finish the Hermes and Hecate dialogue that introduces the Surface war. Check the Crossroads cauldron after returning for the ward-breaking incantation.",
-          "Gather the listed Moly, Cinder and Shadow. Shadow comes through the cauldron's extraction recipe; start that process before another run and collect it when ready.",
-          "Cast Permeation of Witching-Wards and return to the Silver Pool area to use the upward route. Expect the first Surface attempt to be short because the curse drains health.",
-          "After returning, follow Moros's dialogue and check for Unraveling a Fateful Bond. Gather Lotus in Oceanus, Moss in Ephyra, and grow Nightshade and Thalamus from the relevant seeds.",
-          "Finish the second incantation at the cauldron, then start another Surface run. Ordinary enemy damage remains, but the route's recurring curse damage should no longer force an early return."
+          "Keep pushing Underworld runs and finish the Hermes and Hecate dialogues about the Surface war. Once those trigger, Permeation of Witching-Wards appears at the Crossroads Cauldron.",
+          "Gather Moly, Cinder, and Shadow. Shadow has to be brewed in the Cauldron's Alchemy tab first—start the extraction, run a few encounters, and come back to pick it up.",
+          "Cast Permeation of Witching-Wards and head up the stairs near the Silver Pool. Your first trip up will be short because the curse steadily ticks your health down.",
+          "After that attempt, talk to Moros to unlock Unraveling a Fateful Bond. Collect Lotus in Oceanus, Moss in Ephyra, and grow Nightshade and Thalamus in the Crossroads soil plots.",
+          "Cast Unraveling a Fateful Bond at the Cauldron. Your next Surface run will no longer drain your Life over time."
         ],
-        "mistakes": "Assuming opening the stairs also removes the Surface curse.",
-        "versionNote": "Boons are random: these are selection and route guides, not guaranteed rolls. Follow current Book of Shadows and Oath descriptions.",
+        "mistakes": "Assuming Permeation of Witching-Wards also removes the Surface health drain.",
+        "versionNote": "Boon offers are random; check your in-game Book of Shadows for current prerequisites and Oath values.",
         "sources": [
           {
             "href": "https://www.gamesradar.com/games/hades/hades-2-surface-ward-incantation/",
@@ -1329,16 +1409,16 @@
         "title": "Wards still sealed? Check dialogue, Shadow and the cauldron",
         "category": "Surface",
         "publishedAt": "2026-09-09T00:00:00.000Z",
-        "answer": "Breaking the wards requires the incantation at the Crossroads cauldron. If you have the ingredients but the route stays closed, check that you collected the brewed Shadow and actually cast the spell.",
+        "answer": "If you have all the materials but the Surface stairs are still blocked, you almost certainly forgot to collect the finished Shadow from the Cauldron's Alchemy tab or haven't actually cast Permeation of Witching-Wards yet.",
         "steps": [
-          "If the recipe is missing, continue the Underworld story and speak to Hermes and Hecate when their dialogue becomes available. A resource farm alone does not unlock a story-gated recipe.",
-          "If Shadow is missing, open the cauldron's extraction section. Start the recipe and leave enough encounters for it to finish; ingredients sitting in storage are not a completed Shadow.",
-          "Return and collect the finished result. Then open the incantation list and select Permeation of Witching-Wards, not the similarly related Surface-survival incantation.",
-          "After casting, visit the Silver Pool's upward route. If it is open but you lose health outside, you have cleared the ward gate and are now encountering the separate curse gate.",
-          "If the recipe is visibly completed yet access still fails, finish the current dialogue, return through a normal save and relaunch. Check platform patch notes before trying save edits or starting over."
+          "If the recipe isn't in your Cauldron at all, keep running the Underworld and exhaust Hermes's and Hecate's dialogues. Farming materials early won't unlock a story-gated incantation.",
+          "Missing Shadow? Open the Cauldron's Alchemy/extraction tab, start the Shadow recipe, complete enough encounters for it to finish, and physically collect it from the pot.",
+          "Go back to the Incantations tab and cast Permeation of Witching-Wards (don't mix it up with Unraveling a Fateful Bond, which comes after).",
+          "Walk up the Silver Pool stairs. If the gate opens and you start losing health outside, the ward is broken—you're just on the next step (the Surface curse).",
+          "If the incantation is marked complete and the gate still won't budge, clear any remaining Crossroads dialogues, save, and restart the game before assuming your save is bugged."
         ],
-        "mistakes": "Leaving completed Shadow extraction uncollected.",
-        "versionNote": "Boons are random: these are selection and route guides, not guaranteed rolls. Follow current Book of Shadows and Oath descriptions.",
+        "mistakes": "Leaving finished Shadow sitting uncollected in the Cauldron.",
+        "versionNote": "Boon offers are random; check your in-game Book of Shadows for current prerequisites and Oath values.",
         "sources": [
           {
             "href": "https://www.gamesradar.com/games/hades/hades-2-surface-ward-incantation/",
@@ -1352,16 +1432,16 @@
         "title": "Surface bosses: Polyphemus, Eris, Prometheus and Typhon",
         "category": "Bosses",
         "publishedAt": "2026-09-09T00:00:00.000Z",
-        "answer": "Learn the four Surface Guardians as separate fights. Avoid Polyphemus's landing zones, move off Eris's firing line, remember Prometheus's flame sequence, and keep an exit while attacking Typhon.",
+        "answer": "Each Surface Guardian tests a different habit: space out Polyphemus's shockwaves, flank Eris's firing cone, memorize Prometheus's safe flame lanes, and never get greedy with long animations against Typhon.",
         "steps": [
-          "Polyphemus: watch the landing and shockwave before approaching. Take a brief opening between attacks and back out; standing close while he prepares a jump exposes you to both body and area damage.",
-          "Eris: keep moving around her firing direction and use intact cover when it blocks a barrage. Leave marked bomb areas and attack after a committed volley instead of trading hits from directly in front.",
-          "Prometheus: during the preview sequence, remember the safe lane for each wave. Follow the order when the flames execute, then return attention to the boss and eagle instead of continuing to stare at the old lanes.",
-          "Typhon: keep track of the active arena hazards and use short damage windows. When a new attack begins, move first; do not commit all of your Magick to a slow sequence with no exit.",
-          "Before each Guardian, select recovery or a defensive option if the build already clears rooms. Rival versions alter the encounter, so practice those versions separately instead of assuming the normal-fight timing transfers."
+          "Polyphemus: respect the jump landing and shockwave ring. Step in for a quick combo after he stomps, then back off before his next grab or leap.",
+          "Eris: stay behind or beside her gun arc and use the arena pillars to block volleys while they're still standing. Dash out of bomb rings immediately and punish her right after a burst.",
+          "Prometheus: during his flame preview, call out the safe lane for each wave (top, mid, bottom) and step through them in order. As soon as the last wave clears, watch both Prometheus and his eagle again.",
+          "Typhon: keep an exit path clear around arena hazards and stick to short damage windows. Move the instant a new telegraph starts—don't get locked into a long Omega channel.",
+          "If you enable Vow of Rivals, treat the altered fights as new bosses; normal-mode muscle memory will get you clipped."
         ],
-        "mistakes": "Using normal-boss timing against a changed Rival encounter.",
-        "versionNote": "Boons are random: these are selection and route guides, not guaranteed rolls. Follow current Book of Shadows and Oath descriptions.",
+        "mistakes": "Relying on normal-mode timing when fighting Vow of Rivals versions.",
+        "versionNote": "Boon offers are random; check your in-game Book of Shadows for current prerequisites and Oath values.",
         "sources": [
           {
             "href": "https://steamcommunity.com/sharedfiles/filedetails/?id=3544135758",
@@ -1388,9 +1468,9 @@
         "answer": "Pick a weapon you can control, add treasures that support its attacks, and use camp progression between attempts. A safer short combo is more useful than a stronger combo you cannot finish.",
         "steps": [
           "Try the available weapon's basic attack, skill and dodge before committing upgrades. Check whether the skill uses MP and whether its recovery leaves you exposed.",
-          "Use the first rooms to choose a main damage pattern: short melee hits, ranged shots or skills. Select treasures that support that pattern rather than collecting unrelated high-rarity effects.",
+          "Use the opening rooms to settle on one damage style—quick melee, ranged shots, or skills—and pick treasures that actually boost that style.",
           "Check rune colors and inscription text when replacing equipment. A new piece can improve raw stats while breaking the combination that was making your build work.",
-          "Before a boss gate, arrange healing and consumables in accessible slots. Enter with a plan for one safe attack opening instead of consuming everything during the first exchange.",
+          "Sort your healing and consumables into easy-to-reach slots before a boss gate. Enter looking for one safe punish window so you do not burn all your potions in the first ten seconds.",
           "After the run, inspect camp upgrades and newly available services. Spend persistent resources on the limitation that stopped progress, then repeat with the same weapon long enough to learn its timing."
         ],
         "mistakes": "Picking equipment by rarity while breaking the current build.",
@@ -1413,7 +1493,7 @@
           "For a shield-oriented run, prioritize a usable block or safe melee opening. Add enough damage to end fights without needing to stand in contact indefinitely.",
           "For a bow or staff run, keep lateral escape space and attack across a clear lane. A ranged weapon is safer only if you avoid backing into the edge of the arena.",
           "Choose treasures whose conditions you actually trigger: skill use for a skill-focused build, repeated hits for a fast weapon, or defense when survival is the immediate failure.",
-          "Look at the whole loadout before changing one strong piece. If it breaks an active inscription effect, compare the lost effect with the new item's benefit rather than judging rarity alone.",
+          "Check your full loadout before swapping in a shiny new drop. If it breaks an active inscription bonus, weigh the lost synergy against the raw stat bump.",
           "Before the later bosses, add single-target reliability and recovery. A build that deletes normal enemies may still struggle when there are no small targets to activate its rewards."
         ],
         "mistakes": "Taking only damage upgrades when every boss hit ends the run.",
@@ -1436,7 +1516,7 @@
           "On obtaining a weapon, use its skill in safe space. Check whether it moves you, charges in place, targets a line or creates an effect that remains afterward.",
           "For a slow skill, bait an enemy attack and use the recovery window. Activating a powerful move while the enemy is already swinging often trades away its value.",
           "For a movement skill, choose the landing point before pressing it. A charge through a group is not an escape if it ends against the far wall.",
-          "Watch MP across several rooms. If the skill empties the bar quickly, add compatible recovery or use it for groups and bosses instead of every single enemy.",
+          "Track your MP across a few rooms. If your skill drains the bar fast, add MP recovery or save it for crowds and bosses.",
           "When comparing another weapon, include its downtime and resource cost. Keep the weaker-looking weapon if you can consistently finish fights with it and the replacement disrupts the entire loadout."
         ],
         "mistakes": "Using a long skill animation during an enemy's attack.",
@@ -1483,7 +1563,7 @@
           "Choose a primary direction and add compatible pieces as they appear. Do not discard every off-color item when one of them supplies the healing or mobility the run lacks.",
           "For a skill setup, check that your blue-support choice benefits the skill you actually use. A resource bonus is wasted if normal attacks are doing nearly all the work.",
           "For a defensive setup, keep enough offense to finish a boss. Extra survival that turns each fight into a much longer encounter can expose you to more total mistakes.",
-          "When replacing equipment, review both colors and inscriptions. Keep the complete working combination in view instead of chasing a color total that disables a stronger active effect."
+          "Check both rune colors and inscriptions before swapping gear. Do not chase a color threshold if it shuts off a stronger active effect."
         ],
         "mistakes": "Ignoring a useful defensive item because it has the wrong color.",
         "versionNote": "Later-route boss advice includes community reports. Match the difficulty and multiplayer mode to your current run.",
@@ -1502,11 +1582,11 @@
         "publishedAt": "2026-09-09T00:00:00.000Z",
         "answer": "Prepare for the next boss's attack pattern, keep healing for later phases, and use short recovery windows. At the Black Castle, do not assume defeating Steward means the run is already finished.",
         "steps": [
-          "Before entering, inspect health, MP and consumable slots. If your only damage source needs MP, preserve enough for a longer fight instead of emptying it on the final ordinary room.",
+          "Check HP, MP, and consumables before the boss door. If your build runs on MP, save enough for the fight—do not dump your bar on the last trash room.",
           "Against ground indicators or wide charges, leave the threatened lane early. Move perpendicular to an incoming path when retreating straight backward keeps you inside it.",
-          "Against a shielded target, look for the encounter's interaction instead of repeatedly hitting the shield. Thunder Sprite's crystal mechanic is a different problem from ordinary damage resistance.",
+          "When a boss puts up a shield, play the room's gimmick—bashing the shield wastes time. Thunder Sprite's crystal mechanic works differently from normal armor.",
           "At Castle Bridge, give the Wandering Knight room and punish after a committed attack. Avoid rolling through a large body when an upward or downward escape is available.",
-          "At the Black Castle finale, reserve recovery for the follow-up encounter after Steward. Treat late-game Mage Tower and Nightmare bosses as separate routes rather than assuming the story-path order covers them."
+          "At the Black Castle finale, keep healing in reserve for the fight right after Steward. Treat late-game Mage Tower and Nightmare bosses as separate routes with their own patterns."
         ],
         "mistakes": "Using all recovery before a back-to-back finale.",
         "versionNote": "Later-route boss advice includes community reports. Match the difficulty and multiplayer mode to your current run.",
@@ -1554,7 +1634,7 @@
         "steps": [
           "Arrive with a working single-target build and recovery available. Do not spend the entire run preparing only for ordinary enemies when the route ends with a long multi-phase fight.",
           "Watch the opening trident overhead and its shockwave. A community strategy is to dodge toward him at an angle, reach the rear and take a small number of hits during his commitment.",
-          "In later phases, use the breath beam's committed direction to reach a safer attack angle. Leave before the animation finishes rather than extending the punish into his next move.",
+          "In later phases, use the locked direction of the breath beam to circle to a safe flank. Back out before the animation ends so you do not eat his follow-up swing.",
           "Do not assume being behind him is always safe. The reported second-phase dive can be followed by a corrupted-arm swing when you are already at his rear.",
           "In co-op, avoid stacking everyone on the same escape lane. When a new phase adds a move, shorten attacks until you have seen its ending; the cited advice is community experience, not a guarantee for every modifier."
         ],
@@ -1575,7 +1655,7 @@
         "publishedAt": "2026-09-09T00:00:00.000Z",
         "answer": "Enter higher Nightmare levels with a functioning damage chain, enough recovery and a weapon you already clear with. Confirm that the loadout's stronger inscription effects are active before chasing the next difficulty.",
         "steps": [
-          "Repeat the preceding difficulty with your planned weapon and note where it loses health or MP. Raise difficulty after that failure is manageable, rather than changing both weapon and difficulty together.",
+          "Run the previous difficulty with your target weapon first and note where you bleed HP or MP. Only bump the difficulty up once that weapon feels steady—do not change both at once.",
           "Commit to one principal damage route early. For a staff or skill setup, keep resource recovery usable; for melee, keep a way to attack without committing to every long combo.",
           "Check inscription compatibility across equipment and treasures. Seek stronger resonance only when the pieces work together; three expensive items are not proof of a completed chain.",
           "Use shops and upgrades to repair the weak point before the boss. Skip a risky side route when its reward does not improve the current plan or you have no recovery left.",
@@ -1601,7 +1681,7 @@
           "For local co-op, start from the intended host save. Community reports say joining players can use its unlocked content; do not assume local guests are creating independent account progression.",
           "For online play, have each player check the planned route, weapon and upgrades on their own menus before starting. The host opening a route does not explain every personal reward rule.",
           "Agree how to handle equipment drops. Give a piece to the player whose weapon and inscription chain it supports, especially when it completes an active effect.",
-          "Let result and reward screens finish before leaving the lobby. Return to camp and check new resources, services and unlocks rather than closing immediately after the boss.",
+          "Let the result and reward screens finish before exiting the lobby. Head back to camp to check new unlocks and resources before closing the game.",
           "If a reward seems missing, compare the player's displayed requirement with what the run completed. Note whether the session was local or online when looking up a matching report."
         ],
         "mistakes": "Assuming host route availability proves every personal unlock was earned.",
@@ -1652,7 +1732,7 @@
         "steps": [
           "Take movement seriously: Paul's Goat Hoof and Energy Drink make positioning easier in different situations. Do not convert every movement item into damage if you are repeatedly caught in crowds.",
           "For frequent-hit survivors, look for compatible on-hit effects and critical-hit support. One slow attack and ten small hits do not trigger every item equally often.",
-          "For heavy burst attacks, consider effects such as Runald's and Kjaro's Bands when you can meet their damage condition. Read the trigger and cooldown instead of treating them as unconditional damage.",
+          "For heavy single-hit attacks, Runald's and Kjaro's Bands pay off huge once you meet their damage threshold. Watch their cooldown so you do not treat them as flat always-on damage.",
           "Add a crowd-clear option when ordinary enemies are the main pressure. Gasoline or an on-kill effect can help packs, but may contribute much less against a lone boss.",
           "At a printer or scrapper, identify the item you can actually afford to lose. Avoid gambling away your last healing or movement just because the output has a higher community ranking."
         ],
@@ -1679,7 +1759,7 @@
         "steps": [
           "Start with the attack you land most often. Check its hit frequency and whether it naturally meets a damage threshold; this determines which combination will activate reliably.",
           "Critical-hit support works when your build produces crits often enough to feed the dependent effect. A crit-dependent item with almost no crit chance is an unfinished combination.",
-          "Runald's and Kjaro's Bands suit attacks that meet their heavy-hit requirement. Save that attack for a priority target while the effect is ready instead of spending it on one weak enemy.",
+          "Runald's and Kjaro's Bands trigger on heavy hits. Hold that heavy skill for an elite or boss when Bands are off cooldown—do not waste the proc on a lone Lemurian.",
           "Gasoline-style on-kill damage needs an initial kill and nearby targets. Open a dense wave by finishing a weaker enemy; do not expect the same result against an isolated boss.",
           "After adding the second item, keep mobility and recovery in the build. A damage combination that forces you to remain in a lethal position is not a complete solution."
         ],
@@ -1704,7 +1784,7 @@
         "publishedAt": "2026-09-09T00:00:00.000Z",
         "answer": "A proc coefficient changes how an eligible hit interacts with many on-hit items. For a simple chance-based effect, multiply the listed chance by the hit's coefficient before applying any other relevant rules.",
         "steps": [
-          "Separate the attack from its individual hit events. A multi-hit skill may have a coefficient on each hit rather than one full-strength proc roll for the entire skill.",
+          "Separate a skill from its individual hits. Multi-hit attacks carry a proc coefficient on each tick, not one full-strength roll for the whole cast.",
           "For a simple example, a 10% on-hit chance and a 0.5 coefficient give a 5% chance on that eligible hit. This example describes probability, not bonus weapon damage.",
           "Compare the number of hits as well as the coefficient. Several smaller opportunities may activate a proc regularly, but you cannot simply add probabilities indefinitely or exceed certainty.",
           "Check the item's own rules. Cooldowns, damage thresholds, luck and proc-chain restrictions mean not every effect can be predicted by the one multiplication alone.",
@@ -1729,7 +1809,7 @@
         "steps": [
           "Identify the first reliable hit in your rotation. It must satisfy the initial item's trigger; an impressive chain cannot start if the opening attack does not qualify.",
           "Add an on-hit effect and consider how its outgoing hits behave. Secondary damage is not automatically identical to your survivor's original hit for every item.",
-          "Add a different compatible effect instead of expecting one item to trigger itself endlessly. Proc-chain tracking prevents several forms of repetition within the same chain.",
+          "Mix different proc items to build chains. Because proc-chain tracking blocks an item from infinitely re-triggering itself, variety beats stacking just one trigger.",
           "Keep threshold and cooldown items separate in your reasoning. A Band activation, an on-kill explosion and a random on-hit missile do not all obey the same trigger rule.",
           "Improve the start of the chain as well as its length. More dependable hits and enough survival to keep attacking are usually more useful than collecting a final link that rarely activates."
         ],
@@ -1754,9 +1834,9 @@
         "publishedAt": "2026-09-09T00:00:00.000Z",
         "answer": "Choose items around your survivor's normal attack pattern. Commando and other frequent hitters value repeated triggers; Loader and other heavy hitters can exploit burst openings; every build still needs mobility.",
         "steps": [
-          "Frequent-hit setup: improve reliable shooting time and add on-hit effects. Use movement to keep the target in view rather than standing still to maximize theoretical fire rate.",
+          "Fast-firing setup: stack on-hit items and keep moving while you shoot. Never plant your feet just to squeeze out extra fire rate.",
           "Heavy-hit setup: plan a strong opening on an exposed target. Consider damage-threshold items and cooldown support that let you repeat the burst safely.",
-          "Cooldown-based setup: rotate the whole kit instead of trying to force a primary attack to do all the work. Use Backup Magazine or cooldown support where it helps the skill you depend on.",
+          "Cooldown-based setup: rotate through your full kit and grab Backup Magazine or cooldown reduction for your main damage skill.",
           "Mobile melee setup: choose an entry and an exit before committing. Damage while surrounded is not reliable if the next enemy burst arrives before your movement skill returns.",
           "For each stage, add the missing role: crowd clear, boss damage or sustain. A survivor name alone does not define a universal build across all item rolls, artifacts and expansions."
         ],
@@ -1781,9 +1861,9 @@
         "publishedAt": "2026-09-09T00:00:00.000Z",
         "answer": "Artificer uses skill cooldowns and primary charges, not a mana bar. Rotate her abilities, keep distance during recovery, and consider Ion Surge for vertical mobility if you have unlocked it.",
         "steps": [
-          "Learn the primary's limited charges. Spend them deliberately and use other skills while they recharge instead of waiting in place for another shot.",
+          "Learn your primary fire charge limit. Spend charges deliberately and weave in your other skills while they recharge.",
           "Charge Nano-Bomb or use the equipped secondary during a clear opening. Aim at a group or priority target, then reposition while the next part of the rotation becomes available.",
-          "Use freezing utility to control an approaching threat and create time for another attack. Watch enemies that resist control rather than assuming every boss can be stopped the same way.",
+          "Use freezing utility to halt rushing threats and buy time for your next burst. Keep track of which bosses resist Freeze so you do not get caught off guard.",
           "If Ion Surge is unlocked, use it to gain height and attack from safer space. Remain aware of the teleporter's charging area; hovering far outside it can delay the event.",
           "Prioritize movement and useful cooldown support. Backup Magazine adds a secondary stock; heavy burst can suit Bands. Flamethrower is another loadout choice, but its close commitment demands safer positioning."
         ],
@@ -1810,9 +1890,9 @@
         "steps": [
           "Look for teleporter particles and inspect the surrounding area before starting. Open important nearby chests and choose a route around hazards while the event is still inactive.",
           "Activate when you can handle both the boss and ordinary enemies. Use cover to break dangerous ranged attacks and keep moving around the objective.",
-          "Fight inside the charge area when it is safe. If a boss attack covers it, leave briefly and return after the danger rather than sacrificing the run for a few percentage points.",
+          "Stay inside the Teleporter zone while it is safe. If a boss telegraph covers the ring, step out and come back—never throw a run for 5% extra charge.",
           "After the boss and charge are complete, collect the reward and finish valuable nearby purchases. Check for a special portal if that is part of your route.",
-          "At the Primordial Teleporter, interact with its outer alignment before activation if you intend to loop rather than take the final route. Confirm the displayed destination before committing."
+          "At the Primordial Teleporter, align the outer prongs before activating if you want to loop. Double-check the destination prompt before locking it in."
         ],
         "mistakes": "Dying inside the charge radius rather than stepping out briefly.",
         "versionNote": "Expansions, artifacts and updates change item pools and interactions. Numeric examples explain mechanics, not guaranteed results.",
@@ -1891,7 +1971,7 @@
           "Place the Artifacts you depend on in the active grid. Do not count a stored item as a working bonus without checking its active state and placement condition.",
           "Preview each Tablet's affected cells. Aim its positive pattern at important Artifacts and keep penalties away from the effect carrying your damage or survival.",
           "At an Anvil, compare the offered upgrades with your current weapon and Artifact effects. Spend a reroll die only when the alternatives are genuinely poor for the run.",
-          "Before the boss, inspect the grid once more. A moved Tablet can disable an Artifact or change its level; fix the arrangement before entering combat rather than discovering the loss mid-fight."
+          "Check your inventory grid one more time before the boss. One shifted Tablet can disable an Artifact or drop its level—fix it outside the arena."
         ],
         "mistakes": "Counting an inactive or stored Artifact as part of your damage.",
         "versionNote": "Uses community 1.0-era references. Read current Artifact conditions and Anvil weapon branches.",
@@ -1913,8 +1993,8 @@
           "For a learning run, keep Sword and Shield if its defensive rhythm is comfortable. For ranged play, choose the Crossbow when available and preserve space to attack without being cornered.",
           "Look at the Artifacts you have, not a perfect endgame screenshot. Choose a group whose effects activate from your normal attacks or skills.",
           "Read matching family or combo requirements before keeping weaker pieces. A set is useful when it reaches its condition and its bonus helps your weapon, not merely because the names match.",
-          "Use Tablets to strengthen the core and avoid pushing another essential effect into an inactive state. Compare the actual result after placement rather than the Tablet's rarity.",
-          "Add a defensive or sustain effect when mistakes are ending attempts. If the run never produces the final combo piece, keep improving the working weapon instead of holding inactive items for the whole descent."
+          "Use Tablets to buff your core pieces without shutting off another active Artifact. Judge a Tablet by what it actually activates on your grid, not its rarity color.",
+          "Add defense or sustain whenever mistakes keep ending runs. If your dream combo piece never drops, keep upgrading the weapon that is actually carrying you."
         ],
         "mistakes": "Holding several weak pieces for a combo that is not active.",
         "versionNote": "Uses community 1.0-era references. Read current Artifact conditions and Anvil weapon branches.",
@@ -1937,7 +2017,7 @@
           "On the Hard Mode run, take the first useful defensive or sustain effect when early mistakes cost too much health. Do not wait several floors for the exact rare item from a build screenshot.",
           "Choose one damage pattern and support it consistently. Avoid spending several upgrades on separate attack styles when none is strong enough to finish a dangerous room.",
           "Inspect the bag after every replacement. Keep the main Artifact active and check whether a Tablet penalty has removed an important supporting effect.",
-          "Before a boss, choose a survivable opening and a fallback attack. If the attempt fails, change the specific weak point—positioning, active damage or recovery—rather than replacing the whole loadout at once."
+          "Pick one safe punish window and a fallback attack before each boss. After a wipe, fix the exact thing that failed—positioning, burst, or healing—before scrapping the whole build."
         ],
         "mistakes": "Chasing damage while a Tablet has disabled your survival effect.",
         "versionNote": "Uses community 1.0-era references. Read current Artifact conditions and Anvil weapon branches.",
@@ -1958,7 +2038,7 @@
         "steps": [
           "At the Anvil, read all offered choices before selecting. Check whether the effect changes basic attacks, a skill, defense or a separate conditional mechanic.",
           "Choose an improvement you can activate with your current equipment. A branch promising a powerful effect after a condition is poor value if you have no way to meet that condition.",
-          "If you have reroll dice, compare the cost of another roll with keeping them for a later decision. Accept a useful ordinary option rather than chasing one exact upgrade indefinitely.",
+          "Before burning reroll dice, weigh the cost against later shops. Take a solid working upgrade early; chasing one exact drop can bleed your dice dry.",
           "After the change, try the move in a safe opening. Learn any new range, recovery or resource behavior before using it in a boss's shortest window.",
           "At a later Anvil, read how the next choice builds on the current branch. Permanent unlock progression and in-run weapon upgrades are separate; finishing a branch this run does not mean every future run starts with it."
         ],
@@ -2028,7 +2108,7 @@
           "Select the Tablet and inspect its highlighted pattern. Rows, columns and other shapes do not behave like a universal bonus to all adjacent cells.",
           "Place your main damage Artifact in a beneficial affected cell. Move the Tablet or Artifact until the preview shows the intended change.",
           "Check defensive and utility Artifacts that also lie in the pattern. Avoid an arrangement that gains damage but disables the effect keeping the run alive.",
-          "If an Artifact is already at its maximum level, redirect useful bonuses toward another item rather than expecting unlimited growth. Respect the item's displayed cap.",
+          "Once an Artifact hits its level cap, point extra bonuses toward a different item. Respect the displayed cap so upgrades are not wasted.",
           "After another pickup or bag rearrangement, repeat the check. A Tablet layout is part of the build and can stop working when one supporting piece moves."
         ],
         "mistakes": "Assuming every Tablet affects all adjacent cells.",
@@ -2075,7 +2155,7 @@
           "In the first exchange, watch the attack tell and the ground around your character. Move out of the threatened area before choosing a damage window.",
           "Use a short attack after the boss finishes a committed move. With a slow weapon, stop early enough to defend or reposition before the next sequence.",
           "When adds or arena hazards appear, make room first. Keeping a clear exit can be more valuable than landing one extra hit while the safe area disappears.",
-          "When the phase changes, reduce aggression until the new sequence is visible. Keep the same reliable damage plan and change your timing instead of assuming every new phase demands a different build."
+          "Back off when a boss switches phases until you see the new pattern. Keep your working damage plan and adjust your punish timing."
         ],
         "mistakes": "Beginning a long combo before learning the end of a boss sequence.",
         "versionNote": "Uses community 1.0-era references. Read current Artifact conditions and Anvil weapon branches.",
@@ -2096,9 +2176,9 @@
         "steps": [
           "Finish combat before wall checking. Compare the wall's repeated pattern with nearby sections; inspect both the wall face and its upper border for a break in the pattern.",
           "Stand close to a suspicious section and attack several times. A passage can open without a normal connecting corridor appearing on the map.",
-          "Enter and collect the room's rewards before leaving. Exact room positions vary, so a screenshot from another run is a clue rather than a fixed coordinate.",
+          "Clear and loot the secret room before moving on. Room layouts shift between runs, so treat screenshots as general clues, not fixed coordinates.",
           "For the Library exception after Mad Scientist Erma, cross the bridge to the room with the table. Community guides direct you into the plain wall immediately left of the table near the lower-left side.",
-          "Treat the rare Pocket Dimension portal as a separate event. If the Library route differs on your version, resume ordinary wall checks rather than spending the run trying to force a room that is not present."
+          "Treat the rare Pocket Dimension portal as a bonus event. If the Library layout differs on your patch, go back to normal wall checks so you do not stall the run."
         ],
         "mistakes": "Treating a procedural room screenshot as a fixed location.",
         "versionNote": "Uses community 1.0-era references. Read current Artifact conditions and Anvil weapon branches.",
@@ -2144,9 +2224,9 @@
         "answer": "Choose a leader, strengthen one reliable damage source, and keep moving through open space. Recruit teammates whose abilities cover the leader's weakness instead of spreading upgrades evenly across every option.",
         "steps": [
           "Start with SWAT, Tank or Engineer and learn how the weapon attacks automatically. Your movement determines which enemies enter range and whether you have room to leave.",
-          "Move in broad arcs around the horde rather than repeatedly reversing into it. Leave pickups temporarily if collecting them would force you through a closed gap.",
+          "Kite the horde in wide arcs and avoid backtracking straight into the crowd. Leave XP and pickups behind for a few seconds if grabbing them would box you in.",
           "Use early upgrades to make one weapon or ability dependable. A team with several unfinished damage paths can struggle to kill anything before the crowd closes.",
-          "At an SOS rescue, choose a teammate for a missing role such as area coverage, protection or healing. Read the offered contribution instead of assuming every rescue replaces the leader.",
+          "At an SOS rescue, pick a teammate who fills a gap—AoE clear, defense, or healing. Check what they add to the squad; rescues expand your team without replacing your leader.",
           "After the run, inspect character progression, Training and mission rewards. Choose one reachable unlock for the next attempt while keeping the squad that already survives well."
         ],
         "mistakes": "Reversing direction into the horde to collect a small pickup.",
@@ -2167,7 +2247,7 @@
         "answer": "A practical starter squad is SWAT for steady weapon damage, Engineer for utility and a third survivor chosen for the run's weakness. Leader order matters, so read the first character's perk.",
         "steps": [
           "Choose SWAT as leader if you want a weapon-focused start, or Tank if extra health helps you learn. Do not pick a locked late-game survivor as the foundation of a beginner route.",
-          "Recruit Engineer when the offered abilities help you control pressure or protect the squad. Upgrade the useful ability rather than assuming recruitment alone completes its progression.",
+          "Recruit Engineer when you need crowd control or squad protection, and put levels into his active skills so he actually scales.",
           "Use the third slot for the problem still missing. Medic can support recovery when available; Huntress or Ghost can support an offensive plan; another starting survivor is a valid fallback.",
           "Keep upgrading the damage source that is already killing reliably. Spreading every choice across three characters can delay the point where any one of them handles a dense wave.",
           "Watch the whole squad while moving through tight gaps. The lead character passing a hazard does not mean the trailing teammates have already cleared it."
@@ -2190,10 +2270,10 @@
         "answer": "Strengthen the weapon or ability doing most of the work, then add movement, defense or recovery to keep it active. Distinguish in-run choices from permanent Training upgrades.",
         "steps": [
           "During the opening minutes, choose upgrades that immediately improve reliable damage. An early multiplier to a weak or inactive effect may do less than finishing the main weapon's next step.",
-          "Check whether the squad spends too long reloading or waiting on abilities. Select support that addresses that specific downtime rather than buying every offensive stat evenly.",
+          "Notice whether your squad stalls on reloads or ability cooldowns, and pick support passives that fix that exact gap.",
           "When fast enemies begin closing the gap, add mobility or control. Keep enough room to circle the horde; more damage is not the only way to avoid being surrounded.",
           "Use permanent Training between runs for persistent weaknesses. Do not mistake a character's in-run weapon choice for an account-wide upgrade.",
-          "After a loss, identify the earliest point where the run stopped feeling safe. Improve that stage first instead of planning only for a final build you never reach."
+          "After a wipe, look at the exact minute the run started slipping and upgrade your early-game survival for that window."
         ],
         "mistakes": "Spreading every upgrade across unfinished damage paths.",
         "versionNote": "Includes the expanded 1.0 roster. Published unlock thresholds conflict: the locked character card in your game is authoritative.",
@@ -2213,7 +2293,7 @@
         "answer": "The starting trio is SWAT, Tank and Engineer. Later survivors add ranged, melee, healing, elemental and ability-focused options; choose them by the job your current squad needs.",
         "steps": [
           "Starting options: SWAT supports a weapon-focused run, Tank gives a more forgiving health-oriented start, and Engineer provides an ability-oriented kit. Learn these before treating a late unlock as mandatory.",
-          "Huntress is a ranged option and Ghost is a melee specialist. Compare their useful attacks with the space your squad can maintain rather than assuming either replaces all other damage roles.",
+          "Huntress excels at ranged pressure while Ghost is a close-range melee specialist. Pick whichever matches how much space your squad can hold.",
           "Medic supplies healing-oriented support, while Pyro is an elemental option. Use them when the current squad can benefit from that role and you can afford to develop their relevant abilities.",
           "Mechanic adds a later ability-oriented option; Ranger belongs to the expanded roster. If your older build does not show them, check the installed game version before searching for a hidden map entrance.",
           "Read the leader and rescue effects separately. Selecting a character first and recruiting that character during a run need not provide the same result."
@@ -2236,8 +2316,8 @@
         "answer": "SWAT, Tank and Engineer start available. Huntress uses a survival-duration goal; Ghost, Medic, Pyro and Mechanic use accumulated objectives; Ranger is tied to Survival Level. Read the remaining amount on each locked card.",
         "steps": [
           "Work toward Huntress by surviving 15 minutes in an appropriate run. Pick a comfortable map and prioritize staying alive; the objective is not to defeat a particular secret enemy.",
-          "For Ghost, accumulate 100 zombie boss kills. Progress builds across runs, so take safe boss encounters during ordinary progression rather than forcing a dangerous cluster.",
-          "For Medic, collect healthpaks; for Pyro, deal elemental damage. Published threshold lists conflict across versions, so use the actual remaining counter on your roster card rather than an old fixed total.",
+          "Ghost requires 100 zombie boss kills across runs. Chip away at that counter during normal safe runs so you do not throw attempts chasing risky spawns.",
+          "Medic tracks healthpaks collected and Pyro tracks elemental damage. Because unlock numbers shifted across patches, trust the live counter on your roster card.",
           "For Mechanic, the published full objective is 4,000 ability activations. Use an ability-focused squad during productive runs and check the saved counter afterward.",
           "For Ranger, current community references list Survival Level 175. This is the shared Survival Level, not one character's level. After satisfying a requirement, return to the roster and confirm the character is selectable."
         ],
@@ -2285,7 +2365,7 @@
         "publishedAt": "2026-09-09T00:00:00.000Z",
         "answer": "Engineer rewards investment in useful abilities and enough movement to keep the squad safe between activations. Build around the abilities currently unlocked, not a late-rank setup you cannot select yet.",
         "steps": [
-          "Check Engineer's available abilities before choosing him as leader. If the desired shield or upgrade is locked, use the available kit and progress the character rather than waiting for a nonexistent in-run choice.",
+          "Check which Engineer skills you have actually unlocked before setting him as leader, and build around your current kit while progressing his tree.",
           "Develop a dependable offensive ability early so normal waves do not surround the squad while you build support. Use the main weapon to fill gaps.",
           "Choose cooldown support when it meaningfully improves the ability you rely on. A shorter cooldown is useful only if the ability continues to hit or protect during your movement pattern.",
           "Recruit a weapon-focused teammate such as SWAT when the ability setup struggles against a durable enemy. Add recovery or another complementary role for the final slot.",
@@ -2311,7 +2391,7 @@
           "Unlock Ghost before planning him as a selectable starter. If he is unavailable, progress boss kills with a squad that already survives and use the offered rescue choices normally.",
           "Choose the leader based on the opening you need. Tank is a practical learning choice when mistakes cost too much health; Ghost needs a plan for surviving close-range pressure.",
           "Improve one principal damage path before dividing upgrades between all characters. Give Ghost room to work without steering the squad directly into overlapping enemy attacks.",
-          "Use the third slot to solve range, area control or protection. Choose from the survivors and abilities currently unlocked instead of copying an endgame roster that your save cannot build.",
+          "Use your third squad slot to patch range, crowd control, or protection using the survivors and skills your save has actually unlocked.",
           "Against bosses, approach only through a clear lane and retreat before the horde closes behind you. Tank's durability does not mean every teammate can safely remain in contact."
         ],
         "mistakes": "Assuming Tank's health makes every squad member safe in melee.",
@@ -2362,7 +2442,7 @@
           "Use the enemy warning and visible target to choose an open approach. Do not cross a dense pack just to reach the boss immediately.",
           "Circle with the boss inside your effective attack range while avoiding ground effects and incoming charges. Make the next safe movement decision before chasing dropped pickups.",
           "When several threats overlap, move away and separate them. A slower kill is preferable to standing between a boss, fast enemies and an area hazard with no exit.",
-          "After the boss dies, continue moving until the surrounding space is clear enough to collect rewards. Treat arena or special-mode bosses according to that mode's objective instead of assuming every boss ends the run."
+          "Keep moving right after a boss drops until the lane is safe to loot. Special-mode and arena bosses follow their own mode rules, so check whether the run actually ends on the kill."
         ],
         "mistakes": "Stopping immediately after the boss dies while the horde is still nearby.",
         "versionNote": "Includes the expanded 1.0 roster. Published unlock thresholds conflict: the locked character card in your game is authoritative.",
@@ -2376,4 +2456,3 @@
     ]
   }
 ]
-

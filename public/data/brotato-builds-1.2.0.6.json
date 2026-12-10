@@ -628,7 +628,7 @@
               "tier": "core",
               "icon": "/images/games/brotato/icons/ic_d2301747f3.webp",
               "name": "Flamethrower",
-              "desc": "Premier mid-to-late Elemental weapon that blankets dense Danger 5 hordes in rapid burn ticks.",
+              "desc": "Top mid-to-late Elemental weapon that spreads rapid burn ticks across dense Danger 5 packs.",
               "href": "/games/brotato/wiki/weapons?source=Elemental"
             },
             {
@@ -1730,7 +1730,7 @@
               "tier": "core",
               "icon": "/images/games/brotato/icons/ic_c7a4f0acc0.webp",
               "name": "Minigun",
-              "desc": "High fire-rate Ranged template that turns Builder’s Turret into an unstoppable rapid-fire bullet hose.",
+              "desc": "High fire-rate Ranged template that turns Builder’s Turret into a nonstop rapid-fire turret.",
               "href": "/games/brotato/wiki/weapons?source=Heavy"
             },
             {
@@ -1833,7 +1833,7 @@
             },
             {
               "title": "Waves 13–20",
-              "desc": "With Pile of Books and dozens of uncollected-coin turret upgrades, circle near your turret while it shreds elites and Wave 20 Double Bosses."
+              "desc": "With Pile of Books and dozens of uncollected-coin turret upgrades, circle near your turret while it cuts down elites and Wave 20 Double Bosses."
             }
           ]
         },
@@ -2960,7 +2960,7 @@
             ],
             [
               "Boss Finisher",
-              "Giant Belt + high Crit Chance shreds +40% / +60% HP bosses"
+              "Giant Belt + high Crit Chance tears through +40% / +60% HP bosses"
             ]
           ]
         }
@@ -3202,7 +3202,7 @@
               "tier": "rec",
               "icon": "/images/games/brotato/icons/ic_3d3b488ffb.webp",
               "name": "Taser",
-              "desc": "Support + Elemental weapon that slows enemies away from you without shredding trees.",
+              "desc": "Support + Elemental weapon that slows enemies away from you without breaking trees.",
               "href": "/games/brotato/wiki/weapons?source=Support"
             }
           ]
@@ -3387,7 +3387,7 @@
               "tier": "rec",
               "icon": "/images/games/brotato/icons/ic_53f5b3340d.webp",
               "name": "Laser Gun",
-              "desc": "High single-target Gun 3 of 6 for melting tough Loot Aliens and elites.",
+              "desc": "High single-target Gun 3 of 6 for dropping tough Loot Aliens and elites.",
               "href": "/games/brotato/wiki/weapons?source=Gun"
             },
             {
@@ -3556,7 +3556,7 @@
               "tier": "core",
               "icon": "/images/games/brotato/icons/ic_c7a4f0acc0.webp",
               "name": "Minigun",
-              "desc": "Automatic starting Tier III Gun that shreds the first half of every wave using +200% modified Ranged Damage.",
+              "desc": "Automatic starting Tier III Gun that clears the first half of every wave using +200% modified Ranged Damage.",
               "href": "/games/brotato/wiki/weapons?source=Heavy"
             },
             {
@@ -3989,7 +3989,7 @@
               "tier": "rec",
               "icon": "/images/games/brotato/icons/ic_08700a9ef3.webp",
               "name": "Giant Belt",
-              "desc": "10% current-HP crit bonus (1% vs. elites/bosses) shreds +200% Enemy Health pools.",
+              "desc": "10% current-HP crit bonus (1% vs. elites/bosses) cuts through +200% Enemy Health pools.",
               "href": "/games/brotato/wiki/items"
             }
           ]
@@ -4400,7 +4400,7 @@
             },
             {
               "title": "Waves 13–20",
-              "desc": "Hold a 300–500+ material cushion entering Wave 20 Double Bosses—let Mecha parts and high-tier weapons melt bosses before your coin buffer depletes."
+              "desc": "Hold a 300–500+ material cushion entering Wave 20 Double Bosses—let Mecha parts and high-tier weapons drop bosses before your coin buffer runs dry."
             }
           ]
         },
@@ -4721,7 +4721,7 @@
               "tier": "core",
               "icon": "/images/games/brotato/icons/ic_5cf43ee50f.webp",
               "name": "Improved Tools",
-              "desc": "+10% Attack Speed and +50% Structure Attack Speed—keeps turrets shredding while you wind up.",
+              "desc": "+10% Attack Speed and +50% Structure Attack Speed—keeps turrets firing fast while you wind up.",
               "href": "/games/brotato/wiki/items"
             },
             {
@@ -5472,7 +5472,7 @@
             },
             {
               "stat": "Attack Speed & Crit",
-              "note": "Turns Sickle’s huge Harvesting-scaled base damage into boss-melting DPS."
+              "note": "Turns Sickle’s huge Harvesting-scaled base damage into heavy boss DPS."
             },
             {
               "stat": "Armor & Dodge",
@@ -5729,7 +5729,7 @@
       "pack": "Abyssal Terrors",
       "archetypeTag": "High-Stakes Shop Thief",
       "title": "Brotato Gangster Build: Danger 5 & Nightmare Guide",
-      "description": "Danger 5 and Nightmare build guide for Gangster (Abyssal Terrors): free stolen shop items, triggered elite waves, Silver Bullet + Giant Belt elite melting.",
+      "description": "Danger 5 and Nightmare build guide for Gangster (Abyssal Terrors): free stolen shop items, triggered elite waves, Silver Bullet + Giant Belt elite kills.",
       "publishedAt": "2026-12-07T00:00:00.000Z",
       "tldrLabel": "Core Idea",
       "tldr": "Gangster can steal 1 item or weapon for free in every shop (unable to lock items, +20% Item Price), which has a chance to spawn an extra elite in the next wave—and every killed elite/boss strengthens future elites and bosses. Only steal expensive Tier III–IV items/weapons, rush single-target elite burst (SMG / Revolver / Spear), and grab Silver Bullet + Giant Belt.",
@@ -5799,7 +5799,7 @@
               "tier": "core",
               "icon": "/images/games/brotato/icons/ic_08700a9ef3.webp",
               "name": "Giant Belt",
-              "desc": "Critical hits deal % current HP bonus damage—shreds beefed-up Gangster elites.",
+              "desc": "Critical hits deal % current HP bonus damage, chewing through beefed-up Gangster elites.",
               "href": "/games/brotato/wiki/items"
             },
             {
@@ -6866,7 +6866,7 @@
               "tier": "core",
               "icon": "/images/games/brotato/icons/ic_2bc3cd6146.webp",
               "name": "Hiking Pole",
-              "desc": "Support weapon that gains permanent Range while walking—pairs seamlessly with Hiker’s marathon kiting.",
+              "desc": "Support weapon that gains permanent Range while walking—fits naturally with Hiker’s marathon kiting.",
               "href": "/games/brotato/wiki/weapons?source=Support"
             },
             {
@@ -7105,7 +7105,7 @@
               "tier": "rec",
               "icon": "/images/games/brotato/icons/ic_08700a9ef3.webp",
               "name": "Giant Belt",
-              "desc": "Turns 100% Crit Chance into % current-HP boss melting.",
+              "desc": "Turns 100% Crit Chance into % current-HP boss damage.",
               "href": "/games/brotato/wiki/items"
             }
           ]
@@ -7199,7 +7199,7 @@
       "description": "Danger 5 and Nightmare build guide for Jack: +125% boss/elite damage, +200% material drops, -70% enemies with +175% Enemy HP, and Laser Gun / Revolver builds.",
       "publishedAt": "2026-12-07T00:00:00.000Z",
       "tldrLabel": "Core Idea",
-      "tldr": "Jack faces 70% fewer enemies, but every enemy has +175% Health and +35% Damage—compensated by +200% material drops and +125% damage against bosses and elites. Avoid low-damage spray weapons like SMG early; run high-single-shot Laser Guns or Revolvers with Silver Bullet + Giant Belt to execute beefy mobs and obliterate Double Bosses.",
+      "tldr": "Jack faces 70% fewer enemies, but every enemy has +175% Health and +35% Damage—compensated by +200% material drops and +125% damage against bosses and elites. Avoid low-damage spray weapons like SMG early; run high-single-shot Laser Guns or Revolvers with Silver Bullet + Giant Belt to drop beefy mobs and burst down Double Bosses.",
       "meta": [
         {
           "label": "Target Difficulty",
@@ -7228,7 +7228,7 @@
               "tier": "core",
               "icon": "/images/games/brotato/icons/ic_53f5b3340d.webp",
               "name": "Laser Gun",
-              "desc": "Massive 400%–600% Ranged Damage per shot—easily punches through Jack’s +175% Enemy HP mobs and shreds bosses.",
+              "desc": "Massive 400%–600% Ranged Damage per shot—easily punches through Jack’s +175% Enemy HP mobs and chunks bosses.",
               "href": "/games/brotato/wiki/weapons?source=Gun"
             },
             {
@@ -7266,7 +7266,7 @@
               "tier": "core",
               "icon": "/images/games/brotato/icons/ic_08700a9ef3.webp",
               "name": "Giant Belt",
-              "desc": "Crit hits deal 10% current enemy HP as bonus damage—eats through +175% HP mini-tanks effortlessly.",
+              "desc": "Crit hits deal 10% current enemy HP as bonus damage—cuts through +175% HP mini-tanks quickly.",
               "href": "/games/brotato/wiki/items"
             },
             {
@@ -7451,7 +7451,7 @@
               "tier": "rec",
               "icon": "/images/games/brotato/icons/ic_08700a9ef3.webp",
               "name": "Giant Belt",
-              "desc": "Tier IV boss-shredding item that adds +5 Max HP via King’s passive.",
+              "desc": "Tier IV anti-boss item that also adds +5 Max HP via King’s passive.",
               "href": "/games/brotato/wiki/items"
             },
             {
@@ -7508,7 +7508,7 @@
             },
             {
               "title": "Waves 13–20",
-              "desc": "Once 4–6 Tier IV weapons come online (+100%–150% Damage and Attack Speed), King out-scales Wave 20 Double Bosses effortlessly."
+              "desc": "Once 4–6 Tier IV weapons come online (+100%–150% Damage and Attack Speed), King comfortably out-scales Wave 20 Double Bosses."
             }
           ]
         },
@@ -7746,7 +7746,7 @@
       "description": "Danger 5 and Nightmare strategy for Lich paired with RUNBACK's Medical Gun Wave 8 test: Blood Donation + SMG auto-bombardment, Max HP scaling, and Life Steal.",
       "publishedAt": "2026-09-17T00:00:00.000Z",
       "tldrLabel": "Core Idea",
-      "tldr": "Lich starts with +10 HP Regeneration and +10% Life Steal, and triggers a 100% Max HP hit on a random enemy every time you heal (-50% Damage modifications). Because healing DOES NOT trigger at full HP, pair high-rate SMGs (or Medical Guns as tested by RUNBACK) with Blood Donation / Bloody Hand to keep taking 1 dmg/sec and unleashing 150+ Max HP lightning procs constantly.",
+      "tldr": "Lich starts with +10 HP Regeneration and +10% Life Steal, and triggers a 100% Max HP hit on a random enemy every time you heal (-50% Damage modifications). Because healing DOES NOT trigger at full HP, pair high-rate SMGs (or Medical Guns as tested by RUNBACK) with Blood Donation / Bloody Hand to keep taking 1 dmg/sec and firing 150+ Max HP lightning procs nonstop.",
       "meta": [
         {
           "label": "Target Difficulty",
@@ -8056,7 +8056,7 @@
             },
             {
               "title": "Waves 13–20",
-              "desc": "Use your surplus crit-farmed gold to cap Dodge, stack % Damage, and melt Wave 20 Double Bosses effortlessly."
+              "desc": "Use your surplus crit-farmed gold to cap Dodge, stack % Damage, and burn down Wave 20 Double Bosses quickly."
             }
           ]
         },
@@ -8725,7 +8725,7 @@
               "tier": "core",
               "icon": "/images/games/brotato/icons/ic_173e9d059b.webp",
               "name": "Bloody Hand",
-              "desc": "Second self-damage engine (+10% Life Steal + +2% Dmg per 1% Life Steal) stacking Masochist’s passive effortlessly.",
+              "desc": "Second self-damage engine (+10% Life Steal + +2% Dmg per 1% Life Steal) stacking Masochist’s passive automatically.",
               "href": "/games/brotato/wiki/items"
             },
             {
@@ -8778,7 +8778,7 @@
             },
             {
               "title": "Waves 6–12",
-              "desc": "Hunt Blood Donation / Bloody Hand relentlessly while building 20+ Armor, HP Regen, and Spiky Shields (or Scissors)."
+              "desc": "Prioritize Blood Donation / Bloody Hand in every shop while building 20+ Armor, HP Regen, and Spiky Shields (or Scissors)."
             },
             {
               "title": "Waves 13–20",
@@ -10344,7 +10344,7 @@
               "tier": "core",
               "icon": "/images/games/brotato/icons/ic_cbfc35d9a8.webp",
               "name": "SMG",
-              "desc": "With +2 projectiles and +1 pierce per volley, 6 SMGs unleash an unstoppable piercing bullet curtain.",
+              "desc": "With +2 projectiles and +1 pierce per volley, 6 SMGs put out a dense piercing wall of bullets.",
               "href": "/games/brotato/wiki/weapons?source=Gun"
             },
             {
@@ -10939,7 +10939,7 @@
               "tier": "rec",
               "icon": "/images/games/brotato/icons/ic_cbfc35d9a8.webp",
               "name": "SMG",
-              "desc": "Strong late-game Gun payoff once banked interest funds +100% Damage effortlessly.",
+              "desc": "Strong late-game Gun payoff once banked interest easily pays for +100% Damage.",
               "href": "/games/brotato/wiki/weapons?source=Gun"
             }
           ]
@@ -11203,7 +11203,7 @@
             },
             {
               "title": "Waves 13–20",
-              "desc": "Maintain relentless fire while kiting Wave 20 Double Bosses—disengaging too long drains health via 1/sec bleed."
+              "desc": "Keep steady fire on target while kiting Wave 20 Double Bosses—disengaging too long drains health via 1/sec bleed."
             }
           ]
         },
@@ -11293,7 +11293,7 @@
               "tier": "core",
               "icon": "/images/games/brotato/icons/ic_ff40faae59.webp",
               "name": "Combat Shotgun",
-              "desc": "Dense piercing buckshot wall during every stop, melting crowds before they reach melee range.",
+              "desc": "Dense piercing buckshot wall during every stop, clearing crowds before they reach melee range.",
               "href": "/games/brotato/wiki/weapons?source=Gun"
             },
             {
@@ -11840,7 +11840,7 @@
               "tier": "core",
               "icon": "/images/games/brotato/icons/ic_61e5b91878.webp",
               "name": "Spear",
-              "desc": "Top versatile starter: long reach cleaves trees effortlessly and pairs well with random Primitive/melee crate finds.",
+              "desc": "Top versatile starter: long reach clears trees quickly and pairs well with random Primitive/melee crate finds.",
               "href": "/games/brotato/wiki/weapons?source=Primitive"
             },
             {
@@ -13422,7 +13422,7 @@
               "tier": "core",
               "icon": "/images/games/brotato/icons/ic_25214b7a3c.webp",
               "name": "Glass Cannon",
-              "desc": "Big +% Damage booster that pushes capped Tier I weapons well into Wave 20 boss-melting territory.",
+              "desc": "Big +% Damage booster that pushes capped Tier I weapons into solid Wave 20 boss-kill DPS.",
               "href": "/games/brotato/wiki/items"
             },
             {

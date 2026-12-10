@@ -290,7 +290,7 @@ export const lostCastle2GuidesPart1: GameGuidePageData[] = [
               },
               {
                 title: 'Poison & Poison Fog (40 + 29 items)',
-                desc: 'Sustained DoT corrosion and ground-fog area denial that clears dense rooms effortlessly. Top picks: Antique Beak Mask (T5), Venom Pendant (T4), Rocky Sundial (T4).',
+                desc: 'Sustained DoT corrosion and ground-fog area denial that clears dense rooms steadily. Top picks: Antique Beak Mask (T5), Venom Pendant (T4), Rocky Sundial (T4).',
               },
               {
                 title: 'Fire & Flame Ring (45 + 9 items)',

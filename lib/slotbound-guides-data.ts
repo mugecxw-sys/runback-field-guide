@@ -405,7 +405,7 @@ export const slotboundBeginnerGuide: SlotboundGuidePageData = {
           items: [
             {
               title: 'Never Dump Early Fodder into 1★ Legendary or Prism Units',
-              desc: 'Prism 3★ scaling (12.8× stats, 5 Imprint slots) is unmatched late-game, but needing LV 16 just to hit 2★ will leave you without active skills on Wave 5 Judgement. Stabilize early with fast-spiking Normal (LV 5) and Advanced (LV 6) promotions, then invest in high-grade carries mid-to-late run.',
+              desc: 'Prism 3★ scaling (12.8× stats, 5 Imprint slots) has the highest late-game ceiling, but needing LV 16 just to hit 2★ will leave you without active skills on Wave 5 Judgement. Stabilize early with fast-spiking Normal (LV 5) and Advanced (LV 6) promotions, then invest in high-grade carries mid-to-late run.',
             },
             {
               title: 'Check Faction Tags Before Clicking Promote',
@@ -509,7 +509,7 @@ export const slotboundBeginnerGuide: SlotboundGuidePageData = {
           items: [
             {
               label: 'Opening Spins',
-              text: 'Warrior / Archer / Spear each roll at 20% and form lines effortlessly; never force 10%-weight Duelist early.',
+              text: 'Warrior / Archer / Spear each roll at 20% and form lines reliably; never force 10%-weight Duelist early.',
             },
             {
               label: 'Play Around Pity',

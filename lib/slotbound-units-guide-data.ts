@@ -380,7 +380,7 @@ export const slotboundUnitsGuideData = {
         "role": "Clutch Hit-Blocking Guardian",
         "verdict": "Places Guardian Swords on 3 allies that completely nullify 1 direct hit and shatter for 50% AoE damage."
       },
-      "comparison": "Phantom excels as a high-ASPD Undead shredder; Grail Knight is an S-tier late-game anti-burst protector.",
+      "comparison": "Phantom excels as a high-ASPD Undead carry; Grail Knight is an S-tier late-game anti-burst protector.",
       "disambiguation": "Do not confuse Undead Warrior “Phantom” (Slayer → Dullahan → Phantom) with Undead Archer “Mirage” (Skeleton Archer)."
     },
     {
@@ -461,10 +461,10 @@ export const slotboundUnitsGuideData = {
         "skillMeta": "Deadeye · CD 5s",
         "skillSummary": "Targets the enemy with the highest HP, dealing 200% ATK damage and increasing damage taken by 15%.",
         "skillHref": "/games/slotbound/wiki/skills?q=Deadly%20Bullet",
-        "role": "Frontline Shredder (+Vulnerability)",
+        "role": "Frontline Bruiser (+Vulnerability)",
         "verdict": "Targets the highest-HP enemy for 200% damage and applies +15% damage taken debuff for 3s."
       },
-      "comparison": "High Elf anchors Forest slow/ASPD teams; Deadeye melts bosses and beefy Judgment bruisers.",
+      "comparison": "High Elf anchors Forest slow/ASPD teams; Deadeye drops bosses and beefy Judgment bruisers fast.",
       "disambiguation": null
     },
     {
@@ -756,9 +756,9 @@ export const slotboundUnitsGuideData = {
         "skillSummary": "A wraith breaks out of his body and pierces up to 4 enemies, dealing ATK 100% damage to each, then ATK 80% to each again on its way back.",
         "skillHref": "/games/slotbound/wiki/skills?q=Spectral%20Return",
         "role": "Boomerang Piercing Carry",
-        "verdict": "Hurls a spectral spear piercing up to 4 foes (100% out, 80% back) for relentless cleave."
+        "verdict": "Hurls a spectral spear piercing up to 4 foes (100% out, 80% back) for steady line cleave."
       },
-      "comparison": "Executioner drags priority casters into kill range; Revenant melts stacked lanes with Rapid Bleeding.",
+      "comparison": "Executioner drags priority casters into kill range; Revenant burns down stacked lanes with Rapid Bleeding.",
       "disambiguation": null
     },
     {
@@ -800,7 +800,7 @@ export const slotboundUnitsGuideData = {
         "role": "160-Range Cleave Titan",
         "verdict": "Extends lance reach to 160 for 4s, piercing 3 foes per thrust (130% primary / 60% behind)."
       },
-      "comparison": "Valkyrie explodes inside high-skill-frequency Mage/Outlaw teams; Lance Master dominates long frontline corridors.",
+      "comparison": "Valkyrie spikes hard inside high-skill-frequency Mage/Outlaw teams; Lance Master controls long frontline corridors.",
       "disambiguation": null
     },
     {
@@ -950,7 +950,7 @@ export const slotboundUnitsGuideData = {
         "skillSummary": "Three beams that grow stronger deal a total of ATK 660% damage over 3 seconds. With few enemies, several beams focus on one enemy.",
         "skillHref": "/games/slotbound/wiki/skills?q=Arcane%20Unleashing",
         "role": "Focused Multi-Beam Nuker",
-        "verdict": "Channels 3 escalating beams totaling 660% damage—shreds high-HP/Stone/Evade elites."
+        "verdict": "Channels 3 escalating beams totaling 660% damage—cuts straight through high-HP/Stone/Evade elites."
       },
       "branchB": {
         "t2Name": "Dark Mage",
@@ -1160,7 +1160,7 @@ export const slotboundUnitsGuideData = {
         "skillSummary": "Basic attacks have a 20% chance to unleash 5 magic thrusts in a row, dealing a total of ATK 280% damage.",
         "skillHref": "/games/slotbound/wiki/skills?q=Cataclysm%20Flurry",
         "role": "5-Hit Combo Finisher",
-        "verdict": "Passive 20% chance per basic attack (2s CD) to unleash a 5-thrust combo totaling 280% ATK."
+        "verdict": "Passive 20% chance per basic attack (2s CD) to fire a 5-thrust combo totaling 280% ATK."
       },
       "branchB": {
         "t2Name": "Moon Priestess",
@@ -1262,7 +1262,7 @@ export const slotboundUnitsGuideData = {
         "role": "Dual-Target Cleave Bruiser",
         "verdict": "Strikes 2 enemies simultaneously for 160% ATK damage on a snappy 4s cooldown."
       },
-      "comparison": "Sword Emperor melts early Empire single targets; General covers wider Outlaw swarms with 360 base HP.",
+      "comparison": "Sword Emperor bursts down early Empire single targets; General covers wider Outlaw swarms with 360 base HP.",
       "disambiguation": null
     },
     {
@@ -1388,7 +1388,7 @@ export const slotboundUnitsGuideData = {
         "role": "4-Target Spinning Cleaver",
         "verdict": "Whirls for 180% damage against up to 4 surrounding enemies with 128 base ATK."
       },
-      "comparison": "Titan is nearly mandatory in deep Endless to survive boss bursts; Soul Reaper shreds crowded Abyss lanes.",
+      "comparison": "Titan is nearly mandatory in deep Endless to survive boss bursts; Soul Reaper clears crowded Abyss lanes fast.",
       "disambiguation": null
     },
     {
@@ -1542,7 +1542,7 @@ export const slotboundUnitsGuideData = {
         "S14"
       ],
       "tier": "T0",
-      "why": "100% Defense Ignore melts armored bosses; Rapid Bleeding halves bleed tick duration + 20% total.",
+      "why": "100% Defense Ignore punches straight through armored bosses; Rapid Bleeding halves bleed tick duration + 20% total.",
       "effects": [
         {
           "code": "W17",
@@ -1959,7 +1959,7 @@ export const slotboundUnitsGuideData = {
           "summary": "Lv.1: With an ally right in front of you, basic attack Range +8. → Lv.5: With an ally right in front of you, basic attack Range +20."
         }
       ],
-      "note": "Guard Piercer + Pierce + Break the Front dominate waves; Second Rank / Long Thrust are strictly back-row sub-DPS picks."
+      "note": "Guard Piercer + Pierce + Break the Front clear waves fastest; Second Rank / Long Thrust are strictly back-row sub-DPS picks."
     },
     {
       "classKey": "mage",
