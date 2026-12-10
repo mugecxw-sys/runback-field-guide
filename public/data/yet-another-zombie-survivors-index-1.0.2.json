@@ -1,0 +1,220 @@
+{
+  "game": "yet-another-zombie-survivors",
+  "version": "1.0.2",
+  "steamBuild": "26074946",
+  "extractedAt": "2026-12-10",
+  "totalCategories": 12,
+  "totalEntries": 976,
+  "groups": [
+    {
+      "id": "squad",
+      "label": "Squad & Combat"
+    },
+    {
+      "id": "builds",
+      "label": "Builds & Upgrades"
+    },
+    {
+      "id": "bestiary",
+      "label": "Bestiary & Arenas"
+    },
+    {
+      "id": "progression",
+      "label": "Progression & Unlocks"
+    }
+  ],
+  "categories": [
+    {
+      "slug": "survivors",
+      "label": "Survivors",
+      "groupId": "squad",
+      "groupLabel": "Squad & Combat",
+      "description": "All 9 playable survivors with squad role tags, recruit conditions, and linked weapons & abilities.",
+      "file": "yet-another-zombie-survivors-survivors-1.0.2.json",
+      "count": 9,
+      "totalCount": 9,
+      "iconCoverage": {
+        "withIcon": 9,
+        "total": 9
+      },
+      "filterLabel": "Unlock Type",
+      "sourceFilterLabel": "Role Tag"
+    },
+    {
+      "slug": "weapons",
+      "label": "Weapons",
+      "groupId": "squad",
+      "groupLabel": "Squad & Combat",
+      "description": "All 45 survivor weapons and tier evolutions with upgrade chains, elemental hashtags, and Skill Tree links.",
+      "file": "yet-another-zombie-survivors-weapons-1.0.2.json",
+      "count": 45,
+      "totalCount": 45,
+      "iconCoverage": {
+        "withIcon": 45,
+        "total": 45
+      },
+      "filterLabel": "Survivor",
+      "sourceFilterLabel": "Synergy Tag"
+    },
+    {
+      "slug": "abilities",
+      "label": "Abilities & Evolutions",
+      "groupId": "squad",
+      "groupLabel": "Squad & Combat",
+      "description": "All 108 active abilities and dual evolutions across all 9 survivors, filterable by survivor, tier, and damage tag.",
+      "file": "yet-another-zombie-survivors-abilities-1.0.2.json",
+      "count": 108,
+      "totalCount": 108,
+      "iconCoverage": {
+        "withIcon": 108,
+        "total": 108
+      },
+      "filterLabel": "Survivor",
+      "sourceFilterLabel": "Tier & Tag"
+    },
+    {
+      "slug": "items",
+      "label": "Items",
+      "groupId": "builds",
+      "groupLabel": "Builds & Upgrades",
+      "description": "In-run equipment and relic items with carry limits, drop weights, behavior types, and achievement unlock links.",
+      "file": "yet-another-zombie-survivors-items-1.0.2.json",
+      "count": 134,
+      "totalCount": 134,
+      "iconCoverage": {
+        "withIcon": 134,
+        "total": 134
+      },
+      "filterLabel": "Item Type",
+      "sourceFilterLabel": "Unlock Source"
+    },
+    {
+      "slug": "badges",
+      "label": "Badges",
+      "groupId": "builds",
+      "groupLabel": "Builds & Upgrades",
+      "description": "Gameplay badges with per-level stat or elemental boosts and Skill Tree unlock requirements.",
+      "file": "yet-another-zombie-survivors-badges-1.0.2.json",
+      "count": 27,
+      "totalCount": 27,
+      "iconCoverage": {
+        "withIcon": 27,
+        "total": 27
+      },
+      "filterLabel": "Survivor",
+      "sourceFilterLabel": "Badge Type"
+    },
+    {
+      "slug": "passives",
+      "label": "Level-Up Passives",
+      "groupId": "builds",
+      "groupLabel": "Builds & Upgrades",
+      "description": "Basic level-up and Military Training stat powerups with verified Common, Rare, and Legendary tier values.",
+      "file": "yet-another-zombie-survivors-passives-1.0.2.json",
+      "count": 19,
+      "totalCount": 19,
+      "iconCoverage": {
+        "withIcon": 19,
+        "total": 19
+      },
+      "filterLabel": "Passive Group",
+      "sourceFilterLabel": "Target Stat"
+    },
+    {
+      "slug": "skill-tree",
+      "label": "Skill Tree",
+      "groupId": "builds",
+      "groupLabel": "Builds & Upgrades",
+      "description": "Permanent Skill Tree nodes for the Team Tree and all 9 survivors with rank gates, point costs, and prerequisites.",
+      "file": "yet-another-zombie-survivors-skill-tree-1.0.2.json",
+      "count": 245,
+      "totalCount": 245,
+      "iconCoverage": {
+        "withIcon": 245,
+        "total": 245
+      },
+      "filterLabel": "Skill Tree",
+      "sourceFilterLabel": "Upgrade Type"
+    },
+    {
+      "slug": "bosses",
+      "label": "Bosses & Events",
+      "groupId": "bestiary",
+      "groupLabel": "Bestiary & Arenas",
+      "description": "Arena final bosses, mini-bosses, and arena events with freeze/knockback modifiers and Encyclopedia entries.",
+      "file": "yet-another-zombie-survivors-bosses-1.0.2.json",
+      "count": 17,
+      "totalCount": 17,
+      "iconCoverage": {
+        "withIcon": 17,
+        "total": 17
+      },
+      "filterLabel": "Arena",
+      "sourceFilterLabel": "Boss Type"
+    },
+    {
+      "slug": "enemies",
+      "label": "Enemies",
+      "groupId": "bestiary",
+      "groupLabel": "Bestiary & Arenas",
+      "description": "Regular zombie types grouped by arena with freeze impact, knockback modifiers, and Encyclopedia descriptions.",
+      "file": "yet-another-zombie-survivors-enemies-1.0.2.json",
+      "count": 20,
+      "totalCount": 20,
+      "iconCoverage": {
+        "withIcon": 20,
+        "total": 20
+      },
+      "filterLabel": "Arena",
+      "sourceFilterLabel": "Arena"
+    },
+    {
+      "slug": "arenas",
+      "label": "Arenas, Modes & Tags",
+      "groupId": "bestiary",
+      "groupLabel": "Bestiary & Arenas",
+      "description": "All 5 playable arenas, Difficulty I–III elite spawn scaling curves, and all 7 combat synergy hashtags.",
+      "file": "yet-another-zombie-survivors-arenas-1.0.2.json",
+      "count": 15,
+      "totalCount": 15,
+      "iconCoverage": {
+        "withIcon": 12,
+        "total": 15
+      },
+      "filterLabel": "Section",
+      "sourceFilterLabel": "Type"
+    },
+    {
+      "slug": "quests",
+      "label": "Hub Quests",
+      "groupId": "progression",
+      "groupLabel": "Progression & Unlocks",
+      "description": "All 79 Hub quests grouped by questgiver survivor with friendship/progress rewards and linked achievements.",
+      "file": "yet-another-zombie-survivors-quests-1.0.2.json",
+      "count": 79,
+      "totalCount": 79,
+      "iconCoverage": {
+        "withIcon": 63,
+        "total": 79
+      },
+      "filterLabel": "Questgiver",
+      "sourceFilterLabel": "Questgiver"
+    },
+    {
+      "slug": "achievements",
+      "label": "Achievements",
+      "groupId": "progression",
+      "groupLabel": "Progression & Unlocks",
+      "description": "All 258 achievements with exact linked unlock rewards (items, powerups, survivor rank-ups, and arena modes).",
+      "file": "yet-another-zombie-survivors-achievements-1.0.2.json",
+      "count": 258,
+      "totalCount": 258,
+      "iconCoverage": {
+        "withIcon": 258,
+        "total": 258
+      },
+      "filterLabel": "Category",
+      "sourceFilterLabel": "Reward Type"
+    }
+  ]
+}

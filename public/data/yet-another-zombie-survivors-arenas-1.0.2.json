@@ -1,0 +1,249 @@
+[
+  {
+    "slug": "isolated-city",
+    "name": "Isolated City",
+    "icon": "SelStage_Icon_Stage_01_4807",
+    "badge": "Arena 1",
+    "subtitle": "Unlocked by default",
+    "summary": "The noise of city life was something that we all were used to. Now it's very different.",
+    "tags": [
+      "Arena",
+      "Arena 1"
+    ],
+    "filterGroup": "Arenas",
+    "sources": [
+      "Playable Map"
+    ],
+    "actionHref": "/games/yet-another-zombie-survivors/wiki/bosses?group=Isolated City",
+    "actionLabel": "Bosses in Isolated City"
+  },
+  {
+    "slug": "vile-wasteland",
+    "name": "Vile Wasteland",
+    "icon": "SelStage_Icon_Stage_02_5854",
+    "badge": "Arena 2",
+    "subtitle": "Unlocked by default",
+    "summary": "Fallen to ruin as death whispers through the sands. The last frontier in the struggle for humanity's survival.",
+    "tags": [
+      "Arena",
+      "Arena 2"
+    ],
+    "filterGroup": "Arenas",
+    "sources": [
+      "Playable Map"
+    ],
+    "actionHref": "/games/yet-another-zombie-survivors/wiki/bosses?group=Vile Wasteland",
+    "actionLabel": "Bosses in Vile Wasteland"
+  },
+  {
+    "slug": "green-hell",
+    "name": "Green Hell",
+    "icon": "SelStage_Icon_Stage_GreenHell_4178",
+    "badge": "Arena 3",
+    "subtitle": "Unlocked by default",
+    "summary": "Some say that nature is neither good nor bad, but neutral. Camping here might change their minds.",
+    "tags": [
+      "Arena",
+      "Arena 3"
+    ],
+    "filterGroup": "Arenas",
+    "sources": [
+      "Playable Map"
+    ],
+    "actionHref": "/games/yet-another-zombie-survivors/wiki/bosses?group=Green Hell",
+    "actionLabel": "Bosses in Green Hell"
+  },
+  {
+    "slug": "dead-terminal",
+    "name": "Dead Terminal",
+    "icon": "SelStage_Icon_Stage_TrainStation_4614",
+    "badge": "Arena 4",
+    "subtitle": "Unlocked by default",
+    "summary": "A light blinks in the distance. There's no need to follow it, as the death clad in iron is coming for you instead. Have your tickets ready.",
+    "tags": [
+      "Arena",
+      "Arena 4"
+    ],
+    "filterGroup": "Arenas",
+    "sources": [
+      "Playable Map"
+    ],
+    "actionHref": "/games/yet-another-zombie-survivors/wiki/bosses?group=Dead Terminal",
+    "actionLabel": "Bosses in Dead Terminal"
+  },
+  {
+    "slug": "bio-lab",
+    "name": "Bio Lab",
+    "icon": "SelStage_Icon_Stage_Laboratory_5666",
+    "badge": "Arena 5",
+    "subtitle": "Unlocked by default",
+    "summary": "In the dim, artificial light, unspeakable horrors lie in wait. Welcome to the place where the world began to end.",
+    "tags": [
+      "Arena",
+      "Arena 5"
+    ],
+    "filterGroup": "Arenas",
+    "sources": [
+      "Playable Map"
+    ],
+    "actionHref": "/games/yet-another-zombie-survivors/wiki/bosses?group=Bio Lab",
+    "actionLabel": "Bosses in Bio Lab"
+  },
+  {
+    "slug": "difficulty-i",
+    "name": "Difficulty I",
+    "badge": "Tier I",
+    "subtitle": "Elite Spawn Chance Scaling",
+    "summary": "Elite spawn chance curve across run progress — 0% run: 0.0%; 25% run: 0.0%; 50% run: 1.0%; 100% run: 5.0%.",
+    "tags": [
+      "Difficulty",
+      "Tier I"
+    ],
+    "filterGroup": "Difficulties",
+    "sources": [
+      "Scaling Tier"
+    ]
+  },
+  {
+    "slug": "difficulty-ii",
+    "name": "Difficulty II",
+    "badge": "Tier II",
+    "subtitle": "Elite Spawn Chance Scaling",
+    "summary": "Elite spawn chance curve across run progress — 0% run: 2.5%; 25% run: 4.0%; 50% run: 7.0%; 100% run: 15.0%.",
+    "tags": [
+      "Difficulty",
+      "Tier II"
+    ],
+    "filterGroup": "Difficulties",
+    "sources": [
+      "Scaling Tier"
+    ]
+  },
+  {
+    "slug": "difficulty-iii",
+    "name": "Difficulty III",
+    "badge": "Tier III",
+    "subtitle": "Elite Spawn Chance Scaling",
+    "summary": "Elite spawn chance curve across run progress — 0% run: 4.1%; 25% run: 8.0%; 50% run: 12.0%; 100% run: 25.0%.",
+    "tags": [
+      "Difficulty",
+      "Tier III"
+    ],
+    "filterGroup": "Difficulties",
+    "sources": [
+      "Scaling Tier"
+    ]
+  },
+  {
+    "slug": "tag-fire",
+    "name": "Fire",
+    "icon": "UI_Upgrade_Icon_HashTags_Fire_5492",
+    "badge": "Burn",
+    "subtitle": "Elemental / Damage Hashtag",
+    "summary": "Status: Burn. {status_burn}: Receives {value} damage every 0.5s for {value_dur}s. This effect can stack. Special: {req} Every {special_stacks} stacks spreads {status_burn} to nearby enemies.",
+    "tags": [
+      "Synergy Tag",
+      "Burn"
+    ],
+    "filterGroup": "Synergy Hashtags",
+    "sources": [
+      "Combat Synergy"
+    ]
+  },
+  {
+    "slug": "tag-electric",
+    "name": "Electric",
+    "icon": "UI_Upgrade_Icon_HashTags_Voltage_4624",
+    "badge": "Electrify",
+    "subtitle": "Elemental / Damage Hashtag",
+    "summary": "Status: Electrify. {status_electrify}: Becomes stunned for {value_dur}s. Special: {req} There's {special_chance}% chance that affected enemy will invoke a Lightning Strike that deals {special_damage} Electric damage in a large radius.",
+    "tags": [
+      "Synergy Tag",
+      "Electrify"
+    ],
+    "filterGroup": "Synergy Hashtags",
+    "sources": [
+      "Combat Synergy"
+    ]
+  },
+  {
+    "slug": "tag-chemical",
+    "name": "Chemical",
+    "icon": "UI_Upgrade_Icon_HashTags_Toxic_3958",
+    "badge": "Toxify",
+    "subtitle": "Elemental / Damage Hashtag",
+    "summary": "Status: Toxify. {status_toxify}: Receives {value} damage every 1s and becomes slowed down by {value_slow}% for {value_dur}s. Special: {req} Toxified enemies cause a chemical explosion on death with range equal to {special_value}.",
+    "tags": [
+      "Synergy Tag",
+      "Toxify"
+    ],
+    "filterGroup": "Synergy Hashtags",
+    "sources": [
+      "Combat Synergy"
+    ]
+  },
+  {
+    "slug": "tag-ice",
+    "name": "Ice",
+    "icon": "UI_Upgrade_Icon_HashTags_Ice_5537",
+    "badge": "Freeze",
+    "subtitle": "Elemental / Damage Hashtag",
+    "summary": "Status: Freeze. {status_freeze}: Becomes slowed down by {value}% for {value_dur}s. Special: {req} Enemy has {special_chance}% chance to become Perma Frozen instead. Dealing damage to Perma Frozen enemy kills them instantly.",
+    "tags": [
+      "Synergy Tag",
+      "Freeze"
+    ],
+    "filterGroup": "Synergy Hashtags",
+    "sources": [
+      "Combat Synergy"
+    ]
+  },
+  {
+    "slug": "tag-explosive",
+    "name": "Explosive",
+    "icon": "UI_Upgrade_Icon_HashTags_Explosive_4080",
+    "badge": "Implosion",
+    "subtitle": "Elemental / Damage Hashtag",
+    "summary": "Status: Implosion. {status_implosion}: Refreshes and reapplies all other active status effects. Special: {req} Explosion radius is increased by {value}%.",
+    "tags": [
+      "Synergy Tag",
+      "Implosion"
+    ],
+    "filterGroup": "Synergy Hashtags",
+    "sources": [
+      "Combat Synergy"
+    ]
+  },
+  {
+    "slug": "tag-kinetic",
+    "name": "Kinetic",
+    "icon": "UI_Upgrade_Icon_HashTags_Kinetic_5536",
+    "badge": "Injure",
+    "subtitle": "Elemental / Damage Hashtag",
+    "summary": "Status: Injure. {status_injure}: Increases all damage received by {value}% for {value_dur}s. Special: {req} Enemies deal less damage to Player while under the {status_injure} status effect.",
+    "tags": [
+      "Synergy Tag",
+      "Injure"
+    ],
+    "filterGroup": "Synergy Hashtags",
+    "sources": [
+      "Combat Synergy"
+    ]
+  },
+  {
+    "slug": "tag-slashing",
+    "name": "Slashing",
+    "icon": "UI_Upgrade_Icon_HashTags_Bleading_4398",
+    "badge": "Bleed",
+    "subtitle": "Elemental / Damage Hashtag",
+    "summary": "Status: Bleed. {status_bleed}: Receives {value_regular}/{value_elite}/{value_boss}% damage (based on enemy type, Regular/Elite/Boss) of its current HP every second for {value_dur}s . Special: {req} Each Bleeding tick has a {special_chance}% chance to proc Open Wound effect, which makes Bleeding deal 5 times of its normal damage.",
+    "tags": [
+      "Synergy Tag",
+      "Bleed"
+    ],
+    "filterGroup": "Synergy Hashtags",
+    "sources": [
+      "Combat Synergy"
+    ]
+  }
+]

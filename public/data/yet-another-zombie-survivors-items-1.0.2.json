@@ -1,0 +1,2280 @@
+[
+  {
+    "slug": "mushroom-mushroom",
+    "name": "Mushroom Mushroom",
+    "icon": "icon_mushroom-boletus_LP_4466",
+    "badge": "Unlockable",
+    "subtitle": "Unique Effect · Max Stack 1 · Weight 10",
+    "summary": "Equipped Badges have their ranks upgraded by +1.\n\nFor each empty unlocked Badge slot, other Badges have their ranks upgraded by +1.",
+    "tags": [
+      "Unique Effect",
+      "Unlockable",
+      "Max 1"
+    ],
+    "filterGroup": "Unique Effect",
+    "sources": [
+      "Unlockable"
+    ]
+  },
+  {
+    "slug": "nuts-bolts",
+    "name": "Nuts & Bolts",
+    "icon": "icon_bolts_LP_4844",
+    "badge": "Unlocked",
+    "subtitle": "Unique Effect · Max Stack 1 · Weight 10",
+    "summary": "Gives a 15% chance for the ability activation to reduce its next cooldown by half.",
+    "tags": [
+      "Unique Effect",
+      "Default Pool",
+      "Max 1"
+    ],
+    "filterGroup": "Unique Effect",
+    "sources": [
+      "Default Pool"
+    ]
+  },
+  {
+    "slug": "glass-of-milk",
+    "name": "Glass of Milk",
+    "icon": "icon_glass-milk_LP_6005",
+    "badge": "Unlocked",
+    "subtitle": "Unique Effect · Max Stack 1 · Weight 10",
+    "summary": "+10 Max HP every time you defeat:\n\n100 Basic enemies\nor 2 Elite enemies\nor 1 Boss enemy.\n\nBonus caps after 250 activations.",
+    "tags": [
+      "Unique Effect",
+      "Default Pool",
+      "Max 1"
+    ],
+    "filterGroup": "Unique Effect",
+    "sources": [
+      "Default Pool"
+    ]
+  },
+  {
+    "slug": "an-apple",
+    "name": "An Apple",
+    "icon": "icon_apple_LP_5427",
+    "badge": "Unlocked",
+    "subtitle": "Stat Boost · Max Stack 1 · Weight 10",
+    "summary": "Increases Healthpak spawn rate by +50%.\n\n+20% Healing Bonuses",
+    "tags": [
+      "Stat Boost",
+      "Default Pool",
+      "Max 1"
+    ],
+    "filterGroup": "Stat Boost",
+    "sources": [
+      "Default Pool"
+    ]
+  },
+  {
+    "slug": "health-potion",
+    "name": "Health Potion",
+    "icon": "icon_potion-globe_LP_4177",
+    "badge": "Unlocked",
+    "subtitle": "Stat Boost · Max Stack 1 · Weight 10",
+    "summary": "Healthpaks restore three times as much Health Points.\n\n+20% Healing Bonuses",
+    "tags": [
+      "Stat Boost",
+      "Default Pool",
+      "Max 1"
+    ],
+    "filterGroup": "Stat Boost",
+    "sources": [
+      "Default Pool"
+    ]
+  },
+  {
+    "slug": "a-cookie",
+    "name": "A Cookie",
+    "icon": "icon_cookie-bite_LP_5518",
+    "badge": "Unlockable",
+    "subtitle": "Unique Effect · Max Stack 1 · Weight 10",
+    "summary": "Every use of Skip function additionally restores 50% of total Health Points.\n\nGain a Movement Speed bonus equal to half of your Healing Bonuses above 100%.\n\n+20% Healing Bonuses",
+    "tags": [
+      "Unique Effect",
+      "Unlockable",
+      "Max 1"
+    ],
+    "filterGroup": "Unique Effect",
+    "sources": [
+      "Unlockable"
+    ]
+  },
+  {
+    "slug": "burger",
+    "name": "Burger",
+    "icon": "icon_burger_LP_5018",
+    "badge": "Unlockable",
+    "subtitle": "Unique Effect · Max Stack 1 · Weight 10",
+    "summary": "All healing effects are three times stronger.\n\nDecreases your Max HP by 1/5",
+    "tags": [
+      "Unique Effect",
+      "Unlockable",
+      "Max 1"
+    ],
+    "filterGroup": "Unique Effect",
+    "sources": [
+      "Unlockable"
+    ]
+  },
+  {
+    "slug": "medkit",
+    "name": "MedKit",
+    "icon": "icon_medkit_LP_5005",
+    "badge": "Unlocked",
+    "subtitle": "Unique Effect · Max Stack 1 · Weight 10",
+    "summary": "Restores 100% HP when you take this item.\n\nEvery fourth Healthpak now restores 100% HP.\n\n+100 max HP",
+    "tags": [
+      "Unique Effect",
+      "Default Pool",
+      "Max 1"
+    ],
+    "filterGroup": "Unique Effect",
+    "sources": [
+      "Default Pool"
+    ]
+  },
+  {
+    "slug": "pills",
+    "name": "Pills",
+    "icon": "icon_pill-bottle_LP_5989",
+    "badge": "Unlockable",
+    "subtitle": "Unique Effect · Max Stack 1 · Weight 10",
+    "summary": "You are now able to collect healthpak pickups when at max health. Healthpaks collected this way boosts your damage by +100% for 30s.\n\nWhen equipped with MedKit: The above bonus activates also when collecting healthpaks when above 50% HP.",
+    "tags": [
+      "Unique Effect",
+      "Unlockable",
+      "Max 1"
+    ],
+    "filterGroup": "Unique Effect",
+    "sources": [
+      "Unlockable"
+    ]
+  },
+  {
+    "slug": "magazine-clip",
+    "name": "Magazine Clip",
+    "icon": "icon_pistol-magazine_LP_4323",
+    "badge": "Unlocked",
+    "subtitle": "Unique Effect · Max Stack 1 · Weight 10",
+    "summary": "Doubles the amount of ammunition for all weapons that have more than one bullet or projectile in their magazines or clips.",
+    "tags": [
+      "Unique Effect",
+      "Default Pool",
+      "Max 1"
+    ],
+    "filterGroup": "Unique Effect",
+    "sources": [
+      "Default Pool"
+    ]
+  },
+  {
+    "slug": "quicksilver-bullets",
+    "name": "Quicksilver Bullets",
+    "icon": "icon_quicksilver_bullets_4901",
+    "badge": "Unlocked",
+    "subtitle": "Unique Effect · Max Stack 1 · Weight 10",
+    "summary": "Weapon projectiles are faster.\n\n+30% Weapon Attack Speed",
+    "tags": [
+      "Unique Effect",
+      "Default Pool",
+      "Max 1"
+    ],
+    "filterGroup": "Unique Effect",
+    "sources": [
+      "Default Pool"
+    ]
+  },
+  {
+    "slug": "buckshot-roulette",
+    "name": "Buckshot Roulette",
+    "icon": "icon_buckshot-roulette_5564",
+    "badge": "Unlocked",
+    "subtitle": "Unique Effect · Max Stack 1 · Weight 10",
+    "summary": "Weapons have 20% chance to reload instantly.\n\n+20% Weapon Cooldown Reduction",
+    "tags": [
+      "Unique Effect",
+      "Default Pool",
+      "Max 1"
+    ],
+    "filterGroup": "Unique Effect",
+    "sources": [
+      "Default Pool"
+    ]
+  },
+  {
+    "slug": "torchlight",
+    "name": "Torchlight",
+    "icon": "icon_flashlight_LP_4379",
+    "badge": "Unlockable",
+    "subtitle": "Unique Effect · Max Stack 1 · Weight 10",
+    "summary": "Survivor flashlights cover more distance.\n\n+40% Critical Damage",
+    "tags": [
+      "Unique Effect",
+      "Unlockable",
+      "Max 1"
+    ],
+    "filterGroup": "Unique Effect",
+    "sources": [
+      "Unlockable"
+    ]
+  },
+  {
+    "slug": "pocket-watch",
+    "name": "Pocket Watch",
+    "icon": "icon_pocket-watch_LP_4886",
+    "badge": "Unlocked",
+    "subtitle": "Stat Boost · Max Stack 1 · Weight 10",
+    "summary": "Doubles Timed Power-up duration and triples their lifetime.",
+    "tags": [
+      "Stat Boost",
+      "Default Pool",
+      "Max 1"
+    ],
+    "filterGroup": "Stat Boost",
+    "sources": [
+      "Default Pool"
+    ]
+  },
+  {
+    "slug": "the-word",
+    "name": "The Word",
+    "icon": "Icon_TheWord_5596",
+    "badge": "Unlockable",
+    "subtitle": "Unique Effect · Max Stack 1 · Weight 10",
+    "summary": "Completely stops the movement of all enemies, except Elite and Bosses, every 20s for 3s.\n\nWhen equipped with Pocket Watch: Timed Power-ups timers stop as well.",
+    "tags": [
+      "Unique Effect",
+      "Unlockable",
+      "Max 1"
+    ],
+    "filterGroup": "Unique Effect",
+    "sources": [
+      "Unlockable"
+    ]
+  },
+  {
+    "slug": "quick-buck",
+    "name": "Quick Buck",
+    "icon": "icon_money-papers_LP_4263",
+    "badge": "Unlocked",
+    "subtitle": "Triggered Effect · Max Stack 1 · Weight 10",
+    "summary": "Receiving Cash from any source activates a Super Speed Timed Power-up.\n\n+20% Cash modifier\n\nWhen equipped with Farming Tools: Gain additional +20% Cash modifier",
+    "tags": [
+      "Triggered Effect",
+      "Default Pool",
+      "Max 1"
+    ],
+    "filterGroup": "Triggered Effect",
+    "sources": [
+      "Default Pool"
+    ]
+  },
+  {
+    "slug": "combat-knife",
+    "name": "Combat Knife",
+    "icon": "icon_combat_knife_5178",
+    "badge": "Unlocked",
+    "subtitle": "Stat Boost · Max Stack 1 · Weight 10",
+    "summary": "+30% Damage to basic enemies.",
+    "tags": [
+      "Stat Boost",
+      "Default Pool",
+      "Max 1"
+    ],
+    "filterGroup": "Stat Boost",
+    "sources": [
+      "Default Pool"
+    ]
+  },
+  {
+    "slug": "boxing-gloves",
+    "name": "Boxing Gloves",
+    "icon": "UI_Upgrade_Icon_Item_BoxingGlove_4914",
+    "badge": "Unlockable",
+    "subtitle": "Stat Boost · Max Stack 1 · Weight 10",
+    "summary": "+30% Damage to Elite and Boss type enemies.",
+    "tags": [
+      "Stat Boost",
+      "Unlockable",
+      "Max 1"
+    ],
+    "filterGroup": "Stat Boost",
+    "sources": [
+      "Unlockable"
+    ]
+  },
+  {
+    "slug": "coffee-cup",
+    "name": "Coffee Cup",
+    "icon": "icon_coffee-cup-cappuccino_LP_5991",
+    "badge": "Unlockable",
+    "subtitle": "Triggered Effect · Max Stack 1 · Weight 10",
+    "summary": "Defeating an Elite or Boss enemy instantly reloads your weapons, and grants +20% Weapon Cooldown Reduction for 10s (max 5 stacks).",
+    "tags": [
+      "Triggered Effect",
+      "Unlockable",
+      "Max 1"
+    ],
+    "filterGroup": "Triggered Effect",
+    "sources": [
+      "Unlockable"
+    ]
+  },
+  {
+    "slug": "sugar-rush",
+    "name": "Sugar Rush",
+    "icon": "icon_sugar-cubes_LP_5472",
+    "badge": "Unlocked",
+    "subtitle": "Triggered Effect · Max Stack 1 · Weight 10",
+    "summary": "Defeating a Boss enemy activates a Killing Frenzy Timed Power-up.",
+    "tags": [
+      "Triggered Effect",
+      "Default Pool",
+      "Max 1"
+    ],
+    "filterGroup": "Triggered Effect",
+    "sources": [
+      "Default Pool"
+    ]
+  },
+  {
+    "slug": "smooth-moves",
+    "name": "Smooth Moves",
+    "icon": "icon_smooth_moves_5534",
+    "badge": "Unlockable",
+    "subtitle": "Stat Boost · Max Stack 1 · Weight 10",
+    "summary": "+40% chance to dodge enemy projectile attacks.\n\n+10% Dodge Chance",
+    "tags": [
+      "Stat Boost",
+      "Unlockable",
+      "Max 1"
+    ],
+    "filterGroup": "Stat Boost",
+    "sources": [
+      "Unlockable"
+    ]
+  },
+  {
+    "slug": "hyperactivity",
+    "name": "Hyperactivity",
+    "icon": "Icon_Animation_Run_LP_5441",
+    "badge": "Unlockable",
+    "subtitle": "Unique Effect · Max Stack 1 · Weight 10",
+    "summary": "You can't stop moving but gain +50 Movement Speed, +50% Weapon Attack Speed, and +50% Cooldown Reduction.\n\nWhen equipped with Smooth Moves: Reduces this item's bonuses by half, but enemy projectile attacks always miss.",
+    "tags": [
+      "Unique Effect",
+      "Unlockable",
+      "Max 1"
+    ],
+    "filterGroup": "Unique Effect",
+    "sources": [
+      "Unlockable"
+    ]
+  },
+  {
+    "slug": "bulletproof-vest",
+    "name": "Bulletproof Vest",
+    "icon": "icon_bulletproof_vest_4563",
+    "badge": "Unlockable",
+    "subtitle": "Stat Boost · Max Stack 1 · Weight 10",
+    "summary": "Enemy projectiles deal -50% damage to Survivors.\n\n+30 Armor",
+    "tags": [
+      "Stat Boost",
+      "Unlockable",
+      "Max 1"
+    ],
+    "filterGroup": "Stat Boost",
+    "sources": [
+      "Unlockable"
+    ]
+  },
+  {
+    "slug": "retaliation",
+    "name": "Retaliation",
+    "icon": "icon_retaliation_5290",
+    "badge": "Unlocked",
+    "subtitle": "Triggered Effect · Max Stack 1 · Weight 10",
+    "summary": "When you receive damage, you gain +50% Weapon Attack Speed bonus for 5s (Max 1 stack).\n\n+20 Armor",
+    "tags": [
+      "Triggered Effect",
+      "Default Pool",
+      "Max 1"
+    ],
+    "filterGroup": "Triggered Effect",
+    "sources": [
+      "Default Pool"
+    ]
+  },
+  {
+    "slug": "frozen-heart",
+    "name": "Frozen Heart",
+    "icon": "icon_magic-ice-heart_LP_4946",
+    "badge": "Unlockable",
+    "subtitle": "Triggered Effect · Max Stack 1 · Weight 10",
+    "summary": "When you receive damage, you gain +10 Max HP and +1 Armor.\n\nThis effect can trigger once within 5s, and caps after 150 activations.",
+    "tags": [
+      "Triggered Effect",
+      "Unlockable",
+      "Max 1"
+    ],
+    "filterGroup": "Triggered Effect",
+    "sources": [
+      "Unlockable"
+    ]
+  },
+  {
+    "slug": "positive-attitude",
+    "name": "Positive Attitude",
+    "icon": "icon_thumbs-up_LP_4682",
+    "badge": "Unlockable",
+    "subtitle": "Triggered Effect · Max Stack 1 · Weight 10",
+    "summary": "When you receive damage, resets the cooldown of a random ability and reloads all your weapons.\n\nThis effect can trigger once per 5s.\n\nWhen equipped with Retaliation: Disables the 5s cooldown requirement.",
+    "tags": [
+      "Triggered Effect",
+      "Unlockable",
+      "Max 1"
+    ],
+    "filterGroup": "Triggered Effect",
+    "sources": [
+      "Unlockable"
+    ]
+  },
+  {
+    "slug": "pickup-pick",
+    "name": "Pickup Pick",
+    "icon": "icon_pickaxe_LP_5173",
+    "badge": "Unlocked",
+    "subtitle": "Unique Effect · Max Stack 1 · Weight 10",
+    "summary": "Gaining any Timed Power-up also gives you a random Timed Power-up of another type.\n\n+25% Pickup Range",
+    "tags": [
+      "Unique Effect",
+      "Default Pool",
+      "Max 1"
+    ],
+    "filterGroup": "Unique Effect",
+    "sources": [
+      "Default Pool"
+    ]
+  },
+  {
+    "slug": "chocolate-box",
+    "name": "Chocolate Box",
+    "icon": "icon_gift-heart-valentine_LP_5311",
+    "badge": "Unlockable",
+    "subtitle": "Stat Scaling · Max Stack 1 · Weight 10",
+    "summary": "Every 300 points of Max HP grants you +3% Critical Chance, distributed fairly across all Survivors in the team.",
+    "tags": [
+      "Stat Scaling",
+      "Unlockable",
+      "Max 1"
+    ],
+    "filterGroup": "Stat Scaling",
+    "sources": [
+      "Unlockable"
+    ]
+  },
+  {
+    "slug": "duct-tape",
+    "name": "Duct Tape",
+    "icon": "icon_duct-tape_LP_5969",
+    "badge": "Unlockable",
+    "subtitle": "Unique Effect · Max Stack 1 · Weight 10",
+    "summary": "Depending on the number of Survivors currently in your team, you gain a bonus of:\n\n1: +20% XP Modifier & +20 Movement Speed\n2: +20 Armor & +10% Dodge Chance\n3: +15% Critical Chance",
+    "tags": [
+      "Unique Effect",
+      "Unlockable",
+      "Max 1"
+    ],
+    "filterGroup": "Unique Effect",
+    "sources": [
+      "Unlockable"
+    ]
+  },
+  {
+    "slug": "power-of-friendship",
+    "name": "Power of Friendship",
+    "icon": "icon_power-of-friendship_4586",
+    "badge": "Unlockable",
+    "subtitle": "Unique Effect · Max Stack 1 · Weight 10",
+    "summary": "When getting hit, there's a 15% chance per Survivor in the team for the damage received to be reduced by half.\n\n+20 Luck",
+    "tags": [
+      "Unique Effect",
+      "Unlockable",
+      "Max 1"
+    ],
+    "filterGroup": "Unique Effect",
+    "sources": [
+      "Unlockable"
+    ]
+  },
+  {
+    "slug": "walkie-talkie",
+    "name": "Walkie Talkie",
+    "icon": "icon_walkie_talkie_6042",
+    "badge": "Unlockable",
+    "subtitle": "Unique Effect · Max Stack 1 · Weight 10",
+    "summary": "For each rank of every ability you have, every Survivor gain +1% bonus to Ability Area & Duration.\n\nThe total bonus is reduced by half in a full team.\n\nWhen equipped with Power of Friendship: The total bonus is no longer reduced in full team.",
+    "tags": [
+      "Unique Effect",
+      "Unlockable",
+      "Max 1"
+    ],
+    "filterGroup": "Unique Effect",
+    "sources": [
+      "Unlockable"
+    ]
+  },
+  {
+    "slug": "last-unicorn",
+    "name": "Last Unicorn",
+    "icon": "Icon_Horse_LP_6078",
+    "badge": "Unlockable",
+    "subtitle": "Unique Effect · Max Stack 1 · Weight 10",
+    "summary": "For each animal-based item in your inventory, you receive: +10 Luck, +5% Max HP, +5% Damage.\n\nEnemies now spray glitter when they're defeated.",
+    "tags": [
+      "Unique Effect",
+      "Unlockable",
+      "Max 1"
+    ],
+    "filterGroup": "Unique Effect",
+    "sources": [
+      "Unlockable"
+    ]
+  },
+  {
+    "slug": "last-round",
+    "name": "Last Round",
+    "icon": "Icon_LastRound_4480",
+    "badge": "Unlockable",
+    "subtitle": "Unique Effect · Max Stack 1 · Weight 10",
+    "summary": "The final projectile of each weapon before reloading is now critical and deals additional +50% Critical Damage.\n\nOnly affects weapons that have more than one bullet or projectile in their magazines or clips.",
+    "tags": [
+      "Unique Effect",
+      "Unlockable",
+      "Max 1"
+    ],
+    "filterGroup": "Unique Effect",
+    "sources": [
+      "Unlockable"
+    ]
+  },
+  {
+    "slug": "giant-enemy-crab",
+    "name": "Giant Enemy Crab",
+    "icon": "icon_crab_LP_5127",
+    "badge": "Unlockable",
+    "subtitle": "Unique Effect · Max Stack 1 · Weight 10",
+    "summary": "When a damage dealt against a full health enemy is a critical hit, the final damage amount is 1/2 higher.\n\n+5% Critical Chance",
+    "tags": [
+      "Unique Effect",
+      "Unlockable",
+      "Max 1"
+    ],
+    "filterGroup": "Unique Effect",
+    "sources": [
+      "Unlockable"
+    ]
+  },
+  {
+    "slug": "scouter",
+    "name": "Scouter",
+    "icon": "icon_vr-headset_LP_4927",
+    "badge": "Unlockable",
+    "subtitle": "Unique Effect · Max Stack 1 · Weight 10",
+    "summary": "Weapon attacks on full health enemies are now critical.\n\nThis effect can trigger once per 0.2s.\n\n+10% Weapon Critical Damage",
+    "tags": [
+      "Unique Effect",
+      "Unlockable",
+      "Max 1"
+    ],
+    "filterGroup": "Unique Effect",
+    "sources": [
+      "Unlockable"
+    ]
+  },
+  {
+    "slug": "homing-pigeon",
+    "name": "Homing Pigeon",
+    "icon": "icon_pigeon_LP_4426",
+    "badge": "Unlockable",
+    "subtitle": "Unique Effect · Max Stack 1 · Weight 10",
+    "summary": "Ability attacks on full health enemies are now critical.\n\nThis effect can trigger once per 0.2s.\n\n+10% Ability Critical Damage",
+    "tags": [
+      "Unique Effect",
+      "Unlockable",
+      "Max 1"
+    ],
+    "filterGroup": "Unique Effect",
+    "sources": [
+      "Unlockable"
+    ]
+  },
+  {
+    "slug": "solar-panel",
+    "name": "Solar Panel",
+    "icon": "icon_solar-panel_LP_4186",
+    "badge": "Unlockable",
+    "subtitle": "Triggered Effect · Max Stack 1 · Weight 10",
+    "summary": "Weapon critical hits have 50% chance to reduce current cooldowns of every ability by 0.1s.\n\nThis effect can trigger once per 0.2s.",
+    "tags": [
+      "Triggered Effect",
+      "Unlockable",
+      "Max 1"
+    ],
+    "filterGroup": "Triggered Effect",
+    "sources": [
+      "Unlockable"
+    ]
+  },
+  {
+    "slug": "power-generator",
+    "name": "Power Generator",
+    "icon": "Icon_PowerGenerator_4011",
+    "badge": "Unlockable",
+    "subtitle": "Unique Effect · Max Stack 1 · Weight 10",
+    "summary": "Ability critical hits have a 1/3 chance to instantly reload all weapons.",
+    "tags": [
+      "Unique Effect",
+      "Unlockable",
+      "Max 1"
+    ],
+    "filterGroup": "Unique Effect",
+    "sources": [
+      "Unlockable"
+    ]
+  },
+  {
+    "slug": "mana-potion",
+    "name": "Mana Potion",
+    "icon": "icon_potion_LP_5673",
+    "badge": "Unlockable",
+    "subtitle": "Unique Effect · Max Stack 1 · Weight 10",
+    "summary": "Resets all cooldowns at the moment of taking this item.\n\nResets the cooldown of a random Ability every 4s and when collecting Healthpaks.\n\nWhen this item is in inventory, all Ability Cooldown Reduction stat bonuses are disabled.",
+    "tags": [
+      "Unique Effect",
+      "Unlockable",
+      "Max 1"
+    ],
+    "filterGroup": "Unique Effect",
+    "sources": [
+      "Unlockable"
+    ]
+  },
+  {
+    "slug": "acoustic-guitar",
+    "name": "Acoustic Guitar",
+    "icon": "Icon_AcousticGuitar_5164",
+    "badge": "Unlockable",
+    "subtitle": "Unique Effect · Max Stack 1 · Weight 10",
+    "summary": "Abilities now have a 10% chance to activate twice.",
+    "tags": [
+      "Unique Effect",
+      "Unlockable",
+      "Max 1"
+    ],
+    "filterGroup": "Unique Effect",
+    "sources": [
+      "Unlockable"
+    ]
+  },
+  {
+    "slug": "power-glove",
+    "name": "Power Glove",
+    "icon": "icon_glove-knight_LP_5704",
+    "badge": "Unlockable",
+    "subtitle": "Stat Boost · Max Stack 1 · Weight 10",
+    "summary": "+50% Kinetic, Slashing, Explosive damage.\n\n-10% Fire, Ice, Electric damage.",
+    "tags": [
+      "Stat Boost",
+      "Unlockable",
+      "Max 1"
+    ],
+    "filterGroup": "Stat Boost",
+    "sources": [
+      "Unlockable"
+    ]
+  },
+  {
+    "slug": "detective-s-pipe",
+    "name": "Detective's Pipe",
+    "icon": "icon_detectivepipe_LP_3914",
+    "badge": "Unlockable",
+    "subtitle": "Stat Boost · Max Stack 1 · Weight 10",
+    "summary": "+50% Fire, Ice, Electric damage.\n\n-10% Kinetic, Slashing, Explosive damage.",
+    "tags": [
+      "Stat Boost",
+      "Unlockable",
+      "Max 1"
+    ],
+    "filterGroup": "Stat Boost",
+    "sources": [
+      "Unlockable"
+    ]
+  },
+  {
+    "slug": "compass",
+    "name": "Compass",
+    "icon": "icon_compass-pocket_LP_3919",
+    "badge": "Unlockable",
+    "subtitle": "Stat Scaling · Max Stack 1 · Weight 10",
+    "summary": "Every 5 Movement Speed over 100 adds +1% Ability Damage, Area, and Duration.\n\n+10 Movement Speed",
+    "tags": [
+      "Stat Scaling",
+      "Unlockable",
+      "Max 1"
+    ],
+    "filterGroup": "Stat Scaling",
+    "sources": [
+      "Unlockable"
+    ]
+  },
+  {
+    "slug": "hit-tracks",
+    "name": "Hit Tracks",
+    "icon": "icon_cassette-tape_LP_4418",
+    "badge": "Unlockable",
+    "subtitle": "Stat Boost · Max Stack 1 · Weight 10",
+    "summary": "Reduces movement impairing effects from enemy attacks and environmental hazards by half.\n\n+40 Movement Speed",
+    "tags": [
+      "Stat Boost",
+      "Unlockable",
+      "Max 1"
+    ],
+    "filterGroup": "Stat Boost",
+    "sources": [
+      "Unlockable"
+    ]
+  },
+  {
+    "slug": "fishing-pole",
+    "name": "Fishing Pole",
+    "icon": "icon_fishing-pole_LP_4023",
+    "badge": "Unlockable",
+    "subtitle": "Unique Effect · Max Stack 1 · Weight 10",
+    "summary": "Reduces damage received from every environment hazard by half.\n\nWhen you take damage from, parry, or block an environmental hazard, gain a bonus of +100% damage for 5s (Max 1 stack).",
+    "tags": [
+      "Unique Effect",
+      "Unlockable",
+      "Max 1"
+    ],
+    "filterGroup": "Unique Effect",
+    "sources": [
+      "Unlockable"
+    ]
+  },
+  {
+    "slug": "broken-glass",
+    "name": "Broken Glass",
+    "icon": "icon_glass-broken_LP_5200",
+    "badge": "Unlockable",
+    "subtitle": "Unique Effect · Max Stack 1 · Weight 10",
+    "summary": "Movement impaired enemies\nreceive +30% damage.\n\nWhen under a movement impairing\neffect you deal +50% damage.",
+    "tags": [
+      "Unique Effect",
+      "Unlockable",
+      "Max 1"
+    ],
+    "filterGroup": "Unique Effect",
+    "sources": [
+      "Unlockable"
+    ]
+  },
+  {
+    "slug": "acme-anvil",
+    "name": "ACME Anvil",
+    "icon": "icon_ACME_anvil_5940",
+    "badge": "Unlockable",
+    "subtitle": "Unique Effect · Max Stack 1 · Weight 10",
+    "summary": "All slowing effects applied on enemies are twice as strong.\n\nAll Slowed, Stunned, Frozen or Electified enemies receive +50% Damage.",
+    "tags": [
+      "Unique Effect",
+      "Unlockable",
+      "Max 1"
+    ],
+    "filterGroup": "Unique Effect",
+    "sources": [
+      "Unlockable"
+    ]
+  },
+  {
+    "slug": "mouse-trap",
+    "name": "Mouse Trap",
+    "icon": "icon_rat_LP_5053",
+    "badge": "Unlockable",
+    "subtitle": "Unique Effect · Max Stack 1 · Weight 10",
+    "summary": "All Taunted or Feared enemies receive +100% damage.\n\nTaunt & Fear effects distance and duration are increased slightly.",
+    "tags": [
+      "Unique Effect",
+      "Unlockable",
+      "Max 1"
+    ],
+    "filterGroup": "Unique Effect",
+    "sources": [
+      "Unlockable"
+    ]
+  },
+  {
+    "slug": "frying-pan",
+    "name": "Frying Pan",
+    "icon": "icon_iron-pan_LP_4492",
+    "badge": "Unlocked",
+    "subtitle": "Unique Effect · Max Stack 1 · Weight 10",
+    "summary": "Gives a chance to stun basic & elite enemies on weapon hits.\n\nThis chance is higher for slower hitting weapons, and Survivor stats do not affect it.",
+    "tags": [
+      "Unique Effect",
+      "Default Pool",
+      "Max 1"
+    ],
+    "filterGroup": "Unique Effect",
+    "sources": [
+      "Default Pool"
+    ]
+  },
+  {
+    "slug": "ruby-gem",
+    "name": "Ruby Gem",
+    "icon": "icon_gem-ruby_5943",
+    "badge": "Unlockable",
+    "subtitle": "Gem · Max Stack 1 · Weight 10",
+    "summary": "For each damage type tag\nwith bonus of at least +3:\n\n+1% Weapon Damage\n+2% Weapon Attack Speed\n+3% Weapon Cooldown Reduction",
+    "tags": [
+      "Gem",
+      "Unlockable",
+      "Max 1"
+    ],
+    "filterGroup": "Gem",
+    "sources": [
+      "Unlockable"
+    ]
+  },
+  {
+    "slug": "sapphire-gem",
+    "name": "Sapphire Gem",
+    "icon": "icon_gem-sapphire_3915",
+    "badge": "Unlockable",
+    "subtitle": "Gem · Max Stack 1 · Weight 10",
+    "summary": "For each damage type tag\nwith bonus of at least +3:\n\n+1% Ability Damage\n+2% Ability Area\n+3% Ability Duration",
+    "tags": [
+      "Gem",
+      "Unlockable",
+      "Max 1"
+    ],
+    "filterGroup": "Gem",
+    "sources": [
+      "Unlockable"
+    ]
+  },
+  {
+    "slug": "emerald-gem",
+    "name": "Emerald Gem",
+    "icon": "icon_gem-emerald_5130",
+    "badge": "Unlockable",
+    "subtitle": "Gem · Max Stack 1 · Weight 10",
+    "summary": "For each damage type tag\nwith bonus of at least +3:\n\n+1% Dodge Chance\n+3% Cash modifier\n+5% XP modifier",
+    "tags": [
+      "Gem",
+      "Unlockable",
+      "Max 1"
+    ],
+    "filterGroup": "Gem",
+    "sources": [
+      "Unlockable"
+    ]
+  },
+  {
+    "slug": "omnigeode",
+    "name": "Omnigeode",
+    "icon": "icon_omnigeode_5907",
+    "badge": "Unlockable",
+    "subtitle": "Unique Effect · Max Stack 1 · Weight 10",
+    "summary": "+1 tag to every damage type. If the damage type tags were at 0, gives +3 tags instead.\n\nWhile this item is in your inventory, bonuses from Ruby, Sapphire, and Emerald Gem items are doubled.",
+    "tags": [
+      "Unique Effect",
+      "Unlockable",
+      "Max 1"
+    ],
+    "filterGroup": "Unique Effect",
+    "sources": [
+      "Unlockable"
+    ]
+  },
+  {
+    "slug": "bells-whistles",
+    "name": "Bells & Whistles",
+    "icon": "icon_bell-christmas_LP_5454",
+    "badge": "Unlockable",
+    "subtitle": "Unique Effect · Max Stack 1 · Weight 10",
+    "summary": "When one of the Military Training upgrades is on lockdown, triples the chance of higher quality upgrades.",
+    "tags": [
+      "Unique Effect",
+      "Unlockable",
+      "Max 1"
+    ],
+    "filterGroup": "Unique Effect",
+    "sources": [
+      "Unlockable"
+    ]
+  },
+  {
+    "slug": "congratulation-letter",
+    "name": "Congratulation Letter",
+    "icon": "icon_message-open_LP_4483",
+    "badge": "Unlockable",
+    "subtitle": "Unique Effect · Max Stack 1 · Weight 10",
+    "summary": "One or two of the Military Training upgrades are now of at least Rare quality.",
+    "tags": [
+      "Unique Effect",
+      "Unlockable",
+      "Max 1"
+    ],
+    "filterGroup": "Unique Effect",
+    "sources": [
+      "Unlockable"
+    ]
+  },
+  {
+    "slug": "schr-dinger-s-cat",
+    "name": "Schrödinger's Cat",
+    "icon": "icon_schrodingers-cat_4345",
+    "badge": "Unlockable",
+    "subtitle": "Unique Effect · Max Stack 1 · Weight 10",
+    "summary": "Locked down Military Training upgrades increase their rarity by one each time you gain Military Training .",
+    "tags": [
+      "Unique Effect",
+      "Unlockable",
+      "Max 1"
+    ],
+    "filterGroup": "Unique Effect",
+    "sources": [
+      "Unlockable"
+    ]
+  },
+  {
+    "slug": "silver-padlock",
+    "name": "Silver Padlock",
+    "icon": "icon_silver_padlock_5183",
+    "badge": "Unlockable",
+    "subtitle": "Unique Effect · Max Stack 1 · Weight 10",
+    "summary": "When an item within Item Chest is on Lockdown, there's a 50% chance for Item Chests to have an additional set of item choices.",
+    "tags": [
+      "Unique Effect",
+      "Unlockable",
+      "Max 1"
+    ],
+    "filterGroup": "Unique Effect",
+    "sources": [
+      "Unlockable"
+    ]
+  },
+  {
+    "slug": "golden-key",
+    "name": "Golden Key",
+    "icon": "icon_key-gold_LP_5823",
+    "badge": "Unlockable",
+    "subtitle": "Unique Effect · Max Stack 1 · Weight 10",
+    "summary": "Item chests have a 25% chance of having an additional set of item choices.\n\nIf you have Silver Padlock in your inventory, this chance increases to 100%.",
+    "tags": [
+      "Unique Effect",
+      "Unlockable",
+      "Max 1"
+    ],
+    "filterGroup": "Unique Effect",
+    "sources": [
+      "Unlockable"
+    ]
+  },
+  {
+    "slug": "well-prepped",
+    "name": "Well Prepped",
+    "icon": "icon_backbag_LP_4620",
+    "badge": "Unlockable",
+    "subtitle": "Unique Effect · Max Stack 1 · Weight 10",
+    "summary": "Gain an additional Item Slot.\n\nThis effect persists after\nthis item is swapped.",
+    "tags": [
+      "Unique Effect",
+      "Unlockable",
+      "Max 1"
+    ],
+    "filterGroup": "Unique Effect",
+    "sources": [
+      "Unlockable"
+    ]
+  },
+  {
+    "slug": "treasure-finder",
+    "name": "Treasure Finder",
+    "icon": "icon_shovel_LP_4233",
+    "badge": "Unlockable",
+    "subtitle": "Unique Effect · Max Stack 1 · Weight 10",
+    "summary": "Replace equipped items option is now always available at Item Chests.\n\nReplacing an equipped item now grants you:\n+3 Reroll\n+3 Banish",
+    "tags": [
+      "Unique Effect",
+      "Unlockable",
+      "Max 1"
+    ],
+    "filterGroup": "Unique Effect",
+    "sources": [
+      "Unlockable"
+    ]
+  },
+  {
+    "slug": "pawn-shop-receipt",
+    "name": "Pawn Shop Receipt",
+    "icon": "Icon_PawnShopReceipt_4193",
+    "badge": "Unlockable",
+    "subtitle": "Unique Effect · Max Stack 1 · Weight 10",
+    "summary": "Equipping this item or replacing any other equipped item grants a stacking bonus of: \n\n+10% Damage\n+10 Luck\n\nBonus caps after 5 activations.",
+    "tags": [
+      "Unique Effect",
+      "Unlockable",
+      "Max 1"
+    ],
+    "filterGroup": "Unique Effect",
+    "sources": [
+      "Unlockable"
+    ]
+  },
+  {
+    "slug": "empty-chest",
+    "name": "Empty Chest",
+    "icon": "icon_chest-empty_5293",
+    "badge": "Unlockable",
+    "subtitle": "Stat Scaling · Max Stack 1 · Weight 10",
+    "summary": "+10% Damage for every empty item slot up to 8.\n\nDamage +10%",
+    "tags": [
+      "Stat Scaling",
+      "Unlockable",
+      "Max 1"
+    ],
+    "filterGroup": "Stat Scaling",
+    "sources": [
+      "Unlockable"
+    ]
+  },
+  {
+    "slug": "wooden-stick",
+    "name": "Wooden Stick",
+    "icon": "icon_stick-wood_LP_6094",
+    "badge": "Unlockable",
+    "subtitle": "Stat Scaling · Max Stack 1 · Weight 10",
+    "summary": "For every empty item slot up to 8 you gain +10% XP Modifier.\n\n+10% XP Modifier",
+    "tags": [
+      "Stat Scaling",
+      "Unlockable",
+      "Max 1"
+    ],
+    "filterGroup": "Stat Scaling",
+    "sources": [
+      "Unlockable"
+    ]
+  },
+  {
+    "slug": "farming-tools",
+    "name": "Farming Tools",
+    "icon": "icon_farming_tools_5523",
+    "badge": "Unlockable",
+    "subtitle": "Stat Scaling · Max Stack 1 · Weight 10",
+    "summary": "For each Survivor in your team, you gain +10% more Specialization points.\n\n+10% Cash modifier",
+    "tags": [
+      "Stat Scaling",
+      "Unlockable",
+      "Max 1"
+    ],
+    "filterGroup": "Stat Scaling",
+    "sources": [
+      "Unlockable"
+    ]
+  },
+  {
+    "slug": "99-th-balloon",
+    "name": "99'th Balloon",
+    "icon": "icon_balloon-green_LP_5769",
+    "badge": "Unlockable",
+    "subtitle": "Unique Effect · Max Stack 1 · Weight 10",
+    "summary": "If you're below level 100,\ngain 2% XP per second.\n\nReceiving damage causes it to pop, swapping this item into a random other.",
+    "tags": [
+      "Unique Effect",
+      "Unlockable",
+      "Max 1"
+    ],
+    "filterGroup": "Unique Effect",
+    "sources": [
+      "Unlockable"
+    ]
+  },
+  {
+    "slug": "heavy-metal",
+    "name": "Heavy Metal",
+    "icon": "icon_steel-beam_LP_4632",
+    "badge": "Unlocked",
+    "subtitle": "Stat Boost · Max Stack 1 · Weight 10",
+    "summary": "Magnet power-ups\nspawn twice as often.\n\n+10% Pickup Range",
+    "tags": [
+      "Stat Boost",
+      "Default Pool",
+      "Max 1"
+    ],
+    "filterGroup": "Stat Boost",
+    "sources": [
+      "Default Pool"
+    ]
+  },
+  {
+    "slug": "electric-personality",
+    "name": "Electric Personality",
+    "icon": "icon_magic-lightning-bolt_LP_4327",
+    "badge": "Unlockable",
+    "subtitle": "Unique Effect · Max Stack 1 · Weight 10",
+    "summary": "Magnet power-ups now also collect Military Training points, Healthpaks, and Timed Power-ups.\n\n+30% Pickup Range",
+    "tags": [
+      "Unique Effect",
+      "Unlockable",
+      "Max 1"
+    ],
+    "filterGroup": "Unique Effect",
+    "sources": [
+      "Unlockable"
+    ]
+  },
+  {
+    "slug": "accumulator",
+    "name": "Accumulator",
+    "icon": "Icon_Accumulator_5059",
+    "badge": "Unlockable",
+    "subtitle": "Unique Effect · Max Stack 1 · Weight 10",
+    "summary": "Collecting Magnet power-up causes all enemies to receive at least 10,000 Electric type damage, with additional chance to stun.\n\nWhen equipped with Electric Personality: Basic enemies you come into contact with will get stunned.",
+    "tags": [
+      "Unique Effect",
+      "Unlockable",
+      "Max 1"
+    ],
+    "filterGroup": "Unique Effect",
+    "sources": [
+      "Unlockable"
+    ]
+  },
+  {
+    "slug": "chick-magnet",
+    "name": "Chick Magnet",
+    "icon": "icon_chick_LP_4162",
+    "badge": "Unlockable",
+    "subtitle": "Triggered Effect · Max Stack 1 · Weight 10",
+    "summary": "Collecting a Magnet power-up grants a 45s bonus of +30% Ability Cooldown Reduction.\n\n+30% Pickup Range",
+    "tags": [
+      "Triggered Effect",
+      "Unlockable",
+      "Max 1"
+    ],
+    "filterGroup": "Triggered Effect",
+    "sources": [
+      "Unlockable"
+    ]
+  },
+  {
+    "slug": "wrench",
+    "name": "Wrench",
+    "icon": "icon_wrench_LP_4175",
+    "badge": "Unlockable",
+    "subtitle": "Stat Scaling · Max Stack 1 · Weight 10",
+    "summary": "Ability Area increases by +5% for every +10% pickup range over 100%.\n\n+10% Ability Area",
+    "tags": [
+      "Stat Scaling",
+      "Unlockable",
+      "Max 1"
+    ],
+    "filterGroup": "Stat Scaling",
+    "sources": [
+      "Unlockable"
+    ]
+  },
+  {
+    "slug": "metal-gear",
+    "name": "Metal Gear",
+    "icon": "icon_metal_gear_3930",
+    "badge": "Unlockable",
+    "subtitle": "Stat Scaling · Max Stack 1 · Weight 10",
+    "summary": "Ability Duration increases by +5% for every +10% pickup range over 100%.\n\n+10% Ability Duration",
+    "tags": [
+      "Stat Scaling",
+      "Unlockable",
+      "Max 1"
+    ],
+    "filterGroup": "Stat Scaling",
+    "sources": [
+      "Unlockable"
+    ]
+  },
+  {
+    "slug": "gaslighter",
+    "name": "Gaslighter",
+    "icon": "icon_lighter-metal_LP_6060",
+    "badge": "Unlockable",
+    "subtitle": "Unique Effect · Max Stack 1 · Weight 10",
+    "summary": "Damage against an enemy is increased by +20% for each status effect on that enemy.",
+    "tags": [
+      "Unique Effect",
+      "Unlockable",
+      "Max 1"
+    ],
+    "filterGroup": "Unique Effect",
+    "sources": [
+      "Unlockable"
+    ]
+  },
+  {
+    "slug": "brave-toaster",
+    "name": "Brave Toaster",
+    "icon": "Icon_Toaster_Toast_LP_4129",
+    "badge": "Unlockable",
+    "subtitle": "Unique Effect · Max Stack 1 · Weight 10",
+    "summary": "When an enemy receives a status effect, there's a 25% chance it will also receive another, random status effect.",
+    "tags": [
+      "Unique Effect",
+      "Unlockable",
+      "Max 1"
+    ],
+    "filterGroup": "Unique Effect",
+    "sources": [
+      "Unlockable"
+    ]
+  },
+  {
+    "slug": "boiling-pot",
+    "name": "Boiling Pot",
+    "icon": "Icon_BoilingPot_5296",
+    "badge": "Unlockable",
+    "subtitle": "Unique Effect · Max Stack 1 · Weight 10",
+    "summary": "When an enemy receives a third distinct status effect, it explodes, dealing at least 500 Explosive type damage to itself and in the area around it. \n\nThis effect can trigger once per enemy every 2s.",
+    "tags": [
+      "Unique Effect",
+      "Unlockable",
+      "Max 1"
+    ],
+    "filterGroup": "Unique Effect",
+    "sources": [
+      "Unlockable"
+    ]
+  },
+  {
+    "slug": "scented-candle",
+    "name": "Scented Candle",
+    "icon": "icon_scented_candle_6119",
+    "badge": "Unlockable",
+    "subtitle": "Unique Effect · Max Stack 1 · Weight 10",
+    "summary": "+50% status effects apply chance.\n\n-15% status effects duration.",
+    "tags": [
+      "Unique Effect",
+      "Unlockable",
+      "Max 1"
+    ],
+    "filterGroup": "Unique Effect",
+    "sources": [
+      "Unlockable"
+    ]
+  },
+  {
+    "slug": "icon-of-stillness",
+    "name": "Icon of Stillness",
+    "icon": "icon_magic-ice-skull_LP_4809",
+    "badge": "Unlockable",
+    "subtitle": "Super Status · Max Stack 1 · Weight 10",
+    "summary": "Frozen enemies can emit an aura that freezes other enemies nearby.\n\n+2 to Ice damage type tag.\n\nWhen equipped with Special Snowflake: Doubles the damage type tag bonus gained from both items.",
+    "tags": [
+      "Super Status",
+      "Unlockable",
+      "Max 1"
+    ],
+    "filterGroup": "Super Status",
+    "sources": [
+      "Unlockable"
+    ]
+  },
+  {
+    "slug": "special-snowflake",
+    "name": "Special Snowflake",
+    "icon": "icon_snowflake_LP_4516",
+    "badge": "Unlockable",
+    "subtitle": "Status Upgrade · Max Stack 1 · Weight 10",
+    "summary": "Frozen status lasts twice as long.\n\n+4 to Ice damage type tag.",
+    "tags": [
+      "Status Upgrade",
+      "Unlockable",
+      "Max 1"
+    ],
+    "filterGroup": "Status Upgrade",
+    "sources": [
+      "Unlockable"
+    ]
+  },
+  {
+    "slug": "icon-of-cinder",
+    "name": "Icon of Cinder",
+    "icon": "icon_magic-fire-skull_LP_5352",
+    "badge": "Unlockable",
+    "subtitle": "Super Status · Max Stack 1 · Weight 10",
+    "summary": "Burning enemies have a chance to explode on every tick, dealing 100% Fire type damage.\n\n+2 to Fire damage type tag.\n\nWhen equipped with Spoil Canister: Doubles the damage type tag bonus gained from both items.",
+    "tags": [
+      "Super Status",
+      "Unlockable",
+      "Max 1"
+    ],
+    "filterGroup": "Super Status",
+    "sources": [
+      "Unlockable"
+    ]
+  },
+  {
+    "slug": "spoil-canister",
+    "name": "Spoil Canister",
+    "icon": "icon_canister-gas_LP_4967",
+    "badge": "Unlockable",
+    "subtitle": "Status Upgrade · Max Stack 1 · Weight 10",
+    "summary": "Burn status lasts twice as long.\n\n+4 to Fire damage type tag.",
+    "tags": [
+      "Status Upgrade",
+      "Unlockable",
+      "Max 1"
+    ],
+    "filterGroup": "Status Upgrade",
+    "sources": [
+      "Unlockable"
+    ]
+  },
+  {
+    "slug": "icon-of-pestilence",
+    "name": "Icon of Pestilence",
+    "icon": "icon_magic-earth-skull_LP_4386",
+    "badge": "Unlockable",
+    "subtitle": "Super Status · Max Stack 1 · Weight 10",
+    "summary": "Toxified enemies can create a cloud of toxic fumes on death.\n\n+2 to Chemical damage type tag.\n\nWhen equipped with Plague's Visage: Doubles the damage type tag bonus gained from both items.",
+    "tags": [
+      "Super Status",
+      "Unlockable",
+      "Max 1"
+    ],
+    "filterGroup": "Super Status",
+    "sources": [
+      "Unlockable"
+    ]
+  },
+  {
+    "slug": "plague-s-visage",
+    "name": "Plague's Visage",
+    "icon": "icon_gas-mask_LP_4787",
+    "badge": "Unlockable",
+    "subtitle": "Status Upgrade · Max Stack 1 · Weight 10",
+    "summary": "Toxified status lasts twice as long.\n\n+4 to Chemical damage type tag.",
+    "tags": [
+      "Status Upgrade",
+      "Unlockable",
+      "Max 1"
+    ],
+    "filterGroup": "Status Upgrade",
+    "sources": [
+      "Unlockable"
+    ]
+  },
+  {
+    "slug": "icon-of-tempest",
+    "name": "Icon of Tempest",
+    "icon": "icon_magic-thunder-skull_LP_4401",
+    "badge": "Unlockable",
+    "subtitle": "Super Status · Max Stack 1 · Weight 10",
+    "summary": "Electrified enemies now have a chance to transfer the effect to nearby enemies.\n\n+2 to Electric damage type tag.\n\nWhen equipped with Jacob's Ladder: Doubles the damage type tag bonus gained from both items.",
+    "tags": [
+      "Super Status",
+      "Unlockable",
+      "Max 1"
+    ],
+    "filterGroup": "Super Status",
+    "sources": [
+      "Unlockable"
+    ]
+  },
+  {
+    "slug": "jacob-s-ladder",
+    "name": "Jacob's Ladder",
+    "icon": "icon_ladder-wood_LP_4908",
+    "badge": "Unlockable",
+    "subtitle": "Status Upgrade · Max Stack 1 · Weight 10",
+    "summary": "Electrified lasts twice as long.\n\n+4 to Electric damage type tag.",
+    "tags": [
+      "Status Upgrade",
+      "Unlockable",
+      "Max 1"
+    ],
+    "filterGroup": "Status Upgrade",
+    "sources": [
+      "Unlockable"
+    ]
+  },
+  {
+    "slug": "slingshot",
+    "name": "Slingshot",
+    "icon": "icon_slingshot_LP_4923",
+    "badge": "Unlockable",
+    "subtitle": "Super Status · Max Stack 1 · Weight 10",
+    "summary": "Attack against Injured enemies have +20% Critical Chance and +30% Critical Damage.\n\n+2 to Kinetic damage type tag.\n\nWhen equipped with Nine Inch Nails: Doubles the damage type tag bonus gained from both items.",
+    "tags": [
+      "Super Status",
+      "Unlockable",
+      "Max 1"
+    ],
+    "filterGroup": "Super Status",
+    "sources": [
+      "Unlockable"
+    ]
+  },
+  {
+    "slug": "nine-inch-nails",
+    "name": "Nine Inch Nails",
+    "icon": "icon_nine-inch-nails_5358",
+    "badge": "Unlockable",
+    "subtitle": "Status Upgrade · Max Stack 1 · Weight 10",
+    "summary": "Injured status lasts twice as long.\n\n+4 to Kinetic damage type tag.",
+    "tags": [
+      "Status Upgrade",
+      "Unlockable",
+      "Max 1"
+    ],
+    "filterGroup": "Status Upgrade",
+    "sources": [
+      "Unlockable"
+    ]
+  },
+  {
+    "slug": "bleeding-edge",
+    "name": "Bleeding Edge",
+    "icon": "icon_bleeding-edge_6047",
+    "badge": "Unlockable",
+    "subtitle": "Super Status · Max Stack 1 · Weight 10",
+    "summary": "Bleeding status ticks twice as fast.\n\n+2 to Slashing damage type tag.\n\nWhen equipped with Bloody Axe: Doubles the damage type tag bonus gained from both items.",
+    "tags": [
+      "Super Status",
+      "Unlockable",
+      "Max 1"
+    ],
+    "filterGroup": "Super Status",
+    "sources": [
+      "Unlockable"
+    ]
+  },
+  {
+    "slug": "bloody-axe",
+    "name": "Bloody Axe",
+    "icon": "icon_axe_LP_5810",
+    "badge": "Unlockable",
+    "subtitle": "Status Upgrade · Max Stack 1 · Weight 10",
+    "summary": "Bleeding status lasts twice as long.\n\n+4 to Slashing damage type tag.",
+    "tags": [
+      "Status Upgrade",
+      "Unlockable",
+      "Max 1"
+    ],
+    "filterGroup": "Status Upgrade",
+    "sources": [
+      "Unlockable"
+    ]
+  },
+  {
+    "slug": "the-bomb",
+    "name": "The Bomb",
+    "icon": "icon_bomb_LP_4280",
+    "badge": "Unlockable",
+    "subtitle": "Status Upgrade · Max Stack 1 · Weight 10",
+    "summary": "Explosions generated with Explosive type damage are +30% bigger.\n\n+4 to Explosive damage type tag.",
+    "tags": [
+      "Status Upgrade",
+      "Unlockable",
+      "Max 1"
+    ],
+    "filterGroup": "Status Upgrade",
+    "sources": [
+      "Unlockable"
+    ]
+  },
+  {
+    "slug": "explosive-surprise",
+    "name": "Explosive Surprise",
+    "icon": "icon_explosive-surprise_4416",
+    "badge": "Unlockable",
+    "subtitle": "Unique Effect · Max Stack 1 · Weight 10",
+    "summary": "Implosion chance is doubled.\n\n+2 to Explosive damage type tag\n\nWhen equipped with The Bomb: Doubles the damage type tag bonus gained from both items.",
+    "tags": [
+      "Unique Effect",
+      "Unlockable",
+      "Max 1"
+    ],
+    "filterGroup": "Unique Effect",
+    "sources": [
+      "Unlockable"
+    ]
+  },
+  {
+    "slug": "silencer",
+    "name": "Silencer",
+    "icon": "Icon_Silencer_3936",
+    "badge": "Unlockable",
+    "subtitle": "Unique Effect · Max Stack 1 · Weight 10",
+    "summary": "Close range weapon effectiveness increased by +50%.\n\nMedium range weapon effectiveness increased by +25%.",
+    "tags": [
+      "Unique Effect",
+      "Unlockable",
+      "Max 1"
+    ],
+    "filterGroup": "Unique Effect",
+    "sources": [
+      "Unlockable"
+    ]
+  },
+  {
+    "slug": "dartboard",
+    "name": "Dartboard",
+    "icon": "Icon_Dartboard_Darts_LP_4375",
+    "badge": "Unlockable",
+    "subtitle": "Unique Effect · Max Stack 1 · Weight 10",
+    "summary": "Long range weapon effectiveness increased by +50%.\n\nMedium range weapon effectiveness increased by +25%.",
+    "tags": [
+      "Unique Effect",
+      "Unlockable",
+      "Max 1"
+    ],
+    "filterGroup": "Unique Effect",
+    "sources": [
+      "Unlockable"
+    ]
+  },
+  {
+    "slug": "warm-ice-cream",
+    "name": "Warm Ice Cream",
+    "icon": "icon_ice-cream-cone_LP_4301",
+    "badge": "Unlockable",
+    "subtitle": "Unique Effect · Max Stack 1 · Weight 10",
+    "summary": "Ice damage now causes\nBurn instead of Freeze.\n\n+2 Ice & Fire damage type tags\n\nWhen equipped with Fire Extinguisher: Ice damage applies both effects.",
+    "tags": [
+      "Unique Effect",
+      "Unlockable",
+      "Max 1"
+    ],
+    "filterGroup": "Unique Effect",
+    "sources": [
+      "Unlockable"
+    ]
+  },
+  {
+    "slug": "fire-extinguisher",
+    "name": "Fire Extinguisher",
+    "icon": "icon_fire-extinguisher_LP_4316",
+    "badge": "Unlockable",
+    "subtitle": "Unique Effect · Max Stack 1 · Weight 10",
+    "summary": "Fire damage now causes\nFreeze instead of Burn.\n\n+2 Fire & Ice damage type tags\n\nWhen equipped with Warm Ice Cream: Fire damage applies both effects.",
+    "tags": [
+      "Unique Effect",
+      "Unlockable",
+      "Max 1"
+    ],
+    "filterGroup": "Unique Effect",
+    "sources": [
+      "Unlockable"
+    ]
+  },
+  {
+    "slug": "biofuel-energy",
+    "name": "Biofuel Energy",
+    "icon": "icon_corn_LP_5688",
+    "badge": "Unlockable",
+    "subtitle": "Unique Effect · Max Stack 1 · Weight 10",
+    "summary": "Chemical damage now causes\nElectrify instead of Toxify.\n\n+2 Chemical & Electric damage type tags\n\nWhen equipped with Battery Leakage: Chemical damage applies both effects.",
+    "tags": [
+      "Unique Effect",
+      "Unlockable",
+      "Max 1"
+    ],
+    "filterGroup": "Unique Effect",
+    "sources": [
+      "Unlockable"
+    ]
+  },
+  {
+    "slug": "battery-leakage",
+    "name": "Battery Leakage",
+    "icon": "icon_battery_LP_4716",
+    "badge": "Unlockable",
+    "subtitle": "Unique Effect · Max Stack 1 · Weight 10",
+    "summary": "Electric damage now causes\nToxify instead of Electrify.\n\n+2 Electric & Chemical damage type tags\n\nWhen equipped with Biofuel Energy: Electric damage applies both effects.",
+    "tags": [
+      "Unique Effect",
+      "Unlockable",
+      "Max 1"
+    ],
+    "filterGroup": "Unique Effect",
+    "sources": [
+      "Unlockable"
+    ]
+  },
+  {
+    "slug": "nail-bat",
+    "name": "Nail Bat",
+    "icon": "icon_baseball-bat-nails_LP_6034",
+    "badge": "Unlockable",
+    "subtitle": "Unique Effect · Max Stack 1 · Weight 10",
+    "summary": "Kinetic damage now causes\nBleed instead of Injured.\n\n+2 Kinetic & Slashing damage type tags\n\nWhen equipped with Expired Sushi: Kinetic damage applies both effects.",
+    "tags": [
+      "Unique Effect",
+      "Unlockable",
+      "Max 1"
+    ],
+    "filterGroup": "Unique Effect",
+    "sources": [
+      "Unlockable"
+    ]
+  },
+  {
+    "slug": "expired-sushi",
+    "name": "Expired Sushi",
+    "icon": "icon_sushi_LP_4853",
+    "badge": "Unlockable",
+    "subtitle": "Unique Effect · Max Stack 1 · Weight 10",
+    "summary": "Slashing damage now causes\nInjured instead of Bleed.\n\n+2 Slashing & Kinetic damage type tags\n\nWhen equipped with Nail Bat: Slashing damage applies both effects.",
+    "tags": [
+      "Unique Effect",
+      "Unlockable",
+      "Max 1"
+    ],
+    "filterGroup": "Unique Effect",
+    "sources": [
+      "Unlockable"
+    ]
+  },
+  {
+    "slug": "toilet-paper",
+    "name": "Toilet Paper",
+    "icon": "icon_toilet-paper_LP_4719",
+    "badge": "Unlockable",
+    "subtitle": "Stat Scaling · Max Stack 1 · Weight 10",
+    "summary": "Every 2 points of Movement Speed over 100, increases Chemical Damage by +1%. \n\n+30 Movement Speed",
+    "tags": [
+      "Stat Scaling",
+      "Unlockable",
+      "Max 1"
+    ],
+    "filterGroup": "Stat Scaling",
+    "sources": [
+      "Unlockable"
+    ]
+  },
+  {
+    "slug": "magical-hat",
+    "name": "Magical Hat",
+    "icon": "icon_magical-hat_5050",
+    "badge": "Unlockable",
+    "subtitle": "Unique Effect · Max Stack 1 · Weight 10",
+    "summary": "+2 Fire, Ice, Electric, Chemical damage type tags.\n\nIf any of above damage types had 4 or more tags at the time of taking this item, it grants them +4 tag instead.",
+    "tags": [
+      "Unique Effect",
+      "Unlockable",
+      "Max 1"
+    ],
+    "filterGroup": "Unique Effect",
+    "sources": [
+      "Unlockable"
+    ]
+  },
+  {
+    "slug": "zugzwang-hypergaster-xd",
+    "name": "Zugzwang Hypergaster XD",
+    "icon": "icon_scifi-wind-turbine-LP_5977",
+    "badge": "Unlockable",
+    "subtitle": "Unique Effect · Max Stack 1 · Weight 10",
+    "summary": "At the time of taking this item, every damage type tag will either: \n\n- Gain +5 points if below 6.\n- Double points if at 6.\n- Lose -2 points if above 6.",
+    "tags": [
+      "Unique Effect",
+      "Unlockable",
+      "Max 1"
+    ],
+    "filterGroup": "Unique Effect",
+    "sources": [
+      "Unlockable"
+    ]
+  },
+  {
+    "slug": "ultra-instinct",
+    "name": "Ultra Instinct",
+    "icon": "icon_fire_4638",
+    "badge": "Unlockable",
+    "subtitle": "Unique Effect · Max Stack 1 · Weight 10",
+    "summary": "If any tag is at or above 30 points, remove all tag points from all other and give that total to the one with 30 points.",
+    "tags": [
+      "Unique Effect",
+      "Unlockable",
+      "Max 1"
+    ],
+    "filterGroup": "Unique Effect",
+    "sources": [
+      "Unlockable"
+    ]
+  },
+  {
+    "slug": "one-for-all",
+    "name": "One For All",
+    "icon": "icon_magic-fire-hand_LP_5926",
+    "badge": "Unlockable",
+    "subtitle": "Unique Effect · Max Stack 1 · Weight 10",
+    "summary": "Total number of all tag points is shared equally among all of the damage type tags.\n\nWhen equipped with Ultra Instinct: Ultra Instinct effect is overridden to instead add +5 to all tags.",
+    "tags": [
+      "Unique Effect",
+      "Unlockable",
+      "Max 1"
+    ],
+    "filterGroup": "Unique Effect",
+    "sources": [
+      "Unlockable"
+    ]
+  },
+  {
+    "slug": "jade-amulet",
+    "name": "Jade Amulet",
+    "icon": "icon_jade-amulet_4049",
+    "badge": "Unlockable",
+    "subtitle": "Stat Scaling · Max Stack 1 · Weight 10",
+    "summary": "Gain a damage percentage bonus equal to the amount of your Luck.",
+    "tags": [
+      "Stat Scaling",
+      "Unlockable",
+      "Max 1"
+    ],
+    "filterGroup": "Stat Scaling",
+    "sources": [
+      "Unlockable"
+    ]
+  },
+  {
+    "slug": "teddy-bear",
+    "name": "Teddy Bear",
+    "icon": "icon_teddy-bear_LP_4513",
+    "badge": "Unlockable",
+    "subtitle": "Unique Effect · Max Stack 1 · Weight 10",
+    "summary": "50% chance that Reroll or Banish will not consume its charge when used.\n\n+10 Luck\n\nWhen equipped with either Rock And Roll or Ban Hammer: Chance is further increased by +20%.",
+    "tags": [
+      "Unique Effect",
+      "Unlockable",
+      "Max 1"
+    ],
+    "filterGroup": "Unique Effect",
+    "sources": [
+      "Unlockable"
+    ]
+  },
+  {
+    "slug": "rock-and-roll",
+    "name": "Rock And Roll",
+    "icon": "icon_bass-guitar_LP_4349",
+    "badge": "Unlockable",
+    "subtitle": "Unique Effect · Max Stack 1 · Weight 10",
+    "summary": "The first Reroll on each power-up selection screen is now guaranteed to be free.\n\n+10 Luck",
+    "tags": [
+      "Unique Effect",
+      "Unlockable",
+      "Max 1"
+    ],
+    "filterGroup": "Unique Effect",
+    "sources": [
+      "Unlockable"
+    ]
+  },
+  {
+    "slug": "ban-hammer",
+    "name": "Ban Hammer",
+    "icon": "icon_hammer_LP_4879",
+    "badge": "Unlockable",
+    "subtitle": "Unique Effect · Max Stack 1 · Weight 10",
+    "summary": "The first Banish on each power-up selection screen is now guaranteed to be free.\n\n+10 Luck",
+    "tags": [
+      "Unique Effect",
+      "Unlockable",
+      "Max 1"
+    ],
+    "filterGroup": "Unique Effect",
+    "sources": [
+      "Unlockable"
+    ]
+  },
+  {
+    "slug": "annoying-trumpet",
+    "name": "Annoying Trumpet",
+    "icon": "icon_trumpet_LP_4120",
+    "badge": "Unlockable",
+    "subtitle": "Triggered Effect · Max Stack 1 · Weight 10",
+    "summary": "When you get hit, creates an explosion dealing at least 500 Explosive type damage, pushing enemies back, and stunning basic enemies.\n\nWhen equipped with Barrel Roll: Doubles the damage of both items.",
+    "tags": [
+      "Triggered Effect",
+      "Unlockable",
+      "Max 1"
+    ],
+    "filterGroup": "Triggered Effect",
+    "sources": [
+      "Unlockable"
+    ]
+  },
+  {
+    "slug": "barrel-roll",
+    "name": "Barrel Roll",
+    "icon": "icon_barrel-roll-explosive_4292",
+    "badge": "Unlockable",
+    "subtitle": "Triggered Effect · Max Stack 1 · Weight 10",
+    "summary": "When you dodge or parry, creates an explosion dealing at least 1,000 Explosion type damage, pushing enemies back, and stunning basic enemies.",
+    "tags": [
+      "Triggered Effect",
+      "Unlockable",
+      "Max 1"
+    ],
+    "filterGroup": "Triggered Effect",
+    "sources": [
+      "Unlockable"
+    ]
+  },
+  {
+    "slug": "great-nade",
+    "name": "Great Nade",
+    "icon": "Icon_GreatNade_4617",
+    "badge": "Unlockable",
+    "subtitle": "Unique Effect · Max Stack 1 · Weight 10",
+    "summary": "Throw a grenade every 10s, dealing at least 1,000 Explosive type damage.\n\nIf the grenade is a ▓▓▓▓ instead, all ▓▓▓▓ damage is +50% higher for 5s.",
+    "tags": [
+      "Unique Effect",
+      "Unlockable",
+      "Max 1"
+    ],
+    "filterGroup": "Unique Effect",
+    "sources": [
+      "Unlockable"
+    ]
+  },
+  {
+    "slug": "suspicious-pendrive",
+    "name": "Suspicious Pendrive",
+    "icon": "icon_usb-flash-stick_LP_4623",
+    "badge": "Unlockable",
+    "subtitle": "Triggered Effect · Max Stack 1 · Weight 10",
+    "summary": "When you open an Item Chest, react to Signals, or collect Samples, creates a huge explosion which kills basic enemies and deals at least 5,000 Explosive type damage to Elite and Boss enemies, pushing them back.",
+    "tags": [
+      "Triggered Effect",
+      "Unlockable",
+      "Max 1"
+    ],
+    "filterGroup": "Triggered Effect",
+    "sources": [
+      "Unlockable"
+    ]
+  },
+  {
+    "slug": "ring-of-power",
+    "name": "Ring Of Power",
+    "icon": "icon_ring-bronze_LP_4770",
+    "badge": "Unlockable",
+    "subtitle": "Triggered Effect · Max Stack 1 · Weight 10",
+    "summary": "Each time you react to an SOS signal, you gain +10% Damage.\n\nThis bonus caps at +40%.",
+    "tags": [
+      "Triggered Effect",
+      "Unlockable",
+      "Max 1"
+    ],
+    "filterGroup": "Triggered Effect",
+    "sources": [
+      "Unlockable"
+    ]
+  },
+  {
+    "slug": "stretcher",
+    "name": "Stretcher",
+    "icon": "icon_stretcher_LP_5727",
+    "badge": "Unlockable",
+    "subtitle": "Unique Effect · Max Stack 1 · Weight 10",
+    "summary": "After 2s of movement, every second passed grants bonus +3/s Health Regeneration/s (Max 5 stacks. Resets on standing still):\n\n+3/s Health Regeneration/s",
+    "tags": [
+      "Unique Effect",
+      "Unlockable",
+      "Max 1"
+    ],
+    "filterGroup": "Unique Effect",
+    "sources": [
+      "Unlockable"
+    ]
+  },
+  {
+    "slug": "camping-set",
+    "name": "Camping Set",
+    "icon": "icon_tent_LP_3903",
+    "badge": "Unlockable",
+    "subtitle": "Unique Effect · Max Stack 1 · Weight 10",
+    "summary": "After 2s of standing still, every second passed grants bonus +15% Damage (Max 5 stacks. Resets on movement).\n\nWhen equipped with Stretcher: Doubles the bonus of both items.",
+    "tags": [
+      "Unique Effect",
+      "Unlockable",
+      "Max 1"
+    ],
+    "filterGroup": "Unique Effect",
+    "sources": [
+      "Unlockable"
+    ]
+  },
+  {
+    "slug": "t-pose-doll",
+    "name": "T-Pose Doll",
+    "icon": "icon_animation-tpose_LP_4045",
+    "badge": "Unlockable",
+    "subtitle": "Unique Effect · Max Stack 1 · Weight 10",
+    "summary": "Each 5s without receiving damage increases your damage by +2%.\n\nMax 25 stacks. Receiving damage resets the stacks.",
+    "tags": [
+      "Unique Effect",
+      "Unlockable",
+      "Max 1"
+    ],
+    "filterGroup": "Unique Effect",
+    "sources": [
+      "Unlockable"
+    ]
+  },
+  {
+    "slug": "vampire-survivor",
+    "name": "Vampire Survivor",
+    "icon": "icon_book_LP_4732",
+    "badge": "Unlockable",
+    "subtitle": "Unique Effect · Max Stack 1 · Weight 10",
+    "summary": "Team leader's attacks have a 10% chance to restore HP equal to 10% of the damage done (max 400). When alone, this health restored value is doubled.\n\nThis effect can happen once every 2s.",
+    "tags": [
+      "Unique Effect",
+      "Unlockable",
+      "Max 1"
+    ],
+    "filterGroup": "Unique Effect",
+    "sources": [
+      "Unlockable"
+    ]
+  },
+  {
+    "slug": "plot-armor",
+    "name": "Plot Armor",
+    "icon": "icon_chest-knight_LP_5360",
+    "badge": "Unlockable",
+    "subtitle": "Unique Effect · Max Stack 1 · Weight 10",
+    "summary": "When you receive a damage instance that would kill you, you will survive with 1 HP instead.\n\nThis effect has a 60s cooldown.",
+    "tags": [
+      "Unique Effect",
+      "Unlockable",
+      "Max 1"
+    ],
+    "filterGroup": "Unique Effect",
+    "sources": [
+      "Unlockable"
+    ]
+  },
+  {
+    "slug": "jewel-of-life",
+    "name": "Jewel of Life",
+    "icon": "icon_jewel-of-life_LP_3944",
+    "badge": "Unlockable",
+    "subtitle": "Unique Effect · Max Stack 1 · Weight 10",
+    "summary": "When your HP reaches 0, revives you with half of your HP, after which it breaks, becoming Jewel of Death.",
+    "tags": [
+      "Unique Effect",
+      "Unlockable",
+      "Max 1"
+    ],
+    "filterGroup": "Unique Effect",
+    "sources": [
+      "Unlockable"
+    ]
+  },
+  {
+    "slug": "jewel-of-death",
+    "name": "Jewel of Death",
+    "icon": "icon_jewel-of-death_LP_5600",
+    "badge": "Unlockable",
+    "subtitle": "Unique Effect · Max Stack 1",
+    "summary": "Halves your Max HP. This item cannot be swapped to a different one.\n\n+44% XP modifier",
+    "tags": [
+      "Unique Effect",
+      "Unlockable",
+      "Max 1"
+    ],
+    "filterGroup": "Unique Effect",
+    "sources": [
+      "Unlockable"
+    ]
+  },
+  {
+    "slug": "crowbar",
+    "name": "Crowbar",
+    "icon": "icon_crowbar_4221",
+    "badge": "Unlocked",
+    "subtitle": "Unique Effect · Max Stack 1 · Weight 10",
+    "summary": "Opening Item Chests, responding to Signals, and collecting Samples are now instantaneous.\n\nDeal 30% more damage while below 50% HP.",
+    "tags": [
+      "Unique Effect",
+      "Default Pool",
+      "Max 1"
+    ],
+    "filterGroup": "Unique Effect",
+    "sources": [
+      "Default Pool"
+    ]
+  },
+  {
+    "slug": "nuclear-fusion",
+    "name": "Nuclear Fusion",
+    "icon": "icon_atomic-sign_LP_5321",
+    "badge": "Unlockable",
+    "subtitle": "Unique Effect · Max Stack 1 · Weight 10",
+    "summary": "When taking this item: Kills all existing enemies and activates a Magnet power-up.\n\nSwapping this item is a free action, granting you additional item choice.",
+    "tags": [
+      "Unique Effect",
+      "Unlockable",
+      "Max 1"
+    ],
+    "filterGroup": "Unique Effect",
+    "sources": [
+      "Unlockable"
+    ]
+  },
+  {
+    "slug": "skip-rope",
+    "name": "Skip Rope",
+    "icon": "icon_rope_LP_6032",
+    "badge": "Unlockable",
+    "subtitle": "Unique Effect · Max Stack 1 · Weight 10",
+    "summary": "Gain points from every use of the Skip function. +1 point for the level-up panel skip, +5 for any other.\n\nEvery 2 points: +1% XP modifier\nEvery 5 points: Military Training Point",
+    "tags": [
+      "Unique Effect",
+      "Unlockable",
+      "Max 1"
+    ],
+    "filterGroup": "Unique Effect",
+    "sources": [
+      "Unlockable"
+    ]
+  },
+  {
+    "slug": "reserve-bench",
+    "name": "Reserve Bench",
+    "icon": "icon_reserve_bench_5935",
+    "badge": "Unlockable",
+    "subtitle": "Unique Effect · Max Stack 1 · Weight 10",
+    "summary": "Gain a level-up for each Skip on Military Training & Item Chests.\n\nRecruiting a Survivor provides one level-up for every 2 minutes that has passed since the last Survivor joined the team.",
+    "tags": [
+      "Unique Effect",
+      "Unlockable",
+      "Max 1"
+    ],
+    "filterGroup": "Unique Effect",
+    "sources": [
+      "Unlockable"
+    ]
+  },
+  {
+    "slug": "modchip",
+    "name": "Modchip",
+    "icon": "icon_printed-circuit_LP_6053",
+    "badge": "Unlockable",
+    "subtitle": "Triggered Effect · Max Stack 1 · Weight 10",
+    "summary": "Hack the system to allow critical hits to give a stacking buff of +0.5% Weapon Cooldown Reduction and +0.2% Weapon Attack Speed for 1s.",
+    "tags": [
+      "Triggered Effect",
+      "Unlockable",
+      "Max 1"
+    ],
+    "filterGroup": "Triggered Effect",
+    "sources": [
+      "Unlockable"
+    ]
+  },
+  {
+    "slug": "gold-medal",
+    "name": "Gold Medal",
+    "icon": "icon_gold-medal_5571",
+    "badge": "Unlockable",
+    "subtitle": "Unique Effect · Max Stack 1 · Weight 10",
+    "summary": "Military Training now\nrequires only 3 points.\n\nXP required to level-up\nincreased by 10%.",
+    "tags": [
+      "Unique Effect",
+      "Unlockable",
+      "Max 1"
+    ],
+    "filterGroup": "Unique Effect",
+    "sources": [
+      "Unlockable"
+    ]
+  },
+  {
+    "slug": "glass-cannon",
+    "name": "Glass Cannon",
+    "icon": "icon_cannon_LP_5860",
+    "badge": "Unlockable",
+    "subtitle": "Unique Effect · Max Stack 1 · Weight 10",
+    "summary": "Doubles your damage\ndone and received.\n\nDecreases your Max HP by 25%",
+    "tags": [
+      "Unique Effect",
+      "Unlockable",
+      "Max 1"
+    ],
+    "filterGroup": "Unique Effect",
+    "sources": [
+      "Unlockable"
+    ]
+  },
+  {
+    "slug": "devil-s-deal",
+    "name": "Devil's Deal",
+    "icon": "icon_coin_skull_5345",
+    "badge": "Unlockable",
+    "subtitle": "Unique Effect · Max Stack 1 · Weight 10",
+    "summary": "Survivor stats are increased by +30%.\n\nEvery 5s: Receive damage equal to 5% of your Max HP. This damage can activate all on-hit effects. Will not activate on low HP.",
+    "tags": [
+      "Unique Effect",
+      "Unlockable",
+      "Max 1"
+    ],
+    "filterGroup": "Unique Effect",
+    "sources": [
+      "Unlockable"
+    ]
+  },
+  {
+    "slug": "life-savings",
+    "name": "Life Savings",
+    "icon": "Icon_Pig_LP_5398",
+    "badge": "Unlockable",
+    "subtitle": "Unique Effect · Max Stack 1 · Weight 10",
+    "summary": "Your max HP is increased by an amount equal to your Survival Level.\n\nReceiving Cash from any source now instead restores HP by the same amount.",
+    "tags": [
+      "Unique Effect",
+      "Unlockable",
+      "Max 1"
+    ],
+    "filterGroup": "Unique Effect",
+    "sources": [
+      "Unlockable"
+    ]
+  },
+  {
+    "slug": "potato",
+    "name": "Potato",
+    "icon": "Item_Potato_5459",
+    "badge": "Unlockable",
+    "subtitle": "Unique Effect · Max Stack 1 · Weight 10",
+    "summary": "▓▓▓▓ have a 100% chance to become ▓▓▓▓ instead.",
+    "tags": [
+      "Unique Effect",
+      "Unlockable",
+      "Max 1"
+    ],
+    "filterGroup": "Unique Effect",
+    "sources": [
+      "Unlockable"
+    ]
+  },
+  {
+    "slug": "easter-egg",
+    "name": "Easter Egg",
+    "icon": "Icon_EasterEgg_4780",
+    "badge": "Unlockable",
+    "subtitle": "Unique Effect · Max Stack 1 · Weight 10",
+    "summary": "When you fill an empty slot with a new item, transforms into a different item.\n\nWhen you swap another item, transforms this one into the item currently on Lockdown.",
+    "tags": [
+      "Unique Effect",
+      "Unlockable",
+      "Max 1"
+    ],
+    "filterGroup": "Unique Effect",
+    "sources": [
+      "Unlockable"
+    ]
+  },
+  {
+    "slug": "black-box",
+    "name": "Black Box",
+    "icon": "icon_BlackBox_4642",
+    "badge": "Unlockable",
+    "subtitle": "Unique Effect · Max Stack 1 · Weight 10",
+    "summary": "Every time you open an Item Chest, you receive a level-up.\n\nSOS Signals grant you Cash.",
+    "tags": [
+      "Unique Effect",
+      "Unlockable",
+      "Max 1"
+    ],
+    "filterGroup": "Unique Effect",
+    "sources": [
+      "Unlockable"
+    ]
+  },
+  {
+    "slug": "jailbroken-phone",
+    "name": "Jailbroken Phone",
+    "icon": "icon_JailbrokenPhone_4332",
+    "badge": "Unlockable",
+    "subtitle": "Unique Effect · Max Stack 1 · Weight 10",
+    "summary": "All taunts are now fears.\n\n+25% Experience Gem Rarity from enemies defeated while Feared.",
+    "tags": [
+      "Unique Effect",
+      "Unlockable",
+      "Max 1"
+    ],
+    "filterGroup": "Unique Effect",
+    "sources": [
+      "Unlockable"
+    ]
+  },
+  {
+    "slug": "ragged-patch",
+    "name": "Ragged Patch",
+    "icon": "icon_RaggedPatch_4354",
+    "badge": "Unlockable",
+    "subtitle": "Unique Effect · Max Stack 1 · Weight 10",
+    "summary": "Increases the spawn rate of Military Training Points by +20%.",
+    "tags": [
+      "Unique Effect",
+      "Unlockable",
+      "Max 1"
+    ],
+    "filterGroup": "Unique Effect",
+    "sources": [
+      "Unlockable"
+    ]
+  },
+  {
+    "slug": "hijacked-signal",
+    "name": "Hijacked Signal",
+    "icon": "icon_HijackedSignal_5180",
+    "badge": "Unlockable",
+    "subtitle": "Unique Effect · Max Stack 1 · Weight 10",
+    "summary": "Every time you Liberate a Survivor, you gain two level-ups instead of one.\n\nItem Chests grant you Cash.",
+    "tags": [
+      "Unique Effect",
+      "Unlockable",
+      "Max 1"
+    ],
+    "filterGroup": "Unique Effect",
+    "sources": [
+      "Unlockable"
+    ]
+  },
+  {
+    "slug": "access-keycard",
+    "name": "Access Keycard",
+    "icon": "icon_AccessKeycard_4821",
+    "badge": "Unlockable",
+    "subtitle": "Unique Effect · Max Stack 1 · Weight 10",
+    "summary": "For each item with the Parca logo in your inventory, you receive:\n+100 max HP, +10 Armor, +10% XP modifier.\n\nMilitary Training Points grant you Cash.",
+    "tags": [
+      "Unique Effect",
+      "Unlockable",
+      "Max 1"
+    ],
+    "filterGroup": "Unique Effect",
+    "sources": [
+      "Unlockable"
+    ]
+  }
+]

@@ -1,0 +1,875 @@
+[
+  {
+    "slug": "crossbow",
+    "name": "Crossbow",
+    "icon": "UI_Upgrade_Icon_Subicon_Ranger_Weapon_Cr_5372",
+    "badge": "Starter",
+    "subtitle": "Ranger · Starter · Max Lv.4",
+    "summary": "Ranger's preferred weapon. Fires single, powerful bolts that apply Marked status. Animal attacks on Marked targets deal bonus damage in larger area",
+    "tags": [
+      "Ranger",
+      "Starter",
+      "Kinetic"
+    ],
+    "filterGroup": "Ranger",
+    "sources": [
+      "Kinetic"
+    ],
+    "actionHref": "/games/yet-another-zombie-survivors/wiki/skill-tree?group=Ranger",
+    "actionLabel": "Ranger Skill Tree"
+  },
+  {
+    "slug": "pistol",
+    "name": "Pistol",
+    "icon": "UI_Upgrade_Icon_Subicon_Swat_Weapon_Pist_5210",
+    "badge": "Starter",
+    "subtitle": "SWAT · Starter · Max Lv.4",
+    "summary": "He was always there for you, even when the world ended. Most effective at close range",
+    "tags": [
+      "SWAT",
+      "Starter",
+      "Kinetic"
+    ],
+    "filterGroup": "SWAT",
+    "sources": [
+      "Kinetic"
+    ],
+    "actionHref": "/games/yet-another-zombie-survivors/wiki/skill-tree?group=SWAT",
+    "actionLabel": "SWAT Skill Tree"
+  },
+  {
+    "slug": "repeater-crossbow",
+    "name": "Repeater Crossbow",
+    "icon": "UI_Upgrade_Icon_Subicon_Ranger_Weapon_Cr_5637",
+    "badge": "Tier 1",
+    "subtitle": "Ranger · Tier 1 · Max Lv.4",
+    "summary": "Rapidly fires multiple bolts in succession, switching targets when possible. Marks more targets but loses a bit of damage potential on long range Upgrades from: Crossbow.",
+    "tags": [
+      "Ranger",
+      "Tier 1",
+      "Kinetic"
+    ],
+    "filterGroup": "Ranger",
+    "sources": [
+      "Kinetic"
+    ],
+    "actionHref": "/games/yet-another-zombie-survivors/wiki/skill-tree?group=Ranger",
+    "actionLabel": "Ranger Skill Tree"
+  },
+  {
+    "slug": "smg",
+    "name": "SMG",
+    "icon": "UI_Upgrade_Icon_Subicon_Swat_Weapon_Smg_4544",
+    "badge": "Tier 1",
+    "subtitle": "SWAT · Tier 1 · Max Lv.4",
+    "summary": "Spray & pray the zombies with your trusty submachine gun Upgrades from: Pistol.",
+    "tags": [
+      "SWAT",
+      "Tier 1",
+      "Kinetic"
+    ],
+    "filterGroup": "SWAT",
+    "sources": [
+      "Kinetic"
+    ],
+    "actionHref": "/games/yet-another-zombie-survivors/wiki/skill-tree?group=SWAT",
+    "actionLabel": "SWAT Skill Tree"
+  },
+  {
+    "slug": "barber",
+    "name": "Barber",
+    "icon": "UI_Upgrade_Icon_Subicon_Ranger_Weapon_Cr_4717",
+    "badge": "Tier 2",
+    "subtitle": "Ranger · Tier 2 · Max Lv.4",
+    "summary": "Fires two bolts in a cone with barbed wire stretched between them. The wire slashes and marks hit targets and deals bonus damage at close range Upgrades from: Repeater Crossbow.",
+    "tags": [
+      "Ranger",
+      "Tier 2",
+      "Slashing"
+    ],
+    "filterGroup": "Ranger",
+    "sources": [
+      "Slashing"
+    ],
+    "actionHref": "/games/yet-another-zombie-survivors/wiki/skill-tree?group=Ranger",
+    "actionLabel": "Ranger Skill Tree"
+  },
+  {
+    "slug": "assault-rifle",
+    "name": "Assault Rifle",
+    "icon": "UI_Upgrade_Icon_Subicon_Swat_Weapon_Assa_5736",
+    "badge": "Tier 2",
+    "subtitle": "SWAT · Tier 2 · Max Lv.4",
+    "summary": "Plow through the horde with this proven and effective tool Upgrades from: SMG.",
+    "tags": [
+      "SWAT",
+      "Tier 2",
+      "Kinetic"
+    ],
+    "filterGroup": "SWAT",
+    "sources": [
+      "Kinetic"
+    ],
+    "actionHref": "/games/yet-another-zombie-survivors/wiki/skill-tree?group=SWAT",
+    "actionLabel": "SWAT Skill Tree"
+  },
+  {
+    "slug": "shockspike",
+    "name": "Shockspike",
+    "icon": "UI_Upgrade_Icon_Subicon_Ranger_Weapon_Cr_4106",
+    "badge": "Tier 2",
+    "subtitle": "Ranger · Tier 2 · Max Lv.4",
+    "summary": "Fires single bolts of lightning that stick to enemies, causing electric discharges and marking their targets. Inflicts bonus damage at long range Upgrades from: Repeater Crossbow.",
+    "tags": [
+      "Ranger",
+      "Tier 2",
+      "Electric",
+      "Kinetic"
+    ],
+    "filterGroup": "Ranger",
+    "sources": [
+      "Electric",
+      "Kinetic"
+    ],
+    "actionHref": "/games/yet-another-zombie-survivors/wiki/skill-tree?group=Ranger",
+    "actionLabel": "Ranger Skill Tree"
+  },
+  {
+    "slug": "sniper-rifle",
+    "name": "Sniper Rifle",
+    "icon": "UI_Upgrade_Icon_Subicon_Swat_Weapon_Snip_3898",
+    "badge": "Tier 2",
+    "subtitle": "SWAT · Tier 2 · Max Lv.4",
+    "summary": "Eliminate key targets with powerful, horde-piercing shots. Bonus damage at long distance Upgrades from: SMG.",
+    "tags": [
+      "SWAT",
+      "Tier 2",
+      "Kinetic"
+    ],
+    "filterGroup": "SWAT",
+    "sources": [
+      "Kinetic"
+    ],
+    "actionHref": "/games/yet-another-zombie-survivors/wiki/skill-tree?group=SWAT",
+    "actionLabel": "SWAT Skill Tree"
+  },
+  {
+    "slug": "flarebolt",
+    "name": "Flarebolt",
+    "icon": "UI_Upgrade_Icon_Subicon_Ranger_Weapon_Cr_4445",
+    "badge": "Tier 2",
+    "subtitle": "Ranger · Tier 2 · Max Lv.4",
+    "summary": "Ignites the Repeater Crossbow bolts, increasing their efficiency even further. Its projectiles penetrate, mark, and can burn multiple targets at a time Upgrades from: Repeater Crossbow.",
+    "tags": [
+      "Ranger",
+      "Tier 2",
+      "Fire",
+      "Kinetic"
+    ],
+    "filterGroup": "Ranger",
+    "sources": [
+      "Fire",
+      "Kinetic"
+    ],
+    "actionHref": "/games/yet-another-zombie-survivors/wiki/skill-tree?group=Ranger",
+    "actionLabel": "Ranger Skill Tree"
+  },
+  {
+    "slug": "grenade-launcher",
+    "name": "Grenade Launcher",
+    "icon": "UI_Upgrade_Icon_Subicon_Swat_Weapon_Gren_5378",
+    "badge": "Tier 2",
+    "subtitle": "SWAT · Tier 2 · Max Lv.4",
+    "summary": "Sometimes you get bored firing small projectiles, so you switch to large and exploding ones instead Upgrades from: SMG.",
+    "tags": [
+      "SWAT",
+      "Tier 2",
+      "Explosive"
+    ],
+    "filterGroup": "SWAT",
+    "sources": [
+      "Explosive"
+    ],
+    "actionHref": "/games/yet-another-zombie-survivors/wiki/skill-tree?group=SWAT",
+    "actionLabel": "SWAT Skill Tree"
+  },
+  {
+    "slug": "shotgun",
+    "name": "Shotgun",
+    "icon": "UI_Upgrade_Icon_Subicon_Tank_Weapon_Shot_4835",
+    "badge": "Starter",
+    "subtitle": "Tank · Starter · Max Lv.4",
+    "summary": "Some call it slow, you call it methodical. Best at close to medium range",
+    "tags": [
+      "Tank",
+      "Starter",
+      "Kinetic"
+    ],
+    "filterGroup": "Tank",
+    "sources": [
+      "Kinetic"
+    ],
+    "actionHref": "/games/yet-another-zombie-survivors/wiki/skill-tree?group=Tank",
+    "actionLabel": "Tank Skill Tree"
+  },
+  {
+    "slug": "pump-action-shotgun",
+    "name": "Pump-Action Shotgun",
+    "icon": "UI_Upgrade_Icon_Subicon_Tank_Weapon_Doub_4882",
+    "badge": "Tier 1",
+    "subtitle": "Tank · Tier 1 · Max Lv.4",
+    "summary": "Fire powerful buckshots as the barrel glows hot Upgrades from: Shotgun.",
+    "tags": [
+      "Tank",
+      "Tier 1",
+      "Kinetic"
+    ],
+    "filterGroup": "Tank",
+    "sources": [
+      "Kinetic"
+    ],
+    "actionHref": "/games/yet-another-zombie-survivors/wiki/skill-tree?group=Tank",
+    "actionLabel": "Tank Skill Tree"
+  },
+  {
+    "slug": "minigun",
+    "name": "Minigun",
+    "icon": "UI_Upgrade_Icon_Subicon_Tank_Weapon_Mini_4000",
+    "badge": "Tier 2",
+    "subtitle": "Tank · Tier 2 · Max Lv.4",
+    "summary": "Mini by the Tank's standards, but not to your enemies. Damage falls off with distance. Upgrades from: Pump-Action Shotgun.",
+    "tags": [
+      "Tank",
+      "Tier 2",
+      "Kinetic"
+    ],
+    "filterGroup": "Tank",
+    "sources": [
+      "Kinetic"
+    ],
+    "actionHref": "/games/yet-another-zombie-survivors/wiki/skill-tree?group=Tank",
+    "actionLabel": "Tank Skill Tree"
+  },
+  {
+    "slug": "rocket-launcher",
+    "name": "Rocket Launcher",
+    "icon": "UI_Upgrade_Icon_Subicon_Tank_Weapon_Rock_4752",
+    "badge": "Tier 2",
+    "subtitle": "Tank · Tier 2 · Max Lv.4",
+    "summary": "Send the horde to the moon, in pieces Upgrades from: Pump-Action Shotgun.",
+    "tags": [
+      "Tank",
+      "Tier 2",
+      "Explosive"
+    ],
+    "filterGroup": "Tank",
+    "sources": [
+      "Explosive"
+    ],
+    "actionHref": "/games/yet-another-zombie-survivors/wiki/skill-tree?group=Tank",
+    "actionLabel": "Tank Skill Tree"
+  },
+  {
+    "slug": "super-shotgun",
+    "name": "Super Shotgun",
+    "icon": "UI_Upgrade_Icon_Subicon_Tank_Weapon_Supe_5357",
+    "badge": "Tier 2",
+    "subtitle": "Tank · Tier 2 · Max Lv.4",
+    "summary": "Low accuracy is not an issue if no blind spots exist in your shooting area Upgrades from: Pump-Action Shotgun.",
+    "tags": [
+      "Tank",
+      "Tier 2",
+      "Kinetic"
+    ],
+    "filterGroup": "Tank",
+    "sources": [
+      "Kinetic"
+    ],
+    "actionHref": "/games/yet-another-zombie-survivors/wiki/skill-tree?group=Tank",
+    "actionLabel": "Tank Skill Tree"
+  },
+  {
+    "slug": "taser",
+    "name": "Taser",
+    "icon": "UI_Upgrade_Icon_Subicon_Engineer_Weapon__4110",
+    "badge": "Starter",
+    "subtitle": "Engineer · Starter · Max Lv.4",
+    "summary": "Self-defence tool, tweaked to \"cure\" the undead bane. Bonus damage up close",
+    "tags": [
+      "Engineer",
+      "Starter",
+      "Electric"
+    ],
+    "filterGroup": "Engineer",
+    "sources": [
+      "Electric"
+    ],
+    "actionHref": "/games/yet-another-zombie-survivors/wiki/skill-tree?group=Engineer",
+    "actionLabel": "Engineer Skill Tree"
+  },
+  {
+    "slug": "tesla",
+    "name": "Tesla",
+    "icon": "UI_Upgrade_Icon_Subicon_Engineer_Weapon__5761",
+    "badge": "Tier 1",
+    "subtitle": "Engineer · Tier 1 · Max Lv.4",
+    "summary": "Supply electricity to the needy by using zombies as power relays Upgrades from: Taser.",
+    "tags": [
+      "Engineer",
+      "Tier 1",
+      "Electric"
+    ],
+    "filterGroup": "Engineer",
+    "sources": [
+      "Electric"
+    ],
+    "actionHref": "/games/yet-another-zombie-survivors/wiki/skill-tree?group=Engineer",
+    "actionLabel": "Engineer Skill Tree"
+  },
+  {
+    "slug": "laser",
+    "name": "Laser",
+    "icon": "UI_Upgrade_Icon_Subicon_Engineer_Weapon__4448",
+    "badge": "Tier 2",
+    "subtitle": "Engineer · Tier 2 · Max Lv.4",
+    "summary": "Think of a laser presentation pointer, but a thousand times deadlier Upgrades from: Tesla.",
+    "tags": [
+      "Engineer",
+      "Tier 2",
+      "Electric"
+    ],
+    "filterGroup": "Engineer",
+    "sources": [
+      "Electric"
+    ],
+    "actionHref": "/games/yet-another-zombie-survivors/wiki/skill-tree?group=Engineer",
+    "actionLabel": "Engineer Skill Tree"
+  },
+  {
+    "slug": "blaster",
+    "name": "Blaster",
+    "icon": "UI_Upgrade_Icon_Subicon_Engineer_Weapon__4285",
+    "badge": "Tier 2",
+    "subtitle": "Engineer · Tier 2 · Max Lv.4",
+    "summary": "Launch spheres of raw energy that implode on impact, dealing more damage the further they travel Upgrades from: Tesla.",
+    "tags": [
+      "Engineer",
+      "Tier 2",
+      "Electric"
+    ],
+    "filterGroup": "Engineer",
+    "sources": [
+      "Electric"
+    ],
+    "actionHref": "/games/yet-another-zombie-survivors/wiki/skill-tree?group=Engineer",
+    "actionLabel": "Engineer Skill Tree"
+  },
+  {
+    "slug": "plasma",
+    "name": "Plasma",
+    "icon": "UI_Upgrade_Icon_Subicon_Engineer_Weapon__4609",
+    "badge": "Tier 2",
+    "subtitle": "Engineer · Tier 2 · Max Lv.4",
+    "summary": "Tesla may have been a genius engineer, but it is the Engineer's Plasma that really makes all the zombie brains fry to ashes Upgrades from: Tesla.",
+    "tags": [
+      "Engineer",
+      "Tier 2",
+      "Electric"
+    ],
+    "filterGroup": "Engineer",
+    "sources": [
+      "Electric"
+    ],
+    "actionHref": "/games/yet-another-zombie-survivors/wiki/skill-tree?group=Engineer",
+    "actionLabel": "Engineer Skill Tree"
+  },
+  {
+    "slug": "bow",
+    "name": "Bow",
+    "icon": "UI_Upgrade_Icon_Subicon_Huntress_Weapon__5132",
+    "badge": "Starter",
+    "subtitle": "Huntress · Starter · Max Lv.4",
+    "summary": "Huntress's preferred weapon. Classic yet deadly in good hands",
+    "tags": [
+      "Huntress",
+      "Starter",
+      "Kinetic"
+    ],
+    "filterGroup": "Huntress",
+    "sources": [
+      "Kinetic"
+    ],
+    "actionHref": "/games/yet-another-zombie-survivors/wiki/skill-tree?group=Huntress",
+    "actionLabel": "Huntress Skill Tree"
+  },
+  {
+    "slug": "multishot",
+    "name": "Multishot",
+    "icon": "UI_Upgrade_Icon_Subicon_Huntress_Weapon__5163",
+    "badge": "Tier 1",
+    "subtitle": "Huntress · Tier 1 · Max Lv.4",
+    "summary": "In case firing one arrow at a time wasn't enough Upgrades from: Bow.",
+    "tags": [
+      "Huntress",
+      "Tier 1",
+      "Kinetic"
+    ],
+    "filterGroup": "Huntress",
+    "sources": [
+      "Kinetic"
+    ],
+    "actionHref": "/games/yet-another-zombie-survivors/wiki/skill-tree?group=Huntress",
+    "actionLabel": "Huntress Skill Tree"
+  },
+  {
+    "slug": "freezing-arrows",
+    "name": "Freezing Arrows",
+    "icon": "UI_Upgrade_Icon_Subicon_Huntress_Weapon__5830",
+    "badge": "Tier 2",
+    "subtitle": "Huntress · Tier 2 · Max Lv.4",
+    "summary": "Huntress dips arrows in cryogenic chemicals before shooting Upgrades from: Multishot.",
+    "tags": [
+      "Huntress",
+      "Tier 2",
+      "Ice",
+      "Kinetic"
+    ],
+    "filterGroup": "Huntress",
+    "sources": [
+      "Ice",
+      "Kinetic"
+    ],
+    "actionHref": "/games/yet-another-zombie-survivors/wiki/skill-tree?group=Huntress",
+    "actionLabel": "Huntress Skill Tree"
+  },
+  {
+    "slug": "explosive-arrows",
+    "name": "Explosive Arrows",
+    "icon": "UI_Upgrade_Icon_Subicon_Huntress_Weapon__4857",
+    "badge": "Tier 2",
+    "subtitle": "Huntress · Tier 2 · Max Lv.4",
+    "summary": "Your bow shoots arrows equipped with proximity sensor bombs Upgrades from: Multishot.",
+    "tags": [
+      "Huntress",
+      "Tier 2",
+      "Explosive",
+      "Kinetic"
+    ],
+    "filterGroup": "Huntress",
+    "sources": [
+      "Explosive",
+      "Kinetic"
+    ],
+    "actionHref": "/games/yet-another-zombie-survivors/wiki/skill-tree?group=Huntress",
+    "actionLabel": "Huntress Skill Tree"
+  },
+  {
+    "slug": "toxic-arrows",
+    "name": "Toxic Arrows",
+    "icon": "UI_Upgrade_Icon_Subicon_Huntress_Weapon__4134",
+    "badge": "Tier 2",
+    "subtitle": "Huntress · Tier 2 · Max Lv.4",
+    "summary": "Huntress dips arrows in paralysing poison before firing them Upgrades from: Multishot.",
+    "tags": [
+      "Huntress",
+      "Tier 2",
+      "Chemical",
+      "Kinetic"
+    ],
+    "filterGroup": "Huntress",
+    "sources": [
+      "Chemical",
+      "Kinetic"
+    ],
+    "actionHref": "/games/yet-another-zombie-survivors/wiki/skill-tree?group=Huntress",
+    "actionLabel": "Huntress Skill Tree"
+  },
+  {
+    "slug": "handgun",
+    "name": "Handgun",
+    "icon": "UI_Upgrade_Icon_Subicon_Medic_Weapon_Han_4298",
+    "badge": "Starter",
+    "subtitle": "Medic · Starter · Max Lv.4",
+    "summary": "A small sidearm kept in case of emergencies such as zombie pandemics",
+    "tags": [
+      "Medic",
+      "Starter",
+      "Kinetic"
+    ],
+    "filterGroup": "Medic",
+    "sources": [
+      "Kinetic"
+    ],
+    "actionHref": "/games/yet-another-zombie-survivors/wiki/skill-tree?group=Medic",
+    "actionLabel": "Medic Skill Tree"
+  },
+  {
+    "slug": "syringe-gun",
+    "name": "Syringe Gun",
+    "icon": "UI_Upgrade_Icon_Subicon_Medic_Weapon_Syr_5986",
+    "badge": "Tier 1",
+    "subtitle": "Medic · Tier 1 · Max Lv.4",
+    "summary": "Vaccinate the ones that didn't get the vaccine in time. Bonus damage for direct injection Upgrades from: Handgun.",
+    "tags": [
+      "Medic",
+      "Tier 1",
+      "Chemical"
+    ],
+    "filterGroup": "Medic",
+    "sources": [
+      "Chemical"
+    ],
+    "actionHref": "/games/yet-another-zombie-survivors/wiki/skill-tree?group=Medic",
+    "actionLabel": "Medic Skill Tree"
+  },
+  {
+    "slug": "antidote-flasks",
+    "name": "Antidote Flasks",
+    "icon": "UI_Upgrade_Icon_Subicon_Medic_Weapon_Ant_4461",
+    "badge": "Tier 2",
+    "subtitle": "Medic · Tier 2 · Max Lv.4",
+    "summary": "Throw a bottle of antidotal fluids to put an end to the zombie's suffering. Bonus damage the closer it shatters Upgrades from: Syringe Gun.",
+    "tags": [
+      "Medic",
+      "Tier 2",
+      "Chemical"
+    ],
+    "filterGroup": "Medic",
+    "sources": [
+      "Chemical"
+    ],
+    "actionHref": "/games/yet-another-zombie-survivors/wiki/skill-tree?group=Medic",
+    "actionLabel": "Medic Skill Tree"
+  },
+  {
+    "slug": "freezing-flasks",
+    "name": "Freezing Flasks",
+    "icon": "UI_Upgrade_Icon_Subicon_Medic_Weapon_Fro_5709",
+    "badge": "Tier 2",
+    "subtitle": "Medic · Tier 2 · Max Lv.4",
+    "summary": "Ease their pain indefinitely with liquid nitrogen filled vessels. Bonus damage the closer it shatters Upgrades from: Syringe Gun.",
+    "tags": [
+      "Medic",
+      "Tier 2",
+      "Ice"
+    ],
+    "filterGroup": "Medic",
+    "sources": [
+      "Ice"
+    ],
+    "actionHref": "/games/yet-another-zombie-survivors/wiki/skill-tree?group=Medic",
+    "actionLabel": "Medic Skill Tree"
+  },
+  {
+    "slug": "syringer",
+    "name": "Syringer",
+    "icon": "UI_Upgrade_Icon_Subicon_Medic_Weapon_Syr_6002",
+    "badge": "Tier 2",
+    "subtitle": "Medic · Tier 2 · Max Lv.4",
+    "summary": "The best tool in your arsenal against the most troublesome patients in your care Upgrades from: Syringe Gun.",
+    "tags": [
+      "Medic",
+      "Tier 2",
+      "Chemical"
+    ],
+    "filterGroup": "Medic",
+    "sources": [
+      "Chemical"
+    ],
+    "actionHref": "/games/yet-another-zombie-survivors/wiki/skill-tree?group=Medic",
+    "actionLabel": "Medic Skill Tree"
+  },
+  {
+    "slug": "katana",
+    "name": "Katana",
+    "icon": "UI_Upgrade_Icon_Subicon_Ghost_Weapon_Sin_5058",
+    "badge": "Starter",
+    "subtitle": "Ghost · Starter · Max Lv.4",
+    "summary": "A deadly melee weapon in the hands of an even deadlier warrior",
+    "tags": [
+      "Ghost",
+      "Starter",
+      "Slashing"
+    ],
+    "filterGroup": "Ghost",
+    "sources": [
+      "Slashing"
+    ],
+    "actionHref": "/games/yet-another-zombie-survivors/wiki/skill-tree?group=Ghost",
+    "actionLabel": "Ghost Skill Tree"
+  },
+  {
+    "slug": "katana-splash",
+    "name": "Katana Splash",
+    "icon": "UI_Upgrade_Icon_Subicon_Ghost_Weapon_Spl_5561",
+    "badge": "Tier 1",
+    "subtitle": "Ghost · Tier 1 · Max Lv.4",
+    "summary": "In the words of the wise Sensei: A wide sword cuts wide Upgrades from: Katana.",
+    "tags": [
+      "Ghost",
+      "Tier 1",
+      "Slashing"
+    ],
+    "filterGroup": "Ghost",
+    "sources": [
+      "Slashing"
+    ],
+    "actionHref": "/games/yet-another-zombie-survivors/wiki/skill-tree?group=Ghost",
+    "actionLabel": "Ghost Skill Tree"
+  },
+  {
+    "slug": "thousand-cuts",
+    "name": "Thousand Cuts",
+    "icon": "UI_Upgrade_Icon_Subicon_Ghost_Weapon_Mul_4573",
+    "badge": "Tier 2",
+    "subtitle": "Ghost · Tier 2 · Max Lv.4",
+    "summary": "Enter a state in which your cuts are unpredictable but blinding fast Upgrades from: Katana Splash.",
+    "tags": [
+      "Ghost",
+      "Tier 2",
+      "Slashing"
+    ],
+    "filterGroup": "Ghost",
+    "sources": [
+      "Slashing"
+    ],
+    "actionHref": "/games/yet-another-zombie-survivors/wiki/skill-tree?group=Ghost",
+    "actionLabel": "Ghost Skill Tree"
+  },
+  {
+    "slug": "windcutter",
+    "name": "Windcutter",
+    "icon": "UI_Upgrade_Icon_Subicon_Ghost_Weapon_Hur_4122",
+    "badge": "Tier 2",
+    "subtitle": "Ghost · Tier 2 · Max Lv.4",
+    "summary": "Condense the surrounding air to launch razor sharp projectiles that deal higher damage the further it travels Upgrades from: Katana Splash.",
+    "tags": [
+      "Ghost",
+      "Tier 2",
+      "Slashing"
+    ],
+    "filterGroup": "Ghost",
+    "sources": [
+      "Slashing"
+    ],
+    "actionHref": "/games/yet-another-zombie-survivors/wiki/skill-tree?group=Ghost",
+    "actionLabel": "Ghost Skill Tree"
+  },
+  {
+    "slug": "soul-reaper",
+    "name": "Soul Reaper",
+    "icon": "UI_Upgrade_Icon_Subicon_Ghost_Weapon_Kat_4407",
+    "badge": "Tier 2",
+    "subtitle": "Ghost · Tier 2 · Max Lv.4",
+    "summary": "Strike deadly on a single enemy, either freezing their still-living flesh or causing their soul to explode violently as it leaves their body Upgrades from: Katana Splash.",
+    "tags": [
+      "Ghost",
+      "Tier 2",
+      "Slashing",
+      "Ice"
+    ],
+    "filterGroup": "Ghost",
+    "sources": [
+      "Slashing",
+      "Ice"
+    ],
+    "actionHref": "/games/yet-another-zombie-survivors/wiki/skill-tree?group=Ghost",
+    "actionLabel": "Ghost Skill Tree"
+  },
+  {
+    "slug": "fireaxe",
+    "name": "Fireaxe",
+    "icon": "UI_Upgrade_Icon_Subicon_Pyro_Weapon_Fire_5640",
+    "badge": "Starter",
+    "subtitle": "Pyro · Starter · Max Lv.4",
+    "summary": "Swing a heavy firefighter's axe in a circular area around you, dealing heavy melee damage. Bonus damage when hitting with blade",
+    "tags": [
+      "Pyro",
+      "Starter",
+      "Slashing"
+    ],
+    "filterGroup": "Pyro",
+    "sources": [
+      "Slashing"
+    ],
+    "actionHref": "/games/yet-another-zombie-survivors/wiki/skill-tree?group=Pyro",
+    "actionLabel": "Pyro Skill Tree"
+  },
+  {
+    "slug": "blowtorch",
+    "name": "Blowtorch",
+    "icon": "UI_Upgrade_Icon_Subicon_Pyro_Weapon_Blow_5226",
+    "badge": "Tier 1",
+    "subtitle": "Pyro · Tier 1 · Max Lv.4",
+    "summary": "A fun little tool for melting metal objects and, in the event of an apocalypse, zombie flesh. Bonus damage at closer distances Upgrades from: Fireaxe.",
+    "tags": [
+      "Pyro",
+      "Tier 1",
+      "Fire"
+    ],
+    "filterGroup": "Pyro",
+    "sources": [
+      "Fire"
+    ],
+    "actionHref": "/games/yet-another-zombie-survivors/wiki/skill-tree?group=Pyro",
+    "actionLabel": "Pyro Skill Tree"
+  },
+  {
+    "slug": "flamethrower",
+    "name": "Flamethrower",
+    "icon": "UI_Upgrade_Icon_Subicon_Engineer_Weapon__5288",
+    "badge": "Tier 2",
+    "subtitle": "Pyro · Tier 2 · Max Lv.4",
+    "summary": "A weapon of infernal mass destruction, and Pyro's best friend to boot. Bonus damage at medium range Upgrades from: Blowtorch.",
+    "tags": [
+      "Pyro",
+      "Tier 2",
+      "Fire"
+    ],
+    "filterGroup": "Pyro",
+    "sources": [
+      "Fire"
+    ],
+    "actionHref": "/games/yet-another-zombie-survivors/wiki/skill-tree?group=Pyro",
+    "actionLabel": "Pyro Skill Tree"
+  },
+  {
+    "slug": "infernax",
+    "name": "Infernax",
+    "icon": "UI_Upgrade_Icon_Subicon_Pyro_Weapon_Infe_5001",
+    "badge": "Tier 2",
+    "subtitle": "Pyro · Tier 2 · Max Lv.4",
+    "summary": "A powerful melee weapon imbued with hellish flames that slashes enemies in a huge, circular area on every swing Upgrades from: Blowtorch.",
+    "tags": [
+      "Pyro",
+      "Tier 2",
+      "Slashing",
+      "Fire"
+    ],
+    "filterGroup": "Pyro",
+    "sources": [
+      "Slashing",
+      "Fire"
+    ],
+    "actionHref": "/games/yet-another-zombie-survivors/wiki/skill-tree?group=Pyro",
+    "actionLabel": "Pyro Skill Tree"
+  },
+  {
+    "slug": "axerangs",
+    "name": "Axerangs",
+    "icon": "UI_Upgrade_Icon_Subicon_Pyro_Weapon_AxeT_4436",
+    "badge": "Tier 2",
+    "subtitle": "Pyro · Tier 2 · Max Lv.4",
+    "summary": "Throw one flaming hatchet after another, which will return after a while, slashing and burning zombies the further it travels Upgrades from: Blowtorch.",
+    "tags": [
+      "Pyro",
+      "Tier 2",
+      "Slashing",
+      "Fire"
+    ],
+    "filterGroup": "Pyro",
+    "sources": [
+      "Slashing",
+      "Fire"
+    ],
+    "actionHref": "/games/yet-another-zombie-survivors/wiki/skill-tree?group=Pyro",
+    "actionLabel": "Pyro Skill Tree"
+  },
+  {
+    "slug": "trusty-spanner",
+    "name": "Trusty Spanner",
+    "icon": "UI_Upgrade_Icon_Subicon_Mechanic_Weapon__5601",
+    "badge": "Starter",
+    "subtitle": "Mechanic · Starter · Max Lv.4",
+    "summary": "Mechanic's best friend. Works in close combat and as a long-range weapon. Bonus damage the further the Mechanic is when it hits",
+    "tags": [
+      "Mechanic",
+      "Starter",
+      "Kinetic"
+    ],
+    "filterGroup": "Mechanic",
+    "sources": [
+      "Kinetic"
+    ],
+    "actionHref": "/games/yet-another-zombie-survivors/wiki/skill-tree?group=Mechanic",
+    "actionLabel": "Mechanic Skill Tree"
+  },
+  {
+    "slug": "lancer",
+    "name": "Lancer",
+    "icon": "UI_Upgrade_Icon_Subicon_Mechanic_Weapon__5230",
+    "badge": "Tier 1",
+    "subtitle": "Mechanic · Tier 1 · Max Lv.4",
+    "summary": "Deadly invention which either cuts enemies up close or shoots them down at a distance Upgrades from: Trusty Spanner.",
+    "tags": [
+      "Mechanic",
+      "Tier 1",
+      "Kinetic",
+      "Slashing"
+    ],
+    "filterGroup": "Mechanic",
+    "sources": [
+      "Kinetic",
+      "Slashing"
+    ],
+    "actionHref": "/games/yet-another-zombie-survivors/wiki/skill-tree?group=Mechanic",
+    "actionLabel": "Mechanic Skill Tree"
+  },
+  {
+    "slug": "chainsaw",
+    "name": "Chainsaw",
+    "icon": "UI_Upgrade_Icon_Subicon_Mechanic_Weapon__4174",
+    "badge": "Tier 2",
+    "subtitle": "Mechanic · Tier 2 · Max Lv.4",
+    "summary": "Rip and tear. Bonus damage at direct range Upgrades from: Lancer.",
+    "tags": [
+      "Mechanic",
+      "Tier 2",
+      "Slashing"
+    ],
+    "filterGroup": "Mechanic",
+    "sources": [
+      "Slashing"
+    ],
+    "actionHref": "/games/yet-another-zombie-survivors/wiki/skill-tree?group=Mechanic",
+    "actionLabel": "Mechanic Skill Tree"
+  },
+  {
+    "slug": "nitro-gun",
+    "name": "Nitro-Gun",
+    "icon": "UI_Upgrade_Icon_Subicon_Mechanic_Weapon__4081",
+    "badge": "Tier 2",
+    "subtitle": "Mechanic · Tier 2 · Max Lv.4",
+    "summary": "Fires a lightweight grenade filled to the brim with rapidly expanding liquid nitrogen Upgrades from: Lancer.",
+    "tags": [
+      "Mechanic",
+      "Tier 2",
+      "Ice"
+    ],
+    "filterGroup": "Mechanic",
+    "sources": [
+      "Ice"
+    ],
+    "actionHref": "/games/yet-another-zombie-survivors/wiki/skill-tree?group=Mechanic",
+    "actionLabel": "Mechanic Skill Tree"
+  },
+  {
+    "slug": "spanner-spammer",
+    "name": "Spanner Spammer",
+    "icon": "UI_Upgrade_Icon_Subicon_Mechanic_Weapon__4696",
+    "badge": "Tier 2",
+    "subtitle": "Mechanic · Tier 2 · Max Lv.4",
+    "summary": "The definition of insanity in form of a weapon that uses spanners as ammunition Upgrades from: Lancer.",
+    "tags": [
+      "Mechanic",
+      "Tier 2",
+      "Kinetic"
+    ],
+    "filterGroup": "Mechanic",
+    "sources": [
+      "Kinetic"
+    ],
+    "actionHref": "/games/yet-another-zombie-survivors/wiki/skill-tree?group=Mechanic",
+    "actionLabel": "Mechanic Skill Tree"
+  }
+]

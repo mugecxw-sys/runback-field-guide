@@ -1,0 +1,209 @@
+[
+  {
+    "slug": "swat",
+    "name": "SWAT",
+    "icon": "UI_Dialog_Portret_SWAT_Main_4974",
+    "badge": "Starter",
+    "subtitle": "Ranged, kinetic & explosive type damage,\nhigh-speed ricocheting projectile attacks",
+    "summary": "A strong-willed and charismatic soldier. The Horde took everything he loved, but he's more than ready to return the favour. While the world he knew may be gone, there are many people in need of protection, and he's determined to fight for what he believes is right. Weapons (5): Grenade Launcher, Pistol, Assault Rifle, SMG, Sniper Rifle.",
+    "tags": [
+      "Ranged",
+      "kinetic & explosive type damage",
+      "high-speed ricocheting projectile attacks",
+      "5 Weapons",
+      "12 Abilities"
+    ],
+    "filterGroup": "Starter Survivor",
+    "sources": [
+      "Ranged",
+      "kinetic & explosive type damage",
+      "high-speed ricocheting projectile attacks"
+    ],
+    "actionHref": "/games/yet-another-zombie-survivors/wiki/weapons?group=SWAT",
+    "actionLabel": "View SWAT weapons"
+  },
+  {
+    "slug": "tank",
+    "name": "Tank",
+    "icon": "UI_Dialog_Portret_Tank_Main_4641",
+    "badge": "Starter",
+    "subtitle": "Ranged, kinetic & explosive type damage,\nstrong late game, defense through offense",
+    "summary": "He's big. He's pissed. Good thing he's on your side! A skilled mercenary with a perfect record, Tank earned his nickname during his time as a security guard before the apocalypse. What he lacks in personal charm, he makes back in sheer toughness and his love for big guns. Weapons (5): Pump-Action Shotgun, Minigun, Rocket Launcher, Shotgun, Super Shotgun.",
+    "tags": [
+      "Ranged",
+      "kinetic & explosive type damage",
+      "strong late game",
+      "5 Weapons",
+      "12 Abilities"
+    ],
+    "filterGroup": "Starter Survivor",
+    "sources": [
+      "Ranged",
+      "kinetic & explosive type damage",
+      "strong late game"
+    ],
+    "actionHref": "/games/yet-another-zombie-survivors/wiki/weapons?group=Tank",
+    "actionLabel": "View Tank weapons"
+  },
+  {
+    "slug": "engineer",
+    "name": "Engineer",
+    "icon": "UI_Dialog_Portret_Engineer_Main_5930",
+    "badge": "Starter",
+    "subtitle": "Ranged, electric damage, specialist,\nstrong abilities, crowd control, semi-support",
+    "summary": "While their classmates were making potato-powered batteries, they built a plasma-powered rodent trap. \"Brains over brawn\" takes on a whole new meaning as the Engineer's ingenuity and quick thinking give the survivors an edge in the fight against the undead. Weapons (5): Blaster, Laser, Plasma, Taser, Tesla.",
+    "tags": [
+      "Ranged",
+      "electric damage",
+      "specialist",
+      "5 Weapons",
+      "12 Abilities"
+    ],
+    "filterGroup": "Starter Survivor",
+    "sources": [
+      "Ranged",
+      "electric damage",
+      "specialist"
+    ],
+    "actionHref": "/games/yet-another-zombie-survivors/wiki/weapons?group=Engineer",
+    "actionLabel": "View Engineer weapons"
+  },
+  {
+    "slug": "huntress",
+    "name": "Huntress",
+    "icon": "UI_Dialog_Portret_Huntress_Main_4099",
+    "badge": "Unlockable",
+    "subtitle": "Ranged, mixed type damage, advanced,\ngreat crowd control & late game",
+    "summary": "In search of her lost daughter, she begins her hunt. With much experience in hunting big game, she quickly discovers that the undead are no different from her usual prey. The Huntress uses her dexterity and perception to bring down even the largest of foes. Recruit: Survive 15 minutes to recruit. Weapons (5): Explosive Arrows, Freezing Arrows, Multishot, Toxic Arrows, Bow.",
+    "tags": [
+      "Ranged",
+      "mixed type damage",
+      "advanced",
+      "5 Weapons",
+      "12 Abilities"
+    ],
+    "filterGroup": "Unlockable Survivor",
+    "sources": [
+      "Ranged",
+      "mixed type damage",
+      "advanced"
+    ],
+    "actionHref": "/games/yet-another-zombie-survivors/wiki/weapons?group=Huntress",
+    "actionLabel": "View Huntress weapons"
+  },
+  {
+    "slug": "ghost",
+    "name": "Ghost",
+    "icon": "UI_Dialog_Portret_Ghost_Main_3990",
+    "badge": "Unlockable",
+    "subtitle": "Melee, slashing damage, specialist,\nstrong late game, cool ninja tricks",
+    "summary": "Shrouded in mystery, this ninja-like warrior specializes in melee combat. Not much is known of their past, but their skill in fighting zombies is second to none. It is said that those who have seen what's behind Ghost's mask are already dead, or worse. Recruit: Kill {value} more zombie bosses. Weapons (5): Windcutter, Thousand Cuts, Katana, Katana Splash, Soul Reaper.",
+    "tags": [
+      "Melee",
+      "slashing damage",
+      "specialist",
+      "5 Weapons",
+      "12 Abilities"
+    ],
+    "filterGroup": "Unlockable Survivor",
+    "sources": [
+      "Melee",
+      "slashing damage",
+      "specialist"
+    ],
+    "actionHref": "/games/yet-another-zombie-survivors/wiki/weapons?group=Ghost",
+    "actionLabel": "View Ghost weapons"
+  },
+  {
+    "slug": "medic",
+    "name": "Medic",
+    "icon": "UI_Dialog_Portret_Medic_Main_4114",
+    "badge": "Unlockable",
+    "subtitle": "Ranged, chemical & ice type damage,\ndamage over time, great support",
+    "summary": "Some share the rumor that she has worked for the company that is accused of causing the zombie virus. Whether she fights out of the goodness of her heart or to atone for the sins she may have committed, her help on the battlefield is irreplaceable. Recruit: Collect {value} more healthpaks. Weapons (5): Antidote Flasks, Freezing Flasks, Handgun, Syringe Gun, Syringer.",
+    "tags": [
+      "Ranged",
+      "chemical & ice type damage",
+      "damage over time",
+      "5 Weapons",
+      "12 Abilities"
+    ],
+    "filterGroup": "Unlockable Survivor",
+    "sources": [
+      "Ranged",
+      "chemical & ice type damage",
+      "damage over time"
+    ],
+    "actionHref": "/games/yet-another-zombie-survivors/wiki/weapons?group=Medic",
+    "actionLabel": "View Medic weapons"
+  },
+  {
+    "slug": "pyro",
+    "name": "Pyro",
+    "icon": "UI_Dialog_Portret_Pyro_Main_4452",
+    "badge": "Unlockable",
+    "subtitle": "Melee & ranged hybrid, slashing & fire type damage,\nadvanced, damage over time, strength through pain",
+    "summary": "Once a firefighter, he found himself in a somewhat unhealthy relationship with burning flames. His lack of fear is an asset when it comes to fighting the Horde using various elemental damage sources. Though unpredictable and impulsive, his true nature is that of a kind soul who'll walk through inferno to help his comrades survive the hell on Earth. Recruit: Deal {value} more Elemental damage. Weapons (5): Axerangs, Blowtorch, Fireaxe, Flamethrower, Infernax.",
+    "tags": [
+      "Melee & ranged hybrid",
+      "slashing & fire type damage",
+      "advanced",
+      "5 Weapons",
+      "12 Abilities"
+    ],
+    "filterGroup": "Unlockable Survivor",
+    "sources": [
+      "Melee & ranged hybrid",
+      "slashing & fire type damage",
+      "advanced"
+    ],
+    "actionHref": "/games/yet-another-zombie-survivors/wiki/weapons?group=Pyro",
+    "actionLabel": "View Pyro weapons"
+  },
+  {
+    "slug": "mechanic",
+    "name": "Mechanic",
+    "icon": "UI_Dialog_Portret_Mechanic_Main_5154",
+    "badge": "Unlockable",
+    "subtitle": "Melee & ranged hybrid, ice & mixed type damage,\nadvanced, versatile, enhanced attacks, support",
+    "summary": "A tinkerer with a head full of clever ideas for repurposing one man's trash into deadly treasure. Due to her hyperactive nature, she built a third arm to increase the speed at which she can assemble her perky contraptions, while also allowing her to power up her teammates' gadgets and gear. Just remember to never ridicule her best friend - the trusty wrench. Recruit: Activate Abilities {value} more times. Weapons (5): Chainsaw, Spanner Spammer, Trusty Spanner, Lancer, Nitro-Gun.",
+    "tags": [
+      "Melee & ranged hybrid",
+      "ice & mixed type damage",
+      "advanced",
+      "5 Weapons",
+      "12 Abilities"
+    ],
+    "filterGroup": "Unlockable Survivor",
+    "sources": [
+      "Melee & ranged hybrid",
+      "ice & mixed type damage",
+      "advanced"
+    ],
+    "actionHref": "/games/yet-another-zombie-survivors/wiki/weapons?group=Mechanic",
+    "actionLabel": "View Mechanic weapons"
+  },
+  {
+    "slug": "ranger",
+    "name": "Ranger",
+    "icon": "UI_Dialog_Portret_Ranger_Main_5985",
+    "badge": "Unlockable",
+    "subtitle": "Ranged, kinetic & slashing damage, advanced, pets, combos, support",
+    "summary": "A former professional park guard and experienced fighter. She is unyielding, using tried-and-true techniques rather than fancy technology or gadgets. Although she is a solitary soul, she bonds with others over her love for animals and the spreading of good vibes. She believes that age is just a number - especially with trusted companions at your side. Recruit: Reach Survival Level {value}. Weapons (5): Barber, Flarebolt, Repeater Crossbow, Shockspike, Crossbow.",
+    "tags": [
+      "Ranged",
+      "kinetic & slashing damage",
+      "advanced",
+      "5 Weapons",
+      "12 Abilities"
+    ],
+    "filterGroup": "Unlockable Survivor",
+    "sources": [
+      "Ranged",
+      "kinetic & slashing damage",
+      "advanced"
+    ],
+    "actionHref": "/games/yet-another-zombie-survivors/wiki/weapons?group=Ranger",
+    "actionLabel": "View Ranger weapons"
+  }
+]

@@ -1,0 +1,341 @@
+[
+  {
+    "slug": "basic-zombie",
+    "name": "Basic Zombie",
+    "icon": "GameOver_EnemyIcon_ZombieBasic_6105",
+    "badge": "Isolated City",
+    "subtitle": "Isolated City · Regular Enemy · HP 120 · ATK 100",
+    "summary": "Plagued by bad luck, Basic Zombies were the first to fall victim to the viral outbreak and were basically forced into the role of cannon fodder for the armies of hell. Still, they're hoping to eventually get some awesome mutation that will turn them into a big boss enemy type. Freeze Impact 1× · Knockback 1×. [Combat Stats: Base HP 120 · ATK 100 / 2s · Speed 0.45/0.60/0.66/0.78/0.91 · XP 1 · Elite HP 1,200 / ATK 200 · Super Elite HP 1,000 / ATK 500 · Prefab/Wave: Isolated: WaveDmgScale=1x | Desert: WaveDmgScale=1x | Forest: WaveDmgScale=1x | Laboratory: WaveDmgScale=1x | Train: WaveDmgScale=1x]",
+    "tags": [
+      "Isolated City",
+      "HP 120",
+      "ATK 100"
+    ],
+    "filterGroup": "Isolated City",
+    "sources": [
+      "Isolated City"
+    ]
+  },
+  {
+    "slug": "boomer",
+    "name": "Boomer",
+    "icon": "GameOver_EnemyIcon_Boomer_4685",
+    "badge": "Isolated City",
+    "subtitle": "Isolated City · Regular Enemy · HP 250 · ATK 200",
+    "summary": "These zombies won't get your sense of humor, preferring to stick to their tried-and-true TV tropes. Staying on the couch and watching football games, they've come to like their way of life, even after death. Don't try to prove them wrong, as their temperament will only prove how reliable your survival gear is against toxic explosions. Freeze Impact 1× · Knockback 1×. [Combat Stats: Base HP 250 · ATK 200 / 2s · Speed 2.75/3.40/4.20/5.40 · XP 1 · Elite HP 2,000 / ATK 400 · Super Elite HP 1,000 / ATK 500 · Prefab/Wave: Isolated: WaveDmgScale=1x | Desert: WaveDmgScale=1x | Forest: WaveDmgScale=1x | Laboratory: WaveDmgScale=1x | Train: WaveDmgScale=1x]",
+    "tags": [
+      "Isolated City",
+      "HP 250",
+      "ATK 200"
+    ],
+    "filterGroup": "Isolated City",
+    "sources": [
+      "Isolated City"
+    ]
+  },
+  {
+    "slug": "fly",
+    "name": "Fly",
+    "icon": "GameOver_EnemyIcon_Fly_5629",
+    "badge": "Isolated City",
+    "subtitle": "Isolated City · Regular Enemy · HP 2 · ATK 150",
+    "summary": "These mutated insects are one of the rare instances where a part of the ecosystem benefits from the virus outbreak. Carriers of pestilence, they bring nothing to the table but filth. Fortunately, they're not the brightest of enemies, as they seem incapable of formulating strategies more advanced than \"flying in a straight line\". Freeze Impact 0.75× · Knockback 1×. [Combat Stats: Base HP 2 · ATK 150 / 2s · Speed 7.00 · XP 1 · Elite HP 1,000 / ATK 300 · Super Elite HP 1,000 / ATK 500 · Prefab/Wave: Isolated: WaveDmgScale=0.5x | Desert: WaveDmgScale=0.5x | Forest: WaveDmgScale=0.5x | Laboratory: WaveDmgScale=0.5x | Train: WaveDmgScale=0.5x]",
+    "tags": [
+      "Isolated City",
+      "HP 2",
+      "ATK 150"
+    ],
+    "filterGroup": "Isolated City",
+    "sources": [
+      "Isolated City"
+    ]
+  },
+  {
+    "slug": "runner",
+    "name": "Runner",
+    "icon": "GameOver_EnemyIcon_ZombieRunner_5252",
+    "badge": "Isolated City",
+    "subtitle": "Isolated City · Regular Enemy · HP 120 · ATK 120",
+    "summary": "Coming straight from the green hills into the zone, these zombies think you are way too slow. Danger lurks around every turn as they run at the speed of sound. You can follow them to set them free, but then there will be no hope of escape from the city. Be careful! They run on blast processing. Freeze Impact 1× · Knockback 1×. [Combat Stats: Base HP 120 · ATK 120 / 2s · Speed 2.50/3.10 · XP 1 · Elite HP 1,300 / ATK 200 · Super Elite HP 1,000 / ATK 500 · Prefab/Wave: Isolated: WaveDmgScale=1x | Desert: WaveDmgScale=1x | Forest: WaveDmgScale=1x | Laboratory: WaveDmgScale=1x | Train: WaveDmgScale=1x]",
+    "tags": [
+      "Isolated City",
+      "HP 120",
+      "ATK 120"
+    ],
+    "filterGroup": "Isolated City",
+    "sources": [
+      "Isolated City"
+    ]
+  },
+  {
+    "slug": "spitter",
+    "name": "Spitter",
+    "icon": "GameOver_EnemyIcon_Spitter_4507",
+    "badge": "Isolated City",
+    "subtitle": "Isolated City · Regular Enemy · HP 200 · ATK 150",
+    "summary": "Thugs and bullies, usually trying to save their rotting skin by standing in the back and throwing poisonous spit at model citizens. Whatever it is they're boycotting, you can't say their methods aren't effective. Too bad they're destined to lose when challenged to a discussion at your level. Freeze Impact 1× · Knockback 0.25×. [Combat Stats: Base HP 200 · ATK 150 / 3s · Speed 2.75/3.40 · XP 2 · Elite HP 2,250 / ATK 250 · Super Elite HP 1,000 / ATK 500 · Prefab/Wave: Isolated: WaveDmgScale=1x | Desert: WaveDmgScale=1x | Forest: WaveDmgScale=1x | Laboratory: WaveDmgScale=1x | Train: WaveDmgScale=1x]",
+    "tags": [
+      "Isolated City",
+      "HP 200",
+      "ATK 150"
+    ],
+    "filterGroup": "Isolated City",
+    "sources": [
+      "Isolated City"
+    ]
+  },
+  {
+    "slug": "scarab",
+    "name": "Scarab",
+    "icon": "GameOver_EnemyIcon_Scarab_4851",
+    "badge": "Vile Wasteland",
+    "subtitle": "Vile Wasteland · Regular Enemy · HP 40 · ATK 200",
+    "summary": "A fan-favorite bug that the virus had unusual plans for. Instead of zombifying these beetles, it causes them to explode on contact with any living organisms. Keep your eyes and ears open for their scuttling, as they're notorious for ending many runs with just one hit. Freeze Impact 1× · Knockback 0×. [Combat Stats: Base HP 40 · ATK 200 / 2s · Speed 6.30/7.00 · XP 1 · Elite HP 80 / ATK 300 · Super Elite HP 500 / ATK 500 · Prefab/Wave: Desert: WaveDmgScale=1x]",
+    "tags": [
+      "Vile Wasteland",
+      "HP 40",
+      "ATK 200"
+    ],
+    "filterGroup": "Vile Wasteland",
+    "sources": [
+      "Vile Wasteland"
+    ]
+  },
+  {
+    "slug": "mummy",
+    "name": "Mummy",
+    "icon": "GameOver_EnemyIcon_Mummy_3977",
+    "badge": "Vile Wasteland",
+    "subtitle": "Vile Wasteland · Regular Enemy · HP 600 · ATK 200",
+    "summary": "They're actually daddies in disguise, but they hate it when you roll this information out into the sunlight. As resilient as they are cunning, Mummies will do their best to catch Survivors and yell \"Surprise!\" when their prey is running low on supplies. Be careful when playing Tic Tac Toe with them, as they'll easily outplay you. Freeze Impact 1× · Knockback 0.5×. [Combat Stats: Base HP 600 · ATK 200 / 2s · Speed 0.45/0.60/0.66 · XP 2 · Elite HP 3,000 / ATK 400 · Super Elite HP 1,000 / ATK 500 · Prefab/Wave: Desert: WaveDmgScale=1x]",
+    "tags": [
+      "Vile Wasteland",
+      "HP 600",
+      "ATK 200"
+    ],
+    "filterGroup": "Vile Wasteland",
+    "sources": [
+      "Vile Wasteland"
+    ]
+  },
+  {
+    "slug": "spider",
+    "name": "Spider",
+    "icon": "GameOver_EnemyIcon_Spider_4777",
+    "badge": "Vile Wasteland",
+    "subtitle": "Vile Wasteland · Regular Enemy · HP 160 · ATK 150",
+    "summary": "The itsy bitsy spider went out to feed on men. Down came the rain, and washed the spider down. Out came the sun, and dried up all the rain. So, the itsy bitsy spider went on to feed again. This deadly nocturnal creature proves that the virus doesn't infect just the humans. Freeze Impact 1× · Knockback 1×. [Combat Stats: Base HP 160 · ATK 150 / 2s · Speed 5.00 · XP 2 · Elite HP 1,400 / ATK 200 · Super Elite HP 1,000 / ATK 500 · Prefab/Wave: Desert: WaveDmgScale=1x | Forest: WaveDmgScale=1x | Train: WaveDmgScale=1x]",
+    "tags": [
+      "Vile Wasteland",
+      "HP 160",
+      "ATK 150"
+    ],
+    "filterGroup": "Vile Wasteland",
+    "sources": [
+      "Vile Wasteland"
+    ]
+  },
+  {
+    "slug": "desert-spitter",
+    "name": "Desert Spitter",
+    "icon": "GameOver_EnemyIcon_MummySpitter_4890",
+    "badge": "Vile Wasteland",
+    "subtitle": "Vile Wasteland · Regular Enemy · HP 250 · ATK 150",
+    "summary": "An even worse kind of Spitter Zombie. Due to an unknown mutation, their spit has evolved into a being of pure malice and cursed energy. Probably has some connection to the cursed Pharaoh himself, or - more likely - a bad case of foul mouth and tooth decay. Freeze Impact 1× · Knockback 0.25×. [Combat Stats: Base HP 250 · ATK 150 / 3.25s · Speed 2.75/3.40 · XP 2 · Elite HP 2,250 / ATK 250 · Super Elite HP 1,000 / ATK 500 · Prefab/Wave: Desert: WaveDmgScale=1x | Forest: WaveDmgScale=1x]",
+    "tags": [
+      "Vile Wasteland",
+      "HP 250",
+      "ATK 150"
+    ],
+    "filterGroup": "Vile Wasteland",
+    "sources": [
+      "Vile Wasteland"
+    ]
+  },
+  {
+    "slug": "wendigo",
+    "name": "Wendigo",
+    "icon": "GameOver_EnemyIcon_ZombieMutant_4878",
+    "badge": "Green Hell",
+    "subtitle": "Green Hell · Regular Enemy · HP 800 · ATK 150",
+    "summary": "A fearsome zombie, named after its cryptid counterpart. The truth may be that they just like to wear deer skulls on their heads because they've heard it's trendy. Wendigos don't know much about fashion trends, having spent most of their lives in the forest, but they do know how to weaponize tree roots into a tangled mass that they unleash on their unsuspecting victims. Freeze Impact 1× · Knockback 0.75×. [Combat Stats: Base HP 800 · ATK 150 / 3s · Speed 4.20/5.40 · XP 4 · Elite HP 1,800 / ATK 250 · Super Elite HP 1,000 / ATK 500 · Prefab/Wave: Forest: WaveDmgScale=1x]",
+    "tags": [
+      "Green Hell",
+      "HP 800",
+      "ATK 150"
+    ],
+    "filterGroup": "Green Hell",
+    "sources": [
+      "Green Hell"
+    ]
+  },
+  {
+    "slug": "screamer",
+    "name": "Screamer",
+    "icon": "GameOver_EnemyIcon_ZombieScreamer_5277",
+    "badge": "Green Hell",
+    "subtitle": "Green Hell · Regular Enemy · HP 500 · ATK 120",
+    "summary": "Despite its name it has no mouth so it can not scream, even if it must. Believed to be a mutated Spitter, these zombies send out waves of high frequency sound waves that not only hurt anyone who can hear them, but also slow their movement. It's best to deal with them as quickly as possible. Beware, as they'll also send sonar attacks at anyone who comes near them. Freeze Impact 1× · Knockback 0.75×. [Combat Stats: Base HP 500 · ATK 120 / 3s · Speed 4.10 · XP 4 · Elite HP 2,000 / ATK 200 · Super Elite HP 1,000 / ATK 500 · Prefab/Wave: Forest: WaveDmgScale=1x | Train: WaveDmgScale=1x]",
+    "tags": [
+      "Green Hell",
+      "HP 500",
+      "ATK 120"
+    ],
+    "filterGroup": "Green Hell",
+    "sources": [
+      "Green Hell"
+    ]
+  },
+  {
+    "slug": "enemyproperties-zombiefatworm",
+    "name": "EnemyProperties_ZombieFatWorm",
+    "icon": "GameOver_EnemyIcon_FatWorm_5339",
+    "badge": "Dead Terminal",
+    "subtitle": "Dead Terminal · Regular Enemy · HP 250 · ATK 200",
+    "summary": "Freeze Impact 1× · Knockback 0×. [Combat Stats: Base HP 250 · ATK 200 / 2s · Speed 3.80/4.00/4.20 · XP 1 · Elite HP 2,000 / ATK 400 · Super Elite HP 1,000 / ATK 500]",
+    "tags": [
+      "Dead Terminal",
+      "HP 250",
+      "ATK 200"
+    ],
+    "filterGroup": "Dead Terminal",
+    "sources": [
+      "Dead Terminal"
+    ]
+  },
+  {
+    "slug": "horrid",
+    "name": "Horrid",
+    "icon": "GameOver_EnemyIcon_FatWormSpawner_4035",
+    "badge": "Dead Terminal",
+    "subtitle": "Dead Terminal · Regular Enemy · HP 1,000 · ATK 250",
+    "summary": "They say it's what's inside that matters, but this thing is enough to change anyone's mind. Horrid's appearance isn't the only deadly feature of this creature. Its body is so mutated that it can create pulsing cysts which stay on the ground and explode when Survivors get near them. In free time, it enjoys sculpting. Freeze Impact 1× · Knockback 0.5×. [Combat Stats: Base HP 1,000 · ATK 250 / 2s · Speed 4.00 · XP 4 · Elite HP 2,000 / ATK 400 · Super Elite HP 1,000 / ATK 500 · Prefab/Wave: Laboratory: WaveDmgScale=1x | Train: WaveDmgScale=1x]",
+    "tags": [
+      "Dead Terminal",
+      "HP 1,000",
+      "ATK 250"
+    ],
+    "filterGroup": "Dead Terminal",
+    "sources": [
+      "Dead Terminal"
+    ]
+  },
+  {
+    "slug": "firefrighter",
+    "name": "Firefrighter",
+    "icon": "GameOver_EnemyIcon_Firefighter_3921",
+    "badge": "Dead Terminal",
+    "subtitle": "Dead Terminal · Regular Enemy · HP 1,000 · ATK 200",
+    "summary": "Firefrighters are Pyro's colleagues who chose wrong branching paths and ended up with a bad ending. At high school, they learnt a cool spinning attack by following in the footsteps of Chainsawman - most likely in an attempt to become deadlier zombies, though some suggest it was an effort to get their senpai to notice them. When asked to confirm or deny these claims, they tend to turn red... and explode! Freeze Impact 0.5× · Knockback 0.25×. [Combat Stats: Base HP 1,000 · ATK 200 / 2s · Speed 4.35 · XP 4 · Elite HP 2,000 / ATK 400 · Super Elite HP 1,000 / ATK 500 · Prefab/Wave: Train: WaveDmgScale=1x]",
+    "tags": [
+      "Dead Terminal",
+      "HP 1,000",
+      "ATK 200"
+    ],
+    "filterGroup": "Dead Terminal",
+    "sources": [
+      "Dead Terminal"
+    ]
+  },
+  {
+    "slug": "bricklayer",
+    "name": "Bricklayer",
+    "icon": "GameOver_EnemyIcon_MuscleBuilder_4891",
+    "badge": "Dead Terminal",
+    "subtitle": "Dead Terminal · Regular Enemy · HP 350 · ATK 200",
+    "summary": "He likes trains, but he loves bricks even more. He is known to bring bricks to the workplace, as he can't seem to part with them. Except, of course, when he's throwing them at the Survivors. Thankfully, he's more interested in the bricks than his enemies, preferring to admire their beauty instead of managing his aim. Freeze Impact 1× · Knockback 0.25×. [Combat Stats: Base HP 350 · ATK 200 / 5s · Speed 2.75/3.40/4.20 · XP 2 · Elite HP 2,000 / ATK 400 · Super Elite HP 1,000 / ATK 500 · Prefab/Wave: Train: WaveDmgScale=1x]",
+    "tags": [
+      "Dead Terminal",
+      "HP 350",
+      "ATK 200"
+    ],
+    "filterGroup": "Dead Terminal",
+    "sources": [
+      "Dead Terminal"
+    ]
+  },
+  {
+    "slug": "derailer",
+    "name": "Derailer",
+    "icon": "GameOver_EnemyIcon_Worker_4262",
+    "badge": "Dead Terminal",
+    "subtitle": "Dead Terminal · Regular Enemy · HP 1,000 · ATK 200",
+    "summary": "When it comes to construction, they're a real menace. Although they can create something from nothing, their artistic sense is lacking. The walls they raise by hitting the ground with incredible force pose a real danger to Survivors. Thankfully, walls work both ways, so they can also prevent the Horde from reaching the protagonists by blocking its path. Freeze Impact 1× · Knockback 0.5×. [Combat Stats: Base HP 1,000 · ATK 200 / 2s · Speed 4.75 · XP 4 · Elite HP 2,000 / ATK 400 · Super Elite HP 1,000 / ATK 500 · Prefab/Wave: Train: WaveDmgScale=1x]",
+    "tags": [
+      "Dead Terminal",
+      "HP 1,000",
+      "ATK 200"
+    ],
+    "filterGroup": "Dead Terminal",
+    "sources": [
+      "Dead Terminal"
+    ]
+  },
+  {
+    "slug": "enemyproperties-vrershieldgenerator",
+    "name": "EnemyProperties_VRerShieldGenerator",
+    "icon": "GameOver_EnemyIcon_Scarab_4851",
+    "badge": "Bio Lab",
+    "subtitle": "Bio Lab · Regular Enemy · HP 10,000",
+    "summary": "Freeze Impact 1× · Knockback 0×. [Combat Stats: Base HP 10,000 · XP 1 · Elite HP 80 / ATK 300 · Super Elite HP 1,000 / ATK 500 · Instakill-Immune]",
+    "tags": [
+      "Bio Lab",
+      "HP 10,000",
+      "Instakill-Immune"
+    ],
+    "filterGroup": "Bio Lab",
+    "sources": [
+      "Bio Lab"
+    ]
+  },
+  {
+    "slug": "blisterer",
+    "name": "Blisterer",
+    "icon": "GameOver_EnemyIcon_Blisterploder_3940",
+    "badge": "Bio Lab",
+    "subtitle": "Bio Lab · Regular Enemy · HP 450 · ATK 200",
+    "summary": "They are an unfortunate victim of the wildly differing patterns of virus mutation between each case. Blisterers are creatures covered in bubbles formed from an acidic substance that comes out of their bodies. They did not choose this kind of life. It chose them. If you see one, lend a hand and help it pop the bubbles, will you? Freeze Impact 1× · Knockback 0.75×. [Combat Stats: Base HP 450 · ATK 200 / 2.5s · Speed 3.35 · XP 4 · Elite HP 1,000 / ATK 300 · Super Elite HP 1,000 / ATK 500 · Prefab/Wave: Laboratory: WaveDmgScale=1x, fogDamage=200]",
+    "tags": [
+      "Bio Lab",
+      "HP 450",
+      "ATK 200"
+    ],
+    "filterGroup": "Bio Lab",
+    "sources": [
+      "Bio Lab"
+    ]
+  },
+  {
+    "slug": "relevant",
+    "name": "Relevant",
+    "icon": "GameOver_EnemyIcon_Revenant_5652",
+    "badge": "Bio Lab",
+    "subtitle": "Bio Lab · Regular Enemy · HP 1,250 · ATK 250",
+    "summary": "They are named after their need to always be relevant in any fight or discussion topic that is currently happening in their local area. Relevants have an upbeat personality and often love to share their exploding energy with others. With two compact missile launchers mounted on their arms, they're always fun at parties. Get close to one of them, and they might even fire you a laser or two. Freeze Impact 1× · Knockback 0.5×. [Combat Stats: Base HP 1,250 · ATK 250 / 5.5s · Speed 4.25 · XP 4 · Elite HP 2,500 / ATK 400 · Super Elite HP 1,000 / ATK 500 · Prefab/Wave: Laboratory: WaveDmgScale=1x]",
+    "tags": [
+      "Bio Lab",
+      "HP 1,250",
+      "ATK 250"
+    ],
+    "filterGroup": "Bio Lab",
+    "sources": [
+      "Bio Lab"
+    ]
+  },
+  {
+    "slug": "droner",
+    "name": "Droner",
+    "icon": "GameOver_EnemyIcon_VRer_4272",
+    "badge": "Bio Lab",
+    "subtitle": "Bio Lab · Regular Enemy · HP 1,000",
+    "summary": "They appear to be controlling a remote drone using the VR headset, but some suggest that it might be the other way around. This is due to the impact these drones have in a battle scenario. They can effectively disable your team by slowing their ability cooldowns, movement, and weapon reload speed. As if that weren't enough, they like to prank humans by uploading their existence into different objects, effectively disabling them until their host is ejected. Their favorite anime is Ghost in the Shell. Freeze Impact 1× · Knockback 0.75×. [Combat Stats: Base HP 1,000 · Speed 4.75 · XP 4 · Elite HP 2,000 / ATK  · Super Elite HP 1,000 / ATK  · Prefab/Wave: Laboratory: WaveDmgScale=1x]",
+    "tags": [
+      "Bio Lab",
+      "HP 1,000"
+    ],
+    "filterGroup": "Bio Lab",
+    "sources": [
+      "Bio Lab"
+    ]
+  }
+]

@@ -1,0 +1,1449 @@
+[
+  {
+    "slug": "window-of-opportunity",
+    "name": "Window of opportunity",
+    "icon": "UI_Dialog_Portret_SWAT_Main_4974",
+    "badge": "SWAT",
+    "subtitle": "+3 Friendship · +5,000 Progress",
+    "summary": "I used to run with another group of survivors before this. These last few months, I thought my squadmates were all dead, that I was the last man standing. \nNow, I’m picking up a faint signal on the radio - and I’m certain it’s the coded transmission my team used when we were in trouble. \nSome of them might still be alive! Once I’m on the ground, I can get a clear signal and decode the message. I need to know for sure. Rewards: +3 Friendship · +5,000 Progress · Achievement: Window of opportunity.",
+    "tags": [
+      "SWAT",
+      "+3 Friendship",
+      "+5,000 Progress"
+    ],
+    "filterGroup": "SWAT",
+    "sources": [
+      "SWAT"
+    ],
+    "actionHref": "/games/yet-another-zombie-survivors/wiki/achievements?q=Window of opportunity",
+    "actionLabel": "Linked Achievement"
+  },
+  {
+    "slug": "breach-and-hold",
+    "name": "Breach and hold",
+    "icon": "UI_Dialog_Portret_SWAT_Main_4974",
+    "badge": "SWAT",
+    "subtitle": "+3 Friendship · +10,000 Progress",
+    "summary": "I was right. The signal we found was my old team’s cypher. I tracked it down to a remote outpost. I know we’ve got our hands full, but I owe it to my squadmates to check this out. \nThey’re clearly reaching out to whoever can decipher the transmission, meaning they probably got separated… \nThis is an emergency signal. I wouldn’t forgive myself if I didn’t track it down. Rewards: +3 Friendship · +10,000 Progress · Achievement: Breach and hold.",
+    "tags": [
+      "SWAT",
+      "+3 Friendship",
+      "+10,000 Progress"
+    ],
+    "filterGroup": "SWAT",
+    "sources": [
+      "SWAT"
+    ],
+    "actionHref": "/games/yet-another-zombie-survivors/wiki/achievements?q=Breach and hold",
+    "actionLabel": "Linked Achievement"
+  },
+  {
+    "slug": "emergency-rescue",
+    "name": "Emergency rescue",
+    "icon": "UI_Dialog_Portret_SWAT_Main_4974",
+    "badge": "SWAT",
+    "subtitle": "+3 Friendship · +15,000 Progress",
+    "summary": "My squad already cleared out from that desert outpost when we arrived, but I’ve found proof they were there. Hog and Jester… I thought I saw them die. \nNow I’m certain they survived - they left a coded message. They’re being pursued by some kind of persistent evolved infected. \nI know where they evacuated to. We’ve got to get there before that stalker of theirs does. Rewards: +3 Friendship · +15,000 Progress · Achievement: Emergency rescue.",
+    "tags": [
+      "SWAT",
+      "+3 Friendship",
+      "+15,000 Progress"
+    ],
+    "filterGroup": "SWAT",
+    "sources": [
+      "SWAT"
+    ],
+    "actionHref": "/games/yet-another-zombie-survivors/wiki/achievements?q=Emergency rescue",
+    "actionLabel": "Linked Achievement"
+  },
+  {
+    "slug": "no-knock-entry",
+    "name": "No-knock entry",
+    "icon": "UI_Dialog_Portret_SWAT_Main_4974",
+    "badge": "SWAT",
+    "subtitle": "+3 Friendship · +20,000 Progress",
+    "summary": "My buddies were there, in the forest… they made it out, I think, thanks to us getting rid of the Stalker… everybody but Hog. The Stalker got him before we arrived. \nThat should’ve been me… I need to find the rest. Jester, Fritz, Dio… I can’t let them down. Not again. \nThey’re still following protocol, so they went into hiding. And I think I know exactly where. Rewards: +3 Friendship · +20,000 Progress · Achievement: No-knock entry.",
+    "tags": [
+      "SWAT",
+      "+3 Friendship",
+      "+20,000 Progress"
+    ],
+    "filterGroup": "SWAT",
+    "sources": [
+      "SWAT"
+    ],
+    "actionHref": "/games/yet-another-zombie-survivors/wiki/achievements?q=No-knock entry",
+    "actionLabel": "Linked Achievement"
+  },
+  {
+    "slug": "crisis-negotiation",
+    "name": "Crisis Negotiation",
+    "icon": "UI_Dialog_Portret_SWAT_Main_4974",
+    "badge": "SWAT",
+    "subtitle": "+3 Friendship · +25,000 Progress",
+    "summary": "The reunion with my ex-teammates was bittersweet. They were sure I left them for dead… and well, they’re kind of right. It’s true, I saved my own skin. \nI thought for sure there was no way they’d live… but they’re resistant to the virus. Not fully, like we are - just enough to hang on for as long as they did. \nIf there’s a way to stop them from joining the Horde… I’ve got to take that chance. For their sake… and my conscience. Rewards: +3 Friendship · +25,000 Progress · Achievement: Crisis Negotiation.",
+    "tags": [
+      "SWAT",
+      "+3 Friendship",
+      "+25,000 Progress"
+    ],
+    "filterGroup": "SWAT",
+    "sources": [
+      "SWAT"
+    ],
+    "actionHref": "/games/yet-another-zombie-survivors/wiki/achievements?q=Crisis Negotiation",
+    "actionLabel": "Linked Achievement"
+  },
+  {
+    "slug": "yet-another-swat-mission",
+    "name": "Yet Another SWAT Mission",
+    "icon": "UI_Dialog_Portret_SWAT_Main_4974",
+    "badge": "SWAT",
+    "subtitle": "+1 Friendship · +15,000 Progress",
+    "summary": "Jester, Fritz and Dio reached out. They’re training people, sharing their know-how. Given enough time, this could become a regular militia, keeping the Horde in check, buying us time to react. \nRecruits aren’t that easy to come by, though. Think we could send some Survivors their way? Rewards: +1 Friendship · +15,000 Progress.",
+    "tags": [
+      "SWAT",
+      "+1 Friendship",
+      "+15,000 Progress"
+    ],
+    "filterGroup": "SWAT",
+    "sources": [
+      "SWAT"
+    ]
+  },
+  {
+    "slug": "yet-another-swat-mission-2",
+    "name": "Yet Another SWAT Mission",
+    "icon": "UI_Dialog_Portret_SWAT_Main_4974",
+    "badge": "SWAT",
+    "subtitle": "+1 Friendship · +15,000 Progress",
+    "summary": "My training - first with the police, then with Hog, Jester, Fritz and Dio - made me who I am. Discipline, protocol, loyalty… it’s easy to forget this stuff when you’re up against the horde. \nWe all need a refresher on those rules every now and then, and adapt them for what’s ahead. No time like the present, right? Rewards: +1 Friendship · +15,000 Progress.",
+    "tags": [
+      "SWAT",
+      "+1 Friendship",
+      "+15,000 Progress"
+    ],
+    "filterGroup": "SWAT",
+    "sources": [
+      "SWAT"
+    ]
+  },
+  {
+    "slug": "breaking-and-entering",
+    "name": "Breaking and Entering",
+    "icon": "UI_Dialog_Portret_Tank_Main_4641",
+    "badge": "Tank",
+    "subtitle": "+3 Friendship · +5,000 Progress",
+    "summary": "You think about the past much? I try not to dwell, but… things used to be simpler, am I right? And I don’t just mean without the virus… but that, too. \nIn the beginning, all it was, was me, the zombies, and a gun in their face, you know? Nothing fancy, just good, clean fun. \nAnyway, enough rambling, but… if you’re sending me out there, I’d love to blow off some steam. For old times’ sake. Rewards: +3 Friendship · +5,000 Progress · Achievement: Breaking and Entering.",
+    "tags": [
+      "Tank",
+      "+3 Friendship",
+      "+5,000 Progress"
+    ],
+    "filterGroup": "Tank",
+    "sources": [
+      "Tank"
+    ],
+    "actionHref": "/games/yet-another-zombie-survivors/wiki/achievements?q=Breaking and Entering",
+    "actionLabel": "Linked Achievement"
+  },
+  {
+    "slug": "criminal-contempt",
+    "name": "Criminal Contempt",
+    "icon": "UI_Dialog_Portret_Tank_Main_4641",
+    "badge": "Tank",
+    "subtitle": "+3 Friendship · +10,000 Progress",
+    "summary": "Can I talk to you for a minute? There’s this guy, Curtis. We go way back. He helped me when I was in a tough spot, and I said I’d pay him back, but then the virus happened. \nApparently, he’s still kicking, and he says that debt is due. Honestly, I pretty much forgot that was ever a thing, but… I keep my promises. \nAnd it’s a simple enough thing, just clear out some tougher infected. We’d be doing that anyway, am I right? Rewards: +3 Friendship · +10,000 Progress · Achievement: Criminal Contempt.",
+    "tags": [
+      "Tank",
+      "+3 Friendship",
+      "+10,000 Progress"
+    ],
+    "filterGroup": "Tank",
+    "sources": [
+      "Tank"
+    ],
+    "actionHref": "/games/yet-another-zombie-survivors/wiki/achievements?q=Criminal Contempt",
+    "actionLabel": "Linked Achievement"
+  },
+  {
+    "slug": "aiding-and-abetting",
+    "name": "Aiding and Abetting",
+    "icon": "UI_Dialog_Portret_Tank_Main_4641",
+    "badge": "Tank",
+    "subtitle": "+3 Friendship · +15,000 Progress",
+    "summary": "About that job for Curtis… thanks for helping me close the book on that. But I’ve got another favor to ask. With Curtis, we were… colleagues, but Mo? Mo’s the real deal, we were hella tight. \nAnd it looks like Mo’s in trouble. He stopped working with Curtis’ crew and being alone made him paranoid. He thinks there’s somebody out to get him. \nHe’s in hiding, deep in virus country and wants me to pick him up. You think we could do that? Rewards: +3 Friendship · +15,000 Progress · Achievement: Aiding and Abetting.",
+    "tags": [
+      "Tank",
+      "+3 Friendship",
+      "+15,000 Progress"
+    ],
+    "filterGroup": "Tank",
+    "sources": [
+      "Tank"
+    ],
+    "actionHref": "/games/yet-another-zombie-survivors/wiki/achievements?q=Aiding and Abetting",
+    "actionLabel": "Linked Achievement"
+  },
+  {
+    "slug": "perjury",
+    "name": "Perjury",
+    "icon": "UI_Dialog_Portret_Tank_Main_4641",
+    "badge": "Tank",
+    "subtitle": "+3 Friendship · +20,000 Progress",
+    "summary": "Damn it. Mo’s dead. A hit, it looks like. I thought we got him to safety… Curtis said he’s got a lead. I thought I was done with that creep, that whole crew, but… this is about justice for Mo. \nLook, I gotta do a job for Curtis - meeting a courier. One last job. Then he’ll point me in the right direction so I can get Mo’s killer. \nAnd that’ll be that. No more debts or favors weighing me down. You’ve got my word. Rewards: +3 Friendship · +20,000 Progress · Achievement: Perjury.",
+    "tags": [
+      "Tank",
+      "+3 Friendship",
+      "+20,000 Progress"
+    ],
+    "filterGroup": "Tank",
+    "sources": [
+      "Tank"
+    ],
+    "actionHref": "/games/yet-another-zombie-survivors/wiki/achievements?q=Perjury",
+    "actionLabel": "Linked Achievement"
+  },
+  {
+    "slug": "aggravated-assault",
+    "name": "Aggravated Assault",
+    "icon": "UI_Dialog_Portret_Tank_Main_4641",
+    "badge": "Tank",
+    "subtitle": "+3 Friendship · +25,000 Progress",
+    "summary": "The courier was a no-show… No surprise, cause there was no goddamn courier. Curtis went silent. I think I know what’s going on. They’re cutting loose ends, anybody who’s been there for the… really bad stuff. \nThey got to Mo because of me. And now they want me gone, too. But I ain’t going anywhere! I gotta send a message, loud and clear. I’m nobody’s flunky. Not anymore. I’m gonna make Curtis regret crossing me. Rewards: +3 Friendship · +25,000 Progress · Achievement: Aggravated Assault.",
+    "tags": [
+      "Tank",
+      "+3 Friendship",
+      "+25,000 Progress"
+    ],
+    "filterGroup": "Tank",
+    "sources": [
+      "Tank"
+    ],
+    "actionHref": "/games/yet-another-zombie-survivors/wiki/achievements?q=Aggravated Assault",
+    "actionLabel": "Linked Achievement"
+  },
+  {
+    "slug": "yet-another-tank-mission",
+    "name": "Yet Another Tank Mission",
+    "icon": "UI_Dialog_Portret_Tank_Main_4641",
+    "badge": "Tank",
+    "subtitle": "+1 Friendship · +15,000 Progress",
+    "summary": "Man, that lightshow we put on in the Dead Terminal was something. I think I made my point - none of my old “buddies” seem to want to trick me into any jobs. Good riddance. \nBut maybe we should do another presentation, just in case. You know, for the fireworks. Kids love fireworks, and we’ve got a few of those on the team now… Rewards: +1 Friendship · +15,000 Progress.",
+    "tags": [
+      "Tank",
+      "+1 Friendship",
+      "+15,000 Progress"
+    ],
+    "filterGroup": "Tank",
+    "sources": [
+      "Tank"
+    ]
+  },
+  {
+    "slug": "yet-another-tank-mission-2",
+    "name": "Yet Another Tank Mission",
+    "icon": "UI_Dialog_Portret_Tank_Main_4641",
+    "badge": "Tank",
+    "subtitle": "+1 Friendship · +15,000 Progress",
+    "summary": "I’ve heard people say I’m getting soft. That I’m not as tough as I used to be, that clearing all that stuff with Curtis made me too comfortable? \nWell, I might not be as high-strung now that’s over with, but I ain’t gonna let anyone doubt that I’m THE Tank. \nIf anyone should toughen up, it’s the others… try lugging this much armor around, see how they like it! Rewards: +1 Friendship · +15,000 Progress.",
+    "tags": [
+      "Tank",
+      "+1 Friendship",
+      "+15,000 Progress"
+    ],
+    "filterGroup": "Tank",
+    "sources": [
+      "Tank"
+    ]
+  },
+  {
+    "slug": "six-thinking-hats",
+    "name": "Six Thinking Hats",
+    "icon": "UI_Dialog_Portret_Engineer_Main_5930",
+    "badge": "Engineer",
+    "subtitle": "+3 Friendship · +5,000 Progress",
+    "summary": "Everybody has their own ideas about what our priorities should be. Here's my worry: the Horde is going to put us back into the middle ages if we let it. \nInstead, we should use this to push for technological breakthroughs, without any of the red tape. The process, though, that's what's important. \nLet me show you what I mean by working fast, efficiently and without breaking our flow. Rewards: +3 Friendship · +5,000 Progress · Achievement: Six Thinking Hats.",
+    "tags": [
+      "Engineer",
+      "+3 Friendship",
+      "+5,000 Progress"
+    ],
+    "filterGroup": "Engineer",
+    "sources": [
+      "Engineer"
+    ],
+    "actionHref": "/games/yet-another-zombie-survivors/wiki/achievements?q=Six Thinking Hats",
+    "actionLabel": "Linked Achievement"
+  },
+  {
+    "slug": "swot-analysis",
+    "name": "SWOT Analysis",
+    "icon": "UI_Dialog_Portret_Engineer_Main_5930",
+    "badge": "Engineer",
+    "subtitle": "+3 Friendship · +10,000 Progress",
+    "summary": "Trying to explain effective creativity really wears me out. The last time I tried, I don't think any of it stuck. So much for that idea... Well, I don't need to get everyone on board with my process, but I still need some help. \nRight now I'm looking for some rare materials for my next project - I'll skip the technicalities, but I could use an extra pair of hands or two searching through chests. Rewards: +3 Friendship · +10,000 Progress · Achievement: SWOT Analysis.",
+    "tags": [
+      "Engineer",
+      "+3 Friendship",
+      "+10,000 Progress"
+    ],
+    "filterGroup": "Engineer",
+    "sources": [
+      "Engineer"
+    ],
+    "actionHref": "/games/yet-another-zombie-survivors/wiki/achievements?q=SWOT Analysis",
+    "actionLabel": "Linked Achievement"
+  },
+  {
+    "slug": "heroic-theory",
+    "name": "Heroic Theory",
+    "icon": "UI_Dialog_Portret_Engineer_Main_5930",
+    "badge": "Engineer",
+    "subtitle": "+3 Friendship · +15,000 Progress",
+    "summary": "Thanks to the rare materials I got I've completed my prototype. It's all DIY - I designed the whole thing from the ground up, put it together without anybody's \"feedback\" - might be some of my best work. \nI’ve run a few trials and it’s super promising, but I can only be sure after a field test. We should take it out for a spin. Let's hear what the naysayers think after that presentation! Rewards: +3 Friendship · +15,000 Progress · Achievement: Heroic Theory.",
+    "tags": [
+      "Engineer",
+      "+3 Friendship",
+      "+15,000 Progress"
+    ],
+    "filterGroup": "Engineer",
+    "sources": [
+      "Engineer"
+    ],
+    "actionHref": "/games/yet-another-zombie-survivors/wiki/achievements?q=Heroic Theory",
+    "actionLabel": "Linked Achievement"
+  },
+  {
+    "slug": "trial-and-error",
+    "name": "Trial and Error",
+    "icon": "UI_Dialog_Portret_Engineer_Main_5930",
+    "badge": "Engineer",
+    "subtitle": "+3 Friendship · +20,000 Progress",
+    "summary": "Ok, so… the field test didn’t go as planned. Sure, the damage output was good, but it’s hardly the breakthrough I had hoped for. I'm sure I can figure out what went wrong. \nI gotta do that work outside, though, take a break from the workshop. I’ve been revising the blueprints for days, lost count of the number of tests I ran... \nJust a little more work though, and I'll be ready to show it to the world. Rewards: +3 Friendship · +20,000 Progress · Achievement: Trial and Error.",
+    "tags": [
+      "Engineer",
+      "+3 Friendship",
+      "+20,000 Progress"
+    ],
+    "filterGroup": "Engineer",
+    "sources": [
+      "Engineer"
+    ],
+    "actionHref": "/games/yet-another-zombie-survivors/wiki/achievements?q=Trial and Error",
+    "actionLabel": "Linked Achievement"
+  },
+  {
+    "slug": "brainstorming",
+    "name": "Brainstorming",
+    "icon": "UI_Dialog_Portret_Engineer_Main_5930",
+    "badge": "Engineer",
+    "subtitle": "+3 Friendship · +25,000 Progress",
+    "summary": "I give up. I can't make this project of mine work. I've been in the process for too long, can't tell what I'm doing anymore. You know, I had this happen before, but I keep making the same mistake - thinking I have all the answers. Enough. \nTime to admit that I can't do this alone... I need somebody else to step in. Someone whose opinion I can trust, who vibes with me... and maybe together we can finish what I started. Rewards: +3 Friendship · +25,000 Progress · Achievement: Brainstorming.",
+    "tags": [
+      "Engineer",
+      "+3 Friendship",
+      "+25,000 Progress"
+    ],
+    "filterGroup": "Engineer",
+    "sources": [
+      "Engineer"
+    ],
+    "actionHref": "/games/yet-another-zombie-survivors/wiki/achievements?q=Brainstorming",
+    "actionLabel": "Linked Achievement"
+  },
+  {
+    "slug": "yet-another-engineer-mission",
+    "name": "Yet Another Engineer Mission",
+    "icon": "UI_Dialog_Portret_Engineer_Main_5930",
+    "badge": "Engineer",
+    "subtitle": "+1 Friendship · +15,000 Progress",
+    "summary": "My pet project might have to be mothballed for now... but watching the team bouncing off ideas really sparked something new in me. \nI could get used to this collaborative approach - thinking outside the box, brainstorms and all that jazz. Let’s see where that takes us! Rewards: +1 Friendship · +15,000 Progress.",
+    "tags": [
+      "Engineer",
+      "+1 Friendship",
+      "+15,000 Progress"
+    ],
+    "filterGroup": "Engineer",
+    "sources": [
+      "Engineer"
+    ]
+  },
+  {
+    "slug": "yet-another-engineer-mission-2",
+    "name": "Yet Another Engineer Mission",
+    "icon": "UI_Dialog_Portret_Engineer_Main_5930",
+    "badge": "Engineer",
+    "subtitle": "+1 Friendship · +15,000 Progress",
+    "summary": "So, I'm feeling like putting my newfound insight into the creative process to the test. I used to balk at the idea of following procedure and whatnot, but maybe there is something to be learned from good old military training. \nWe’re not necessarily looking for perfection, but don’t settle for mediocrity, either! Rewards: +1 Friendship · +15,000 Progress.",
+    "tags": [
+      "Engineer",
+      "+1 Friendship",
+      "+15,000 Progress"
+    ],
+    "filterGroup": "Engineer",
+    "sources": [
+      "Engineer"
+    ]
+  },
+  {
+    "slug": "react",
+    "name": "React",
+    "icon": "UI_Dialog_Portret_Huntress_Main_4099",
+    "badge": "Huntress",
+    "subtitle": "+3 Friendship · +5,000 Progress",
+    "summary": "I want to be straight with all of you - I’ve joined this crew because I need your help. I’m looking for my daughter… Since we’re sticking to nicknames here, let’s call her Fawn. \nI’ve lost track of her in the days right before the outbreak. She’s just a teenager, and… she’s the only family I’ve got left. \nI know for a fact she had a stopover nearby, so I’d like to look for clues there. Care to join me? Rewards: +3 Friendship · +5,000 Progress · Achievement: React.",
+    "tags": [
+      "Huntress",
+      "+3 Friendship",
+      "+5,000 Progress"
+    ],
+    "filterGroup": "Huntress",
+    "sources": [
+      "Huntress"
+    ],
+    "actionHref": "/games/yet-another-zombie-survivors/wiki/achievements?q=React",
+    "actionLabel": "Linked Achievement"
+  },
+  {
+    "slug": "recollect",
+    "name": "Recollect",
+    "icon": "UI_Dialog_Portret_Huntress_Main_4099",
+    "badge": "Huntress",
+    "subtitle": "+3 Friendship · +10,000 Progress",
+    "summary": "I think I figured out where Fawn might be headed. Her father joined a military camp, and I found signs pointing there in that area I investigated. \nIt’s a long shot, but… I’ve listened in on the transmission on the camp’s frequency - they want people to signal them with explosives. \nThink we could do that? The camp’s expecting the horde coming their way soon… any distraction might help. Rewards: +3 Friendship · +10,000 Progress · Achievement: Recollect.",
+    "tags": [
+      "Huntress",
+      "+3 Friendship",
+      "+10,000 Progress"
+    ],
+    "filterGroup": "Huntress",
+    "sources": [
+      "Huntress"
+    ],
+    "actionHref": "/games/yet-another-zombie-survivors/wiki/achievements?q=Recollect",
+    "actionLabel": "Linked Achievement"
+  },
+  {
+    "slug": "relinquish",
+    "name": "Relinquish",
+    "icon": "UI_Dialog_Portret_Huntress_Main_4099",
+    "badge": "Huntress",
+    "subtitle": "+3 Friendship · +15,000 Progress",
+    "summary": "Fawn’s father, he was infected. So I did what I had to do. He shared what he knew before I… before he died. You helped me a lot in searching for my daughter, but I need one more favor. \nThere’s a place, a secret survivor camp. Supposedly, they leave hints as to its location in certain out-of-the-way caches. \nFawn went looking for it. She’s smart, so I know she’ll get there. I need to follow in her footsteps. Rewards: +3 Friendship · +15,000 Progress · Achievement: Relinquish.",
+    "tags": [
+      "Huntress",
+      "+3 Friendship",
+      "+15,000 Progress"
+    ],
+    "filterGroup": "Huntress",
+    "sources": [
+      "Huntress"
+    ],
+    "actionHref": "/games/yet-another-zombie-survivors/wiki/achievements?q=Relinquish",
+    "actionLabel": "Linked Achievement"
+  },
+  {
+    "slug": "readjust",
+    "name": "Readjust",
+    "icon": "UI_Dialog_Portret_Huntress_Main_4099",
+    "badge": "Huntress",
+    "subtitle": "+3 Friendship · +20,000 Progress",
+    "summary": "My daughter, she… somebody told her about her father. About what I did. She radioed in, and made it clear that… she doesn’t want to see me. Not now, not ever again. \nI… I don’t know what to do. We drifted apart over the years, and it’s my fault, I know that, but I wanted to do right by her. I still do. \nAll I’ve done, it can’t be for nothing. I need time to think. Alone. Please. Rewards: +3 Friendship · +20,000 Progress · Achievement: Readjust.",
+    "tags": [
+      "Huntress",
+      "+3 Friendship",
+      "+20,000 Progress"
+    ],
+    "filterGroup": "Huntress",
+    "sources": [
+      "Huntress"
+    ],
+    "actionHref": "/games/yet-another-zombie-survivors/wiki/achievements?q=Readjust",
+    "actionLabel": "Linked Achievement"
+  },
+  {
+    "slug": "reinvest",
+    "name": "Reinvest",
+    "icon": "UI_Dialog_Portret_Huntress_Main_4099",
+    "badge": "Huntress",
+    "subtitle": "+3 Friendship · +25,000 Progress",
+    "summary": "I made up my mind. Fawn made her decision. I… need to accept that she’s not a kid anymore. And if we ever manage to mend what I’ve messed up, she needs to want that as well. But that doesn’t mean I won’t help her. \nThat hidden base she’s at, there are deliveries made there. I want to make sure they reach her and her friends. \nI can’t promise I won’t be tempted to get on that train… but you have my word that I’ll stay. Rewards: +3 Friendship · +25,000 Progress · Achievement: Reinvest.",
+    "tags": [
+      "Huntress",
+      "+3 Friendship",
+      "+25,000 Progress"
+    ],
+    "filterGroup": "Huntress",
+    "sources": [
+      "Huntress"
+    ],
+    "actionHref": "/games/yet-another-zombie-survivors/wiki/achievements?q=Reinvest",
+    "actionLabel": "Linked Achievement"
+  },
+  {
+    "slug": "yet-another-huntress-mission",
+    "name": "Yet Another Huntress Mission",
+    "icon": "UI_Dialog_Portret_Huntress_Main_4099",
+    "badge": "Huntress",
+    "subtitle": "+1 Friendship · +15,000 Progress",
+    "summary": "Fawn reached out. She wants to talk. I’ll take any opportunity I’m given to even speak a few words to her. With time, she’ll forgive me… I hope so, at least. \nAnyway, I need to scavenge a few things to get a stable connection to her camp. Help a lady out? Rewards: +1 Friendship · +15,000 Progress.",
+    "tags": [
+      "Huntress",
+      "+1 Friendship",
+      "+15,000 Progress"
+    ],
+    "filterGroup": "Huntress",
+    "sources": [
+      "Huntress"
+    ]
+  },
+  {
+    "slug": "yet-another-huntress-mission-2",
+    "name": "Yet Another Huntress Mission",
+    "icon": "UI_Dialog_Portret_Huntress_Main_4099",
+    "badge": "Huntress",
+    "subtitle": "+1 Friendship · +15,000 Progress",
+    "summary": "Before I joined you, I spent a lot of time travelling. First for work, then, when the virus spread, out of necessity. Before the horde was as numerous, I found it refreshing to just keep moving, one step after another, taking in the natural world. \nNext time you’re out in nature, take some time to appreciate it. Think about how we’re going to take it back from the infected one day. I find that motivating. Rewards: +1 Friendship · +15,000 Progress.",
+    "tags": [
+      "Huntress",
+      "+1 Friendship",
+      "+15,000 Progress"
+    ],
+    "filterGroup": "Huntress",
+    "sources": [
+      "Huntress"
+    ]
+  },
+  {
+    "slug": "encapsulation",
+    "name": "Encapsulation",
+    "icon": "UI_Dialog_Portret_Ghost_Main_3990",
+    "badge": "Ghost",
+    "subtitle": "+3 Friendship · +5,000 Progress",
+    "summary": "You know, once this whole thing is over, collector’s items are going to be worth a fortune. And it’s so easy to pick this stuff up now - just lying there on the shelves, or stuffed in abandoned warehouses. \nI’ve got a request from a buddy who’s building his collection, so I just need to go through a bunch of boxes the next time we’re in the field. \nI’ll know it when I see it, but I’ll probably have to get through a lot of trash… Rewards: +3 Friendship · +5,000 Progress · Achievement: Encapsulation.",
+    "tags": [
+      "Ghost",
+      "+3 Friendship",
+      "+5,000 Progress"
+    ],
+    "filterGroup": "Ghost",
+    "sources": [
+      "Ghost"
+    ],
+    "actionHref": "/games/yet-another-zombie-survivors/wiki/achievements?q=Encapsulation",
+    "actionLabel": "Linked Achievement"
+  },
+  {
+    "slug": "compilation",
+    "name": "Compilation",
+    "icon": "UI_Dialog_Portret_Ghost_Main_3990",
+    "badge": "Ghost",
+    "subtitle": "+3 Friendship · +10,000 Progress",
+    "summary": "No luck on the collectibles front - but my hoarder buddy knows about a guy who might have what he needs. I was asked to negotiate a sale on his behalf. I roughly know where to look for the dude, and all I need is just a few minutes with him. \nI’ll make him an offer he can’t refuse… I mean, not like that. But also kind of like that. Anyway, don’t worry about it, just let me do my thing. Rewards: +3 Friendship · +10,000 Progress · Achievement: Compilation.",
+    "tags": [
+      "Ghost",
+      "+3 Friendship",
+      "+10,000 Progress"
+    ],
+    "filterGroup": "Ghost",
+    "sources": [
+      "Ghost"
+    ],
+    "actionHref": "/games/yet-another-zombie-survivors/wiki/achievements?q=Compilation",
+    "actionLabel": "Linked Achievement"
+  },
+  {
+    "slug": "recursion",
+    "name": "Recursion",
+    "icon": "UI_Dialog_Portret_Ghost_Main_3990",
+    "badge": "Ghost",
+    "subtitle": "+3 Friendship · +15,000 Progress",
+    "summary": "Hey, so, I’ve been thinking. Me and Huntress, we don’t really get along. And I wanna be the professional in the room, clear the air a little. I thought “Huntress likes being outdoors, right?”. Right. \nSo how about this - I take her on a nice little walk, hash things out where nobody needs to listen to our little argument. Just her, me, some toxic trees and a bunch of infected. \nJust don’t ask her, cause she’ll probably say no. Rewards: +3 Friendship · +15,000 Progress · Achievement: Recursion.",
+    "tags": [
+      "Ghost",
+      "+3 Friendship",
+      "+15,000 Progress"
+    ],
+    "filterGroup": "Ghost",
+    "sources": [
+      "Ghost"
+    ],
+    "actionHref": "/games/yet-another-zombie-survivors/wiki/achievements?q=Recursion",
+    "actionLabel": "Linked Achievement"
+  },
+  {
+    "slug": "defragmentation",
+    "name": "Defragmentation",
+    "icon": "UI_Dialog_Portret_Ghost_Main_3990",
+    "badge": "Ghost",
+    "subtitle": "+3 Friendship · +20,000 Progress",
+    "summary": "Hear me out, man. I admit it. I’m a hitman. My trip to the forest with Huntress? I was meant to kill her. I couldn’t bring myself to it, Snow White type situation. \nListen, I tried stalling for time before, but unless I kill Huntress, my boss’ll cut off my power supply, and then I’m as good as dead… that’s not a bad idea. \nMaybe fake my own death? Let’s workshop it. Come on, man, help me out here! Rewards: +3 Friendship · +20,000 Progress · Achievement: Defragmentation.",
+    "tags": [
+      "Ghost",
+      "+3 Friendship",
+      "+20,000 Progress"
+    ],
+    "filterGroup": "Ghost",
+    "sources": [
+      "Ghost"
+    ],
+    "actionHref": "/games/yet-another-zombie-survivors/wiki/achievements?q=Defragmentation",
+    "actionLabel": "Linked Achievement"
+  },
+  {
+    "slug": "refactoring",
+    "name": "Refactoring",
+    "icon": "UI_Dialog_Portret_Ghost_Main_3990",
+    "badge": "Ghost",
+    "subtitle": "+3 Friendship · +25,000 Progress",
+    "summary": "That last mission was a close call, even for me. The good news is, I’m not getting any communication from my benefactors, so they must believe I’m dead. The bad news? The suit’s got a tracking device, and it’s secured like you wouldn’t believe. \nTo turn it off and not damage the suit - or yours truly - is going to take just the right place and method… but if it works, I’ll finally be working just for me. \nAnd you guys, obviously. Rewards: +3 Friendship · +25,000 Progress · Achievement: Refactoring.",
+    "tags": [
+      "Ghost",
+      "+3 Friendship",
+      "+25,000 Progress"
+    ],
+    "filterGroup": "Ghost",
+    "sources": [
+      "Ghost"
+    ],
+    "actionHref": "/games/yet-another-zombie-survivors/wiki/achievements?q=Refactoring",
+    "actionLabel": "Linked Achievement"
+  },
+  {
+    "slug": "yet-another-ghost-mission",
+    "name": "Yet Another Ghost Mission",
+    "icon": "UI_Dialog_Portret_Ghost_Main_3990",
+    "badge": "Ghost",
+    "subtitle": "+1 Friendship · +15,000 Progress",
+    "summary": "This Ghost’s a Free Spirit now. See what I did there? Feels good to be alive, man. But, I’ve got to admit, without the constant threat of somebody flicking the off switch, life’s a bit less exciting. \nThink we could spice it up a notch? Really get the adrenaline pumping? Rewards: +1 Friendship · +15,000 Progress.",
+    "tags": [
+      "Ghost",
+      "+1 Friendship",
+      "+15,000 Progress"
+    ],
+    "filterGroup": "Ghost",
+    "sources": [
+      "Ghost"
+    ]
+  },
+  {
+    "slug": "yet-another-ghost-mission-2",
+    "name": "Yet Another Ghost Mission",
+    "icon": "UI_Dialog_Portret_Ghost_Main_3990",
+    "badge": "Ghost",
+    "subtitle": "+1 Friendship · +15,000 Progress",
+    "summary": "I realize I messed up, keeping my job a secret for so long. And I know the team’s probably thinking: “What else is Ghost hiding?”. I’m going to tell you right now: nothing. Null secrets. From here on out, I’m an open book. \nHow do I regain their trust, though? Think they might use some fighting tips? Rewards: +1 Friendship · +15,000 Progress.",
+    "tags": [
+      "Ghost",
+      "+1 Friendship",
+      "+15,000 Progress"
+    ],
+    "filterGroup": "Ghost",
+    "sources": [
+      "Ghost"
+    ]
+  },
+  {
+    "slug": "trauma",
+    "name": "Trauma",
+    "icon": "UI_Dialog_Portret_Medic_Main_4114",
+    "badge": "Medic",
+    "subtitle": "+3 Friendship · +5,000 Progress",
+    "summary": "Disposing of the infected is all well and good, but we’re just fighting the symptoms, not the cause. We need to curtail the spread of the virus. I’ve heard about people coming up with a potential cure time and again… all failed so far, but I’ve gathered some promising leads in the process. \nWith this team I might finally gather enough research material to probe some of those leads. Rewards: +3 Friendship · +5,000 Progress · Achievement: Trauma.",
+    "tags": [
+      "Medic",
+      "+3 Friendship",
+      "+5,000 Progress"
+    ],
+    "filterGroup": "Medic",
+    "sources": [
+      "Medic"
+    ],
+    "actionHref": "/games/yet-another-zombie-survivors/wiki/achievements?q=Trauma",
+    "actionLabel": "Linked Achievement"
+  },
+  {
+    "slug": "hemostasis",
+    "name": "Hemostasis",
+    "icon": "UI_Dialog_Portret_Medic_Main_4114",
+    "badge": "Medic",
+    "subtitle": "+3 Friendship · +10,000 Progress",
+    "summary": "There’s no going around it - to continue my research into the virus, I need funds, and lots of them. I did the most I could with the resources we’ve got at our disposal. \nThe kind of equipment and materials required now are only available on the black market - I know where to get them, but the price is steep. \nThis is just how it goes - any serious scientific project requires investment. Rewards: +3 Friendship · +10,000 Progress · Achievement: Hemostasis.",
+    "tags": [
+      "Medic",
+      "+3 Friendship",
+      "+10,000 Progress"
+    ],
+    "filterGroup": "Medic",
+    "sources": [
+      "Medic"
+    ],
+    "actionHref": "/games/yet-another-zombie-survivors/wiki/achievements?q=Hemostasis",
+    "actionLabel": "Linked Achievement"
+  },
+  {
+    "slug": "inflammation",
+    "name": "Inflammation",
+    "icon": "UI_Dialog_Portret_Medic_Main_4114",
+    "badge": "Medic",
+    "subtitle": "+3 Friendship · +15,000 Progress",
+    "summary": "I’ve got my hands on what I need to devise a cure for the virus. This is the closest I’ve ever been to a breakthrough… I have to start clinical trials, and to do that, I’ll need volunteers. \nIt’s going to be difficult, doing all of this strictly above board… but don’t let any moral qualms stop us from taking this necessary step - we need to work with what we’ve got. \nJust send those people my way, I’ll take care of the rest. Rewards: +3 Friendship · +15,000 Progress · Achievement: Inflammation.",
+    "tags": [
+      "Medic",
+      "+3 Friendship",
+      "+15,000 Progress"
+    ],
+    "filterGroup": "Medic",
+    "sources": [
+      "Medic"
+    ],
+    "actionHref": "/games/yet-another-zombie-survivors/wiki/achievements?q=Inflammation",
+    "actionLabel": "Linked Achievement"
+  },
+  {
+    "slug": "proliferation",
+    "name": "Proliferation",
+    "icon": "UI_Dialog_Portret_Medic_Main_4114",
+    "badge": "Medic",
+    "subtitle": "+3 Friendship · +20,000 Progress",
+    "summary": "We’ve got a situation. I tested the cure on the volunteers. Initial response was great - the virus receding almost completely… The problem is, it then came back with a vengeance. \nThose test subjects have now become elite infected. I… I think I screwed up. The research I based this whole thing on, it was never a cure… it was an accelerant. \nI’ve done a lot of harm… more than you know. I need to fix this. Rewards: +3 Friendship · +20,000 Progress · Achievement: Proliferation.",
+    "tags": [
+      "Medic",
+      "+3 Friendship",
+      "+20,000 Progress"
+    ],
+    "filterGroup": "Medic",
+    "sources": [
+      "Medic"
+    ],
+    "actionHref": "/games/yet-another-zombie-survivors/wiki/achievements?q=Proliferation",
+    "actionLabel": "Linked Achievement"
+  },
+  {
+    "slug": "remodelling",
+    "name": "Remodelling",
+    "icon": "UI_Dialog_Portret_Medic_Main_4114",
+    "badge": "Medic",
+    "subtitle": "+3 Friendship · +25,000 Progress",
+    "summary": "I got duped. My so-called colleagues - EX-colleagues - made me believe we were going to develop a universal cure. Cancer, dementia, allergies, you name it - anything in your body that wasn’t working as intended, we’d put back into order. \nMy work contributed to the virus, I can’t undo that. What I CAN do is do my damndest to make up for that mistake. If you think I deserve a second chance… I’d appreciate the help. Rewards: +3 Friendship · +25,000 Progress · Achievement: Remodelling.",
+    "tags": [
+      "Medic",
+      "+3 Friendship",
+      "+25,000 Progress"
+    ],
+    "filterGroup": "Medic",
+    "sources": [
+      "Medic"
+    ],
+    "actionHref": "/games/yet-another-zombie-survivors/wiki/achievements?q=Remodelling",
+    "actionLabel": "Linked Achievement"
+  },
+  {
+    "slug": "yet-another-medic-mission",
+    "name": "Yet Another Medic Mission",
+    "icon": "UI_Dialog_Portret_Medic_Main_4114",
+    "badge": "Medic",
+    "subtitle": "+1 Friendship · +15,000 Progress",
+    "summary": "I was naive working at Parca, but that doesn’t absolve me. If we’re ever going to find a cure for the virus, it’s not going to happen by fingerpointing, nor by self-pity. \nWe have to get boots on Ground Zero and scrounge for anything we can find that’s related to the virus. \nScience let this plague out into the world and science will put it back in. Rewards: +1 Friendship · +15,000 Progress.",
+    "tags": [
+      "Medic",
+      "+1 Friendship",
+      "+15,000 Progress"
+    ],
+    "filterGroup": "Medic",
+    "sources": [
+      "Medic"
+    ]
+  },
+  {
+    "slug": "yet-another-medic-mission-2",
+    "name": "Yet Another Medic Mission",
+    "icon": "UI_Dialog_Portret_Medic_Main_4114",
+    "badge": "Medic",
+    "subtitle": "+1 Friendship · +15,000 Progress",
+    "summary": "Time I lived up to my nickname and be the adult in the room, I guess. The team could work on their health. Proper diets and regular exercise would be a good starting point… who am I kidding. \nInstead, let’s maybe focus on completing missions with less blunt trauma and zombie bites. I know we’re all supposed to be immune, but better not take unnecessary risks… Rewards: +1 Friendship · +15,000 Progress.",
+    "tags": [
+      "Medic",
+      "+1 Friendship",
+      "+15,000 Progress"
+    ],
+    "filterGroup": "Medic",
+    "sources": [
+      "Medic"
+    ]
+  },
+  {
+    "slug": "exposure",
+    "name": "Exposure",
+    "icon": "UI_Dialog_Portret_Pyro_Main_4452",
+    "badge": "Pyro",
+    "subtitle": "+3 Friendship · +5,000 Progress",
+    "summary": "People tend to think I’m a pyromaniac for the fun of it. They’re not entirely wrong. But there is a philosophy to it - flames are a natural, physical, chemical phenomenon. \nIn nature, they’ve got a specific purpose: to make room for what comes next. They burn down the old and prepare the soil for the new. \nGive me a chance to demonstrate - I think seeing is believing. Rewards: +3 Friendship · +5,000 Progress · Achievement: Exposure.",
+    "tags": [
+      "Pyro",
+      "+3 Friendship",
+      "+5,000 Progress"
+    ],
+    "filterGroup": "Pyro",
+    "sources": [
+      "Pyro"
+    ],
+    "actionHref": "/games/yet-another-zombie-survivors/wiki/achievements?q=Exposure",
+    "actionLabel": "Linked Achievement"
+  },
+  {
+    "slug": "accelerant",
+    "name": "Accelerant",
+    "icon": "UI_Dialog_Portret_Pyro_Main_4452",
+    "badge": "Pyro",
+    "subtitle": "+3 Friendship · +10,000 Progress",
+    "summary": "I’ll be the first to say that rebuilding after this ordeal is going to be tough. Some people are already putting in the work though. I’ve got a few contacts in a nomad settlement - they call it Tent-town. \nThey’re still looking for a place to settle down, but they’re some good people… and the horde’s coming their way. \nThey’re exposed where they are - think we could keep the infected busy while they clear out? Rewards: +3 Friendship · +10,000 Progress · Achievement: Accelerant.",
+    "tags": [
+      "Pyro",
+      "+3 Friendship",
+      "+10,000 Progress"
+    ],
+    "filterGroup": "Pyro",
+    "sources": [
+      "Pyro"
+    ],
+    "actionHref": "/games/yet-another-zombie-survivors/wiki/achievements?q=Accelerant",
+    "actionLabel": "Linked Achievement"
+  },
+  {
+    "slug": "flashover",
+    "name": "Flashover",
+    "icon": "UI_Dialog_Portret_Pyro_Main_4452",
+    "badge": "Pyro",
+    "subtitle": "+3 Friendship · +15,000 Progress",
+    "summary": "Remember what I told you about fire? I’ve got an idea that will prove my point. Tent-town is debating where to settle down, and I know just the place. All we’ve got to do is clean it up a little. \nGetting rid of the infected there - sure. But burning out the virus and clear-cutting the infested flora in preparation for the settlers should be our primary concern. \nWe can purify it all to set up a precedent for the future. Rewards: +3 Friendship · +15,000 Progress · Achievement: Flashover.",
+    "tags": [
+      "Pyro",
+      "+3 Friendship",
+      "+15,000 Progress"
+    ],
+    "filterGroup": "Pyro",
+    "sources": [
+      "Pyro"
+    ],
+    "actionHref": "/games/yet-another-zombie-survivors/wiki/achievements?q=Flashover",
+    "actionLabel": "Linked Achievement"
+  },
+  {
+    "slug": "backdraft",
+    "name": "Backdraft",
+    "icon": "UI_Dialog_Portret_Pyro_Main_4452",
+    "badge": "Pyro",
+    "subtitle": "+3 Friendship · +20,000 Progress",
+    "summary": "I told Tent-town about the settlement spot we prepared, but they declined. They want to adopt one of the abandoned cities. I’m not gonna pretend I understand it. Why make the same mistakes instead of getting a fresh start? \nSo, my previous request was a waste of time - sorry about that. I’m not mad, just disappointed - I thought we wanted the same thing… But I guess I could help them move, at least. Rewards: +3 Friendship · +20,000 Progress · Achievement: Backdraft.",
+    "tags": [
+      "Pyro",
+      "+3 Friendship",
+      "+20,000 Progress"
+    ],
+    "filterGroup": "Pyro",
+    "sources": [
+      "Pyro"
+    ],
+    "actionHref": "/games/yet-another-zombie-survivors/wiki/achievements?q=Backdraft",
+    "actionLabel": "Linked Achievement"
+  },
+  {
+    "slug": "rekindle",
+    "name": "Rekindle",
+    "icon": "UI_Dialog_Portret_Pyro_Main_4452",
+    "badge": "Pyro",
+    "subtitle": "+3 Friendship · +25,000 Progress",
+    "summary": "Tent-town isn’t going to be called that much longer now. I realized I was being kinda foolish. I assumed they’d just accept my point of view, like I wanted the team here to see the world my way. \nI get it. Not everyone wants to start from a clean slate. I might not get my rebuilt utopia yet, but I can still help people start anew. How about we go and liberate a city? Rewards: +3 Friendship · +25,000 Progress · Achievement: Rekindle.",
+    "tags": [
+      "Pyro",
+      "+3 Friendship",
+      "+25,000 Progress"
+    ],
+    "filterGroup": "Pyro",
+    "sources": [
+      "Pyro"
+    ],
+    "actionHref": "/games/yet-another-zombie-survivors/wiki/achievements?q=Rekindle",
+    "actionLabel": "Linked Achievement"
+  },
+  {
+    "slug": "yet-another-pyro-mission",
+    "name": "Yet Another Pyro Mission",
+    "icon": "UI_Dialog_Portret_Pyro_Main_4452",
+    "badge": "Pyro",
+    "subtitle": "+1 Friendship · +15,000 Progress",
+    "summary": "Not everyone might be keen on demolishing the old to bring in the new, but I’d argue we still need to be ready for anything - and that means being able to make do with basic solutions. \nI could share some of my know-how. There’s a surprising amount of things you can get done with just a few simple tools. Rewards: +1 Friendship · +15,000 Progress.",
+    "tags": [
+      "Pyro",
+      "+1 Friendship",
+      "+15,000 Progress"
+    ],
+    "filterGroup": "Pyro",
+    "sources": [
+      "Pyro"
+    ]
+  },
+  {
+    "slug": "yet-another-pyro-mission-2",
+    "name": "Yet Another Pyro Mission",
+    "icon": "UI_Dialog_Portret_Pyro_Main_4452",
+    "badge": "Pyro",
+    "subtitle": "+1 Friendship · +15,000 Progress",
+    "summary": "Now that I’m in my “hearing people out” phase, I want to make the most out of it. I’m open to seeing how everybody else works. Maybe not focus so much on fire and blowing stuff up. Mix things up a bit. \nFeel free to encourage everyone to show off and let’s see the kind of chaos that ensues. Rewards: +1 Friendship · +15,000 Progress.",
+    "tags": [
+      "Pyro",
+      "+1 Friendship",
+      "+15,000 Progress"
+    ],
+    "filterGroup": "Pyro",
+    "sources": [
+      "Pyro"
+    ]
+  },
+  {
+    "slug": "observation",
+    "name": "Observation",
+    "icon": "UI_Dialog_Portret_Mechanic_Main_5154",
+    "badge": "Mechanic",
+    "subtitle": "+3 Friendship · +5,000 Progress",
+    "summary": "Every now and again, I get kind of bored with my current set-up. That’s how I ended up here, actually. Right now I’m comfortable with you guys, so don’t sweat, but I do think it’s high time for an upgrade to my mechanical arm buddy. \nI tend to just scrounge up whatever and look for spare parts. Help me fill up my backpack and I’ll see what I can cook up. Rewards: +3 Friendship · +5,000 Progress · Achievement: Observation.",
+    "tags": [
+      "Mechanic",
+      "+3 Friendship",
+      "+5,000 Progress"
+    ],
+    "filterGroup": "Mechanic",
+    "sources": [
+      "Mechanic"
+    ],
+    "actionHref": "/games/yet-another-zombie-survivors/wiki/achievements?q=Observation",
+    "actionLabel": "Linked Achievement"
+  },
+  {
+    "slug": "formulation",
+    "name": "Formulation",
+    "icon": "UI_Dialog_Portret_Mechanic_Main_5154",
+    "badge": "Mechanic",
+    "subtitle": "+3 Friendship · +10,000 Progress",
+    "summary": "When it comes to ridiculous inventions I’ve got a certain reputation to uphold. My latest idea requires a live presentation, because nobody wants to believe me it’ll work. \nI’d do it in the base, but… I’m certain it’ll work, but it might work TOO well, you know? I’m a responsible inventor, so I try limiting the collateral damage to the infected. Rewards: +3 Friendship · +10,000 Progress · Achievement: Formulation.",
+    "tags": [
+      "Mechanic",
+      "+3 Friendship",
+      "+10,000 Progress"
+    ],
+    "filterGroup": "Mechanic",
+    "sources": [
+      "Mechanic"
+    ],
+    "actionHref": "/games/yet-another-zombie-survivors/wiki/achievements?q=Formulation",
+    "actionLabel": "Linked Achievement"
+  },
+  {
+    "slug": "hypothesis",
+    "name": "Hypothesis",
+    "icon": "UI_Dialog_Portret_Mechanic_Main_5154",
+    "badge": "Mechanic",
+    "subtitle": "+3 Friendship · +15,000 Progress",
+    "summary": "Gosh, I’m bored. What’s the point of having all the freedom in the world and wasting it on not having fun? I need something that’s equal parts exciting and amusing. Like, remember those crash test dummy videos back in the day? \nSomething like that, but… live. I’m thinking, maybe watching zombies hit by trains while dodging said trains… we can do that, right? Pretty please? Rewards: +3 Friendship · +15,000 Progress · Achievement: Hypothesis.",
+    "tags": [
+      "Mechanic",
+      "+3 Friendship",
+      "+15,000 Progress"
+    ],
+    "filterGroup": "Mechanic",
+    "sources": [
+      "Mechanic"
+    ],
+    "actionHref": "/games/yet-another-zombie-survivors/wiki/achievements?q=Hypothesis",
+    "actionLabel": "Linked Achievement"
+  },
+  {
+    "slug": "antithesis",
+    "name": "Antithesis",
+    "icon": "UI_Dialog_Portret_Mechanic_Main_5154",
+    "badge": "Mechanic",
+    "subtitle": "+3 Friendship · +20,000 Progress",
+    "summary": "I might have gotten a bit carried away lately. Having fun despite the apocalypse is important, don’t get me wrong, but… I’m just kind of tired. I’ve been riding this high since the beginning of the virus, feeling like nothing matters anymore. \nIt was liberating for a time, but now I feel like I’m missing something. Everybody here has some kind of long-term plan. Me? Not really. Might be time to think this through… Rewards: +3 Friendship · +20,000 Progress · Achievement: Antithesis.",
+    "tags": [
+      "Mechanic",
+      "+3 Friendship",
+      "+20,000 Progress"
+    ],
+    "filterGroup": "Mechanic",
+    "sources": [
+      "Mechanic"
+    ],
+    "actionHref": "/games/yet-another-zombie-survivors/wiki/achievements?q=Antithesis",
+    "actionLabel": "Linked Achievement"
+  },
+  {
+    "slug": "synthesis",
+    "name": "Synthesis",
+    "icon": "UI_Dialog_Portret_Mechanic_Main_5154",
+    "badge": "Mechanic",
+    "subtitle": "+3 Friendship · +25,000 Progress",
+    "summary": "I’ve given it some thought, and I think I need to work on my long-term problem solving. I don’t want to just keep it theoretical, either. I learn by doing, so here’s the deal: the virus is our primary concern now, and I’ve got an idea or two about how to contain it. \nGive me a chance to prove that I’m not just a one-note improviser. I want the others to see what I can do… and yeah, maybe I need a little encouragement myself. Rewards: +3 Friendship · +25,000 Progress · Achievement: Synthesis.",
+    "tags": [
+      "Mechanic",
+      "+3 Friendship",
+      "+25,000 Progress"
+    ],
+    "filterGroup": "Mechanic",
+    "sources": [
+      "Mechanic"
+    ],
+    "actionHref": "/games/yet-another-zombie-survivors/wiki/achievements?q=Synthesis",
+    "actionLabel": "Linked Achievement"
+  },
+  {
+    "slug": "yet-another-mechanic-mission",
+    "name": "Yet Another Mechanic Mission",
+    "icon": "UI_Dialog_Portret_Mechanic_Main_5154",
+    "badge": "Mechanic",
+    "subtitle": "+1 Friendship · +15,000 Progress",
+    "summary": "There's underclocking, there's overclocking and then there's this one idea I've had... nothing too crazy, but I would like to see someone push the limits of what they can do. \nThat way, I'll get an idea of what to aim for... Rewards: +1 Friendship · +15,000 Progress.",
+    "tags": [
+      "Mechanic",
+      "+1 Friendship",
+      "+15,000 Progress"
+    ],
+    "filterGroup": "Mechanic",
+    "sources": [
+      "Mechanic"
+    ]
+  },
+  {
+    "slug": "yet-another-mechanic-mission-2",
+    "name": "Yet Another Mechanic Mission",
+    "icon": "UI_Dialog_Portret_Mechanic_Main_5154",
+    "badge": "Mechanic",
+    "subtitle": "+1 Friendship · +15,000 Progress",
+    "summary": "I know my reputation around here. I’m the crazy girl, no care in the world… fun to be around, I hope! And it’s clear this bunch of losers need to cheer up now and again. \nSo sure, I’ll put on that hat - when I feel like it. Now’s good! How about we pimp out some weapons? Rewards: +1 Friendship · +15,000 Progress.",
+    "tags": [
+      "Mechanic",
+      "+1 Friendship",
+      "+15,000 Progress"
+    ],
+    "filterGroup": "Mechanic",
+    "sources": [
+      "Mechanic"
+    ]
+  },
+  {
+    "slug": "seeding",
+    "name": "Seeding",
+    "icon": "UI_Dialog_Portret_Ranger_Main_5985",
+    "badge": "Ranger",
+    "subtitle": "+3 Friendship · +5,000 Progress",
+    "summary": "I've got a favor to ask. I know of a pack of strays who are sticking together for survival. They keep to a piece of wilderness, but the Horde got close recently. \nI'd hate for them doggos to get hurt. We should clear out the Horde, or at least carve a way out for those animals to find a new home. Rewards: +3 Friendship · +5,000 Progress · Achievement: Seeding.",
+    "tags": [
+      "Ranger",
+      "+3 Friendship",
+      "+5,000 Progress"
+    ],
+    "filterGroup": "Ranger",
+    "sources": [
+      "Ranger"
+    ],
+    "actionHref": "/games/yet-another-zombie-survivors/wiki/achievements?q=Seeding",
+    "actionLabel": "Linked Achievement"
+  },
+  {
+    "slug": "germination",
+    "name": "Germination",
+    "icon": "UI_Dialog_Portret_Ranger_Main_5985",
+    "badge": "Ranger",
+    "subtitle": "+3 Friendship · +10,000 Progress",
+    "summary": "Hey. Could you... I mean, can we... sorry. I've got a lot on my mind since... nevermind. One thing at a time. \nMy falcon has a rare disease, and it's about time for the girl's next booster shot. \nI'd really appreciate the help. Please. Rewards: +3 Friendship · +10,000 Progress · Achievement: Germination.",
+    "tags": [
+      "Ranger",
+      "+3 Friendship",
+      "+10,000 Progress"
+    ],
+    "filterGroup": "Ranger",
+    "sources": [
+      "Ranger"
+    ],
+    "actionHref": "/games/yet-another-zombie-survivors/wiki/achievements?q=Germination",
+    "actionLabel": "Linked Achievement"
+  },
+  {
+    "slug": "sprouting",
+    "name": "Sprouting",
+    "icon": "UI_Dialog_Portret_Ranger_Main_5985",
+    "badge": "Ranger",
+    "subtitle": "+3 Friendship · +15,000 Progress",
+    "summary": "I'm not much of a talker. Spent a lot of time away from people. On those occassions when I got close... it didn't always go well. I saw something, a few outings ago. It stirred some ugly memories and it's been gnawing at me ever since. \nI have to know for sure... there's a case file that I need to see. It'll be tough getting through the Horde there, but I'm sure the menagerie will help me. Will you? Rewards: +3 Friendship · +15,000 Progress · Achievement: Sprouting.",
+    "tags": [
+      "Ranger",
+      "+3 Friendship",
+      "+15,000 Progress"
+    ],
+    "filterGroup": "Ranger",
+    "sources": [
+      "Ranger"
+    ],
+    "actionHref": "/games/yet-another-zombie-survivors/wiki/achievements?q=Sprouting",
+    "actionLabel": "Linked Achievement"
+  },
+  {
+    "slug": "sapling",
+    "name": "Sapling",
+    "icon": "UI_Dialog_Portret_Ranger_Main_5985",
+    "badge": "Ranger",
+    "subtitle": "+3 Friendship · +20,000 Progress",
+    "summary": "The file I found in the city... it's a police profile, it's about me, and it's worse than I thought. I thought I got away with what I did, but... once this is all over, they'll go after me. \nI killed some people, ok? Bad people. I thought they deserved it at the time. I still do, but... there's a place that I need to check out. Cover up the trail I left. I need to make sure. Rewards: +3 Friendship · +20,000 Progress · Achievement: Sapling.",
+    "tags": [
+      "Ranger",
+      "+3 Friendship",
+      "+20,000 Progress"
+    ],
+    "filterGroup": "Ranger",
+    "sources": [
+      "Ranger"
+    ],
+    "actionHref": "/games/yet-another-zombie-survivors/wiki/achievements?q=Sapling",
+    "actionLabel": "Linked Achievement"
+  },
+  {
+    "slug": "flowering",
+    "name": "Flowering",
+    "icon": "UI_Dialog_Portret_Ranger_Main_5985",
+    "badge": "Ranger",
+    "subtitle": "+3 Friendship · +25,000 Progress",
+    "summary": "It was selfish of me to push for that trip to the desert. I put the menagerie... my family, at risk. The team, too. All so I could escape my responsibility, and even that was for nothing. The truth will come out, sooner or later. \nI need to face justice when it does. But, for now, I'd like to make amends. The families of the tresspassers I killed... they're out there, somewhere. I need access to a database, the largest there is. \nI'll find them all, after this is all done. Find them, apologize, seek forgiveness... and finally be at peace. Rewards: +3 Friendship · +25,000 Progress · Achievement: Flowering.",
+    "tags": [
+      "Ranger",
+      "+3 Friendship",
+      "+25,000 Progress"
+    ],
+    "filterGroup": "Ranger",
+    "sources": [
+      "Ranger"
+    ],
+    "actionHref": "/games/yet-another-zombie-survivors/wiki/achievements?q=Flowering",
+    "actionLabel": "Linked Achievement"
+  },
+  {
+    "slug": "yet-another-ranger-mission",
+    "name": "Yet Another Ranger Mission",
+    "icon": "UI_Dialog_Portret_Ranger_Main_5985",
+    "badge": "Ranger",
+    "subtitle": "+1 Friendship · +15,000 Progress",
+    "summary": "I kept to myself for the last few years and I'm just realizing that I missed out on a lot. I'd be happy to watch and learn, even if your methods aren't what I'd pick... \nI'm open to being pleasantly surprised. Rewards: +1 Friendship · +15,000 Progress.",
+    "tags": [
+      "Ranger",
+      "+1 Friendship",
+      "+15,000 Progress"
+    ],
+    "filterGroup": "Ranger",
+    "sources": [
+      "Ranger"
+    ]
+  },
+  {
+    "slug": "yet-another-ranger-mission-2",
+    "name": "Yet Another Ranger Mission",
+    "icon": "UI_Dialog_Portret_Ranger_Main_5985",
+    "badge": "Ranger",
+    "subtitle": "+1 Friendship · +15,000 Progress",
+    "summary": "One thing I never quite got was people's insistence on owning things. All that clutter weighs everyone down, keeps you rooted in place. \nHow about you try wanting less for a change? See if it makes you look at life differently. Rewards: +1 Friendship · +15,000 Progress.",
+    "tags": [
+      "Ranger",
+      "+1 Friendship",
+      "+15,000 Progress"
+    ],
+    "filterGroup": "Ranger",
+    "sources": [
+      "Ranger"
+    ]
+  },
+  {
+    "slug": "prologos",
+    "name": "Prologos",
+    "badge": "General Hub",
+    "subtitle": "+3 Friendship · +5,000 Progress",
+    "summary": "\"…this is [incomprehensible] broadcasting from *static*... some kind of fancy helicopter crashed in the area. Any scavengers are welcome to check for scraps. \nThe pilot parachuted out, but not giving them much of a chance… the place is crawling with zombies… though I guess that’s true of just about anywhere.\"\n - Survivor broadcast from the Isolated City. Might be worth checking out. Rewards: +3 Friendship · +5,000 Progress · Achievement: Prologos.",
+    "tags": [
+      "General Hub",
+      "+3 Friendship",
+      "+5,000 Progress"
+    ],
+    "filterGroup": "General Hub",
+    "sources": [
+      "General Hub"
+    ],
+    "actionHref": "/games/yet-another-zombie-survivors/wiki/achievements?q=Prologos",
+    "actionLabel": "Linked Achievement"
+  },
+  {
+    "slug": "parodos",
+    "name": "Parodos",
+    "badge": "General Hub",
+    "subtitle": "+3 Friendship · +5,000 Progress",
+    "summary": "\"…I’m telling you, it was one dude. Or lady, hard to say - they were dressed in these loose fighter pilot overalls. Whoever they are, I’ve been seeing them all around town, setting up antennas or something. \nI’m getting interference now, all the time… it’s the government, for sure…\" \n- Survivor broadcast from the Isolated City. Whatever the stranger left behind, it might help us decode the Black Box. Rewards: +3 Friendship · +5,000 Progress · Achievement: Parodos.",
+    "tags": [
+      "General Hub",
+      "+3 Friendship",
+      "+5,000 Progress"
+    ],
+    "filterGroup": "General Hub",
+    "sources": [
+      "General Hub"
+    ],
+    "actionHref": "/games/yet-another-zombie-survivors/wiki/achievements?q=Parodos",
+    "actionLabel": "Linked Achievement"
+  },
+  {
+    "slug": "stasimon",
+    "name": "Stasimon",
+    "badge": "General Hub",
+    "subtitle": "+3 Friendship · +5,000 Progress",
+    "summary": "\"…the truth is I’m already dead… whoever’s got the black box, you can trace... verify it yourself, input my callsign - Tower - password… Revelation9-1… \nThe last stop is where I refuelled. Make them talk.\" \n- the VTOL pilot’s broadcast. With that information, we unlocked the Black Box and accessed the flight data, tracking the VTOL’s path to a remote base. Who’s out there? Rewards: +3 Friendship · +5,000 Progress · Achievement: Stasimon.",
+    "tags": [
+      "General Hub",
+      "+3 Friendship",
+      "+5,000 Progress"
+    ],
+    "filterGroup": "General Hub",
+    "sources": [
+      "General Hub"
+    ],
+    "actionHref": "/games/yet-another-zombie-survivors/wiki/achievements?q=Stasimon",
+    "actionLabel": "Linked Achievement"
+  },
+  {
+    "slug": "exodus",
+    "name": "Exodus",
+    "badge": "General Hub",
+    "subtitle": "+3 Friendship · +5,000 Progress",
+    "summary": "\"…yeah, I used to refuel there. They squeezed you for all you had, but the gas was really high quality. Asked the guy where they get it from, he gave me a major evil eye, so I didn’t push it. \nThen poof, everybody’s gone overnight. Maybe some kind of accident? The ground kept rumbling while I was there…\"\n - Survivor broadcast from the Vile Wasteland. We must’ve missed something, nobody’s that thorough. Rewards: +3 Friendship · +5,000 Progress · Achievement: Exodus.",
+    "tags": [
+      "General Hub",
+      "+3 Friendship",
+      "+5,000 Progress"
+    ],
+    "filterGroup": "General Hub",
+    "sources": [
+      "General Hub"
+    ],
+    "actionHref": "/games/yet-another-zombie-survivors/wiki/achievements?q=Exodus",
+    "actionLabel": "Linked Achievement"
+  },
+  {
+    "slug": "catharsis",
+    "name": "Catharsis",
+    "badge": "General Hub",
+    "subtitle": "+3 Friendship · +5,000 Progress",
+    "summary": "\"…they looked ex-military. Delirious, probably infected. It’s been a few days, and now I’m hearing the zombies here are… commanded… by somebody? \nThe horde’s enough of a problem when they’re just shambling around, somebody’s gotta do something…\" \n- Survivor broadcast from the Isolated City. The notes we recovered from the Vile Wasteland contained research on the virus… What did that pilot know? Rewards: +3 Friendship · +5,000 Progress · Achievement: Catharsis.",
+    "tags": [
+      "General Hub",
+      "+3 Friendship",
+      "+5,000 Progress"
+    ],
+    "filterGroup": "General Hub",
+    "sources": [
+      "General Hub"
+    ],
+    "actionHref": "/games/yet-another-zombie-survivors/wiki/achievements?q=Catharsis",
+    "actionLabel": "Linked Achievement"
+  },
+  {
+    "slug": "genesis",
+    "name": "Genesis",
+    "badge": "General Hub",
+    "subtitle": "+3 Friendship · +10,000 Progress",
+    "summary": "\"…Bradbury Protocol? Means they burned it all… the bastards. The Hermit said they’d immunize me, but they made me into a monster. \nListen. The pocket in my jumpsuit. Coordinates… kill me, then take them… Quick, I can’t hold back…\"\n - Tower’s final moments of clarity. These coordinates and the nickname “The Hermit” are our only leads now. Rewards: +3 Friendship · +10,000 Progress · Achievement: Genesis.",
+    "tags": [
+      "General Hub",
+      "+3 Friendship",
+      "+10,000 Progress"
+    ],
+    "filterGroup": "General Hub",
+    "sources": [
+      "General Hub"
+    ],
+    "actionHref": "/games/yet-another-zombie-survivors/wiki/achievements?q=Genesis",
+    "actionLabel": "Linked Achievement"
+  },
+  {
+    "slug": "growth",
+    "name": "Growth",
+    "badge": "General Hub",
+    "subtitle": "+3 Friendship · +10,000 Progress",
+    "summary": "\"The pilot was telling the truth. The traces of the serum in those vials you found show a defensive response against the virus, only to later incubate it and accelerate its mutation. That place must have been a testing ground.\" \n- test results on the vials, some stamped by “Hermit”, came back. We need to find something to link them to the serum’s manufacturer. Rewards: +3 Friendship · +10,000 Progress · Achievement: Growth.",
+    "tags": [
+      "General Hub",
+      "+3 Friendship",
+      "+10,000 Progress"
+    ],
+    "filterGroup": "General Hub",
+    "sources": [
+      "General Hub"
+    ],
+    "actionHref": "/games/yet-another-zombie-survivors/wiki/achievements?q=Growth",
+    "actionLabel": "Linked Achievement"
+  },
+  {
+    "slug": "troubles",
+    "name": "Troubles",
+    "badge": "General Hub",
+    "subtitle": "+3 Friendship · +10,000 Progress",
+    "summary": "\"That symbol you described, I’ve seen it on some containers. Abandoned in the middle of nowhere. Never took a closer look - there’s something stalking the area. Something big…\" \n- Survivor tipoff from the Vile Wasteland. We’ve got the approximate location, but we’ll have to clean out the horde before investigating. Rewards: +3 Friendship · +10,000 Progress · Achievement: Troubles.",
+    "tags": [
+      "General Hub",
+      "+3 Friendship",
+      "+10,000 Progress"
+    ],
+    "filterGroup": "General Hub",
+    "sources": [
+      "General Hub"
+    ],
+    "actionHref": "/games/yet-another-zombie-survivors/wiki/achievements?q=Troubles",
+    "actionLabel": "Linked Achievement"
+  },
+  {
+    "slug": "universal-state",
+    "name": "Universal State",
+    "badge": "General Hub",
+    "subtitle": "+3 Friendship · +10,000 Progress",
+    "summary": "\"Volunteers to Tabr Outpost; vials to Hub 17; request from Hermit - pick up at Site Sorna - contents: REDACTED; produce batch to Hub 17; personnel to Parca HQ; VTOL replacement parts to Tabr Outpost; priority orders from Chariot - express delivery to Parca HQ\" \n- the latest cargo manifests of the ruined train we found. Researching “Parca” - meanwhile, we might have identified Hub 17. Search for clues. Rewards: +3 Friendship · +10,000 Progress · Achievement: Universal State.",
+    "tags": [
+      "General Hub",
+      "+3 Friendship",
+      "+10,000 Progress"
+    ],
+    "filterGroup": "General Hub",
+    "sources": [
+      "General Hub"
+    ],
+    "actionHref": "/games/yet-another-zombie-survivors/wiki/achievements?q=Universal State",
+    "actionLabel": "Linked Achievement"
+  },
+  {
+    "slug": "desintegration",
+    "name": "Desintegration",
+    "badge": "General Hub",
+    "subtitle": "+3 Friendship · +10,000 Progress",
+    "summary": "\"PARCA - Put Your Future In Our Hands\" \n- Parca company slogan. Almost unknown, seemingly minor advisor and tech firm… which did contract work for clients ranging from the government to the army. \nWe need to pinpoint their HQ, using their broadcasts in the Dead Terminal. Provided we find the proper receiver, first… Rewards: +3 Friendship · +10,000 Progress · Achievement: Desintegration.",
+    "tags": [
+      "General Hub",
+      "+3 Friendship",
+      "+10,000 Progress"
+    ],
+    "filterGroup": "General Hub",
+    "sources": [
+      "General Hub"
+    ],
+    "actionHref": "/games/yet-another-zombie-survivors/wiki/achievements?q=Desintegration",
+    "actionLabel": "Linked Achievement"
+  },
+  {
+    "slug": "adsorption",
+    "name": "Adsorption",
+    "badge": "General Hub",
+    "subtitle": "+3 Friendship · +15,000 Progress",
+    "summary": "\"Chariot here. Be advised, Hermit is AWOL. Looks like the old man finally lost it. Probably headed to Site Sorna. If seen, do not intervene - report directly to me on this channel. All hands to Hub 17 - repeated unauthorized access by a group of survivors. Chariot out.\" \n- automated recording heard on the Dead Terminal radiowaves. We’ll stay away for now, but following Hermit to what we think is Green Hell is worth a shot. Rewards: +3 Friendship · +15,000 Progress · Achievement: Adsorption.",
+    "tags": [
+      "General Hub",
+      "+3 Friendship",
+      "+15,000 Progress"
+    ],
+    "filterGroup": "General Hub",
+    "sources": [
+      "General Hub"
+    ],
+    "actionHref": "/games/yet-another-zombie-survivors/wiki/achievements?q=Adsorption",
+    "actionLabel": "Linked Achievement"
+  },
+  {
+    "slug": "penetration",
+    "name": "Penetration",
+    "badge": "General Hub",
+    "subtitle": "+3 Friendship · +15,000 Progress",
+    "summary": "\"Chariot here. The Board just approved the deployment of the Omega batch. Your life’s work is complete, Hermit. Congratulations. \nI expect you in the lab - I was authorized to oversee the conclusion of your contract. Champagne’s getting warm, so get your ass in here asap.\" \n- final message on Hermit’s communicator, recovered from his mutated body. We have to get to Parca’s Lab, and fast. Rewards: +3 Friendship · +15,000 Progress · Achievement: Penetration.",
+    "tags": [
+      "General Hub",
+      "+3 Friendship",
+      "+15,000 Progress"
+    ],
+    "filterGroup": "General Hub",
+    "sources": [
+      "General Hub"
+    ],
+    "actionHref": "/games/yet-another-zombie-survivors/wiki/achievements?q=Penetration",
+    "actionLabel": "Linked Achievement"
+  },
+  {
+    "slug": "replication",
+    "name": "Replication",
+    "badge": "General Hub",
+    "subtitle": "+3 Friendship · +15,000 Progress",
+    "summary": "\"Hey, Survivors. This is Chariot speaking. You made a goddamn mess that I’ll now have to clean up. Word of advice: stay the hell out of Parca’s business. \nIf it’s answers you’re looking for, you’ll get them soon enough… just like everybody else.\" \n- Chariot’s audio message delivered to our base. Threats or no, there’s no backing out now. We’re going back there. Rewards: +3 Friendship · +15,000 Progress · Achievement: Replication.",
+    "tags": [
+      "General Hub",
+      "+3 Friendship",
+      "+15,000 Progress"
+    ],
+    "filterGroup": "General Hub",
+    "sources": [
+      "General Hub"
+    ],
+    "actionHref": "/games/yet-another-zombie-survivors/wiki/achievements?q=Replication",
+    "actionLabel": "Linked Achievement"
+  },
+  {
+    "slug": "assembly",
+    "name": "Assembly",
+    "badge": "General Hub",
+    "subtitle": "+3 Friendship · +15,000 Progress",
+    "summary": "\"You’ve had your chance to stay away. You want front row seats? Hub 17 is where it’s happening. Omega batch is getting distributed all around the country, then beyond. You’re welcome to try and stop it… but I’m not going to make it easy for you.\" \n- Chariot’s second audio message. We tracked it to the Dead Terminal. We’ve got to stop the virus from getting shipped out. Rewards: +3 Friendship · +15,000 Progress · Achievement: Assembly.",
+    "tags": [
+      "General Hub",
+      "+3 Friendship",
+      "+15,000 Progress"
+    ],
+    "filterGroup": "General Hub",
+    "sources": [
+      "General Hub"
+    ],
+    "actionHref": "/games/yet-another-zombie-survivors/wiki/achievements?q=Assembly",
+    "actionLabel": "Linked Achievement"
+  },
+  {
+    "slug": "release",
+    "name": "Release",
+    "badge": "General Hub",
+    "subtitle": "+3 Friendship · +15,000 Progress",
+    "summary": "\"Chariot requested in Parca Lab. Omega variant source in jeopardy. Alpha Infected unstable. The Board demands addressing the situation immediately. Respond.\" \n- message on Chariot’s personal communicator. With Chariot’s defeat, the shipments halted. We need to nip this in the bud. Back to Parca… one last time. Rewards: +3 Friendship · +15,000 Progress · Achievement: Release.",
+    "tags": [
+      "General Hub",
+      "+3 Friendship",
+      "+15,000 Progress"
+    ],
+    "filterGroup": "General Hub",
+    "sources": [
+      "General Hub"
+    ],
+    "actionHref": "/games/yet-another-zombie-survivors/wiki/achievements?q=Release",
+    "actionLabel": "Linked Achievement"
+  },
+  {
+    "slug": "convalescence",
+    "name": "Convalescence",
+    "badge": "General Hub",
+    "subtitle": "+1 Friendship · +10,000 Progress",
+    "summary": "\"Omega Variant Infected spotted. Where’s the elite team specializing in taking these guys out when you need them?!\" \n- We’re right here. And we’re ready to finish what we started. Rewards: +1 Friendship · +10,000 Progress.",
+    "tags": [
+      "General Hub",
+      "+1 Friendship",
+      "+10,000 Progress"
+    ],
+    "filterGroup": "General Hub",
+    "sources": [
+      "General Hub"
+    ]
+  }
+]

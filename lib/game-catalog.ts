@@ -15,6 +15,17 @@ export type GameLibrary = {
 
 export const gameLibraries: GameLibrary[] = [
   {
+    slug: 'yet-another-zombie-survivors',
+    title: 'Yet Another Zombie Survivors',
+    type: 'Squad-based survivorslike',
+    version: 'Patch 1.0.2',
+    description: 'Browse 976 survivors, weapons, abilities, items, badges, Skill Tree upgrades, bosses, quests, achievements, and 7 IL2CPP-verified guides.',
+    status: 'LIVE',
+    guideCount: 7,
+    categories: ['Survivors', 'Weapons', 'Abilities', 'Items', 'Skill Tree', 'Bosses'],
+    sourceHref: 'https://store.steampowered.com/app/2163330/Yet_Another_Zombie_Survivors/',
+  },
+  {
     slug: 'lost-castle-2',
     title: 'Lost Castle 2',
     type: 'Co-op action roguelite',
@@ -170,17 +181,6 @@ export const gameLibraries: GameLibrary[] = [
     contentLabel: 'Wiki reference',
     categories: ['Weapons', 'Weapon Upgrades', 'Artifacts', 'Tablets', 'Costumes', 'Bosses'],
     sourceHref: 'https://store.steampowered.com/app/2436940/Sephiria/',
-  },
-  {
-    slug: 'yet-another-zombie-survivors',
-    title: 'Yet Another Zombie Survivors',
-    type: 'Squad-based survivorslike',
-    version: 'Source-backed guides · September 2026',
-    description: 'Build around the leader perk, keep the squad moving, and turn missions into deliberate unlock routes.',
-    status: 'LIVE',
-    guideCount: 10,
-    categories: ['Start', 'Characters', 'Squads', 'Upgrades', 'Achievements', 'Bosses'],
-    sourceHref: 'https://yetanotherzombie.wiki/guides/beginner-guide',
   },
   {
     slug: 'void-breaker',

@@ -55,6 +55,12 @@ import {
 } from '@/components/game-wiki/lost-castle-2-config';
 import { lostCastle2DeepGuides } from '@/lib/lost-castle-2-guides-data';
 import {
+  yazsPaths,
+  yazsWikiCategories,
+  yazsWikiMeta,
+} from '@/components/game-wiki/yet-another-zombie-survivors-config';
+import { yazsDeepGuides } from '@/lib/yet-another-zombie-survivors-guides-data';
+import {
   evaluateEntityIndexability,
   evaluateGameHubIndexability,
   evaluateKindIndexability,
@@ -402,6 +408,42 @@ const lostCastle2WikiSitemapPages = [
     })),
 ];
 
+const yazsLastModified = `${yazsWikiMeta.extractedAt}T00:00:00.000Z`;
+const yazsWikiSitemapPages = [
+  {
+    url: `${siteUrl}${yazsPaths.wiki}`,
+    lastModified: yazsLastModified,
+    changeFrequency: 'monthly' as const,
+    priority: 0.9,
+  },
+  {
+    url: `${siteUrl}${yazsPaths.guides}`,
+    lastModified: yazsLastModified,
+    changeFrequency: 'monthly' as const,
+    priority: 0.9,
+  },
+  ...yazsDeepGuides.map((guide) => ({
+    url: `${siteUrl}${guide.href}`,
+    lastModified: `${guide.publishedAt}T00:00:00.000Z`,
+    changeFrequency: 'monthly' as const,
+    priority: 0.8,
+  })),
+  ...yazsWikiCategories
+    .filter(
+      (category) =>
+        evaluateKindIndexability({
+          count: category.count,
+          entities: [],
+        }).indexable,
+    )
+    .map((category) => ({
+      url: `${siteUrl}${category.href}`,
+      lastModified: yazsLastModified,
+      changeFrequency: 'monthly' as const,
+      priority: 0.8,
+    })),
+];
+
 export default function sitemap(): MetadataRoute.Sitemap {
   return [
     ...voidBreakerReleasePaths.map((pathname) => ({
@@ -430,6 +472,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
         .filter(
           (article) =>
             game.slug !== 'lost-castle-2' &&
+            game.slug !== 'yet-another-zombie-survivors' &&
             !(
               game.slug === 'brotato' &&
               (article.slug === 'wiki' ||
@@ -469,6 +512,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ...brotatoWikiSitemapPages,
     ...slotboundSitemapPages,
     ...lostCastle2WikiSitemapPages,
+    ...yazsWikiSitemapPages,
     {
       url: `${siteUrl}/games/cult-of-the-lamb/systems`,
       lastModified: '2026-11-28T00:00:00.000Z',

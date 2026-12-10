@@ -1,0 +1,317 @@
+[
+  {
+    "slug": "tower",
+    "name": "Tower",
+    "icon": "GameOver_EnemyIcon_ArenaBoss01_4456",
+    "badge": "Arena Final Boss",
+    "subtitle": "Isolated City · Arena Final Boss · HP 750,000 / 1,500,000 / 3,000,000 (Diff I–III)",
+    "summary": "Freeze Impact 0.5× · Knockback 0×. [Combat Stats: Diff I/II/III HP: 750,000 / 1,500,000 / 3,000,000 · Attack Tempo (I/II/III): 1 / 1.1 / 1.2× · ATK 400 / 1.5s · Speed 6.00 · Instakill-Immune · Prefab/Wave: Isolated: WaveDmgScale=1x, ContactDmg=300, groundHitDamage=600, chargeDamage=500, introLandingDamage=400, burnedGroundDamagePerTick=200, rocketDamage=500]",
+    "tags": [
+      "Isolated City",
+      "Arena Final Boss",
+      "Diff III 3,000,000 HP",
+      "ATK 400",
+      "Instakill-Immune"
+    ],
+    "filterGroup": "Isolated City",
+    "sources": [
+      "Arena Final Boss"
+    ]
+  },
+  {
+    "slug": "butcher",
+    "name": "Butcher",
+    "icon": "GameOver_EnemyIcon_Butcher_5722",
+    "badge": "Mini-Boss / Boss",
+    "subtitle": "Isolated City · Mini-Boss / Boss · HP 5,000 · ATK 300",
+    "summary": "Always hungry for fresh meat, Butchers are usually no more cunning than Basic Zombies. What they lack in brains, they make up for in brute strength. In these dark times when pens fail, show them what you're made of with your superior intellect... and preferably lots of bullets. Freeze Impact 0.75× · Knockback 0.25×. [Combat Stats: Base HP 5,000 · ATK 300 / 3s · Speed 5.20 · XP 8 · Elite HP 10,000 / ATK 500 · Super Elite HP 50,000 / ATK 600 · Instakill-Immune · Prefab/Wave: Isolated: WaveDmgScale=0.75x | Desert: WaveDmgScale=0.75x | Forest: WaveDmgScale=0.75x | Laboratory: WaveDmgScale=0.75x | Train: WaveDmgScale=0.75x]",
+    "tags": [
+      "Isolated City",
+      "Mini-Boss / Boss",
+      "HP 5,000",
+      "ATK 300",
+      "Instakill-Immune"
+    ],
+    "filterGroup": "Isolated City",
+    "sources": [
+      "Mini-Boss / Boss"
+    ]
+  },
+  {
+    "slug": "charger",
+    "name": "Charger",
+    "icon": "GameOver_EnemyIcon_Charger_5262",
+    "badge": "Mini-Boss / Boss",
+    "subtitle": "Isolated City · Mini-Boss / Boss · HP 4,000 · ATK 300",
+    "summary": "They're always upset about the time they forgot to take the right power cord on a road trip. They'll try to make it up to by charging into every living thing they see, sending them on a one-way trip to the afterlife. Fortunately, you can dodge their advances. Wait, what do you mean there is no dodge button? Oh no... Freeze Impact 0.5× · Knockback 0×. [Combat Stats: Base HP 4,000 · ATK 300 / 1.5s · Speed 7.10 · XP 10 · Elite HP 8,000 / ATK 500 · Super Elite HP 40,000 / ATK 600 · Instakill-Immune · Prefab/Wave: Isolated: WaveDmgScale=0.75x | Desert: WaveDmgScale=0.75x | Forest: WaveDmgScale=0.75x | Laboratory: WaveDmgScale=0.75x | Train: WaveDmgScale=0.75x]",
+    "tags": [
+      "Isolated City",
+      "Mini-Boss / Boss",
+      "HP 4,000",
+      "ATK 300",
+      "Instakill-Immune"
+    ],
+    "filterGroup": "Isolated City",
+    "sources": [
+      "Mini-Boss / Boss"
+    ]
+  },
+  {
+    "slug": "witch",
+    "name": "Witch",
+    "icon": "GameOver_EnemyIcon_Witch_5073",
+    "badge": "Mini-Boss / Boss",
+    "subtitle": "Isolated City · Mini-Boss / Boss · HP 2,500",
+    "summary": "Getting their nickname from video game and pop culture references, Witches are formidable foes to face. What they lack in physical strength and endurance, they quickly make up for with their loud voices. While you struggle to understand the message they're trying to convey, watch out for the legion of flies they'll send after you. Freeze Impact 0.75× · Knockback 0.5×. [Combat Stats: Base HP 2,500 · Speed 4.20 · XP 8 · Elite HP 5,000 / ATK 500 · Super Elite HP 25,000 / ATK 600 · Prefab/Wave: Isolated: WaveDmgScale=1x | Desert: WaveDmgScale=1x | Forest: WaveDmgScale=1x | Laboratory: WaveDmgScale=1x | Train: WaveDmgScale=1x]",
+    "tags": [
+      "Isolated City",
+      "Mini-Boss / Boss",
+      "HP 2,500"
+    ],
+    "filterGroup": "Isolated City",
+    "sources": [
+      "Mini-Boss / Boss"
+    ]
+  },
+  {
+    "slug": "the-devourer",
+    "name": "The Devourer",
+    "icon": "GameOver_EnemyIcon_ArenaBoss02_4654",
+    "badge": "Arena Final Boss",
+    "subtitle": "Vile Wasteland · Arena Final Boss · HP 1,000,000 / 2,000,000 / 5,000,000 (Diff I–III)",
+    "summary": "Freeze Impact 0.5× · Knockback 0×. [Combat Stats: Diff I/II/III HP: 1,000,000 / 2,000,000 / 5,000,000 · Attack Tempo (I/II/III): 1 / 1.1 / 1.2× · ATK 400 / 1.5s · Speed 6.00 · Instakill-Immune · Prefab/Wave: Desert: WaveDmgScale=1x, ContactDmg=300, projectileDamage=600]",
+    "tags": [
+      "Vile Wasteland",
+      "Arena Final Boss",
+      "Diff III 5,000,000 HP",
+      "ATK 400",
+      "Instakill-Immune"
+    ],
+    "filterGroup": "Vile Wasteland",
+    "sources": [
+      "Arena Final Boss"
+    ]
+  },
+  {
+    "slug": "big-mummy",
+    "name": "Big Mummy",
+    "icon": "GameOver_EnemyIcon_BigMummy_4385",
+    "badge": "Mini-Boss / Boss",
+    "subtitle": "Vile Wasteland · Mini-Boss / Boss · HP 8,000 · ATK 300",
+    "summary": "Big Mummy has a reputation for being the biggest of the mummies, while still being a great daddy. While exploding scarabs, earth spikes, and huge balls of cursed sand may not make for the greatest offspring, they've been known to make good use of their deadly family arsenal. Freeze Impact 0.75× · Knockback 0.25×. [Combat Stats: Base HP 8,000 · ATK 300 / 2s · Speed 5.00 · XP 10 · Elite HP 16,000 / ATK 500 · Super Elite HP 80,000 / ATK 600 · Instakill-Immune · Prefab/Wave: Desert: WaveDmgScale=1x]",
+    "tags": [
+      "Vile Wasteland",
+      "Mini-Boss / Boss",
+      "HP 8,000",
+      "ATK 300",
+      "Instakill-Immune"
+    ],
+    "filterGroup": "Vile Wasteland",
+    "sources": [
+      "Mini-Boss / Boss"
+    ]
+  },
+  {
+    "slug": "the-worm",
+    "name": "The Worm",
+    "icon": "GameOver_EnemyIcon_Worm_5122",
+    "badge": "Arena Event",
+    "subtitle": "Vile Wasteland · Arena Event",
+    "summary": "Its command is simple: the virus must flow. This giant, mutated earthworm, is a clear case of viral mutation transforming its host into something much greater, in a very bad way. Believed to have endless regenerative powers, it's unknown if it can even be killed. Please be patient with it, as it's easily triggered by loud footsteps. Freeze Impact 1× · Knockback 0×. [Combat Stats: Elite HP 1,000 / ATK 500 · Super Elite HP 1,000 / ATK 500 · Instakill-Immune]",
+    "tags": [
+      "Vile Wasteland",
+      "Arena Event",
+      "Instakill-Immune"
+    ],
+    "filterGroup": "Vile Wasteland",
+    "sources": [
+      "Arena Event"
+    ]
+  },
+  {
+    "slug": "hermit",
+    "name": "Hermit",
+    "icon": "GameOver_EnemyIcon_ArenaBoss03_4552",
+    "badge": "Arena Final Boss",
+    "subtitle": "Green Hell · Arena Final Boss · HP 1,000,000 / 2,000,000 / 5,000,000 (Diff I–III)",
+    "summary": "Freeze Impact 0.5× · Knockback 0×. [Combat Stats: Diff I/II/III HP: 1,000,000 / 2,000,000 / 5,000,000 · Attack Tempo (I/II/III): 1 / 1.1 / 1.2× · ATK 400 / 1.5s · Speed 4.00 · Instakill-Immune · Prefab/Wave: Forest: WaveDmgScale=1x, ContactDmg=300, chargeDamage=600]",
+    "tags": [
+      "Green Hell",
+      "Arena Final Boss",
+      "Diff III 5,000,000 HP",
+      "ATK 400",
+      "Instakill-Immune"
+    ],
+    "filterGroup": "Green Hell",
+    "sources": [
+      "Arena Final Boss"
+    ]
+  },
+  {
+    "slug": "werewolf",
+    "name": "Werewolf",
+    "icon": "GameOver_EnemyIcon_Werewolf_4312",
+    "badge": "Mini-Boss / Boss",
+    "subtitle": "Green Hell · Mini-Boss / Boss · HP 6,000 · ATK 300",
+    "summary": "An urban legend? A mythical creature? You're not sure if it's a mutant man or a wolf, but what you do know is that it bites. Oh, does it bite! You'd better stay out of its biting range, which is easier said than done, because they're not just bad boys - they're the worst out there. Freeze Impact 0.75× · Knockback 0.25×. [Combat Stats: Base HP 6,000 · ATK 300 / 3s · Speed 5.20 · XP 15 · Elite HP 10,000 / ATK 500 · Super Elite HP 50,000 / ATK 600 · Instakill-Immune · Prefab/Wave: Forest: WaveDmgScale=1x]",
+    "tags": [
+      "Green Hell",
+      "Mini-Boss / Boss",
+      "HP 6,000",
+      "ATK 300",
+      "Instakill-Immune"
+    ],
+    "filterGroup": "Green Hell",
+    "sources": [
+      "Mini-Boss / Boss"
+    ]
+  },
+  {
+    "slug": "chariot",
+    "name": "Chariot",
+    "icon": "GameOver_EnemyIcon_ArenaBoss04_5497",
+    "badge": "Arena Final Boss",
+    "subtitle": "Dead Terminal · Arena Final Boss · HP 1,500,000 / 3,000,000 / 5,000,000 (Diff I–III)",
+    "summary": "Freeze Impact 0.5× · Knockback 0×. [Combat Stats: Diff I/II/III HP: 1,500,000 / 3,000,000 / 5,000,000 · Attack Tempo (I/II/III): 1 / 1.1 / 1.2× · ATK 400 / 1.5s · Speed 4.00 · Instakill-Immune · Prefab/Wave: Train: WaveDmgScale=1x]",
+    "tags": [
+      "Dead Terminal",
+      "Arena Final Boss",
+      "Diff III 5,000,000 HP",
+      "ATK 400",
+      "Instakill-Immune"
+    ],
+    "filterGroup": "Dead Terminal",
+    "sources": [
+      "Arena Final Boss"
+    ]
+  },
+  {
+    "slug": "humongous",
+    "name": "Humongous",
+    "icon": "GameOver_EnemyIcon_FatMan_5789",
+    "badge": "Mini-Boss / Boss",
+    "subtitle": "Dead Terminal · Mini-Boss / Boss · HP 5,000 · ATK 200",
+    "summary": "He is the grandest humanoid zombie in the Horde's arsenal. Deadly not only in his undeath but also when he explodes while he turns undead. There's a lot to love about him; he boosts the lesser zombies with a loud cry that makes the Horde feel harder, better, and stronger. You could say his love for his fellow zombies is quite... humongous! What? Freeze Impact 0.5× · Knockback 0×. [Combat Stats: Base HP 5,000 · ATK 200 / 4s · Speed 4.60 · XP 8 · Elite HP 10,000 / ATK 350 · Super Elite HP 50,000 / ATK 500 · Instakill-Immune · Prefab/Wave: Laboratory: WaveDmgScale=1x | Train: WaveDmgScale=1x]",
+    "tags": [
+      "Dead Terminal",
+      "Mini-Boss / Boss",
+      "HP 5,000",
+      "ATK 200",
+      "Instakill-Immune"
+    ],
+    "filterGroup": "Dead Terminal",
+    "sources": [
+      "Mini-Boss / Boss"
+    ]
+  },
+  {
+    "slug": "chainsawman",
+    "name": "Chainsawman",
+    "icon": "GameOver_EnemyIcon_SawBoss_4503",
+    "badge": "Mini-Boss / Boss",
+    "subtitle": "Dead Terminal · Mini-Boss / Boss · HP 10,000 · ATK 300",
+    "summary": "He is sometimes also called as either Chainsaw or Man. Chainsawman brims with such powerful energy that, if he weren't a villain, he could be the hero of a teen action story. He enjoys shouting attack names when fighting the Survivors, and the jokes he tells are always sharp as razor. At the weekends, he likes to dabble in gardening, but his real hidden passion is dancing. Freeze Impact 0.5× · Knockback 0×. [Combat Stats: Base HP 10,000 · ATK 300 / 2s · Speed 4.60 · XP 15 · Elite HP 20,000 / ATK 400 · Super Elite HP 100,000 / ATK 500 · Instakill-Immune · Prefab/Wave: Laboratory: WaveDmgScale=1x | Train: WaveDmgScale=1x]",
+    "tags": [
+      "Dead Terminal",
+      "Mini-Boss / Boss",
+      "HP 10,000",
+      "ATK 300",
+      "Instakill-Immune"
+    ],
+    "filterGroup": "Dead Terminal",
+    "sources": [
+      "Mini-Boss / Boss"
+    ]
+  },
+  {
+    "slug": "the-train",
+    "name": "The Train",
+    "icon": "GameOver_EnemyIcon_Train_4165",
+    "badge": "Arena Event",
+    "subtitle": "Dead Terminal · Arena Event",
+    "summary": "Freeze Impact 1× · Knockback 0×. [Combat Stats: Super Elite HP 1,000 / ATK 500 · Instakill-Immune]",
+    "tags": [
+      "Dead Terminal",
+      "Arena Event",
+      "Instakill-Immune"
+    ],
+    "filterGroup": "Dead Terminal",
+    "sources": [
+      "Arena Event"
+    ]
+  },
+  {
+    "slug": "the-alpha-infected",
+    "name": "The Alpha Infected",
+    "icon": "GameOver_EnemyIcon_ArenaBoss05_5482",
+    "badge": "Arena Final Boss",
+    "subtitle": "Bio Lab · Arena Final Boss · HP 1,500,000 / 3,000,000 / 5,000,000 (Diff I–III)",
+    "summary": "Freeze Impact 0.5× · Knockback 0×. [Combat Stats: Diff I/II/III HP: 1,500,000 / 3,000,000 / 5,000,000 · Attack Tempo (I/II/III): 1 / 1.1 / 1.2× · ATK 400 / 1.5s · Speed 4.00 · Instakill-Immune · Prefab/Wave: Laboratory: WaveDmgScale=1x, ContactDmg=300]",
+    "tags": [
+      "Bio Lab",
+      "Arena Final Boss",
+      "Diff III 5,000,000 HP",
+      "ATK 400",
+      "Instakill-Immune"
+    ],
+    "filterGroup": "Bio Lab",
+    "sources": [
+      "Arena Final Boss"
+    ]
+  },
+  {
+    "slug": "juggernaut",
+    "name": "Juggernaut",
+    "icon": "GameOver_EnemyIcon_Juggernaut_5679",
+    "badge": "Mini-Boss / Boss",
+    "subtitle": "Bio Lab · Mini-Boss / Boss · HP 10,000 · ATK 300",
+    "summary": "One of the strongest of all Zombies when it comes to raw physical power. Outshone only by the Final Bosses, he hopes to join their ranks one day. The main problem he faces in pursuing this goal is that he can't seem to hold a pencil without breaking it, so he can't get past the written exams. He may have anger issues, but he has yet to find a doctor who lives long enough to give him a full diagnosis. Freeze Impact 0.5× · Knockback 0×. [Combat Stats: Base HP 10,000 · ATK 300 / 4s · Speed 5.30 · XP 15 · Elite HP 40,000 / ATK 400 · Super Elite HP 100,000 / ATK 650 · Instakill-Immune · Prefab/Wave: Laboratory: WaveDmgScale=1x]",
+    "tags": [
+      "Bio Lab",
+      "Mini-Boss / Boss",
+      "HP 10,000",
+      "ATK 300",
+      "Instakill-Immune"
+    ],
+    "filterGroup": "Bio Lab",
+    "sources": [
+      "Mini-Boss / Boss"
+    ]
+  },
+  {
+    "slug": "psion",
+    "name": "Psion",
+    "icon": "GameOver_EnemyIcon_Psion_5610",
+    "badge": "Mini-Boss / Boss",
+    "subtitle": "Bio Lab · Mini-Boss / Boss · HP 10,000 · ATK 300",
+    "summary": "Psions are extremely intelligent, a trait that appears to stem from their unique viral mutation. They can use their psychic energy to strike fear into their opponents' minds. Not only can they fire powerful mind-controlled plasmic beams across any battlefield, they also like to assert their dominance by levitating high into the air, making them untouchable by conventional means. Don't call them nerds, they hate that. Don't think about it too - they can read your every thought. Freeze Impact 0.5× · Knockback 0×. [Combat Stats: Base HP 10,000 · ATK 300 / 4s · Speed 4.75 · XP 15 · Elite HP 30,000 / ATK 400 · Super Elite HP 75,000 / ATK 600 · Instakill-Immune · Prefab/Wave: Laboratory: WaveDmgScale=1x]",
+    "tags": [
+      "Bio Lab",
+      "Mini-Boss / Boss",
+      "HP 10,000",
+      "ATK 300",
+      "Instakill-Immune"
+    ],
+    "filterGroup": "Bio Lab",
+    "sources": [
+      "Mini-Boss / Boss"
+    ]
+  },
+  {
+    "slug": "decontamination-procedure",
+    "name": "Decontamination Procedure",
+    "icon": "GameOver_EnemyIcon_Decontamination_5932",
+    "badge": "Arena Event",
+    "subtitle": "Bio Lab · Arena Event",
+    "summary": "Freeze Impact 1× · Knockback 0×. [Combat Stats: Super Elite HP 1,000 / ATK 500 · Instakill-Immune]",
+    "tags": [
+      "Bio Lab",
+      "Arena Event",
+      "Instakill-Immune"
+    ],
+    "filterGroup": "Bio Lab",
+    "sources": [
+      "Arena Event"
+    ]
+  }
+]

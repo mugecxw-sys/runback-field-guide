@@ -1,0 +1,2280 @@
+[
+  {
+    "slug": "grenade-trail",
+    "name": "Grenade Trail",
+    "icon": "UI_Upgrade_Icon_Subicon_Swat_GrenadeTrai_4351",
+    "badge": "Base Ability",
+    "subtitle": "SWAT · Base Ability · Max Lv.4 · Lv.1 DMG 300 / CD 20s",
+    "summary": "Forget about your worries as you throw them behind you like hand grenades Evolutions: Grenade Trail: Domino / Grenade Trail: Shrapnel. [IL2CPP Stats: Lv.1 Base DMG 300 | Count 2 | CD 20s · Source Formula: S1 · DPS: sum(D_cast[i] for i in completed sample)/W; steady equal cycles: D_cast/T_actual; W,T_actual>0]",
+    "tags": [
+      "SWAT",
+      "Base Ability",
+      "Explosive",
+      "CD 20s"
+    ],
+    "filterGroup": "SWAT",
+    "sources": [
+      "Base Ability",
+      "Explosive"
+    ],
+    "actionHref": "/games/yet-another-zombie-survivors/wiki/abilities?group=SWAT&q=Grenade Trail",
+    "actionLabel": "Filter Grenade Trail family"
+  },
+  {
+    "slug": "grenade-trail-domino",
+    "name": "Grenade Trail: Domino",
+    "icon": "UI_Upgrade_Icon_Subicon_Swat_GrenadeTrai_5658",
+    "badge": "Evolution",
+    "subtitle": "SWAT · Evolution · Max Lv.1 · Lv.1 DMG 450 / CD 17s",
+    "summary": "Each grenade explosion has an 80% chance of spawning another grenade. This chance is reduced by 20% for each grenade spawned in this way. Evolves from: Grenade Trail. [IL2CPP Stats: Lv.1 Base DMG 450 | Count 5 | CD 17s · Source Formula: S1 · DPS: sum(D_cast[i] for i in completed sample)/W; steady equal cycles: D_cast/T_actual; W,T_actual>0 · Branches (2): primary, chain_grenade]",
+    "tags": [
+      "SWAT",
+      "Evolution",
+      "Explosive",
+      "CD 17s"
+    ],
+    "filterGroup": "SWAT",
+    "sources": [
+      "Evolution",
+      "Explosive"
+    ],
+    "actionHref": "/games/yet-another-zombie-survivors/wiki/abilities?group=SWAT&q=Grenade Trail",
+    "actionLabel": "Filter Grenade Trail family"
+  },
+  {
+    "slug": "grenade-trail-shrapnel",
+    "name": "Grenade Trail: Shrapnel",
+    "icon": "UI_Upgrade_Icon_Subicon_Swat_GrenadeTrai_4250",
+    "badge": "Evolution",
+    "subtitle": "SWAT · Evolution · Max Lv.1 · Lv.1 DMG 450 / CD 17s",
+    "summary": "Ability is now always active. Drops fragmentation grenades that deal additional slashing damage. Grenade drop frequency scales with the Ability Cooldown Reduction. Evolves from: Grenade Trail. [IL2CPP Stats: Lv.1 Base DMG 450 | Count 1 | CD 17s · Source Formula: S1 · DPS: sum(E.accepted_damage for E attributed to ability during W) / W, W > 0 · Branches (2): primary, shrapnel]",
+    "tags": [
+      "SWAT",
+      "Evolution",
+      "Explosive",
+      "Slashing",
+      "CD 17s"
+    ],
+    "filterGroup": "SWAT",
+    "sources": [
+      "Evolution",
+      "Explosive",
+      "Slashing"
+    ],
+    "actionHref": "/games/yet-another-zombie-survivors/wiki/abilities?group=SWAT&q=Grenade Trail",
+    "actionLabel": "Filter Grenade Trail family"
+  },
+  {
+    "slug": "helicopter-strike",
+    "name": "Helicopter Strike",
+    "icon": "UI_Upgrade_Icon_Subicon_Swat_HelicopterS_5062",
+    "badge": "Base Ability",
+    "subtitle": "SWAT · Base Ability · Max Lv.4 · Lv.1 DMG 200 / CD 45s",
+    "summary": "Use a radio transmitter to call in an attack helicopter from a nearby base Evolutions: Helicopter Strike: Chemtrails / Helicopter Strike: Gunner. [IL2CPP Stats: Lv.1 Base DMG 200 | CD 45s · Source Formula: S1 · DPS: sum(D_cast[i] for i in completed sample)/W; steady equal cycles: D_cast/T_actual; W,T_actual>0]",
+    "tags": [
+      "SWAT",
+      "Base Ability",
+      "Kinetic",
+      "CD 45s"
+    ],
+    "filterGroup": "SWAT",
+    "sources": [
+      "Base Ability",
+      "Kinetic"
+    ],
+    "actionHref": "/games/yet-another-zombie-survivors/wiki/abilities?group=SWAT&q=Helicopter Strike",
+    "actionLabel": "Filter Helicopter Strike family"
+  },
+  {
+    "slug": "helicopter-strike-chemtrails",
+    "name": "Helicopter Strike: Chemtrails",
+    "icon": "UI_Upgrade_Icon_Subicon_Swat_HelicopterS_4135",
+    "badge": "Evolution",
+    "subtitle": "SWAT · Evolution · Max Lv.1 · Lv.1 DMG 350 / CD 40s",
+    "summary": "Helicopter will now drop Chemical grenades on the sides of its flight path. Evolves from: Helicopter Strike. [IL2CPP Stats: Lv.1 Base DMG 350 | CD 40s · Source Formula: S1 · DPS: sum(D_cast[i] for i in completed sample)/W; steady equal cycles: D_cast/T_actual; W,T_actual>0 · Branches (2): primary, toxic_grenade]",
+    "tags": [
+      "SWAT",
+      "Evolution",
+      "Kinetic",
+      "Chemical",
+      "CD 40s"
+    ],
+    "filterGroup": "SWAT",
+    "sources": [
+      "Evolution",
+      "Kinetic",
+      "Chemical"
+    ],
+    "actionHref": "/games/yet-another-zombie-survivors/wiki/abilities?group=SWAT&q=Helicopter Strike",
+    "actionLabel": "Filter Helicopter Strike family"
+  },
+  {
+    "slug": "helicopter-strike-gunner",
+    "name": "Helicopter Strike: Gunner",
+    "icon": "UI_Upgrade_Icon_Subicon_Swat_HelicopterS_5959",
+    "badge": "Evolution",
+    "subtitle": "SWAT · Evolution · Max Lv.1 · Lv.1 DMG 350 / CD 40s",
+    "summary": "Helicopter now also supports the squad by firing at enemies near their location. Evolves from: Helicopter Strike. [IL2CPP Stats: Lv.1 Base DMG 350 | CD 40s · Source Formula: S1 · DPS: sum(D_cast[i] for i in completed sample)/W; steady equal cycles: D_cast/T_actual; W,T_actual>0]",
+    "tags": [
+      "SWAT",
+      "Evolution",
+      "Kinetic",
+      "CD 40s"
+    ],
+    "filterGroup": "SWAT",
+    "sources": [
+      "Evolution",
+      "Kinetic"
+    ],
+    "actionHref": "/games/yet-another-zombie-survivors/wiki/abilities?group=SWAT&q=Helicopter Strike",
+    "actionLabel": "Filter Helicopter Strike family"
+  },
+  {
+    "slug": "ricochet",
+    "name": "Ricochet",
+    "icon": "UI_Upgrade_Icon_Subicon_Swat_RicochetBul_5645",
+    "badge": "Base Ability",
+    "subtitle": "SWAT · Base Ability · Max Lv.4",
+    "summary": "SWAT loads his weapons with special ammunition that allows each bullet fired to ricochet once Evolutions: Ricochet: Infinite / Ricochet: Shattering. [IL2CPP Stats: Count 1 · Source Formula: D_parent_projectile (copied source context) · DPS: sum(D_bounce_hit[i] attributed to this skill for completed sample)/W, W>0]",
+    "tags": [
+      "SWAT",
+      "Base Ability"
+    ],
+    "filterGroup": "SWAT",
+    "sources": [
+      "Base Ability"
+    ],
+    "actionHref": "/games/yet-another-zombie-survivors/wiki/abilities?group=SWAT&q=Ricochet",
+    "actionLabel": "Filter Ricochet family"
+  },
+  {
+    "slug": "ricochet-infinite",
+    "name": "Ricochet: Infinite",
+    "icon": "UI_Upgrade_Icon_Subicon_Swat_RicochetBul_4612",
+    "badge": "Evolution",
+    "subtitle": "SWAT · Evolution · Max Lv.1",
+    "summary": "Ricochet chance is now 100%. Evolves from: Ricochet. [IL2CPP Stats: Count 1 · Source Formula: D_parent_projectile (copied source context) · DPS: sum(D_bounce_hit[i] attributed to this skill for completed sample)/W, W>0]",
+    "tags": [
+      "SWAT",
+      "Evolution"
+    ],
+    "filterGroup": "SWAT",
+    "sources": [
+      "Evolution"
+    ],
+    "actionHref": "/games/yet-another-zombie-survivors/wiki/abilities?group=SWAT&q=Ricochet",
+    "actionLabel": "Filter Ricochet family"
+  },
+  {
+    "slug": "ricochet-shattering",
+    "name": "Ricochet: Shattering",
+    "icon": "UI_Upgrade_Icon_Subicon_Swat_RicochetBul_5085",
+    "badge": "Evolution",
+    "subtitle": "SWAT · Evolution · Max Lv.1",
+    "summary": "Weapon projectiles now break into multiple shards, dealing Slashing damage with greater chance of causing Bleed. Evolves from: Ricochet. [IL2CPP Stats: Count 1 · Source Formula: D_parent_projectile (copied source context) · DPS: sum(D_bounce_hit[i] attributed to this skill for completed sample)/W, W>0 · Branches (2): primary, ricochet_shards]",
+    "tags": [
+      "SWAT",
+      "Evolution",
+      "Slashing"
+    ],
+    "filterGroup": "SWAT",
+    "sources": [
+      "Evolution",
+      "Slashing"
+    ],
+    "actionHref": "/games/yet-another-zombie-survivors/wiki/abilities?group=SWAT&q=Ricochet",
+    "actionLabel": "Filter Ricochet family"
+  },
+  {
+    "slug": "automatic-turret",
+    "name": "Automatic Turret",
+    "icon": "UI_Upgrade_Icon_Subicon_Swat_SpawnRifleT_4733",
+    "badge": "Base Ability",
+    "subtitle": "SWAT · Base Ability · Max Lv.4 · Lv.1 DMG 100 / CD 30s",
+    "summary": "Fold out a portable turret that automatically transfers ammunition to nearby enemies Evolutions: Automatic Turret: Provocation / Automatic Turret: Demolition. [IL2CPP Stats: Lv.1 Base DMG 100 | Duration 15s | CD 30s · Source Formula: trunc(S1) · DPS: sum(D_cast[i] for i in completed sample)/W; steady equal cycles: D_cast/T_actual; W,T_actual>0]",
+    "tags": [
+      "SWAT",
+      "Base Ability",
+      "Kinetic",
+      "CD 30s"
+    ],
+    "filterGroup": "SWAT",
+    "sources": [
+      "Base Ability",
+      "Kinetic"
+    ],
+    "actionHref": "/games/yet-another-zombie-survivors/wiki/abilities?group=SWAT&q=Automatic Turret",
+    "actionLabel": "Filter Automatic Turret family"
+  },
+  {
+    "slug": "automatic-turret-provocation",
+    "name": "Automatic Turret: Provocation",
+    "icon": "UI_Upgrade_Icon_Subicon_Swat_SpawnRifleT_4397",
+    "badge": "Evolution",
+    "subtitle": "SWAT · Evolution · Max Lv.1 · Lv.1 DMG 130 / CD 27s",
+    "summary": "Now spawns three turrets which also taunt enemies for 5s. Evolves from: Automatic Turret. [IL2CPP Stats: Lv.1 Base DMG 130 | Duration 18s | CD 27s · Source Formula: trunc(S1) · DPS: sum(D_cast[i] for i in completed sample)/W; steady equal cycles: D_cast/T_actual; W,T_actual>0]",
+    "tags": [
+      "SWAT",
+      "Evolution",
+      "Kinetic",
+      "CD 27s"
+    ],
+    "filterGroup": "SWAT",
+    "sources": [
+      "Evolution",
+      "Kinetic"
+    ],
+    "actionHref": "/games/yet-another-zombie-survivors/wiki/abilities?group=SWAT&q=Automatic Turret",
+    "actionLabel": "Filter Automatic Turret family"
+  },
+  {
+    "slug": "automatic-turret-demolition",
+    "name": "Automatic Turret: Demolition",
+    "icon": "UI_Upgrade_Icon_Subicon_Swat_SpawnRifleT_5384",
+    "badge": "Evolution",
+    "subtitle": "SWAT · Evolution · Max Lv.1 · Lv.1 DMG 130 / CD 27s",
+    "summary": "Now spawns two turrets which fire Explosive bullets. Evolves from: Automatic Turret. [IL2CPP Stats: Lv.1 Base DMG 130 | Duration 18s | CD 27s · Source Formula: trunc(S1) · DPS: sum(D_cast[i] for i in completed sample)/W; steady equal cycles: D_cast/T_actual; W,T_actual>0 · Branches (2): primary, demolition_shell]",
+    "tags": [
+      "SWAT",
+      "Evolution",
+      "Explosive",
+      "CD 27s"
+    ],
+    "filterGroup": "SWAT",
+    "sources": [
+      "Evolution",
+      "Explosive"
+    ],
+    "actionHref": "/games/yet-another-zombie-survivors/wiki/abilities?group=SWAT&q=Automatic Turret",
+    "actionLabel": "Filter Automatic Turret family"
+  },
+  {
+    "slug": "minefield",
+    "name": "Minefield",
+    "icon": "UI_Upgrade_Icon_Subicon_Tank_Mine_5595",
+    "badge": "Base Ability",
+    "subtitle": "Tank · Base Ability · Max Lv.4 · Lv.1 DMG 200 / CD 30s",
+    "summary": "Fuse and scatter landmines in the immediate area to give undead a fun surprise Evolutions: Minefield: Shrapnel / Minefield: Taunt. [IL2CPP Stats: Lv.1 Base DMG 200 | Count 3 | Duration 15s | CD 30s · Source Formula: S1 · Lv.1 Hit Model: 600 · DPS: sum(D_cast[i] for i in completed sample)/W; steady equal cycles: D_cast/T_actual; W,T_actual>0]",
+    "tags": [
+      "Tank",
+      "Base Ability",
+      "Explosive",
+      "CD 30s"
+    ],
+    "filterGroup": "Tank",
+    "sources": [
+      "Base Ability",
+      "Explosive"
+    ],
+    "actionHref": "/games/yet-another-zombie-survivors/wiki/abilities?group=Tank&q=Minefield",
+    "actionLabel": "Filter Minefield family"
+  },
+  {
+    "slug": "minefield-shrapnel",
+    "name": "Minefield: Shrapnel",
+    "icon": "UI_Upgrade_Icon_Subicon_Tank_MineNails_4606",
+    "badge": "Evolution",
+    "subtitle": "Tank · Evolution · Max Lv.1 · Lv.1 DMG 350 / CD 24s",
+    "summary": "Drops fragmentation mines that deal additional slashing damage. Evolves from: Minefield. [IL2CPP Stats: Lv.1 Base DMG 350 | Count 7 | Duration 15s | CD 24s · Source Formula: S1 · Lv.1 Hit Model: 2,450 · DPS: sum(D_cast[i] for i in completed sample)/W; steady equal cycles: D_cast/T_actual; W,T_actual>0 · Branches (2): primary, child_nails]",
+    "tags": [
+      "Tank",
+      "Evolution",
+      "Explosive",
+      "Slashing",
+      "CD 24s"
+    ],
+    "filterGroup": "Tank",
+    "sources": [
+      "Evolution",
+      "Explosive",
+      "Slashing"
+    ],
+    "actionHref": "/games/yet-another-zombie-survivors/wiki/abilities?group=Tank&q=Minefield",
+    "actionLabel": "Filter Minefield family"
+  },
+  {
+    "slug": "minefield-taunt",
+    "name": "Minefield: Taunt",
+    "icon": "UI_Upgrade_Icon_Subicon_Tank_MineTaunt_4913",
+    "badge": "Evolution",
+    "subtitle": "Tank · Evolution · Max Lv.1 · Lv.1 DMG 350 / CD 24s",
+    "summary": "Mines now beep on trigger, taunting enemies before exploding. Evolves from: Minefield. [IL2CPP Stats: Lv.1 Base DMG 350 | Count 7 | Duration 15s | CD 24s · Source Formula: S1 · Lv.1 Hit Model: 2,450 · DPS: sum(D_cast[i] for i in completed sample)/W; steady equal cycles: D_cast/T_actual; W,T_actual>0]",
+    "tags": [
+      "Tank",
+      "Evolution",
+      "Explosive",
+      "CD 24s"
+    ],
+    "filterGroup": "Tank",
+    "sources": [
+      "Evolution",
+      "Explosive"
+    ],
+    "actionHref": "/games/yet-another-zombie-survivors/wiki/abilities?group=Tank&q=Minefield",
+    "actionLabel": "Filter Minefield family"
+  },
+  {
+    "slug": "sawblade-drone",
+    "name": "Sawblade Drone",
+    "icon": "UI_Upgrade_Icon_Subicon_Tank_Sawdrone_4712",
+    "badge": "Base Ability",
+    "subtitle": "Tank · Base Ability · Max Lv.4 · Lv.1 DMG 50",
+    "summary": "Tank's favorite after-hours activity was to arm toy drones with circular saws Evolutions: Sawblade Drone: Enchantment / Sawblade Drone: Cogwheels. [IL2CPP Stats: Lv.1 Base DMG 50 | Count 1 · Source Formula: S1 · DPS: sum(E.accepted_damage for E attributed to ability during W) / W, W > 0]",
+    "tags": [
+      "Tank",
+      "Base Ability",
+      "Slashing"
+    ],
+    "filterGroup": "Tank",
+    "sources": [
+      "Base Ability",
+      "Slashing"
+    ],
+    "actionHref": "/games/yet-another-zombie-survivors/wiki/abilities?group=Tank&q=Sawblade Drone",
+    "actionLabel": "Filter Sawblade Drone family"
+  },
+  {
+    "slug": "sawblade-drone-enchantment",
+    "name": "Sawblade Drone: Enchantment",
+    "icon": "UI_Upgrade_Icon_Subicon_Tank_SawdroneIce_6030",
+    "badge": "Evolution",
+    "subtitle": "Tank · Evolution · Max Lv.1 · Lv.1 DMG 150",
+    "summary": "Empowers the sawblades with Fire and Ice damage types. Evolves from: Sawblade Drone. [IL2CPP Stats: Lv.1 Base DMG 150 | Count 5 · Source Formula: S1 · DPS: sum(E.accepted_damage for E attributed to ability during W) / W, W > 0 · Branches (2): primary, elemental_source]",
+    "tags": [
+      "Tank",
+      "Evolution",
+      "Slashing",
+      "Fire",
+      "Ice"
+    ],
+    "filterGroup": "Tank",
+    "sources": [
+      "Evolution",
+      "Slashing",
+      "Fire",
+      "Ice"
+    ],
+    "actionHref": "/games/yet-another-zombie-survivors/wiki/abilities?group=Tank&q=Sawblade Drone",
+    "actionLabel": "Filter Sawblade Drone family"
+  },
+  {
+    "slug": "sawblade-drone-cogwheels",
+    "name": "Sawblade Drone: Cogwheels",
+    "icon": "UI_Upgrade_Icon_Subicon_Tank_SawdroneSca_4703",
+    "badge": "Evolution",
+    "subtitle": "Tank · Evolution · Max Lv.1 · Lv.1 DMG 40",
+    "summary": "There is now an additional row of Sawblade Drones, circling clockwise. Evolves from: Sawblade Drone. [IL2CPP Stats: Lv.1 Base DMG 40 | Count 5 · Source Formula: S1 · DPS: sum(E.accepted_damage for E attributed to ability during W) / W, W > 0]",
+    "tags": [
+      "Tank",
+      "Evolution",
+      "Slashing"
+    ],
+    "filterGroup": "Tank",
+    "sources": [
+      "Evolution",
+      "Slashing"
+    ],
+    "actionHref": "/games/yet-another-zombie-survivors/wiki/abilities?group=Tank&q=Sawblade Drone",
+    "actionLabel": "Filter Sawblade Drone family"
+  },
+  {
+    "slug": "bombing-strike",
+    "name": "Bombing Strike",
+    "icon": "UI_Upgrade_Icon_Subicon_Tank_BombingStri_5719",
+    "badge": "Base Ability",
+    "subtitle": "Tank · Base Ability · Max Lv.4 · Lv.1 DMG 150 / CD 25s",
+    "summary": "Call in the big guns as a friendly bomber aircraft sweeps the field around you Evolutions: Bombing Strike: Supercharge / Bombing Strike: Bioweapon. [IL2CPP Stats: Lv.1 Base DMG 150 | Count 4 | CD 25s · Source Formula: S1 · Lv.1 Hit Model: 600 · DPS: sum(D_cast[i] for i in completed sample)/W; steady equal cycles: D_cast/T_actual; W,T_actual>0]",
+    "tags": [
+      "Tank",
+      "Base Ability",
+      "Explosive",
+      "CD 25s"
+    ],
+    "filterGroup": "Tank",
+    "sources": [
+      "Base Ability",
+      "Explosive"
+    ],
+    "actionHref": "/games/yet-another-zombie-survivors/wiki/abilities?group=Tank&q=Bombing Strike",
+    "actionLabel": "Filter Bombing Strike family"
+  },
+  {
+    "slug": "bombing-strike-supercharge",
+    "name": "Bombing Strike: Supercharge",
+    "icon": "UI_Upgrade_Icon_Subicon_Tank_BombingStri_3973",
+    "badge": "Evolution",
+    "subtitle": "Tank · Evolution · Max Lv.1 · Lv.1 DMG 225 / CD 22s",
+    "summary": "Drops EMP bombs instead, dealing Electric damage. Evolves from: Bombing Strike. [IL2CPP Stats: Lv.1 Base DMG 225 | Count 9 | CD 22s · Source Formula: S1 · Lv.1 Hit Model: 2,025 · DPS: sum(D_cast[i] for i in completed sample)/W; steady equal cycles: D_cast/T_actual; W,T_actual>0 · Branches (2): primary, electro_bombs]",
+    "tags": [
+      "Tank",
+      "Evolution",
+      "Explosive",
+      "Electric",
+      "CD 22s"
+    ],
+    "filterGroup": "Tank",
+    "sources": [
+      "Evolution",
+      "Explosive",
+      "Electric"
+    ],
+    "actionHref": "/games/yet-another-zombie-survivors/wiki/abilities?group=Tank&q=Bombing Strike",
+    "actionLabel": "Filter Bombing Strike family"
+  },
+  {
+    "slug": "bombing-strike-bioweapon",
+    "name": "Bombing Strike: Bioweapon",
+    "icon": "UI_Upgrade_Icon_Subicon_Tank_BombingStri_5373",
+    "badge": "Evolution",
+    "subtitle": "Tank · Evolution · Max Lv.1 · Lv.1 DMG 550 / CD 22s",
+    "summary": "Ability now drops a single, much more powerful bomb, that deals Chemical damage. Evolves from: Bombing Strike. [IL2CPP Stats: Lv.1 Base DMG 550 | Count 1 | CD 22s · Source Formula: S1 · Lv.1 Hit Model: 550 · DPS: sum(D_cast[i] for i in completed sample)/W; steady equal cycles: D_cast/T_actual; W,T_actual>0 · Branches (2): primary, toxic_bombs]",
+    "tags": [
+      "Tank",
+      "Evolution",
+      "Explosive",
+      "Chemical",
+      "CD 22s"
+    ],
+    "filterGroup": "Tank",
+    "sources": [
+      "Evolution",
+      "Explosive",
+      "Chemical"
+    ],
+    "actionHref": "/games/yet-another-zombie-survivors/wiki/abilities?group=Tank&q=Bombing Strike",
+    "actionLabel": "Filter Bombing Strike family"
+  },
+  {
+    "slug": "fury-unleashed",
+    "name": "Fury Unleashed",
+    "icon": "UI_Upgrade_Icon_Subicon_Tank_Berserker_5759",
+    "badge": "Base Ability",
+    "subtitle": "Tank · Base Ability · Max Lv.4 · 0 Direct DMG / CD 60s",
+    "summary": "Tank goes berserk, reforging his fury into a powerful boost to his own combat capabilities Evolutions: Fury Unleashed: Heroism / Fury Unleashed: Cooperation. [IL2CPP Stats: Direct Damage: 0 (Utility/Buff) | Duration 8s | CD 60s]",
+    "tags": [
+      "Tank",
+      "Base Ability",
+      "Utility (0 DMG)"
+    ],
+    "filterGroup": "Tank",
+    "sources": [
+      "Base Ability"
+    ],
+    "actionHref": "/games/yet-another-zombie-survivors/wiki/abilities?group=Tank&q=Fury Unleashed",
+    "actionLabel": "Filter Fury Unleashed family"
+  },
+  {
+    "slug": "fury-unleashed-heroism",
+    "name": "Fury Unleashed: Heroism",
+    "icon": "UI_Upgrade_Icon_Subicon_Tank_BerserkerAl_4363",
+    "badge": "Evolution",
+    "subtitle": "Tank · Evolution · Max Lv.1 · 0 Direct DMG / CD 45s",
+    "summary": "Ability is now always active. Evolves from: Fury Unleashed. [IL2CPP Stats: Direct Damage: 0 (Utility/Buff) | Duration 14s | CD 45s]",
+    "tags": [
+      "Tank",
+      "Evolution",
+      "Utility (0 DMG)"
+    ],
+    "filterGroup": "Tank",
+    "sources": [
+      "Evolution"
+    ],
+    "actionHref": "/games/yet-another-zombie-survivors/wiki/abilities?group=Tank&q=Fury Unleashed",
+    "actionLabel": "Filter Fury Unleashed family"
+  },
+  {
+    "slug": "fury-unleashed-cooperation",
+    "name": "Fury Unleashed: Cooperation",
+    "icon": "UI_Upgrade_Icon_Subicon_Tank_BerserkerSh_4218",
+    "badge": "Evolution",
+    "subtitle": "Tank · Evolution · Max Lv.1 · 0 Direct DMG / CD 45s",
+    "summary": "Ability is now equally shared between all Survivors. Evolves from: Fury Unleashed. [IL2CPP Stats: Direct Damage: 0 (Utility/Buff) | Duration 14s | CD 45s]",
+    "tags": [
+      "Tank",
+      "Evolution",
+      "Utility (0 DMG)"
+    ],
+    "filterGroup": "Tank",
+    "sources": [
+      "Evolution"
+    ],
+    "actionHref": "/games/yet-another-zombie-survivors/wiki/abilities?group=Tank&q=Fury Unleashed",
+    "actionLabel": "Filter Fury Unleashed family"
+  },
+  {
+    "slug": "electrocution",
+    "name": "Electrocution",
+    "icon": "UI_Upgrade_Icon_Subicon_Engineer_Backpac_4105",
+    "badge": "Base Ability",
+    "subtitle": "Engineer · Base Ability · Max Lv.4 · Lv.1 DMG 125 / CD 20s",
+    "summary": "Overcharge the thousand volt battery you carry on your back as a keepsake Evolutions: Electrocution: Passion / Electrocution: Venomous. [IL2CPP Stats: Lv.1 Base DMG 125 | CD 20s · Source Formula: S1 · DPS: sum(D_cast[i] for i in completed sample)/W; steady equal cycles: D_cast/T_actual; W,T_actual>0]",
+    "tags": [
+      "Engineer",
+      "Base Ability",
+      "Electric",
+      "CD 20s"
+    ],
+    "filterGroup": "Engineer",
+    "sources": [
+      "Base Ability",
+      "Electric"
+    ],
+    "actionHref": "/games/yet-another-zombie-survivors/wiki/abilities?group=Engineer&q=Electrocution",
+    "actionLabel": "Filter Electrocution family"
+  },
+  {
+    "slug": "electrocution-passion",
+    "name": "Electrocution: Passion",
+    "icon": "UI_Upgrade_Icon_Subicon_Engineer_Backpac_4020",
+    "badge": "Evolution",
+    "subtitle": "Engineer · Evolution · Max Lv.1 · Lv.1 DMG 300 / CD 10s",
+    "summary": "Activates only when there are at least 10 enemies within its range, additionally applying Burn status to enemies. Evolves from: Electrocution. [IL2CPP Stats: Lv.1 Base DMG 300 | CD 10s · Source Formula: S1 · DPS: sum(D_cast[i] for i in completed sample)/W; steady equal cycles: D_cast/T_actual; W,T_actual>0 · Branches (2): primary, burn]",
+    "tags": [
+      "Engineer",
+      "Evolution",
+      "Fire",
+      "Electric",
+      "CD 10s"
+    ],
+    "filterGroup": "Engineer",
+    "sources": [
+      "Evolution",
+      "Fire",
+      "Electric"
+    ],
+    "actionHref": "/games/yet-another-zombie-survivors/wiki/abilities?group=Engineer&q=Electrocution",
+    "actionLabel": "Filter Electrocution family"
+  },
+  {
+    "slug": "electrocution-venomous",
+    "name": "Electrocution: Venomous",
+    "icon": "UI_Upgrade_Icon_Subicon_Engineer_Backpac_5048",
+    "badge": "Evolution",
+    "subtitle": "Engineer · Evolution · Max Lv.1 · Lv.1 DMG 275 / CD 12s",
+    "summary": "Now additionally always activates on hit, dodge, and parry, applying Toxified status to enemies. Evolves from: Electrocution. [IL2CPP Stats: Lv.1 Base DMG 275 | CD 12s · Source Formula: S1 · DPS: sum(D_cast[i] for i in completed sample)/W; steady equal cycles: D_cast/T_actual; W,T_actual>0 · Branches (2): primary, toxic]",
+    "tags": [
+      "Engineer",
+      "Evolution",
+      "Chemical",
+      "Electric",
+      "CD 12s"
+    ],
+    "filterGroup": "Engineer",
+    "sources": [
+      "Evolution",
+      "Chemical",
+      "Electric"
+    ],
+    "actionHref": "/games/yet-another-zombie-survivors/wiki/abilities?group=Engineer&q=Electrocution",
+    "actionLabel": "Filter Electrocution family"
+  },
+  {
+    "slug": "electric-turret",
+    "name": "Electric Turret",
+    "icon": "UI_Upgrade_Icon_Subicon_Engineer_SpawnEl_4936",
+    "badge": "Base Ability",
+    "subtitle": "Engineer · Base Ability · Max Lv.4 · Lv.1 DMG 80 / CD 20s",
+    "summary": "Express your inner nerd by erecting a construct pulsing with deadly amounts of electricity Evolutions: Electric Turret: Cooling / Electric Turret: Fly Catcher. [IL2CPP Stats: Lv.1 Base DMG 80 | Duration 10s | CD 20s | Interval 1.5s · Source Formula: S1 · DPS: sum(D_cast[i] for i in completed sample)/W; steady equal cycles: D_cast/T_actual; W,T_actual>0]",
+    "tags": [
+      "Engineer",
+      "Base Ability",
+      "Electric",
+      "CD 20s"
+    ],
+    "filterGroup": "Engineer",
+    "sources": [
+      "Base Ability",
+      "Electric"
+    ],
+    "actionHref": "/games/yet-another-zombie-survivors/wiki/abilities?group=Engineer&q=Electric Turret",
+    "actionLabel": "Filter Electric Turret family"
+  },
+  {
+    "slug": "electric-turret-cooling",
+    "name": "Electric Turret: Cooling",
+    "icon": "UI_Upgrade_Icon_Subicon_Engineer_SpawnEl_4604",
+    "badge": "Evolution",
+    "subtitle": "Engineer · Evolution · Max Lv.1 · Lv.1 DMG 160 / CD 17s",
+    "summary": "Turrets have less range, but pulse twice as often and deal additional Ice damage. Evolves from: Electric Turret. [IL2CPP Stats: Lv.1 Base DMG 160 | Duration 16s | CD 17s | Interval 1s · Source Formula: S1 · DPS: sum(D_cast[i] for i in completed sample)/W; steady equal cycles: D_cast/T_actual; W,T_actual>0]",
+    "tags": [
+      "Engineer",
+      "Evolution",
+      "Electric",
+      "Ice",
+      "CD 17s"
+    ],
+    "filterGroup": "Engineer",
+    "sources": [
+      "Evolution",
+      "Electric",
+      "Ice"
+    ],
+    "actionHref": "/games/yet-another-zombie-survivors/wiki/abilities?group=Engineer&q=Electric Turret",
+    "actionLabel": "Filter Electric Turret family"
+  },
+  {
+    "slug": "good-boy",
+    "name": "Good Boy",
+    "icon": "UI_Upgrade_Icon_Subicon_Ranger_GoodBoy_5657",
+    "badge": "Base Ability",
+    "subtitle": "Ranger · Base Ability · Max Lv.4 · Lv.1 DMG 325 / CD 10s",
+    "summary": "Your trusty friend attacks any nearby enemies. If its target has been Marked, the range and damage of the attack are increased Evolutions: Good Boy: Retriever / Good Boy: Dobermann. [IL2CPP Stats: Lv.1 Base DMG 325 | Count 1 | CD 10s · Source Formula: S1*M_marked(h)*M_whistle(h) · DPS: sum(D_cast[i] for i in completed sample)/W; steady equal cycles: D_cast/T_actual; W,T_actual>0 · Branches (2): primary, marked_target]",
+    "tags": [
+      "Ranger",
+      "Base Ability",
+      "Slashing",
+      "CD 10s"
+    ],
+    "filterGroup": "Ranger",
+    "sources": [
+      "Base Ability",
+      "Slashing"
+    ],
+    "actionHref": "/games/yet-another-zombie-survivors/wiki/abilities?group=Ranger&q=Good Boy",
+    "actionLabel": "Filter Good Boy family"
+  },
+  {
+    "slug": "electric-turret-fly-catcher",
+    "name": "Electric Turret: Fly Catcher",
+    "icon": "UI_Upgrade_Icon_Subicon_Engineer_SpawnEl_5588",
+    "badge": "Evolution",
+    "subtitle": "Engineer · Evolution · Max Lv.1 · Lv.1 DMG 140 / CD 17s",
+    "summary": "Electric Turrets will now taunt nearby enemies for 3s after spawning. Evolves from: Electric Turret. [IL2CPP Stats: Lv.1 Base DMG 140 | Duration 16s | CD 17s | Interval 2s · Source Formula: S1 · DPS: sum(D_cast[i] for i in completed sample)/W; steady equal cycles: D_cast/T_actual; W,T_actual>0]",
+    "tags": [
+      "Engineer",
+      "Evolution",
+      "Electric",
+      "CD 17s"
+    ],
+    "filterGroup": "Engineer",
+    "sources": [
+      "Evolution",
+      "Electric"
+    ],
+    "actionHref": "/games/yet-another-zombie-survivors/wiki/abilities?group=Engineer&q=Electric Turret",
+    "actionLabel": "Filter Electric Turret family"
+  },
+  {
+    "slug": "energy-shield",
+    "name": "Energy Shield",
+    "icon": "UI_Upgrade_Icon_Subicon_Engineer_EnergyS_6004",
+    "badge": "Base Ability",
+    "subtitle": "Engineer · Base Ability · Max Lv.4 · Lv.1 DMG 50 / CD 60s",
+    "summary": "Engineer's latest invention projects a barrier that electrifies those who enter Evolutions: Energy Shield: Protection / Energy Shield: Sub-Zero. [IL2CPP Stats: Lv.1 Base DMG 50 | Duration 10s | CD 60s · Source Formula: S1 · DPS: sum(D_cast[i] for i in completed sample)/W; steady equal cycles: D_cast/T_actual; W,T_actual>0]",
+    "tags": [
+      "Engineer",
+      "Base Ability",
+      "Electric",
+      "CD 60s"
+    ],
+    "filterGroup": "Engineer",
+    "sources": [
+      "Base Ability",
+      "Electric"
+    ],
+    "actionHref": "/games/yet-another-zombie-survivors/wiki/abilities?group=Engineer&q=Energy Shield",
+    "actionLabel": "Filter Energy Shield family"
+  },
+  {
+    "slug": "falcon",
+    "name": "Falcon",
+    "icon": "UI_Upgrade_Icon_Subicon_Ranger_Falcon_4338",
+    "badge": "Base Ability",
+    "subtitle": "Ranger · Base Ability · Max Lv.4 · Lv.1 DMG 225 / CD 20s",
+    "summary": "Your trained falcon strikes the field with sharp claws, hitting multiple targets. Attacking Marked enemies increases the damage and range of the strikes Evolutions: Falcon: Assault / Falcon: Guardian. [IL2CPP Stats: Lv.1 Base DMG 225 | Count 1 | CD 20s · Source Formula: S1*M_marked(h)*M_whistle(h) · DPS: sum(D_cast[i] for i in completed sample)/W; steady equal cycles: D_cast/T_actual; W,T_actual>0 · Branches (2): primary, marked_target]",
+    "tags": [
+      "Ranger",
+      "Base Ability",
+      "Kinetic",
+      "CD 20s"
+    ],
+    "filterGroup": "Ranger",
+    "sources": [
+      "Base Ability",
+      "Kinetic"
+    ],
+    "actionHref": "/games/yet-another-zombie-survivors/wiki/abilities?group=Ranger&q=Falcon",
+    "actionLabel": "Filter Falcon family"
+  },
+  {
+    "slug": "energy-shield-protection",
+    "name": "Energy Shield: Protection",
+    "icon": "UI_Upgrade_Icon_Subicon_Engineer_EnergyS_5153",
+    "badge": "Evolution",
+    "subtitle": "Engineer · Evolution · Max Lv.1 · Lv.1 DMG 125 / CD 45s",
+    "summary": "Shield's dome is now much smaller, but completely blocks all enemy projectiles. Evolves from: Energy Shield. [IL2CPP Stats: Lv.1 Base DMG 125 | Duration 13s | CD 45s · Source Formula: S1 · DPS: sum(D_cast[i] for i in completed sample)/W; steady equal cycles: D_cast/T_actual; W,T_actual>0 · Branches (2): primary, fire_status]",
+    "tags": [
+      "Engineer",
+      "Evolution",
+      "Electric",
+      "CD 45s"
+    ],
+    "filterGroup": "Engineer",
+    "sources": [
+      "Evolution",
+      "Electric"
+    ],
+    "actionHref": "/games/yet-another-zombie-survivors/wiki/abilities?group=Engineer&q=Energy Shield",
+    "actionLabel": "Filter Energy Shield family"
+  },
+  {
+    "slug": "animal-whistle",
+    "name": "Animal Whistle",
+    "icon": "UI_Upgrade_Icon_Subicon_Ranger_Whistle_5624",
+    "badge": "Base Ability",
+    "subtitle": "Ranger · Base Ability · Max Lv.4 · 0 Direct DMG / CD 20s",
+    "summary": "Blow a whistle. This causes all nearby enemies to be Marked and stuns some of the enemy targets that are closest to you Evolutions: Animal Whistle: Rally / Animal Whistle: Panic. [IL2CPP Stats: Direct Damage: 0 (Utility/Buff) | Count 6 | Duration 2s | CD 20s]",
+    "tags": [
+      "Ranger",
+      "Base Ability",
+      "Utility (0 DMG)"
+    ],
+    "filterGroup": "Ranger",
+    "sources": [
+      "Base Ability"
+    ],
+    "actionHref": "/games/yet-another-zombie-survivors/wiki/abilities?group=Ranger&q=Animal Whistle",
+    "actionLabel": "Filter Animal Whistle family"
+  },
+  {
+    "slug": "energy-shield-sub-zero",
+    "name": "Energy Shield: Sub-Zero",
+    "icon": "UI_Upgrade_Icon_Subicon_Engineer_EnergyS_5007",
+    "badge": "Evolution",
+    "subtitle": "Engineer · Evolution · Max Lv.1 · Lv.1 DMG 150 / CD 45s",
+    "summary": "Enemies entering the dome are inflicted with Frozen status. Evolves from: Energy Shield. [IL2CPP Stats: Lv.1 Base DMG 150 | Duration 13s | CD 45s · Source Formula: S1 · DPS: sum(D_cast[i] for i in completed sample)/W; steady equal cycles: D_cast/T_actual; W,T_actual>0 · Branches (2): primary, freeze_status]",
+    "tags": [
+      "Engineer",
+      "Evolution",
+      "Ice",
+      "Electric",
+      "CD 45s"
+    ],
+    "filterGroup": "Engineer",
+    "sources": [
+      "Evolution",
+      "Ice",
+      "Electric"
+    ],
+    "actionHref": "/games/yet-another-zombie-survivors/wiki/abilities?group=Engineer&q=Energy Shield",
+    "actionLabel": "Filter Energy Shield family"
+  },
+  {
+    "slug": "incense",
+    "name": "Incense",
+    "icon": "UI_Upgrade_Icon_Subicon_Ranger_GoodVibes_4555",
+    "badge": "Base Ability",
+    "subtitle": "Ranger · Base Ability · Max Lv.4 · 0 Direct DMG / CD 40s",
+    "summary": "Puts out an incense holder that releases a pleasant smell every 2s. Each pulse grants a stacking Critical Chance bonus for your whole team Evolutions: Incense: Good Vibes / Incense: Bad Juju. [IL2CPP Stats: Direct Damage: 0 (Utility/Buff) | Count 1 | Duration 10s | CD 40s]",
+    "tags": [
+      "Ranger",
+      "Base Ability",
+      "Utility (0 DMG)"
+    ],
+    "filterGroup": "Ranger",
+    "sources": [
+      "Base Ability"
+    ],
+    "actionHref": "/games/yet-another-zombie-survivors/wiki/abilities?group=Ranger&q=Incense",
+    "actionLabel": "Filter Incense family"
+  },
+  {
+    "slug": "emp-grenade",
+    "name": "EMP Grenade",
+    "icon": "UI_Upgrade_Icon_Subicon_Engineer_EMPGren_5816",
+    "badge": "Base Ability",
+    "subtitle": "Engineer · Base Ability · Max Lv.4 · Lv.1 DMG 300 / CD 18s",
+    "summary": "Throws a grenade that explodes after a few seconds, damaging nearby enemies and electrocuting those further away for 5s Evolutions: EMP Grenade: Support / EMP Grenade: Experimental. [IL2CPP Stats: Lv.1 Base DMG 300 | Count 1 | Duration 5s | CD 18s · Source Formula: S1 · Lv.1 Hit Model: 300 · DPS: sum(D_cast[i] for i in completed sample)/W; steady equal cycles: D_cast/T_actual; W,T_actual>0 · Branches (3): primary, tank_synergy, electro_status]",
+    "tags": [
+      "Engineer",
+      "Base Ability",
+      "Electric",
+      "Explosive",
+      "CD 18s"
+    ],
+    "filterGroup": "Engineer",
+    "sources": [
+      "Base Ability",
+      "Electric",
+      "Explosive"
+    ],
+    "actionHref": "/games/yet-another-zombie-survivors/wiki/abilities?group=Engineer&q=EMP Grenade",
+    "actionLabel": "Filter EMP Grenade family"
+  },
+  {
+    "slug": "good-boy-retriever",
+    "name": "Good Boy: Retriever",
+    "icon": "UI_Upgrade_Icon_Subicon_Ranger_GoodBoyRe_4645",
+    "badge": "Evolution",
+    "subtitle": "Ranger · Evolution · Max Lv.1 · Lv.1 DMG 400 / CD 7s",
+    "summary": "Your dog collects Timed Power-ups, Military Training Points, and Cash, refreshing cooldowns of both animals. Retrieved Timed Power-ups last longer Evolves from: Good Boy. [IL2CPP Stats: Lv.1 Base DMG 400 | Count 1 | CD 7s · Source Formula: S1*M_marked(h)*M_whistle(h) · DPS: sum(D_cast[i] for i in completed sample)/W; steady equal cycles: D_cast/T_actual; W,T_actual>0 · Branches (2): primary, marked_target]",
+    "tags": [
+      "Ranger",
+      "Evolution",
+      "Slashing",
+      "CD 7s"
+    ],
+    "filterGroup": "Ranger",
+    "sources": [
+      "Evolution",
+      "Slashing"
+    ],
+    "actionHref": "/games/yet-another-zombie-survivors/wiki/abilities?group=Ranger&q=Good Boy",
+    "actionLabel": "Filter Good Boy family"
+  },
+  {
+    "slug": "emp-grenade-support",
+    "name": "EMP Grenade: Support",
+    "icon": "UI_Upgrade_Icon_Subicon_Engineer_EMPGren_5096",
+    "badge": "Evolution",
+    "subtitle": "Engineer · Evolution · Max Lv.1 · Lv.1 DMG 450 / CD 15s",
+    "summary": "Every EMP grenade explosion reduces the cooldown of a random ability by 15%. Evolves from: EMP Grenade. [IL2CPP Stats: Lv.1 Base DMG 450 | Count 1 | Duration 5s | CD 15s · Source Formula: S1 · Lv.1 Hit Model: 450 · DPS: sum(D_cast[i] for i in completed sample)/W; steady equal cycles: D_cast/T_actual; W,T_actual>0 · Branches (3): primary, tank_synergy, electro_status]",
+    "tags": [
+      "Engineer",
+      "Evolution",
+      "Explosive",
+      "Electric",
+      "CD 15s"
+    ],
+    "filterGroup": "Engineer",
+    "sources": [
+      "Evolution",
+      "Explosive",
+      "Electric"
+    ],
+    "actionHref": "/games/yet-another-zombie-survivors/wiki/abilities?group=Engineer&q=EMP Grenade",
+    "actionLabel": "Filter EMP Grenade family"
+  },
+  {
+    "slug": "good-boy-dobermann",
+    "name": "Good Boy: Dobermann",
+    "icon": "UI_Upgrade_Icon_Subicon_Ranger_GoodBoyDo_4130",
+    "badge": "Evolution",
+    "subtitle": "Ranger · Evolution · Max Lv.1 · Lv.1 DMG 400 / CD 6s",
+    "summary": "If the dog bites a high-priority target, such as an Elite or Boss type enemy, it won't let go until the enemy is dead Evolves from: Good Boy. [IL2CPP Stats: Lv.1 Base DMG 400 | Count 1 | CD 6s · Source Formula: S1*M_marked(h)*M_whistle(h) · DPS: sum(D_cast[i] for i in completed sample)/W; steady equal cycles: D_cast/T_actual; W,T_actual>0 · Branches (2): primary, marked_target]",
+    "tags": [
+      "Ranger",
+      "Evolution",
+      "Slashing",
+      "CD 6s"
+    ],
+    "filterGroup": "Ranger",
+    "sources": [
+      "Evolution",
+      "Slashing"
+    ],
+    "actionHref": "/games/yet-another-zombie-survivors/wiki/abilities?group=Ranger&q=Good Boy",
+    "actionLabel": "Filter Good Boy family"
+  },
+  {
+    "slug": "emp-grenade-experimental",
+    "name": "EMP Grenade: Experimental",
+    "icon": "UI_Upgrade_Icon_Subicon_Engineer_EMPGren_5344",
+    "badge": "Evolution",
+    "subtitle": "Engineer · Evolution · Max Lv.1 · Lv.1 DMG 450 / CD 15s",
+    "summary": "Now throws three grenades that deal damage of random types in addition to their standard Electric explosion. Evolves from: EMP Grenade. [IL2CPP Stats: Lv.1 Base DMG 450 | Count 3 | Duration 5s | CD 15s · Source Formula: S1 · Lv.1 Hit Model: 1,350 · DPS: sum(D_cast[i] for i in completed sample)/W; steady equal cycles: D_cast/T_actual; W,T_actual>0 · Branches (3): primary, tank_synergy, electro_status]",
+    "tags": [
+      "Engineer",
+      "Evolution",
+      "Explosive",
+      "Electric",
+      "CD 15s"
+    ],
+    "filterGroup": "Engineer",
+    "sources": [
+      "Evolution",
+      "Explosive",
+      "Electric"
+    ],
+    "actionHref": "/games/yet-another-zombie-survivors/wiki/abilities?group=Engineer&q=EMP Grenade",
+    "actionLabel": "Filter EMP Grenade family"
+  },
+  {
+    "slug": "falcon-assault",
+    "name": "Falcon: Assault",
+    "icon": "UI_Upgrade_Icon_Subicon_Ranger_FalconSwe_4561",
+    "badge": "Evolution",
+    "subtitle": "Ranger · Evolution · Max Lv.1 · Lv.1 DMG 300 / CD 18s",
+    "summary": "Instead of just one attack, your falcon now performs three separate strikes in a quick succession Evolves from: Falcon. [IL2CPP Stats: Lv.1 Base DMG 300 | Count 3 | CD 18s · Source Formula: S1*M_marked(h)*M_whistle(h) · DPS: sum(D_cast[i] for i in completed sample)/W; steady equal cycles: D_cast/T_actual; W,T_actual>0 · Branches (2): primary, marked_target]",
+    "tags": [
+      "Ranger",
+      "Evolution",
+      "Kinetic",
+      "CD 18s"
+    ],
+    "filterGroup": "Ranger",
+    "sources": [
+      "Evolution",
+      "Kinetic"
+    ],
+    "actionHref": "/games/yet-another-zombie-survivors/wiki/abilities?group=Ranger&q=Falcon",
+    "actionLabel": "Filter Falcon family"
+  },
+  {
+    "slug": "falcon-guardian",
+    "name": "Falcon: Guardian",
+    "icon": "UI_Upgrade_Icon_Subicon_Ranger_FalconGua_5659",
+    "badge": "Evolution",
+    "subtitle": "Ranger · Evolution · Max Lv.1 · Lv.1 DMG 300 / CD 14s",
+    "summary": "Falcon retaliates when you are hit, dodge, or parry an attack. Additionally, hitting a marked target restores at least 10 Health Points Evolves from: Falcon. [IL2CPP Stats: Lv.1 Base DMG 300 | Count 1 | Duration 1s | CD 14s · Source Formula: S1*M_marked(h)*M_whistle(h) · DPS: sum(D_cast[i] for i in completed sample)/W; steady equal cycles: D_cast/T_actual; W,T_actual>0 · Branches (3): primary, guardian_counter, marked_target]",
+    "tags": [
+      "Ranger",
+      "Evolution",
+      "Kinetic",
+      "CD 14s"
+    ],
+    "filterGroup": "Ranger",
+    "sources": [
+      "Evolution",
+      "Kinetic"
+    ],
+    "actionHref": "/games/yet-another-zombie-survivors/wiki/abilities?group=Ranger&q=Falcon",
+    "actionLabel": "Filter Falcon family"
+  },
+  {
+    "slug": "animal-whistle-rally",
+    "name": "Animal Whistle: Rally",
+    "icon": "UI_Upgrade_Icon_Subicon_Ranger_WhistleRa_5364",
+    "badge": "Evolution",
+    "subtitle": "Ranger · Evolution · Max Lv.1 · 0 Direct DMG / CD 12s",
+    "summary": "After hearing the whistle, Good Boy and Falcon receive a bonus that increases their damage and reduces their cooldown times for a few seconds Evolves from: Animal Whistle. [IL2CPP Stats: Direct Damage: 0 (Utility/Buff) | Count 12 | Duration 2.5s | CD 12s]",
+    "tags": [
+      "Ranger",
+      "Evolution",
+      "Utility (0 DMG)"
+    ],
+    "filterGroup": "Ranger",
+    "sources": [
+      "Evolution"
+    ],
+    "actionHref": "/games/yet-another-zombie-survivors/wiki/abilities?group=Ranger&q=Animal Whistle",
+    "actionLabel": "Filter Animal Whistle family"
+  },
+  {
+    "slug": "animal-whistle-panic",
+    "name": "Animal Whistle: Panic",
+    "icon": "UI_Upgrade_Icon_Subicon_Ranger_WhistlePa_5890",
+    "badge": "Evolution",
+    "subtitle": "Ranger · Evolution · Max Lv.1 · 0 Direct DMG / CD 12s",
+    "summary": "Whistling adds 100 Armor for 5s and triggers automatically when you get hit, dodge, or parry. Additionally, stun prioritizes Elite and Boss type enemies Evolves from: Animal Whistle. [IL2CPP Stats: Direct Damage: 0 (Utility/Buff) | Count 15 | Duration 2.5s | CD 12s]",
+    "tags": [
+      "Ranger",
+      "Evolution",
+      "Utility (0 DMG)"
+    ],
+    "filterGroup": "Ranger",
+    "sources": [
+      "Evolution"
+    ],
+    "actionHref": "/games/yet-another-zombie-survivors/wiki/abilities?group=Ranger&q=Animal Whistle",
+    "actionLabel": "Filter Animal Whistle family"
+  },
+  {
+    "slug": "incense-good-vibes",
+    "name": "Incense: Good Vibes",
+    "icon": "UI_Upgrade_Icon_Subicon_Ranger_GoodVibes_5456",
+    "badge": "Evolution",
+    "subtitle": "Ranger · Evolution · Max Lv.1 · 0 Direct DMG / CD 34s",
+    "summary": "Every pulse restores at least 20 Health Points. Additionally, the stacking bonus also increases your Luck stat Evolves from: Incense. [IL2CPP Stats: Direct Damage: 0 (Utility/Buff) | Duration 10s | CD 34s]",
+    "tags": [
+      "Ranger",
+      "Evolution",
+      "Utility (0 DMG)"
+    ],
+    "filterGroup": "Ranger",
+    "sources": [
+      "Evolution"
+    ],
+    "actionHref": "/games/yet-another-zombie-survivors/wiki/abilities?group=Ranger&q=Incense",
+    "actionLabel": "Filter Incense family"
+  },
+  {
+    "slug": "incense-bad-juju",
+    "name": "Incense: Bad Juju",
+    "icon": "UI_Upgrade_Icon_Subicon_Ranger_GoodVibes_3913",
+    "badge": "Evolution",
+    "subtitle": "Ranger · Evolution · Max Lv.1 · 0 Direct DMG / CD 34s",
+    "summary": "Pulses no longer grant bonuses. Instead, they apply Fear and Marked status effects on all enemies that come into contact with them Evolves from: Incense. [IL2CPP Stats: Direct Damage: 0 (Utility/Buff) | Duration 10s | CD 34s]",
+    "tags": [
+      "Ranger",
+      "Evolution",
+      "Utility (0 DMG)"
+    ],
+    "filterGroup": "Ranger",
+    "sources": [
+      "Evolution"
+    ],
+    "actionHref": "/games/yet-another-zombie-survivors/wiki/abilities?group=Ranger&q=Incense",
+    "actionLabel": "Filter Incense family"
+  },
+  {
+    "slug": "arrow-rain",
+    "name": "Arrow Rain",
+    "icon": "UI_Upgrade_Icon_Subicon_Huntress_ArrowsR_3982",
+    "badge": "Base Ability",
+    "subtitle": "Huntress · Base Ability · Max Lv.4 · Lv.1 DMG 150 / CD 20s",
+    "summary": "Fire a salvo into the sky, which then descends onto an area and pierces your foes Evolutions: Arrow Rain: Downpour / Arrow Rain: Thunderstruck. [IL2CPP Stats: Lv.1 Base DMG 150 | Count 1 | CD 20s · Source Formula: S1 · DPS: sum(D_cast[i] for i in completed sample)/W; steady equal cycles: D_cast/T_actual; W,T_actual>0]",
+    "tags": [
+      "Huntress",
+      "Base Ability",
+      "Kinetic",
+      "CD 20s"
+    ],
+    "filterGroup": "Huntress",
+    "sources": [
+      "Base Ability",
+      "Kinetic"
+    ],
+    "actionHref": "/games/yet-another-zombie-survivors/wiki/abilities?group=Huntress&q=Arrow Rain",
+    "actionLabel": "Filter Arrow Rain family"
+  },
+  {
+    "slug": "arrow-rain-downpour",
+    "name": "Arrow Rain: Downpour",
+    "icon": "UI_Upgrade_Icon_Subicon_Huntress_ArrowsR_5165",
+    "badge": "Evolution",
+    "subtitle": "Huntress · Evolution · Max Lv.1 · Lv.1 DMG 300 / CD 19s",
+    "summary": "Arrow Rain now occurs multiple times (+1 for every 10% of Ability Duration stat above 100%). Evolves from: Arrow Rain. [IL2CPP Stats: Lv.1 Base DMG 300 | Count 1 | CD 19s · Source Formula: S1 · DPS: sum(D_cast[i] for i in completed sample)/W; steady equal cycles: D_cast/T_actual; W,T_actual>0]",
+    "tags": [
+      "Huntress",
+      "Evolution",
+      "Kinetic",
+      "CD 19s"
+    ],
+    "filterGroup": "Huntress",
+    "sources": [
+      "Evolution",
+      "Kinetic"
+    ],
+    "actionHref": "/games/yet-another-zombie-survivors/wiki/abilities?group=Huntress&q=Arrow Rain",
+    "actionLabel": "Filter Arrow Rain family"
+  },
+  {
+    "slug": "arrow-rain-thunderstruck",
+    "name": "Arrow Rain: Thunderstruck",
+    "icon": "UI_Upgrade_Icon_Subicon_Huntress_ArrowsR_5958",
+    "badge": "Evolution",
+    "subtitle": "Huntress · Evolution · Max Lv.1 · Lv.1 DMG 350 / CD 14s",
+    "summary": "A few single arrows are launched, each creating an Electric explosion on hit. Evolves from: Arrow Rain. [IL2CPP Stats: Lv.1 Base DMG 350 | CD 14s · Source Formula: S1 · DPS: sum(D_cast[i] for i in completed sample)/W; steady equal cycles: D_cast/T_actual; W,T_actual>0 · Branches (2): primary, secondary_damage_source]",
+    "tags": [
+      "Huntress",
+      "Evolution",
+      "Electric",
+      "Kinetic",
+      "CD 14s"
+    ],
+    "filterGroup": "Huntress",
+    "sources": [
+      "Evolution",
+      "Electric",
+      "Kinetic"
+    ],
+    "actionHref": "/games/yet-another-zombie-survivors/wiki/abilities?group=Huntress&q=Arrow Rain",
+    "actionLabel": "Filter Arrow Rain family"
+  },
+  {
+    "slug": "bear-trap",
+    "name": "Bear Trap",
+    "icon": "UI_Upgrade_Icon_Subicon_Huntress_BearTra_5934",
+    "badge": "Base Ability",
+    "subtitle": "Huntress · Base Ability · Max Lv.4 · Lv.1 DMG 50 / CD 25s",
+    "summary": "Deploy multiple traps that hold enemies in place. If it's good enough for bears, should be good enough for zombies. Evolutions: Bear Trap: Arrows / Bear Trap: Fire. [IL2CPP Stats: Lv.1 Base DMG 50 | Count 3 | CD 25s · Source Formula: S1 · Lv.1 Hit Model: 150 · DPS: sum(D_cast[i] for i in completed sample)/W; steady equal cycles: D_cast/T_actual; W,T_actual>0]",
+    "tags": [
+      "Huntress",
+      "Base Ability",
+      "Slashing",
+      "CD 25s"
+    ],
+    "filterGroup": "Huntress",
+    "sources": [
+      "Base Ability",
+      "Slashing"
+    ],
+    "actionHref": "/games/yet-another-zombie-survivors/wiki/abilities?group=Huntress&q=Bear Trap",
+    "actionLabel": "Filter Bear Trap family"
+  },
+  {
+    "slug": "bear-trap-arrows",
+    "name": "Bear Trap: Arrows",
+    "icon": "UI_Upgrade_Icon_Subicon_Huntress_BearTra_3931",
+    "badge": "Evolution",
+    "subtitle": "Huntress · Evolution · Max Lv.1 · Lv.1 DMG 200 / CD 25s",
+    "summary": "Trap additionally fires few frozen arrows around on activation. Evolves from: Bear Trap. [IL2CPP Stats: Lv.1 Base DMG 200 | Count 7 | CD 25s · Source Formula: S1 · Lv.1 Hit Model: 1,400 · DPS: sum(D_cast[i] for i in completed sample)/W; steady equal cycles: D_cast/T_actual; W,T_actual>0 · Branches (2): primary, arrows]",
+    "tags": [
+      "Huntress",
+      "Evolution",
+      "Ice",
+      "Slashing",
+      "CD 25s"
+    ],
+    "filterGroup": "Huntress",
+    "sources": [
+      "Evolution",
+      "Ice",
+      "Slashing"
+    ],
+    "actionHref": "/games/yet-another-zombie-survivors/wiki/abilities?group=Huntress&q=Bear Trap",
+    "actionLabel": "Filter Bear Trap family"
+  },
+  {
+    "slug": "bear-trap-fire",
+    "name": "Bear Trap: Fire",
+    "icon": "UI_Upgrade_Icon_Subicon_Huntress_BearTra_6038",
+    "badge": "Evolution",
+    "subtitle": "Huntress · Evolution · Max Lv.1 · Lv.1 DMG 250 / CD 25s",
+    "summary": "Trap additionally creates a fire that lasts for a while. Evolves from: Bear Trap. [IL2CPP Stats: Lv.1 Base DMG 250 | Count 7 | CD 25s · Source Formula: S1 · Lv.1 Hit Model: 1,750 · DPS: sum(D_cast[i] for i in completed sample)/W; steady equal cycles: D_cast/T_actual; W,T_actual>0 · Branches (2): primary, scorched_earth]",
+    "tags": [
+      "Huntress",
+      "Evolution",
+      "Fire",
+      "Slashing",
+      "CD 25s"
+    ],
+    "filterGroup": "Huntress",
+    "sources": [
+      "Evolution",
+      "Fire",
+      "Slashing"
+    ],
+    "actionHref": "/games/yet-another-zombie-survivors/wiki/abilities?group=Huntress&q=Bear Trap",
+    "actionLabel": "Filter Bear Trap family"
+  },
+  {
+    "slug": "zombie-decoy",
+    "name": "Zombie Decoy",
+    "icon": "UI_Upgrade_Icon_Subicon_Huntress_Decoy_4425",
+    "badge": "Base Ability",
+    "subtitle": "Huntress · Base Ability · Max Lv.4 · Lv.1 DMG 200 / CD 30s",
+    "summary": "Set a nasty grenade-filled decoy trap in the form of an annoying wind-up toy Evolutions: Zombie Decoy: Moving / Zombie Decoy: Toxic. [IL2CPP Stats: Lv.1 Base DMG 200 | Duration 5s | CD 30s · Source Formula: S1 · DPS: sum(D_cast[i] for i in completed sample)/W; steady equal cycles: D_cast/T_actual; W,T_actual>0 · Branches (2): primary, thrown_grenade]",
+    "tags": [
+      "Huntress",
+      "Base Ability",
+      "Explosive",
+      "CD 30s"
+    ],
+    "filterGroup": "Huntress",
+    "sources": [
+      "Base Ability",
+      "Explosive"
+    ],
+    "actionHref": "/games/yet-another-zombie-survivors/wiki/abilities?group=Huntress&q=Zombie Decoy",
+    "actionLabel": "Filter Zombie Decoy family"
+  },
+  {
+    "slug": "zombie-decoy-moving",
+    "name": "Zombie Decoy: Moving",
+    "icon": "UI_Upgrade_Icon_Subicon_Huntress_Decoy-M_5956",
+    "badge": "Evolution",
+    "subtitle": "Huntress · Evolution · Max Lv.1 · Lv.1 DMG 350 / CD 24s",
+    "summary": "Decoy now moves away from the Survivors before exploding. Evolves from: Zombie Decoy. [IL2CPP Stats: Lv.1 Base DMG 350 | Duration 5s | CD 24s · Source Formula: S1 · DPS: sum(D_cast[i] for i in completed sample)/W; steady equal cycles: D_cast/T_actual; W,T_actual>0 · Branches (2): primary, thrown_grenade]",
+    "tags": [
+      "Huntress",
+      "Evolution",
+      "Explosive",
+      "CD 24s"
+    ],
+    "filterGroup": "Huntress",
+    "sources": [
+      "Evolution",
+      "Explosive"
+    ],
+    "actionHref": "/games/yet-another-zombie-survivors/wiki/abilities?group=Huntress&q=Zombie Decoy",
+    "actionLabel": "Filter Zombie Decoy family"
+  },
+  {
+    "slug": "zombie-decoy-toxic",
+    "name": "Zombie Decoy: Toxic",
+    "icon": "UI_Upgrade_Icon_Subicon_Huntress_Decoy-T_3937",
+    "badge": "Evolution",
+    "subtitle": "Huntress · Evolution · Max Lv.1 · Lv.1 DMG 350 / CD 24s",
+    "summary": "Decoy now lasts longer and emits Chemical cloud around it before explosion. Evolves from: Zombie Decoy. [IL2CPP Stats: Lv.1 Base DMG 350 | Duration 5s | CD 24s · Source Formula: S1 · DPS: sum(D_cast[i] for i in completed sample)/W; steady equal cycles: D_cast/T_actual; W,T_actual>0 · Branches (3): primary, toxic, thrown_grenade]",
+    "tags": [
+      "Huntress",
+      "Evolution",
+      "Explosive",
+      "Chemical",
+      "CD 24s"
+    ],
+    "filterGroup": "Huntress",
+    "sources": [
+      "Evolution",
+      "Explosive",
+      "Chemical"
+    ],
+    "actionHref": "/games/yet-another-zombie-survivors/wiki/abilities?group=Huntress&q=Zombie Decoy",
+    "actionLabel": "Filter Zombie Decoy family"
+  },
+  {
+    "slug": "arrow-penetration",
+    "name": "Arrow Penetration",
+    "icon": "UI_Upgrade_Icon_Subicon_Huntress_Penetra_5755",
+    "badge": "Base Ability",
+    "subtitle": "Huntress · Base Ability · Max Lv.4",
+    "summary": "Huntress sharpens her arrows' tips to pierce her prey like butter Evolutions: Arrow Penetration: Explosive / Arrow Penetration: Barbed. [IL2CPP Stats: Source Formula: D_parent_projectile (inherited attack context) · DPS: sum(D_penetration_cast[i] attributed to this skill for completed sample)/W, W>0]",
+    "tags": [
+      "Huntress",
+      "Base Ability"
+    ],
+    "filterGroup": "Huntress",
+    "sources": [
+      "Base Ability"
+    ],
+    "actionHref": "/games/yet-another-zombie-survivors/wiki/abilities?group=Huntress&q=Arrow Penetration",
+    "actionLabel": "Filter Arrow Penetration family"
+  },
+  {
+    "slug": "arrow-penetration-explosive",
+    "name": "Arrow Penetration: Explosive",
+    "icon": "UI_Upgrade_Icon_Subicon_Huntress_Penetra_5333",
+    "badge": "Evolution",
+    "subtitle": "Huntress · Evolution · Max Lv.1",
+    "summary": "Creates small explosion on successful penetration. Evolves from: Arrow Penetration. [IL2CPP Stats: Source Formula: D_parent_projectile (inherited attack context) · DPS: sum(D_penetration_cast[i] attributed to this skill for completed sample)/W, W>0 · Branches (2): primary, piercing_explosion]",
+    "tags": [
+      "Huntress",
+      "Evolution",
+      "Explosive"
+    ],
+    "filterGroup": "Huntress",
+    "sources": [
+      "Evolution",
+      "Explosive"
+    ],
+    "actionHref": "/games/yet-another-zombie-survivors/wiki/abilities?group=Huntress&q=Arrow Penetration",
+    "actionLabel": "Filter Arrow Penetration family"
+  },
+  {
+    "slug": "arrow-penetration-barbed",
+    "name": "Arrow Penetration: Barbed",
+    "icon": "UI_Upgrade_Icon_Subicon_Huntress_Penetra_4438",
+    "badge": "Evolution",
+    "subtitle": "Huntress · Evolution · Max Lv.1",
+    "summary": "Arrow Penetration hits now guarantee an Injured status. Evolves from: Arrow Penetration. [IL2CPP Stats: Source Formula: D_parent_projectile (inherited attack context) · DPS: sum(D_penetration_cast[i] attributed to this skill for completed sample)/W, W>0 · Branches (2): primary, wound]",
+    "tags": [
+      "Huntress",
+      "Evolution",
+      "Kinetic"
+    ],
+    "filterGroup": "Huntress",
+    "sources": [
+      "Evolution",
+      "Kinetic"
+    ],
+    "actionHref": "/games/yet-another-zombie-survivors/wiki/abilities?group=Huntress&q=Arrow Penetration",
+    "actionLabel": "Filter Arrow Penetration family"
+  },
+  {
+    "slug": "experiment-21",
+    "name": "Experiment 21",
+    "icon": "UI_Upgrade_Icon_Subicon_Medic_Experiment_5411",
+    "badge": "Base Ability",
+    "subtitle": "Medic · Base Ability · Max Lv.4 · Lv.1 DMG 100 / CD 30s",
+    "summary": "Throw experimental substance grenades that contain either liquid nitrogen or chemical materials at random Evolutions: Experiment 21: 13 / Experiment 21: 73. [IL2CPP Stats: Lv.1 Base DMG 100 | Count 3 | CD 30s · Source Formula: S1 · Lv.1 Hit Model: 300 · DPS: sum(D_cast[i] for i in completed sample)/W; steady equal cycles: D_cast/T_actual; W,T_actual>0]",
+    "tags": [
+      "Medic",
+      "Base Ability",
+      "Ice",
+      "Chemical",
+      "Explosive"
+    ],
+    "filterGroup": "Medic",
+    "sources": [
+      "Base Ability",
+      "Ice",
+      "Chemical",
+      "Explosive"
+    ],
+    "actionHref": "/games/yet-another-zombie-survivors/wiki/abilities?group=Medic&q=Experiment 21",
+    "actionLabel": "Filter Experiment 21 family"
+  },
+  {
+    "slug": "experiment-21-13",
+    "name": "Experiment 21: 13",
+    "icon": "UI_Upgrade_Icon_Subicon_Medic_Experiment_5521",
+    "badge": "Evolution",
+    "subtitle": "Medic · Evolution · Max Lv.1 · Lv.1 DMG 225 / CD 24s",
+    "summary": "Grenades are now Chemical only. Evolves from: Experiment 21. [IL2CPP Stats: Lv.1 Base DMG 225 | Count 4 | CD 24s · Source Formula: S1 · Lv.1 Hit Model: 900 · DPS: sum(D_cast[i] for i in completed sample)/W; steady equal cycles: D_cast/T_actual; W,T_actual>0 · Branches (2): primary, toxic]",
+    "tags": [
+      "Medic",
+      "Evolution",
+      "Chemical",
+      "Explosive",
+      "CD 24s"
+    ],
+    "filterGroup": "Medic",
+    "sources": [
+      "Evolution",
+      "Chemical",
+      "Explosive"
+    ],
+    "actionHref": "/games/yet-another-zombie-survivors/wiki/abilities?group=Medic&q=Experiment 21",
+    "actionLabel": "Filter Experiment 21 family"
+  },
+  {
+    "slug": "experiment-21-73",
+    "name": "Experiment 21: 73",
+    "icon": "UI_Upgrade_Icon_Subicon_Medic_Experiment_5966",
+    "badge": "Evolution",
+    "subtitle": "Medic · Evolution · Max Lv.1 · Lv.1 DMG 275 / CD 24s",
+    "summary": "Grenades are now Ice only. Evolves from: Experiment 21. [IL2CPP Stats: Lv.1 Base DMG 275 | Count 4 | CD 24s · Source Formula: S1 · Lv.1 Hit Model: 1,100 · DPS: sum(D_cast[i] for i in completed sample)/W; steady equal cycles: D_cast/T_actual; W,T_actual>0 · Branches (2): primary, freeze]",
+    "tags": [
+      "Medic",
+      "Evolution",
+      "Ice",
+      "Explosive",
+      "CD 24s"
+    ],
+    "filterGroup": "Medic",
+    "sources": [
+      "Evolution",
+      "Ice",
+      "Explosive"
+    ],
+    "actionHref": "/games/yet-another-zombie-survivors/wiki/abilities?group=Medic&q=Experiment 21",
+    "actionLabel": "Filter Experiment 21 family"
+  },
+  {
+    "slug": "medical-drone",
+    "name": "Medical Drone",
+    "icon": "UI_Upgrade_Icon_Subicon_Medic_MedicalDro_4860",
+    "badge": "Base Ability",
+    "subtitle": "Medic · Base Ability · Max Lv.4 · Lv.1 DMG 50 / CD 0.6s",
+    "summary": "Deploy a flying drone to attack enemies while you're moving, or heal you while you're holding position. Evolutions: Medical Drone: Offense / Medical Drone: Defense. [IL2CPP Stats: Lv.1 Base DMG 50 | CD 0.6s | Interval 0.6s · Source Formula: S1 · DPS: sum(E.accepted_damage for E attributed to ability during W) / W, W > 0]",
+    "tags": [
+      "Medic",
+      "Base Ability",
+      "Kinetic",
+      "CD 0.6s"
+    ],
+    "filterGroup": "Medic",
+    "sources": [
+      "Base Ability",
+      "Kinetic"
+    ],
+    "actionHref": "/games/yet-another-zombie-survivors/wiki/abilities?group=Medic&q=Medical Drone",
+    "actionLabel": "Filter Medical Drone family"
+  },
+  {
+    "slug": "medical-drone-offense",
+    "name": "Medical Drone: Offense",
+    "icon": "UI_Upgrade_Icon_Subicon_Medic_MedicalDro_4529",
+    "badge": "Evolution",
+    "subtitle": "Medic · Evolution · Max Lv.1 · Lv.1 DMG 350 / CD 0.35s",
+    "summary": "Drone switches to attack-only mode. Damage and fire rate are increased drastically Evolves from: Medical Drone. [IL2CPP Stats: Lv.1 Base DMG 350 | CD 0.35s | Interval 0.35s · Source Formula: S1 · DPS: sum(E.accepted_damage for E attributed to ability during W) / W, W > 0]",
+    "tags": [
+      "Medic",
+      "Evolution",
+      "Kinetic",
+      "CD 0.35s"
+    ],
+    "filterGroup": "Medic",
+    "sources": [
+      "Evolution",
+      "Kinetic"
+    ],
+    "actionHref": "/games/yet-another-zombie-survivors/wiki/abilities?group=Medic&q=Medical Drone",
+    "actionLabel": "Filter Medical Drone family"
+  },
+  {
+    "slug": "medical-drone-defense",
+    "name": "Medical Drone: Defense",
+    "icon": "UI_Upgrade_Icon_Subicon_Medic_MedicalDro_4924",
+    "badge": "Evolution",
+    "subtitle": "Medic · Evolution · Max Lv.1 · 0 Direct DMG / CD 30s",
+    "summary": "Drone switches to heal-only mode. Generates a shield that nullifies one damage instance before breaking (30s cooldown) Evolves from: Medical Drone. [IL2CPP Stats: Direct Damage: 0 (Utility/Buff) | CD 30s]",
+    "tags": [
+      "Medic",
+      "Evolution",
+      "Utility (0 DMG)"
+    ],
+    "filterGroup": "Medic",
+    "sources": [
+      "Evolution"
+    ],
+    "actionHref": "/games/yet-another-zombie-survivors/wiki/abilities?group=Medic&q=Medical Drone",
+    "actionLabel": "Filter Medical Drone family"
+  },
+  {
+    "slug": "resuscitation",
+    "name": "Resuscitation",
+    "icon": "UI_Upgrade_Icon_Subicon_Medic_Resuscitat_5872",
+    "badge": "Base Ability",
+    "subtitle": "Medic · Base Ability · Max Lv.4 · CD 120s",
+    "summary": "When the squad's health drops to zero, Medic automatically uses a defibrillator to revive everyone. The batteries always require 120s to recharge after each use. Evolutions: Resuscitation: Hoarder / Resuscitation: Valhalla. [IL2CPP Stats: CD 120s · DPS: sum(D_cast[i] for i in completed sample)/W; steady equal cycles: D_cast/T_actual; W,T_actual>0 · Branches (2): primary, hellfire_synergy]",
+    "tags": [
+      "Medic",
+      "Base Ability",
+      "CD 120s"
+    ],
+    "filterGroup": "Medic",
+    "sources": [
+      "Base Ability"
+    ],
+    "actionHref": "/games/yet-another-zombie-survivors/wiki/abilities?group=Medic&q=Resuscitation",
+    "actionLabel": "Filter Resuscitation family"
+  },
+  {
+    "slug": "resuscitation-hoarder",
+    "name": "Resuscitation: Hoarder",
+    "icon": "UI_Upgrade_Icon_Subicon_Medic_Resuscitat_4018",
+    "badge": "Evolution",
+    "subtitle": "Medic · Evolution · Max Lv.1 · CD 120s",
+    "summary": "Revive now additionally collect all XP and Healthpaks on map Evolves from: Resuscitation. [IL2CPP Stats: CD 120s · DPS: sum(D_cast[i] for i in completed sample)/W; steady equal cycles: D_cast/T_actual; W,T_actual>0 · Branches (2): primary, hellfire_synergy]",
+    "tags": [
+      "Medic",
+      "Evolution",
+      "CD 120s"
+    ],
+    "filterGroup": "Medic",
+    "sources": [
+      "Evolution"
+    ],
+    "actionHref": "/games/yet-another-zombie-survivors/wiki/abilities?group=Medic&q=Resuscitation",
+    "actionLabel": "Filter Resuscitation family"
+  },
+  {
+    "slug": "resuscitation-valhalla",
+    "name": "Resuscitation: Valhalla",
+    "icon": "UI_Upgrade_Icon_Subicon_Medic_Resuscitat_6050",
+    "badge": "Evolution",
+    "subtitle": "Medic · Evolution · Max Lv.1 · CD 120s",
+    "summary": "Each resurrection now increases all damage by +10% but reduces max HP by -10%. Caps out after 5 activations. Evolves from: Resuscitation. [IL2CPP Stats: CD 120s · DPS: sum(D_cast[i] for i in completed sample)/W; steady equal cycles: D_cast/T_actual; W,T_actual>0 · Branches (2): primary, hellfire_synergy]",
+    "tags": [
+      "Medic",
+      "Evolution",
+      "CD 120s"
+    ],
+    "filterGroup": "Medic",
+    "sources": [
+      "Evolution"
+    ],
+    "actionHref": "/games/yet-another-zombie-survivors/wiki/abilities?group=Medic&q=Resuscitation",
+    "actionLabel": "Filter Resuscitation family"
+  },
+  {
+    "slug": "stimpack",
+    "name": "Stimpack",
+    "icon": "UI_Upgrade_Icon_Subicon_Medic_Stimpack_4528",
+    "badge": "Base Ability",
+    "subtitle": "Medic · Base Ability · Max Lv.4 · 0 Direct DMG / CD 30s",
+    "summary": "Prepare special hormone injections to briefly boost your team's stats Evolutions: Stimpack: Tough Skin / Stimpack: Medicament. [IL2CPP Stats: Direct Damage: 0 (Utility/Buff) | Duration 3s | CD 30s]",
+    "tags": [
+      "Medic",
+      "Base Ability",
+      "Utility (0 DMG)"
+    ],
+    "filterGroup": "Medic",
+    "sources": [
+      "Base Ability"
+    ],
+    "actionHref": "/games/yet-another-zombie-survivors/wiki/abilities?group=Medic&q=Stimpack",
+    "actionLabel": "Filter Stimpack family"
+  },
+  {
+    "slug": "stimpack-tough-skin",
+    "name": "Stimpack: Tough Skin",
+    "icon": "UI_Upgrade_Icon_Subicon_Medic_Stimpack-A_4239",
+    "badge": "Evolution",
+    "subtitle": "Medic · Evolution · Max Lv.1 · 0 Direct DMG / CD 24s",
+    "summary": "Additionally increases Armor by 100 for its duration. Evolves from: Stimpack. [IL2CPP Stats: Direct Damage: 0 (Utility/Buff) | Duration 6s | CD 24s]",
+    "tags": [
+      "Medic",
+      "Evolution",
+      "Utility (0 DMG)"
+    ],
+    "filterGroup": "Medic",
+    "sources": [
+      "Evolution"
+    ],
+    "actionHref": "/games/yet-another-zombie-survivors/wiki/abilities?group=Medic&q=Stimpack",
+    "actionLabel": "Filter Stimpack family"
+  },
+  {
+    "slug": "stimpack-medicament",
+    "name": "Stimpack: Medicament",
+    "icon": "UI_Upgrade_Icon_Subicon_Medic_Stimpack-H_3992",
+    "badge": "Evolution",
+    "subtitle": "Medic · Evolution · Max Lv.1 · 0 Direct DMG / CD 24s",
+    "summary": "Additionally restores at least 100 Health Points on injection. Evolves from: Stimpack. [IL2CPP Stats: Direct Damage: 0 (Utility/Buff) | Duration 6s | CD 24s]",
+    "tags": [
+      "Medic",
+      "Evolution",
+      "Utility (0 DMG)"
+    ],
+    "filterGroup": "Medic",
+    "sources": [
+      "Evolution"
+    ],
+    "actionHref": "/games/yet-another-zombie-survivors/wiki/abilities?group=Medic&q=Stimpack",
+    "actionLabel": "Filter Stimpack family"
+  },
+  {
+    "slug": "shuriken",
+    "name": "Shuriken",
+    "icon": "UI_Upgrade_Icon_Skill_Ghost_ShurikenThro_4247",
+    "badge": "Base Ability",
+    "subtitle": "Ghost · Base Ability · Max Lv.4 · Lv.1 DMG 200 / CD 15s",
+    "summary": "Give zombies a glimpse of the stars as you cut through them from a safe distance Evolutions: Shuriken: Boomerang / Shuriken: Single. [IL2CPP Stats: Lv.1 Base DMG 200 | Count 3 | CD 15s · Source Formula: S1 · Lv.1 Hit Model: 600 · DPS: sum(D_cast[i] for i in completed sample)/W; steady equal cycles: D_cast/T_actual; W,T_actual>0]",
+    "tags": [
+      "Ghost",
+      "Base Ability",
+      "Slashing",
+      "CD 15s"
+    ],
+    "filterGroup": "Ghost",
+    "sources": [
+      "Base Ability",
+      "Slashing"
+    ],
+    "actionHref": "/games/yet-another-zombie-survivors/wiki/abilities?group=Ghost&q=Shuriken",
+    "actionLabel": "Filter Shuriken family"
+  },
+  {
+    "slug": "shuriken-boomerang",
+    "name": "Shuriken: Boomerang",
+    "icon": "UI_Upgrade_Icon_Skill_Ghost_ShurikenThro_4576",
+    "badge": "Evolution",
+    "subtitle": "Ghost · Evolution · Max Lv.1 · Lv.1 DMG 350 / CD 12s",
+    "summary": "Shurikens now act like boomerangs. Evolves from: Shuriken. [IL2CPP Stats: Lv.1 Base DMG 350 | Count 6 | CD 12s · Source Formula: S1 · DPS: sum(D_cast[i] for i in completed sample)/W; steady equal cycles: D_cast/T_actual; W,T_actual>0 · Branches (2): primary, return_collision]",
+    "tags": [
+      "Ghost",
+      "Evolution",
+      "Slashing",
+      "CD 12s"
+    ],
+    "filterGroup": "Ghost",
+    "sources": [
+      "Evolution",
+      "Slashing"
+    ],
+    "actionHref": "/games/yet-another-zombie-survivors/wiki/abilities?group=Ghost&q=Shuriken",
+    "actionLabel": "Filter Shuriken family"
+  },
+  {
+    "slug": "shuriken-single",
+    "name": "Shuriken: Single",
+    "icon": "UI_Upgrade_Icon_Skill_Ghost_ShurikenThro_4395",
+    "badge": "Evolution",
+    "subtitle": "Ghost · Evolution · Max Lv.1 · Lv.1 DMG 450 / CD 12s",
+    "summary": "Now spawns one single shuriken that jumps from enemy to enemy up to 15 times. Evolves from: Shuriken. [IL2CPP Stats: Lv.1 Base DMG 450 | Count 1 | CD 12s · Source Formula: S1 · Lv.1 Hit Model: 450 · DPS: sum(D_cast[i] for i in completed sample)/W; steady equal cycles: D_cast/T_actual; W,T_actual>0]",
+    "tags": [
+      "Ghost",
+      "Evolution",
+      "Slashing",
+      "CD 12s"
+    ],
+    "filterGroup": "Ghost",
+    "sources": [
+      "Evolution",
+      "Slashing"
+    ],
+    "actionHref": "/games/yet-another-zombie-survivors/wiki/abilities?group=Ghost&q=Shuriken",
+    "actionLabel": "Filter Shuriken family"
+  },
+  {
+    "slug": "pulsar",
+    "name": "Pulsar",
+    "icon": "UI_Upgrade_Icon_Skill_Ghost_Pulsar_4411",
+    "badge": "Base Ability",
+    "subtitle": "Ghost · Base Ability · Max Lv.4 · Lv.1 DMG 100 / CD 4s",
+    "summary": "Generate electrical pulses from your cybernetic suit that damage nearby targets Evolutions: Pulsar: Overheat / Pulsar: Unstoppable. [IL2CPP Stats: Lv.1 Base DMG 100 | CD 4s | Interval 4s · Source Formula: S1 · DPS: sum(D_cast[i] for i in completed sample)/W; steady equal cycles: D_cast/T_actual; W,T_actual>0]",
+    "tags": [
+      "Ghost",
+      "Base Ability",
+      "Electric",
+      "CD 4s"
+    ],
+    "filterGroup": "Ghost",
+    "sources": [
+      "Base Ability",
+      "Electric"
+    ],
+    "actionHref": "/games/yet-another-zombie-survivors/wiki/abilities?group=Ghost&q=Pulsar",
+    "actionLabel": "Filter Pulsar family"
+  },
+  {
+    "slug": "pulsar-overheat",
+    "name": "Pulsar: Overheat",
+    "icon": "UI_Upgrade_Icon_Skill_Ghost_Pulsar-Fire_4578",
+    "badge": "Evolution",
+    "subtitle": "Ghost · Evolution · Max Lv.1 · Lv.1 DMG 250 / CD 3.4s",
+    "summary": "Pulsar now deals additional Fire damage. Evolves from: Pulsar. [IL2CPP Stats: Lv.1 Base DMG 250 | CD 3.4s | Interval 3.4s · Source Formula: S1 · DPS: sum(D_cast[i] for i in completed sample)/W; steady equal cycles: D_cast/T_actual; W,T_actual>0 · Branches (2): primary, fire_status]",
+    "tags": [
+      "Ghost",
+      "Evolution",
+      "Fire",
+      "Electric",
+      "CD 3.4s"
+    ],
+    "filterGroup": "Ghost",
+    "sources": [
+      "Evolution",
+      "Fire",
+      "Electric"
+    ],
+    "actionHref": "/games/yet-another-zombie-survivors/wiki/abilities?group=Ghost&q=Pulsar",
+    "actionLabel": "Filter Pulsar family"
+  },
+  {
+    "slug": "pulsar-unstoppable",
+    "name": "Pulsar: Unstoppable",
+    "icon": "UI_Upgrade_Icon_Skill_Ghost_Pulsar-Knock_5110",
+    "badge": "Evolution",
+    "subtitle": "Ghost · Evolution · Max Lv.1 · Lv.1 DMG 250 / CD 3.4s",
+    "summary": "Pulses additionally pushes enemies back. Evolves from: Pulsar. [IL2CPP Stats: Lv.1 Base DMG 250 | CD 3.4s | Interval 3.4s · Source Formula: S1 · DPS: sum(D_cast[i] for i in completed sample)/W; steady equal cycles: D_cast/T_actual; W,T_actual>0]",
+    "tags": [
+      "Ghost",
+      "Evolution",
+      "Electric",
+      "CD 3.4s"
+    ],
+    "filterGroup": "Ghost",
+    "sources": [
+      "Evolution",
+      "Electric"
+    ],
+    "actionHref": "/games/yet-another-zombie-survivors/wiki/abilities?group=Ghost&q=Pulsar",
+    "actionLabel": "Filter Pulsar family"
+  },
+  {
+    "slug": "kunai-dance",
+    "name": "Kunai Dance",
+    "icon": "UI_Upgrade_Icon_Skill_Ghost_Kunais_4925",
+    "badge": "Base Ability",
+    "subtitle": "Ghost · Base Ability · Max Lv.4 · Lv.1 DMG 60 / CD 5s",
+    "summary": "Used for direct stabs, but you throw them as the Horde doesn't give you this luxury Evolutions: Kunai Dance: Microbombs / Kunai Dance: Cyanide. [IL2CPP Stats: Lv.1 Base DMG 60 | Count 10 | CD 5s · Source Formula: S1 · Lv.1 Hit Model: 600 · DPS: sum(D_cast[i] for i in completed sample)/W; steady equal cycles: D_cast/T_actual; W,T_actual>0]",
+    "tags": [
+      "Ghost",
+      "Base Ability",
+      "Slashing",
+      "CD 5s"
+    ],
+    "filterGroup": "Ghost",
+    "sources": [
+      "Base Ability",
+      "Slashing"
+    ],
+    "actionHref": "/games/yet-another-zombie-survivors/wiki/abilities?group=Ghost&q=Kunai Dance",
+    "actionLabel": "Filter Kunai Dance family"
+  },
+  {
+    "slug": "kunai-dance-microbombs",
+    "name": "Kunai Dance: Microbombs",
+    "icon": "UI_Upgrade_Icon_Skill_Ghost_Kunais-Explo_4115",
+    "badge": "Evolution",
+    "subtitle": "Ghost · Evolution · Max Lv.1 · Lv.1 DMG 90 / CD 5s",
+    "summary": "Kunai now explode on impact. Evolves from: Kunai Dance. [IL2CPP Stats: Lv.1 Base DMG 90 | Count 13 | CD 5s · Source Formula: S1 · Lv.1 Hit Model: 1,170 · DPS: sum(D_cast[i] for i in completed sample)/W; steady equal cycles: D_cast/T_actual; W,T_actual>0 · Branches (2): primary, microbomb]",
+    "tags": [
+      "Ghost",
+      "Evolution",
+      "Explosive",
+      "Slashing",
+      "CD 5s"
+    ],
+    "filterGroup": "Ghost",
+    "sources": [
+      "Evolution",
+      "Explosive",
+      "Slashing"
+    ],
+    "actionHref": "/games/yet-another-zombie-survivors/wiki/abilities?group=Ghost&q=Kunai Dance",
+    "actionLabel": "Filter Kunai Dance family"
+  },
+  {
+    "slug": "kunai-dance-cyanide",
+    "name": "Kunai Dance: Cyanide",
+    "icon": "UI_Upgrade_Icon_Skill_Ghost_Kunais-Toxic_4954",
+    "badge": "Evolution",
+    "subtitle": "Ghost · Evolution · Max Lv.1 · Lv.1 DMG 50 / CD 5s",
+    "summary": "Kunai are now thrown twice and deal additional Chemical damage. Evolves from: Kunai Dance. [IL2CPP Stats: Lv.1 Base DMG 50 | Count 13 | CD 5s · Source Formula: S1 · Lv.1 Hit Model: 1,300 · DPS: sum(D_cast[i] for i in completed sample)/W; steady equal cycles: D_cast/T_actual; W,T_actual>0 · Branches (2): primary, toxic]",
+    "tags": [
+      "Ghost",
+      "Evolution",
+      "Chemical",
+      "Slashing",
+      "CD 5s"
+    ],
+    "filterGroup": "Ghost",
+    "sources": [
+      "Evolution",
+      "Chemical",
+      "Slashing"
+    ],
+    "actionHref": "/games/yet-another-zombie-survivors/wiki/abilities?group=Ghost&q=Kunai Dance",
+    "actionLabel": "Filter Kunai Dance family"
+  },
+  {
+    "slug": "holo-bait",
+    "name": "Holo-bait",
+    "icon": "UI_Upgrade_Icon_Skill_Ghost_HologhostTra_4400",
+    "badge": "Base Ability",
+    "subtitle": "Ghost · Base Ability · Max Lv.4 · Lv.1 DMG 50 / CD 30s",
+    "summary": "Sends out a trap made of micro-drones that project holograms which taunt enemies before exploding, electrocuting its victims Evolutions: Holo-bait: Sub Zero / Holo-bait: Laser. [IL2CPP Stats: Lv.1 Base DMG 50 | Count 1 | CD 30s · Source Formula: S1 · Lv.1 Hit Model: 50 · DPS: sum(D_cast[i] for i in completed sample)/W; steady equal cycles: D_cast/T_actual; W,T_actual>0]",
+    "tags": [
+      "Ghost",
+      "Base Ability",
+      "Electric",
+      "CD 30s"
+    ],
+    "filterGroup": "Ghost",
+    "sources": [
+      "Base Ability",
+      "Electric"
+    ],
+    "actionHref": "/games/yet-another-zombie-survivors/wiki/abilities?group=Ghost&q=Holo-bait",
+    "actionLabel": "Filter Holo-bait family"
+  },
+  {
+    "slug": "holo-bait-sub-zero",
+    "name": "Holo-bait: Sub Zero",
+    "icon": "UI_Upgrade_Icon_Skill_Ghost_HologhostTra_3998",
+    "badge": "Evolution",
+    "subtitle": "Ghost · Evolution · Max Lv.1 · Lv.1 DMG 200 / CD 27s",
+    "summary": "Holo-bait now additionally freezes enemies on its path. Evolves from: Holo-bait. [IL2CPP Stats: Lv.1 Base DMG 200 | Count 6 | CD 27s · Source Formula: S1 · Lv.1 Hit Model: 1,200 · DPS: sum(D_cast[i] for i in completed sample)/W; steady equal cycles: D_cast/T_actual; W,T_actual>0 · Branches (2): primary, freeze]",
+    "tags": [
+      "Ghost",
+      "Evolution",
+      "Electric",
+      "Ice",
+      "CD 27s"
+    ],
+    "filterGroup": "Ghost",
+    "sources": [
+      "Evolution",
+      "Electric",
+      "Ice"
+    ],
+    "actionHref": "/games/yet-another-zombie-survivors/wiki/abilities?group=Ghost&q=Holo-bait",
+    "actionLabel": "Filter Holo-bait family"
+  },
+  {
+    "slug": "holo-bait-laser",
+    "name": "Holo-bait: Laser",
+    "icon": "UI_Upgrade_Icon_Skill_Ghost_HologhostTra_4361",
+    "badge": "Evolution",
+    "subtitle": "Ghost · Evolution · Max Lv.1 · Lv.1 DMG 200 / CD 27s",
+    "summary": "Theres a laser between Holo-baits that deal Electric damage. Evolves from: Holo-bait. [IL2CPP Stats: Lv.1 Base DMG 200 | Count 4 | CD 27s · Source Formula: S1 · DPS: sum(D_cast[i] for i in completed sample)/W; steady equal cycles: D_cast/T_actual; W,T_actual>0 · Branches (2): primary, laser]",
+    "tags": [
+      "Ghost",
+      "Evolution",
+      "Electric",
+      "CD 27s"
+    ],
+    "filterGroup": "Ghost",
+    "sources": [
+      "Evolution",
+      "Electric"
+    ],
+    "actionHref": "/games/yet-another-zombie-survivors/wiki/abilities?group=Ghost&q=Holo-bait",
+    "actionLabel": "Filter Holo-bait family"
+  },
+  {
+    "slug": "molotov-cocktail",
+    "name": "Molotov Cocktail",
+    "icon": "UI_Upgrade_Icon_Subicon_Pyro_Molotov_5196",
+    "badge": "Base Ability",
+    "subtitle": "Pyro · Base Ability · Max Lv.4 · Lv.1 DMG 150 / CD 30s",
+    "summary": "Throw a makeshift grenade that ignites an area, dealing damage over time to any enemies unfortunate enough to enter Evolutions: Molotov Cocktail: Ice / Molotov Cocktail: Spray. [IL2CPP Stats: Lv.1 Base DMG 150 | Duration 5s | CD 30s · DPS: sum(D_cast[i] for i in completed sample)/W; steady equal cycles: D_cast/T_actual; W,T_actual>0 · Branches (4): primary, impact_explosion, persistent_area, deodorant_area]",
+    "tags": [
+      "Pyro",
+      "Base Ability",
+      "Fire",
+      "CD 30s"
+    ],
+    "filterGroup": "Pyro",
+    "sources": [
+      "Base Ability",
+      "Fire"
+    ],
+    "actionHref": "/games/yet-another-zombie-survivors/wiki/abilities?group=Pyro&q=Molotov Cocktail",
+    "actionLabel": "Filter Molotov Cocktail family"
+  },
+  {
+    "slug": "molotov-cocktail-ice",
+    "name": "Molotov Cocktail: Ice",
+    "icon": "UI_Upgrade_Icon_Subicon_Pyro_Molotov-Ice_3924",
+    "badge": "Evolution",
+    "subtitle": "Pyro · Evolution · Max Lv.1 · Lv.1 DMG 350 / CD 15s",
+    "summary": "Additional Molotov filled with liquid nitrogen is thrown, creating an Ice explosion on impact. Guarantees Freeze status Evolves from: Molotov Cocktail. [IL2CPP Stats: Lv.1 Base DMG 350 | Duration 8s | CD 15s · DPS: sum(D_cast[i] for i in completed sample)/W; steady equal cycles: D_cast/T_actual; W,T_actual>0 · Branches (5): primary, freeze_status, impact_explosion, persistent_area]",
+    "tags": [
+      "Pyro",
+      "Evolution",
+      "Fire",
+      "Ice",
+      "CD 15s"
+    ],
+    "filterGroup": "Pyro",
+    "sources": [
+      "Evolution",
+      "Fire",
+      "Ice"
+    ],
+    "actionHref": "/games/yet-another-zombie-survivors/wiki/abilities?group=Pyro&q=Molotov Cocktail",
+    "actionLabel": "Filter Molotov Cocktail family"
+  },
+  {
+    "slug": "molotov-cocktail-spray",
+    "name": "Molotov Cocktail: Spray",
+    "icon": "UI_Upgrade_Icon_Subicon_Pyro_Molotov-Spr_5551",
+    "badge": "Evolution",
+    "subtitle": "Pyro · Evolution · Max Lv.1 · Lv.1 DMG 300 / CD 15s",
+    "summary": "Molotov has a Spray Can attached that spins and spreads the fire and explodes on burnout. Evolves from: Molotov Cocktail. [IL2CPP Stats: Lv.1 Base DMG 300 | Duration 8s | CD 15s · DPS: sum(D_cast[i] for i in completed sample)/W; steady equal cycles: D_cast/T_actual; W,T_actual>0 · Branches (4): primary, impact_explosion, persistent_area, deodorant_area]",
+    "tags": [
+      "Pyro",
+      "Evolution",
+      "Fire",
+      "CD 15s"
+    ],
+    "filterGroup": "Pyro",
+    "sources": [
+      "Evolution",
+      "Fire"
+    ],
+    "actionHref": "/games/yet-another-zombie-survivors/wiki/abilities?group=Pyro&q=Molotov Cocktail",
+    "actionLabel": "Filter Molotov Cocktail family"
+  },
+  {
+    "slug": "no-pain-no-gain",
+    "name": "No Pain, No Gain",
+    "icon": "UI_Upgrade_Icon_Subicon_Pyro_Excitement_4810",
+    "badge": "Base Ability",
+    "subtitle": "Pyro · Base Ability · Max Lv.4 · 0 Direct DMG",
+    "summary": "Pain tolerance allows you to turn your suffering into strength, improving your team's stats the fewer health points you have. Evolutions: No Pain, No Gain: Commando / No Pain, No Gain: Reverse. [IL2CPP Stats: Direct Damage: 0 (Utility/Buff)]",
+    "tags": [
+      "Pyro",
+      "Base Ability",
+      "Utility (0 DMG)"
+    ],
+    "filterGroup": "Pyro",
+    "sources": [
+      "Base Ability"
+    ],
+    "actionHref": "/games/yet-another-zombie-survivors/wiki/abilities?group=Pyro&q=No Pain, No Gain",
+    "actionLabel": "Filter No Pain, No Gain family"
+  },
+  {
+    "slug": "no-pain-no-gain-commando",
+    "name": "No Pain, No Gain: Commando",
+    "icon": "UI_Upgrade_Icon_Subicon_Pyro_Excitement-_4009",
+    "badge": "Evolution",
+    "subtitle": "Pyro · Evolution · Max Lv.1 · 0 Direct DMG",
+    "summary": "Full bonus is always active but Health Regeneration stat is decreased by 3/4. Evolves from: No Pain, No Gain. [IL2CPP Stats: Direct Damage: 0 (Utility/Buff)]",
+    "tags": [
+      "Pyro",
+      "Evolution",
+      "Utility (0 DMG)"
+    ],
+    "filterGroup": "Pyro",
+    "sources": [
+      "Evolution"
+    ],
+    "actionHref": "/games/yet-another-zombie-survivors/wiki/abilities?group=Pyro&q=No Pain, No Gain",
+    "actionLabel": "Filter No Pain, No Gain family"
+  },
+  {
+    "slug": "no-pain-no-gain-reverse",
+    "name": "No Pain, No Gain: Reverse",
+    "icon": "UI_Upgrade_Icon_Subicon_Pyro_Excitement-_5140",
+    "badge": "Evolution",
+    "subtitle": "Pyro · Evolution · Max Lv.1 · 0 Direct DMG",
+    "summary": "The bonus is reduced, but requirements are reversed - it's now greater the healthier Pyro is. Evolves from: No Pain, No Gain. [IL2CPP Stats: Direct Damage: 0 (Utility/Buff)]",
+    "tags": [
+      "Pyro",
+      "Evolution",
+      "Utility (0 DMG)"
+    ],
+    "filterGroup": "Pyro",
+    "sources": [
+      "Evolution"
+    ],
+    "actionHref": "/games/yet-another-zombie-survivors/wiki/abilities?group=Pyro&q=No Pain, No Gain",
+    "actionLabel": "Filter No Pain, No Gain family"
+  },
+  {
+    "slug": "fire-walk",
+    "name": "Fire Walk",
+    "icon": "UI_Upgrade_Icon_Subicon_Pyro_FireTrail_4816",
+    "badge": "Base Ability",
+    "subtitle": "Pyro · Base Ability · Max Lv.4 · Lv.1 DMG 225 / CD 40s",
+    "summary": "Pyro ignites his flame-resistant boots in effort to set fire to the ground he walks on Evolutions: Fire Walk: Always Active / Fire Walk: Chemical. [IL2CPP Stats: Lv.1 Base DMG 225 | Duration 4s | CD 40s · Source Formula: S1 · DPS: sum(D_cast[i] for i in completed sample)/W; steady equal cycles: D_cast/T_actual; W,T_actual>0]",
+    "tags": [
+      "Pyro",
+      "Base Ability",
+      "Fire",
+      "CD 40s"
+    ],
+    "filterGroup": "Pyro",
+    "sources": [
+      "Base Ability",
+      "Fire"
+    ],
+    "actionHref": "/games/yet-another-zombie-survivors/wiki/abilities?group=Pyro&q=Fire Walk",
+    "actionLabel": "Filter Fire Walk family"
+  },
+  {
+    "slug": "fire-walk-always-active",
+    "name": "Fire Walk: Always Active",
+    "icon": "UI_Upgrade_Icon_Subicon_Pyro_FireTrail-A_4489",
+    "badge": "Evolution",
+    "subtitle": "Pyro · Evolution · Max Lv.1 · Lv.1 DMG 300 / CD 34s",
+    "summary": "Stays always active. Evolves from: Fire Walk. [IL2CPP Stats: Lv.1 Base DMG 300 | Duration 10s | CD 34s · Source Formula: S1 · DPS: sum(E.accepted_damage for E attributed to ability during W) / W, W > 0]",
+    "tags": [
+      "Pyro",
+      "Evolution",
+      "Fire",
+      "CD 34s"
+    ],
+    "filterGroup": "Pyro",
+    "sources": [
+      "Evolution",
+      "Fire"
+    ],
+    "actionHref": "/games/yet-another-zombie-survivors/wiki/abilities?group=Pyro&q=Fire Walk",
+    "actionLabel": "Filter Fire Walk family"
+  },
+  {
+    "slug": "fire-walk-chemical",
+    "name": "Fire Walk: Chemical",
+    "icon": "UI_Upgrade_Icon_Subicon_Pyro_FireTrail-C_4881",
+    "badge": "Evolution",
+    "subtitle": "Pyro · Evolution · Max Lv.1 · Lv.1 DMG 400 / CD 34s",
+    "summary": "Scorched earth now leaves a Chemical cloud on burnout. Evolves from: Fire Walk. [IL2CPP Stats: Lv.1 Base DMG 400 | Duration 10s | CD 34s · Source Formula: S1 · DPS: sum(D_cast[i] for i in completed sample)/W; steady equal cycles: D_cast/T_actual; W,T_actual>0 · Branches (2): primary, toxic_cloud]",
+    "tags": [
+      "Pyro",
+      "Evolution",
+      "Fire",
+      "Chemical",
+      "CD 34s"
+    ],
+    "filterGroup": "Pyro",
+    "sources": [
+      "Evolution",
+      "Fire",
+      "Chemical"
+    ],
+    "actionHref": "/games/yet-another-zombie-survivors/wiki/abilities?group=Pyro&q=Fire Walk",
+    "actionLabel": "Filter Fire Walk family"
+  },
+  {
+    "slug": "makeshift-bomb",
+    "name": "Makeshift Bomb",
+    "icon": "UI_Upgrade_Icon_Subicon_Pyro_NailBomb_5324",
+    "badge": "Base Ability",
+    "subtitle": "Pyro · Base Ability · Max Lv.4 · Lv.1 DMG 250 / CD 30s",
+    "summary": "A nail-filled DIY explosive with a bedroom alarm clock set to attract the attention of the Horde Evolutions: Makeshift Bomb: Directed / Makeshift Bomb: Electric. [IL2CPP Stats: Lv.1 Base DMG 250 | Count 10 | Duration 3s | CD 30s · Source Formula: S1 · DPS: sum(D_cast[i] for i in completed sample)/W; steady equal cycles: D_cast/T_actual; W,T_actual>0 · Branches (3): primary, nail_projectiles, spanner_synergy]",
+    "tags": [
+      "Pyro",
+      "Base Ability",
+      "Explosive",
+      "Kinetic",
+      "CD 30s"
+    ],
+    "filterGroup": "Pyro",
+    "sources": [
+      "Base Ability",
+      "Explosive",
+      "Kinetic"
+    ],
+    "actionHref": "/games/yet-another-zombie-survivors/wiki/abilities?group=Pyro&q=Makeshift Bomb",
+    "actionLabel": "Filter Makeshift Bomb family"
+  },
+  {
+    "slug": "makeshift-bomb-directed",
+    "name": "Makeshift Bomb: Directed",
+    "icon": "UI_Upgrade_Icon_Subicon_Pyro_NailBomb-Di_4849",
+    "badge": "Evolution",
+    "subtitle": "Pyro · Evolution · Max Lv.1 · Lv.1 DMG 400 / CD 24s",
+    "summary": "Nails are now launched towards player instead and penetrate more enemies. Evolves from: Makeshift Bomb. [IL2CPP Stats: Lv.1 Base DMG 400 | Count 16 | Duration 3s | CD 24s · Source Formula: S1 · DPS: sum(D_cast[i] for i in completed sample)/W; steady equal cycles: D_cast/T_actual; W,T_actual>0 · Branches (3): primary, nail_projectiles, spanner_synergy]",
+    "tags": [
+      "Pyro",
+      "Evolution",
+      "Explosive",
+      "Kinetic",
+      "CD 24s"
+    ],
+    "filterGroup": "Pyro",
+    "sources": [
+      "Evolution",
+      "Explosive",
+      "Kinetic"
+    ],
+    "actionHref": "/games/yet-another-zombie-survivors/wiki/abilities?group=Pyro&q=Makeshift Bomb",
+    "actionLabel": "Filter Makeshift Bomb family"
+  },
+  {
+    "slug": "makeshift-bomb-electric",
+    "name": "Makeshift Bomb: Electric",
+    "icon": "UI_Upgrade_Icon_Subicon_Pyro_NailBomb-El_4514",
+    "badge": "Evolution",
+    "subtitle": "Pyro · Evolution · Max Lv.1 · Lv.1 DMG 400 / CD 24s",
+    "summary": "Nails deal additional Electric damage and penetrate more enemies. Evolves from: Makeshift Bomb. [IL2CPP Stats: Lv.1 Base DMG 400 | Count 16 | Duration 3s | CD 24s · Source Formula: S1 · DPS: sum(D_cast[i] for i in completed sample)/W; steady equal cycles: D_cast/T_actual; W,T_actual>0 · Branches (4): primary, electro_nails, nail_projectiles, spanner_synergy]",
+    "tags": [
+      "Pyro",
+      "Evolution",
+      "Explosive",
+      "Kinetic",
+      "Electric"
+    ],
+    "filterGroup": "Pyro",
+    "sources": [
+      "Evolution",
+      "Explosive",
+      "Kinetic",
+      "Electric"
+    ],
+    "actionHref": "/games/yet-another-zombie-survivors/wiki/abilities?group=Pyro&q=Makeshift Bomb",
+    "actionLabel": "Filter Makeshift Bomb family"
+  },
+  {
+    "slug": "remote-control-car",
+    "name": "Remote Control Car",
+    "icon": "UI_Upgrade_Icon_Subicon_Mechanic_RemoteC_4166",
+    "badge": "Base Ability",
+    "subtitle": "Mechanic · Base Ability · Max Lv.4 · Lv.1 DMG 250 / CD 35s",
+    "summary": "Simple RC toy cars. Rigged with deadly explosives for a funny surprise. Don't try this at home! Evolutions: Remote Control Car: Oil Spill / Remote Control Car: Nemesis. [IL2CPP Stats: Lv.1 Base DMG 250 | Count 1 | Duration 3s | CD 35s · Source Formula: S1 · DPS: sum(D_cast[i] for i in completed sample)/W; steady equal cycles: D_cast/T_actual; W,T_actual>0]",
+    "tags": [
+      "Mechanic",
+      "Base Ability",
+      "Explosive",
+      "CD 35s"
+    ],
+    "filterGroup": "Mechanic",
+    "sources": [
+      "Base Ability",
+      "Explosive"
+    ],
+    "actionHref": "/games/yet-another-zombie-survivors/wiki/abilities?group=Mechanic&q=Remote Control Car",
+    "actionLabel": "Filter Remote Control Car family"
+  },
+  {
+    "slug": "remote-control-car-oil-spill",
+    "name": "Remote Control Car: Oil Spill",
+    "icon": "UI_Upgrade_Icon_Subicon_Mechanic_RemoteC_5306",
+    "badge": "Evolution",
+    "subtitle": "Mechanic · Evolution · Max Lv.1 · Lv.1 DMG 400 / CD 22s",
+    "summary": "RC Car explosions now leaves an oil spill, that slows down enemies and bursts into fire after a while Evolves from: Remote Control Car. [IL2CPP Stats: Lv.1 Base DMG 400 | Count 3 | Duration 3s | CD 22s · Source Formula: S1 · DPS: sum(D_cast[i] for i in completed sample)/W; steady equal cycles: D_cast/T_actual; W,T_actual>0 · Branches (2): primary, oil]",
+    "tags": [
+      "Mechanic",
+      "Evolution",
+      "Explosive",
+      "Fire",
+      "CD 22s"
+    ],
+    "filterGroup": "Mechanic",
+    "sources": [
+      "Evolution",
+      "Explosive",
+      "Fire"
+    ],
+    "actionHref": "/games/yet-another-zombie-survivors/wiki/abilities?group=Mechanic&q=Remote Control Car",
+    "actionLabel": "Filter Remote Control Car family"
+  },
+  {
+    "slug": "remote-control-car-nemesis",
+    "name": "Remote Control Car: Nemesis",
+    "icon": "UI_Upgrade_Icon_Subicon_Mechanic_RemoteC_5710",
+    "badge": "Evolution",
+    "subtitle": "Mechanic · Evolution · Max Lv.1 · Lv.1 DMG 500 / CD 22s",
+    "summary": "Deploys a single RC Car that prioritizes Boss enemies and actively deals Slashing damage Evolves from: Remote Control Car. [IL2CPP Stats: Lv.1 Base DMG 500 | Count 1 | Duration 10s | CD 22s · Source Formula: S1 · DPS: sum(D_cast[i] for i in completed sample)/W; steady equal cycles: D_cast/T_actual; W,T_actual>0 · Branches (2): primary, contact]",
+    "tags": [
+      "Mechanic",
+      "Evolution",
+      "Explosive",
+      "Slashing",
+      "CD 22s"
+    ],
+    "filterGroup": "Mechanic",
+    "sources": [
+      "Evolution",
+      "Explosive",
+      "Slashing"
+    ],
+    "actionHref": "/games/yet-another-zombie-survivors/wiki/abilities?group=Mechanic&q=Remote Control Car",
+    "actionLabel": "Filter Remote Control Car family"
+  },
+  {
+    "slug": "transmitter",
+    "name": "Transmitter",
+    "icon": "UI_Upgrade_Icon_Subicon_Mechanic_Magneti_4655",
+    "badge": "Base Ability",
+    "subtitle": "Mechanic · Base Ability · Max Lv.4 · CD 40s",
+    "summary": "Set up a transmitter that hijacks the signal and overclocks the stats (damage, area, duration) of abilities used by Survivors within its range Evolutions: Transmitter: Network / Transmitter: Signal Boost. [IL2CPP Stats: Count 1 | Duration 15s | CD 40s · Source Formula: 0 (no direct magnetic field hit damage source) · DPS: sum(actual attributed magnetic-field status and child-skill damage in window)/W, W>0]",
+    "tags": [
+      "Mechanic",
+      "Base Ability",
+      "CD 40s"
+    ],
+    "filterGroup": "Mechanic",
+    "sources": [
+      "Base Ability"
+    ],
+    "actionHref": "/games/yet-another-zombie-survivors/wiki/abilities?group=Mechanic&q=Transmitter",
+    "actionLabel": "Filter Transmitter family"
+  },
+  {
+    "slug": "transmitter-network",
+    "name": "Transmitter: Network",
+    "icon": "UI_Upgrade_Icon_Subicon_Mechanic_Magneti_4151",
+    "badge": "Evolution",
+    "subtitle": "Mechanic · Evolution · Max Lv.1 · CD 17s",
+    "summary": "Places more weaker Transmitters, which connect to each other. Crossing the connection line provides a 3s bonus of +20% Weapon Damage and Electrifies or Burns passing enemies Evolves from: Transmitter. [IL2CPP Stats: Duration 21s | CD 17s · Source Formula: 0 (no direct magnetic field hit damage source) · DPS: sum(actual attributed magnetic-field status and child-skill damage in window)/W, W>0 · Branches (2): primary, network_status]",
+    "tags": [
+      "Mechanic",
+      "Evolution",
+      "Electric",
+      "Fire",
+      "CD 17s"
+    ],
+    "filterGroup": "Mechanic",
+    "sources": [
+      "Evolution",
+      "Electric",
+      "Fire"
+    ],
+    "actionHref": "/games/yet-another-zombie-survivors/wiki/abilities?group=Mechanic&q=Transmitter",
+    "actionLabel": "Filter Transmitter family"
+  },
+  {
+    "slug": "transmitter-signal-boost",
+    "name": "Transmitter: Signal Boost",
+    "icon": "UI_Upgrade_Icon_Subicon_Mechanic_Magneti_4616",
+    "badge": "Evolution",
+    "subtitle": "Mechanic · Evolution · Max Lv.1 · CD 34s",
+    "summary": "Transmitter now grants an even stronger boost, which scales up the closer you are to the centre of its signal Evolves from: Transmitter. [IL2CPP Stats: Duration 20s | CD 34s · Source Formula: 0 (no direct magnetic field hit damage source) · DPS: sum(actual attributed magnetic-field status and child-skill damage in window)/W, W>0]",
+    "tags": [
+      "Mechanic",
+      "Evolution",
+      "CD 34s"
+    ],
+    "filterGroup": "Mechanic",
+    "sources": [
+      "Evolution"
+    ],
+    "actionHref": "/games/yet-another-zombie-survivors/wiki/abilities?group=Mechanic&q=Transmitter",
+    "actionLabel": "Filter Transmitter family"
+  },
+  {
+    "slug": "ice-turret",
+    "name": "Ice Turret",
+    "icon": "UI_Upgrade_Icon_Subicon_Mechanic_Freezin_4678",
+    "badge": "Base Ability",
+    "subtitle": "Mechanic · Base Ability · Max Lv.4 · Lv.1 DMG 100 / CD 40s",
+    "summary": "Deploys a rotating amalgamation of several household appliances to emit freezing fumes Evolutions: Ice Turret: Pressure Washer / Ice Turret: Bermuda Triangle. [IL2CPP Stats: Lv.1 Base DMG 100 | Duration 12s | CD 40s · Source Formula: S1 · DPS: sum(D_cast[i] for i in completed sample)/W; steady equal cycles: D_cast/T_actual; W,T_actual>0]",
+    "tags": [
+      "Mechanic",
+      "Base Ability",
+      "Ice",
+      "CD 40s"
+    ],
+    "filterGroup": "Mechanic",
+    "sources": [
+      "Base Ability",
+      "Ice"
+    ],
+    "actionHref": "/games/yet-another-zombie-survivors/wiki/abilities?group=Mechanic&q=Ice Turret",
+    "actionLabel": "Filter Ice Turret family"
+  },
+  {
+    "slug": "ice-turret-pressure-washer",
+    "name": "Ice Turret: Pressure Washer",
+    "icon": "UI_Upgrade_Icon_Subicon_Mechanic_Freezin_4069",
+    "badge": "Evolution",
+    "subtitle": "Mechanic · Evolution · Max Lv.1 · Lv.1 DMG 130 / CD 25s",
+    "summary": "Ice Turrets also spray water at a high pressure, dealing additional Slashing damage Evolves from: Ice Turret. [IL2CPP Stats: Lv.1 Base DMG 130 | Duration 18s | CD 25s · Source Formula: S1 · DPS: sum(D_cast[i] for i in completed sample)/W; steady equal cycles: D_cast/T_actual; W,T_actual>0]",
+    "tags": [
+      "Mechanic",
+      "Evolution",
+      "Ice",
+      "Slashing",
+      "CD 25s"
+    ],
+    "filterGroup": "Mechanic",
+    "sources": [
+      "Evolution",
+      "Ice",
+      "Slashing"
+    ],
+    "actionHref": "/games/yet-another-zombie-survivors/wiki/abilities?group=Mechanic&q=Ice Turret",
+    "actionLabel": "Filter Ice Turret family"
+  },
+  {
+    "slug": "ice-turret-bermuda-triangle",
+    "name": "Ice Turret: Bermuda Triangle",
+    "icon": "UI_Upgrade_Icon_Subicon_Mechanic_Freezin_5506",
+    "badge": "Evolution",
+    "subtitle": "Mechanic · Evolution · Max Lv.1 · Lv.1 DMG 130 / CD 25s",
+    "summary": "Places three Ice Turrets in a triangle, each spraying towards the other corners Evolves from: Ice Turret. [IL2CPP Stats: Lv.1 Base DMG 130 | Duration 18s | CD 25s · Source Formula: S1 · DPS: sum(D_cast[i] for i in completed sample)/W; steady equal cycles: D_cast/T_actual; W,T_actual>0]",
+    "tags": [
+      "Mechanic",
+      "Evolution",
+      "Ice",
+      "CD 25s"
+    ],
+    "filterGroup": "Mechanic",
+    "sources": [
+      "Evolution",
+      "Ice"
+    ],
+    "actionHref": "/games/yet-another-zombie-survivors/wiki/abilities?group=Mechanic&q=Ice Turret",
+    "actionLabel": "Filter Ice Turret family"
+  },
+  {
+    "slug": "cooling-mods",
+    "name": "Cooling Mods",
+    "icon": "UI_Upgrade_Icon_Subicon_Mechanic_Cooling_4667",
+    "badge": "Base Ability",
+    "subtitle": "Mechanic · Base Ability · Max Lv.4",
+    "summary": "A master of efficiency, the Mechanic underclocks her own weapons to deal additional Ice damage Evolutions: Cooling Mods: Infinite / Cooling Mods: Support. [IL2CPP Stats: Source Formula: D_parent_projectile (copied source context) · DPS: sum(D_cooling_proc_hit[i] attributed to this skill for completed sample)/W, W>0]",
+    "tags": [
+      "Mechanic",
+      "Base Ability",
+      "Ice"
+    ],
+    "filterGroup": "Mechanic",
+    "sources": [
+      "Base Ability",
+      "Ice"
+    ],
+    "actionHref": "/games/yet-another-zombie-survivors/wiki/abilities?group=Mechanic&q=Cooling Mods",
+    "actionLabel": "Filter Cooling Mods family"
+  },
+  {
+    "slug": "cooling-mods-infinite",
+    "name": "Cooling Mods: Infinite",
+    "icon": "UI_Upgrade_Icon_Subicon_Mechanic_Cooling_5543",
+    "badge": "Evolution",
+    "subtitle": "Mechanic · Evolution · Max Lv.1",
+    "summary": "Additional Ice damage chance is now 100%. Evolves from: Cooling Mods. [IL2CPP Stats: Source Formula: D_parent_projectile (copied source context) · DPS: sum(D_cooling_proc_hit[i] attributed to this skill for completed sample)/W, W>0]",
+    "tags": [
+      "Mechanic",
+      "Evolution",
+      "Ice"
+    ],
+    "filterGroup": "Mechanic",
+    "sources": [
+      "Evolution",
+      "Ice"
+    ],
+    "actionHref": "/games/yet-another-zombie-survivors/wiki/abilities?group=Mechanic&q=Cooling Mods",
+    "actionLabel": "Filter Cooling Mods family"
+  },
+  {
+    "slug": "cooling-mods-support",
+    "name": "Cooling Mods: Support",
+    "icon": "UI_Upgrade_Icon_Subicon_Mechanic_Cooling_5491",
+    "badge": "Evolution",
+    "subtitle": "Mechanic · Evolution · Max Lv.1",
+    "summary": "Triggering the effect of this ability reduces the cooldown of a random teammate's ability by 15% (once every 1s) Evolves from: Cooling Mods. [IL2CPP Stats: Source Formula: D_parent_projectile (copied source context) · DPS: sum(D_cooling_proc_hit[i] attributed to this skill for completed sample)/W, W>0]",
+    "tags": [
+      "Mechanic",
+      "Evolution",
+      "Ice"
+    ],
+    "filterGroup": "Mechanic",
+    "sources": [
+      "Evolution",
+      "Ice"
+    ],
+    "actionHref": "/games/yet-another-zombie-survivors/wiki/abilities?group=Mechanic&q=Cooling Mods",
+    "actionLabel": "Filter Cooling Mods family"
+  }
+]

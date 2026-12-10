@@ -2,6 +2,7 @@
 import { sephiriaLegacyRedirects } from './lib/sephiria-wiki-data';
 import { cultOfTheLambRedirects } from './lib/cult-of-the-lamb-redirects';
 import { lostCastle2LegacyRedirects } from './lib/lost-castle-2-guides-data';
+import { yazsLegacyRedirects } from './lib/yet-another-zombie-survivors-guides-data';
 import sampleData from './data/warhammer-survivors/wiki-stage13-samples.json';
 
 const warhammerCompactSampleRedirects = sampleData.groups.flatMap((group) =>
@@ -34,6 +35,7 @@ const nextConfig: NextConfig = {
       })),
       ...cultOfTheLambRedirects,
       ...lostCastle2LegacyRedirects,
+      ...yazsLegacyRedirects,
       ...warhammerCompactSampleRedirects,
       { source: '/videos/:path*', destination: 'https://media.roguelikegame.org/videos/:path*', permanent: false },
       { source: '/images/:path*', destination: 'https://media.roguelikegame.org/images/:path*', permanent: false },

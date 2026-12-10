@@ -1,0 +1,434 @@
+[
+  {
+    "slug": "leveling-badge",
+    "name": "Leveling Badge",
+    "icon": "Badges_SWAT_01_4328",
+    "badge": "SWAT",
+    "subtitle": "Stat Boost · SWAT",
+    "summary": "Cash modifier {value_x}\nSpecialization {value_y} Per-level stats: Cash modifier: 0.05, Internal_SpecializationPointsMod: 0.02. Skill Tree unlock: Leveling Badge.",
+    "tags": [
+      "Stat Boost",
+      "SWAT"
+    ],
+    "filterGroup": "SWAT",
+    "sources": [
+      "Stat Boost"
+    ]
+  },
+  {
+    "slug": "gunner-badge",
+    "name": "Gunner Badge",
+    "icon": "Badges_SWAT_02_5479",
+    "badge": "SWAT",
+    "subtitle": "Elemental & Tag Boost · SWAT",
+    "summary": "Kinetic Damage type tag {value_x}\nKinetic Damage {value_y} Per-level stats: Kinetic: 0.1. Skill Tree unlock: Gunner Badge.",
+    "tags": [
+      "Elemental & Tag Boost",
+      "SWAT"
+    ],
+    "filterGroup": "SWAT",
+    "sources": [
+      "Elemental & Tag Boost"
+    ]
+  },
+  {
+    "slug": "critical-badge",
+    "name": "Critical Badge",
+    "icon": "Badges_SWAT_03_5587",
+    "badge": "SWAT",
+    "subtitle": "Stat Boost · SWAT",
+    "summary": "Critical Damage {value_x} Per-level stats: Ability critical damage: 0.12, Weapon critical damage: 0.12. Skill Tree unlock: Critical Badge.",
+    "tags": [
+      "Stat Boost",
+      "SWAT"
+    ],
+    "filterGroup": "SWAT",
+    "sources": [
+      "Stat Boost"
+    ]
+  },
+  {
+    "slug": "tough-badge",
+    "name": "Tough Badge",
+    "icon": "Badges_Tank_03_3980",
+    "badge": "Tank",
+    "subtitle": "Stat Boost · Tank",
+    "summary": "Health Points {value_x}\nArmor {value_y} Per-level stats: Max health: 80, Armor: 4. Skill Tree unlock: Tough Badge.",
+    "tags": [
+      "Stat Boost",
+      "Tank"
+    ],
+    "filterGroup": "Tank",
+    "sources": [
+      "Stat Boost"
+    ]
+  },
+  {
+    "slug": "bomber-badge",
+    "name": "Bomber Badge",
+    "icon": "Badges_Tank_01_4076",
+    "badge": "Tank",
+    "subtitle": "Elemental & Tag Boost · Tank",
+    "summary": "Explosive Damage type tag {value_x}\nExplosive Damage {value_y} Per-level stats: Explosive: 0.1. Skill Tree unlock: Bomber Badge.",
+    "tags": [
+      "Elemental & Tag Boost",
+      "Tank"
+    ],
+    "filterGroup": "Tank",
+    "sources": [
+      "Elemental & Tag Boost"
+    ]
+  },
+  {
+    "slug": "power-badge",
+    "name": "Power Badge",
+    "icon": "Badges_Tank_02_5799",
+    "badge": "Tank",
+    "subtitle": "Stat Boost · Tank",
+    "summary": "Damage {value_x} Per-level stats: Weapon damage: 0.04, Ability damage: 0.04. Skill Tree unlock: Power Badge.",
+    "tags": [
+      "Stat Boost",
+      "Tank"
+    ],
+    "filterGroup": "Tank",
+    "sources": [
+      "Stat Boost"
+    ]
+  },
+  {
+    "slug": "coverage-badge",
+    "name": "Coverage Badge",
+    "icon": "Badges_Engineer_01_5771",
+    "badge": "Engineer",
+    "subtitle": "Stat Boost · Engineer",
+    "summary": "Ability Area & Duration {value_x} Per-level stats: Ability area: 0.05, Ability duration: 0.05. Skill Tree unlock: Coverage Badge.",
+    "tags": [
+      "Stat Boost",
+      "Engineer"
+    ],
+    "filterGroup": "Engineer",
+    "sources": [
+      "Stat Boost"
+    ]
+  },
+  {
+    "slug": "thunder-badge",
+    "name": "Thunder Badge",
+    "icon": "Badges_Engineer_02_4813",
+    "badge": "Engineer",
+    "subtitle": "Elemental & Tag Boost · Engineer",
+    "summary": "Electric Damage type tag {value_x}\nElectric Damage {value_y} Per-level stats: Electric: 0.1. Skill Tree unlock: Thunder Badge.",
+    "tags": [
+      "Elemental & Tag Boost",
+      "Engineer"
+    ],
+    "filterGroup": "Engineer",
+    "sources": [
+      "Elemental & Tag Boost"
+    ]
+  },
+  {
+    "slug": "reload-badge",
+    "name": "Reload Badge",
+    "icon": "Badges_Engineer_03_4570",
+    "badge": "Engineer",
+    "subtitle": "Stat Boost · Engineer",
+    "summary": "Weapon Cooldown Reduction {value_x} \nAbility Cooldown Reduction {value_y} Per-level stats: Weapon cooldown reduction: 0.04, Ability cooldown reduction: 0.03. Skill Tree unlock: Reload Badge.",
+    "tags": [
+      "Stat Boost",
+      "Engineer"
+    ],
+    "filterGroup": "Engineer",
+    "sources": [
+      "Stat Boost"
+    ]
+  },
+  {
+    "slug": "speed-badge",
+    "name": "Speed Badge",
+    "icon": "Badges_Huntress_01_4929",
+    "badge": "Huntress",
+    "subtitle": "Stat Boost · Huntress",
+    "summary": "Weapon Attack Speed {value_x}\nMovement Speed {value_y} Per-level stats: Weapon attack speed: 0.04, Movement speed: 6. Skill Tree unlock: Speed Badge.",
+    "tags": [
+      "Stat Boost",
+      "Huntress"
+    ],
+    "filterGroup": "Huntress",
+    "sources": [
+      "Stat Boost"
+    ]
+  },
+  {
+    "slug": "physical-badge",
+    "name": "Physical Badge",
+    "icon": "Badges_Huntress_02_4365",
+    "badge": "Huntress",
+    "subtitle": "Elemental & Tag Boost · Huntress",
+    "summary": "Physical Damage type tags {value_y}\nPhysical Damage {value_x} Per-level stats: Kinetic: 0.04, Slashing: 0.04, Explosive: 0.04. Skill Tree unlock: Physical Badge.",
+    "tags": [
+      "Elemental & Tag Boost",
+      "Huntress"
+    ],
+    "filterGroup": "Huntress",
+    "sources": [
+      "Elemental & Tag Boost"
+    ]
+  },
+  {
+    "slug": "boss-badge",
+    "name": "Boss Badge",
+    "icon": "Badges_Huntress_03_6012",
+    "badge": "Huntress",
+    "subtitle": "Stat Boost · Huntress",
+    "summary": "Damage Against Elites {value_x}\nDamage Against Bosses {value_y} Per-level stats: Internal_DamageToElites: 0.1, Internal_DamageToBosses: 0.05. Skill Tree unlock: Boss Badge.",
+    "tags": [
+      "Stat Boost",
+      "Huntress"
+    ],
+    "filterGroup": "Huntress",
+    "sources": [
+      "Stat Boost"
+    ]
+  },
+  {
+    "slug": "ninja-badge",
+    "name": "Ninja Badge",
+    "icon": "Badges_Ghost_01_5617",
+    "badge": "Ghost",
+    "subtitle": "Stat Boost · Ghost",
+    "summary": "Dodge Chance {value_x}\nInvincibility after hit {value_y} Per-level stats: Dodge chance: 0.03, Invincibility after hit: 0.05. Skill Tree unlock: Ninja Badge.",
+    "tags": [
+      "Stat Boost",
+      "Ghost"
+    ],
+    "filterGroup": "Ghost",
+    "sources": [
+      "Stat Boost"
+    ]
+  },
+  {
+    "slug": "carver-badge",
+    "name": "Carver Badge",
+    "icon": "Badges_Ghost_02_4515",
+    "badge": "Ghost",
+    "subtitle": "Elemental & Tag Boost · Ghost",
+    "summary": "Slashing Damage type tag {value_x} \nSlashing Damage {value_y} Per-level stats: Slashing: 0.1. Skill Tree unlock: Carver Badge.",
+    "tags": [
+      "Elemental & Tag Boost",
+      "Ghost"
+    ],
+    "filterGroup": "Ghost",
+    "sources": [
+      "Elemental & Tag Boost"
+    ]
+  },
+  {
+    "slug": "chance-badge",
+    "name": "Chance Badge",
+    "icon": "Badges_Ghost_03_4536",
+    "badge": "Ghost",
+    "subtitle": "Stat Boost · Ghost",
+    "summary": "Critical Chance {value_x} Per-level stats: Weapon critical chance: 0.04, Ability critical chance: 0.04. Skill Tree unlock: Chance Badge.",
+    "tags": [
+      "Stat Boost",
+      "Ghost"
+    ],
+    "filterGroup": "Ghost",
+    "sources": [
+      "Stat Boost"
+    ]
+  },
+  {
+    "slug": "growth-badge",
+    "name": "Growth Badge",
+    "icon": "Badges_Medic_01_5723",
+    "badge": "Medic",
+    "subtitle": "Stat Boost · Medic",
+    "summary": "XP Modifier {value_x}\nLuck {value_y} Per-level stats: XP modifier: 0.04, Luck: 4. Skill Tree unlock: Growth Badge.",
+    "tags": [
+      "Stat Boost",
+      "Medic"
+    ],
+    "filterGroup": "Medic",
+    "sources": [
+      "Stat Boost"
+    ]
+  },
+  {
+    "slug": "soul-badge",
+    "name": "Soul Badge",
+    "icon": "Badges_Medic_02_5416",
+    "badge": "Medic",
+    "subtitle": "Elemental & Tag Boost · Medic",
+    "summary": "Chemical Damage type tag {value_x} \nChemical Damage {value_y} Per-level stats: Chemical: 0.1. Skill Tree unlock: Soul Badge.",
+    "tags": [
+      "Elemental & Tag Boost",
+      "Medic"
+    ],
+    "filterGroup": "Medic",
+    "sources": [
+      "Elemental & Tag Boost"
+    ]
+  },
+  {
+    "slug": "healing-badge",
+    "name": "Healing Badge",
+    "icon": "Badges_Medic_03_5219",
+    "badge": "Medic",
+    "subtitle": "Stat Boost · Medic",
+    "summary": "Health Regen {value_x}\nHealing Bonuses {value_y} Per-level stats: Health regeneration: 1, Healing bonuses: 0.05. Skill Tree unlock: Healing Badge.",
+    "tags": [
+      "Stat Boost",
+      "Medic"
+    ],
+    "filterGroup": "Medic",
+    "sources": [
+      "Stat Boost"
+    ]
+  },
+  {
+    "slug": "gamble-badge",
+    "name": "Gamble Badge",
+    "icon": "Badges_Pyro_01_5976",
+    "badge": "Pyro",
+    "subtitle": "Stat Boost · Pyro",
+    "summary": "Rerolls {value_x}\nBanishes {value_y} Per-level stats: Rerolls available: 2, Banishes available: 1. Skill Tree unlock: Gamble Badge.",
+    "tags": [
+      "Stat Boost",
+      "Pyro"
+    ],
+    "filterGroup": "Pyro",
+    "sources": [
+      "Stat Boost"
+    ]
+  },
+  {
+    "slug": "heat-badge",
+    "name": "Heat Badge",
+    "icon": "Badges_Pyro_02_5320",
+    "badge": "Pyro",
+    "subtitle": "Elemental & Tag Boost · Pyro",
+    "summary": "Fire Damage type tag {value_x} \nFire Damage {value_y} Per-level stats: Fire: 0.1. Skill Tree unlock: Heat Badge.",
+    "tags": [
+      "Elemental & Tag Boost",
+      "Pyro"
+    ],
+    "filterGroup": "Pyro",
+    "sources": [
+      "Elemental & Tag Boost"
+    ]
+  },
+  {
+    "slug": "elemental-badge",
+    "name": "Elemental Badge",
+    "icon": "Badges_Pyro_03_4824",
+    "badge": "Pyro",
+    "subtitle": "Elemental & Tag Boost · Pyro",
+    "summary": "Elemental Damage type tags {value_y}\nElemental Damage {value_x} Per-level stats: Fire: 0.04, Ice: 0.04, Electric: 0.04. Skill Tree unlock: Elemental Badge.",
+    "tags": [
+      "Elemental & Tag Boost",
+      "Pyro"
+    ],
+    "filterGroup": "Pyro",
+    "sources": [
+      "Elemental & Tag Boost"
+    ]
+  },
+  {
+    "slug": "gatherer-badge",
+    "name": "Gatherer Badge",
+    "icon": "Badges_Mechanic_01_4874",
+    "badge": "Mechanic",
+    "subtitle": "Stat Boost · Mechanic",
+    "summary": "Pickup Range {value_x}\nTimed Power-up Duration {value_y} Per-level stats: Pickup range: 0.1, Internal_PowerupDurationExtension: 0.1. Skill Tree unlock: Gatherer Badge.",
+    "tags": [
+      "Stat Boost",
+      "Mechanic"
+    ],
+    "filterGroup": "Mechanic",
+    "sources": [
+      "Stat Boost"
+    ]
+  },
+  {
+    "slug": "glacier-badge",
+    "name": "Glacier Badge",
+    "icon": "Badges_Mechanic_02_4531",
+    "badge": "Mechanic",
+    "subtitle": "Elemental & Tag Boost · Mechanic",
+    "summary": "Ice Damage type tag {value_x}\nIce Damage {value_y} Per-level stats: Ice: 0.1. Skill Tree unlock: Glacier Badge.",
+    "tags": [
+      "Elemental & Tag Boost",
+      "Mechanic"
+    ],
+    "filterGroup": "Mechanic",
+    "sources": [
+      "Elemental & Tag Boost"
+    ]
+  },
+  {
+    "slug": "thief-badge",
+    "name": "Thief Badge",
+    "icon": "Badges_Mechanic_03_4494",
+    "badge": "Mechanic",
+    "subtitle": "Stat Boost · Mechanic",
+    "summary": "Experience Gem Rarity {value_x} Per-level stats: Experience Gem Rarity: 0.1. Skill Tree unlock: Thief Badge.",
+    "tags": [
+      "Stat Boost",
+      "Mechanic"
+    ],
+    "filterGroup": "Mechanic",
+    "sources": [
+      "Stat Boost"
+    ]
+  },
+  {
+    "slug": "dexterity-badge",
+    "name": "Dexterity Badge",
+    "icon": "Badges_Ranger_01_4392",
+    "badge": "Ranger",
+    "subtitle": "Stat Boost · Ranger",
+    "summary": "Instant weapon reload chance {value_x}% Per-level stats: Internal_InstantWeaponReloadChance: 0.05. Skill Tree unlock: Dexterity Badge.",
+    "tags": [
+      "Stat Boost",
+      "Ranger"
+    ],
+    "filterGroup": "Ranger",
+    "sources": [
+      "Stat Boost"
+    ]
+  },
+  {
+    "slug": "refresh-badge",
+    "name": "Refresh Badge",
+    "icon": "Badges_Ranger_02_4525",
+    "badge": "Ranger",
+    "subtitle": "Stat Boost · Ranger",
+    "summary": "Instant ability refresh chance {value_x}% Per-level stats: Internal_InstantAbilityReloadChance: 0.03. Skill Tree unlock: Refresh Badge.",
+    "tags": [
+      "Stat Boost",
+      "Ranger"
+    ],
+    "filterGroup": "Ranger",
+    "sources": [
+      "Stat Boost"
+    ]
+  },
+  {
+    "slug": "training-badge",
+    "name": "Training Badge",
+    "icon": "Badges_Ranger_03_4587",
+    "badge": "Ranger",
+    "subtitle": "Stat Boost · Ranger",
+    "summary": "Military Training rarity {value_x} Per-level stats: Internal_InternalMilitaryTrainingRarityBonus: 0.08. Skill Tree unlock: Training Badge.",
+    "tags": [
+      "Stat Boost",
+      "Ranger"
+    ],
+    "filterGroup": "Ranger",
+    "sources": [
+      "Stat Boost"
+    ]
+  }
+]

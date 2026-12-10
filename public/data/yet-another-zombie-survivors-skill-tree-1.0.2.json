@@ -1,0 +1,4088 @@
+[
+  {
+    "slug": "engineer-electrocution",
+    "name": "Electrocution",
+    "icon": "SkillBtn_Icon_Engineer_BackpackElectrocu_4423",
+    "badge": "Rank 1",
+    "subtitle": "Engineer · Ability Boost · Rank 1 · Max Lv.5",
+    "summary": "Overcharge the thousand volt battery you carry on your back as a keepsake Point costs: 1 / 2 / 3 / 4 / 5.",
+    "tags": [
+      "Engineer",
+      "Ability Boost",
+      "Max Lv.5"
+    ],
+    "filterGroup": "Engineer",
+    "sources": [
+      "Ability Boost"
+    ]
+  },
+  {
+    "slug": "engineer-electric-turret",
+    "name": "Electric Turret",
+    "icon": "SkillBtn_Icon_Engineer_ElectroTurret_4688",
+    "badge": "Rank 1",
+    "subtitle": "Engineer · Ability Boost · Rank 1 · Max Lv.5",
+    "summary": "Express your inner nerd by erecting a construct pulsing with deadly amounts of electricity Point costs: 1 / 2 / 3 / 4 / 5.",
+    "tags": [
+      "Engineer",
+      "Ability Boost",
+      "Max Lv.5"
+    ],
+    "filterGroup": "Engineer",
+    "sources": [
+      "Ability Boost"
+    ]
+  },
+  {
+    "slug": "engineer-taser",
+    "name": "Taser",
+    "icon": "SkillBtn_Icon_Engineer_Taser_4132",
+    "badge": "Rank 1",
+    "subtitle": "Engineer · Weapon Boost · Rank 1 · Max Lv.3",
+    "summary": "Self-defence tool, tweaked to \"cure\" the undead bane. Bonus damage up close Point costs: 1 / 2 / 3.",
+    "tags": [
+      "Engineer",
+      "Weapon Boost",
+      "Max Lv.3"
+    ],
+    "filterGroup": "Engineer",
+    "sources": [
+      "Weapon Boost"
+    ]
+  },
+  {
+    "slug": "engineer-tesla",
+    "name": "Tesla",
+    "icon": "SkillBtn_Icon_Engineer_Tesla_4215",
+    "badge": "Rank 1",
+    "subtitle": "Engineer · Weapon Boost · Rank 1 · Max Lv.4",
+    "summary": "Supply electricity to the needy by using zombies as power relays Point costs: 1 / 2 / 3 / 4.",
+    "tags": [
+      "Engineer",
+      "Weapon Boost",
+      "Max Lv.4"
+    ],
+    "filterGroup": "Engineer",
+    "sources": [
+      "Weapon Boost"
+    ]
+  },
+  {
+    "slug": "ghost-pulsar",
+    "name": "Pulsar",
+    "icon": "SkillBtn_Icon_Ghost_Pulsar_4026",
+    "badge": "Rank 1",
+    "subtitle": "Ghost · Ability Boost · Rank 1 · Max Lv.5",
+    "summary": "Generate electrical pulses from your cybernetic suit that damage nearby targets Point costs: 1 / 2 / 3 / 4 / 5.",
+    "tags": [
+      "Ghost",
+      "Ability Boost",
+      "Max Lv.5"
+    ],
+    "filterGroup": "Ghost",
+    "sources": [
+      "Ability Boost"
+    ]
+  },
+  {
+    "slug": "ghost-shuriken",
+    "name": "Shuriken",
+    "icon": "SkillBtn_Icon_Ghost_ShurikenThrow_4676",
+    "badge": "Rank 1",
+    "subtitle": "Ghost · Ability Boost · Rank 1 · Max Lv.5",
+    "summary": "Give zombies a glimpse of the stars as you cut through them from a safe distance Point costs: 1 / 2 / 3 / 4 / 5.",
+    "tags": [
+      "Ghost",
+      "Ability Boost",
+      "Max Lv.5"
+    ],
+    "filterGroup": "Ghost",
+    "sources": [
+      "Ability Boost"
+    ]
+  },
+  {
+    "slug": "ghost-katana",
+    "name": "Katana",
+    "icon": "SkillBtn_Icon_Ghost_SingleKatana_4315",
+    "badge": "Rank 1",
+    "subtitle": "Ghost · Weapon Boost · Rank 1 · Max Lv.3",
+    "summary": "A deadly melee weapon in the hands of an even deadlier warrior Point costs: 1 / 2 / 3.",
+    "tags": [
+      "Ghost",
+      "Weapon Boost",
+      "Max Lv.3"
+    ],
+    "filterGroup": "Ghost",
+    "sources": [
+      "Weapon Boost"
+    ]
+  },
+  {
+    "slug": "ghost-katana-splash",
+    "name": "Katana Splash",
+    "icon": "SkillBtn_Icon_Ghost_SplashKatana_5653",
+    "badge": "Rank 1",
+    "subtitle": "Ghost · Weapon Boost · Rank 1 · Max Lv.4",
+    "summary": "In the words of the wise Sensei: A wide sword cuts wide Point costs: 1 / 2 / 3 / 4.",
+    "tags": [
+      "Ghost",
+      "Weapon Boost",
+      "Max Lv.4"
+    ],
+    "filterGroup": "Ghost",
+    "sources": [
+      "Weapon Boost"
+    ]
+  },
+  {
+    "slug": "huntress-arrow-rain",
+    "name": "Arrow Rain",
+    "icon": "SkillBtn_Icon_Huntress_ArrowRain_4265",
+    "badge": "Rank 1",
+    "subtitle": "Huntress · Ability Boost · Rank 1 · Max Lv.5",
+    "summary": "Fire a salvo into the sky, which then descends onto an area and pierces your foes Point costs: 1 / 2 / 3 / 4 / 5.",
+    "tags": [
+      "Huntress",
+      "Ability Boost",
+      "Max Lv.5"
+    ],
+    "filterGroup": "Huntress",
+    "sources": [
+      "Ability Boost"
+    ]
+  },
+  {
+    "slug": "huntress-bear-trap",
+    "name": "Bear Trap",
+    "icon": "SkillBtn_Icon_Huntress_BearTrap_5327",
+    "badge": "Rank 1",
+    "subtitle": "Huntress · Ability Boost · Rank 1 · Max Lv.5",
+    "summary": "Deploy multiple traps that hold enemies in place. If it's good enough for bears, should be good enough for zombies. Point costs: 1 / 2 / 3 / 4 / 5.",
+    "tags": [
+      "Huntress",
+      "Ability Boost",
+      "Max Lv.5"
+    ],
+    "filterGroup": "Huntress",
+    "sources": [
+      "Ability Boost"
+    ]
+  },
+  {
+    "slug": "huntress-bow",
+    "name": "Bow",
+    "icon": "SkillBtn_Icon_Huntress_Bow_5440",
+    "badge": "Rank 1",
+    "subtitle": "Huntress · Weapon Boost · Rank 1 · Max Lv.3",
+    "summary": "Huntress's preferred weapon. Classic yet deadly in good hands Point costs: 1 / 2 / 3.",
+    "tags": [
+      "Huntress",
+      "Weapon Boost",
+      "Max Lv.3"
+    ],
+    "filterGroup": "Huntress",
+    "sources": [
+      "Weapon Boost"
+    ]
+  },
+  {
+    "slug": "huntress-multishot",
+    "name": "Multishot",
+    "icon": "SkillBtn_Icon_Huntress_MultiBow_5713",
+    "badge": "Rank 1",
+    "subtitle": "Huntress · Weapon Boost · Rank 1 · Max Lv.4",
+    "summary": "In case firing one arrow at a time wasn't enough Point costs: 1 / 2 / 3 / 4.",
+    "tags": [
+      "Huntress",
+      "Weapon Boost",
+      "Max Lv.4"
+    ],
+    "filterGroup": "Huntress",
+    "sources": [
+      "Weapon Boost"
+    ]
+  },
+  {
+    "slug": "mechanic-transmitter",
+    "name": "Transmitter",
+    "icon": "SkillBtn_Icon_Mechanic_MagneticDrone_5064",
+    "badge": "Rank 1",
+    "subtitle": "Mechanic · Ability Boost · Rank 1 · Max Lv.5",
+    "summary": "Set up a transmitter that hijacks the signal and overclocks the stats (damage, area, duration) of abilities used by Survivors within its range Point costs: 1 / 2 / 3 / 4 / 5.",
+    "tags": [
+      "Mechanic",
+      "Ability Boost",
+      "Max Lv.5"
+    ],
+    "filterGroup": "Mechanic",
+    "sources": [
+      "Ability Boost"
+    ]
+  },
+  {
+    "slug": "mechanic-remote-control-car",
+    "name": "Remote Control Car",
+    "icon": "SkillBtn_Icon_Mechanic_RemoteCar_5326",
+    "badge": "Rank 1",
+    "subtitle": "Mechanic · Ability Boost · Rank 1 · Max Lv.5",
+    "summary": "Simple RC toy cars. Rigged with deadly explosives for a funny surprise. Don't try this at home! Point costs: 1 / 2 / 3 / 4 / 5.",
+    "tags": [
+      "Mechanic",
+      "Ability Boost",
+      "Max Lv.5"
+    ],
+    "filterGroup": "Mechanic",
+    "sources": [
+      "Ability Boost"
+    ]
+  },
+  {
+    "slug": "mechanic-trusty-spanner",
+    "name": "Trusty Spanner",
+    "icon": "SkillBtn_Icon_Mechanic_KeyBlade_4179",
+    "badge": "Rank 1",
+    "subtitle": "Mechanic · Weapon Boost · Rank 1 · Max Lv.3",
+    "summary": "Mechanic's best friend. Works in close combat and as a long-range weapon. Bonus damage the further the Mechanic is when it hits Point costs: 1 / 2 / 3.",
+    "tags": [
+      "Mechanic",
+      "Weapon Boost",
+      "Max Lv.3"
+    ],
+    "filterGroup": "Mechanic",
+    "sources": [
+      "Weapon Boost"
+    ]
+  },
+  {
+    "slug": "mechanic-lancer",
+    "name": "Lancer",
+    "icon": "SkillBtn_Icon_Mechanic_Lancer_5856",
+    "badge": "Rank 1",
+    "subtitle": "Mechanic · Weapon Boost · Rank 1 · Max Lv.4",
+    "summary": "Deadly invention which either cuts enemies up close or shoots them down at a distance Point costs: 1 / 2 / 3 / 4.",
+    "tags": [
+      "Mechanic",
+      "Weapon Boost",
+      "Max Lv.4"
+    ],
+    "filterGroup": "Mechanic",
+    "sources": [
+      "Weapon Boost"
+    ]
+  },
+  {
+    "slug": "medic-experiment-21",
+    "name": "Experiment 21",
+    "icon": "SkillBtn_Icon_Medic_Experiment_5475",
+    "badge": "Rank 1",
+    "subtitle": "Medic · Ability Boost · Rank 1 · Max Lv.5",
+    "summary": "Throw experimental substance grenades that contain either liquid nitrogen or chemical materials at random Point costs: 1 / 2 / 3 / 4 / 5.",
+    "tags": [
+      "Medic",
+      "Ability Boost",
+      "Max Lv.5"
+    ],
+    "filterGroup": "Medic",
+    "sources": [
+      "Ability Boost"
+    ]
+  },
+  {
+    "slug": "medic-medical-drone",
+    "name": "Medical Drone",
+    "icon": "SkillBtn_Icon_Medic_MedicalDrone_6084",
+    "badge": "Rank 1",
+    "subtitle": "Medic · Ability Boost · Rank 1 · Max Lv.5",
+    "summary": "Deploy a flying drone to attack enemies while you're moving, or heal you while you're holding position. Point costs: 1 / 2 / 3 / 4 / 5.",
+    "tags": [
+      "Medic",
+      "Ability Boost",
+      "Max Lv.5"
+    ],
+    "filterGroup": "Medic",
+    "sources": [
+      "Ability Boost"
+    ]
+  },
+  {
+    "slug": "medic-handgun",
+    "name": "Handgun",
+    "icon": "SkillBtn_Icon_Medic_Handgun_5531",
+    "badge": "Rank 1",
+    "subtitle": "Medic · Weapon Boost · Rank 1 · Max Lv.3",
+    "summary": "A small sidearm kept in case of emergencies such as zombie pandemics Point costs: 1 / 2 / 3.",
+    "tags": [
+      "Medic",
+      "Weapon Boost",
+      "Max Lv.3"
+    ],
+    "filterGroup": "Medic",
+    "sources": [
+      "Weapon Boost"
+    ]
+  },
+  {
+    "slug": "medic-syringe-gun",
+    "name": "Syringe Gun",
+    "icon": "SkillBtn_Icon_Medic_SyringeGun_4465",
+    "badge": "Rank 1",
+    "subtitle": "Medic · Weapon Boost · Rank 1 · Max Lv.4",
+    "summary": "Vaccinate the ones that didn't get the vaccine in time. Bonus damage for direct injection Point costs: 1 / 2 / 3 / 4.",
+    "tags": [
+      "Medic",
+      "Weapon Boost",
+      "Max Lv.4"
+    ],
+    "filterGroup": "Medic",
+    "sources": [
+      "Weapon Boost"
+    ]
+  },
+  {
+    "slug": "pyro-no-pain-no-gain",
+    "name": "No Pain, No Gain",
+    "icon": "SkillBtn_Icon_Pyro_Excitement_3960",
+    "badge": "Rank 1",
+    "subtitle": "Pyro · Ability Boost · Rank 1 · Max Lv.5",
+    "summary": "Pain tolerance allows you to turn your suffering into strength, improving your team's stats the fewer health points you have. Point costs: 1 / 2 / 3 / 4 / 5.",
+    "tags": [
+      "Pyro",
+      "Ability Boost",
+      "Max Lv.5"
+    ],
+    "filterGroup": "Pyro",
+    "sources": [
+      "Ability Boost"
+    ]
+  },
+  {
+    "slug": "pyro-molotov-cocktail",
+    "name": "Molotov Cocktail",
+    "icon": "SkillBtn_Icon_Pyro_Molotov_5453",
+    "badge": "Rank 1",
+    "subtitle": "Pyro · Ability Boost · Rank 1 · Max Lv.5",
+    "summary": "Throw a makeshift grenade that ignites an area, dealing damage over time to any enemies unfortunate enough to enter Point costs: 1 / 2 / 3 / 4 / 5.",
+    "tags": [
+      "Pyro",
+      "Ability Boost",
+      "Max Lv.5"
+    ],
+    "filterGroup": "Pyro",
+    "sources": [
+      "Ability Boost"
+    ]
+  },
+  {
+    "slug": "pyro-blowtorch",
+    "name": "Blowtorch",
+    "icon": "SkillBtn_Icon_Pyro_BlowTorch_4502",
+    "badge": "Rank 1",
+    "subtitle": "Pyro · Weapon Boost · Rank 1 · Max Lv.4",
+    "summary": "A fun little tool for melting metal objects and, in the event of an apocalypse, zombie flesh. Bonus damage at closer distances Point costs: 1 / 2 / 3 / 4.",
+    "tags": [
+      "Pyro",
+      "Weapon Boost",
+      "Max Lv.4"
+    ],
+    "filterGroup": "Pyro",
+    "sources": [
+      "Weapon Boost"
+    ]
+  },
+  {
+    "slug": "pyro-fireaxe",
+    "name": "Fireaxe",
+    "icon": "SkillBtn_Icon_Pyro_FireAxe_4944",
+    "badge": "Rank 1",
+    "subtitle": "Pyro · Weapon Boost · Rank 1 · Max Lv.3",
+    "summary": "Swing a heavy firefighter's axe in a circular area around you, dealing heavy melee damage. Bonus damage when hitting with blade Point costs: 1 / 2 / 3.",
+    "tags": [
+      "Pyro",
+      "Weapon Boost",
+      "Max Lv.3"
+    ],
+    "filterGroup": "Pyro",
+    "sources": [
+      "Weapon Boost"
+    ]
+  },
+  {
+    "slug": "ranger-falcon",
+    "name": "Falcon",
+    "icon": "SkillBtn_Icon_Ranger_Falcon_4940",
+    "badge": "Rank 1",
+    "subtitle": "Ranger · Ability Boost · Rank 1 · Max Lv.5",
+    "summary": "Your trained falcon strikes the field with sharp claws, hitting multiple targets. Attacking Marked enemies increases the damage and range of the strikes Point costs: 1 / 2 / 3 / 4 / 5.",
+    "tags": [
+      "Ranger",
+      "Ability Boost",
+      "Max Lv.5"
+    ],
+    "filterGroup": "Ranger",
+    "sources": [
+      "Ability Boost"
+    ]
+  },
+  {
+    "slug": "ranger-good-boy",
+    "name": "Good Boy",
+    "icon": "SkillBtn_Icon_Ranger_GoodBoy_4458",
+    "badge": "Rank 1",
+    "subtitle": "Ranger · Ability Boost · Rank 1 · Max Lv.5",
+    "summary": "Your trusty friend attacks any nearby enemies. If its target has been Marked, the range and damage of the attack are increased Point costs: 1 / 2 / 3 / 4 / 5.",
+    "tags": [
+      "Ranger",
+      "Ability Boost",
+      "Max Lv.5"
+    ],
+    "filterGroup": "Ranger",
+    "sources": [
+      "Ability Boost"
+    ]
+  },
+  {
+    "slug": "ranger-crossbow",
+    "name": "Crossbow",
+    "icon": "SkillBtn_Icon_Ranger_Crossbow_5258",
+    "badge": "Rank 1",
+    "subtitle": "Ranger · Weapon Boost · Rank 1 · Max Lv.3",
+    "summary": "Ranger's preferred weapon. Fires single, powerful bolts that apply Marked status. Animal attacks on Marked targets deal bonus damage in larger area Point costs: 1 / 2 / 3 / 4 / 5.",
+    "tags": [
+      "Ranger",
+      "Weapon Boost",
+      "Max Lv.3"
+    ],
+    "filterGroup": "Ranger",
+    "sources": [
+      "Weapon Boost"
+    ]
+  },
+  {
+    "slug": "ranger-repeater-crossbow",
+    "name": "Repeater Crossbow",
+    "icon": "SkillBtn_Icon_Ranger_Repeater_4364",
+    "badge": "Rank 1",
+    "subtitle": "Ranger · Weapon Boost · Rank 1 · Max Lv.4",
+    "summary": "Rapidly fires multiple bolts in succession, switching targets when possible. Marks more targets but loses a bit of damage potential on long range Point costs: 1 / 2 / 3 / 4 / 5.",
+    "tags": [
+      "Ranger",
+      "Weapon Boost",
+      "Max Lv.4"
+    ],
+    "filterGroup": "Ranger",
+    "sources": [
+      "Weapon Boost"
+    ]
+  },
+  {
+    "slug": "swat-grenade-trail",
+    "name": "Grenade Trail",
+    "icon": "SkillBtn_Icon_SWAT_GrenadeTrail_6014",
+    "badge": "Rank 1",
+    "subtitle": "SWAT · Ability Boost · Rank 1 · Max Lv.5",
+    "summary": "Forget about your worries as you throw them behind you like hand grenades Point costs: 1 / 2 / 3 / 4 / 5.",
+    "tags": [
+      "SWAT",
+      "Ability Boost",
+      "Max Lv.5"
+    ],
+    "filterGroup": "SWAT",
+    "sources": [
+      "Ability Boost"
+    ]
+  },
+  {
+    "slug": "swat-helicopter-strike",
+    "name": "Helicopter Strike",
+    "icon": "SkillBtn_Icon_SWAT_Heli_4275",
+    "badge": "Rank 1",
+    "subtitle": "SWAT · Ability Boost · Rank 1 · Max Lv.5",
+    "summary": "Use a radio transmitter to call in an attack helicopter from a nearby base Point costs: 1 / 2 / 3 / 4 / 5.",
+    "tags": [
+      "SWAT",
+      "Ability Boost",
+      "Max Lv.5"
+    ],
+    "filterGroup": "SWAT",
+    "sources": [
+      "Ability Boost"
+    ]
+  },
+  {
+    "slug": "swat-pistol",
+    "name": "Pistol",
+    "icon": "SkillBtn_Icon_SWAT_Pistol_4059",
+    "badge": "Rank 1",
+    "subtitle": "SWAT · Weapon Boost · Rank 1 · Max Lv.3",
+    "summary": "He was always there for you, even when the world ended. Most effective at close range Point costs: 1 / 2 / 3.",
+    "tags": [
+      "SWAT",
+      "Weapon Boost",
+      "Max Lv.3"
+    ],
+    "filterGroup": "SWAT",
+    "sources": [
+      "Weapon Boost"
+    ]
+  },
+  {
+    "slug": "swat-smg",
+    "name": "SMG",
+    "icon": "SkillBtn_Icon_SWAT_SMG_4158",
+    "badge": "Rank 1",
+    "subtitle": "SWAT · Weapon Boost · Rank 1 · Max Lv.4",
+    "summary": "Spray & pray the zombies with your trusty submachine gun Point costs: 1 / 2 / 3 / 4.",
+    "tags": [
+      "SWAT",
+      "Weapon Boost",
+      "Max Lv.4"
+    ],
+    "filterGroup": "SWAT",
+    "sources": [
+      "Weapon Boost"
+    ]
+  },
+  {
+    "slug": "tank-minefield",
+    "name": "Minefield",
+    "icon": "SkillBtn_Icon_Tank_DropMines_4212",
+    "badge": "Rank 1",
+    "subtitle": "Tank · Ability Boost · Rank 1 · Max Lv.5",
+    "summary": "Fuse and scatter landmines in the immediate area to give undead a fun surprise Point costs: 1 / 2 / 3 / 4 / 5.",
+    "tags": [
+      "Tank",
+      "Ability Boost",
+      "Max Lv.5"
+    ],
+    "filterGroup": "Tank",
+    "sources": [
+      "Ability Boost"
+    ]
+  },
+  {
+    "slug": "tank-sawblade-drone",
+    "name": "Sawblade Drone",
+    "icon": "SkillBtn_Icon_Tank_Sawblades_4210",
+    "badge": "Rank 1",
+    "subtitle": "Tank · Ability Boost · Rank 1 · Max Lv.5",
+    "summary": "Tank's favorite after-hours activity was to arm toy drones with circular saws Point costs: 1 / 2 / 3 / 4 / 5.",
+    "tags": [
+      "Tank",
+      "Ability Boost",
+      "Max Lv.5"
+    ],
+    "filterGroup": "Tank",
+    "sources": [
+      "Ability Boost"
+    ]
+  },
+  {
+    "slug": "tank-pump-action-shotgun",
+    "name": "Pump-Action Shotgun",
+    "icon": "SkillBtn_Icon_Tank_DoubleShotgun_4137",
+    "badge": "Rank 1",
+    "subtitle": "Tank · Weapon Boost · Rank 1 · Max Lv.4",
+    "summary": "Fire powerful buckshots as the barrel glows hot Point costs: 1 / 2 / 3 / 4.",
+    "tags": [
+      "Tank",
+      "Weapon Boost",
+      "Max Lv.4"
+    ],
+    "filterGroup": "Tank",
+    "sources": [
+      "Weapon Boost"
+    ]
+  },
+  {
+    "slug": "tank-shotgun",
+    "name": "Shotgun",
+    "icon": "SkillBtn_Icon_Tank_Shotgun_5283",
+    "badge": "Rank 1",
+    "subtitle": "Tank · Weapon Boost · Rank 1 · Max Lv.3",
+    "summary": "Some call it slow, you call it methodical. Best at close to medium range Point costs: 1 / 2 / 3.",
+    "tags": [
+      "Tank",
+      "Weapon Boost",
+      "Max Lv.3"
+    ],
+    "filterGroup": "Tank",
+    "sources": [
+      "Weapon Boost"
+    ]
+  },
+  {
+    "slug": "team-tree-ability-damage",
+    "name": "Ability Damage",
+    "icon": "SkillBtn_Icon_Team_AbilityDamage_4999",
+    "badge": "Rank 1",
+    "subtitle": "Team Tree · Team Stat · Rank 1 · Max Lv.5",
+    "summary": "Increases the damage of the offensive abilities Point costs: 1 / 2 / 3 / 4 / 5.",
+    "tags": [
+      "Team Tree",
+      "Team Stat",
+      "Max Lv.5"
+    ],
+    "filterGroup": "Team Tree",
+    "sources": [
+      "Team Stat"
+    ]
+  },
+  {
+    "slug": "team-tree-pickup-range",
+    "name": "Pickup Range",
+    "icon": "SkillBtn_Icon_Team_MagnetRange_4246",
+    "badge": "Rank 1",
+    "subtitle": "Team Tree · Team Stat · Rank 1 · Max Lv.5",
+    "summary": "Increases distance at which you collect pickups Point costs: 1 / 2 / 3 / 4 / 5.",
+    "tags": [
+      "Team Tree",
+      "Team Stat",
+      "Max Lv.5"
+    ],
+    "filterGroup": "Team Tree",
+    "sources": [
+      "Team Stat"
+    ]
+  },
+  {
+    "slug": "team-tree-health-points",
+    "name": "Health Points",
+    "icon": "SkillBtn_Icon_Team_MaxHP_4694",
+    "badge": "Rank 1",
+    "subtitle": "Team Tree · Team Stat · Rank 1 · Max Lv.3",
+    "summary": "Increases max Health Points (HP) Point costs: 1 / 2 / 3.",
+    "tags": [
+      "Team Tree",
+      "Team Stat",
+      "Max Lv.3"
+    ],
+    "filterGroup": "Team Tree",
+    "sources": [
+      "Team Stat"
+    ]
+  },
+  {
+    "slug": "team-tree-cash-modifier",
+    "name": "Cash Modifier",
+    "icon": "SkillBtn_Icon_Team_MoneyModifier_4806",
+    "badge": "Rank 1",
+    "subtitle": "Team Tree · Team Stat · Rank 1 · Max Lv.5",
+    "summary": "Increases the amount of Cash you gain within a run, which award you main skill tree training points Point costs: 1 / 2 / 3 / 4 / 5.",
+    "tags": [
+      "Team Tree",
+      "Team Stat",
+      "Max Lv.5"
+    ],
+    "filterGroup": "Team Tree",
+    "sources": [
+      "Team Stat"
+    ]
+  },
+  {
+    "slug": "team-tree-movement-speed",
+    "name": "Movement Speed",
+    "icon": "SkillBtn_Icon_Team_MovementSpeed_4156",
+    "badge": "Rank 1",
+    "subtitle": "Team Tree · Team Stat · Rank 1 · Max Lv.3",
+    "summary": "Increases maximum speed with which player-controlled characters can move across terrain Point costs: 1 / 2 / 3.",
+    "tags": [
+      "Team Tree",
+      "Team Stat",
+      "Max Lv.3"
+    ],
+    "filterGroup": "Team Tree",
+    "sources": [
+      "Team Stat"
+    ]
+  },
+  {
+    "slug": "team-tree-weapon-attack-speed",
+    "name": "Weapon Attack Speed",
+    "icon": "SkillBtn_Icon_Team_WeaponAttackSpeed_5298",
+    "badge": "Rank 1",
+    "subtitle": "Team Tree · Team Stat · Rank 1 · Max Lv.5",
+    "summary": "Increases the fire rate of most firearms Point costs: 1 / 2 / 3 / 4 / 5.",
+    "tags": [
+      "Team Tree",
+      "Team Stat",
+      "Max Lv.5"
+    ],
+    "filterGroup": "Team Tree",
+    "sources": [
+      "Team Stat"
+    ]
+  },
+  {
+    "slug": "team-tree-weapon-damage",
+    "name": "Weapon Damage",
+    "icon": "SkillBtn_Icon_Team_WeaponDamage_4234",
+    "badge": "Rank 1",
+    "subtitle": "Team Tree · Team Stat · Rank 1 · Max Lv.5",
+    "summary": "Increases the damage of the weapons Point costs: 1 / 2 / 3 / 4 / 5.",
+    "tags": [
+      "Team Tree",
+      "Team Stat",
+      "Max Lv.5"
+    ],
+    "filterGroup": "Team Tree",
+    "sources": [
+      "Team Stat"
+    ]
+  },
+  {
+    "slug": "team-tree-xp-modifier",
+    "name": "XP Modifier",
+    "icon": "SkillBtn_Icon_Team_XPModifier_4903",
+    "badge": "Rank 1",
+    "subtitle": "Team Tree · Team Stat · Rank 1 · Max Lv.5",
+    "summary": "Increases the amount of run-exclusive experience you gain from experience gems Point costs: 1 / 2 / 3 / 4 / 5.",
+    "tags": [
+      "Team Tree",
+      "Team Stat",
+      "Max Lv.5"
+    ],
+    "filterGroup": "Team Tree",
+    "sources": [
+      "Team Stat"
+    ]
+  },
+  {
+    "slug": "engineer-coverage-badge",
+    "name": "Coverage Badge",
+    "icon": "Badges_Engineer_01_5771",
+    "badge": "Rank 2",
+    "subtitle": "Engineer · Badge Unlock & Boost · Rank 2 · Max Lv.5",
+    "summary": "Point costs: 1 / 2 / 3 / 4 / 5.",
+    "tags": [
+      "Engineer",
+      "Badge Unlock & Boost",
+      "Max Lv.5"
+    ],
+    "filterGroup": "Engineer",
+    "sources": [
+      "Badge Unlock & Boost"
+    ]
+  },
+  {
+    "slug": "engineer-engineer-huntress-synergy",
+    "name": "Engineer × Huntress Synergy",
+    "icon": "SkillBtn_Icon_Engineer_SynergyHuntress_4444",
+    "badge": "Rank 2",
+    "subtitle": "Engineer · Squad Synergy · Rank 2",
+    "summary": "Electrocution: Frost arrows drops from the sky for every enemy hit by this ability Point costs: 5.",
+    "tags": [
+      "Engineer",
+      "Squad Synergy"
+    ],
+    "filterGroup": "Engineer",
+    "sources": [
+      "Squad Synergy"
+    ]
+  },
+  {
+    "slug": "engineer-electrocution-evolutions",
+    "name": "Electrocution Evolutions",
+    "icon": "SkillBtn_Icon_Engineer_BackpackElectrocu_4583",
+    "badge": "Rank 2",
+    "subtitle": "Engineer · Evolution Unlock · Rank 2",
+    "summary": "Unlocks two final evolutions, available in form of the fifth rank upgrades. Point costs: 5. Requires: Electrocution.",
+    "tags": [
+      "Engineer",
+      "Evolution Unlock"
+    ],
+    "filterGroup": "Engineer",
+    "sources": [
+      "Evolution Unlock"
+    ]
+  },
+  {
+    "slug": "engineer-electric-turret-evolutions",
+    "name": "Electric Turret Evolutions",
+    "icon": "SkillBtn_Icon_Engineer_ElectroTurret_Evo_4960",
+    "badge": "Rank 2",
+    "subtitle": "Engineer · Evolution Unlock · Rank 2",
+    "summary": "Unlocks two final evolutions, available in form of the fifth rank upgrades. Point costs: 5. Requires: Electric Turret.",
+    "tags": [
+      "Engineer",
+      "Evolution Unlock"
+    ],
+    "filterGroup": "Engineer",
+    "sources": [
+      "Evolution Unlock"
+    ]
+  },
+  {
+    "slug": "engineer-blaster",
+    "name": "Blaster",
+    "icon": "SkillBtn_Icon_Engineer_Blaster_5955",
+    "badge": "Rank 2",
+    "subtitle": "Engineer · Weapon Boost · Rank 2 · Max Lv.5",
+    "summary": "Launch spheres of raw energy that implode on impact, dealing more damage the further they travel Point costs: 1 / 2 / 3 / 4 / 5.",
+    "tags": [
+      "Engineer",
+      "Weapon Boost",
+      "Max Lv.5"
+    ],
+    "filterGroup": "Engineer",
+    "sources": [
+      "Weapon Boost"
+    ]
+  },
+  {
+    "slug": "engineer-laser",
+    "name": "Laser",
+    "icon": "SkillBtn_Icon_Engineer_Laser_3947",
+    "badge": "Rank 2",
+    "subtitle": "Engineer · Weapon Boost · Rank 2 · Max Lv.5",
+    "summary": "Think of a laser presentation pointer, but a thousand times deadlier Point costs: 1 / 2 / 3 / 4 / 5.",
+    "tags": [
+      "Engineer",
+      "Weapon Boost",
+      "Max Lv.5"
+    ],
+    "filterGroup": "Engineer",
+    "sources": [
+      "Weapon Boost"
+    ]
+  },
+  {
+    "slug": "ghost-ninja-badge",
+    "name": "Ninja Badge",
+    "icon": "Badges_Ghost_01_5617",
+    "badge": "Rank 2",
+    "subtitle": "Ghost · Badge Unlock & Boost · Rank 2 · Max Lv.5",
+    "summary": "Point costs: 1 / 2 / 3 / 4 / 5.",
+    "tags": [
+      "Ghost",
+      "Badge Unlock & Boost",
+      "Max Lv.5"
+    ],
+    "filterGroup": "Ghost",
+    "sources": [
+      "Badge Unlock & Boost"
+    ]
+  },
+  {
+    "slug": "ghost-ghost-engineer-synergy",
+    "name": "Ghost × Engineer Synergy",
+    "icon": "SkillBtn_Icon_Ghost_SynergyEngineer_4795",
+    "badge": "Rank 2",
+    "subtitle": "Ghost · Squad Synergy · Rank 2",
+    "summary": "Shuriken: Deals additional Electric damage Point costs: 5.",
+    "tags": [
+      "Ghost",
+      "Squad Synergy"
+    ],
+    "filterGroup": "Ghost",
+    "sources": [
+      "Squad Synergy"
+    ]
+  },
+  {
+    "slug": "ghost-pulsar-evolutions",
+    "name": "Pulsar Evolutions",
+    "icon": "SkillBtn_Icon_Ghost_Pulsar_Evo_5832",
+    "badge": "Rank 2",
+    "subtitle": "Ghost · Evolution Unlock · Rank 2",
+    "summary": "Unlocks two final evolutions, available in form of the fifth rank upgrades. Point costs: 5. Requires: Pulsar.",
+    "tags": [
+      "Ghost",
+      "Evolution Unlock"
+    ],
+    "filterGroup": "Ghost",
+    "sources": [
+      "Evolution Unlock"
+    ]
+  },
+  {
+    "slug": "ghost-shuriken-evolutions",
+    "name": "Shuriken Evolutions",
+    "icon": "SkillBtn_Icon_Ghost_ShurikenThrow_Evo_5878",
+    "badge": "Rank 2",
+    "subtitle": "Ghost · Evolution Unlock · Rank 2",
+    "summary": "Unlocks two final evolutions, available in form of the fifth rank upgrades. Point costs: 5. Requires: Shuriken.",
+    "tags": [
+      "Ghost",
+      "Evolution Unlock"
+    ],
+    "filterGroup": "Ghost",
+    "sources": [
+      "Evolution Unlock"
+    ]
+  },
+  {
+    "slug": "ghost-windcutter",
+    "name": "Windcutter",
+    "icon": "SkillBtn_Icon_Ghost_HurricaneWaveKatana_4112",
+    "badge": "Rank 2",
+    "subtitle": "Ghost · Weapon Boost · Rank 2 · Max Lv.5",
+    "summary": "Condense the surrounding air to launch razor sharp projectiles that deal higher damage the further it travels Point costs: 1 / 2 / 3 / 4 / 5.",
+    "tags": [
+      "Ghost",
+      "Weapon Boost",
+      "Max Lv.5"
+    ],
+    "filterGroup": "Ghost",
+    "sources": [
+      "Weapon Boost"
+    ]
+  },
+  {
+    "slug": "ghost-thousand-cuts",
+    "name": "Thousand Cuts",
+    "icon": "SkillBtn_Icon_Ghost_MultiSlashKatana_5826",
+    "badge": "Rank 2",
+    "subtitle": "Ghost · Weapon Boost · Rank 2 · Max Lv.5",
+    "summary": "Enter a state in which your cuts are unpredictable but blinding fast Point costs: 1 / 2 / 3 / 4 / 5.",
+    "tags": [
+      "Ghost",
+      "Weapon Boost",
+      "Max Lv.5"
+    ],
+    "filterGroup": "Ghost",
+    "sources": [
+      "Weapon Boost"
+    ]
+  },
+  {
+    "slug": "huntress-speed-badge",
+    "name": "Speed Badge",
+    "icon": "Badges_Huntress_01_4929",
+    "badge": "Rank 2",
+    "subtitle": "Huntress · Badge Unlock & Boost · Rank 2 · Max Lv.5",
+    "summary": "Point costs: 1 / 2 / 3 / 4 / 5.",
+    "tags": [
+      "Huntress",
+      "Badge Unlock & Boost",
+      "Max Lv.5"
+    ],
+    "filterGroup": "Huntress",
+    "sources": [
+      "Badge Unlock & Boost"
+    ]
+  },
+  {
+    "slug": "huntress-huntress-tank-synergy",
+    "name": "Huntress × Tank Synergy",
+    "icon": "SkillBtn_Icon_Huntress_SynergyTank_4761",
+    "badge": "Rank 2",
+    "subtitle": "Huntress · Squad Synergy · Rank 2",
+    "summary": "Bear Trap: Spawns a Sawblade Drone circling around the trap Point costs: 5.",
+    "tags": [
+      "Huntress",
+      "Squad Synergy"
+    ],
+    "filterGroup": "Huntress",
+    "sources": [
+      "Squad Synergy"
+    ]
+  },
+  {
+    "slug": "huntress-arrow-rain-evolutions",
+    "name": "Arrow Rain Evolutions",
+    "icon": "SkillBtn_Icon_Huntress_ArrowRain_Evo_5302",
+    "badge": "Rank 2",
+    "subtitle": "Huntress · Evolution Unlock · Rank 2",
+    "summary": "Unlocks two final evolutions, available in form of the fifth rank upgrades. Point costs: 5. Requires: Arrow Rain.",
+    "tags": [
+      "Huntress",
+      "Evolution Unlock"
+    ],
+    "filterGroup": "Huntress",
+    "sources": [
+      "Evolution Unlock"
+    ]
+  },
+  {
+    "slug": "huntress-bear-trap-evolutions",
+    "name": "Bear Trap Evolutions",
+    "icon": "SkillBtn_Icon_Huntress_BearTrap_Evo_4912",
+    "badge": "Rank 2",
+    "subtitle": "Huntress · Evolution Unlock · Rank 2",
+    "summary": "Unlocks two final evolutions, available in form of the fifth rank upgrades. Point costs: 5. Requires: Bear Trap.",
+    "tags": [
+      "Huntress",
+      "Evolution Unlock"
+    ],
+    "filterGroup": "Huntress",
+    "sources": [
+      "Evolution Unlock"
+    ]
+  },
+  {
+    "slug": "huntress-explosive-arrows",
+    "name": "Explosive Arrows",
+    "icon": "SkillBtn_Icon_Huntress_MultiBowExplosive_4092",
+    "badge": "Rank 2",
+    "subtitle": "Huntress · Weapon Boost · Rank 2 · Max Lv.5",
+    "summary": "Your bow shoots arrows equipped with proximity sensor bombs Point costs: 1 / 2 / 3 / 4 / 5.",
+    "tags": [
+      "Huntress",
+      "Weapon Boost",
+      "Max Lv.5"
+    ],
+    "filterGroup": "Huntress",
+    "sources": [
+      "Weapon Boost"
+    ]
+  },
+  {
+    "slug": "huntress-freezing-arrows",
+    "name": "Freezing Arrows",
+    "icon": "SkillBtn_Icon_Huntress_MultiBowFreezing_5881",
+    "badge": "Rank 2",
+    "subtitle": "Huntress · Weapon Boost · Rank 2 · Max Lv.5",
+    "summary": "Huntress dips arrows in cryogenic chemicals before shooting Point costs: 1 / 2 / 3 / 4 / 5.",
+    "tags": [
+      "Huntress",
+      "Weapon Boost",
+      "Max Lv.5"
+    ],
+    "filterGroup": "Huntress",
+    "sources": [
+      "Weapon Boost"
+    ]
+  },
+  {
+    "slug": "mechanic-gatherer-badge",
+    "name": "Gatherer Badge",
+    "icon": "Badges_Mechanic_01_4874",
+    "badge": "Rank 2",
+    "subtitle": "Mechanic · Badge Unlock & Boost · Rank 2 · Max Lv.5",
+    "summary": "Point costs: 1 / 2 / 3 / 4 / 5.",
+    "tags": [
+      "Mechanic",
+      "Badge Unlock & Boost",
+      "Max Lv.5"
+    ],
+    "filterGroup": "Mechanic",
+    "sources": [
+      "Badge Unlock & Boost"
+    ]
+  },
+  {
+    "slug": "mechanic-mechanic-engineer-synergy",
+    "name": "Mechanic × Engineer Synergy",
+    "icon": "SkillBtn_Icon_Mechanic_SynergyEngineer_4993",
+    "badge": "Rank 2",
+    "subtitle": "Mechanic · Squad Synergy · Rank 2",
+    "summary": "Transmitter: Creates an expanding ring of energy when spawned, dealing Electric damage Point costs: 5.",
+    "tags": [
+      "Mechanic",
+      "Squad Synergy"
+    ],
+    "filterGroup": "Mechanic",
+    "sources": [
+      "Squad Synergy"
+    ]
+  },
+  {
+    "slug": "mechanic-transmitter-evolutions",
+    "name": "Transmitter Evolutions",
+    "icon": "SkillBtn_Icon_Mechanic_MagneticDrone_Evo_4117",
+    "badge": "Rank 2",
+    "subtitle": "Mechanic · Evolution Unlock · Rank 2",
+    "summary": "Unlocks two final evolutions, available in form of the fifth rank upgrades. Point costs: 5. Requires: Transmitter.",
+    "tags": [
+      "Mechanic",
+      "Evolution Unlock"
+    ],
+    "filterGroup": "Mechanic",
+    "sources": [
+      "Evolution Unlock"
+    ]
+  },
+  {
+    "slug": "mechanic-remote-control-car-evolutions",
+    "name": "Remote Control Car Evolutions",
+    "icon": "SkillBtn_Icon_Mechanic_RemoteCar_Evo_4293",
+    "badge": "Rank 2",
+    "subtitle": "Mechanic · Evolution Unlock · Rank 2",
+    "summary": "Unlocks two final evolutions, available in form of the fifth rank upgrades. Point costs: 5. Requires: Remote Control Car.",
+    "tags": [
+      "Mechanic",
+      "Evolution Unlock"
+    ],
+    "filterGroup": "Mechanic",
+    "sources": [
+      "Evolution Unlock"
+    ]
+  },
+  {
+    "slug": "mechanic-chainsaw",
+    "name": "Chainsaw",
+    "icon": "SkillBtn_Icon_Mechanic_Chainsaw_5975",
+    "badge": "Rank 2",
+    "subtitle": "Mechanic · Weapon Boost · Rank 2 · Max Lv.5",
+    "summary": "Rip and tear. Bonus damage at direct range Point costs: 1 / 2 / 3 / 4 / 5.",
+    "tags": [
+      "Mechanic",
+      "Weapon Boost",
+      "Max Lv.5"
+    ],
+    "filterGroup": "Mechanic",
+    "sources": [
+      "Weapon Boost"
+    ]
+  },
+  {
+    "slug": "mechanic-nitro-gun",
+    "name": "Nitro-Gun",
+    "icon": "SkillBtn_Icon_Mechanic_NitroGun_5102",
+    "badge": "Rank 2",
+    "subtitle": "Mechanic · Weapon Boost · Rank 2 · Max Lv.5",
+    "summary": "Fires a lightweight grenade filled to the brim with rapidly expanding liquid nitrogen Point costs: 1 / 2 / 3 / 4 / 5.",
+    "tags": [
+      "Mechanic",
+      "Weapon Boost",
+      "Max Lv.5"
+    ],
+    "filterGroup": "Mechanic",
+    "sources": [
+      "Weapon Boost"
+    ]
+  },
+  {
+    "slug": "medic-growth-badge",
+    "name": "Growth Badge",
+    "icon": "Badges_Medic_01_5723",
+    "badge": "Rank 2",
+    "subtitle": "Medic · Badge Unlock & Boost · Rank 2 · Max Lv.5",
+    "summary": "Point costs: 1 / 2 / 3 / 4 / 5.",
+    "tags": [
+      "Medic",
+      "Badge Unlock & Boost",
+      "Max Lv.5"
+    ],
+    "filterGroup": "Medic",
+    "sources": [
+      "Badge Unlock & Boost"
+    ]
+  },
+  {
+    "slug": "medic-medic-swat-synergy",
+    "name": "Medic × SWAT Synergy",
+    "icon": "SkillBtn_Icon_Medic_SynergySwat_5498",
+    "badge": "Rank 2",
+    "subtitle": "Medic · Squad Synergy · Rank 2",
+    "summary": "Medical Drone: Attacks now have 50% chance to Ricochet Point costs: 5.",
+    "tags": [
+      "Medic",
+      "Squad Synergy"
+    ],
+    "filterGroup": "Medic",
+    "sources": [
+      "Squad Synergy"
+    ]
+  },
+  {
+    "slug": "medic-experiment-21-evolutions",
+    "name": "Experiment 21 Evolutions",
+    "icon": "SkillBtn_Icon_Medic_Experiment_Evo_5651",
+    "badge": "Rank 2",
+    "subtitle": "Medic · Evolution Unlock · Rank 2",
+    "summary": "Unlocks two final evolutions, available in form of the fifth rank upgrades. Point costs: 5. Requires: Experiment 21.",
+    "tags": [
+      "Medic",
+      "Evolution Unlock"
+    ],
+    "filterGroup": "Medic",
+    "sources": [
+      "Evolution Unlock"
+    ]
+  },
+  {
+    "slug": "medic-medical-drone-evolutions",
+    "name": "Medical Drone Evolutions",
+    "icon": "SkillBtn_Icon_Medic_MedicalDrone_Evo_4545",
+    "badge": "Rank 2",
+    "subtitle": "Medic · Evolution Unlock · Rank 2",
+    "summary": "Unlocks two final evolutions, available in form of the fifth rank upgrades. Point costs: 5. Requires: Medical Drone.",
+    "tags": [
+      "Medic",
+      "Evolution Unlock"
+    ],
+    "filterGroup": "Medic",
+    "sources": [
+      "Evolution Unlock"
+    ]
+  },
+  {
+    "slug": "medic-antidote-flasks",
+    "name": "Antidote Flasks",
+    "icon": "SkillBtn_Icon_Medic_AntidoteFlaskThrow_4670",
+    "badge": "Rank 2",
+    "subtitle": "Medic · Weapon Boost · Rank 2 · Max Lv.5",
+    "summary": "Throw a bottle of antidotal fluids to put an end to the zombie's suffering. Bonus damage the closer it shatters Point costs: 1 / 2 / 3 / 4 / 5.",
+    "tags": [
+      "Medic",
+      "Weapon Boost",
+      "Max Lv.5"
+    ],
+    "filterGroup": "Medic",
+    "sources": [
+      "Weapon Boost"
+    ]
+  },
+  {
+    "slug": "medic-freezing-flasks",
+    "name": "Freezing Flasks",
+    "icon": "SkillBtn_Icon_Medic_FrostFlaskThrow_5791",
+    "badge": "Rank 2",
+    "subtitle": "Medic · Weapon Boost · Rank 2 · Max Lv.5",
+    "summary": "Ease their pain indefinitely with liquid nitrogen filled vessels. Bonus damage the closer it shatters Point costs: 1 / 2 / 3 / 4 / 5.",
+    "tags": [
+      "Medic",
+      "Weapon Boost",
+      "Max Lv.5"
+    ],
+    "filterGroup": "Medic",
+    "sources": [
+      "Weapon Boost"
+    ]
+  },
+  {
+    "slug": "pyro-gamble-badge",
+    "name": "Gamble Badge",
+    "icon": "Badges_Pyro_01_5976",
+    "badge": "Rank 2",
+    "subtitle": "Pyro · Badge Unlock & Boost · Rank 2 · Max Lv.5",
+    "summary": "Point costs: 1 / 2 / 3 / 4 / 5.",
+    "tags": [
+      "Pyro",
+      "Badge Unlock & Boost",
+      "Max Lv.5"
+    ],
+    "filterGroup": "Pyro",
+    "sources": [
+      "Badge Unlock & Boost"
+    ]
+  },
+  {
+    "slug": "pyro-pyro-huntress-synergy",
+    "name": "Pyro × Huntress Synergy",
+    "icon": "SkillBtn_Icon_Pyro_SynergyHuntress_5911",
+    "badge": "Rank 2",
+    "subtitle": "Pyro · Squad Synergy · Rank 2",
+    "summary": "Molotov: 50% chance to taunt enemies on explosion Point costs: 5.",
+    "tags": [
+      "Pyro",
+      "Squad Synergy"
+    ],
+    "filterGroup": "Pyro",
+    "sources": [
+      "Squad Synergy"
+    ]
+  },
+  {
+    "slug": "pyro-no-pain-no-gain-evolutions",
+    "name": "No pain no gain Evolutions",
+    "icon": "SkillBtn_Icon_Pyro_Excitement_Evo_4789",
+    "badge": "Rank 2",
+    "subtitle": "Pyro · Evolution Unlock · Rank 2",
+    "summary": "Unlocks two final evolutions, available in form of the fifth rank upgrades. Point costs: 5. Requires: No Pain, No Gain.",
+    "tags": [
+      "Pyro",
+      "Evolution Unlock"
+    ],
+    "filterGroup": "Pyro",
+    "sources": [
+      "Evolution Unlock"
+    ]
+  },
+  {
+    "slug": "pyro-molotov-cocktail-evolutions",
+    "name": "Molotov Cocktail Evolutions",
+    "icon": "SkillBtn_Icon_Pyro_Molotov_Evo_5434",
+    "badge": "Rank 2",
+    "subtitle": "Pyro · Evolution Unlock · Rank 2",
+    "summary": "Unlocks two final evolutions, available in form of the fifth rank upgrades. Point costs: 5. Requires: Molotov Cocktail.",
+    "tags": [
+      "Pyro",
+      "Evolution Unlock"
+    ],
+    "filterGroup": "Pyro",
+    "sources": [
+      "Evolution Unlock"
+    ]
+  },
+  {
+    "slug": "pyro-flamethrower",
+    "name": "Flamethrower",
+    "icon": "SkillBtn_Icon_Pyro_FlameThrower_5834",
+    "badge": "Rank 2",
+    "subtitle": "Pyro · Weapon Boost · Rank 2 · Max Lv.5",
+    "summary": "A weapon of infernal mass destruction, and Pyro's best friend to boot. Bonus damage at medium range Point costs: 1 / 2 / 3 / 4 / 5.",
+    "tags": [
+      "Pyro",
+      "Weapon Boost",
+      "Max Lv.5"
+    ],
+    "filterGroup": "Pyro",
+    "sources": [
+      "Weapon Boost"
+    ]
+  },
+  {
+    "slug": "pyro-infernax",
+    "name": "Infernax",
+    "icon": "SkillBtn_Icon_Pyro_Infernax_4485",
+    "badge": "Rank 2",
+    "subtitle": "Pyro · Weapon Boost · Rank 2 · Max Lv.5",
+    "summary": "A powerful melee weapon imbued with hellish flames that slashes enemies in a huge, circular area on every swing Point costs: 1 / 2 / 3 / 4 / 5.",
+    "tags": [
+      "Pyro",
+      "Weapon Boost",
+      "Max Lv.5"
+    ],
+    "filterGroup": "Pyro",
+    "sources": [
+      "Weapon Boost"
+    ]
+  },
+  {
+    "slug": "ranger-dexterity-badge",
+    "name": "Dexterity Badge",
+    "icon": "Badges_Ranger_01_4392",
+    "badge": "Rank 2",
+    "subtitle": "Ranger · Badge Unlock & Boost · Rank 2 · Max Lv.5",
+    "summary": "Point costs: 1 / 2 / 3 / 4 / 5.",
+    "tags": [
+      "Ranger",
+      "Badge Unlock & Boost",
+      "Max Lv.5"
+    ],
+    "filterGroup": "Ranger",
+    "sources": [
+      "Badge Unlock & Boost"
+    ]
+  },
+  {
+    "slug": "ranger-ranger-mechanic-synergy",
+    "name": "Ranger × Mechanic Synergy",
+    "icon": "SkillBtn_Icon_Ranger_SynergyMechanic_5437",
+    "badge": "Rank 2",
+    "subtitle": "Ranger · Squad Synergy · Rank 2",
+    "summary": "Good Boy: When dog attacks a Marked enemy, it drops a small freezing mine Point costs: 5.",
+    "tags": [
+      "Ranger",
+      "Squad Synergy"
+    ],
+    "filterGroup": "Ranger",
+    "sources": [
+      "Squad Synergy"
+    ]
+  },
+  {
+    "slug": "ranger-unlock-falcon-evolutions",
+    "name": "Unlock Falcon Evolutions",
+    "icon": "SkillBtn_Icon_Ranger_Falcon_Evo_5579",
+    "badge": "Rank 2",
+    "subtitle": "Ranger · Evolution Unlock · Rank 2",
+    "summary": "Unlocks two final evolutions, available in form of the fifth rank upgrades. Point costs: 5. Requires: Falcon.",
+    "tags": [
+      "Ranger",
+      "Evolution Unlock"
+    ],
+    "filterGroup": "Ranger",
+    "sources": [
+      "Evolution Unlock"
+    ]
+  },
+  {
+    "slug": "ranger-unlock-good-boy-evolutions",
+    "name": "Unlock Good Boy Evolutions",
+    "icon": "SkillBtn_Icon_Ranger_GoodBoy_Evo_4893",
+    "badge": "Rank 2",
+    "subtitle": "Ranger · Evolution Unlock · Rank 2",
+    "summary": "Unlocks two final evolutions, available in form of the fifth rank upgrades. Point costs: 5. Requires: Good Boy.",
+    "tags": [
+      "Ranger",
+      "Evolution Unlock"
+    ],
+    "filterGroup": "Ranger",
+    "sources": [
+      "Evolution Unlock"
+    ]
+  },
+  {
+    "slug": "ranger-barber",
+    "name": "Barber",
+    "icon": "SkillBtn_Icon_Ranger_Barber_5382",
+    "badge": "Rank 2",
+    "subtitle": "Ranger · Weapon Boost · Rank 2 · Max Lv.5",
+    "summary": "Fires two bolts in a cone with barbed wire stretched between them. The wire slashes and marks hit targets and deals bonus damage at close range Point costs: 1 / 2 / 3 / 4 / 5.",
+    "tags": [
+      "Ranger",
+      "Weapon Boost",
+      "Max Lv.5"
+    ],
+    "filterGroup": "Ranger",
+    "sources": [
+      "Weapon Boost"
+    ]
+  },
+  {
+    "slug": "ranger-shockspike",
+    "name": "Shockspike",
+    "icon": "SkillBtn_Icon_Ranger_Shockspike_4001",
+    "badge": "Rank 2",
+    "subtitle": "Ranger · Weapon Boost · Rank 2 · Max Lv.5",
+    "summary": "Fires single bolts of lightning that stick to enemies, causing electric discharges and marking their targets. Inflicts bonus damage at long range Point costs: 1 / 2 / 3 / 4 / 5.",
+    "tags": [
+      "Ranger",
+      "Weapon Boost",
+      "Max Lv.5"
+    ],
+    "filterGroup": "Ranger",
+    "sources": [
+      "Weapon Boost"
+    ]
+  },
+  {
+    "slug": "swat-leveling-badge",
+    "name": "Leveling Badge",
+    "icon": "Badges_SWAT_01_4328",
+    "badge": "Rank 2",
+    "subtitle": "SWAT · Badge Unlock & Boost · Rank 2 · Max Lv.5",
+    "summary": "Point costs: 1 / 2 / 3 / 4 / 5.",
+    "tags": [
+      "SWAT",
+      "Badge Unlock & Boost",
+      "Max Lv.5"
+    ],
+    "filterGroup": "SWAT",
+    "sources": [
+      "Badge Unlock & Boost"
+    ]
+  },
+  {
+    "slug": "swat-grenade-trail-evolutions",
+    "name": "Grenade Trail Evolutions",
+    "icon": "SkillBtn_Icon_SWAT_GrenadeTrail_Domino_4822",
+    "badge": "Rank 2",
+    "subtitle": "SWAT · Evolution Unlock · Rank 2",
+    "summary": "Unlocks two final evolutions, available in form of the fifth rank upgrades. Point costs: 5. Requires: Grenade Trail.",
+    "tags": [
+      "SWAT",
+      "Evolution Unlock"
+    ],
+    "filterGroup": "SWAT",
+    "sources": [
+      "Evolution Unlock"
+    ]
+  },
+  {
+    "slug": "swat-helicopter-strike-evolutions",
+    "name": "Helicopter Strike Evolutions",
+    "icon": "SkillBtn_Icon_SWAT_Heli_Fire_4989",
+    "badge": "Rank 2",
+    "subtitle": "SWAT · Evolution Unlock · Rank 2",
+    "summary": "Unlocks two final evolutions, available in form of the fifth rank upgrades. Point costs: 5. Requires: Helicopter Strike.",
+    "tags": [
+      "SWAT",
+      "Evolution Unlock"
+    ],
+    "filterGroup": "SWAT",
+    "sources": [
+      "Evolution Unlock"
+    ]
+  },
+  {
+    "slug": "swat-swat-pyro-synergy",
+    "name": "SWAT × Pyro Synergy",
+    "icon": "SkillBtn_Icon_SWAT_SynergyPyro_4288",
+    "badge": "Rank 2",
+    "subtitle": "SWAT · Squad Synergy · Rank 2",
+    "summary": "Helicopter Strike: leaves a trail of fire in its path Point costs: 5.",
+    "tags": [
+      "SWAT",
+      "Squad Synergy"
+    ],
+    "filterGroup": "SWAT",
+    "sources": [
+      "Squad Synergy"
+    ]
+  },
+  {
+    "slug": "swat-assault-rifle",
+    "name": "Assault Rifle",
+    "icon": "SkillBtn_Icon_SWAT_AssaultRiffle_4337",
+    "badge": "Rank 2",
+    "subtitle": "SWAT · Weapon Boost · Rank 2 · Max Lv.5",
+    "summary": "Plow through the horde with this proven and effective tool Point costs: 1 / 2 / 3 / 4 / 5.",
+    "tags": [
+      "SWAT",
+      "Weapon Boost",
+      "Max Lv.5"
+    ],
+    "filterGroup": "SWAT",
+    "sources": [
+      "Weapon Boost"
+    ]
+  },
+  {
+    "slug": "swat-sniper-rifle",
+    "name": "Sniper Rifle",
+    "icon": "SkillBtn_Icon_SWAT_Sniper_4956",
+    "badge": "Rank 2",
+    "subtitle": "SWAT · Weapon Boost · Rank 2 · Max Lv.5",
+    "summary": "Eliminate key targets with powerful, horde-piercing shots. Bonus damage at long distance Point costs: 1 / 2 / 3 / 4 / 5.",
+    "tags": [
+      "SWAT",
+      "Weapon Boost",
+      "Max Lv.5"
+    ],
+    "filterGroup": "SWAT",
+    "sources": [
+      "Weapon Boost"
+    ]
+  },
+  {
+    "slug": "tank-tough-badge",
+    "name": "Tough Badge",
+    "icon": "Badges_Tank_03_3980",
+    "badge": "Rank 2",
+    "subtitle": "Tank · Badge Unlock & Boost · Rank 2 · Max Lv.5",
+    "summary": "Point costs: 1 / 2 / 3 / 4 / 5.",
+    "tags": [
+      "Tank",
+      "Badge Unlock & Boost",
+      "Max Lv.5"
+    ],
+    "filterGroup": "Tank",
+    "sources": [
+      "Badge Unlock & Boost"
+    ]
+  },
+  {
+    "slug": "tank-minefield-evolutions",
+    "name": "Minefield Evolutions",
+    "icon": "SkillBtn_Icon_Tank_DropMines_Evo_5857",
+    "badge": "Rank 2",
+    "subtitle": "Tank · Evolution Unlock · Rank 2",
+    "summary": "Unlocks two final evolutions, available in form of the fifth rank upgrades. Point costs: 5. Requires: Minefield.",
+    "tags": [
+      "Tank",
+      "Evolution Unlock"
+    ],
+    "filterGroup": "Tank",
+    "sources": [
+      "Evolution Unlock"
+    ]
+  },
+  {
+    "slug": "tank-sawblade-drone-evolutions",
+    "name": "Sawblade Drone Evolutions",
+    "icon": "SkillBtn_Icon_Tank_Sawblades_Evo_4108",
+    "badge": "Rank 2",
+    "subtitle": "Tank · Evolution Unlock · Rank 2",
+    "summary": "Unlocks two final evolutions, available in form of the fifth rank upgrades. Point costs: 5. Requires: Sawblade Drone.",
+    "tags": [
+      "Tank",
+      "Evolution Unlock"
+    ],
+    "filterGroup": "Tank",
+    "sources": [
+      "Evolution Unlock"
+    ]
+  },
+  {
+    "slug": "tank-tank-pyro-synergy",
+    "name": "Tank × Pyro Synergy",
+    "icon": "SkillBtn_Icon_Tank_SynergyPyro_5404",
+    "badge": "Rank 2",
+    "subtitle": "Tank · Squad Synergy · Rank 2",
+    "summary": "Minefield: Mines leave a burning area after exploding, which deals Fire damage Point costs: 5.",
+    "tags": [
+      "Tank",
+      "Squad Synergy"
+    ],
+    "filterGroup": "Tank",
+    "sources": [
+      "Squad Synergy"
+    ]
+  },
+  {
+    "slug": "tank-minigun",
+    "name": "Minigun",
+    "icon": "SkillBtn_Icon_Tank_Minigun_4970",
+    "badge": "Rank 2",
+    "subtitle": "Tank · Weapon Boost · Rank 2 · Max Lv.5",
+    "summary": "Mini by the Tank's standards, but not to your enemies. Damage falls off with distance. Point costs: 1 / 2 / 3 / 4 / 5.",
+    "tags": [
+      "Tank",
+      "Weapon Boost",
+      "Max Lv.5"
+    ],
+    "filterGroup": "Tank",
+    "sources": [
+      "Weapon Boost"
+    ]
+  },
+  {
+    "slug": "tank-rocket-launcher",
+    "name": "Rocket Launcher",
+    "icon": "SkillBtn_Icon_Tank_RocketLauncher_4859",
+    "badge": "Rank 2",
+    "subtitle": "Tank · Weapon Boost · Rank 2 · Max Lv.5",
+    "summary": "Send the horde to the moon, in pieces Point costs: 1 / 2 / 3 / 4 / 5.",
+    "tags": [
+      "Tank",
+      "Weapon Boost",
+      "Max Lv.5"
+    ],
+    "filterGroup": "Tank",
+    "sources": [
+      "Weapon Boost"
+    ]
+  },
+  {
+    "slug": "team-tree-badge-slot",
+    "name": "Badge Slot",
+    "icon": "SkillBtn_Icon_Team_BadgeSlot_5687",
+    "badge": "Rank 2",
+    "subtitle": "Team Tree · Badge Slot · Rank 2",
+    "summary": "Increases the maximum number of badges you can pick before starting a run Point costs: 0.",
+    "tags": [
+      "Team Tree",
+      "Badge Slot"
+    ],
+    "filterGroup": "Team Tree",
+    "sources": [
+      "Badge Slot"
+    ]
+  },
+  {
+    "slug": "team-tree-ability-cooldown-reduction",
+    "name": "Ability Cooldown Reduction",
+    "icon": "SkillBtn_Icon_Team_AbilityCDRed_3965",
+    "badge": "Rank 2",
+    "subtitle": "Team Tree · Team Stat · Rank 2 · Max Lv.5",
+    "summary": "Decreases the time needed for abilities to reload by this percent Point costs: 1 / 2 / 3 / 4 / 5.",
+    "tags": [
+      "Team Tree",
+      "Team Stat",
+      "Max Lv.5"
+    ],
+    "filterGroup": "Team Tree",
+    "sources": [
+      "Team Stat"
+    ]
+  },
+  {
+    "slug": "team-tree-armor",
+    "name": "Armor",
+    "icon": "SkillBtn_Icon_Team_Armor_4044",
+    "badge": "Rank 2",
+    "subtitle": "Team Tree · Team Stat · Rank 2 · Max Lv.5",
+    "summary": "Amount of damage reduction that happens every time you get hit Point costs: 1 / 2 / 3 / 4 / 5.",
+    "tags": [
+      "Team Tree",
+      "Team Stat",
+      "Max Lv.5"
+    ],
+    "filterGroup": "Team Tree",
+    "sources": [
+      "Team Stat"
+    ]
+  },
+  {
+    "slug": "team-tree-health-regeneration",
+    "name": "Health Regeneration",
+    "icon": "SkillBtn_Icon_Team_HPRegen_5057",
+    "badge": "Rank 2",
+    "subtitle": "Team Tree · Team Stat · Rank 2 · Max Lv.5",
+    "summary": "Grants or increases the passive HP regeneration per second Point costs: 1 / 2 / 3 / 4 / 5.",
+    "tags": [
+      "Team Tree",
+      "Team Stat",
+      "Max Lv.5"
+    ],
+    "filterGroup": "Team Tree",
+    "sources": [
+      "Team Stat"
+    ]
+  },
+  {
+    "slug": "team-tree-reroll-amount",
+    "name": "Reroll Amount",
+    "icon": "SkillBtn_Icon_Team_NumRerolls_5570",
+    "badge": "Rank 2",
+    "subtitle": "Team Tree · Team Stat · Rank 2 · Max Lv.5",
+    "summary": "Number of \"Reroll\" charges that allow you to randomly change all rolled upgrade options or items to a different ones Point costs: 1 / 2 / 3 / 4 / 5.",
+    "tags": [
+      "Team Tree",
+      "Team Stat",
+      "Max Lv.5"
+    ],
+    "filterGroup": "Team Tree",
+    "sources": [
+      "Team Stat"
+    ]
+  },
+  {
+    "slug": "team-tree-timed-power-up-duration",
+    "name": "Timed Power-up Duration",
+    "icon": "SkillBtn_Icon_Team_PowerupDuration_4083",
+    "badge": "Rank 2",
+    "subtitle": "Team Tree · Team Stat · Rank 2 · Max Lv.5",
+    "summary": "Increases duration of Timed Power-ups, such as Killing Frenzy & Stone Skin Point costs: 1 / 2 / 3 / 4 / 5.",
+    "tags": [
+      "Team Tree",
+      "Team Stat",
+      "Max Lv.5"
+    ],
+    "filterGroup": "Team Tree",
+    "sources": [
+      "Team Stat"
+    ]
+  },
+  {
+    "slug": "team-tree-specialization-modifier",
+    "name": "Specialization Modifier",
+    "icon": "SkillBtn_Icon_Team_SpecializationModifie_4669",
+    "badge": "Rank 2",
+    "subtitle": "Team Tree · Team Stat · Rank 2 · Max Lv.5",
+    "summary": "Increases the amount of Specialization Points gained by the Survivors Point costs: 1 / 2 / 3 / 4 / 5.",
+    "tags": [
+      "Team Tree",
+      "Team Stat",
+      "Max Lv.5"
+    ],
+    "filterGroup": "Team Tree",
+    "sources": [
+      "Team Stat"
+    ]
+  },
+  {
+    "slug": "team-tree-weapon-cooldown-reduction",
+    "name": "Weapon Cooldown Reduction",
+    "icon": "SkillBtn_Icon_Team_WeaponCDRed_5945",
+    "badge": "Rank 2",
+    "subtitle": "Team Tree · Team Stat · Rank 2 · Max Lv.5",
+    "summary": "Decreases the time between weapon attacks and needed for weapons to reload Point costs: 1 / 2 / 3 / 4 / 5.",
+    "tags": [
+      "Team Tree",
+      "Team Stat",
+      "Max Lv.5"
+    ],
+    "filterGroup": "Team Tree",
+    "sources": [
+      "Team Stat"
+    ]
+  },
+  {
+    "slug": "team-tree-military-training",
+    "name": "Military Training",
+    "icon": "SkillBtn_Icon_Team_Unlock_MilitaryTraini_4243",
+    "badge": "Rank 2",
+    "subtitle": "Team Tree · Mechanic Unlock · Rank 2",
+    "summary": "Permanently enables Military Training function and M.T. point pickups spawn, allowing further boosting of Survivor stats during a run Point costs: 0.",
+    "tags": [
+      "Team Tree",
+      "Mechanic Unlock"
+    ],
+    "filterGroup": "Team Tree",
+    "sources": [
+      "Mechanic Unlock"
+    ]
+  },
+  {
+    "slug": "engineer-emp-grenade",
+    "name": "EMP Grenade",
+    "icon": "SkillBtn_Icon_Engineer_EMPGrenade_5289",
+    "badge": "Rank 3",
+    "subtitle": "Engineer · Ability Boost · Rank 3 · Max Lv.5",
+    "summary": "Throws a grenade that explodes after a few seconds, damaging nearby enemies and electrocuting those further away for 5s Point costs: 1 / 2 / 3 / 4 / 5.",
+    "tags": [
+      "Engineer",
+      "Ability Boost",
+      "Max Lv.5"
+    ],
+    "filterGroup": "Engineer",
+    "sources": [
+      "Ability Boost"
+    ]
+  },
+  {
+    "slug": "engineer-energy-shield",
+    "name": "Energy Shield",
+    "icon": "SkillBtn_Icon_Engineer_EnergyShield_5962",
+    "badge": "Rank 3",
+    "subtitle": "Engineer · Ability Boost · Rank 3 · Max Lv.5",
+    "summary": "Engineer's latest invention projects a barrier that electrifies those who enter Point costs: 1 / 2 / 3 / 4 / 5.",
+    "tags": [
+      "Engineer",
+      "Ability Boost",
+      "Max Lv.5"
+    ],
+    "filterGroup": "Engineer",
+    "sources": [
+      "Ability Boost"
+    ]
+  },
+  {
+    "slug": "engineer-thunder-badge",
+    "name": "Thunder Badge",
+    "icon": "Badges_Engineer_02_4813",
+    "badge": "Rank 3",
+    "subtitle": "Engineer · Badge Unlock & Boost · Rank 3 · Max Lv.5",
+    "summary": "Point costs: 1 / 2 / 3 / 4 / 5.",
+    "tags": [
+      "Engineer",
+      "Badge Unlock & Boost",
+      "Max Lv.5"
+    ],
+    "filterGroup": "Engineer",
+    "sources": [
+      "Badge Unlock & Boost"
+    ]
+  },
+  {
+    "slug": "engineer-engineer-ghost-synergy",
+    "name": "Engineer × Ghost Synergy",
+    "icon": "SkillBtn_Icon_Engineer_SynergyGhost_5313",
+    "badge": "Rank 3",
+    "subtitle": "Engineer · Squad Synergy · Rank 3",
+    "summary": "Electric Turret: Throws Kunai around on Deactivation Point costs: 5.",
+    "tags": [
+      "Engineer",
+      "Squad Synergy"
+    ],
+    "filterGroup": "Engineer",
+    "sources": [
+      "Squad Synergy"
+    ]
+  },
+  {
+    "slug": "engineer-plasma",
+    "name": "Plasma",
+    "icon": "SkillBtn_Icon_Engineer_Plasma_5150",
+    "badge": "Rank 3",
+    "subtitle": "Engineer · Weapon Boost · Rank 3 · Max Lv.5",
+    "summary": "Tesla may have been a genius engineer, but it is the Engineer's Plasma that really makes all the zombie brains fry to ashes Point costs: 1 / 2 / 3 / 4 / 5.",
+    "tags": [
+      "Engineer",
+      "Weapon Boost",
+      "Max Lv.5"
+    ],
+    "filterGroup": "Engineer",
+    "sources": [
+      "Weapon Boost"
+    ]
+  },
+  {
+    "slug": "ghost-holo-bait",
+    "name": "Holo-bait",
+    "icon": "SkillBtn_Icon_Ghost_HologhostTrap_5047",
+    "badge": "Rank 3",
+    "subtitle": "Ghost · Ability Boost · Rank 3 · Max Lv.5",
+    "summary": "Sends out a trap made of micro-drones that project holograms which taunt enemies before exploding, electrocuting its victims Point costs: 1 / 2 / 3 / 4 / 5.",
+    "tags": [
+      "Ghost",
+      "Ability Boost",
+      "Max Lv.5"
+    ],
+    "filterGroup": "Ghost",
+    "sources": [
+      "Ability Boost"
+    ]
+  },
+  {
+    "slug": "ghost-kunai-dance",
+    "name": "Kunai Dance",
+    "icon": "SkillBtn_Icon_Ghost_Kunais_4394",
+    "badge": "Rank 3",
+    "subtitle": "Ghost · Ability Boost · Rank 3 · Max Lv.5",
+    "summary": "Used for direct stabs, but you throw them as the Horde doesn't give you this luxury Point costs: 1 / 2 / 3 / 4 / 5.",
+    "tags": [
+      "Ghost",
+      "Ability Boost",
+      "Max Lv.5"
+    ],
+    "filterGroup": "Ghost",
+    "sources": [
+      "Ability Boost"
+    ]
+  },
+  {
+    "slug": "ghost-carver-badge",
+    "name": "Carver Badge",
+    "icon": "Badges_Ghost_02_4515",
+    "badge": "Rank 3",
+    "subtitle": "Ghost · Badge Unlock & Boost · Rank 3 · Max Lv.5",
+    "summary": "Point costs: 1 / 2 / 3 / 4 / 5.",
+    "tags": [
+      "Ghost",
+      "Badge Unlock & Boost",
+      "Max Lv.5"
+    ],
+    "filterGroup": "Ghost",
+    "sources": [
+      "Badge Unlock & Boost"
+    ]
+  },
+  {
+    "slug": "ghost-ghost-medic-synergy",
+    "name": "Ghost × Medic Synergy",
+    "icon": "SkillBtn_Icon_Ghost_SynergyMedic_5917",
+    "badge": "Rank 3",
+    "subtitle": "Ghost · Squad Synergy · Rank 3",
+    "summary": "Heals 1 HP for every Zombie killed by Ghost Point costs: 5.",
+    "tags": [
+      "Ghost",
+      "Squad Synergy"
+    ],
+    "filterGroup": "Ghost",
+    "sources": [
+      "Squad Synergy"
+    ]
+  },
+  {
+    "slug": "ghost-soul-reaper",
+    "name": "Soul Reaper",
+    "icon": "SkillBtn_Icon_Ghost_SoulReaper_5906",
+    "badge": "Rank 3",
+    "subtitle": "Ghost · Weapon Boost · Rank 3 · Max Lv.5",
+    "summary": "Strike deadly on a single enemy, either freezing their still-living flesh or causing their soul to explode violently as it leaves their body Point costs: 1 / 2 / 3 / 4 / 5.",
+    "tags": [
+      "Ghost",
+      "Weapon Boost",
+      "Max Lv.5"
+    ],
+    "filterGroup": "Ghost",
+    "sources": [
+      "Weapon Boost"
+    ]
+  },
+  {
+    "slug": "huntress-zombie-decoy",
+    "name": "Zombie Decoy",
+    "icon": "SkillBtn_Icon_Huntress_Decoy_5573",
+    "badge": "Rank 3",
+    "subtitle": "Huntress · Ability Boost · Rank 3 · Max Lv.5",
+    "summary": "Set a nasty grenade-filled decoy trap in the form of an annoying wind-up toy Point costs: 1 / 2 / 3 / 4 / 5.",
+    "tags": [
+      "Huntress",
+      "Ability Boost",
+      "Max Lv.5"
+    ],
+    "filterGroup": "Huntress",
+    "sources": [
+      "Ability Boost"
+    ]
+  },
+  {
+    "slug": "huntress-arrow-penetration",
+    "name": "Arrow Penetration",
+    "icon": "SkillBtn_Icon_Huntress_PenetratingArrows_4463",
+    "badge": "Rank 3",
+    "subtitle": "Huntress · Ability Boost · Rank 3 · Max Lv.5",
+    "summary": "Huntress sharpens her arrows' tips to pierce her prey like butter Point costs: 1 / 2 / 3 / 4 / 5.",
+    "tags": [
+      "Huntress",
+      "Ability Boost",
+      "Max Lv.5"
+    ],
+    "filterGroup": "Huntress",
+    "sources": [
+      "Ability Boost"
+    ]
+  },
+  {
+    "slug": "huntress-physical-badge",
+    "name": "Physical Badge",
+    "icon": "Badges_Huntress_02_4365",
+    "badge": "Rank 3",
+    "subtitle": "Huntress · Badge Unlock & Boost · Rank 3 · Max Lv.5",
+    "summary": "Point costs: 1 / 2 / 3 / 4 / 5.",
+    "tags": [
+      "Huntress",
+      "Badge Unlock & Boost",
+      "Max Lv.5"
+    ],
+    "filterGroup": "Huntress",
+    "sources": [
+      "Badge Unlock & Boost"
+    ]
+  },
+  {
+    "slug": "huntress-huntress-swat-synergy",
+    "name": "Huntress × SWAT Synergy",
+    "icon": "SkillBtn_Icon_Huntress_SynergySWAT_5145",
+    "badge": "Rank 3",
+    "subtitle": "Huntress · Squad Synergy · Rank 3",
+    "summary": "Zombie Decoy: Now spawns twice the amount of grenades Point costs: 5.",
+    "tags": [
+      "Huntress",
+      "Squad Synergy"
+    ],
+    "filterGroup": "Huntress",
+    "sources": [
+      "Squad Synergy"
+    ]
+  },
+  {
+    "slug": "huntress-toxic-arrows",
+    "name": "Toxic Arrows",
+    "icon": "SkillBtn_Icon_Huntress_MultiBowPoison_4235",
+    "badge": "Rank 3",
+    "subtitle": "Huntress · Weapon Boost · Rank 3 · Max Lv.5",
+    "summary": "Huntress dips arrows in paralysing poison before firing them Point costs: 1 / 2 / 3 / 4 / 5.",
+    "tags": [
+      "Huntress",
+      "Weapon Boost",
+      "Max Lv.5"
+    ],
+    "filterGroup": "Huntress",
+    "sources": [
+      "Weapon Boost"
+    ]
+  },
+  {
+    "slug": "mechanic-cooling-mods",
+    "name": "Cooling Mods",
+    "icon": "SkillBtn_Icon_Mechanic_CoolingMods_5512",
+    "badge": "Rank 3",
+    "subtitle": "Mechanic · Ability Boost · Rank 3 · Max Lv.5",
+    "summary": "A master of efficiency, the Mechanic underclocks her own weapons to deal additional Ice damage Point costs: 1 / 2 / 3 / 4 / 5.",
+    "tags": [
+      "Mechanic",
+      "Ability Boost",
+      "Max Lv.5"
+    ],
+    "filterGroup": "Mechanic",
+    "sources": [
+      "Ability Boost"
+    ]
+  },
+  {
+    "slug": "mechanic-ice-turret",
+    "name": "Ice Turret",
+    "icon": "SkillBtn_Icon_Mechanic_FreezingTurret_4895",
+    "badge": "Rank 3",
+    "subtitle": "Mechanic · Ability Boost · Rank 3 · Max Lv.5",
+    "summary": "Deploys a rotating amalgamation of several household appliances to emit freezing fumes Point costs: 1 / 2 / 3 / 4 / 5.",
+    "tags": [
+      "Mechanic",
+      "Ability Boost",
+      "Max Lv.5"
+    ],
+    "filterGroup": "Mechanic",
+    "sources": [
+      "Ability Boost"
+    ]
+  },
+  {
+    "slug": "mechanic-glacier-badge",
+    "name": "Glacier Badge",
+    "icon": "Badges_Mechanic_02_4531",
+    "badge": "Rank 3",
+    "subtitle": "Mechanic · Badge Unlock & Boost · Rank 3 · Max Lv.5",
+    "summary": "Point costs: 1 / 2 / 3 / 4 / 5.",
+    "tags": [
+      "Mechanic",
+      "Badge Unlock & Boost",
+      "Max Lv.5"
+    ],
+    "filterGroup": "Mechanic",
+    "sources": [
+      "Badge Unlock & Boost"
+    ]
+  },
+  {
+    "slug": "mechanic-mechanic-ranger-synergy",
+    "name": "Mechanic × Ranger Synergy",
+    "icon": "SkillBtn_Icon_Mechanic_SynergyHuntress_5279",
+    "badge": "Rank 3",
+    "subtitle": "Mechanic · Squad Synergy · Rank 3",
+    "summary": "Ice Turret: Taunts enemies for 3s after spawning Point costs: 5.",
+    "tags": [
+      "Mechanic",
+      "Squad Synergy"
+    ],
+    "filterGroup": "Mechanic",
+    "sources": [
+      "Squad Synergy"
+    ]
+  },
+  {
+    "slug": "mechanic-spanner-spammer",
+    "name": "Spanner Spammer",
+    "icon": "SkillBtn_Icon_Mechanic_ChaosEngine_4748",
+    "badge": "Rank 3",
+    "subtitle": "Mechanic · Weapon Boost · Rank 3 · Max Lv.5",
+    "summary": "The definition of insanity in form of a weapon that uses spanners as ammunition Point costs: 1 / 2 / 3 / 4 / 5.",
+    "tags": [
+      "Mechanic",
+      "Weapon Boost",
+      "Max Lv.5"
+    ],
+    "filterGroup": "Mechanic",
+    "sources": [
+      "Weapon Boost"
+    ]
+  },
+  {
+    "slug": "medic-resuscitation",
+    "name": "Resuscitation",
+    "icon": "SkillBtn_Icon_Medic_Resuscitation_4994",
+    "badge": "Rank 3",
+    "subtitle": "Medic · Ability Boost · Rank 3 · Max Lv.5",
+    "summary": "When the squad's health drops to zero, Medic automatically uses a defibrillator to revive everyone. The batteries always require 120s to recharge after each use. Point costs: 1 / 2 / 3 / 4 / 5.",
+    "tags": [
+      "Medic",
+      "Ability Boost",
+      "Max Lv.5"
+    ],
+    "filterGroup": "Medic",
+    "sources": [
+      "Ability Boost"
+    ]
+  },
+  {
+    "slug": "medic-stimpack",
+    "name": "Stimpack",
+    "icon": "SkillBtn_Icon_Medic_Stimpack_5419",
+    "badge": "Rank 3",
+    "subtitle": "Medic · Ability Boost · Rank 3 · Max Lv.5",
+    "summary": "Prepare special hormone injections to briefly boost your team's stats Point costs: 1 / 2 / 3 / 4 / 5.",
+    "tags": [
+      "Medic",
+      "Ability Boost",
+      "Max Lv.5"
+    ],
+    "filterGroup": "Medic",
+    "sources": [
+      "Ability Boost"
+    ]
+  },
+  {
+    "slug": "medic-soul-badge",
+    "name": "Soul Badge",
+    "icon": "Badges_Medic_02_5416",
+    "badge": "Rank 3",
+    "subtitle": "Medic · Badge Unlock & Boost · Rank 3 · Max Lv.5",
+    "summary": "Point costs: 1 / 2 / 3 / 4 / 5.",
+    "tags": [
+      "Medic",
+      "Badge Unlock & Boost",
+      "Max Lv.5"
+    ],
+    "filterGroup": "Medic",
+    "sources": [
+      "Badge Unlock & Boost"
+    ]
+  },
+  {
+    "slug": "medic-medic-ranger-synergy",
+    "name": "Medic × Ranger Synergy",
+    "icon": "SkillBtn_Icon_Medic_SynergyGhost_3925",
+    "badge": "Rank 3",
+    "subtitle": "Medic · Squad Synergy · Rank 3",
+    "summary": "Experiment 21: Explosions have a 50% chance to stun enemies as well Point costs: 5.",
+    "tags": [
+      "Medic",
+      "Squad Synergy"
+    ],
+    "filterGroup": "Medic",
+    "sources": [
+      "Squad Synergy"
+    ]
+  },
+  {
+    "slug": "medic-syringer",
+    "name": "Syringer",
+    "icon": "SkillBtn_Icon_Medic_Syringer_5526",
+    "badge": "Rank 3",
+    "subtitle": "Medic · Weapon Boost · Rank 3 · Max Lv.5",
+    "summary": "The best tool in your arsenal against the most troublesome patients in your care Point costs: 1 / 2 / 3 / 4 / 5.",
+    "tags": [
+      "Medic",
+      "Weapon Boost",
+      "Max Lv.5"
+    ],
+    "filterGroup": "Medic",
+    "sources": [
+      "Weapon Boost"
+    ]
+  },
+  {
+    "slug": "pyro-fire-walk",
+    "name": "Fire Walk",
+    "icon": "SkillBtn_Icon_Pyro_FireTrail_5438",
+    "badge": "Rank 3",
+    "subtitle": "Pyro · Ability Boost · Rank 3 · Max Lv.5",
+    "summary": "Pyro ignites his flame-resistant boots in effort to set fire to the ground he walks on Point costs: 1 / 2 / 3 / 4 / 5.",
+    "tags": [
+      "Pyro",
+      "Ability Boost",
+      "Max Lv.5"
+    ],
+    "filterGroup": "Pyro",
+    "sources": [
+      "Ability Boost"
+    ]
+  },
+  {
+    "slug": "pyro-makeshift-bomb",
+    "name": "Makeshift Bomb",
+    "icon": "SkillBtn_Icon_Pyro_NailBomb_5108",
+    "badge": "Rank 3",
+    "subtitle": "Pyro · Ability Boost · Rank 3 · Max Lv.5",
+    "summary": "A nail-filled DIY explosive with a bedroom alarm clock set to attract the attention of the Horde Point costs: 1 / 2 / 3 / 4 / 5.",
+    "tags": [
+      "Pyro",
+      "Ability Boost",
+      "Max Lv.5"
+    ],
+    "filterGroup": "Pyro",
+    "sources": [
+      "Ability Boost"
+    ]
+  },
+  {
+    "slug": "pyro-heat-badge",
+    "name": "Heat Badge",
+    "icon": "Badges_Pyro_02_5320",
+    "badge": "Rank 3",
+    "subtitle": "Pyro · Badge Unlock & Boost · Rank 3 · Max Lv.5",
+    "summary": "Point costs: 1 / 2 / 3 / 4 / 5.",
+    "tags": [
+      "Pyro",
+      "Badge Unlock & Boost",
+      "Max Lv.5"
+    ],
+    "filterGroup": "Pyro",
+    "sources": [
+      "Badge Unlock & Boost"
+    ]
+  },
+  {
+    "slug": "pyro-pyro-tank-synergy",
+    "name": "Pyro × Tank Synergy",
+    "icon": "SkillBtn_Icon_Pyro_SynergyTank_5136",
+    "badge": "Rank 3",
+    "subtitle": "Pyro · Squad Synergy · Rank 3",
+    "summary": "Fire Walk: Sometimes plants mines on its path Point costs: 5.",
+    "tags": [
+      "Pyro",
+      "Squad Synergy"
+    ],
+    "filterGroup": "Pyro",
+    "sources": [
+      "Squad Synergy"
+    ]
+  },
+  {
+    "slug": "pyro-axerangs",
+    "name": "Axerangs",
+    "icon": "SkillBtn_Icon_Pyro_AxeThrow_4836",
+    "badge": "Rank 3",
+    "subtitle": "Pyro · Weapon Boost · Rank 3 · Max Lv.5",
+    "summary": "Throw one flaming hatchet after another, which will return after a while, slashing and burning zombies the further it travels Point costs: 1 / 2 / 3 / 4 / 5.",
+    "tags": [
+      "Pyro",
+      "Weapon Boost",
+      "Max Lv.5"
+    ],
+    "filterGroup": "Pyro",
+    "sources": [
+      "Weapon Boost"
+    ]
+  },
+  {
+    "slug": "ranger-incense",
+    "name": "Incense",
+    "icon": "SkillBtn_Icon_Ranger_GoodVibes_5879",
+    "badge": "Rank 3",
+    "subtitle": "Ranger · Ability Boost · Rank 3 · Max Lv.5",
+    "summary": "Puts out an incense holder that releases a pleasant smell every 2s. Each pulse grants a stacking Critical Chance bonus for your whole team Point costs: 1 / 2 / 3 / 4 / 5.",
+    "tags": [
+      "Ranger",
+      "Ability Boost",
+      "Max Lv.5"
+    ],
+    "filterGroup": "Ranger",
+    "sources": [
+      "Ability Boost"
+    ]
+  },
+  {
+    "slug": "ranger-animal-whistle",
+    "name": "Animal Whistle",
+    "icon": "SkillBtn_Icon_Ranger_Whistle_4737",
+    "badge": "Rank 3",
+    "subtitle": "Ranger · Ability Boost · Rank 3 · Max Lv.5",
+    "summary": "Blow a whistle. This causes all nearby enemies to be Marked and stuns some of the enemy targets that are closest to you Point costs: 1 / 2 / 3 / 4 / 5.",
+    "tags": [
+      "Ranger",
+      "Ability Boost",
+      "Max Lv.5"
+    ],
+    "filterGroup": "Ranger",
+    "sources": [
+      "Ability Boost"
+    ]
+  },
+  {
+    "slug": "ranger-refresh-badge",
+    "name": "Refresh Badge",
+    "icon": "Badges_Ranger_02_4525",
+    "badge": "Rank 3",
+    "subtitle": "Ranger · Badge Unlock & Boost · Rank 3 · Max Lv.5",
+    "summary": "Point costs: 1 / 2 / 3 / 4 / 5.",
+    "tags": [
+      "Ranger",
+      "Badge Unlock & Boost",
+      "Max Lv.5"
+    ],
+    "filterGroup": "Ranger",
+    "sources": [
+      "Badge Unlock & Boost"
+    ]
+  },
+  {
+    "slug": "ranger-ranger-ghost-synergy",
+    "name": "Ranger × Ghost Synergy",
+    "icon": "SkillBtn_Icon_Ranger_SynergyGhost_4639",
+    "badge": "Rank 3",
+    "subtitle": "Ranger · Squad Synergy · Rank 3",
+    "summary": "Falcon: Attacks against Marked enemies spawn shurikens at nearby targets Point costs: 5.",
+    "tags": [
+      "Ranger",
+      "Squad Synergy"
+    ],
+    "filterGroup": "Ranger",
+    "sources": [
+      "Squad Synergy"
+    ]
+  },
+  {
+    "slug": "ranger-flarebolt",
+    "name": "Flarebolt",
+    "icon": "SkillBtn_Icon_Ranger_Firebrand_4866",
+    "badge": "Rank 3",
+    "subtitle": "Ranger · Weapon Boost · Rank 3 · Max Lv.5",
+    "summary": "Ignites the Repeater Crossbow bolts, increasing their efficiency even further. Its projectiles penetrate, mark, and can burn multiple targets at a time Point costs: 1 / 2 / 3 / 4 / 5.",
+    "tags": [
+      "Ranger",
+      "Weapon Boost",
+      "Max Lv.5"
+    ],
+    "filterGroup": "Ranger",
+    "sources": [
+      "Weapon Boost"
+    ]
+  },
+  {
+    "slug": "swat-automatic-turret",
+    "name": "Automatic Turret",
+    "icon": "SkillBtn_Icon_SWAT_Turret_6063",
+    "badge": "Rank 3",
+    "subtitle": "SWAT · Ability Boost · Rank 3 · Max Lv.5",
+    "summary": "Fold out a portable turret that automatically transfers ammunition to nearby enemies Point costs: 1 / 2 / 3 / 4 / 5.",
+    "tags": [
+      "SWAT",
+      "Ability Boost",
+      "Max Lv.5"
+    ],
+    "filterGroup": "SWAT",
+    "sources": [
+      "Ability Boost"
+    ]
+  },
+  {
+    "slug": "swat-ricochet",
+    "name": "Ricochet",
+    "icon": "SkillBtn_Icon_SWAT_Ricochet_4206",
+    "badge": "Rank 3",
+    "subtitle": "SWAT · Ability Boost · Rank 3 · Max Lv.5",
+    "summary": "SWAT loads his weapons with special ammunition that allows each bullet fired to ricochet once Point costs: 1 / 2 / 3 / 4 / 5.",
+    "tags": [
+      "SWAT",
+      "Ability Boost",
+      "Max Lv.5"
+    ],
+    "filterGroup": "SWAT",
+    "sources": [
+      "Ability Boost"
+    ]
+  },
+  {
+    "slug": "swat-gunner-badge",
+    "name": "Gunner Badge",
+    "icon": "Badges_SWAT_02_5479",
+    "badge": "Rank 3",
+    "subtitle": "SWAT · Badge Unlock & Boost · Rank 3 · Max Lv.5",
+    "summary": "Point costs: 1 / 2 / 3 / 4 / 5.",
+    "tags": [
+      "SWAT",
+      "Badge Unlock & Boost",
+      "Max Lv.5"
+    ],
+    "filterGroup": "SWAT",
+    "sources": [
+      "Badge Unlock & Boost"
+    ]
+  },
+  {
+    "slug": "swat-swat-ranger-synergy",
+    "name": "SWAT × Ranger Synergy",
+    "icon": "SkillBtn_Icon_SWAT_SynergyEnginer_4021",
+    "badge": "Rank 3",
+    "subtitle": "SWAT · Squad Synergy · Rank 3",
+    "summary": "Grenade Trail: Grenades sometimes additionally apply Fear on enemies. Point costs: 5.",
+    "tags": [
+      "SWAT",
+      "Squad Synergy"
+    ],
+    "filterGroup": "SWAT",
+    "sources": [
+      "Squad Synergy"
+    ]
+  },
+  {
+    "slug": "swat-grenade-launcher",
+    "name": "Grenade Launcher",
+    "icon": "SkillBtn_Icon_SWAT_GrenadeLauncher_5429",
+    "badge": "Rank 3",
+    "subtitle": "SWAT · Weapon Boost · Rank 3 · Max Lv.5",
+    "summary": "Sometimes you get bored firing small projectiles, so you switch to large and exploding ones instead Point costs: 1 / 2 / 3 / 4 / 5.",
+    "tags": [
+      "SWAT",
+      "Weapon Boost",
+      "Max Lv.5"
+    ],
+    "filterGroup": "SWAT",
+    "sources": [
+      "Weapon Boost"
+    ]
+  },
+  {
+    "slug": "tank-fury-unleashed",
+    "name": "Fury Unleashed",
+    "icon": "SkillBtn_Icon_Tank_Berserker_4161",
+    "badge": "Rank 3",
+    "subtitle": "Tank · Ability Boost · Rank 3 · Max Lv.5",
+    "summary": "Tank goes berserk, reforging his fury into a powerful boost to his own combat capabilities Point costs: 1 / 2 / 3 / 4 / 5.",
+    "tags": [
+      "Tank",
+      "Ability Boost",
+      "Max Lv.5"
+    ],
+    "filterGroup": "Tank",
+    "sources": [
+      "Ability Boost"
+    ]
+  },
+  {
+    "slug": "tank-bombing-strike",
+    "name": "Bombing Strike",
+    "icon": "SkillBtn_Icon_Tank_BombingStrike_4663",
+    "badge": "Rank 3",
+    "subtitle": "Tank · Ability Boost · Rank 3 · Max Lv.5",
+    "summary": "Call in the big guns as a friendly bomber aircraft sweeps the field around you Point costs: 1 / 2 / 3 / 4 / 5.",
+    "tags": [
+      "Tank",
+      "Ability Boost",
+      "Max Lv.5"
+    ],
+    "filterGroup": "Tank",
+    "sources": [
+      "Ability Boost"
+    ]
+  },
+  {
+    "slug": "tank-bomber-badge",
+    "name": "Bomber Badge",
+    "icon": "Badges_Tank_01_4076",
+    "badge": "Rank 3",
+    "subtitle": "Tank · Badge Unlock & Boost · Rank 3 · Max Lv.5",
+    "summary": "Point costs: 1 / 2 / 3 / 4 / 5.",
+    "tags": [
+      "Tank",
+      "Badge Unlock & Boost",
+      "Max Lv.5"
+    ],
+    "filterGroup": "Tank",
+    "sources": [
+      "Badge Unlock & Boost"
+    ]
+  },
+  {
+    "slug": "tank-tank-medic-synergy",
+    "name": "Tank × Medic Synergy",
+    "icon": "SkillBtn_Icon_Tank_SynergyMedic_6037",
+    "badge": "Rank 3",
+    "subtitle": "Tank · Squad Synergy · Rank 3",
+    "summary": "Fury Unleashed: Now also increases Health Regeneration Point costs: 5.",
+    "tags": [
+      "Tank",
+      "Squad Synergy"
+    ],
+    "filterGroup": "Tank",
+    "sources": [
+      "Squad Synergy"
+    ]
+  },
+  {
+    "slug": "tank-super-shotgun",
+    "name": "Super Shotgun",
+    "icon": "SkillBtn_Icon_Tank_SuperShotgun_5964",
+    "badge": "Rank 3",
+    "subtitle": "Tank · Weapon Boost · Rank 3 · Max Lv.5",
+    "summary": "Low accuracy is not an issue if no blind spots exist in your shooting area Point costs: 1 / 2 / 3 / 4 / 5.",
+    "tags": [
+      "Tank",
+      "Weapon Boost",
+      "Max Lv.5"
+    ],
+    "filterGroup": "Tank",
+    "sources": [
+      "Weapon Boost"
+    ]
+  },
+  {
+    "slug": "team-tree-item-slots",
+    "name": "Item Slots",
+    "icon": "SkillBtn_Icon_Team_ItemSlots_6046",
+    "badge": "Rank 3",
+    "subtitle": "Team Tree · Item Slot · Rank 3",
+    "summary": "Increases the maximum number of Items you can keep during the run by 2 Point costs: 0.",
+    "tags": [
+      "Team Tree",
+      "Item Slot"
+    ],
+    "filterGroup": "Team Tree",
+    "sources": [
+      "Item Slot"
+    ]
+  },
+  {
+    "slug": "team-tree-ability-critical-chance",
+    "name": "Ability Critical Chance",
+    "icon": "SkillBtn_Icon_Team_AbilityCritChance_5824",
+    "badge": "Rank 3",
+    "subtitle": "Team Tree · Team Stat · Rank 3 · Max Lv.5",
+    "summary": "Increases chance for critical hits made with abilities Point costs: 1 / 2 / 3 / 4 / 5.",
+    "tags": [
+      "Team Tree",
+      "Team Stat",
+      "Max Lv.5"
+    ],
+    "filterGroup": "Team Tree",
+    "sources": [
+      "Team Stat"
+    ]
+  },
+  {
+    "slug": "team-tree-ability-duration",
+    "name": "Ability Duration",
+    "icon": "SkillBtn_Icon_Team_AbilityDuration_4828",
+    "badge": "Rank 3",
+    "subtitle": "Team Tree · Team Stat · Rank 3 · Max Lv.5",
+    "summary": "Increases the duration of abilities that have timers tied to their active status Point costs: 1 / 2 / 3 / 4 / 5.",
+    "tags": [
+      "Team Tree",
+      "Team Stat",
+      "Max Lv.5"
+    ],
+    "filterGroup": "Team Tree",
+    "sources": [
+      "Team Stat"
+    ]
+  },
+  {
+    "slug": "team-tree-damage-against-elites",
+    "name": "Damage Against Elites",
+    "icon": "SkillBtn_Icon_Team_DamagevsElites_5455",
+    "badge": "Rank 3",
+    "subtitle": "Team Tree · Team Stat · Rank 3 · Max Lv.5",
+    "summary": "Increases damage against Elite type enemies Point costs: 1 / 2 / 3 / 4 / 5.",
+    "tags": [
+      "Team Tree",
+      "Team Stat",
+      "Max Lv.5"
+    ],
+    "filterGroup": "Team Tree",
+    "sources": [
+      "Team Stat"
+    ]
+  },
+  {
+    "slug": "team-tree-dodge-chance",
+    "name": "Dodge Chance",
+    "icon": "SkillBtn_Icon_Team_DodgeChance_5558",
+    "badge": "Rank 3",
+    "subtitle": "Team Tree · Team Stat · Rank 3 · Max Lv.5",
+    "summary": "Increases the chance of completely avoiding a damage instance Point costs: 1 / 2 / 3 / 4 / 5.",
+    "tags": [
+      "Team Tree",
+      "Team Stat",
+      "Max Lv.5"
+    ],
+    "filterGroup": "Team Tree",
+    "sources": [
+      "Team Stat"
+    ]
+  },
+  {
+    "slug": "team-tree-health-points-2",
+    "name": "Health Points",
+    "icon": "SkillBtn_Icon_Team_MaxHP_4694",
+    "badge": "Rank 3",
+    "subtitle": "Team Tree · Team Stat · Rank 3 · Max Lv.3",
+    "summary": "Increases max Health Points (HP) Point costs: 1 / 2 / 3.",
+    "tags": [
+      "Team Tree",
+      "Team Stat",
+      "Max Lv.3"
+    ],
+    "filterGroup": "Team Tree",
+    "sources": [
+      "Team Stat"
+    ]
+  },
+  {
+    "slug": "team-tree-banish-amount",
+    "name": "Banish Amount",
+    "icon": "SkillBtn_Icon_Team_NumBanishes_5843",
+    "badge": "Rank 3",
+    "subtitle": "Team Tree · Team Stat · Rank 3 · Max Lv.5",
+    "summary": "Number of \"Banish\" charges that allow you to disable selected upgrade options and items from the current run Point costs: 1 / 2 / 3 / 4 / 5.",
+    "tags": [
+      "Team Tree",
+      "Team Stat",
+      "Max Lv.5"
+    ],
+    "filterGroup": "Team Tree",
+    "sources": [
+      "Team Stat"
+    ]
+  },
+  {
+    "slug": "team-tree-weapon-critical-chance",
+    "name": "Weapon Critical Chance",
+    "icon": "SkillBtn_Icon_Team_WeaponCritChance_3986",
+    "badge": "Rank 3",
+    "subtitle": "Team Tree · Team Stat · Rank 3 · Max Lv.5",
+    "summary": "Increases chance for critical hits made with weapons Point costs: 1 / 2 / 3 / 4 / 5.",
+    "tags": [
+      "Team Tree",
+      "Team Stat",
+      "Max Lv.5"
+    ],
+    "filterGroup": "Team Tree",
+    "sources": [
+      "Team Stat"
+    ]
+  },
+  {
+    "slug": "team-tree-lockdown",
+    "name": "Lockdown",
+    "icon": "SkillBtn_Icon_Team_Unlock_Lockdown_5744",
+    "badge": "Rank 3",
+    "subtitle": "Team Tree · Mechanic Unlock · Rank 3",
+    "summary": "Permanently unlocks the Lockdown feature, which allows you to lock any power-up selection option for later use (infinite uses) Point costs: 0.",
+    "tags": [
+      "Team Tree",
+      "Mechanic Unlock"
+    ],
+    "filterGroup": "Team Tree",
+    "sources": [
+      "Mechanic Unlock"
+    ]
+  },
+  {
+    "slug": "engineer-reload-badge",
+    "name": "Reload Badge",
+    "icon": "Badges_Engineer_03_4570",
+    "badge": "Rank 4",
+    "subtitle": "Engineer · Badge Unlock & Boost · Rank 4 · Max Lv.5",
+    "summary": "Point costs: 1 / 2 / 3 / 4 / 5.",
+    "tags": [
+      "Engineer",
+      "Badge Unlock & Boost",
+      "Max Lv.5"
+    ],
+    "filterGroup": "Engineer",
+    "sources": [
+      "Badge Unlock & Boost"
+    ]
+  },
+  {
+    "slug": "engineer-engineer-ranger-synergy",
+    "name": "Engineer × Ranger Synergy",
+    "icon": "SkillBtn_Icon_Engineer_SynergyRanger_6137",
+    "badge": "Rank 4",
+    "subtitle": "Engineer · Squad Synergy · Rank 4",
+    "summary": "Marked enemies have a much higher chance to be Electrified Point costs: 5.",
+    "tags": [
+      "Engineer",
+      "Squad Synergy"
+    ],
+    "filterGroup": "Engineer",
+    "sources": [
+      "Squad Synergy"
+    ]
+  },
+  {
+    "slug": "engineer-emp-grenade-evolutions",
+    "name": "EMP Grenade Evolutions",
+    "icon": "SkillBtn_Icon_Engineer_EMPGrenade_Evo_4968",
+    "badge": "Rank 4",
+    "subtitle": "Engineer · Evolution Unlock · Rank 4",
+    "summary": "Unlocks two final evolutions, available in form of the fifth rank upgrades. Point costs: 5. Requires: EMP Grenade.",
+    "tags": [
+      "Engineer",
+      "Evolution Unlock"
+    ],
+    "filterGroup": "Engineer",
+    "sources": [
+      "Evolution Unlock"
+    ]
+  },
+  {
+    "slug": "engineer-energy-shield-evolutions",
+    "name": "Energy Shield Evolutions",
+    "icon": "SkillBtn_Icon_Engineer_EnergyShield_Evo_4650",
+    "badge": "Rank 4",
+    "subtitle": "Engineer · Evolution Unlock · Rank 4",
+    "summary": "Unlocks two final evolutions, available in form of the fifth rank upgrades. Point costs: 5. Requires: Energy Shield.",
+    "tags": [
+      "Engineer",
+      "Evolution Unlock"
+    ],
+    "filterGroup": "Engineer",
+    "sources": [
+      "Evolution Unlock"
+    ]
+  },
+  {
+    "slug": "ghost-chance-badge",
+    "name": "Chance Badge",
+    "icon": "Badges_Ghost_03_4536",
+    "badge": "Rank 4",
+    "subtitle": "Ghost · Badge Unlock & Boost · Rank 4 · Max Lv.5",
+    "summary": "Point costs: 1 / 2 / 3 / 4 / 5.",
+    "tags": [
+      "Ghost",
+      "Badge Unlock & Boost",
+      "Max Lv.5"
+    ],
+    "filterGroup": "Ghost",
+    "sources": [
+      "Badge Unlock & Boost"
+    ]
+  },
+  {
+    "slug": "ghost-ghost-mechanic-synergy",
+    "name": "Ghost × Mechanic Synergy",
+    "icon": "SkillBtn_Icon_Ghost_SynergyMechanic_5898",
+    "badge": "Rank 4",
+    "subtitle": "Ghost · Squad Synergy · Rank 4",
+    "summary": "Pulsar: 25% chance to apply Freeze on hit Point costs: 5.",
+    "tags": [
+      "Ghost",
+      "Squad Synergy"
+    ],
+    "filterGroup": "Ghost",
+    "sources": [
+      "Squad Synergy"
+    ]
+  },
+  {
+    "slug": "ghost-holo-bait-evolutions",
+    "name": "Holo-bait Evolutions",
+    "icon": "SkillBtn_Icon_Ghost_HologhostTrap_Evo_6049",
+    "badge": "Rank 4",
+    "subtitle": "Ghost · Evolution Unlock · Rank 4",
+    "summary": "Unlocks two final evolutions, available in form of the fifth rank upgrades. Point costs: 5. Requires: Holo-bait.",
+    "tags": [
+      "Ghost",
+      "Evolution Unlock"
+    ],
+    "filterGroup": "Ghost",
+    "sources": [
+      "Evolution Unlock"
+    ]
+  },
+  {
+    "slug": "ghost-kunai-dance-evolutions",
+    "name": "Kunai Dance Evolutions",
+    "icon": "SkillBtn_Icon_Ghost_Kunais_Evo_5916",
+    "badge": "Rank 4",
+    "subtitle": "Ghost · Evolution Unlock · Rank 4",
+    "summary": "Unlocks two final evolutions, available in form of the fifth rank upgrades. Point costs: 5. Requires: Kunai Dance.",
+    "tags": [
+      "Ghost",
+      "Evolution Unlock"
+    ],
+    "filterGroup": "Ghost",
+    "sources": [
+      "Evolution Unlock"
+    ]
+  },
+  {
+    "slug": "huntress-boss-badge",
+    "name": "Boss Badge",
+    "icon": "Badges_Huntress_03_6012",
+    "badge": "Rank 4",
+    "subtitle": "Huntress · Badge Unlock & Boost · Rank 4 · Max Lv.5",
+    "summary": "Point costs: 1 / 2 / 3 / 4 / 5.",
+    "tags": [
+      "Huntress",
+      "Badge Unlock & Boost",
+      "Max Lv.5"
+    ],
+    "filterGroup": "Huntress",
+    "sources": [
+      "Badge Unlock & Boost"
+    ]
+  },
+  {
+    "slug": "huntress-huntress-ranger-synergy",
+    "name": "Huntress × Ranger Synergy",
+    "icon": "SkillBtn_Icon_Huntress_SynergyRanger_5649",
+    "badge": "Rank 4",
+    "subtitle": "Huntress · Squad Synergy · Rank 4",
+    "summary": "Huntress's attacks against Marked enemies gain +50% Critical Chance Point costs: 5.",
+    "tags": [
+      "Huntress",
+      "Squad Synergy"
+    ],
+    "filterGroup": "Huntress",
+    "sources": [
+      "Squad Synergy"
+    ]
+  },
+  {
+    "slug": "huntress-decoy-evolutions",
+    "name": "Decoy Evolutions",
+    "icon": "SkillBtn_Icon_Huntress_Decoy_Evo_5457",
+    "badge": "Rank 4",
+    "subtitle": "Huntress · Evolution Unlock · Rank 4",
+    "summary": "Unlocks two final evolutions, available in form of the fifth rank upgrades. Point costs: 5. Requires: Zombie Decoy.",
+    "tags": [
+      "Huntress",
+      "Evolution Unlock"
+    ],
+    "filterGroup": "Huntress",
+    "sources": [
+      "Evolution Unlock"
+    ]
+  },
+  {
+    "slug": "huntress-arrow-penetration-evolutions",
+    "name": "Arrow Penetration Evolutions",
+    "icon": "SkillBtn_Icon_Huntress_PenetratingArrows_5788",
+    "badge": "Rank 4",
+    "subtitle": "Huntress · Evolution Unlock · Rank 4",
+    "summary": "Unlocks two final evolutions, available in form of the fifth rank upgrades. Point costs: 5. Requires: Arrow Penetration.",
+    "tags": [
+      "Huntress",
+      "Evolution Unlock"
+    ],
+    "filterGroup": "Huntress",
+    "sources": [
+      "Evolution Unlock"
+    ]
+  },
+  {
+    "slug": "mechanic-thief-badge",
+    "name": "Thief Badge",
+    "icon": "Badges_Mechanic_03_4494",
+    "badge": "Rank 4",
+    "subtitle": "Mechanic · Badge Unlock & Boost · Rank 4 · Max Lv.5",
+    "summary": "Point costs: 1 / 2 / 3 / 4 / 5.",
+    "tags": [
+      "Mechanic",
+      "Badge Unlock & Boost",
+      "Max Lv.5"
+    ],
+    "filterGroup": "Mechanic",
+    "sources": [
+      "Badge Unlock & Boost"
+    ]
+  },
+  {
+    "slug": "mechanic-mechanic-ghost-synergy",
+    "name": "Mechanic × Ghost Synergy",
+    "icon": "SkillBtn_Icon_Mechanic_SynergyGhost_4087",
+    "badge": "Rank 4",
+    "subtitle": "Mechanic · Squad Synergy · Rank 4",
+    "summary": "Mechanic's melee attacks deal +50% damage Point costs: 5.",
+    "tags": [
+      "Mechanic",
+      "Squad Synergy"
+    ],
+    "filterGroup": "Mechanic",
+    "sources": [
+      "Squad Synergy"
+    ]
+  },
+  {
+    "slug": "mechanic-cooling-mods-evolutions",
+    "name": "Cooling Mods Evolutions",
+    "icon": "SkillBtn_Icon_Mechanic_CoolingMods_Evo_4916",
+    "badge": "Rank 4",
+    "subtitle": "Mechanic · Evolution Unlock · Rank 4",
+    "summary": "Unlocks two final evolutions, available in form of the fifth rank upgrades. Point costs: 5. Requires: Cooling Mods.",
+    "tags": [
+      "Mechanic",
+      "Evolution Unlock"
+    ],
+    "filterGroup": "Mechanic",
+    "sources": [
+      "Evolution Unlock"
+    ]
+  },
+  {
+    "slug": "mechanic-ice-turret-evolutions",
+    "name": "Ice Turret Evolutions",
+    "icon": "SkillBtn_Icon_Mechanic_FreezingTurret_Ev_5081",
+    "badge": "Rank 4",
+    "subtitle": "Mechanic · Evolution Unlock · Rank 4",
+    "summary": "Unlocks two final evolutions, available in form of the fifth rank upgrades. Point costs: 5. Requires: Ice Turret.",
+    "tags": [
+      "Mechanic",
+      "Evolution Unlock"
+    ],
+    "filterGroup": "Mechanic",
+    "sources": [
+      "Evolution Unlock"
+    ]
+  },
+  {
+    "slug": "medic-healing-badge",
+    "name": "Healing Badge",
+    "icon": "Badges_Medic_03_5219",
+    "badge": "Rank 4",
+    "subtitle": "Medic · Badge Unlock & Boost · Rank 4 · Max Lv.5",
+    "summary": "Point costs: 1 / 2 / 3 / 4 / 5.",
+    "tags": [
+      "Medic",
+      "Badge Unlock & Boost",
+      "Max Lv.5"
+    ],
+    "filterGroup": "Medic",
+    "sources": [
+      "Badge Unlock & Boost"
+    ]
+  },
+  {
+    "slug": "medic-medic-pyro-synergy",
+    "name": "Medic × Pyro Synergy",
+    "icon": "SkillBtn_Icon_Medic_SynergyPyro_4896",
+    "badge": "Rank 4",
+    "subtitle": "Medic · Squad Synergy · Rank 4",
+    "summary": "Resuscitation: Floods the screen with hellfire upon activation Point costs: 5.",
+    "tags": [
+      "Medic",
+      "Squad Synergy"
+    ],
+    "filterGroup": "Medic",
+    "sources": [
+      "Squad Synergy"
+    ]
+  },
+  {
+    "slug": "medic-resuscitation-evolutions",
+    "name": "Resuscitation Evolutions",
+    "icon": "SkillBtn_Icon_Medic_Resuscitation_Evo_5717",
+    "badge": "Rank 4",
+    "subtitle": "Medic · Evolution Unlock · Rank 4",
+    "summary": "Unlocks two final evolutions, available in form of the fifth rank upgrades. Point costs: 5. Requires: Resuscitation.",
+    "tags": [
+      "Medic",
+      "Evolution Unlock"
+    ],
+    "filterGroup": "Medic",
+    "sources": [
+      "Evolution Unlock"
+    ]
+  },
+  {
+    "slug": "medic-stimpack-evolutions",
+    "name": "Stimpack Evolutions",
+    "icon": "SkillBtn_Icon_Medic_Stimpack_Evo_4043",
+    "badge": "Rank 4",
+    "subtitle": "Medic · Evolution Unlock · Rank 4",
+    "summary": "Unlocks two final evolutions, available in form of the fifth rank upgrades. Point costs: 5. Requires: Stimpack.",
+    "tags": [
+      "Medic",
+      "Evolution Unlock"
+    ],
+    "filterGroup": "Medic",
+    "sources": [
+      "Evolution Unlock"
+    ]
+  },
+  {
+    "slug": "pyro-elemental-badge",
+    "name": "Elemental Badge",
+    "icon": "Badges_Pyro_03_4824",
+    "badge": "Rank 4",
+    "subtitle": "Pyro · Badge Unlock & Boost · Rank 4 · Max Lv.5",
+    "summary": "Point costs: 1 / 2 / 3 / 4 / 5.",
+    "tags": [
+      "Pyro",
+      "Badge Unlock & Boost",
+      "Max Lv.5"
+    ],
+    "filterGroup": "Pyro",
+    "sources": [
+      "Badge Unlock & Boost"
+    ]
+  },
+  {
+    "slug": "pyro-pyro-mechanic-synergy",
+    "name": "Pyro × Mechanic Synergy",
+    "icon": "SkillBtn_Icon_Pyro_SynergyMechanic_4325",
+    "badge": "Rank 4",
+    "subtitle": "Pyro · Squad Synergy · Rank 4",
+    "summary": "Makeshift Bomb: Launches spanners into random enemies on explosion Point costs: 5.",
+    "tags": [
+      "Pyro",
+      "Squad Synergy"
+    ],
+    "filterGroup": "Pyro",
+    "sources": [
+      "Squad Synergy"
+    ]
+  },
+  {
+    "slug": "pyro-fire-walk-evolutions",
+    "name": "Fire Walk Evolutions",
+    "icon": "SkillBtn_Icon_Pyro_FireTrail_Evo_3976",
+    "badge": "Rank 4",
+    "subtitle": "Pyro · Evolution Unlock · Rank 4",
+    "summary": "Unlocks two final evolutions, available in form of the fifth rank upgrades. Point costs: 5. Requires: Fire Walk.",
+    "tags": [
+      "Pyro",
+      "Evolution Unlock"
+    ],
+    "filterGroup": "Pyro",
+    "sources": [
+      "Evolution Unlock"
+    ]
+  },
+  {
+    "slug": "pyro-makeshift-bomb-evolutions",
+    "name": "Makeshift Bomb Evolutions",
+    "icon": "SkillBtn_Icon_Pyro_NailBomb_Evo_5261",
+    "badge": "Rank 4",
+    "subtitle": "Pyro · Evolution Unlock · Rank 4",
+    "summary": "Unlocks two final evolutions, available in form of the fifth rank upgrades. Point costs: 5. Requires: Makeshift Bomb.",
+    "tags": [
+      "Pyro",
+      "Evolution Unlock"
+    ],
+    "filterGroup": "Pyro",
+    "sources": [
+      "Evolution Unlock"
+    ]
+  },
+  {
+    "slug": "ranger-training-badge",
+    "name": "Training Badge",
+    "icon": "Badges_Ranger_03_4587",
+    "badge": "Rank 4",
+    "subtitle": "Ranger · Badge Unlock & Boost · Rank 4 · Max Lv.5",
+    "summary": "Point costs: 1 / 2 / 3 / 4 / 5.",
+    "tags": [
+      "Ranger",
+      "Badge Unlock & Boost",
+      "Max Lv.5"
+    ],
+    "filterGroup": "Ranger",
+    "sources": [
+      "Badge Unlock & Boost"
+    ]
+  },
+  {
+    "slug": "ranger-ranger-engineer-synergy",
+    "name": "Ranger × Engineer Synergy",
+    "icon": "SkillBtn_Icon_Ranger_SynergyEngineer_4290",
+    "badge": "Rank 4",
+    "subtitle": "Ranger · Squad Synergy · Rank 4",
+    "summary": "Incense: Enemies hit by each pulse have 20% chance to become Electrified Point costs: 5.",
+    "tags": [
+      "Ranger",
+      "Squad Synergy"
+    ],
+    "filterGroup": "Ranger",
+    "sources": [
+      "Squad Synergy"
+    ]
+  },
+  {
+    "slug": "ranger-unlock-incense-evolutions",
+    "name": "Unlock Incense Evolutions",
+    "icon": "SkillBtn_Icon_Ranger_GoodVibes_Evo_4598",
+    "badge": "Rank 4",
+    "subtitle": "Ranger · Evolution Unlock · Rank 4",
+    "summary": "Unlocks two final evolutions, available in form of the fifth rank upgrades. Point costs: 5. Requires: Incense.",
+    "tags": [
+      "Ranger",
+      "Evolution Unlock"
+    ],
+    "filterGroup": "Ranger",
+    "sources": [
+      "Evolution Unlock"
+    ]
+  },
+  {
+    "slug": "ranger-unlock-whistle-evolutions",
+    "name": "Unlock Whistle Evolutions",
+    "icon": "SkillBtn_Icon_Ranger_Whistle_Evo_4840",
+    "badge": "Rank 4",
+    "subtitle": "Ranger · Evolution Unlock · Rank 4",
+    "summary": "Unlocks two final evolutions, available in form of the fifth rank upgrades. Point costs: 5. Requires: Animal Whistle.",
+    "tags": [
+      "Ranger",
+      "Evolution Unlock"
+    ],
+    "filterGroup": "Ranger",
+    "sources": [
+      "Evolution Unlock"
+    ]
+  },
+  {
+    "slug": "swat-critical-badge",
+    "name": "Critical Badge",
+    "icon": "Badges_SWAT_03_5587",
+    "badge": "Rank 4",
+    "subtitle": "SWAT · Badge Unlock & Boost · Rank 4 · Max Lv.5",
+    "summary": "Point costs: 1 / 2 / 3 / 4 / 5.",
+    "tags": [
+      "SWAT",
+      "Badge Unlock & Boost",
+      "Max Lv.5"
+    ],
+    "filterGroup": "SWAT",
+    "sources": [
+      "Badge Unlock & Boost"
+    ]
+  },
+  {
+    "slug": "swat-swat-ghost-synergy",
+    "name": "SWAT × Ghost Synergy",
+    "icon": "SkillBtn_Icon_SWAT_SynergyGhost_4472",
+    "badge": "Rank 4",
+    "subtitle": "SWAT · Squad Synergy · Rank 4",
+    "summary": "Dodge Chance stat is doubled against enemy projectiles Point costs: 5.",
+    "tags": [
+      "SWAT",
+      "Squad Synergy"
+    ],
+    "filterGroup": "SWAT",
+    "sources": [
+      "Squad Synergy"
+    ]
+  },
+  {
+    "slug": "swat-ricochet-evolutions",
+    "name": "Ricochet Evolutions",
+    "icon": "SkillBtn_Icon_SWAT_Ricochet_Infinite_3996",
+    "badge": "Rank 4",
+    "subtitle": "SWAT · Evolution Unlock · Rank 4",
+    "summary": "Unlocks two final evolutions, available in form of the fifth rank upgrades. Point costs: 5. Requires: Ricochet.",
+    "tags": [
+      "SWAT",
+      "Evolution Unlock"
+    ],
+    "filterGroup": "SWAT",
+    "sources": [
+      "Evolution Unlock"
+    ]
+  },
+  {
+    "slug": "swat-automatic-turret-evolutions",
+    "name": "Automatic Turret Evolutions",
+    "icon": "SkillBtn_Icon_SWAT_Turret_Triplet_5892",
+    "badge": "Rank 4",
+    "subtitle": "SWAT · Evolution Unlock · Rank 4",
+    "summary": "Unlocks two final evolutions, available in form of the fifth rank upgrades. Point costs: 5. Requires: Automatic Turret.",
+    "tags": [
+      "SWAT",
+      "Evolution Unlock"
+    ],
+    "filterGroup": "SWAT",
+    "sources": [
+      "Evolution Unlock"
+    ]
+  },
+  {
+    "slug": "tank-power-badge",
+    "name": "Power Badge",
+    "icon": "Badges_Tank_02_5799",
+    "badge": "Rank 4",
+    "subtitle": "Tank · Badge Unlock & Boost · Rank 4 · Max Lv.5",
+    "summary": "Point costs: 1 / 2 / 3 / 4 / 5.",
+    "tags": [
+      "Tank",
+      "Badge Unlock & Boost",
+      "Max Lv.5"
+    ],
+    "filterGroup": "Tank",
+    "sources": [
+      "Badge Unlock & Boost"
+    ]
+  },
+  {
+    "slug": "tank-tank-engineer-synergy",
+    "name": "Tank × Engineer Synergy",
+    "icon": "SkillBtn_Icon_Tank_SynergyEngineer_5024",
+    "badge": "Rank 4",
+    "subtitle": "Tank · Squad Synergy · Rank 4",
+    "summary": "Enemies you come into contact with become Electrified Point costs: 5.",
+    "tags": [
+      "Tank",
+      "Squad Synergy"
+    ],
+    "filterGroup": "Tank",
+    "sources": [
+      "Squad Synergy"
+    ]
+  },
+  {
+    "slug": "tank-fury-unleashed-evolutions",
+    "name": "Fury Unleashed Evolutions",
+    "icon": "SkillBtn_Icon_Tank_Berserker_Evo_5255",
+    "badge": "Rank 4",
+    "subtitle": "Tank · Evolution Unlock · Rank 4",
+    "summary": "Unlocks two final evolutions, available in form of the fifth rank upgrades. Point costs: 5. Requires: Fury Unleashed.",
+    "tags": [
+      "Tank",
+      "Evolution Unlock"
+    ],
+    "filterGroup": "Tank",
+    "sources": [
+      "Evolution Unlock"
+    ]
+  },
+  {
+    "slug": "tank-bombing-strike-evolutions",
+    "name": "Bombing Strike Evolutions",
+    "icon": "SkillBtn_Icon_Tank_BombingStrike_Evo_3961",
+    "badge": "Rank 4",
+    "subtitle": "Tank · Evolution Unlock · Rank 4",
+    "summary": "Unlocks two final evolutions, available in form of the fifth rank upgrades. Point costs: 5. Requires: Bombing Strike.",
+    "tags": [
+      "Tank",
+      "Evolution Unlock"
+    ],
+    "filterGroup": "Tank",
+    "sources": [
+      "Evolution Unlock"
+    ]
+  },
+  {
+    "slug": "team-tree-badge-slot-2",
+    "name": "Badge Slot",
+    "icon": "SkillBtn_Icon_Team_BadgeSlot_5687",
+    "badge": "Rank 4",
+    "subtitle": "Team Tree · Badge Slot · Rank 4",
+    "summary": "Increases the maximum number of badges you can pick before starting a run Point costs: 0.",
+    "tags": [
+      "Team Tree",
+      "Badge Slot"
+    ],
+    "filterGroup": "Team Tree",
+    "sources": [
+      "Badge Slot"
+    ]
+  },
+  {
+    "slug": "team-tree-ability-area",
+    "name": "Ability Area",
+    "icon": "SkillBtn_Icon_Team_AbilityArea_5118",
+    "badge": "Rank 4",
+    "subtitle": "Team Tree · Team Stat · Rank 4 · Max Lv.5",
+    "summary": "Increases range and/or size of abilities that scale with this stat Point costs: 1 / 2 / 3 / 4 / 5.",
+    "tags": [
+      "Team Tree",
+      "Team Stat",
+      "Max Lv.5"
+    ],
+    "filterGroup": "Team Tree",
+    "sources": [
+      "Team Stat"
+    ]
+  },
+  {
+    "slug": "team-tree-ability-critical-damage",
+    "name": "Ability Critical Damage",
+    "icon": "SkillBtn_Icon_Team_AbilityCritDamage_4169",
+    "badge": "Rank 4",
+    "subtitle": "Team Tree · Team Stat · Rank 4 · Max Lv.5",
+    "summary": "Increases damage of critical hits made with abilities Point costs: 1 / 2 / 3 / 4 / 5.",
+    "tags": [
+      "Team Tree",
+      "Team Stat",
+      "Max Lv.5"
+    ],
+    "filterGroup": "Team Tree",
+    "sources": [
+      "Team Stat"
+    ]
+  },
+  {
+    "slug": "team-tree-ability-damage-2",
+    "name": "Ability Damage",
+    "icon": "SkillBtn_Icon_Team_AbilityDamage_4999",
+    "badge": "Rank 4",
+    "subtitle": "Team Tree · Team Stat · Rank 4 · Max Lv.5",
+    "summary": "Increases the damage of the offensive abilities Point costs: 1 / 2 / 3 / 4 / 5.",
+    "tags": [
+      "Team Tree",
+      "Team Stat",
+      "Max Lv.5"
+    ],
+    "filterGroup": "Team Tree",
+    "sources": [
+      "Team Stat"
+    ]
+  },
+  {
+    "slug": "team-tree-damage-against-bosses",
+    "name": "Damage Against Bosses",
+    "icon": "SkillBtn_Icon_Team_DamagevsBosses_5251",
+    "badge": "Rank 4",
+    "subtitle": "Team Tree · Team Stat · Rank 4 · Max Lv.5",
+    "summary": "Increases damage against Boss type enemies Point costs: 1 / 2 / 3 / 4 / 5.",
+    "tags": [
+      "Team Tree",
+      "Team Stat",
+      "Max Lv.5"
+    ],
+    "filterGroup": "Team Tree",
+    "sources": [
+      "Team Stat"
+    ]
+  },
+  {
+    "slug": "team-tree-health-regeneration-2",
+    "name": "Health Regeneration",
+    "icon": "SkillBtn_Icon_Team_HPRegen_5057",
+    "badge": "Rank 4",
+    "subtitle": "Team Tree · Team Stat · Rank 4 · Max Lv.5",
+    "summary": "Grants or increases the passive HP regeneration per second Point costs: 1 / 2 / 3 / 4 / 5.",
+    "tags": [
+      "Team Tree",
+      "Team Stat",
+      "Max Lv.5"
+    ],
+    "filterGroup": "Team Tree",
+    "sources": [
+      "Team Stat"
+    ]
+  },
+  {
+    "slug": "team-tree-immunity-after-hit",
+    "name": "Immunity After Hit",
+    "icon": "SkillBtn_Icon_Team_ImmunityAfterHit_4326",
+    "badge": "Rank 4",
+    "subtitle": "Team Tree · Team Stat · Rank 4 · Max Lv.5",
+    "summary": "Increases the invincibility time during which you cannot take damage after being hit Point costs: 1 / 2 / 3 / 4 / 5.",
+    "tags": [
+      "Team Tree",
+      "Team Stat",
+      "Max Lv.5"
+    ],
+    "filterGroup": "Team Tree",
+    "sources": [
+      "Team Stat"
+    ]
+  },
+  {
+    "slug": "team-tree-movement-speed-2",
+    "name": "Movement Speed",
+    "icon": "SkillBtn_Icon_Team_MovementSpeed_4156",
+    "badge": "Rank 4",
+    "subtitle": "Team Tree · Team Stat · Rank 4 · Max Lv.3",
+    "summary": "Increases maximum speed with which player-controlled characters can move across terrain Point costs: 1 / 2 / 3.",
+    "tags": [
+      "Team Tree",
+      "Team Stat",
+      "Max Lv.3"
+    ],
+    "filterGroup": "Team Tree",
+    "sources": [
+      "Team Stat"
+    ]
+  },
+  {
+    "slug": "team-tree-weapon-critical-damage",
+    "name": "Weapon Critical Damage",
+    "icon": "SkillBtn_Icon_Team_WeaponCritDamage_5815",
+    "badge": "Rank 4",
+    "subtitle": "Team Tree · Team Stat · Rank 4 · Max Lv.5",
+    "summary": "Increases damage of critical hits made with weapons Point costs: 1 / 2 / 3 / 4 / 5.",
+    "tags": [
+      "Team Tree",
+      "Team Stat",
+      "Max Lv.5"
+    ],
+    "filterGroup": "Team Tree",
+    "sources": [
+      "Team Stat"
+    ]
+  },
+  {
+    "slug": "team-tree-weapon-damage-2",
+    "name": "Weapon Damage",
+    "icon": "SkillBtn_Icon_Team_WeaponDamage_4234",
+    "badge": "Rank 4",
+    "subtitle": "Team Tree · Team Stat · Rank 4 · Max Lv.5",
+    "summary": "Increases the damage of the weapons Point costs: 1 / 2 / 3 / 4 / 5.",
+    "tags": [
+      "Team Tree",
+      "Team Stat",
+      "Max Lv.5"
+    ],
+    "filterGroup": "Team Tree",
+    "sources": [
+      "Team Stat"
+    ]
+  },
+  {
+    "slug": "team-tree-research-pod-events",
+    "name": "Research Pod Events",
+    "icon": "SkillBtn_Icon_Team_Unlock_HashtagEvent_5648",
+    "badge": "Rank 4",
+    "subtitle": "Team Tree · Mechanic Unlock · Rank 4",
+    "summary": "Enables the spawn of Research Pod events.\n\nThese events further increase the number of damage type tag points that can be acquired during a run. Point costs: 5.",
+    "tags": [
+      "Team Tree",
+      "Mechanic Unlock"
+    ],
+    "filterGroup": "Team Tree",
+    "sources": [
+      "Mechanic Unlock"
+    ]
+  },
+  {
+    "slug": "team-tree-item-pool-customization",
+    "name": "Item Pool Customization",
+    "icon": "SkillBtn_Icon_Team_Unlock_ItemPool_4163",
+    "badge": "Rank 4",
+    "subtitle": "Team Tree · Mechanic Unlock · Rank 4",
+    "summary": "Permanently unlocks a main menu function, that allows you to disable any number of items from the Item Chests, as long as you don't drop below a certain threshold Point costs: 0.",
+    "tags": [
+      "Team Tree",
+      "Mechanic Unlock"
+    ],
+    "filterGroup": "Team Tree",
+    "sources": [
+      "Mechanic Unlock"
+    ]
+  },
+  {
+    "slug": "engineer-engineer-tank-synergy",
+    "name": "Engineer × Tank Synergy",
+    "icon": "SkillBtn_Icon_Engineer_SynergyTank_5641",
+    "badge": "Rank 5",
+    "subtitle": "Engineer · Squad Synergy · Rank 5",
+    "summary": "EMP Grenade: Fires shotgun pellet in random directions on explosion Point costs: 5.",
+    "tags": [
+      "Engineer",
+      "Squad Synergy"
+    ],
+    "filterGroup": "Engineer",
+    "sources": [
+      "Squad Synergy"
+    ]
+  },
+  {
+    "slug": "engineer-closed-circuit",
+    "name": "Closed Circuit",
+    "icon": "SkillBtn_Icon_Engineer_ClosedCircuit_5757",
+    "badge": "Rank 5",
+    "subtitle": "Engineer · Class Keystone · Rank 5 · Max Lv.3",
+    "summary": "When Engineer Electrifies an enemy, reduce the active cooldown of Engineer's random ability by {value}s (1s cooldown) Point costs: 1 / 3 / 5.",
+    "tags": [
+      "Engineer",
+      "Class Keystone",
+      "Max Lv.3"
+    ],
+    "filterGroup": "Engineer",
+    "sources": [
+      "Class Keystone"
+    ]
+  },
+  {
+    "slug": "engineer-high-voltage",
+    "name": "High Voltage",
+    "icon": "SkillBtn_Icon_Engineer_HighVoltage_3972",
+    "badge": "Rank 5",
+    "subtitle": "Engineer · Class Stat · Rank 5 · Max Lv.3",
+    "summary": "+{value}% Engineer's Ability Duration Point costs: 1 / 3 / 5.",
+    "tags": [
+      "Engineer",
+      "Class Stat",
+      "Max Lv.3"
+    ],
+    "filterGroup": "Engineer",
+    "sources": [
+      "Class Stat"
+    ]
+  },
+  {
+    "slug": "engineer-turret-expertise",
+    "name": "Turret Expertise",
+    "icon": "SkillBtn_Icon_Engineer_TurretExpertise_5851",
+    "badge": "Rank 5",
+    "subtitle": "Engineer · Tag Boost · Rank 5 · Max Lv.3",
+    "summary": "While Engineer is on the team, turret abilities have +{value}% Ability Damage & Area Point costs: 1 / 3 / 5.",
+    "tags": [
+      "Engineer",
+      "Tag Boost",
+      "Max Lv.3"
+    ],
+    "filterGroup": "Engineer",
+    "sources": [
+      "Tag Boost"
+    ]
+  },
+  {
+    "slug": "ghost-ghost-swat-synergy",
+    "name": "Ghost × SWAT Synergy",
+    "icon": "SkillBtn_Icon_Ghost_SynergySWAT_4937",
+    "badge": "Rank 5",
+    "subtitle": "Ghost · Squad Synergy · Rank 5",
+    "summary": "Holo-Bait: Each Hologram throws a grenade before disappearing Point costs: 5.",
+    "tags": [
+      "Ghost",
+      "Squad Synergy"
+    ],
+    "filterGroup": "Ghost",
+    "sources": [
+      "Squad Synergy"
+    ]
+  },
+  {
+    "slug": "ghost-afterimage",
+    "name": "Afterimage",
+    "icon": "SkillBtn_Icon_Ghost_Afterimage_6007",
+    "badge": "Rank 5",
+    "subtitle": "Ghost · Class Keystone · Rank 5 · Max Lv.3",
+    "summary": "Ghost's weapon attacks have a {value}% chance to strike twice Point costs: 1 / 3 / 5.",
+    "tags": [
+      "Ghost",
+      "Class Keystone",
+      "Max Lv.3"
+    ],
+    "filterGroup": "Ghost",
+    "sources": [
+      "Class Keystone"
+    ]
+  },
+  {
+    "slug": "ghost-flow-state",
+    "name": "Flow State",
+    "icon": "SkillBtn_Icon_Ghost_FlowState_5234",
+    "badge": "Rank 5",
+    "subtitle": "Ghost · Class Stat · Rank 5 · Max Lv.3",
+    "summary": "+{value}% Ghost's Weapon Cooldown Reduction Point costs: 1 / 3 / 5.",
+    "tags": [
+      "Ghost",
+      "Class Stat",
+      "Max Lv.3"
+    ],
+    "filterGroup": "Ghost",
+    "sources": [
+      "Class Stat"
+    ]
+  },
+  {
+    "slug": "ghost-on-blade-s-edge",
+    "name": "On Blade's Edge",
+    "icon": "SkillBtn_Icon_Ghost_OnBladesEdge_4075",
+    "badge": "Rank 5",
+    "subtitle": "Ghost · Class Stat · Rank 5 · Max Lv.3",
+    "summary": "While Ghost is on the team, Dodge Chance is increased by +{value}% Point costs: 1 / 3 / 5.",
+    "tags": [
+      "Ghost",
+      "Class Stat",
+      "Max Lv.3"
+    ],
+    "filterGroup": "Ghost",
+    "sources": [
+      "Class Stat"
+    ]
+  },
+  {
+    "slug": "huntress-huntress-medic-synergy",
+    "name": "Huntress × Medic Synergy",
+    "icon": "SkillBtn_Icon_Huntress_SynergyMedic_5671",
+    "badge": "Rank 5",
+    "subtitle": "Huntress · Squad Synergy · Rank 5",
+    "summary": "Arrow Rain: Has a chance to spawn toxic fumes where it lands Point costs: 5.",
+    "tags": [
+      "Huntress",
+      "Squad Synergy"
+    ],
+    "filterGroup": "Huntress",
+    "sources": [
+      "Squad Synergy"
+    ]
+  },
+  {
+    "slug": "huntress-keen-eye",
+    "name": "Keen Eye",
+    "icon": "SkillBtn_Icon_Huntress_KeenEye_4917",
+    "badge": "Rank 5",
+    "subtitle": "Huntress · Class Stat · Rank 5 · Max Lv.3",
+    "summary": "+{value}% Huntress's Weapon Critical Damage Point costs: 1 / 3 / 5.",
+    "tags": [
+      "Huntress",
+      "Class Stat",
+      "Max Lv.3"
+    ],
+    "filterGroup": "Huntress",
+    "sources": [
+      "Class Stat"
+    ]
+  },
+  {
+    "slug": "huntress-predator-s-rhythm",
+    "name": "Predator's Rhythm",
+    "icon": "SkillBtn_Icon_Huntress_PredatorsRhythm_4435",
+    "badge": "Rank 5",
+    "subtitle": "Huntress · Class Keystone · Rank 5 · Max Lv.3",
+    "summary": "All of Huntress's non-critical weapon attacks grants her a +{value}% Critical Damage, up to +50%. Landing a weapon critical hit resets this bonus Point costs: 1 / 3 / 5.",
+    "tags": [
+      "Huntress",
+      "Class Keystone",
+      "Max Lv.3"
+    ],
+    "filterGroup": "Huntress",
+    "sources": [
+      "Class Keystone"
+    ]
+  },
+  {
+    "slug": "huntress-trap-expertise",
+    "name": "Trap Expertise",
+    "icon": "SkillBtn_Icon_Huntress_TrapExpertise_4565",
+    "badge": "Rank 5",
+    "subtitle": "Huntress · Tag Boost · Rank 5 · Max Lv.3",
+    "summary": "While Huntress is on the team, taunting abilities gain +{value}% Ability Damage and Critical Chance Point costs: 1 / 3 / 5.",
+    "tags": [
+      "Huntress",
+      "Tag Boost",
+      "Max Lv.3"
+    ],
+    "filterGroup": "Huntress",
+    "sources": [
+      "Tag Boost"
+    ]
+  },
+  {
+    "slug": "mechanic-mechanic-pyro-synergy",
+    "name": "Mechanic × Pyro Synergy",
+    "icon": "SkillBtn_Icon_Mechanic_SynergyPyro_5948",
+    "badge": "Rank 5",
+    "subtitle": "Mechanic · Squad Synergy · Rank 5",
+    "summary": "Remote Control Car: Leaves a trail of fire as it travels Point costs: 5.",
+    "tags": [
+      "Mechanic",
+      "Squad Synergy"
+    ],
+    "filterGroup": "Mechanic",
+    "sources": [
+      "Squad Synergy"
+    ]
+  },
+  {
+    "slug": "mechanic-cold-chain",
+    "name": "Cold Chain",
+    "icon": "SkillBtn_Icon_Mechanic_ColdChain_4738",
+    "badge": "Rank 5",
+    "subtitle": "Mechanic · Tag Boost · Rank 5 · Max Lv.3",
+    "summary": "While Mechanic is on the team, all non-turret deployables gain +{value}% Ability Duration and Area. Point costs: 1 / 3 / 5.",
+    "tags": [
+      "Mechanic",
+      "Tag Boost",
+      "Max Lv.3"
+    ],
+    "filterGroup": "Mechanic",
+    "sources": [
+      "Tag Boost"
+    ]
+  },
+  {
+    "slug": "mechanic-fine-tuning",
+    "name": "Fine Tuning",
+    "icon": "SkillBtn_Icon_Mechanic_FineTuning_6051",
+    "badge": "Rank 5",
+    "subtitle": "Mechanic · Class Stat · Rank 5 · Max Lv.3",
+    "summary": "+{value}% Mechanic's Ability Area. Point costs: 1 / 3 / 5.",
+    "tags": [
+      "Mechanic",
+      "Class Stat",
+      "Max Lv.3"
+    ],
+    "filterGroup": "Mechanic",
+    "sources": [
+      "Class Stat"
+    ]
+  },
+  {
+    "slug": "mechanic-magnetic-salvage",
+    "name": "Magnetic Salvage",
+    "icon": "SkillBtn_Icon_Mechanic_MagneticSalvage_3991",
+    "badge": "Rank 5",
+    "subtitle": "Mechanic · Class Keystone · Rank 5 · Max Lv.3",
+    "summary": "Collecting a Magnet power-up grants Mechanic +100% Cooldown Reduction for {value}s. Point costs: 1 / 3 / 5.",
+    "tags": [
+      "Mechanic",
+      "Class Keystone",
+      "Max Lv.3"
+    ],
+    "filterGroup": "Mechanic",
+    "sources": [
+      "Class Keystone"
+    ]
+  },
+  {
+    "slug": "medic-medic-huntress-synergy",
+    "name": "Medic × Huntress Synergy",
+    "icon": "SkillBtn_Icon_Medic_SynergyHuntress_5054",
+    "badge": "Rank 5",
+    "subtitle": "Medic · Squad Synergy · Rank 5",
+    "summary": "Defeating an Elite or Boss restores 50 HP Point costs: 5.",
+    "tags": [
+      "Medic",
+      "Squad Synergy"
+    ],
+    "filterGroup": "Medic",
+    "sources": [
+      "Squad Synergy"
+    ]
+  },
+  {
+    "slug": "medic-clinical-practice",
+    "name": "Clinical Practice",
+    "icon": "SkillBtn_Icon_Medic_ClinicalPractice_5220",
+    "badge": "Rank 5",
+    "subtitle": "Medic · Class Stat · Rank 5 · Max Lv.3",
+    "summary": "While Medic is on the team, Healing Bonuses are increased by +{value}% Point costs: 1 / 3 / 5.",
+    "tags": [
+      "Medic",
+      "Class Stat",
+      "Max Lv.3"
+    ],
+    "filterGroup": "Medic",
+    "sources": [
+      "Class Stat"
+    ]
+  },
+  {
+    "slug": "medic-code-blue",
+    "name": "Code Blue",
+    "icon": "SkillBtn_Icon_Medic_CodeBlue_5208",
+    "badge": "Rank 5",
+    "subtitle": "Medic · Class Stat · Rank 5 · Max Lv.3",
+    "summary": "+{value}% Medic's Ability Cooldown Reduction Point costs: 1 / 3 / 5.",
+    "tags": [
+      "Medic",
+      "Class Stat",
+      "Max Lv.3"
+    ],
+    "filterGroup": "Medic",
+    "sources": [
+      "Class Stat"
+    ]
+  },
+  {
+    "slug": "medic-emergency-protocol",
+    "name": "Emergency Protocol",
+    "icon": "SkillBtn_Icon_Medic_EmergencyProtocol_5663",
+    "badge": "Rank 5",
+    "subtitle": "Medic · Class Keystone · Rank 5 · Max Lv.3",
+    "summary": "Each time Medic applies a status effect to an enemy, restore {value} HP (1s cooldown) Point costs: 1 / 3 / 5.",
+    "tags": [
+      "Medic",
+      "Class Keystone",
+      "Max Lv.3"
+    ],
+    "filterGroup": "Medic",
+    "sources": [
+      "Class Keystone"
+    ]
+  },
+  {
+    "slug": "pyro-pyro-medic-synergy",
+    "name": "Pyro × Medic Synergy",
+    "icon": "SkillBtn_Icon_Pyro_SynergyMedic_4300",
+    "badge": "Rank 5",
+    "subtitle": "Pyro · Squad Synergy · Rank 5",
+    "summary": "Collecting a Healthpak applies Burn to nearby enemies Point costs: 5.",
+    "tags": [
+      "Pyro",
+      "Squad Synergy"
+    ],
+    "filterGroup": "Pyro",
+    "sources": [
+      "Squad Synergy"
+    ]
+  },
+  {
+    "slug": "pyro-backdraft",
+    "name": "Backdraft",
+    "icon": "SkillBtn_Icon_Pyro_Backdraft_4147",
+    "badge": "Rank 5",
+    "subtitle": "Pyro · Class Keystone · Rank 5 · Max Lv.3",
+    "summary": "For each enemy with active Burn status, Pyro gains +{value}% Weapon Damage Point costs: 1 / 3 / 5.",
+    "tags": [
+      "Pyro",
+      "Class Keystone",
+      "Max Lv.3"
+    ],
+    "filterGroup": "Pyro",
+    "sources": [
+      "Class Keystone"
+    ]
+  },
+  {
+    "slug": "pyro-expanded-combustion",
+    "name": "Expanded Combustion",
+    "icon": "SkillBtn_Icon_Pyro_ExpandedCombustion_4610",
+    "badge": "Rank 5",
+    "subtitle": "Pyro · Class Stat · Rank 5 · Max Lv.3",
+    "summary": "+{value}% Pyro's Ability Damage Point costs: 1 / 3 / 5.",
+    "tags": [
+      "Pyro",
+      "Class Stat",
+      "Max Lv.3"
+    ],
+    "filterGroup": "Pyro",
+    "sources": [
+      "Class Stat"
+    ]
+  },
+  {
+    "slug": "pyro-heat-overflow",
+    "name": "Heat Overflow",
+    "icon": "SkillBtn_Icon_Pyro_HeatOverflow_4872",
+    "badge": "Rank 5",
+    "subtitle": "Pyro · Class Stat · Rank 5 · Max Lv.3",
+    "summary": "While Pyro is on the team, Max HP is increased by +{value} Point costs: 1 / 3 / 5.",
+    "tags": [
+      "Pyro",
+      "Class Stat",
+      "Max Lv.3"
+    ],
+    "filterGroup": "Pyro",
+    "sources": [
+      "Class Stat"
+    ]
+  },
+  {
+    "slug": "ranger-ranger-huntress-synergy",
+    "name": "Ranger × Huntress Synergy",
+    "icon": "SkillBtn_Icon_Ranger_SynergyHuntress_4983",
+    "badge": "Rank 5",
+    "subtitle": "Ranger · Squad Synergy · Rank 5",
+    "summary": "Marked status duration is increased by 3s Point costs: 5.",
+    "tags": [
+      "Ranger",
+      "Squad Synergy"
+    ],
+    "filterGroup": "Ranger",
+    "sources": [
+      "Squad Synergy"
+    ]
+  },
+  {
+    "slug": "ranger-pack-tactics",
+    "name": "Pack Tactics",
+    "icon": "SkillBtn_Icon_Ranger_PackTactics_5533",
+    "badge": "Rank 5",
+    "subtitle": "Ranger · Class Stat · Rank 5 · Max Lv.3",
+    "summary": "While Ranger is on the team, Luck is increased by +{value}. Point costs: 1 / 3 / 5.",
+    "tags": [
+      "Ranger",
+      "Class Stat",
+      "Max Lv.3"
+    ],
+    "filterGroup": "Ranger",
+    "sources": [
+      "Class Stat"
+    ]
+  },
+  {
+    "slug": "ranger-seasoned-tracker",
+    "name": "Seasoned Tracker",
+    "icon": "SkillBtn_Icon_Ranger_SeasonedTracker_5714",
+    "badge": "Rank 5",
+    "subtitle": "Ranger · Class Stat · Rank 5 · Max Lv.3",
+    "summary": "+{value}% Ranger Ability Damage. Point costs: 1 / 3 / 5.",
+    "tags": [
+      "Ranger",
+      "Class Stat",
+      "Max Lv.3"
+    ],
+    "filterGroup": "Ranger",
+    "sources": [
+      "Class Stat"
+    ]
+  },
+  {
+    "slug": "ranger-trophy-hunter",
+    "name": "Trophy Hunter",
+    "icon": "SkillBtn_Icon_Ranger_TrophyHunter_4972",
+    "badge": "Rank 5",
+    "subtitle": "Ranger · Class Keystone · Rank 5 · Max Lv.3",
+    "summary": "Ranger's Weapon Damage is increased by +2% for each Marked enemy, up to +{value}%. Point costs: 1 / 3 / 5.",
+    "tags": [
+      "Ranger",
+      "Class Keystone",
+      "Max Lv.3"
+    ],
+    "filterGroup": "Ranger",
+    "sources": [
+      "Class Keystone"
+    ]
+  },
+  {
+    "slug": "swat-swat-tank-synergy",
+    "name": "SWAT × Tank Synergy",
+    "icon": "SkillBtn_Icon_SWAT_SynergyTank_5636",
+    "badge": "Rank 5",
+    "subtitle": "SWAT · Squad Synergy · Rank 5",
+    "summary": "Automatic Turret: has a 10% chance to fire a shotgun slug instead of a normal bullet Point costs: 5.",
+    "tags": [
+      "SWAT",
+      "Squad Synergy"
+    ],
+    "filterGroup": "SWAT",
+    "sources": [
+      "Squad Synergy"
+    ]
+  },
+  {
+    "slug": "swat-ballistic-doctrine",
+    "name": "Ballistic Doctrine",
+    "icon": "SkillBtn_Icon_SWAT_BallisticDoctrine_4197",
+    "badge": "Rank 5",
+    "subtitle": "SWAT · Class Stat · Rank 5 · Max Lv.3",
+    "summary": "+{value}% SWAT's Weapon Damage. Point costs: 1 / 3 / 5.",
+    "tags": [
+      "SWAT",
+      "Class Stat",
+      "Max Lv.3"
+    ],
+    "filterGroup": "SWAT",
+    "sources": [
+      "Class Stat"
+    ]
+  },
+  {
+    "slug": "swat-combat-drill",
+    "name": "Combat Drill",
+    "icon": "SkillBtn_Icon_SWAT_CombatDrill_4850",
+    "badge": "Rank 5",
+    "subtitle": "SWAT · Class Keystone · Rank 5 · Max Lv.3",
+    "summary": "After reloading, SWAT gains +{value}% Weapon Damage and Attack Speed for 2s (6s cooldown) Point costs: 1 / 3 / 5.",
+    "tags": [
+      "SWAT",
+      "Class Keystone",
+      "Max Lv.3"
+    ],
+    "filterGroup": "SWAT",
+    "sources": [
+      "Class Keystone"
+    ]
+  },
+  {
+    "slug": "swat-grenade-expertise",
+    "name": "Grenade Expertise",
+    "icon": "SkillBtn_Icon_SWAT_GrenadeExpertise_4188",
+    "badge": "Rank 5",
+    "subtitle": "SWAT · Tag Boost · Rank 5 · Max Lv.3",
+    "summary": "While SWAT is on the team, all grenade-related attacks deal +{value}% damage Point costs: 1 / 3 / 5.",
+    "tags": [
+      "SWAT",
+      "Tag Boost",
+      "Max Lv.3"
+    ],
+    "filterGroup": "SWAT",
+    "sources": [
+      "Tag Boost"
+    ]
+  },
+  {
+    "slug": "tank-tank-swat-synergy",
+    "name": "Tank × SWAT Synergy",
+    "icon": "SkillBtn_Icon_Tank_SynergySWAT_4164",
+    "badge": "Rank 5",
+    "subtitle": "Tank · Squad Synergy · Rank 5",
+    "summary": "Bombing Strike: Bomb explosions can spawn grenades Point costs: 5.",
+    "tags": [
+      "Tank",
+      "Squad Synergy"
+    ],
+    "filterGroup": "Tank",
+    "sources": [
+      "Squad Synergy"
+    ]
+  },
+  {
+    "slug": "tank-best-defense-is-offense",
+    "name": "Best Defense Is Offense",
+    "icon": "SkillBtn_Icon_Tank_BestDefense_4792",
+    "badge": "Rank 5",
+    "subtitle": "Tank · Class Keystone · Rank 5 · Max Lv.3",
+    "summary": "When Armor is {value} or higher, Tank gains +20% Damage Point costs: 1 / 3 / 5.",
+    "tags": [
+      "Tank",
+      "Class Keystone",
+      "Max Lv.3"
+    ],
+    "filterGroup": "Tank",
+    "sources": [
+      "Class Keystone"
+    ]
+  },
+  {
+    "slug": "tank-reinforced-frame",
+    "name": "Reinforced Frame",
+    "icon": "SkillBtn_Icon_Tank_ReinforcedFrame_5626",
+    "badge": "Rank 5",
+    "subtitle": "Tank · Class Stat · Rank 5 · Max Lv.3",
+    "summary": "While Tank is on the team, Armor is increased by {value} Point costs: 1 / 3 / 5.",
+    "tags": [
+      "Tank",
+      "Class Stat",
+      "Max Lv.3"
+    ],
+    "filterGroup": "Tank",
+    "sources": [
+      "Class Stat"
+    ]
+  },
+  {
+    "slug": "tank-sweeping-strike",
+    "name": "Sweeping Strike",
+    "icon": "SkillBtn_Icon_Tank_SweepingStrike_4991",
+    "badge": "Rank 5",
+    "subtitle": "Tank · Class Stat · Rank 5 · Max Lv.3",
+    "summary": "+{value}% Tank's Weapon Attack Speed Point costs: 1 / 3 / 5.",
+    "tags": [
+      "Tank",
+      "Class Stat",
+      "Max Lv.3"
+    ],
+    "filterGroup": "Tank",
+    "sources": [
+      "Class Stat"
+    ]
+  }
+]

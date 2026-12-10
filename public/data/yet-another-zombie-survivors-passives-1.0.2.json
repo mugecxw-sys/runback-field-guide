@@ -1,0 +1,306 @@
+[
+  {
+    "slug": "chem-light-battery",
+    "name": "Chem-Light Battery",
+    "icon": "GenericStatBoost_Icon_AbilityCooldown_4030",
+    "badge": "Military Training",
+    "subtitle": "Ability cooldown reduction",
+    "summary": "Common: Ability cooldown reduction +10% | Rare: Ability cooldown reduction +25% | Legendary: Ability cooldown reduction +50%",
+    "tags": [
+      "Military Training",
+      "Ability cooldown reduction"
+    ],
+    "filterGroup": "Military Training",
+    "sources": [
+      "Ability cooldown reduction"
+    ]
+  },
+  {
+    "slug": "uav-system",
+    "name": "UAV System",
+    "icon": "GenericStatBoost_Icon_AbilityCritChance_4757",
+    "badge": "Military Training",
+    "subtitle": "Ability critical chance",
+    "summary": "Common: Ability critical chance +10% | Rare: Ability critical chance +25% | Legendary: Ability critical chance +50%",
+    "tags": [
+      "Military Training",
+      "Ability critical chance"
+    ],
+    "filterGroup": "Military Training",
+    "sources": [
+      "Ability critical chance"
+    ]
+  },
+  {
+    "slug": "siege-engines",
+    "name": "Siege Engines",
+    "icon": "GenericStatBoost_Icon_AbilityCritDamage_4652",
+    "badge": "Military Training",
+    "subtitle": "Ability critical damage",
+    "summary": "Common: Ability critical damage +30% | Rare: Ability critical damage +60% | Legendary: Ability critical damage +100%",
+    "tags": [
+      "Military Training",
+      "Ability critical damage"
+    ],
+    "filterGroup": "Military Training",
+    "sources": [
+      "Ability critical damage"
+    ]
+  },
+  {
+    "slug": "master-blaster",
+    "name": "Master Blaster",
+    "icon": "GenericStatBoost_Icon_AbilityDamage_5979",
+    "badge": "Military Training",
+    "subtitle": "Ability damage",
+    "summary": "Common: Ability damage +10% | Rare: Ability damage +20% | Legendary: Ability damage +40%",
+    "tags": [
+      "Military Training",
+      "Ability damage"
+    ],
+    "filterGroup": "Military Training",
+    "sources": [
+      "Ability damage"
+    ]
+  },
+  {
+    "slug": "energy-awareness",
+    "name": "Energy Awareness",
+    "icon": "GenericStatBoost_Icon_AbilityTimeUp_5205",
+    "badge": "Military Training",
+    "subtitle": "Ability duration",
+    "summary": "Common: Ability duration +10% | Rare: Ability duration +25% | Legendary: Ability duration +50%",
+    "tags": [
+      "Military Training",
+      "Ability duration"
+    ],
+    "filterGroup": "Military Training",
+    "sources": [
+      "Ability duration"
+    ]
+  },
+  {
+    "slug": "zone-of-action",
+    "name": "Zone of Action",
+    "icon": "GenericStatBoost_Icon_AbilityAreaSize_4797",
+    "badge": "Military Training",
+    "subtitle": "Ability area",
+    "summary": "Common: Ability area +10% | Rare: Ability area +20% | Legendary: Ability area +40%",
+    "tags": [
+      "Military Training",
+      "Ability area"
+    ],
+    "filterGroup": "Military Training",
+    "sources": [
+      "Ability area"
+    ]
+  },
+  {
+    "slug": "kevlar-plating",
+    "name": "Kevlar Plating",
+    "icon": "GenericStatBoost_Icon_Armor_4190",
+    "badge": "Military Training",
+    "subtitle": "Armor",
+    "summary": "Common: Armor +10 | Rare: Armor +20 | Legendary: Armor +40",
+    "tags": [
+      "Military Training",
+      "Armor"
+    ],
+    "filterGroup": "Military Training",
+    "sources": [
+      "Armor"
+    ]
+  },
+  {
+    "slug": "evasive-maneuvers",
+    "name": "Evasive Maneuvers",
+    "icon": "GenericStatBoost_Icon_DodgeChance_3933",
+    "badge": "Military Training",
+    "subtitle": "Dodge chance",
+    "summary": "Common: Dodge chance +4% | Rare: Dodge chance +8% | Legendary: Dodge chance +15%",
+    "tags": [
+      "Military Training",
+      "Dodge chance"
+    ],
+    "filterGroup": "Military Training",
+    "sources": [
+      "Dodge chance"
+    ]
+  },
+  {
+    "slug": "first-aid",
+    "name": "First Aid",
+    "icon": "GenericStatBoost_Icon_HPRegen_4504",
+    "badge": "Military Training",
+    "subtitle": "Health regeneration",
+    "summary": "Common: Health regeneration +3 | Rare: Health regeneration +6 | Legendary: Health regeneration +10",
+    "tags": [
+      "Military Training",
+      "Health regeneration"
+    ],
+    "filterGroup": "Military Training",
+    "sources": [
+      "Health regeneration"
+    ]
+  },
+  {
+    "slug": "dear-john",
+    "name": "Dear John",
+    "icon": "GenericStatBoost_Icon_Luck_4025",
+    "badge": "Military Training",
+    "subtitle": "Luck",
+    "summary": "Common: Luck +5 | Rare: Luck +10 | Legendary: Luck +20",
+    "tags": [
+      "Military Training",
+      "Luck"
+    ],
+    "filterGroup": "Military Training",
+    "sources": [
+      "Luck"
+    ]
+  },
+  {
+    "slug": "magnet-mount",
+    "name": "Magnet Mount",
+    "icon": "GenericStatBoost_Icon_MagnetRange_5828",
+    "badge": "Military Training",
+    "subtitle": "Pickup range",
+    "summary": "Common: Pickup range +24% | Rare: Pickup range +50% | Legendary: Pickup range +100%",
+    "tags": [
+      "Military Training",
+      "Pickup range"
+    ],
+    "filterGroup": "Military Training",
+    "sources": [
+      "Pickup range"
+    ]
+  },
+  {
+    "slug": "snake-eater",
+    "name": "Snake Eater",
+    "icon": "GenericStatBoost_Icon_MaxHealth_4814",
+    "badge": "Military Training",
+    "subtitle": "Max health",
+    "summary": "Common: Max health +80 | Rare: Max health +150 | Legendary: Max health +300",
+    "tags": [
+      "Military Training",
+      "Max health"
+    ],
+    "filterGroup": "Military Training",
+    "sources": [
+      "Max health"
+    ]
+  },
+  {
+    "slug": "fast-mover",
+    "name": "Fast Mover",
+    "icon": "GenericStatBoost_Icon_MovementSpeed_4118",
+    "badge": "Military Training",
+    "subtitle": "Movement speed",
+    "summary": "Common: Movement speed +5 | Rare: Movement speed +10 | Legendary: Movement speed +25",
+    "tags": [
+      "Military Training",
+      "Movement speed"
+    ],
+    "filterGroup": "Military Training",
+    "sources": [
+      "Movement speed"
+    ]
+  },
+  {
+    "slug": "sleight-of-hand",
+    "name": "Sleight Of Hand",
+    "icon": "GenericStatBoost_Icon_WeaponCooldown_4848",
+    "badge": "Military Training",
+    "subtitle": "Weapon cooldown reduction",
+    "summary": "Common: Weapon cooldown reduction +10% | Rare: Weapon cooldown reduction +20% | Legendary: Weapon cooldown reduction +30%",
+    "tags": [
+      "Military Training",
+      "Weapon cooldown reduction"
+    ],
+    "filterGroup": "Military Training",
+    "sources": [
+      "Weapon cooldown reduction"
+    ]
+  },
+  {
+    "slug": "armor-piercing",
+    "name": "Armor Piercing",
+    "icon": "GenericStatBoost_Icon_WeaponCritChance_4889",
+    "badge": "Military Training",
+    "subtitle": "Weapon critical chance",
+    "summary": "Common: Weapon critical chance +5% | Rare: Weapon critical chance +10% | Legendary: Weapon critical chance +25%",
+    "tags": [
+      "Military Training",
+      "Weapon critical chance"
+    ],
+    "filterGroup": "Military Training",
+    "sources": [
+      "Weapon critical chance"
+    ]
+  },
+  {
+    "slug": "stopping-power",
+    "name": "Stopping Power",
+    "icon": "GenericStatBoost_Icon_WeaponCritDamage_5548",
+    "badge": "Military Training",
+    "subtitle": "Weapon critical damage",
+    "summary": "Common: Weapon critical damage +20% | Rare: Weapon critical damage +40% | Legendary: Weapon critical damage +80%",
+    "tags": [
+      "Military Training",
+      "Weapon critical damage"
+    ],
+    "filterGroup": "Military Training",
+    "sources": [
+      "Weapon critical damage"
+    ]
+  },
+  {
+    "slug": "max-pain",
+    "name": "Max Pain",
+    "icon": "GenericStatBoost_Icon_WeaponDamage_4264",
+    "badge": "Military Training",
+    "subtitle": "Weapon damage",
+    "summary": "Common: Weapon damage +10% | Rare: Weapon damage +20% | Legendary: Weapon damage +40%",
+    "tags": [
+      "Military Training",
+      "Weapon damage"
+    ],
+    "filterGroup": "Military Training",
+    "sources": [
+      "Weapon damage"
+    ]
+  },
+  {
+    "slug": "rapid-fire",
+    "name": "Rapid Fire",
+    "icon": "GenericStatBoost_Icon_WeaponFireRate_5383",
+    "badge": "Military Training",
+    "subtitle": "Weapon attack speed",
+    "summary": "Common: Weapon attack speed +10% | Rare: Weapon attack speed +20% | Legendary: Weapon attack speed +30%",
+    "tags": [
+      "Military Training",
+      "Weapon attack speed"
+    ],
+    "filterGroup": "Military Training",
+    "sources": [
+      "Weapon attack speed"
+    ]
+  },
+  {
+    "slug": "operation-planning",
+    "name": "Operation Planning",
+    "icon": "GenericStatBoost_Icon_XPModifier_4965",
+    "badge": "Military Training",
+    "subtitle": "XP modifier",
+    "summary": "Common: XP modifier +10% | Rare: XP modifier +20% | Legendary: XP modifier +40%",
+    "tags": [
+      "Military Training",
+      "XP modifier"
+    ],
+    "filterGroup": "Military Training",
+    "sources": [
+      "XP modifier"
+    ]
+  }
+]
