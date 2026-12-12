@@ -63,6 +63,14 @@
       ],
       "blocks": [
         {
+          "type": "youtube",
+          "heading": "Gameplay Showcase",
+          "videoId": "NXAYPGPW2ZY",
+          "title": "Hades 2 Aspect of Melinoë (Witch's Staff) Build Showcase",
+          "duration": "0:58",
+          "caption": "Late-game Tartarus clear and Chronos Phase 2 fight demonstrating Solar Ring, Lucid Gain, Heaven Strike, and Total Eclipse."
+        },
+        {
           "type": "cards",
           "heading": "Core Boons & Priority",
           "items": [
@@ -450,6 +458,14 @@
       ],
       "blocks": [
         {
+          "type": "youtube",
+          "heading": "Gameplay Showcase",
+          "videoId": "Rk1OoZUIPcw",
+          "title": "Hades 2 Aspect of Circe (Witch's Staff) Twin-Cast Build Showcase",
+          "duration": "0:55",
+          "caption": "Tartarus clear and Chronos Phase 2 fight showing the core Zeus Storm Ring + Hera Born Gain twin-cast setup."
+        },
+        {
           "type": "cards",
           "heading": "Core Boons & Priority",
           "items": [
@@ -827,6 +843,14 @@
       ],
       "blocks": [
         {
+          "type": "youtube",
+          "heading": "Gameplay Showcase",
+          "videoId": "yFP5VTPe3BQ",
+          "title": "Hades 2 Aspect of Momus (Witch's Staff) Omega Turret Showcase",
+          "duration": "0:58",
+          "caption": "Clip demonstrates Aspect of Momus triple-Omega turret placement in Tartarus and Chronos Phase 2 using a Hephaestus / Hera / Poseidon variant."
+        },
+        {
           "type": "cards",
           "heading": "Core Boons & Priority",
           "items": [
@@ -1198,6 +1222,14 @@
         }
       ],
       "blocks": [
+        {
+          "type": "youtube",
+          "heading": "Gameplay Showcase",
+          "videoId": "AJxivEkXbWY",
+          "title": "Hades 2 Aspect of Anubis (Witch's Staff) Soul Field Build Showcase",
+          "duration": "0:58",
+          "caption": "Tartarus clear and Chronos Phase 2 fight showing Aspect of Anubis Soul Fields paired with Hestia Flame Strike and Hera Born Gain."
+        },
         {
           "type": "cards",
           "heading": "Core Boons & Priority",
@@ -1977,6 +2009,14 @@
         }
       ],
       "blocks": [
+        {
+          "type": "youtube",
+          "heading": "Gameplay Showcase",
+          "videoId": "yFP5VTPe3BQ",
+          "title": "Hades 2 Aspect of Momus (Witch's Staff) Omega Turret Showcase",
+          "duration": "0:58",
+          "caption": "Clip demonstrates Aspect of Momus triple-Omega turret placement in Tartarus and Chronos Phase 2 using a Hephaestus / Hera / Poseidon variant."
+        },
         {
           "type": "cards",
           "heading": "Core Boons & Priority",

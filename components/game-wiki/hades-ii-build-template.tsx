@@ -5,6 +5,7 @@ import { hadesIIBuildsVersion } from '@/lib/hades-ii-builds-data';
 import { getHadesIIWikiIcon } from '@/lib/hades-ii-image-manifest';
 import { siteUrl } from '@/lib/repo-guide-pages';
 import { GameBreadcrumb, GameWikiShell } from './game-wiki';
+import { HadesIIYouTubeEmbed } from './hades-ii-youtube-embed';
 import {
   hadesIIHubHref,
   hadesIIPaths,
@@ -88,6 +89,14 @@ export type HadesIIBuildBlock =
       heading?: string;
       headers: string[];
       rows: string[][];
+    }
+  | {
+      type: 'youtube';
+      heading?: string;
+      videoId: string;
+      title: string;
+      caption?: string;
+      duration?: string;
     };
 
 export type HadesIIBuildMetaItem = {
@@ -316,6 +325,20 @@ function renderBlock(block: HadesIIBuildBlock, index: number) {
         >
           <strong>{block.label}:</strong> {block.text}
         </div>
+      </section>
+    );
+  }
+
+  if (block.type === 'youtube') {
+    return (
+      <section key={index} className={styles.blockSection}>
+        {heading}
+        <HadesIIYouTubeEmbed
+          videoId={block.videoId}
+          title={block.title}
+          caption={block.caption}
+          duration={block.duration}
+        />
       </section>
     );
   }
